@@ -37,3 +37,10 @@ Wes's Briscoe roommate + floor crew; Caroline's pledge-class circle (best friend
 - A romantic scene in EVERY episode, never summarized or skipped; general escalation in heat/intensity/direction across the series (modulated by circumstance).
 - Must-haves: annual set-piece eps (Old Oaken Bucket, Halloween on Kirkwood, IUDM, Little 500, formals, holidays, spring break); a season-spanning MYSTERY/THRILLER thread; period-accurate MUSIC CUES as scene needle-drops; SOCIAL MEDIA DRAMA (tags, statuses, wall wars) as plot devices.
 - Influences: Greek, Gilmore Girls, Euphoria, How I Met Your Mother, Hart of Dixie.
+
+## Casting (round 1)
+- Kincaid family canon per leads.md: Jim & Ellen; Maggie (24), Connor (21), Wes, Nora (16), Teddy (11). Supersedes sibling options in ensemble_wes's.md.
+- Boyfriend: REID HALLORAN (leads.md §3).
+- FLOOR CREW LOCKED: Juice Park, Teo Villarreal, Sully Sullivan, Tanner Hollis, Naveen Krishnamurthy (all five, as pitched).
+- Pending: HS ex, dorm girl (user asked for expanded dossiers), roommate (user asked for new options), Caroline side, fraternities.
+- Calendar facts: IFC rush kicks off Sept 11 2009 (Dunn Meadow); Panhellenic formal recruitment January 2010 → Caroline is a legacy-in-waiting all S1.

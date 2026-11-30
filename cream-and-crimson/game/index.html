@@ -1,0 +1,1657 @@
+<title>Cream &amp; Crimson</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A choice-driven prestige college drama. Indiana University, Bloomington. Fall 2009.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=VT323&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a prestige cable drama, hushed and expensive
+   IDEA an HBO title sequence + a 2009 phone in your pocket; the reader is the screenplay
+   PICTURE the title card over a night skyline of limestone Bloomington; period phones drawn as real objects
+   COLOUR warm near-black ground, cream ink, IU crimson for rules, keys and the one thing that matters
+   TYPE Cormorant Garamond display + EB Garamond prose; Barlow Condensed for slugs and UI
+   LAYOUT laptop: centered 38em script column under a hairline HUD; phone: same column, 16px gutters, overlays fill the screen */
+:root{
+  color-scheme:dark;
+  --bg:#0e0c0b;--bg2:#151210;--panel:#1b1714;--panel2:#221d19;
+  --line:rgba(243,235,217,.12);--line2:rgba(243,235,217,.22);
+  --cream:#F3EBD9;--cream2:#EEEDEB;--ink:#e6dcc8;--mute:#a1968a;--dim:#6f665d;
+  --crimson:#990000;--crimson2:#b3121a;--crimsonText:#e0574f;
+  --cut:#10131a;--cutLine:#990000;
+  --serif:"EB Garamond","Iowan Old Style",Georgia,serif;
+  --display:"Cormorant Garamond","EB Garamond",Georgia,serif;
+  --ui:"Barlow Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --prose:20px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:dark}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid var(--crimsonText);outline-offset:3px}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.screen{position:relative;min-height:100%}
+.grain::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:3;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+.vig::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.55) 100%)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;font:500 15px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line2);background:rgba(243,235,217,.02);transition:background .2s,border-color .2s,color .2s}
+.btn:hover{border-color:var(--cream);background:rgba(243,235,217,.06)}
+.btn.primary{background:var(--crimson);border-color:var(--crimson)}
+.btn.primary:hover{background:var(--crimson2);border-color:var(--crimson2)}
+.btn.small{min-height:36px;padding:0 14px;font-size:13px;letter-spacing:.12em}
+.btn[disabled]{opacity:.35;cursor:default}
+.link{font:500 13px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding:8px 2px}
+.link:hover{color:var(--cream)}
+.slug{font:500 13px/1.3 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+
+/* ---------- TITLE ---------- */
+#title{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr auto;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 88%,rgba(153,0,0,.30),transparent 70%),linear-gradient(#0b0a09,#120e0c 60%,#0e0b0a)}
+#title .sky{position:absolute;inset:auto 0 0 0;height:38%;pointer-events:none;opacity:.85}
+#title .sky svg{width:100%;height:100%;display:block}
+.tmain{position:relative;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-block:56px 24px}
+.tkick{font:500 13px/1 var(--ui);letter-spacing:.42em;text-transform:uppercase;color:var(--mute);margin-bottom:28px}
+.tt{margin:0;font:500 clamp(54px,11vw,128px)/.86 var(--display);letter-spacing:.06em;color:var(--cream);text-transform:uppercase}
+.tt span{display:block}
+.tt .amp{font-style:italic;text-transform:none;color:var(--crimsonText);font-size:.62em;line-height:1;letter-spacing:0;margin:.06em 0 .02em}
+.ttag{margin:26px 0 0;font:italic 400 19px/1.4 var(--serif);color:var(--mute)}
+.tmenu{display:flex;flex-direction:column;gap:10px;margin-top:40px;width:min(320px,100%)}
+.tmenu .btn{width:100%}
+.tcont small{display:block;font:400 13px/1.2 var(--serif);font-style:italic;letter-spacing:0;text-transform:none;color:rgba(243,235,217,.75);margin-top:5px}
+.tcont{flex-direction:column;gap:0;min-height:58px}
+.tfoot{position:relative;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:16px calc(16px + env(safe-area-inset-bottom,0px));font:400 13px/1.4 var(--ui);letter-spacing:.08em;color:var(--dim)}
+.sync{display:inline-flex;align-items:center;gap:7px;font:500 12px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.sync i{width:7px;height:7px;border-radius:50%;background:var(--dim)}
+.sync[data-s=cloud] i{background:#6fae7a}
+.sync[data-s=saving] i{background:#d8b45a}
+.sync[data-s=error] i{background:var(--crimsonText)}
+.panelbox{width:min(560px,100%);text-align:left;margin-top:34px;border-top:1px solid var(--line2)}
+.eprow{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.eprow .no{font:600 14px/1 var(--ui);letter-spacing:.12em;color:var(--mute);white-space:nowrap}
+.eprow .nm{font:500 22px/1.15 var(--display);color:var(--cream)}
+.eprow .ad{display:block;font:italic 14px/1.3 var(--serif);color:var(--dim)}
+.eprow .st{font:500 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.eprow .st.done{color:#8fbf97}
+textarea.code{width:100%;min-height:96px;resize:vertical;background:#0b0908;color:var(--cream);border:1px solid var(--line2);padding:12px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.err{color:var(--crimsonText);font:italic 15px/1.4 var(--serif);min-height:1.4em;margin:8px 0 0}
+
+/* ---------- EPISODE CARD ---------- */
+#epcard{position:fixed;inset:0;z-index:40;background:#050404;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer}
+#epcard .inner{position:relative;z-index:4;max-width:900px}
+.ec-s{font:500 14px/1 var(--ui);letter-spacing:.5em;text-transform:uppercase;color:var(--mute)}
+.ec-rule{width:64px;height:1px;background:var(--crimson);margin:22px auto}
+.ec-e{font:500 14px/1 var(--ui);letter-spacing:.5em;text-transform:uppercase;color:var(--cream)}
+.ec-t{font:italic 500 clamp(46px,9vw,104px)/1 var(--display);color:var(--cream);margin:20px 0 10px;letter-spacing:-.01em}
+.ec-sub{font:italic 400 20px/1.4 var(--serif);color:var(--mute);margin:0}
+.ec-date{margin-top:40px;font:500 13px/1 var(--ui);letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
+.ec-skip{position:absolute;z-index:5;right:max(5vw,16px);bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+.fade{opacity:0;animation:fin 1.4s var(--ease) forwards}
+@keyframes fin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.prev-h{font:500 13px/1 var(--ui);letter-spacing:.4em;text-transform:uppercase;color:var(--mute)}
+.prev-h em{display:block;font:italic 500 34px/1.2 var(--display);letter-spacing:0;text-transform:none;color:var(--cream);margin-top:12px}
+.prev-line{margin:34px auto 0;max-width:30em;min-height:3.2em;font:italic 400 clamp(20px,3vw,26px)/1.45 var(--serif);color:var(--ink)}
+.prev-line.out{animation:fout .5s forwards}
+@keyframes fout{to{opacity:0}}
+
+/* ---------- HUD ---------- */
+#hud{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:12px;height:calc(54px + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);background:linear-gradient(rgba(14,12,11,.96),rgba(14,12,11,.86));border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+#hud .mono{font:600 15px/1 var(--display);letter-spacing:.08em;color:var(--cream);white-space:nowrap}
+#hud .mono b{color:var(--crimsonText);font-style:italic;font-weight:500}
+#hud .epslug{flex:1;display:flex;gap:14px;align-items:baseline;overflow:hidden;white-space:nowrap;font:500 13px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+#hud .epslug .d{color:var(--dim)}
+.hbtn{position:relative;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 12px;font:500 13px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line)}
+.hbtn:hover{border-color:var(--line2)}
+.hbtn svg{width:16px;height:16px}
+.badge{position:absolute;top:-7px;right:-7px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--crimson2);color:#fff;font:600 12px/19px var(--ui);letter-spacing:0;text-align:center;box-shadow:0 0 0 2px var(--bg)}
+#hud .sync{margin-left:4px}
+@media (max-width:640px){#hud .epslug .d,#hud .sync span,.hbtn .lbl{display:none}#hud{gap:8px}.hbtn{padding:0 10px}}
+
+/* ---------- READER ---------- */
+#reader{padding-top:calc(54px + env(safe-area-inset-top,0px));padding-bottom:30vh;min-height:100%;cursor:default}
+.col{max-width:38em;margin:0 auto;font-size:var(--prose)}
+.scene{position:relative;padding-block:64px 8px}
+.scene+.scene{border-top:1px solid var(--line)}
+.sh{margin:0 0 38px}
+.sh .stitle{font:italic 500 1.05em/1.2 var(--display);color:var(--mute);margin:0 0 10px;font-size:18px}
+.sh .loc{font:500 14px/1.45 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
+.sh .loc .t{color:var(--mute)}
+.sh .rule{display:block;width:40px;height:2px;background:var(--crimson);margin-top:14px}
+.scene.cut{margin-inline:calc(-1*min(2.2em,4vw));padding-inline:min(2.2em,4vw);background:linear-gradient(90deg,rgba(26,32,48,.55),rgba(20,22,30,.28));border-left:2px solid var(--cutLine)}
+.scene.cut+.scene,.scene+.scene.cut{border-top-color:transparent}
+.scene.cut .meanwhile{display:block;font:600 13px/1 var(--ui);letter-spacing:.32em;text-transform:uppercase;color:var(--crimsonText);margin-bottom:12px}
+.scene.cut .pov{color:var(--mute);letter-spacing:.24em}
+.scene.cut p.pp{color:#d9d6d0}
+p.pp{margin:0 0 1.05em;line-height:1.72;color:var(--ink);text-wrap:pretty;hyphens:auto}
+p.pp em{font-style:italic}
+p.pp strong{font-weight:600;color:var(--cream)}
+.beat{margin:1.6em 0;text-align:center;font-style:italic;color:var(--cream);line-height:1.5}
+.card{display:flex;align-items:center;gap:18px;margin:2.6em 0;font:500 14px/1 var(--ui);letter-spacing:.42em;text-transform:uppercase;color:var(--cream)}
+.card::before,.card::after{content:"";flex:1;height:1px;background:var(--line2)}
+.card.act{font-size:15px;color:var(--crimsonText)}
+.card.time,.card.location{letter-spacing:.24em;color:var(--mute)}
+.in{animation:rise .7s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ctx{opacity:.62}
+.resume-note{margin:0 0 1.4em;font:500 12px/1 var(--ui);letter-spacing:.24em;text-transform:uppercase;color:var(--dim)}
+#cont{display:flex;justify-content:center;margin:10px auto 0;max-width:38em}
+#cont button{display:inline-flex;flex-direction:column;align-items:center;gap:6px;padding:12px 24px;font:500 12px/1 var(--ui);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+#cont button:hover{color:var(--cream)}
+#cont svg{width:16px;height:16px;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+.phonelog{margin:1.6em 0;padding:14px 16px;border:1px solid var(--line);background:rgba(243,235,217,.025);font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif}
+.phonelog .ph{display:flex;justify-content:space-between;gap:10px;font:500 12px/1 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.phonelog .ph button{color:var(--crimsonText);letter-spacing:.14em;font:inherit}
+.phonelog .ln{margin:4px 0;color:var(--ink)}
+.phonelog .ln b{font-weight:600;color:var(--cream);margin-right:6px}
+.phonelog .ln.me b{color:#9fcf87}
+/* choices */
+.choice{margin:2.4em 0 1.4em}
+.choice .prompt{margin:0 0 16px;font:italic 1em/1.5 var(--serif);color:var(--mute)}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start;width:100%;text-align:left;padding:16px 18px;border:1px solid var(--line2);background:linear-gradient(rgba(243,235,217,.035),rgba(243,235,217,.01));transition:border-color .2s,background .2s,transform .2s}
+.opt:hover,.opt:focus-visible{border-color:var(--crimsonText);background:linear-gradient(rgba(153,0,0,.16),rgba(153,0,0,.06))}
+.opt .k{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-top:2px;border:1px solid var(--line2);font:600 13px/1 var(--ui);color:var(--mute)}
+.opt:hover .k{border-color:var(--crimsonText);color:var(--cream)}
+.opt .tg{display:block;font:600 12px/1 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--crimsonText);margin:0 0 7px}
+.opt .tx{display:block;font:400 1em/1.45 var(--serif);color:var(--cream)}
+.opt.locked{cursor:not-allowed;opacity:.5;background:none;border-style:dashed}
+.opt.locked:hover{border-color:var(--line2);background:none}
+.opt.locked .tx{color:var(--mute)}
+.opt.locked .lh{display:block;margin-top:6px;font:italic 15px/1.35 var(--serif);color:var(--mute)}
+.chosen{display:flex;gap:14px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;margin:2em 0 1.4em;padding:2px 0 2px 16px;border-left:2px solid var(--crimson)}
+.chosen .c{flex:1 1 18em;font-style:italic;color:var(--cream)}
+.chosen .c .tg{font:600 12px/1 var(--ui);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--crimsonText);margin-right:10px}
+.chosen .c .sent{font:500 12px/1 var(--ui);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-right:10px}
+.undo{font:500 12px/1 var(--ui);letter-spacing:.18em;text-transform:uppercase;color:var(--mute);border-bottom:1px solid var(--line2);padding:4px 0}
+.undo:hover{color:var(--cream);border-color:var(--cream)}
+
+/* toast */
+#toast{position:fixed;z-index:90;left:0;right:0;margin:0 auto;width:max-content;top:calc(70px + env(safe-area-inset-top,0px));transform:translateY(-14px);opacity:0;pointer-events:none;display:flex;align-items:center;gap:12px;max-width:calc(100vw - 32px);padding:13px 20px;background:rgba(20,17,15,.96);border:1px solid var(--line2);font:italic 17px/1.3 var(--serif);color:var(--cream);transition:opacity .5s,transform .5s var(--ease)}
+#toast i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--crimsonText)}
+#toast.on{opacity:1;transform:none}
+
+/* ---------- END ---------- */
+#end{padding-top:calc(54px + env(safe-area-inset-top,0px));padding-bottom:80px}
+.endwrap{max-width:640px;margin:0 auto;padding-top:64px}
+.end-h{text-align:center}
+.end-h .k{font:500 13px/1 var(--ui);letter-spacing:.42em;text-transform:uppercase;color:var(--mute)}
+.end-h h2{margin:18px 0 8px;font:italic 500 clamp(44px,8vw,72px)/1 var(--display);color:var(--cream)}
+.end-h .s{font:500 14px/1.4 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.end-h .rule{width:64px;height:1px;background:var(--crimson);margin:26px auto 0}
+.summary{margin:28px 0 0;text-align:center;font:italic 19px/1.55 var(--serif);color:var(--ink)}
+.sec-h{margin:44px 0 10px;font:600 13px/1 var(--ui);letter-spacing:.26em;text-transform:uppercase;color:var(--mute)}
+.clist{list-style:none;margin:0;padding:0;counter-reset:c}
+.clist li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);counter-increment:c}
+.clist li::before{content:counter(c,decimal-leading-zero);font:600 13px/1.9 var(--ui);color:var(--crimsonText);letter-spacing:.08em}
+.clist .tg{display:block;font:600 11.5px/1 var(--ui);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.clist .lg{font:17px/1.45 var(--serif);color:var(--cream)}
+.clist .tx{display:block;font:italic 15px/1.4 var(--serif);color:var(--mute);margin-top:3px}
+.coderow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.coderow textarea{flex:1 1 280px;min-height:72px}
+.room{margin-top:40px;padding:22px 24px;border:1px solid var(--line2);background:rgba(153,0,0,.07);font:italic 18px/1.5 var(--serif);color:var(--cream)}
+.endact{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* ---------- MENU / MODAL ---------- */
+.layer{position:fixed;inset:0;z-index:60}
+.scrim{position:absolute;inset:0;background:rgba(5,4,4,.8)}
+#menu .sheet{position:absolute;top:0;right:0;bottom:0;width:min(520px,100%);display:flex;flex-direction:column;background:var(--bg2);border-left:1px solid var(--line2);animation:slide .35s var(--ease)}
+@keyframes slide{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}
+.sheet .sh-top{display:flex;justify-content:space-between;align-items:center;padding:calc(14px + env(safe-area-inset-top,0px)) 20px 14px;border-bottom:1px solid var(--line)}
+.sheet .sh-top h3{margin:0;font:italic 500 26px/1 var(--display);color:var(--cream)}
+.tabs{display:flex;gap:2px;overflow-x:auto;padding:0 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
+.tabs button{flex:none;padding:14px 10px;font:500 13px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border-bottom:2px solid transparent}
+.tabs button[aria-selected=true]{color:var(--cream);border-bottom-color:var(--crimson)}
+.sheet .body{flex:1;overflow-y:auto;padding:22px 20px calc(30px + env(safe-area-inset-bottom,0px))}
+.body h4{margin:24px 0 8px;font:600 13px/1 var(--ui);letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.body h4:first-child{margin-top:0}
+.body p{margin:0 0 12px;color:var(--ink)}
+.seg{display:flex;border:1px solid var(--line2);width:max-content;max-width:100%;flex-wrap:wrap}
+.seg button{min-height:40px;padding:0 14px;font:500 13px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--cream);color:#151210}
+.hist{list-style:none;margin:0 0 6px;padding:0}
+.hist li{padding:10px 0;border-bottom:1px solid var(--line);font:16px/1.45 var(--serif)}
+.hist .tg{font:600 11.5px/1 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--crimsonText);margin-right:8px}
+.hist .tx{display:block;font-style:italic;color:var(--mute);font-size:14.5px}
+.empty{font:italic 16px/1.5 var(--serif);color:var(--mute)}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.castc{padding:16px;border:1px solid var(--line);background:rgba(243,235,217,.02)}
+.castc .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:600 16px/1 var(--ui);letter-spacing:.06em;color:var(--cream);background:#3a2b27;border:1px solid var(--line2);margin-bottom:10px}
+.castc .n{font:500 21px/1.1 var(--display);color:var(--cream)}
+.castc .r{font:500 12px/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--crimsonText);margin:5px 0 8px}
+.castc .b{font:15px/1.45 var(--serif);color:var(--ink);margin:0}
+#modal{z-index:95;display:grid;place-items:center;padding:16px}
+#modal .box{position:relative;width:min(440px,100%);padding:28px 26px 22px;background:var(--panel);border:1px solid var(--line2);animation:fin .3s var(--ease)}
+#modal h3{margin:0 0 10px;font:italic 500 28px/1.1 var(--display);color:var(--cream)}
+#modal p{margin:0 0 22px;color:var(--ink)}
+#modal .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+
+/* ---------- PHONE LAYER ---------- */
+#phone{z-index:70;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:calc(12px + env(safe-area-inset-top,0px)) 16px calc(12px + env(safe-area-inset-bottom,0px))}
+#phone .scrim{background:radial-gradient(ellipse at center,rgba(20,16,14,.86),rgba(3,2,2,.95))}
+.stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:100%}
+.stage.chipsOn .dev.ios{height:min(620px,calc(100dvh - 196px))}
+.stage.chipsOn .dev.bb .scr,.stage.chipsOn .dev.razr .scr{height:min(280px,calc(100dvh - 450px))}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.chips button{padding:8px 12px;font:500 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line)}
+.chips button[aria-pressed=true]{color:#151210;background:var(--cream);border-color:var(--cream)}
+.pctl{display:flex;gap:10px;align-items:center;min-height:46px}
+.buzz{animation:buzz .55s linear}
+@keyframes buzz{0%{transform:translate(0) rotate(0)}10%{transform:translate(-5px,1px) rotate(-1.2deg)}20%{transform:translate(5px,-1px) rotate(1.2deg)}30%{transform:translate(-5px,0) rotate(-1deg)}40%{transform:translate(5px,1px) rotate(1deg)}50%{transform:translate(-3px,0)}60%{transform:translate(3px,0)}70%{transform:translate(-2px,0)}80%{transform:translate(2px,0)}100%{transform:none}}
+.pop{animation:pop .32s var(--ease) both}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+.dev{position:relative;flex:none}
+.scr{position:absolute;overflow:hidden;display:flex;flex-direction:column;background:#000}
+
+/* iPhone 3GS family */
+.dev.ios{height:min(660px,calc(100dvh - 140px));aspect-ratio:.54;max-width:calc(100vw - 32px);border-radius:52px;background:radial-gradient(120% 60% at 20% 0%,#3b3b3e 0%,#121214 38%,#050506 70%);box-shadow:inset 0 0 0 2px #77787c,inset 0 0 0 4px #1b1b1d,inset 0 2px 1px 4px rgba(255,255,255,.12),0 30px 80px rgba(0,0,0,.6)}
+.dev.ios::before{content:"";position:absolute;top:6.4%;left:50%;width:15%;height:1.1%;transform:translateX(-50%);border-radius:6px;background:linear-gradient(#0a0a0a,#2a2a2c);box-shadow:0 1px 0 rgba(255,255,255,.12)}
+.dev.ios::after{content:"";position:absolute;bottom:3.1%;left:50%;width:13.5%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 40%,#1d1d20,#08080a);box-shadow:inset 0 1px 2px rgba(0,0,0,.9),0 1px 0 rgba(255,255,255,.12)}
+.dev.ios .hb{position:absolute;bottom:calc(3.1% + 3.4%);left:50%;width:4.3%;aspect-ratio:1;transform:translateX(-50%);border:1.5px solid rgba(255,255,255,.35);border-radius:3px;z-index:2;pointer-events:none}
+.dev.ios .scr{top:14.6%;bottom:14.6%;left:6.4%;right:6.4%;border-radius:2px;box-shadow:0 0 0 2px #000}
+.dev.iphone4{border-radius:40px;background:linear-gradient(#111,#060606);box-shadow:inset 0 0 0 3px #a9abae,inset 0 0 0 5px #3c3d40,0 30px 80px rgba(0,0,0,.6)}
+.dev.iphone5{aspect-ratio:.49}
+.dev.iphone5 .scr{top:12.4%;bottom:12.4%}
+.sb{flex:none;display:flex;justify-content:space-between;align-items:center;height:20px;padding:0 5px;font:700 12px/20px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#222;background:linear-gradient(#e4e6ea,#b6bcc6);border-bottom:1px solid #8c939e}
+.sb.dark{color:#fff;background:#000;border-bottom-color:#000}
+.sb .l,.sb .r{display:flex;align-items:center;gap:4px;min-width:70px}
+.sb .r{justify-content:flex-end}
+.bars{display:inline-flex;align-items:flex-end;gap:1px;height:10px}
+.bars b{width:3px;background:currentColor;border-radius:.5px}
+.bars b:nth-child(1){height:3px}.bars b:nth-child(2){height:5px}.bars b:nth-child(3){height:7px}.bars b:nth-child(4){height:8.5px}.bars b:nth-child(5){height:10px;opacity:.35}
+.batt{position:relative;display:inline-block;width:22px;height:10px;border:1.3px solid currentColor;border-radius:2px;margin-right:3px}
+.batt::after{content:"";position:absolute;right:-4px;top:2px;width:2px;height:4px;background:currentColor;border-radius:0 1px 1px 0}
+.batt b{position:absolute;inset:1px;right:30%;background:currentColor;border-radius:.5px}
+.nav{flex:none;position:relative;display:flex;align-items:center;justify-content:center;height:44px;padding:0 6px;background:linear-gradient(#b3c0d1 0%,#8a9db6 50%,#7389a7 51%,#6e85a3 100%);border-bottom:1px solid #2d3642;font:700 19px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.45)}
+.nav .nt{max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav .bk,.nav .ed{position:absolute;top:7px;height:30px;padding:0 10px 0 16px;font:700 12px/30px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.4);background:linear-gradient(#8ea1ba,#5f7899 50%,#4f6a8f 51%,#4a678c);border:1px solid #3b4d68;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.nav .bk{left:6px;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);border-radius:0 5px 5px 0}
+.nav .ed{right:6px;padding:0 10px;border-radius:5px}
+.msgs{flex:1;overflow-y:auto;padding:10px 8px 12px;background:#dbe2ed;font:15px/1.28 "Helvetica Neue",Helvetica,Arial,sans-serif;scrollbar-width:none}
+.msgs .ts{text-align:center;font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#8a94a3;margin:6px 0 10px}
+.bub{position:relative;max-width:76%;width:max-content;margin:0 0 7px;padding:7px 12px 8px;border-radius:17px;color:#111;overflow-wrap:anywhere;box-shadow:0 1px 1px rgba(0,0,0,.25),inset 0 1px 1px rgba(255,255,255,.7)}
+.bub.them{background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.25) 48%,rgba(255,255,255,0) 52%),#dfe1e5;border:1px solid #a6abb3;margin-right:auto;border-bottom-left-radius:6px}
+.bub.me{background:linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.2) 48%,rgba(255,255,255,0) 52%),#8ed651;border:1px solid #6ea93c;margin-left:auto;border-bottom-right-radius:6px}
+.iphone4s .bub.me,.iphone5 .bub.me{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.12) 48%,rgba(255,255,255,0) 52%),#3e8ff0;border-color:#2c6fc4;color:#fff}
+.bub em{font-style:italic}
+.ibar{flex:none;display:flex;align-items:center;gap:6px;padding:6px;background:linear-gradient(#e4e6e9,#bcc2ca);border-top:1px solid #8a919b}
+.ibar .fld{flex:1;min-height:28px;padding:5px 12px;border-radius:15px;background:#fff;border:1px solid #9aa1ab;box-shadow:inset 0 1px 2px rgba(0,0,0,.25);font:14px/18px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#999}
+.ibar .snd{height:28px;padding:0 12px;border-radius:14px;font:700 13px/28px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.3);background:linear-gradient(#a6c5f2,#5a8fe0 50%,#4a80d8 51%,#3c74d3);border:1px solid #2d5aa6}
+.drafts{flex:none;max-height:58%;overflow-y:auto;padding:8px;background:linear-gradient(#cfd4dc,#b8bec8);border-top:1px solid #8a919b}
+.drafts .dh{font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#4e5866;text-transform:uppercase;letter-spacing:.04em;margin:2px 4px 8px}
+.draft{display:block;width:100%;text-align:left;margin:0 0 6px;padding:8px 11px;border-radius:10px;background:#fff;border:1px solid #9aa1ab;font:14px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#111;box-shadow:0 1px 0 rgba(255,255,255,.6)}
+.draft:hover,.draft:focus-visible{border-color:#3c74d3;box-shadow:0 0 0 2px rgba(60,116,211,.35)}
+.draft .dt{display:block;font:700 10px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#990000;margin-bottom:4px}
+.draft .dn{font-weight:700;color:#3c74d3;margin-right:6px}
+.draft.locked{opacity:.5;cursor:not-allowed}
+.draft .lh{display:block;font-style:italic;color:#666;font-size:12px;margin-top:3px}
+/* lists / home */
+.list{flex:1;overflow-y:auto;background:#fff;font:15px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#000}
+.li{display:grid;grid-template-columns:1fr auto;gap:2px 8px;width:100%;text-align:left;padding:9px 12px 10px 22px;border-bottom:1px solid #e0e0e0;position:relative}
+.li .n{font-weight:700;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.li .tm{font-size:13px;color:#2f6ad0;align-self:center}
+.li .pv{grid-column:1/3;font-size:13.5px;color:#7f7f7f;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.li .dot{position:absolute;left:8px;top:15px;width:9px;height:9px;border-radius:50%;background:linear-gradient(#7fb2ff,#2d6fe0)}
+.li .own{font-size:11px;color:#990000;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.home{flex:1;display:flex;flex-direction:column;background:radial-gradient(120% 80% at 50% 0%,#2b3542,#0b0e13 70%)}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 8px;padding:18px 10px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:5px;font:600 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 1px 2px #000;position:relative}
+.ic i{position:relative;width:57px;height:57px;border-radius:12px;display:grid;place-items:center;box-shadow:0 2px 4px rgba(0,0,0,.6);overflow:hidden}
+.ic i::after{content:"";position:absolute;left:-10%;right:-10%;top:-40%;height:85%;border-radius:0 0 50% 50%;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.08))}
+.ic i svg{width:34px;height:34px;position:relative;z-index:1}
+.ic .bd{position:absolute;top:-6px;right:2px;z-index:2;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:radial-gradient(circle at 50% 30%,#ff6b6b,#d10f0f);border:2px solid #fff;font:700 12px/18px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.6)}
+.dock{margin-top:auto;display:grid;grid-template-columns:repeat(4,1fr);padding:10px 10px 8px;background:linear-gradient(rgba(255,255,255,.28),rgba(255,255,255,.08) 50%,rgba(0,0,0,.25) 51%);border-top:1px solid rgba(255,255,255,.35)}
+/* call */
+.call{flex:1;display:flex;flex-direction:column;background:radial-gradient(130% 70% at 50% 30%,#3b4656,#0c0f14 75%);color:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.call .top{padding:16px 10px 14px;text-align:center;background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.55));border-bottom:1px solid rgba(255,255,255,.15)}
+.call .cn{font:700 26px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;text-shadow:0 -1px 0 #000}
+.call .cs{font-size:14px;color:#c9ced6;margin-top:4px}
+.call .av{width:96px;height:96px;margin:26px auto 0;border-radius:8px;display:grid;place-items:center;font:600 34px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;background:linear-gradient(#6c7a8e,#3a4556);box-shadow:0 4px 18px rgba(0,0,0,.6)}
+.call .lines{flex:1;overflow-y:auto;padding:14px 14px 6px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;scrollbar-width:none}
+.call .cl{font:15px/1.35 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#f2f2f2;background:rgba(0,0,0,.45);padding:7px 10px;border-radius:6px}
+.call .cl b{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#9fb6d8;margin-bottom:2px}
+.call .cl.me b{color:#9fd88a}
+.call .bot{display:flex;gap:10px;padding:12px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85));border-top:1px solid rgba(255,255,255,.12)}
+.cbtn{flex:1;height:46px;border-radius:8px;font:700 17px/46px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.cbtn.red{background:linear-gradient(#f2827d,#d6261c 50%,#c8170e 51%,#b80d06);border:1px solid #7a0a05}
+.cbtn.grn{background:linear-gradient(#8fe07f,#3fb52a 50%,#2ea51b 51%,#249412);border:1px solid #1a5d0f}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);margin:16px 16px 0;border:1px solid rgba(255,255,255,.3);border-radius:10px;overflow:hidden;background:rgba(255,255,255,.08)}
+.grid6 span{padding:11px 4px;text-align:center;font:600 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#e8e8e8;border-right:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2)}
+.grid6 span:nth-child(3n){border-right:0}.grid6 span:nth-child(n+4){border-bottom:0}
+
+/* BlackBerry */
+.dev.bb{width:min(370px,calc(100vw - 32px));padding:18px 16px 14px;border-radius:26px 26px 40px 40px;background:linear-gradient(160deg,#3a3c40,#141517 45%,#0b0b0c);box-shadow:inset 0 0 0 2px #8a8d92,inset 0 0 0 4px #1c1d20,inset 0 3px 2px 4px rgba(255,255,255,.08),0 30px 80px rgba(0,0,0,.6)}
+.dev.bb .brand{text-align:center;font:700 10px/1 Arial,sans-serif;letter-spacing:.32em;color:#9a9da3;margin-bottom:8px}
+.dev.bb .scr{position:relative;height:min(300px,calc(100dvh - 400px));min-height:210px;border-radius:3px;box-shadow:0 0 0 3px #050505;background:#fff}
+.bbkeys{margin-top:12px}
+.bbnav{display:grid;grid-template-columns:1fr 1fr 44px 1fr 1fr;gap:6px;align-items:center;margin-bottom:10px}
+.bbnav span{height:20px;border-radius:4px;background:linear-gradient(#2c2d30,#111214);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.bbnav span:first-child{background:linear-gradient(#3f6e3a,#1d3a1a)}
+.bbnav span:last-child{background:linear-gradient(#7a2b2b,#3d1313)}
+.bbnav .tb{height:30px;width:30px;margin:auto;border-radius:50%;background:radial-gradient(circle at 40% 35%,#d8dade,#6f7277 55%,#2b2c2f);box-shadow:0 0 0 3px #101113,0 0 6px rgba(140,190,255,.5)}
+.qw{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.qw span{height:22px;border-radius:5px 5px 8px 8px;background:linear-gradient(#45474b,#1b1c1f);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 0 #000;font:700 9px/22px Arial,sans-serif;color:#e8e8e8;text-align:center}
+.bbsb{flex:none;display:flex;justify-content:space-between;align-items:center;height:20px;padding:0 6px;background:linear-gradient(#2d3a52,#18202e);color:#fff;font:700 11px/1 Arial,sans-serif}
+.bbsb .r{display:flex;gap:6px;align-items:center}
+.bbhd{flex:none;display:flex;gap:8px;align-items:center;padding:6px 8px;background:linear-gradient(#eef3fa,#cfdbeb);border-bottom:1px solid #9fb0c8}
+.bbhd .dp{width:30px;height:30px;border-radius:4px;display:grid;place-items:center;font:700 12px/1 Arial,sans-serif;color:#fff;background:linear-gradient(#7f5aa6,#4a2f6d)}
+.bbhd .n{font:700 13px/1.1 Arial,sans-serif;color:#10213d}
+.bbhd .st{font:11px/1.2 Arial,sans-serif;color:#5d6d84;font-style:italic}
+.bbmsgs{flex:1;overflow-y:auto;padding:6px 8px;background:#fff;font:13px/1.3 Arial,Helvetica,sans-serif;color:#111;scrollbar-width:none}
+.bbm{padding:4px 0;border-bottom:1px solid #eef1f5}
+.bbm b{color:#1d4f9c;margin-right:4px}
+.bbm.me b{color:#555}
+.bbm .rr{float:right;font:700 9px/14px Arial,sans-serif;color:#2a7d2a}
+.bbin{flex:none;margin:4px 6px 6px;padding:5px 8px;border:1px solid #9fb0c8;border-radius:3px;font:12px/1 Arial,sans-serif;color:#9aa;background:#fff}
+.bb .drafts{max-height:64%;background:#e9eef6}
+.bb .draft{border-radius:3px;font-family:Arial,sans-serif;font-size:13px}
+/* RAZR */
+.dev.razr{width:min(300px,calc(100vw - 32px));padding:22px 20px 18px;border-radius:22px;background:linear-gradient(135deg,#d8dadd,#8d9196 40%,#c7c9cc 60%,#7c8085);box-shadow:inset 0 0 0 2px #5c5f63,0 30px 80px rgba(0,0,0,.6)}
+.dev.razr .brand{text-align:center;font:700 10px/1 Arial,sans-serif;letter-spacing:.35em;color:#3d4043;margin-bottom:10px}
+.dev.razr .scr{position:relative;height:min(320px,calc(100dvh - 330px));min-height:220px;border:6px solid #101214;border-radius:4px;background:linear-gradient(#1b3f8a,#0a1d48);font-family:VT323,monospace;color:#e8f0ff}
+.rzhd{flex:none;display:flex;justify-content:space-between;padding:4px 8px;font:18px/1 VT323,monospace;color:#fff;background:rgba(0,0,0,.35)}
+.rzmsgs{background:transparent;flex:1;overflow-y:auto;padding:6px 8px;font:20px/1.05 VT323,monospace;scrollbar-width:none}
+.rzm{margin-bottom:8px}
+.rzm b{display:block;color:#ffd35c;font-weight:400}
+.rzm.me b{color:#9ff5a0}
+.rzsoft{flex:none;display:flex;justify-content:space-between;padding:3px 8px;font:18px/1 VT323,monospace;background:rgba(0,0,0,.4)}
+.razr .drafts{background:#0a1d48;border-top:1px solid #3b5fae}
+.razr .drafts .dh{color:#ffd35c;font:16px/1 VT323,monospace}
+.razr .draft{background:#173477;border-color:#3b5fae;color:#fff;border-radius:2px;font:19px/1.05 VT323,monospace}
+.razr .draft .dt{color:#ffd35c;font:15px/1 VT323,monospace}
+.rzkeys{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:14px}
+.rzkeys span{height:20px;border-radius:3px;background:linear-gradient(#b9bcc0,#8a8e93);box-shadow:inset 0 1px 0 rgba(255,255,255,.5);font:700 10px/20px Arial,sans-serif;color:#222;text-align:center}
+
+/* ---------- FACEBOOK 2009 ---------- */
+#fb{z-index:72;display:flex;align-items:center;justify-content:center;padding:calc(14px + env(safe-area-inset-top,0px)) 16px calc(14px + env(safe-area-inset-bottom,0px))}
+.win{position:relative;display:flex;flex-direction:column;width:min(860px,100%);height:min(640px,calc(100dvh - 100px));border-radius:6px 6px 3px 3px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #5d5d5d,0 30px 90px rgba(0,0,0,.7)}
+.chrome{flex:none;display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;background:linear-gradient(#e6e6e6,#b5b5b5);border-bottom:1px solid #6f6f6f}
+.chrome .tl{display:flex;gap:6px}
+.chrome .tl i{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#ff9a8f,#e0443a);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.chrome .tl i:nth-child(2){background:radial-gradient(circle at 50% 35%,#ffe28a,#e2a923)}
+.chrome .tl i:nth-child(3){background:radial-gradient(circle at 50% 35%,#b8f08d,#4fa82d)}
+.chrome .url{flex:1;height:22px;padding:0 10px;border-radius:11px;background:#fff;border:1px solid #8a8a8a;box-shadow:inset 0 1px 2px rgba(0,0,0,.2);font:12px/20px "Lucida Grande",Tahoma,Verdana,Arial,sans-serif;color:#333;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.fbbar{flex:none;display:flex;align-items:center;gap:16px;height:41px;padding:0 14px;background:#3B5998;border-bottom:1px solid #133783}
+.fbbar .wm{font:bold 24px/1 "Lucida Grande","Helvetica Neue",Arial,sans-serif;letter-spacing:-1px;color:#fff}
+.fbbar .lk{display:flex;gap:14px;font:bold 11px/1 "Lucida Grande",Tahoma,Verdana,Arial,sans-serif;color:#fff}
+.fbbar .sr{margin-left:auto;width:170px;height:20px;background:#fff;border:1px solid #1d4088;font:11px/18px "Lucida Grande",Tahoma,Arial,sans-serif;color:#999;padding:0 5px}
+.fbbody{flex:1;overflow-y:auto;display:grid;grid-template-columns:160px minmax(0,1fr) 190px;gap:16px;padding:14px;background:#fff;font:11px/1.38 "lucida grande",tahoma,verdana,arial,sans-serif;color:#333}
+.fbl a,.fbr a,.fbs a{color:#3B5998;text-decoration:none;font-weight:bold}
+.fbl .me{display:flex;gap:8px;align-items:center;margin-bottom:10px;font-weight:bold;color:#3B5998}
+.fbl ul{list-style:none;margin:0;padding:0}
+.fbl li{padding:4px 0 4px 20px;position:relative;color:#3B5998}
+.fbl li::before{content:"";position:absolute;left:2px;top:5px;width:12px;height:11px;background:#d8dfea;border:1px solid #a7b4cc}
+.fbl li.on{font-weight:bold;background:#d8dfea;margin-left:-4px;padding-left:24px}
+.fbl li.on::before{left:6px}
+.fbm h2{margin:0 0 8px;padding-bottom:6px;font:bold 14px/1 "lucida grande",tahoma,arial,sans-serif;color:#1c2a47;border-bottom:1px solid #d8dfea;display:flex;justify-content:space-between}
+.fbm h2 span{font-size:11px;font-weight:normal;color:#3B5998}
+.fbpub{display:flex;gap:6px;padding:6px 0 12px;border-bottom:1px solid #e9e9e9}
+.fbpub .ta{flex:1;height:26px;border:1px solid #bdc7d8;padding:4px;color:#999}
+.fbpub .fbsh{background:#5b74a8;border:1px solid #29447e;color:#fff;font-weight:bold;padding:0 8px;line-height:24px}
+.fbs{display:grid;grid-template-columns:50px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid #e9e9e9}
+.fbs.new{background:#fff9d7;margin:0 -6px;padding-inline:6px}
+.av50{width:50px;height:50px;display:grid;place-items:center;font:bold 15px/1 "lucida grande",tahoma,arial,sans-serif;color:#fff}
+.av50.sm{width:32px;height:32px;font-size:11px}
+.fbs .tx{font-size:11px;color:#333;overflow-wrap:anywhere}
+.fbs .tx .bg{font-size:13px}
+.fbs .meta{margin-top:4px;color:#999}
+.fbs .meta a{font-weight:normal}
+.fbs .ic16{display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-2px}
+.fbs .ph{margin-top:6px;width:130px;height:96px;border:1px solid #ccc;padding:3px;background:#fff}
+.fbs .ph div{width:100%;height:100%;background:linear-gradient(160deg,#5a4a44,#2b2522 60%,#8a5a2a)}
+.likes{margin-top:5px;padding:4px 6px;background:#edeff4;border-bottom:1px solid #e5eaf1;color:#333}
+.likes::before{content:"";display:inline-block;width:11px;height:10px;margin-right:5px;vertical-align:-1px;background:#5b74a8;border-radius:2px}
+.cmt{display:grid;grid-template-columns:32px 1fr;gap:6px;margin-top:1px;padding:5px 6px;background:#edeff4;border-bottom:1px solid #e5eaf1}
+.fbr h3{margin:0 0 6px;padding:4px 6px;font:bold 11px/1.2 "lucida grande",tahoma,arial,sans-serif;color:#333;background:#f2f2f2;border-top:1px solid #d8dfea}
+.fbr p{margin:0 0 12px;color:#333}
+.fbclose{position:absolute;top:5px;right:8px;z-index:3}
+.fbctl{position:absolute;left:0;right:0;bottom:-58px;display:flex;justify-content:center}
+#fb .wrapf{position:relative;width:min(860px,100%);display:flex;flex-direction:column;align-items:center;gap:12px}
+@media (max-width:820px){.fbbody{grid-template-columns:minmax(0,1fr)}.fbl,.fbr{display:none}.fbbar .lk{display:none}.fbbar .sr{width:110px}}
+
+@media (max-width:600px){
+  :root{--prose:18px}
+  .scene{padding-block:48px 6px}
+  .opt{padding:14px 14px;grid-template-columns:24px 1fr;gap:12px}
+  .opt .k{width:22px;height:22px}
+  .tmenu{margin-top:32px}
+  .scene.cut{margin-inline:-12px;padding-inline:12px}
+}
+.rm *,.rm *::before,.rm *::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important;scroll-behavior:auto!important}
+.rm .grain::after{animation:none!important}
+@media (prefers-reduced-motion:reduce){.grain::after{animation:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+
+<div id="app">
+  <!-- TITLE -->
+  <section id="title" class="screen grain vig" hidden>
+    <div class="sky" aria-hidden="true"></div>
+    <div class="tmain gut">
+      <div class="tkick">Bloomington · Fall 2009</div>
+      <h1 class="tt"><span>Cream</span><span class="amp">&amp;</span><span>Crimson</span></h1>
+      <p class="ttag">Four years. One campus. Every choice stays on the record.</p>
+      <div id="tbody" class="tmenu"></div>
+    </div>
+    <footer class="tfoot gut">
+      <span>An original series in choices · A work of fiction · Written in the room with Claude</span>
+      <span class="sync" data-sync><i></i><span>Local only</span></span>
+    </footer>
+  </section>
+
+  <!-- HUD -->
+  <header id="hud" class="gut" hidden>
+    <span class="mono">C<b>&amp;</b>C</span>
+    <span class="epslug"><span id="hudEp"></span><span class="d" id="hudDate"></span></span>
+    <span class="sync" data-sync><i></i><span>Local only</span></span>
+    <button class="hbtn" id="btnPhone" aria-label="Phone"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="4" y="1" width="8" height="14" rx="1.6"/><path d="M7 12.6h2"/></svg><span class="lbl">Phone</span><span class="badge" id="unread" hidden>0</span></button>
+    <button class="hbtn" id="btnMenu" aria-label="Menu"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span class="lbl">Menu</span></button>
+  </header>
+
+  <!-- READER -->
+  <main id="reader" class="screen gut" hidden>
+    <div class="col" id="story" aria-live="polite"></div>
+    <div id="cont" hidden><button id="btnCont" type="button">Continue<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 6l5 5 5-5"/></svg></button></div>
+  </main>
+
+  <!-- END -->
+  <section id="end" class="screen gut" hidden></section>
+</div>
+
+<div id="epcard" class="grain vig" hidden></div>
+<div id="phone" class="layer" hidden><div class="scrim"></div><div class="stage" id="pstage"></div></div>
+<div id="fb" class="layer" hidden><div class="scrim"></div><div class="wrapf" id="fbwrap"></div></div>
+<div id="menu" class="layer" hidden><div class="scrim" data-close></div><aside class="sheet" role="dialog" aria-label="Menu"></aside></div>
+<div id="modal" class="layer" hidden><div class="scrim"></div><div class="box" role="alertdialog"></div></div>
+<div id="toast" role="status" aria-live="polite"><i></i><span></span></div>
+
+<script>
+{
+'use strict';
+/* ================= REGISTRY ================= */
+const EP = {}; let MANIFEST = []; const waiters = {};
+const CC = window.CC = {
+  version: 1,
+  registerEpisode(ep){ if(!ep || !ep.id) return; EP[ep.id] = ep; (waiters[ep.id]||[]).forEach(f=>f(ep)); delete waiters[ep.id]; },
+  manifest(list){ if(Array.isArray(list)) MANIFEST = list.slice(); return MANIFEST; },
+  episodes: EP,
+  get state(){ return JSON.parse(JSON.stringify(state)); },
+};
+window.CC = CC;
+
+/* ================= UTIL ================= */
+const $ = (s,r=document)=>r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clone = o => o == null ? o : JSON.parse(JSON.stringify(o));
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const hasOwn = (o,k) => Object.prototype.hasOwnProperty.call(o,k);
+const titleCase = id => String(id||'').replace(/[_-]+/g,' ').replace(/\b\w/g, c=>c.toUpperCase());
+const qs = new URLSearchParams(location.search);
+const DEMO = qs.get('demo') === '1';
+const SLOT = (qs.get('slot') || (DEMO ? 'demo' : 'canon')).replace(/[^A-Za-z0-9_-]/g,'') || 'canon';
+const LS = {
+  get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+  set(k,v){ try{ localStorage.setItem(k,v); return true; }catch(e){ return false; } },
+  del(k){ try{ localStorage.removeItem(k); }catch(e){} }
+};
+const SAVE_KEY = 'cc.save.' + SLOT;
+
+/* ================= SETTINGS (per viewer) ================= */
+const settings = Object.assign({ size:'m', reveal:'step', motion:'system' }, (()=>{ try{ return JSON.parse(LS.get('cc.settings')||'{}'); }catch(e){ return {}; } })());
+function applySettings(){
+  const px = {s:18,m:20,l:22,xl:24}[settings.size] || 20;
+  document.documentElement.style.setProperty('--prose', (innerWidth < 600 ? px-2 : px) + 'px');
+  const sysReduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.documentElement.classList.toggle('rm', settings.motion === 'reduce' || (settings.motion === 'system' && sysReduce));
+  LS.set('cc.settings', JSON.stringify(settings));
+}
+const reduced = () => document.documentElement.classList.contains('rm');
+addEventListener('resize', applySettings);
+
+/* ================= STATE ================= */
+function freshState(){
+  return { version:1, slot:SLOT, updatedAt:null, stats:{}, flags:{}, history:[], completed:[], current:null,
+    phone:{ threads:{}, fb:[], calls:[], seen:{}, unread:0, last:null }, cast:{}, undo:null };
+}
+function normalize(s){
+  const f = freshState();
+  if(!s || typeof s !== 'object') return f;
+  for(const k of Object.keys(f)) if(s[k] === undefined) s[k] = f[k];
+  s.phone = Object.assign(f.phone, s.phone || {});
+  s.slot = SLOT; return s;
+}
+let state = freshState();
+
+/* ================= EXPRESSIONS ================= */
+const SAFE_GLOBALS = new Set(['Math','Number','String','Boolean','Array','Object','JSON','Date','parseInt','parseFloat','isNaN','isFinite','undefined','NaN','Infinity']);
+const fnCache = new Map();
+function lookup(key){
+  const fl = state.flags, st = state.stats;
+  if(hasOwn(fl,key)) return fl[key];
+  if(hasOwn(st,key)) return st[key];
+  const pre = key + '.';
+  if(Object.keys(fl).some(k=>k.startsWith(pre)) || Object.keys(st).some(k=>k.startsWith(pre))) return nsProxy(key);
+  return undefined;
+}
+function nsProxy(prefix){
+  return new Proxy(Object.create(null), { get:(o,k)=> typeof k === 'string' ? lookup(prefix + '.' + k) : undefined });
+}
+function chose(id, opt){
+  const rows = state.history.filter(h => h.choiceId === id);
+  if(!rows.length) return false;
+  if(opt === undefined) return true;
+  const h = rows[rows.length-1];
+  if(typeof opt === 'number') return h.option === opt;
+  const o = String(opt).toLowerCase();
+  return String(h.text||'').toLowerCase() === o || String(h.tag||'').toLowerCase() === o;
+}
+function scope(){
+  const statP = new Proxy(state.stats, { get:(o,k)=> typeof k !== 'string' ? undefined : (hasOwn(o,k) ? o[k] : 0) });
+  const builtins = { stat:statP, s:statP, flag:state.flags, f:state.flags, has:n=>!!state.flags[n], chose };
+  return new Proxy({}, {
+    has:(o,k)=> typeof k === 'string' && !SAFE_GLOBALS.has(k),
+    get:(o,k)=>{ if(typeof k !== 'string') return undefined; if(hasOwn(builtins,k)) return builtins[k]; return lookup(k); }
+  });
+}
+function compile(expr){
+  let fn = fnCache.get(expr);
+  if(!fn){ fn = new Function('__sc', 'with(__sc){ return (' + expr + '\n); }'); fnCache.set(expr, fn); }
+  return fn;
+}
+function evalVal(expr){ try{ return compile(expr)(scope()); }catch(e){ return undefined; } }
+function evalCond(c){
+  if(c === undefined || c === null || c === '') return true;
+  if(typeof c === 'boolean') return c;
+  try{ return !!compile(String(c))(scope()); }catch(e){ return false; }
+}
+function interp(text){
+  return String(text ?? '').replace(/\{\{([\s\S]+?)\}\}/g, (m,e)=>{ const v = evalVal(e); return v == null || typeof v === 'object' ? '' : String(v); });
+}
+function lite(text){
+  let s = esc(text);
+  s = s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\*)/g, '$1<em>$2</em>');
+  return s.replace(/\n/g, '<br>');
+}
+const smart = t => String(t ?? '').replace(/(^|[\s(\[{\u2014\u2013-])"/g,'$1\u201c').replace(/"/g,'\u201d').replace(/(^|[\s(\[{\u2014\u2013-])'/g,'$1\u2018').replace(/'/g,'\u2019');
+const prose = t => lite(smart(t));
+const fmt = t => prose(interp(t));
+const quoted = t => /^["\u201c\u2018']/.test(String(t||'').trim()) ? prose(t) : '\u201c' + prose(t) + '\u201d';
+
+/* ================= NAMES ================= */
+function castInfo(id){
+  if(!id) return null;
+  if(state.cast[id]) return state.cast[id];
+  for(const e of Object.values(EP)) if(e.cast && e.cast[id]) return e.cast[id];
+  return null;
+}
+const nameOf = id => (castInfo(id)?.name) || titleCase(id);
+const shortName = id => nameOf(id).split(' ')[0];
+function initials(n){ return String(n||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase(); }
+function hue(n){ let h=0; for(const c of String(n)) h = (h*31 + c.charCodeAt(0)) >>> 0; return h % 360; }
+
+/* ================= PERSISTENCE ================= */
+let db = null, syncState = 'local', lastBody = '';
+function setSync(s){
+  syncState = s;
+  const label = { local:'Local only', connecting:'Connecting…', saving:'Saving…', cloud:'Saved to cloud', error:'Cloud error · saved locally' }[s] || s;
+  document.querySelectorAll('[data-sync]').forEach(el=>{ el.dataset.s = s; el.lastElementChild.textContent = label; el.title = label; });
+}
+const writers = {};
+function dbWrite(path, data, delay=900){
+  if(!db) return;
+  const json = JSON.stringify(data);
+  const w = writers[path] || (writers[path] = { last:null, pending:null, busy:false, t:0 });
+  if(json === w.last && w.pending == null) return;
+  w.pending = json; clearTimeout(w.t);
+  w.t = setTimeout(()=>flush(path), delay);
+}
+async function flush(path){
+  const w = writers[path];
+  if(!w || w.busy || w.pending == null) return;
+  const json = w.pending; w.pending = null;
+  if(json === w.last) return;
+  w.busy = true; setSync('saving');
+  let ok = false;
+  for(let attempt=0; attempt<2 && !ok; attempt++){
+    try{ await db.doc(path).set(JSON.parse(json)); ok = true; }
+    catch(e){
+      const code = e && e.code;
+      if(code === 'invalid_argument' && attempt === 0){
+        try{ const o = JSON.parse(json); await db.doc(path).set({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, packed:json }); ok = true; }catch(e2){ break; }
+      } else if(code === 'unavailable' && attempt === 0){ await sleep(600 + Math.random()*900); }
+      else break;
+    }
+  }
+  w.busy = false;
+  if(ok){ w.last = json; setSync(Object.values(writers).some(x=>x.busy||x.pending!=null) ? 'saving' : 'cloud'); }
+  else setSync('error');
+  if(w.pending != null) flush(path);
+}
+function persist(){
+  const tmp = Object.assign({}, state, { updatedAt:0 });
+  const body = JSON.stringify(tmp);
+  if(body === lastBody) return;
+  lastBody = body;
+  state.updatedAt = new Date().toISOString();
+  LS.set(SAVE_KEY, JSON.stringify(state));
+  dbWrite('saves/' + SLOT, state);
+  updateBadge();
+}
+function loadLocal(){
+  const raw = LS.get(SAVE_KEY);
+  if(!raw) return null;
+  try{ return normalize(JSON.parse(raw)); }catch(e){ return null; }
+}
+async function initDb(){
+  try{
+    if(!window.claude || typeof window.claude.use !== 'function'){ setSync('local'); return; }
+    setSync('connecting');
+    db = await Promise.race([ window.claude.use('db'), sleep(6000).then(()=>null) ]).catch(()=>null);
+    if(!db){ setSync('local'); return; }
+    const snap = await db.doc('saves/' + SLOT).get();
+    let remote = snap && snap.exists ? snap.data() : null;
+    if(remote && remote.packed){ try{ remote = JSON.parse(remote.packed); }catch(e){ remote = null; } }
+    const lt = Date.parse(state.updatedAt||0) || 0, rt = Date.parse(remote && remote.updatedAt || 0) || 0;
+    if(remote && rt > lt && view === 'title'){
+      state = normalize(remote); lastBody = JSON.stringify(Object.assign({}, state, {updatedAt:0}));
+      LS.set(SAVE_KEY, JSON.stringify(state)); writers['saves/'+SLOT] = { last:JSON.stringify(state), pending:null, busy:false };
+      renderTitle(); setSync('cloud');
+    } else if(state.updatedAt && (!remote || lt > rt)){
+      dbWrite('saves/' + SLOT, state, 50);
+    } else setSync('cloud');
+  }catch(e){ db = null; setSync('local'); }
+}
+function exportCode(){
+  const o = clone(state); delete o.undo;
+  const bytes = new TextEncoder().encode(JSON.stringify(o));
+  let bin = ''; for(let i=0;i<bytes.length;i+=0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i,i+0x8000));
+  return 'CC1:' + btoa(bin);
+}
+function parseCode(code){
+  code = String(code||'').trim().replace(/\s+/g,'');
+  if(!code.startsWith('CC1:')) throw new Error('A save code starts with CC1:');
+  const bin = atob(code.slice(4));
+  const bytes = Uint8Array.from(bin, c=>c.charCodeAt(0));
+  const o = JSON.parse(new TextDecoder().decode(bytes));
+  if(!o || o.version !== 1 || !o.stats || !o.flags) throw new Error('That code is not a Cream & Crimson save.');
+  return o;
+}
+async function copyText(text, btn){
+  let ok = false;
+  try{ await navigator.clipboard.writeText(text); ok = true; }catch(e){}
+  if(!ok){ try{ const ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); ok = document.execCommand('copy'); ta.remove(); }catch(e){} }
+  if(btn){ const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = ok ? 'Copied' : 'Select & copy'; setTimeout(()=>btn.textContent = o, 1800); }
+  return ok;
+}
+
+/* ================= EPISODE LOADING ================= */
+const visibleManifest = () => MANIFEST.filter(e => !e.hidden || DEMO);
+function loadEpisode(id){
+  if(EP[id]) return Promise.resolve(EP[id]);
+  const entry = MANIFEST.find(e=>e.id===id) || {};
+  const file = entry.file || (id + '.js');
+  return new Promise((res, rej)=>{
+    let done = false; const fin = (fn,v)=>{ if(!done){ done = true; fn(v); } };
+    (waiters[id] = waiters[id] || []).push(ep=>fin(res,ep));
+    const s = document.createElement('script');
+    s.src = 'episodes/' + file + (entry.v ? ('?v=' + encodeURIComponent(entry.v)) : '');
+    s.onerror = ()=> fin(rej, new Error('missing'));
+    s.onload = ()=> setTimeout(()=> EP[id] ? fin(res, EP[id]) : fin(rej, new Error('noreg')), 0);
+    document.head.appendChild(s);
+    setTimeout(()=> fin(rej, new Error('timeout')), 15000);
+  });
+}
+function nextIdAfter(id){
+  const list = visibleManifest(); const i = list.findIndex(e=>e.id===id);
+  return i >= 0 && i < list.length-1 ? list[i+1].id : null;
+}
+function upNextId(){
+  if(state.current) return state.current.ep;
+  const list = visibleManifest();
+  const f = list.find(e => !state.completed.includes(e.id));
+  return f ? f.id : null;
+}
+const epLabel = e => e ? ('S' + (e.season ?? 1) + ' · E' + (e.number ?? '?')) : '';
+function longDate(iso){
+  if(!iso) return '';
+  const d = new Date(iso + 'T12:00:00Z'); if(isNaN(d)) return String(iso);
+  return d.toLocaleDateString('en-US', { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' });
+}
+
+/* ================= VIEW SWITCHING ================= */
+let view = 'title';
+function show(v){
+  view = v;
+  $('#title').hidden = v !== 'title';
+  $('#reader').hidden = v !== 'reader';
+  $('#end').hidden = v !== 'end';
+  $('#hud').hidden = !(v === 'reader' || v === 'end');
+  scrollTo(0,0);
+}
+let curEpObj = null;
+const curEp = () => curEpObj;
+
+/* ================= TOAST / MODAL ================= */
+let toastT = 0;
+function toast(msg){
+  const t = $('#toast'); t.lastElementChild.textContent = msg; t.classList.add('on');
+  clearTimeout(toastT); toastT = setTimeout(()=>t.classList.remove('on'), 3200);
+}
+function confirmBox(title, body, okLabel='Continue', cancelLabel='Cancel'){
+  return new Promise(res=>{
+    const m = $('#modal'), box = m.querySelector('.box');
+    box.innerHTML = `<h3>${esc(title)}</h3><p>${esc(body)}</p><div class="acts"><button class="btn small" data-v="0">${esc(cancelLabel)}</button><button class="btn small primary" data-v="1">${esc(okLabel)}</button></div>`;
+    m.hidden = false;
+    const done = v => { m.hidden = true; modalKey = null; res(v); };
+    box.querySelectorAll('button').forEach(b=> b.onclick = ()=> done(b.dataset.v === '1'));
+    m.querySelector('.scrim').onclick = ()=> done(false);
+    modalKey = e => { if(e.key === 'Escape') done(false); };
+    box.querySelector('[data-v="1"]').focus();
+  });
+}
+let modalKey = null;
+
+/* ================= TITLE ================= */
+function skylineSVG(){
+  let s = 7; const rnd = ()=> (s = s*16807 % 2147483647) / 2147483647;
+  const trees = []; for(let i=0;i<26;i++){ const x = rnd()*1600, r = 26 + rnd()*40; trees.push(`<circle cx="${x.toFixed(0)}" cy="${(560 - r*.6).toFixed(0)}" r="${r.toFixed(0)}"/>`); }
+  const lamps = []; for(let i=0;i<7;i++){ const x = 120 + i*230 + rnd()*40; lamps.push(`<g><rect x="${x}" y="470" width="3" height="100" fill="#0a0807"/><circle cx="${x+1.5}" cy="468" r="5" fill="#f3d9a6"/><circle cx="${x+1.5}" cy="468" r="38" fill="url(#lg)"/></g>`); }
+  const wins = []; for(let i=0;i<34;i++){ const x = 300 + (i%17)*22 + (i>16?0:0), y = 350 + Math.floor(i/17)*48; if(rnd()>.62) wins.push(`<rect x="${x}" y="${y}" width="8" height="18" fill="#c98f4a" opacity="${(.35+rnd()*.45).toFixed(2)}"/>`); }
+  for(let i=0;i<16;i++){ const x = 1010 + (i%8)*24, y = 380 + Math.floor(i/8)*46; if(rnd()>.55) wins.push(`<rect x="${x}" y="${y}" width="9" height="20" fill="#c98f4a" opacity="${(.3+rnd()*.4).toFixed(2)}"/>`); }
+  return `<svg viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice"><defs>
+  <radialGradient id="lg"><stop offset="0" stop-color="#f3d9a6" stop-opacity=".35"/><stop offset="1" stop-color="#f3d9a6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0b0a" stop-opacity="0"/><stop offset="1" stop-color="#0e0b0a" stop-opacity=".95"/></linearGradient></defs>
+  <g fill="#1d1614"><rect x="0" y="420" width="1600" height="180"/>
+   <path d="M120 600V380h40v-20h20v20h60v-30h20v30h50v250z"/><path d="M1380 600V400h60v-26h16v26h80v226z"/></g>
+  <g fill="#161110">
+   <path d="M270 600V330h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h20v-14h14v14h10V600z"/>
+   <path d="M690 600V300h34V170h-10l44-90 44 90h-10v130h34V600z"/>
+   <circle cx="768" cy="214" r="15" fill="#2a201b"/><path d="M768 204v10l7 4" stroke="#c98f4a" stroke-width="2" fill="none" opacity=".45"/>
+   <path d="M990 600V360l110-60 110 60V600z"/>
+  </g>
+  ${wins.join('')}
+  <g fill="#0c0908">${trees.join('')}<rect x="0" y="555" width="1600" height="45"/></g>
+  ${lamps.join('')}
+  <rect x="0" y="380" width="1600" height="220" fill="url(#fog)"/></svg>`;
+}
+function renderTitle(){
+  show('title');
+  const box = $('#tbody');
+  const cur = state.current, nid = upNextId();
+  const entry = id => MANIFEST.find(e=>e.id===id);
+  let contLabel = '';
+  if(cur){ const e = entry(cur.ep) || EP[cur.ep] || {}; const sc = EP[cur.ep]?.scenes?.[cur.scene]; contLabel = `${epLabel(e)} “${e.title||cur.ep}”${sc && sc.title ? ' · ' + sc.title : ''}`; }
+  else if(nid && state.completed.length){ const e = entry(nid); contLabel = `Up next: ${epLabel(e)} “${e?.title||nid}”`; }
+  const started = !!(cur || state.completed.length || state.history.length);
+  box.innerHTML = `
+    ${cur || (nid && state.completed.length) ? `<button class="btn primary tcont" id="tCont">Continue<small>${esc(contLabel)}</small></button>` : ''}
+    <button class="btn ${started ? '' : 'primary'}" id="tNew">New Game</button>
+    <button class="btn" id="tEps">Episodes</button>
+    <button class="btn" id="tImp">Import save code</button>`;
+  $('#tCont') && ($('#tCont').onclick = continueGame);
+  $('#tNew').onclick = newGame;
+  $('#tEps').onclick = renderEpisodes;
+  $('#tImp').onclick = renderImport;
+  const sky = $('#title .sky'); if(!sky.firstChild) sky.innerHTML = skylineSVG();
+  setSync(syncState);
+}
+function backBtn(){ return `<div style="margin-top:22px"><button class="link" id="tBack">← Back</button></div>`; }
+function renderEpisodes(){
+  const list = visibleManifest(); const nid = upNextId();
+  const box = $('#tbody');
+  box.innerHTML = `<div class="panelbox">${list.length ? list.map(e=>{
+    const done = state.completed.includes(e.id), next = e.id === nid;
+    return `<div class="eprow"><span class="no">${esc(epLabel(e))}</span><span><span class="nm">${esc(e.title||e.id)}</span><span class="ad">${esc(longDate(e.airDate))}${e.hidden ? ' · test episode' : ''}</span></span>
+      ${done ? '<span class="st done">Watched</span>' : next ? `<button class="btn small primary" data-play="${esc(e.id)}">${state.current && state.current.ep===e.id ? 'Resume' : 'Play'}</button>` : '<span class="st">In the room</span>'}</div>`;
+  }).join('') : '<p class="empty" style="padding:16px 0">No episodes have aired yet.</p>'}</div>${backBtn()}`;
+  box.style.width = 'min(560px,100%)';
+  box.querySelectorAll('[data-play]').forEach(b=> b.onclick = ()=> state.current ? continueGame() : startEpisode(b.dataset.play));
+  $('#tBack').onclick = ()=>{ box.style.width=''; renderTitle(); };
+}
+function renderImport(){
+  const box = $('#tbody'); box.style.width = 'min(520px,100%)';
+  box.innerHTML = `<div class="panelbox" style="border:0;margin-top:10px"><label class="slug" for="impCode" style="display:block;margin-bottom:10px">Paste a save code</label>
+    <textarea id="impCode" class="code" placeholder="CC1:…" spellcheck="false"></textarea><p class="err" id="impErr"></p>
+    <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:8px"><button class="btn small primary" id="impGo">Load save</button></div></div>${backBtn()}`;
+  $('#impGo').onclick = async ()=>{
+    let o; try{ o = parseCode($('#impCode').value); }catch(e){ $('#impErr').textContent = e.message.includes('CC1') || e.message.includes('Cream') ? e.message : 'That code could not be read. Check it was copied in full.'; return; }
+    if(state.history.length || state.current || state.completed.length){
+      if(!await confirmBox('Replace this save?', 'Loading the code replaces the current story for everyone playing this copy.', 'Load save')) return;
+    }
+    state = normalize(o); state.undo = null; persist();
+    box.style.width=''; toast('Save loaded.'); renderTitle();
+  };
+  $('#tBack').onclick = ()=>{ box.style.width=''; renderTitle(); };
+}
+async function newGame(){
+  if(state.history.length || state.current || state.completed.length){
+    if(!await confirmBox('Start over?', 'A new game erases the current story, every choice and every completed episode in this save. Export a save code first if you want to keep it.', 'Erase and start')) return;
+  }
+  state = freshState(); persist();
+  const first = visibleManifest()[0];
+  if(!first){ toast('No episodes are available yet.'); renderTitle(); return; }
+  startEpisode(first.id);
+}
+async function continueGame(){
+  if(state.current){
+    try{ curEpObj = await loadEpisode(state.current.ep); }catch(e){ return epMissing(state.current.ep); }
+    enterReader(); resume(); return;
+  }
+  const nid = upNextId(); if(nid) startEpisode(nid);
+}
+function epMissing(id){ toast('That episode is still in the writers’ room.'); renderTitle(); }
+
+/* ================= EPISODE OPEN ================= */
+let cardSkip = null;
+async function startEpisode(id){
+  let ep; try{ ep = await loadEpisode(id); }catch(e){ return epMissing(id); }
+  curEpObj = ep;
+  for(const cid of (ep.castIntro||[])){
+    const info = (ep.cast && ep.cast[cid]) || { name:titleCase(cid) };
+    state.cast[cid] = Object.assign({}, state.cast[cid]||{}, info, { ep: state.cast[cid]?.ep || ep.id });
+  }
+  for(const [cid,info] of Object.entries(ep.cast||{})) if(state.cast[cid]) state.cast[cid] = Object.assign({}, state.cast[cid], info);
+  state.current = { ep:id, scene:ep.start, block:0, path:[0] };
+  state.undo = null;
+  persist();
+  await openingCards(ep);
+  enterReader(); $('#story').innerHTML = '';
+  run(true);
+}
+function openingCards(ep){
+  return new Promise(async res=>{
+    const card = $('#epcard'); card.hidden = false;
+    let skipped = false, step = null;
+    const wait = ms => new Promise(r=>{ const t = setTimeout(r, reduced() ? Math.min(ms,500) : ms); step = ()=>{ clearTimeout(t); r(); }; });
+    const finish = ()=>{ if(skipped) return; skipped = true; card.hidden = true; card.onclick = null; cardSkip = null; res(); };
+    cardSkip = finish;
+    card.onclick = e => { if(e.target.closest('.ec-skip')) return finish(); step && step(); };
+    const prev = (ep.previously||[]).map(x => typeof x === 'string' ? x : (evalCond(x.cond) ? x.text : null)).filter(Boolean);
+    if(prev.length){
+      card.innerHTML = `<div class="inner gut"><div class="prev-h fade">Previously on<em>Cream &amp; Crimson</em></div><p class="prev-line" id="pl"></p></div><button class="link ec-skip">Skip</button>`;
+      await wait(1400);
+      for(const line of prev){
+        if(skipped) return;
+        const pl = $('#pl'); if(!pl) return;
+        pl.className = 'prev-line fade'; pl.innerHTML = fmt(line);
+        await wait(Math.max(2600, line.length * 55));
+        pl.classList.add('out'); await wait(450);
+      }
+    }
+    if(skipped) return;
+    card.innerHTML = `<div class="inner gut">
+      <div class="ec-s fade">Season ${esc(seasonWord(ep.season))}</div>
+      <div class="ec-rule fade" style="animation-delay:.3s"></div>
+      <div class="ec-e fade" style="animation-delay:.5s">Episode ${esc(ep.number ?? '')}</div>
+      <div class="ec-t fade" style="animation-delay:.9s">${esc(ep.title||'')}</div>
+      ${ep.subtitle ? `<p class="ec-sub fade" style="animation-delay:1.3s">${fmt(ep.subtitle)}</p>` : ''}
+      <div class="ec-date fade" style="animation-delay:1.7s">${esc(longDate(ep.airDate))}</div></div>
+      <button class="link ec-skip">Begin</button>`;
+    await wait(4600);
+    finish();
+  });
+}
+const seasonWord = n => ['Zero','One','Two','Three','Four','Five','Six','Seven','Eight'][n] || String(n ?? '');
+
+/* ================= READER ================= */
+function enterReader(){
+  show('reader'); renderHud();
+}
+function renderHud(){
+  const ep = curEp(); if(!ep) return;
+  $('#hudEp').textContent = `${epLabel(ep)} — ${ep.title||''}`;
+  const sc = state.current && ep.scenes[state.current.scene];
+  $('#hudDate').textContent = sc && sc.time ? sc.time : longDate(ep.airDate);
+  updateBadge();
+}
+function updateBadge(){ const b = $('#unread'); const n = state.phone.unread|0; b.hidden = !n; b.textContent = n > 9 ? '9+' : n; }
+
+let runTok = 0, advanceR = null, curSection = null;
+function getArr(sc, path){
+  let arr = sc.blocks || [];
+  for(let i=0;i<path.length-1;i+=2){
+    const b = arr[path[i]], key = path[i+1];
+    if(key === 'options'){ const opt = b.options[path[i+2]]; arr = opt.blocks || []; i += 2; }
+    else arr = b[key] || [];
+  }
+  return arr;
+}
+const getAt = (sc, path) => getArr(sc, path)[path[path.length-1]];
+// pop out of a nested array. returns {scene} if an option.then jump is needed, true if popped, false if at top level.
+function popPath(sc){
+  const p = state.current.path;
+  if(p.length === 1) return false;
+  p.pop();
+  const key = p.pop();
+  if(key === 'blocks'){
+    const oi = p.pop(); p.pop(); // 'options'
+    const choiceBlk = getAt(sc, p); const opt = choiceBlk && choiceBlk.options[oi];
+    if(opt && opt.then) return { scene: opt.then };
+    p[p.length-1]++;
+    return true;
+  }
+  p[p.length-1]++; return true;
+}
+function bump(){ const p = state.current.path; p[p.length-1]++; state.current.block = p[0]; }
+function sceneHeader(sc, id){
+  const sec = document.createElement('section');
+  const cut = sc.pov && sc.pov !== 'wes';
+  sec.className = 'scene' + (cut ? ' cut' : '');
+  sec.dataset.scene = id;
+  sec.innerHTML = `<div class="sh in">${cut ? `<span class="meanwhile">Meanwhile —${sc.pov !== 'ensemble' ? ` <span class="pov">${esc(nameOf(sc.pov))}</span>` : ''}</span>` : ''}
+    ${sc.title ? `<p class="stitle">${esc(sc.title)}</p>` : ''}
+    <div class="loc">${esc(interp(sc.location||''))}${sc.location && sc.time ? ' <span class="t">· ' + esc(interp(sc.time)) + '</span>' : (sc.time ? '<span class="t">' + esc(interp(sc.time)) + '</span>' : '')}</div><span class="rule"></span></div>`;
+  $('#story').appendChild(sec); curSection = sec;
+  return sec;
+}
+function addEl(html, cls){
+  const d = document.createElement('div'); d.innerHTML = html;
+  const el = d.firstElementChild; if(cls) el.classList.add(cls);
+  curSection.appendChild(el); return el;
+}
+function blockHTML(b){
+  if(b.t === 'p') return `<p class="pp">${fmt(b.text)}</p>`;
+  if(b.t === 'beat') return `<p class="beat">${fmt(b.text)}</p>`;
+  if(b.t === 'card') return `<div class="card ${esc(b.kind||'act')}"><span>${fmt(b.text)}</span></div>`;
+  return '';
+}
+function revealScroll(el){
+  if(!el) return;
+  const r = el.getBoundingClientRect();
+  const target = innerHeight * 0.74;
+  if(r.bottom > target) scrollBy({ top: r.bottom - target + 20, behavior: reduced() ? 'auto' : 'smooth' });
+}
+function waitAdvance(textLen){
+  const c = $('#cont'); c.hidden = false;
+  return new Promise(r=>{
+    let t = 0;
+    advanceR = ()=>{ clearTimeout(t); advanceR = null; c.hidden = true; r(); };
+    if(settings.reveal === 'auto') t = setTimeout(()=> advanceR && advanceR(), Math.min(7000, Math.max(1600, (textLen||40) * 42)));
+  });
+}
+function advance(){ if(advanceR) advanceR(); }
+function cancelRun(){ runTok++; if(advanceR){ advanceR = null; } $('#cont').hidden = true; closePhone(true); closeFb(true); }
+
+async function run(fresh){
+  const tok = ++runTok;
+  const ep = curEp();
+  if(fresh){ const sc = ep.scenes[state.current.scene]; if(sc) sceneHeader(sc, state.current.scene); }
+  while(tok === runTok){
+    const cur = state.current; if(!cur) return;
+    const sc = ep.scenes[cur.scene];
+    if(!sc){ addErr(`Missing scene “${cur.scene}”.`); return; }
+    const b = getAt(sc, cur.path);
+    if(b === undefined){
+      const r = popPath(sc);
+      if(r === false){
+        if(sc.next){ enterScene(sc.next); continue; }
+        await endEpisode(); return;
+      }
+      if(r && r.scene){ enterScene(r.scene); continue; }
+      continue;
+    }
+    cur.block = cur.path[0];
+    switch(b.t){
+      case 'p': case 'beat': case 'card': {
+        const el = addEl(blockHTML(b), 'in'); revealScroll(el); persist();
+        if(settings.reveal === 'all'){ await sleep(reduced() ? 0 : 140); }
+        else await waitAdvance((b.text||'').length);
+        if(tok !== runTok) return;
+        bump(); break;
+      }
+      case 'set': applyFx(b.fx, sc); bump(); persist(); break;
+      case 'if': {
+        const ok = evalCond(b.cond); const key = ok ? 'then' : 'else';
+        if(b[key] && b[key].length) cur.path.push(key, 0); else bump();
+        break;
+      }
+      case 'goto': enterScene(b.scene); break;
+      case 'end': await endEpisode(b.summary); return;
+      case 'phone': {
+        await doPhone(b, sc, tok);
+        if(tok !== runTok) return;
+        bump(); persist(); break;
+      }
+      case 'choice': {
+        const res = await doChoice(b, sc, tok);
+        if(tok !== runTok || res == null) return;
+        break;
+      }
+      default: bump();
+    }
+  }
+}
+function addErr(msg){ addEl(`<p class="pp" style="color:var(--crimsonText)">${esc(msg)}</p>`); }
+function enterScene(id){
+  const ep = curEp();
+  state.current.scene = id; state.current.path = [0]; state.current.block = 0;
+  const sc = ep.scenes[id];
+  persist();
+  if(sc){ sceneHeader(sc, id); renderHud(); }
+}
+
+/* ---- effects ---- */
+function sceneTimeStr(){ const sc = curEp()?.scenes[state.current?.scene]; return sc && sc.time ? interp(sc.time) : ''; }
+function applyFx(fx, sc){
+  if(!fx) return;
+  for(const [k,v] of Object.entries(fx.stat||{})) state.stats[k] = (+state.stats[k] || 0) + (+v || 0);
+  for(const [k,v] of Object.entries(fx.setStat||{})) state.stats[k] = +v || 0;
+  for(const [k,v] of Object.entries(fx.flag||{})) state.flags[k] = clone(v);
+  if(fx.fb){
+    const t = fx.fb.time || sceneTimeStr();
+    if(fx.fb.status) pushFb({ kind:'status', from: fx.fb.from || 'wes', text: interp(fx.fb.status), time:t });
+    if(fx.fb.post) pushFb(Object.assign({ kind:'post', from:'wes', time:t }, fx.fb.post, { text: interp(fx.fb.post.text||'') }));
+    state.phone.unread++;
+  }
+  if(fx.cast) for(const [cid,info] of Object.entries(fx.cast)) state.cast[cid] = Object.assign({}, state.cast[cid]||{}, info);
+}
+function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6) }, it)); }
+
+/* ---- choices ---- */
+function visibleOptions(b){
+  return (b.options||[]).map((o,i)=>({ o, i, ok: evalCond(o.cond) })).filter(x => x.ok || x.o.lockedHint);
+}
+function doChoice(b, sc, tok){
+  const opts = visibleOptions(b);
+  if(!opts.some(x=>x.ok)){ bump(); return Promise.resolve(true); }
+  persist();
+  return new Promise(res=>{
+    const onPick = (idx, snap) => { if(tok !== runTok) return; choiceKey = null; pick(b, sc, idx, snap); res(true); };
+    if(b.style === 'phone'){ phoneDrafts(b, opts, onPick); return; }
+    const el = addEl(`<div class="choice in">${b.prompt ? `<p class="prompt">${fmt(b.prompt)}</p>` : ''}<div class="opts">${opts.map((x,n)=> x.ok
+      ? `<button class="opt" data-i="${x.i}"><span class="k">${n+1}</span><span>${x.o.tag ? `<span class="tg">${esc(x.o.tag)}</span>` : ''}<span class="tx">${fmt(x.o.text)}</span></span></button>`
+      : `<div class="opt locked" aria-disabled="true"><span class="k">${n+1}</span><span>${x.o.tag ? `<span class="tg">${esc(x.o.tag)}</span>` : ''}<span class="tx">${fmt(x.o.text)}</span><span class="lh">${fmt(x.o.lockedHint)}</span></span></div>`).join('')}</div></div>`);
+    curChoiceEl = el;
+    el.querySelectorAll('button.opt').forEach(btn => btn.onclick = e => { e.stopPropagation(); onPick(+btn.dataset.i); });
+    choiceKey = n => { const x = opts[n]; if(x && x.ok) onPick(x.i); };
+    revealScroll(el);
+  });
+}
+let choiceKey = null, curChoiceEl = null;
+function pick(b, sc, idx, pre){
+  const opt = b.options[idx];
+  const snap = pre || clone(state); snap.undo = null; state.undo = snap;
+  applyFx(opt.fx, sc);
+  const text = interp(opt.text);
+  state.history.push({ ep: state.current.ep, scene: state.current.scene, choiceId: b.id, option: idx, tag: opt.tag || null, text, log: opt.fx && opt.fx.log ? interp(opt.fx.log) : null, style: b.style || 'dialogue' });
+  // replace choice UI
+  if(curChoiceEl){ curChoiceEl.remove(); curChoiceEl = null; }
+  addEl(chosenHTML(b, opt, text, true), 'in');
+  wireUndo();
+  if(opt.hint) setTimeout(()=>toast(interp(opt.hint)), 250);
+  // routing
+  if(opt.goto){ enterScene(opt.goto); }
+  else if(opt.blocks && opt.blocks.length){ state.current.path.push('options', idx, 'blocks', 0); }
+  else if(opt.then){ enterScene(opt.then); }
+  else bump();
+  persist();
+}
+function chosenHTML(b, opt, text, live){
+  return `<div class="chosen"><span class="c">${b.style === 'phone' ? '<span class="sent">Sent</span>' : ''}${opt.tag ? `<span class="tg">${esc(opt.tag)}</span>` : ''}${b.style === 'phone' ? lite(text) : prose(text)}</span>${live ? '<button class="undo" data-undo>Undo last choice</button>' : ''}</div>`;
+}
+function wireUndo(){
+  document.querySelectorAll('[data-undo]').forEach(u => { if(!u.onclick) u.onclick = e => { e.stopPropagation(); undo(); }; });
+}
+function clearUndoButtons(){ document.querySelectorAll('[data-undo]').forEach(u=>u.remove()); }
+function undo(){
+  if(!state.undo) return;
+  cancelRun();
+  state = normalize(state.undo); state.undo = null; persist();
+  closeMenu();
+  toast('Rewound to your last choice.');
+  resume(true);
+}
+
+/* ---- resume: replay context of the current scene up to the cursor ---- */
+function resume(fromUndo){
+  const ep = curEp(); const cur = state.current; if(!cur){ renderTitle(); return; }
+  const sc = ep.scenes[cur.scene];
+  $('#story').innerHTML = '';
+  if(!sc){ sceneHeader({ title:'Missing scene' }, cur.scene); addErr('This save points at a scene that no longer exists.'); return; }
+  sceneHeader(sc, cur.scene);
+  if(!fromUndo) addEl(`<div class="resume-note">Resuming</div>`);
+  const hist = state.history.filter(h=>h.ep===cur.ep && h.scene===cur.scene);
+  const walk = (arr, path, depth) => {
+    const stop = path[depth];
+    for(let i=0;i<arr.length && i<=stop;i++){
+      const b = arr[i]; const atStop = i === stop;
+      if(atStop){
+        if(depth + 1 < path.length){
+          const key = path[depth+1];
+          if(key === 'then' || key === 'else') walk(b[key]||[], path, depth+2);
+          else if(key === 'options'){ const oi = path[depth+2]; const h = [...hist].reverse().find(x=>x.choiceId===b.id); const opt = b.options[oi]; addEl(chosenHTML(b, opt, h ? h.text : interp(opt.text), false), 'ctx'); walk(opt.blocks||[], path, depth+4); }
+        }
+        return;
+      }
+      if(b.t === 'p' || b.t === 'beat' || b.t === 'card') addEl(blockHTML(b), 'ctx');
+      else if(b.t === 'if'){ const br = evalCond(b.cond) ? b.then : b.else; if(br) walk(br, [br.length], 0); }
+      else if(b.t === 'phone') phoneLog(b, true);
+      else if(b.t === 'choice'){ const h = [...hist].reverse().find(x=>x.choiceId===b.id); if(h){ addEl(chosenHTML(b, b.options[h.option]||{}, h.text, false), 'ctx'); } }
+    }
+  };
+  walk(sc.blocks||[], cur.path, 0);
+  if(state.undo) { const all = curSection.querySelectorAll('.chosen'); const last = all[all.length-1]; if(last && !last.querySelector('[data-undo]')) last.insertAdjacentHTML('beforeend','<button class="undo" data-undo>Undo last choice</button>'); wireUndo(); }
+  renderHud();
+  run(false);
+}
+
+/* ================= PHONE ================= */
+const FAMILY = d => /^iphone/.test(d) ? 'ios' : d === 'blackberry' ? 'bb' : 'razr';
+const DEVICE_NAME = { iphone3gs:'iPhone 3GS', iphone4:'iPhone 4', iphone4s:'iPhone 4S', iphone5:'iPhone 5', blackberry:'BlackBerry', razr:'RAZR' };
+function deviceFor(owner, blk){
+  if(blk && blk.device) return blk.device;
+  const era = (curEp() && curEp().era) || {};
+  if(!owner || owner === 'wes') return era.phone || 'iphone3gs';
+  if(era.phones && era.phones[owner]) return era.phones[owner];
+  if(owner === 'caroline') return 'blackberry';
+  return 'razr';
+}
+const tKey = (owner, app, thread) => `${owner||'wes'}|${app||'sms'}|${thread||'unknown'}`;
+function getThread(owner, app, thread){
+  const k = tKey(owner, app, thread);
+  return state.phone.threads[k] || (state.phone.threads[k] = { owner:owner||'wes', app:app||'sms', thread:thread||'unknown', items:[], device: deviceFor(owner) });
+}
+function clockOf(t){ const m = String(t||'').match(/(\d{1,2}:\d{2})\s*([AP]M)/i); return m ? `${m[1]} ${m[2].toUpperCase()}` : ''; }
+function statusBar(fam, time, dark){
+  if(fam === 'ios') return `<div class="sb${dark?' dark':''}"><span class="l"><span class="bars"><b></b><b></b><b></b><b></b><b></b></span> AT&amp;T <span style="font-weight:600">3G</span></span><span>${esc(time||'2:14 PM')}</span><span class="r"><span class="batt"><b></b></span></span></div>`;
+  if(fam === 'bb') return `<div class="bbsb"><span>${esc(time||'2:14 PM')}</span><span class="r">AT&amp;T 3G <span class="bars"><b></b><b></b><b></b><b></b><b></b></span><span class="batt"><b></b></span></span></div>`;
+  return `<div class="rzhd"><span>Yll</span><span>${esc(time||'2:14 PM')}</span><span>[|||]</span></div>`;
+}
+let phoneOpen = null; // {device, owner, el, scr, mode}
+function buildDevice(device){
+  const fam = FAMILY(device);
+  const d = document.createElement('div');
+  d.className = `dev ${fam} ${device}`;
+  d.setAttribute('role','dialog'); d.setAttribute('aria-label', DEVICE_NAME[device] || 'Phone');
+  if(fam === 'ios') d.innerHTML = `<div class="scr"></div><span class="hb"></span>`;
+  else if(fam === 'bb') d.innerHTML = `<div class="brand">BlackBerry</div><div class="scr"></div><div class="bbkeys"><div class="bbnav"><span></span><span></span><i class="tb"></i><span></span><span></span></div><div class="qw">${'QWERTYUIOPASDFGHJKL⌫ZXCVBNM$.↵'.split('').map(c=>`<span>${c}</span>`).join('')}</div></div>`;
+  else d.innerHTML = `<div class="brand">MOTOROLA</div><div class="scr"></div><div class="rzkeys">${'1 2 3 4 5 6 7 8 9 * 0 #'.split(' ').map(c=>`<span>${c}</span>`).join('')}</div>`;
+  return d;
+}
+function openPhone(device, owner, opts={}){
+  const layer = $('#phone'), stage = $('#pstage');
+  if(phoneOpen && phoneOpen.device === device && !opts.rebuild){ return phoneOpen; }
+  stage.innerHTML = '';
+  stage.classList.toggle('chipsOn', !!opts.chips);
+  if(opts.chips) stage.appendChild(opts.chips);
+  const dev = buildDevice(device); stage.appendChild(dev);
+  const ctl = document.createElement('div'); ctl.className = 'pctl'; stage.appendChild(ctl);
+  layer.hidden = false;
+  if(!reduced() && opts.buzz !== false){ dev.classList.add('buzz'); setTimeout(()=>dev.classList.remove('buzz'), 600); }
+  phoneOpen = { device, owner, el:dev, scr:dev.querySelector('.scr'), ctl, fam:FAMILY(device) };
+  return phoneOpen;
+}
+function closePhone(silent){ const l = $('#phone'); if(l.hidden && !phoneOpen) return; l.hidden = true; $('#pstage').innerHTML = ''; phoneOpen = null; phoneKey = null; }
+let phoneKey = null;
+function phoneControls(buttons){
+  const ctl = phoneOpen.ctl; ctl.innerHTML = '';
+  buttons.forEach(b => { const btn = document.createElement('button'); btn.className = 'btn small' + (b.primary ? ' primary' : ''); btn.textContent = b.label; btn.onclick = b.fn; ctl.appendChild(btn); });
+  const p = ctl.querySelector('.primary'); if(p) setTimeout(()=>p.focus({preventScroll:true}), 30);
+}
+function chatScreen(th, time){
+  const fam = phoneOpen.fam, scr = phoneOpen.scr;
+  const who = th.app === 'bbm' || fam === 'bb' ? nameOf(th.thread) : shortName(th.thread);
+  if(fam === 'ios'){
+    scr.innerHTML = `${statusBar('ios', time)}<div class="nav"><span class="bk" data-back>Messages</span><span class="nt">${esc(who)}</span><span class="ed">Edit</span></div><div class="msgs"></div><div class="ibar"><span class="fld">&nbsp;</span><span class="snd">Send</span></div>`;
+  } else if(fam === 'bb'){
+    scr.innerHTML = `${statusBar('bb', time)}<div class="bbhd"><span class="dp">${esc(initials(nameOf(th.thread)))}</span><span><div class="n">${esc(who)}</div><div class="st">${th.app === 'bbm' ? 'BlackBerry Messenger' : 'Text message'}</div></span></div><div class="bbmsgs msgs"></div><div class="bbin">Enter message here</div>`;
+  } else {
+    scr.innerHTML = `${statusBar('razr', time)}<div class="rzmsgs msgs"></div><div class="rzsoft"><span>Reply</span><span>Back</span></div>`;
+  }
+  return scr.querySelector('.msgs');
+}
+function msgHTML(fam, it, owner){
+  const me = it.from === owner;
+  if(fam === 'ios') return `<div class="bub ${me ? 'me' : 'them'}">${lite(it.text)}</div>`;
+  if(fam === 'bb') return `<div class="bbm${me ? ' me' : ''}"><b>${esc(me ? shortName(owner) : shortName(it.from))}:</b>${lite(it.text)}${me ? '<span class="rr">R</span>' : ''}</div>`;
+  return `<div class="rzm${me ? ' me' : ''}"><b>${esc(me ? 'Me' : shortName(it.from))}:</b>${lite(it.text)}</div>`;
+}
+function fillThread(msgs, th, upto){
+  const fam = phoneOpen.fam; let html = '', lastT = null;
+  th.items.slice(0, upto).forEach(it => { if(it.time && it.time !== lastT && fam === 'ios'){ html += `<div class="ts">${esc(it.time)}</div>`; lastT = it.time; } html += msgHTML(fam, it, th.owner); });
+  msgs.innerHTML = html; msgs.scrollTop = msgs.scrollHeight;
+}
+async function appendBubble(msgs, it, th, tok, delay){
+  if(delay) await sleep(reduced() ? 60 : delay);
+  if(tok !== undefined && tok !== runTok) return;
+  const fam = phoneOpen ? phoneOpen.fam : 'ios';
+  if(it.time && fam === 'ios' && it.time !== msgs.dataset.lt){ msgs.insertAdjacentHTML('beforeend', `<div class="ts">${esc(it.time)}</div>`); }
+  msgs.dataset.lt = it.time || '';
+  msgs.insertAdjacentHTML('beforeend', msgHTML(fam, it, th.owner));
+  const el = msgs.lastElementChild; el.classList.add('pop');
+  msgs.scrollTop = msgs.scrollHeight;
+}
+function phoneLog(b, ctx, sentText){
+  const owner = b.owner || 'wes'; const device = deviceFor(owner, b);
+  const app = b.app || 'sms';
+  const appName = { sms:'Text messages', bbm:'BBM', aim:'AIM', fb:'Facebook', call:'Phone call', news:'News' }[app] || app;
+  const lines = (b.items||[]).map(it => {
+    const me = (it.from||b.thread) === owner;
+    const nm = app === 'fb' ? nameOf(it.from || owner) : me ? (owner === 'wes' ? 'Wes' : shortName(owner)) : shortName(it.from || b.thread);
+    const tx = app === 'fb' ? fbLine(it, true) : lite(interp(it.text));
+    return `<div class="ln${me ? ' me' : ''}"><b>${esc(nm)}</b>${tx}</div>`;
+  }).join('');
+  const head = app === 'fb' ? 'Facebook · News Feed' : `${DEVICE_NAME[device]||device} · ${appName}${b.thread ? ' · ' + nameOf(b.thread) : ''}`;
+  const el = addEl(`<div class="phonelog"><div class="ph"><span>${esc(head)}</span>${app !== 'call' ? '<button data-reopen>Open</button>' : ''}</div>${lines}</div>`, ctx ? 'ctx' : 'in');
+  const ro = el.querySelector('[data-reopen]');
+  if(ro) ro.onclick = e => { e.stopPropagation(); if(app === 'fb') openFbBrowse(); else openBrowser(tKey(owner, app, b.thread)); };
+  return el;
+}
+function seenKey(b){ return `${state.current.ep}:${state.current.scene}:${state.current.path.join('.')}`; }
+function peekNext(sc){ const p = state.current.path.slice(); p[p.length-1]++; return getAt(sc, p); }
+
+async function doPhone(b, sc, tok){
+  const app = b.app || 'sms';
+  const owner = b.owner || 'wes';
+  const key = seenKey(b);
+  const sceneT = sceneTimeStr();
+  if(app === 'fb') return doFbBlock(b, key, tok);
+  if(app === 'call') return doCall(b, key, tok, owner);
+  if(app === 'news'){
+    if(!state.phone.seen[key]){ state.phone.seen[key] = 1; (b.items||[]).forEach(it=> pushFb({ kind:'news', from: it.from || 'news', text: interp(it.text), time: it.time || sceneT })); }
+    phoneLog(b); return;
+  }
+  const th = getThread(owner, app, b.thread);
+  let start;
+  if(state.phone.seen[key] != null) start = state.phone.seen[key];
+  else {
+    start = th.items.length;
+    th.items.push(...(b.items||[]).map(it => ({ from: it.from || b.thread, text: interp(it.text), time: it.time || clockOf(sceneT) || '', kind: it.kind || null })));
+    state.phone.seen[key] = start;
+    if(b.quiet) state.phone.unread += (b.items||[]).length;
+  }
+  state.phone.last = tKey(owner, app, b.thread);
+  persist();
+  phoneLog(b);
+  if(b.quiet){ toast(`New message from ${shortName(b.thread)}.`); return; }
+  const device = deviceFor(owner, b);
+  closePhone(true);
+  openPhone(device, owner);
+  const n = (b.items||[]).length;
+  const msgs = chatScreen(th, clockOf(th.items[start+n-1]?.time) || clockOf(sceneT));
+  fillThread(msgs, th, start);
+  msgs.dataset.lt = th.items[start-1]?.time || '';
+  let fast = false;
+  phoneControls([{ label:'Skip', fn:()=>{ fast = true; } }]);
+  phoneKey = e => { if(e.key === ' ' || e.key === 'Enter'){ fast = true; e.preventDefault(); } };
+  for(let i=0;i<n;i++){
+    if(tok !== runTok) return;
+    await appendBubble(msgs, th.items[start+i], th, tok, fast ? 40 : (i === 0 ? 520 : 900));
+  }
+  if(tok !== runTok) return;
+  const nx = peekNext(sc);
+  if(nx && nx.t === 'choice' && nx.style === 'phone'){ phoneControls([]); return; }
+  await new Promise(r => {
+    const done = ()=>{ phoneKey = null; r(); };
+    phoneControls([{ label:'Put the phone away', primary:true, fn:done }]);
+    phoneKey = e => { if(e.key === ' ' || e.key === 'Enter' || e.key === 'Escape'){ e.preventDefault(); done(); } };
+  });
+  closePhone();
+}
+function phoneDrafts(b, opts, onPick){
+  const owner = b.owner || 'wes';
+  const k = b.thread ? tKey(owner, b.app || 'sms', b.thread) : state.phone.last;
+  const th = k && state.phone.threads[k] ? state.phone.threads[k] : getThread(owner, b.app || 'sms', b.thread || 'unknown');
+  const device = deviceFor(th.owner, b);
+  if(!phoneOpen || phoneOpen.device !== device){
+    closePhone(true); openPhone(device, th.owner);
+    const m = chatScreen(th, clockOf(sceneTimeStr())); fillThread(m, th, th.items.length);
+  }
+  const scr = phoneOpen.scr;
+  const msgs = scr.querySelector('.msgs');
+  const bar = scr.querySelector('.ibar,.bbin,.rzsoft');
+  const box = document.createElement('div'); box.className = 'drafts';
+  box.innerHTML = `<div class="dh">${b.prompt ? fmt(b.prompt) : 'Choose your reply'}</div>` + opts.map((x,n)=> x.ok
+    ? `<button class="draft pop" data-i="${x.i}" style="animation-delay:${n*70}ms">${x.o.tag ? `<span class="dt">${esc(x.o.tag)}</span>` : ''}<span class="dn">${n+1}</span>${lite(interp(x.o.sms || x.o.text))}</button>`
+    : `<div class="draft locked">${x.o.tag ? `<span class="dt">${esc(x.o.tag)}</span>` : ''}${lite(interp(x.o.sms || x.o.text))}<span class="lh">${fmt(x.o.lockedHint)}</span></div>`).join('');
+  if(bar) bar.replaceWith(box); else scr.appendChild(box);
+  if(msgs) msgs.scrollTop = msgs.scrollHeight;
+  phoneControls([]);
+  let picked = false;
+  const send = async idx => {
+    if(picked) return; picked = true; phoneKey = null;
+    const opt = b.options[idx];
+    const it = { from: th.owner, text: interp(opt.sms || opt.text), time: clockOf(sceneTimeStr()) };
+    const sk = `choice:${state.current.ep}:${b.id}`;
+    const snap = clone(state); snap.undo = null;
+    th.items.push(it); state.phone.seen[sk] = 1;
+    box.remove();
+    const po = phoneOpen, tok = runTok;
+    if(msgs) await appendBubble(msgs, it, th, undefined, 0);
+    if(bar && po && po.scr.contains(msgs)) po.scr.appendChild(bar);
+    await sleep(reduced() ? 300 : 1100);
+    if(tok !== runTok) return;
+    if(phoneOpen === po) closePhone();
+    onPick(idx, snap);
+  };
+  box.querySelectorAll('button.draft').forEach(btn => btn.onclick = ()=> send(+btn.dataset.i));
+  phoneKey = e => { const n = parseInt(e.key,10); if(n >= 1 && n <= opts.length){ const x = opts[n-1]; if(x.ok) send(x.i); } };
+  const first = box.querySelector('button.draft'); if(first) setTimeout(()=>first.focus({preventScroll:true}), 60);
+}
+async function doCall(b, key, tok, owner){
+  const device = deviceFor(owner, b);
+  const caller = b.thread || (b.items && b.items[0] && b.items[0].from) || 'unknown';
+  const lines = (b.items||[]).map(it => ({ from: it.from || caller, text: interp(it.text) }));
+  if(!state.phone.seen[key]){ state.phone.seen[key] = 1; state.phone.calls.push({ owner, thread: caller, lines, time: clockOf(sceneTimeStr()) || '', missed: !!b.missed, device }); }
+  persist();
+  phoneLog(b);
+  closePhone(true); openPhone(device, owner);
+  const scr = phoneOpen.scr; const fam = phoneOpen.fam;
+  const nm = nameOf(caller);
+  scr.innerHTML = `${statusBar(fam, clockOf(sceneTimeStr()), true)}<div class="call"><div class="top"><div class="cn">${esc(nm)}</div><div class="cs">${b.missed ? 'Missed call' : (fam === 'ios' ? 'mobile' : 'Incoming call')}</div></div><div class="av">${esc(initials(nm))}</div><div class="lines"></div><div class="bot"></div></div>`;
+  const bot = scr.querySelector('.bot'), lns = scr.querySelector('.lines'), cs = scr.querySelector('.cs');
+  if(b.missed){
+    await new Promise(r=>{ bot.innerHTML = `<button class="cbtn red" style="flex:1">OK</button>`; bot.firstChild.onclick = r; phoneKey = e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); r(); } }; phoneControls([{label:'Put the phone away', primary:true, fn:r}]); });
+    closePhone(); return;
+  }
+  await new Promise(r=>{
+    bot.innerHTML = `<button class="cbtn red" data-a>Decline</button><button class="cbtn grn" data-a>Answer</button>`;
+    bot.querySelectorAll('[data-a]').forEach(x=> x.onclick = r);
+    phoneKey = e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); r(); } };
+    phoneControls([{ label:'Answer', primary:true, fn:r }]);
+  });
+  if(tok !== runTok) return;
+  scr.querySelector('.av').remove();
+  scr.querySelector('.top').insertAdjacentHTML('afterend', `<div class="grid6"><span>mute</span><span>keypad</span><span>speaker</span><span>add call</span><span>hold</span><span>contacts</span></div>`);
+  let sec = 0; const timer = setInterval(()=>{ sec++; cs.textContent = `${String(Math.floor(sec/60)).padStart(2,'0')}:${String(sec%60).padStart(2,'0')}`; }, 1000);
+  cs.textContent = '00:00';
+  bot.innerHTML = `<button class="cbtn red" style="flex:1" data-end>End Call</button>`;
+  for(const ln of lines){
+    if(tok !== runTok){ clearInterval(timer); return; }
+    const me = ln.from === owner;
+    lns.insertAdjacentHTML('beforeend', `<div class="cl pop${me?' me':''}"><b>${esc(me ? (owner==='wes'?'Wes':shortName(owner)) : shortName(ln.from))}</b>${lite(ln.text)}</div>`);
+    lns.scrollTop = lns.scrollHeight;
+    await new Promise(r=>{
+      const t = setTimeout(r, settings.reveal === 'all' ? 700 : Math.min(6500, Math.max(1700, ln.text.length*48)));
+      const go = ()=>{ clearTimeout(t); r(); };
+      phoneControls([{ label:'Next line', primary:true, fn:go }]);
+      phoneKey = e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(); } };
+      bot.querySelector('[data-end]').onclick = go;
+    });
+  }
+  if(tok !== runTok){ clearInterval(timer); return; }
+  await new Promise(r=>{
+    bot.querySelector('[data-end]').onclick = r;
+    phoneControls([{ label:'End call', primary:true, fn:r }]);
+    phoneKey = e=>{ if(e.key==='Enter'||e.key===' '||e.key==='Escape'){ e.preventDefault(); r(); } };
+  });
+  clearInterval(timer); phoneKey = null;
+  closePhone();
+}
+
+/* ---- phone browser (HUD) ---- */
+const ICONS = {
+  sms:`<svg viewBox="0 0 34 34"><path d="M17 6C9.8 6 4 10.6 4 16.3c0 3.2 1.9 6 4.8 7.9L7.6 29l5.3-3.1c1.3.3 2.7.5 4.1.5 7.2 0 13-4.6 13-10.2S24.2 6 17 6z" fill="#fff"/></svg>`,
+  fb:`<svg viewBox="0 0 34 34"><path d="M19 30V18.5h3.8l.6-4.4H19v-2.8c0-1.3.4-2.1 2.2-2.1h2.3V5.3c-.4-.1-1.8-.2-3.4-.2-3.4 0-5.6 2-5.6 5.8v3.2h-3.8v4.4h3.8V30z" fill="#fff"/></svg>`,
+  call:`<svg viewBox="0 0 34 34"><path d="M10.2 5.5l3.6 5.3c.5.8.3 1.8-.4 2.4l-2.1 1.6c1.4 3 3.8 5.5 6.8 6.9l1.7-2.1c.6-.7 1.6-.9 2.4-.4l5.3 3.5c.8.5 1.1 1.6.6 2.5l-1.6 2.8c-.6 1-1.8 1.6-3 1.4C14.6 28.2 5.8 19.4 4.6 10.5c-.2-1.2.4-2.4 1.4-3l2.8-1.6c.5-.3 1-.4 1.4-.4z" fill="#fff"/></svg>`,
+  cal:`<svg viewBox="0 0 34 34"><rect x="5" y="6" width="24" height="23" rx="3" fill="#fff"/><rect x="5" y="6" width="24" height="7" rx="3" fill="#d22"/><text x="17" y="25" font-size="12" font-family="Helvetica,Arial" font-weight="700" text-anchor="middle" fill="#222">20</text></svg>`,
+  cam:`<svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="9" fill="#333" stroke="#ccc" stroke-width="3"/><circle cx="17" cy="17" r="4" fill="#5a7fb5"/></svg>`,
+  ipod:`<svg viewBox="0 0 34 34"><path d="M13 24V9l12-3v15" stroke="#fff" stroke-width="2.4" fill="none"/><circle cx="10.5" cy="24" r="3.3" fill="#fff"/><circle cx="22.5" cy="21" r="3.3" fill="#fff"/></svg>`,
+  web:`<svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="12" fill="#fff"/><path d="M17 7l3 10-3 10-3-10z" fill="#d22"/></svg>`,
+  mail:`<svg viewBox="0 0 34 34"><rect x="4" y="9" width="26" height="17" rx="2" fill="#fff"/><path d="M4.5 10l12.5 9 12.5-9" stroke="#7a8aa5" stroke-width="1.6" fill="none"/></svg>`
+};
+const icon = (k, bg, label, badge, act) => `<button class="ic" ${act ? `data-app="${act}"` : 'tabindex="-1"'}><i style="background:${bg}">${ICONS[k]}</i>${label}${badge ? `<span class="bd">${badge}</span>` : ''}</button>`;
+let browserOwner = 'wes', smsUnread = 0;
+function owners(){ const s = new Set(['wes']); Object.values(state.phone.threads).forEach(t=>s.add(t.owner)); state.phone.calls.forEach(c=>s.add(c.owner)); return [...s]; }
+function openBrowser(threadKey){
+  const th = threadKey && state.phone.threads[threadKey];
+  browserOwner = th ? th.owner : 'wes';
+  smsUnread = state.phone.unread|0;
+  renderBrowser(th ? threadKey : null);
+  state.phone.unread = 0; persist(); updateBadge();
+}
+function renderBrowser(threadKey){
+  const own = owners();
+  let chips = null;
+  if(own.length > 1){
+    chips = document.createElement('div'); chips.className = 'chips';
+    chips.innerHTML = own.map(o=>`<button data-o="${esc(o)}" aria-pressed="${o===browserOwner}">${esc(o==='wes' ? 'Your phone' : shortName(o) + '’s ' + (DEVICE_NAME[deviceFor(o)]||'phone'))}</button>`).join('');
+    chips.querySelectorAll('button').forEach(b => b.onclick = ()=>{ browserOwner = b.dataset.o; renderBrowser(); });
+  }
+  const device = deviceFor(browserOwner);
+  closePhone(true);
+  openPhone(device, browserOwner, { chips, buzz:false, rebuild:true });
+  phoneOpen.browse = true;
+  phoneControls([{ label:'Close phone', primary:true, fn:()=>closePhone() }]);
+  phoneKey = e => { if(e.key === 'Escape') closePhone(); };
+  if(threadKey) showThread(threadKey); else phoneHome();
+}
+function phoneHome(){
+  const fam = phoneOpen.fam, scr = phoneOpen.scr, owner = browserOwner;
+  const threads = Object.entries(state.phone.threads).filter(([k,t])=>t.owner===owner);
+  const calls = state.phone.calls.filter(c=>c.owner===owner);
+  if(fam === 'ios'){
+    const fbN = owner === 'wes' ? state.phone.fb.length : 0;
+    scr.innerHTML = `${statusBar('ios', clockOf(sceneTimeStr()), true)}<div class="home"><div class="icons">
+      ${icon('sms','linear-gradient(#8ee36a,#2fa61a)','Text',owner==='wes' && smsUnread ? smsUnread : '', 'sms')}
+      ${icon('cal','linear-gradient(#fff,#ddd)','Calendar')}
+      ${icon('cam','linear-gradient(#555,#111)','Photos')}
+      ${icon('fb','linear-gradient(#6d84b4,#3b5998)','Facebook','', fbN ? 'fb' : 'fb')}
+      ${icon('mail','linear-gradient(#7fb0f0,#2a64c8)','Mail')}
+      ${icon('web','linear-gradient(#9cc8f2,#3f7fd0)','Safari')}
+    </div><div class="dock">${icon('call','linear-gradient(#8ee36a,#2fa61a)','Phone','', 'call')}${icon('mail','linear-gradient(#7fb0f0,#2a64c8)','Mail')}${icon('web','linear-gradient(#9cc8f2,#3f7fd0)','Safari')}${icon('ipod','linear-gradient(#f9a24a,#d4580e)','iPod')}</div></div>`;
+    scr.querySelectorAll('[data-app]').forEach(b => b.onclick = ()=>{ const a = b.dataset.app; if(a==='sms') threadList(); else if(a==='fb') openFbBrowse(); else if(a==='call') callList(); });
+  } else threadList();
+}
+function threadList(){
+  const fam = phoneOpen.fam, scr = phoneOpen.scr, owner = browserOwner;
+  const threads = Object.entries(state.phone.threads).filter(([k,t])=>t.owner===owner && t.items.length);
+  const rows = threads.slice().reverse().map(([k,t])=>{ const last = t.items[t.items.length-1]; return `<button class="li" data-k="${esc(k)}"><span class="n">${esc(nameOf(t.thread))}</span><span class="tm">${esc(last.time||'')}</span><span class="pv">${t.app!=='sms' ? `<span class="own">${esc(t.app.toUpperCase())}</span> ` : ''}${esc(last.text)}</span></button>`; }).join('');
+  const calls = state.phone.calls.filter(c=>c.owner===owner);
+  const callRows = fam !== 'ios' && calls.length ? calls.slice().reverse().map(c=>`<div class="li"><span class="n" style="${c.missed?'color:#c00':''}">${esc(nameOf(c.thread))}</span><span class="tm">${esc(c.time)}</span><span class="pv">${c.missed?'Missed call':'Call'}</span></div>`).join('') : '';
+  const empty = `<div style="padding:30px 16px;text-align:center;color:#888">No messages</div>`;
+  if(fam === 'ios') scr.innerHTML = `${statusBar('ios', clockOf(sceneTimeStr()))}<div class="nav"><span class="bk" data-home>Home</span><span class="nt">Messages</span><span class="ed">Edit</span></div><div class="list">${rows || empty}</div>`;
+  else if(fam === 'bb') scr.innerHTML = `${statusBar('bb', clockOf(sceneTimeStr()))}<div class="bbhd"><span><div class="n">Messages</div><div class="st">${esc(nameOf(owner))}</div></span></div><div class="list">${rows}${callRows}${rows||callRows ? '' : empty}</div>`;
+  else scr.innerHTML = `${statusBar('razr', clockOf(sceneTimeStr()))}<div class="rzmsgs"><div style="color:#ffd35c">INBOX</div>${threads.slice().reverse().map(([k,t])=>`<button class="draft" data-k="${esc(k)}" style="margin-top:6px">${esc(nameOf(t.thread))}</button>`).join('') || 'Empty'}</div><div class="rzsoft"><span>Open</span><span>Back</span></div>`;
+  scr.querySelectorAll('[data-k]').forEach(b => b.onclick = ()=> showThread(b.dataset.k));
+  const h = scr.querySelector('[data-home]'); if(h) h.onclick = phoneHome;
+}
+function showThread(k){
+  const th = state.phone.threads[k]; if(!th) return threadList();
+  const msgs = chatScreen(th, clockOf(th.items[th.items.length-1]?.time));
+  fillThread(msgs, th, th.items.length);
+  const bk = phoneOpen.scr.querySelector('[data-back]'); if(bk){ bk.style.cursor='pointer'; bk.onclick = threadList; }
+  const soft = phoneOpen.scr.querySelector('.rzsoft span:last-child'); if(soft){ soft.style.cursor='pointer'; soft.onclick = threadList; }
+  if(phoneOpen.fam === 'bb'){ const hd = phoneOpen.scr.querySelector('.bbhd'); hd.style.cursor='pointer'; hd.title='Back to messages'; hd.onclick = threadList; }
+}
+function callList(){
+  const scr = phoneOpen.scr; const calls = state.phone.calls.filter(c=>c.owner===browserOwner);
+  scr.innerHTML = `${statusBar('ios', clockOf(sceneTimeStr()))}<div class="nav"><span class="bk" data-home>Home</span><span class="nt">Recents</span><span class="ed">Clear</span></div><div class="list">${calls.length ? calls.slice().reverse().map(c=>`<div class="li"><span class="n" style="${c.missed?'color:#d00':''}">${esc(nameOf(c.thread))}</span><span class="tm">${esc(c.time)}</span><span class="pv">${c.missed ? 'missed' : 'mobile'}</span></div>`).join('') : '<div style="padding:30px 16px;text-align:center;color:#888">No recent calls</div>'}</div>`;
+  scr.querySelector('[data-home]').onclick = phoneHome;
+}
+
+/* ================= FACEBOOK ================= */
+let fbOpen = false, fbKey = null;
+function fbAvatar(id, sm){ const n = nameOf(id); return `<div class="av50${sm?' sm':''}" style="background:hsl(${hue(n)},28%,${sm?48:42}%)">${esc(initials(n))}</div>`; }
+const fbName = id => `<a>${esc(nameOf(id))}</a>`;
+function fbLine(it, plain){
+  const t = lite(it.text||'');
+  switch(it.kind){
+    case 'friend': return `${plain ? '' : fbName(it.from) + ' '}and ${plain ? esc(nameOf(it.to)) : fbName(it.to)} are now friends.`;
+    case 'relationship': return `${plain ? '' : fbName(it.from) + ' '}${it.to ? `is now ${esc(it.status||'in a relationship')} with ${plain ? esc(nameOf(it.to)) : fbName(it.to)}.` : `is now ${esc(it.status||'single')}.`}`;
+    case 'post': return it.to ? `${plain ? '' : fbName(it.from)} ▸ ${plain ? esc(nameOf(it.to)) : fbName(it.to)}${plain ? ': ' : '<br>'}<span class="bg">${t}</span>` : `${plain ? '' : fbName(it.from) + ' '}<span class="bg">${t}</span>`;
+    case 'photo': return `${plain ? '' : fbName(it.from) + ' '}added a new photo${it.album ? ` to the album <a>${esc(it.album)}</a>` : ''}.${t ? (plain ? ' ' : '<br>') + t : ''}`;
+    case 'news': return `${plain ? '' : `<a>${esc(nameOf(it.from))}</a> `}${t}`;
+    default: return `${plain ? '' : fbName(it.from) + ' '}<span class="bg">${t}</span>`;
+  }
+}
+function fbStory(it, isNew){
+  const icon = it.kind === 'friend' ? '<svg class="ic16" viewBox="0 0 12 12"><circle cx="4" cy="4" r="2.4" fill="#5b74a8"/><circle cx="8.5" cy="4.5" r="2" fill="#8b9dc3"/><path d="M0 11c0-2.5 2-4 4-4s4 1.5 4 4zM6 11c.3-2 1.6-3.4 3-3.4S12 9 12 11z" fill="#5b74a8"/></svg>'
+    : it.kind === 'relationship' ? '<svg class="ic16" viewBox="0 0 12 12"><path d="M6 11S1 7.6 1 4.3A2.6 2.6 0 0 1 6 3a2.6 2.6 0 0 1 5 1.3C11 7.6 6 11 6 11z" fill="#d34"/></svg>' : '';
+  const likes = it.likes && it.likes.length ? `<div class="likes">${likesText(it.likes)}</div>` : '';
+  const cm = (it.comments||[]).map(c=>`<div class="cmt">${fbAvatar(c.from, true)}<div>${fbName(c.from)} ${lite(interp(c.text))}<div class="meta" style="margin-top:2px">${esc(c.time||it.time||'')}</div></div></div>`).join('');
+  return `<div class="fbs${isNew?' new':''}">${fbAvatar(it.from)}<div><div class="tx">${icon}${fbLine(it)}</div>${it.kind==='photo' ? '<div class="ph"><div></div></div>' : ''}<div class="meta">${esc(it.time||'')} · <a>Comment</a> · <a>Like</a></div>${likes}${cm}</div></div>`;
+}
+function likesText(l){ const n = l.map(nameOf); if(n.length === 1) return `<a>${esc(n[0])}</a> likes this.`; if(n.length === 2) return `<a>${esc(n[0])}</a> and <a>${esc(n[1])}</a> like this.`; return `<a>${esc(n[0])}</a> and <a>${n.length-1} others</a> like this.`; }
+function renderFb(newIds, onClose, closeLabel){
+  const wrap = $('#fbwrap'); const feed = state.phone.fb.slice().reverse();
+  const me = 'wes';
+  wrap.innerHTML = `<div class="win ${(curEp()?.era?.social)||'fb2009'}" role="dialog" aria-label="Facebook"><div class="chrome"><span class="tl"><i></i><i></i><i></i></span><span class="url">http://www.facebook.com/home.php?ref=home</span></div>
+    <div class="fbbar"><span class="wm">facebook</span><span class="lk"><span>Home</span><span>Profile</span><span>Friends</span><span>Inbox</span></span><span class="sr">Search</span></div>
+    <div class="fbbody"><div class="fbl"><div class="me">${fbAvatar(me, true)}<span>${esc(nameOf(me))}</span></div><ul><li class="on">News Feed</li><li>Messages</li><li>Events</li><li>Photos</li><li>Friends</li></ul></div>
+    <div class="fbm"><h2>News Feed <span>Top News · <b>Most Recent</b></span></h2><div class="fbpub"><span class="ta">What’s on your mind?</span><span class="fbsh">Share</span></div>
+    ${feed.length ? feed.map(it=>fbStory(it, newIds && newIds.includes(it.id))).join('') : '<p style="padding:20px 0;color:#999">No news to show.</p>'}</div>
+    <div class="fbr"><h3>Requests</h3><p>1 friend request</p><h3>Events</h3><p>Welcome Week<br><span style="color:#999">Friday · IU Auditorium</span></p><h3>Sponsored</h3><p><a>Kilroy’s on Kirkwood</a><br>$2 wells Thursday. Must be 21.</p></div></div></div>
+    <div class="pctl"><button class="btn small primary" id="fbDone">${esc(closeLabel||'Close')}</button></div>`;
+  $('#fb').hidden = false; fbOpen = true;
+  const el = wrap.querySelector('.win'); if(!reduced()) el.classList.add('pop');
+  const done = ()=>{ closeFb(); onClose && onClose(); };
+  $('#fbDone').onclick = done; $('#fbDone').focus({preventScroll:true});
+  fbKey = e => { if(e.key==='Enter'||e.key===' '||e.key==='Escape'){ e.preventDefault(); done(); } };
+}
+function closeFb(){ $('#fb').hidden = true; fbOpen = false; fbKey = null; }
+function openFbBrowse(){ closePhone(true); state.phone.unread = 0; persist(); renderFb(null, null, 'Close'); }
+async function doFbBlock(b, key, tok){
+  let ids = state.phone.seen[key];
+  if(!ids){
+    const t = sceneTimeStr();
+    ids = (b.items||[]).map(it => { const o = Object.assign({ kind:'status', from:'wes', time: t }, clone(it)); o.text = interp(o.text||''); pushFb(o); return state.phone.fb[state.phone.fb.length-1].id; });
+    state.phone.seen[key] = ids;
+    if(b.quiet) state.phone.unread += ids.length;
+  }
+  persist();
+  phoneLog(b);
+  if(b.quiet) return;
+  await new Promise(r => renderFb(ids, r, 'Log out'));
+}
+
+/* ================= END ================= */
+async function endEpisode(summary){
+  const ep = curEp(); if(!ep) return;
+  cancelRun();
+  const id = ep.id;
+  if(!state.completed.includes(id)) state.completed.push(id);
+  state.history.push({ ep:id, ended:true, summary: summary ? interp(summary) : null });
+  state.current = null; state.undo = null;
+  persist();
+  if(db) dbWrite(`episodeLog/${SLOT}__${id}`, { slot:SLOT, ep:id, title:ep.title||'', completedAt:new Date().toISOString(), summary: summary ? interp(summary) : null, choices: state.history.filter(h=>h.ep===id && !h.ended), stats: state.stats, flags: state.flags }, 200);
+  renderEnd(ep, summary);
+}
+function renderEnd(ep, summary){
+  show('end'); renderHud();
+  const rows = state.history.filter(h=>h.ep===ep.id && h.choiceId);
+  const nid = nextIdAfter(ep.id);
+  const nentry = nid && MANIFEST.find(e=>e.id===nid);
+  const code = exportCode();
+  $('#end').innerHTML = `<div class="endwrap">
+    <div class="end-h in"><div class="k">${esc(epLabel(ep))} · ${esc(ep.title||'')}</div><h2>End of Episode</h2><div class="s">${esc(longDate(ep.airDate))}</div><div class="rule"></div></div>
+    ${summary ? `<p class="summary">${fmt(summary)}</p>` : ''}
+    <h3 class="sec-h">What you chose</h3>
+    ${rows.length ? `<ol class="clist">${rows.map(h=>`<li><div>${h.tag ? `<span class="tg">${esc(h.tag)}</span>` : ''}<span class="lg">${prose(h.log || h.text)}</span>${h.log ? `<span class="tx">${quoted(h.text)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="empty">No choices this episode.</p>'}
+    <h3 class="sec-h">Save code</h3>
+    <div class="coderow"><textarea class="code" readonly id="endCode" aria-label="Save code">${esc(code)}</textarea><button class="btn small" id="endCopy">Copy code</button></div>
+    <p style="margin:10px 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:italic 15px/1.4 var(--serif);color:var(--mute)"><span class="sync" data-sync><i></i><span></span></span> Keep the code somewhere safe; it restores this exact story.</p>
+    <div class="room">${nentry && !nentry.hidden ? `Next: ${esc(epLabel(nentry))} “${esc(nentry.title||nid)}”.` : 'Next episode is in the writers’ room — tell Claude you’re ready for the next one.'}</div>
+    <div class="endact">${nid ? `<button class="btn primary" id="endNext">Play next episode</button>` : ''}<button class="btn" id="endTitle">Title screen</button></div></div>`;
+  setSync(syncState);
+  $('#endCopy').onclick = ()=> copyText($('#endCode').value, $('#endCopy'));
+  $('#endCode').onclick = e => e.target.select();
+  $('#endTitle').onclick = renderTitle;
+  if(nid) $('#endNext').onclick = async ()=>{ try{ await loadEpisode(nid); startEpisode(nid); }catch(e){ toast('The next episode is still in the writers’ room.'); } };
+}
+
+/* ================= MENU ================= */
+let menuTab = 'story';
+function openMenu(tab){
+  if(tab) menuTab = tab;
+  const m = $('#menu'), sh = m.querySelector('.sheet');
+  const tabs = [['story','Story so far'],['cast','Cast'],['save','Save code'],['settings','Settings']];
+  sh.innerHTML = `<div class="sh-top"><h3>Cream &amp; Crimson</h3><button class="link" data-close>Close</button></div>
+    <div class="tabs" role="tablist">${tabs.map(([k,l])=>`<button role="tab" data-tab="${k}" aria-selected="${k===menuTab}">${l}</button>`).join('')}</div><div class="body"></div>`;
+  m.hidden = false;
+  sh.querySelectorAll('[data-tab]').forEach(b => b.onclick = ()=>{ menuTab = b.dataset.tab; openMenu(); });
+  m.querySelectorAll('[data-close]').forEach(b => b.onclick = closeMenu);
+  const body = sh.querySelector('.body');
+  if(menuTab === 'story') body.innerHTML = storyHTML();
+  if(menuTab === 'cast') body.innerHTML = castHTML();
+  if(menuTab === 'save'){
+    body.innerHTML = `<h4>Your save code</h4><p>Copy this to keep a backup or to move the story to another device.</p><textarea class="code" readonly id="mCode">${esc(exportCode())}</textarea>
+      <div style="display:flex;gap:10px;margin:10px 0 0;align-items:center;flex-wrap:wrap"><button class="btn small" id="mCopy">Copy code</button><span class="sync" data-sync><i></i><span></span></span></div>
+      <h4>Undo</h4><p>${state.undo ? 'You can rewind your most recent choice.' : 'Nothing to undo right now.'}</p><button class="btn small" id="mUndo" ${state.undo ? '' : 'disabled'}>Undo last choice</button>`;
+    $('#mCopy').onclick = ()=> copyText($('#mCode').value, $('#mCopy'));
+    $('#mUndo').onclick = undo;
+    setSync(syncState);
+  }
+  if(menuTab === 'settings'){
+    const seg = (k, opts) => `<div class="seg" data-k="${k}">${opts.map(([v,l])=>`<button data-v="${v}" aria-pressed="${settings[k]===v}">${l}</button>`).join('')}</div>`;
+    body.innerHTML = `<h4>Text size</h4>${seg('size',[['s','Small'],['m','Medium'],['l','Large'],['xl','Extra large']])}
+      <h4>Reading</h4>${seg('reveal',[['step','Tap to continue'],['auto','Auto-advance'],['all','Show all']])}
+      <h4>Motion</h4>${seg('motion',[['system','System'],['reduce','Reduced'],['full','Full']])}
+      <h4>Keys</h4><p>Space or Enter continues. Number keys pick a choice. Esc closes the phone and menus.</p>
+      <h4>Session</h4><button class="btn small" id="mTitle">Return to title screen</button>`;
+    body.querySelectorAll('.seg').forEach(s => s.querySelectorAll('button').forEach(b => b.onclick = ()=>{
+      settings[s.dataset.k] = b.dataset.v; applySettings(); openMenu();
+      if(s.dataset.k === 'reveal' && advanceR && b.dataset.v !== 'step') advance();
+    }));
+    $('#mTitle').onclick = ()=>{ closeMenu(); cancelRun(); renderTitle(); };
+  }
+  const sel = sh.querySelector('[aria-selected=true]'); sel && sel.focus({preventScroll:true});
+}
+function closeMenu(){ $('#menu').hidden = true; }
+function storyHTML(){
+  const byEp = {}; const order = [];
+  state.history.forEach(h=>{ if(!byEp[h.ep]){ byEp[h.ep] = []; order.push(h.ep); } byEp[h.ep].push(h); });
+  if(!order.length) return '<p class="empty">Nothing has happened yet. Every choice you make lands here.</p>';
+  return order.map(id=>{
+    const e = MANIFEST.find(x=>x.id===id) || EP[id] || { id };
+    const rows = byEp[id];
+    const ended = rows.find(r=>r.ended);
+    return `<h4>${esc(epLabel(e))} · ${esc(e.title||id)}${ended ? '' : ' · in progress'}</h4><ul class="hist">${rows.filter(r=>!r.ended).map(h=>`<li>${h.tag ? `<span class="tg">${esc(h.tag)}</span>` : ''}${h.log ? prose(h.log) : prose(h.text||'')}${h.log && h.text ? `<span class="tx">${quoted(h.text)}</span>` : ''}</li>`).join('')}</ul>${ended && ended.summary ? `<p class="empty">${lite(ended.summary)}</p>` : ''}`;
+  }).join('');
+}
+function castHTML(){
+  const ids = Object.keys(state.cast);
+  if(!ids.length) return '<p class="empty">You haven’t met anyone yet.</p>';
+  return `<div class="cast">${ids.map(id=>{ const c = state.cast[id]; return `<div class="castc"><div class="av" style="background:hsl(${hue(c.name||id)},24%,26%)">${esc(initials(c.name||id))}</div><div class="n">${esc(c.name||titleCase(id))}</div>${c.role ? `<div class="r">${esc(c.role)}</div>` : ''}${c.bio ? `<p class="b">${lite(c.bio)}</p>` : ''}</div>`; }).join('')}</div>`;
+}
+
+/* ================= INPUT ================= */
+$('#btnCont').onclick = e => { e.stopPropagation(); advance(); };
+$('#reader').addEventListener('click', e => { if(e.target.closest('button,a,textarea,.opt,.choice')) return; advance(); });
+$('#btnMenu').onclick = ()=> openMenu();
+$('#btnPhone').onclick = ()=> { if(phoneOpen && !phoneOpen.browse) return; openBrowser(); };
+$('#phone .scrim').onclick = ()=> { if(phoneOpen && phoneOpen.browse) closePhone(); };
+$('#fb .scrim').onclick = ()=> {};
+document.addEventListener('keydown', e => {
+  if(e.metaKey || e.ctrlKey || e.altKey) return;
+  if(modalKey){ modalKey(e); return; }
+  const tag = (e.target.tagName||'').toLowerCase();
+  if(tag === 'textarea' || tag === 'input') return;
+  if(!$('#epcard').hidden){ if(e.key===' '||e.key==='Enter'||e.key==='Escape'){ e.preventDefault(); if(e.key==='Escape' && cardSkip) cardSkip(); else $('#epcard').click(); } return; }
+  if(!$('#menu').hidden){ if(e.key === 'Escape') closeMenu(); return; }
+  if(fbOpen){ if(fbKey) fbKey(e); return; }
+  if(phoneOpen){ if(phoneKey) phoneKey(e); return; }
+  if(view !== 'reader') return;
+  const n = parseInt(e.key, 10);
+  if(n >= 1 && n <= 9 && choiceKey){ e.preventDefault(); choiceKey(n-1); return; }
+  if((e.key === ' ' || e.key === 'Enter') && advanceR){ if(tag === 'button' && e.key === 'Enter' && e.target.id !== 'btnCont') return; e.preventDefault(); advance(); }
+});
+
+/* ================= DEBUG / BOOT ================= */
+CC.debug = {
+  jump(scene){ cancelRun(); enterScene(scene); run(false); },
+  set(k,v){ state.flags[k] = v; persist(); },
+  stat(k,v){ state.stats[k] = v; persist(); },
+  exportCode, parseCode,
+  get sync(){ return syncState; }
+};
+CC._boot = function(){
+  applySettings();
+  if(DEMO && !MANIFEST.some(e=>e.id==='demo')) MANIFEST.unshift({ id:'demo', season:0, number:0, title:'Demo Reel', airDate:'2009-08-20', hidden:true, file:'demo.js' });
+  const hot = window.claude && window.claude.hot;
+  const start = data => {
+    const h = data && data.state && data.state.version === 1 ? normalize(data.state) : null;
+    state = h || loadLocal() || freshState();
+    lastBody = JSON.stringify(Object.assign({}, state, { updatedAt:0 }));
+    setSync('local');
+    renderTitle();
+    initDb();
+  };
+  try{ hot && hot.snapshot && hot.snapshot(()=>({ state })); }catch(e){}
+  if(hot && hot.ready) hot.ready(start); else start(hot && hot.data || {});
+};
+}
+</script>
+<script src="episodes/manifest.js"></script>
+<script>window.CC && window.CC._boot && window.CC._boot();</script>
