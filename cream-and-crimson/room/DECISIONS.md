@@ -34,6 +34,7 @@ Wes's Briscoe roommate + floor crew; Caroline's pledge-class circle (best friend
 ## Content
 - Maximally graphic, unflinching: sex, violence, hard issues. No hard lines. Explicit sex is character/emotion-driven, never porn-for-its-own-sake.
 - Register for intimacy: LITERARY-RAW — plain frank anatomical language, no euphemism, no purple prose; emotional subtext in the body; awkwardness/humor/mess allowed.
+- CONSENT BEATS (showrunner note, post-pilot): do NOT write explicit consent check-ins/verbal permission beats in intimate scenes by default. Desire and willingness live in the bodies, the dialogue and the momentum, as in prestige TV. Add a clarifying beat ONLY where the scene would otherwise read as sexual assault when none is intended. (Scenes that ARE about coercion or assault are a separate, deliberate story choice and are written as such.)
 - A romantic scene in EVERY episode, never summarized or skipped; general escalation in heat/intensity/direction across the series (modulated by circumstance).
 - Must-haves: annual set-piece eps (Old Oaken Bucket, Halloween on Kirkwood, IUDM, Little 500, formals, holidays, spring break); a season-spanning MYSTERY/THRILLER thread; period-accurate MUSIC CUES as scene needle-drops; SOCIAL MEDIA DRAMA (tags, statuses, wall wars) as plot devices.
 - Influences: Greek, Gilmore Girls, Euphoria, How I Met Your Mother, Hart of Dixie.
