@@ -109,3 +109,10 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - **Ending:** it works, and they part as allies. They aren't close afterward, because Whitney and Caroline still have their whole thing. They become quiet friends who remember their good times and the success of the plan. This is a stated exception to "Dani is the only ex who stays a friend": Dani is the only CLOSE one.
 - **Whether Whitney gets Reid:** the room decides, depending on Reid's sealed arc.
 - **Seeding:** start Whitney's quiet attention to Caroline and Wes in Season 1.
+
+## Showrunner notes after S1E02 (for E3)
+- Caroline's jealousy of Dani, once she knows: it LEAKS and she denies it. One or two sharp moments Wes reads plainly; she'd deny every one.
+- Whitney: QUIET SEEDING this season. She notices things in the background; a cutaway or two shows her filing them away. Nothing happens with Wes in Season 1.
+- Caroline/Reid scenes: explicitness is the room's call per scene.
+- Balance: keep E2's mix (Wes+Caroline time, floor crew + Isaiah, Caroline's girls, phone/Facebook).
+- User loved E2: "Caroline and Wes' moments are spectacular. Dani is great too. The ensemble is fun."
