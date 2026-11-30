@@ -59,6 +59,8 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid va
 .ttag{margin:26px 0 0;font:italic 400 19px/1.4 var(--serif);color:var(--mute)}
 .tmenu{display:flex;flex-direction:column;gap:10px;margin-top:40px;width:min(320px,100%)}
 .tmenu .btn{width:100%}
+.tmenu .btn:not(.primary){background:rgba(16,13,12,.86)}
+.tmenu .btn:not(.primary):hover{background:rgba(36,30,27,.95)}
 .tcont small{display:block;font:400 13px/1.2 var(--serif);font-style:italic;letter-spacing:0;text-transform:none;color:rgba(243,235,217,.75);margin-top:5px}
 .tcont{flex-direction:column;gap:0;min-height:58px}
 .tfoot{position:relative;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:16px calc(16px + env(safe-area-inset-bottom,0px));font:400 13px/1.4 var(--ui);letter-spacing:.08em;color:var(--dim)}
