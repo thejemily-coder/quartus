@@ -44,3 +44,21 @@ Wes's Briscoe roommate + floor crew; Caroline's pledge-class circle (best friend
 - FLOOR CREW LOCKED: Juice Park, Teo Villarreal, Sully Sullivan, Tanner Hollis, Naveen Krishnamurthy (all five, as pitched).
 - Pending: HS ex, dorm girl (user asked for expanded dossiers), roommate (user asked for new options), Caroline side, fraternities.
 - Calendar facts: IFC rush kicks off Sept 11 2009 (Dunn Meadow); Panhellenic formal recruitment January 2010 → Caroline is a legacy-in-waiting all S1.
+
+## Casting (round 2) — LOCKED
+- HS EX: HANNAH REYES ("The Witness"; casting_ex_dormgirl.md). APPROVED: her Halloween 911 call (no IN medical amnesty until 2012) → social cost → EMT path.
+- DORM GIRL: DANI CASTELLANO ("The Fire"). APPROVED: her Briscoe front-desk sign-in binder can disprove the Zeta hazing-night cover story.
+- ROOMMATE: ISAIAH BOOKER (Crean walk-on, secondary ed, east-side Indy). APPROVED: hidden fainting episode on medical form.
+- HYBRIDS: LINCOLN ZHOU joins floor crew (6th member). APPROVED: agency-ghostwritten application → Caroline's journalistic dilemma. LYLE "TACK" TACKETT = 24-yr-old Iraq-vet SENIOR brother in Lambda Nu (not roommate).
+- CAROLINE'S BEST FRIEND: HJ Travers renamed BERNADETTE "BERNIE" TRAVERS, from Ferdinand (Dubois County), Catholic conservative scholarship girl, plant closing, refuses Whitlock money. NOT her roommate.
+- CAROLINE'S ROOMMATE: RUTH ANN YODER (ex-Amish nursing student, LaGrange County). Change her family wound so it does NOT echo Nora's; she is NOT "unafraid of Wes" (Caroline's fearlessness stays unique).
+- RIVAL LEGACY: WHITNEY BLANTON (Louisville bourbon; mother lost 1984 presidency to Meredith by one vote; secretly broke; eyeing Reid).
+- MISFIT: KASIA KOWALCZYK (renamed from Dani; Kokomo, Chrysler-collapse family, punk, bisexual, rushing on dying Babcia's wish; hookup with senior complicates bid).
+- SORORITY: KAPPA RHO "K-Rho" on THE LAMBS chassis (old-money Tudor on Jordan, cream & gold, candlelight engagement ritual, pres Bitsy Hargrove, house mom Dot Pemberton 27 yrs). Rival house O-Chi (money house, Kit Osborne = senior Reid sleeps with; adviser Lorraine Rutledge).
+- REID'S FRAT: ZETA CHI on THE BOARS chassis (Hog Pit hazing, Swine List; Jimmy Calloway closeted best friend in love with Caro; president Garrett STRICKLAND of Noblesville, predatory). The Dex survives as a separate house where Reid's dealer Trip VANDERMEER lives.
+- WES'S FRAT: PHI LAMBDA NU "Lambda Nu" = TUNE + ROX blend: brainy, broke house where loving history is normal; mentor Colin Ambrose (Gary, future history PhD); fighting a land grab by HALLORAN DEVELOPMENT (Oct 2 Olympic loss hits both); Brick Brickman pledge educator (hazer) — does NOT know Wes's temper backstory; plus Rox's blood feud with Zeta across Jordan Ave; Mac Delaney and/or Rhett Calloway→rename (Calloway collision with Jimmy Calloway: Rhett becomes Rhett STRAND) available. Tack Tackett is a senior here. Treasurer Kyle Brandt → DREW LINDQUIST (Kyle Brandt is leads canon, Carmel).
+- Name fixes adopted per casting_caroline_side.md Part C.
+- Saint/Brick/anyone at IU knows at most the Carmel RUMOR, never the truth (canon: nobody at IU knows).
+
+## Spoiler policy
+User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arcs, set pieces, mystery premise at high level). Episode beat sheets, branch maps, twists, reveals stay SEALED in the room. Mystery flavor: ROOM DECIDES (may braid threads: Zeta hazing night, mothers' 1984-87 case, etc.).
