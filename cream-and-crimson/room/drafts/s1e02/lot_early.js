@@ -1,0 +1,52 @@
+PART('lot_early', {
+  title: "Home Is Home",
+  location: "The stadium lot · either side of a Saab",
+  time: "Wed Sep 9, 2009 · 11:10 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'set', fx: { flag: { hasBill: true } } },
+    { t: 'p', text: "“The sister,” he said. “Does she count as home?”" },
+    { t: 'p', text: "He heard it go out over the roof of the car. It was a reasonable question. It was a question about the edges of a rule, the kind you would ask about any rule, and he could have defended it to anyone in Indiana except the person standing in the angle of the driver’s door." },
+    { t: 'p', text: "She did not flinch. He would have known what to do with a flinch. She went more perfect instead: the spine, the chin, the keys passed from her left hand to her right, the way a hostess moves a glass back from the edge of a table without interrupting anyone." },
+    { t: 'p', text: "“I gave you that upstairs. As a courtesy. It’s the only thing I’ve given anyone about her since I got here, and you’ve had it for sixteen minutes and you’re already spending it.”" },
+    { t: 'p', text: "Sixteen. He didn’t check it. He knew what she did with minutes now, if not why." },
+    { t: 'p', text: "“I’m asking what the rule covers.”" },
+    { t: 'p', text: "“You’re asking what’s behind it. Those are different questions, and you know which one you asked, because you’re not stupid. It’s the main thing I liked.”" },
+    { t: 'p', text: "*Liked.* She had moved it into the past tense and she had done it with tweezers." },
+    { t: 'p', text: "There was an easy thing to say right there. Kincaids were issued it in bulk, with the manners; it would have come out of him like *yes, ma’am*. He left it where it was. It would only have been a way of asking her to make him feel better, and she did enough of that for people in a day." },
+    { t: 'p', text: "“You’re right,” he said. “I wanted to know.”" },
+    { t: 'p', text: "“I know you did.”" },
+    { t: 'p', text: "A breath. The pearls lifted and settled. A long way south, a freight train was going through town; you could hear how long it was." },
+    { t: 'p', text: "“That’s a compliment, Kincaid. Wanting to know. I’d be a hypocrite to mind it.”" },
+    { t: 'p', text: "The inside of her left cheek." },
+    { t: 'p', text: "“I do, though.”" },
+    { t: 'beat', text: "The lot lights buzzed. Neither of them had anything." },
+    { t: 'if', cond: "has('askedRuthAnn')", then: [
+      { t: 'p', text: "“You asked Ruth Ann what she’d rather,” she said. “On a lawn. I was twenty feet away with a tray.” She looked at the keys. “I’d have taken the same question.”" },
+      { t: 'p', text: "He had no answer for that. It was accurate. People confused that with mean." }
+    ], else: [
+      { t: 'p', text: "“You’re very good at getting people out of rooms,” she said. “I’ve watched you do it. I’d be more careful going the other direction.”" },
+      { t: 'p', text: "He had no answer for that. It was accurate. People confused that with mean." }
+    ] },
+    { t: 'p', text: "“Does it go to a vote?” he said, finally. “The rule.”" },
+    { t: 'p', text: "“Rule four stands. You don’t get a vote; it’s a monarchy.”" },
+    { t: 'p', text: "“With a masthead.”" },
+    { t: 'p', text: "“The masthead doesn’t get a vote either.” It was almost a joke. He watched her decide not to let it be one, which took her about as long as it takes to fold a napkin." },
+    { t: 'p', text: "She got in. He stayed where he was, with his forearms on the cold canvas and the car between them. He had said three words tonight, and they had bought him an amendment. No question had been asked in either direction. He was fairly sure he was the first person ever to forfeit before the game began." },
+    { t: 'p', text: "Through the open door, not looking at him, with both hands on the wheel:" },
+    { t: 'p', text: "“There’s a tomorrow. I’d like that understood.” The key went in. “I haven’t decided when it is.”" },
+    { t: 'p', text: "She pulled the door shut. The starter ground, thought better of it, and caught on the second try. He took his arms off her roof." },
+    { t: 'p', text: "She did not say his name to the windshield. He stood there and noticed the exact place in the air where it would have gone." },
+    { t: 'p', text: "The Saab backed out, hands at ten and two, and it was only as the car swung that he saw what was still on it. He got as far as lifting a hand. A thousand and seventeen pages in binder clips slid down the slope of the canvas, bounced once off the trunk, and landed flat in the empty space with a slap like a dropped phone book." },
+    { t: 'p', text: "The brake lights did not come on. Possibly she hadn’t seen. He did not think there was a great deal she didn’t see." },
+    { t: 'p', text: "So the health care bill lay face-up in a parking space, which was more or less where the country had left it." },
+    { t: 'p', text: "He picked it up. It was heavier than paper had a right to be. Under the lot light the top sheet was four colors of highlighter, and down every margin, tiny and slanted, like grass in wind, was her. He had only ever seen that hand an inch at a time. Here it was by the yard: arrows, page numbers, a question mark with a box drawn around it, one word underlined so hard it had gone through." },
+    { t: 'p', text: "He did not mean to read any of it. One got in anyway, where the stack fell open at a pink tab, beside Section 246:" },
+    { t: 'p', text: "*They will lie about this. Check Wednesday.*" },
+    { t: 'p', text: "It was Wednesday. They had. She’d had the page marked two days before a man from South Carolina opened his mouth, and she had still sat on that windowsill tonight and turned to it like anyone else." },
+    { t: 'p', text: "He squared the pages against his chest, the way she had squared them on the roof. Two weeks ago she had left him a cup he couldn’t drink. Now he had a thousand pages of her handwriting, and no number, and no rule that covered it, and a tomorrow she hadn’t decided on." },
+    { t: 'p', text: "Past the cars, through the lobby glass, there was a desk with a light over it. He stood in the lot a little longer than the walk required. Then he went toward the light, carrying the bill, the way he’d have carried anything." }
+  ],
+  next: 'desk_close'
+});

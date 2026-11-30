@@ -75,3 +75,5 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - WES IN BED: keep his early carefulness as CHARACTER (fear of his own hands, not a consent device); partners can tease it; it fades with comfort. WITH CAROLINE (when they finally start sleeping together, Era 3): she never wants him careful. She provokes and baits him out of it; she likes him rough and angry because she trusts him completely and knows he won't hurt her beyond what she wants. This is core to their dynamic. (Not before the room's Era timing.)
 - MORE WES + CAROLINE TIME: the bad-idea friendship that is clearly covering something else should get more screen time and blossom. Cutaway count: room decides per story.
 - FEATURE MORE: Floor crew + Isaiah; Caroline's girls (Bernie, Ruth Ann, Whitney, Kasia).
+
+- S1E02 "Citation Needed" aired: 21 scenes, forks e2c4_seminar × e2c9_rule4 (6 paths), 9-10 majors/path, ~30.4k words/path. Showrunner calls: Isaiah's "You want to teach. Don't lie." stays (a guess Wes never confirms; Caroline is still the only one he TOLD). Bowers line → "a week ago Saturday". Cut the "recite it in ten years" future-narrator line.

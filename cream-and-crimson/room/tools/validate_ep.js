@@ -1,12 +1,37 @@
-// usage: node validate_ep.js <episode.js> [majorIds comma list] [sims per fork path]
+// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>] [--no-prior]
+//   e.g. node room/tools/validate_ep.js game/episodes/s1e02.js
 // Structural validator for a CC.registerEpisode file. Static checks + simulated playthroughs
 // (fork choices enumerated, inline choices sampled) using the engine's own block semantics.
-const fs = require('fs'), vm = require('vm');
-const file = process.argv[2] || __dirname + '/../../game/episodes/s1e01.js';
-const MAJOR = new Set((process.argv[3] || 'c01_dock,c02_hand,c03_wrist,c06_guesses,c07_argument,c08_deserved,c09_herq,c09b_hisq,c10_texts,c11_last').split(','));
-const SIMS = +(process.argv[4] || 400);
-let EP; vm.runInNewContext(fs.readFileSync(file, 'utf8'), { CC: { registerEpisode: e => EP = e } });
+// Forks = choices whose options lead to different scenes (auto-detected). Earlier episodes (from manifest.js in the
+// same folder, by season/number) are loaded so cross-episode chose()/flags/cast resolve as they do in the engine
+// (engine keeps stats/flags/history/cast across episodes). Each simulated run first plays the earlier episodes with
+// random choices (so the recap/conds are exercised against many saves); with a canon save (auto: room/story/
+// save_after_<prev id>.md, or --save=) the canon path is also reported, forcing the earlier episodes' choices by tag.
+const fs = require('fs'), vm = require('vm'), path = require('path');
+const argv = process.argv.slice(2), opts = argv.filter(a => a.startsWith('--')), pos = argv.filter(a => !a.startsWith('--'));
+const optVal = k => { const o = opts.find(a => a.startsWith('--' + k + '=')); return o ? o.slice(k.length + 3) : null; };
+const file = path.resolve(pos[0] || __dirname + '/../../game/episodes/s1e01.js');
+const DEFAULT_MAJORS = {
+  s1e01: 'c01_dock,c02_hand,c03_wrist,c06_guesses,c07_argument,c08_deserved,c09_herq,c09b_hisq,c10_texts,c11_last',
+  s1e02: 'e2c1_ruthann,e2c2_first,e2c3_ring,e2c4_seminar,e2c5_pyle,e2c6_eku,e2c7_youlie,e2c8_option,e2c9_rule4,e2c10_hisq'
+};
+const SIMS = +(pos[2] || 400);
+const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
+const EP = loadEp(file);
 if (!EP) { console.log('FAIL: no registerEpisode'); process.exit(1); }
+const MAJOR = new Set((pos[1] && pos[1] !== '-' ? pos[1] : (DEFAULT_MAJORS[EP.id] || '')).split(',').filter(Boolean));
+/* ---------- earlier episodes (cross-episode continuity) ---------- */
+const PRIOR = [];
+if (!opts.includes('--no-prior')) {
+  const dir = path.dirname(file); let man = [];
+  try { vm.runInNewContext(fs.readFileSync(path.join(dir, 'manifest.js'), 'utf8'), { CC: { manifest: l => man = l } }); } catch (e) { }
+  const key = e => (e.season ?? 1) * 1000 + (e.number ?? 0);
+  for (const m of man.filter(m => !m.hidden && m.id !== EP.id && key(m) < key(EP)).sort((a, b) => key(a) - key(b))) {
+    const f = path.join(dir, m.file || m.id + '.js');
+    if (!fs.existsSync(f)) { console.log('NOTE: earlier episode file missing: ' + f); continue; }
+    const pe = loadEp(f); if (pe) PRIOR.push(pe);
+  }
+}
 const S = EP.scenes, ids = Object.keys(S);
 const errs = [], warns = [];
 const E = m => errs.push(m), W = m => warns.push(m);
@@ -49,7 +74,21 @@ function scan(arr, sid, path) {
 for (const id of ids) { const sc = S[id]; if (sc.next) targets.push([sc.next, id + ' next']); scan(sc.blocks, id, ''); }
 if (!S[EP.start]) E(`start scene ${EP.start} missing`);
 for (const [t, w] of targets) if (!S[t]) E(`${w}: target "${t}" does not exist`);
+// what earlier episodes contribute: choice ids (chose() reads the whole save history), flags, and castIntro'd cast
+// (the engine copies castIntro entries into the save's cast; phone-only ids of earlier episodes are NOT carried).
+const priorChoices = {}, priorFlags = new Set(), priorCast = {};
+for (const pe of PRIOR) {
+  const pc = {}; const sc = (arr, sid) => (arr || []).forEach(b => { if (!b) return;
+    if (b.t === 'set' && b.fx) Object.keys(b.fx.flag || {}).forEach(k => priorFlags.add(k));
+    if (b.t === 'if') { sc(b.then, sid); sc(b.else, sid); }
+    if (b.t === 'choice') { (pc[b.id] = pc[b.id] || []).push({ sid, n: (b.options || []).length, opts: b.options || [] }); (b.options || []).forEach(o => { if (o.fx) Object.keys(o.fx.flag || {}).forEach(k => priorFlags.add(k)); sc(o.blocks, sid); }); } });
+  for (const [id, scn] of Object.entries(pe.scenes)) sc(scn.blocks, id);
+  for (const [k, v] of Object.entries(pc)) priorChoices[k] = (priorChoices[k] || []).concat(v);
+  for (const c of pe.castIntro || []) priorCast[c] = (pe.cast && pe.cast[c]) || { name: c };
+  for (const [c, v] of Object.entries(pe.cast || {})) if (priorCast[c]) priorCast[c] = Object.assign({}, priorCast[c], v);
+}
 
+(EP.previously || []).forEach((x, i) => { if (x && typeof x === 'object') exprs.push([x.cond, `previously[${i}] cond`]); });
 // expressions compile
 const SAFE = new Set(['Math', 'Number', 'String', 'Boolean', 'Array', 'Object', 'JSON', 'parseInt', 'parseFloat', 'isNaN', 'undefined', 'NaN', 'Infinity']);
 const fnCache = new Map();
@@ -62,18 +101,19 @@ for (const [e, w] of exprs) {
   String(e).replace(/\b(?:f|flag)\[['"]([^'"]+)['"]\]/g, (m, f) => (flagsRead.add(f), m));
 }
 for (const [id, arg, w] of choseRefs) {
-  const c = choiceIds[id]; if (!c) { E(`${w}: chose('${id}') references a choice that does not exist`); continue; }
+  const c = choiceIds[id] || priorChoices[id]; if (!c) { E(`${w}: chose('${id}') references a choice that does not exist (this or an earlier episode)`); continue; }
   if (arg !== undefined) {
     const a = arg.trim();
     if (/^\d+$/.test(a)) { if (!c.some(x => +a < x.n)) E(`${w}: chose('${id}', ${a}) option index out of range`); }
     else { const s = a.replace(/^['"]|['"]$/g, '').toLowerCase(); if (!c.some(x => x.opts.some(o => String(o.text || '').toLowerCase() === s || String(o.tag || '').toLowerCase() === s))) E(`${w}: chose('${id}', ${a}) matches no option text/tag`); }
   }
 }
-for (const f of flagsRead) if (!flagsSet.has(f)) W(`flag "${f}" is read but never set in this episode`);
+for (const f of flagsRead) if (!flagsSet.has(f) && !priorFlags.has(f)) W(`flag "${f}" is read but never set in this or an earlier episode`);
+for (const id of Object.keys(choiceIds)) if (priorChoices[id]) W(`choice id ${id} also exists in an earlier episode (chose() reads the latest row)`);
 // choice id uniqueness: unique within a scene; same id across scenes allowed only if those scenes are never on the same path (checked in sims)
 for (const [cid, arr] of Object.entries(choiceIds)) { const bySc = {}; for (const x of arr) bySc[x.sid] = (bySc[x.sid] || 0) + 1; for (const [sid, n] of Object.entries(bySc)) if (n > 1) E(`choice id ${cid} used ${n}x in scene ${sid}`); }
 // phone names
-const cast = EP.cast || {};
+const cast = Object.assign({}, priorCast, EP.cast || {});
 for (const p of phoneIds) if (!cast[p] || !cast[p].name) E(`phone id "${p}" has no cast name`);
 for (const c of EP.castIntro || []) if (!cast[c] || !cast[c].name) E(`castIntro "${c}" has no cast entry`);
 for (const id of ids) if (S[id].pov && S[id].pov !== 'ensemble' && !(cast[S[id].pov] && cast[S[id].pov].name)) E(`${id}: pov "${S[id].pov}" has no cast name`);
@@ -122,9 +162,10 @@ function scope(st) {
 }
 const evalCond = (st, c) => { if (c === undefined || c === null || c === '') return true; try { return !!compile(String(c))(scope(st)); } catch (e) { return false; } };
 function applyFx(st, fx) { if (!fx) return; for (const [k, v] of Object.entries(fx.stat || {})) st.stats[k] = (+st.stats[k] || 0) + (+v || 0); for (const [k, v] of Object.entries(fx.setStat || {})) st.stats[k] = +v || 0; for (const [k, v] of Object.entries(fx.flag || {})) st.flags[k] = JSON.parse(JSON.stringify(v)); }
-function simulate(forced, rng) {
-  const st = makeState(); const run = { scenes: [], choices: [], words: 0, ended: false, err: null };
-  let scene = EP.start, steps = 0;
+function simulate(forced, rng, st0, ep) {
+  ep = ep || EP; const S = ep.scenes;
+  const st = st0 || makeState(); const run = { scenes: [], choices: [], words: 0, ended: false, err: null, st };
+  let scene = ep.start, steps = 0;
   outer: while (scene) {
     if (!S[scene]) { run.err = 'missing scene ' + scene; break; }
     if (run.scenes.includes(scene)) { run.err = 'scene revisited (loop?): ' + scene; break; }
@@ -146,12 +187,14 @@ function simulate(forced, rng) {
           const vis = (b.options || []).map((o, k) => ({ o, k })).filter(x => evalCond(st, x.o.cond));
           if (!vis.length) break;
           let pick;
-          if (forced[b.id] !== undefined) { pick = vis.find(x => x.k === forced[b.id]); if (!pick) { run.err = `forced option ${b.id}#${forced[b.id]} not visible`; break outer; } }
+          const fv = forced[b.id];
+          if (fv !== undefined) { pick = typeof fv === 'number' ? vis.find(x => x.k === fv) : vis.find(x => String(x.o.tag || '').toLowerCase() === String(fv).toLowerCase());
+            if (!pick) { run.err = `forced option ${b.id}#${fv} not visible`; run.forcedHidden = true; break outer; } }
           else pick = vis[Math.floor(rng() * vis.length)];
           if (run.choices.some(c => c.id === b.id)) run.err = run.err || `choice id ${b.id} encountered twice on one path`;
           run.choices.push({ id: b.id, k: pick.k, scene, major: MAJOR.has(b.id) });
           run.words += words(b.prompt) + words(pick.o.text);
-          st.history.push({ choiceId: b.id, option: pick.k, text: pick.o.text, tag: pick.o.tag || null });
+          st.history.push({ ep: ep.id, choiceId: b.id, option: pick.k, text: pick.o.text, tag: pick.o.tag || null });
           applyFx(st, pick.o.fx);
           if (pick.o.goto) { scene = pick.o.goto; continue outer; }
           if (pick.o.blocks && pick.o.blocks.length) { stack.push({ arr: pick.o.blocks, i: 0, then: pick.o.then || null }); break; }
@@ -167,26 +210,64 @@ function simulate(forced, rng) {
   return run;
 }
 let seed = 12345; const rng = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
-const fork1 = choiceIds['c06_guesses'] ? choiceIds['c06_guesses'][0].n : 1, fork2 = choiceIds['c10_texts'] ? choiceIds['c10_texts'][0].n : 1;
+// canon save (forces earlier episodes' choices by tag)
+let canon = null;
+if (PRIOR.length) {
+  const prev = PRIOR[PRIOR.length - 1];
+  const sf = optVal('save') || path.join(__dirname, '../story/save_after_' + prev.id + '.md');
+  if (fs.existsSync(sf) && PRIOR.length === 1) {
+    canon = {}; for (const m of fs.readFileSync(sf, 'utf8').matchAll(/^- (\S+) ([^:\n]+?):/gm)) canon[m[1]] = m[2].trim();
+  }
+}
+function priorState(forcedPrior) {
+  const st = makeState();
+  for (const pe of PRIOR) {
+    const r = simulate(forcedPrior || {}, rng, st, pe);
+    if (r.err) return { err: pe.id + ': ' + r.err };
+    st.history.push({ ep: pe.id, ended: true });
+  }
+  return { st };
+}
+// forks: choices whose options go to different scenes
+const forks = [];
+for (const [cid, arr] of Object.entries(choiceIds)) {
+  const x = arr[0]; const dest = new Set(x.opts.map(o => o.goto || o.then || '(stay)'));
+  if (dest.size > 1) forks.push({ id: cid, n: x.n });
+}
+const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
 const allSceneHits = new Set();
-for (let a = 0; a < fork1; a++) for (let c = 0; c < fork2; c++) {
-  const runs = []; for (let n = 0; n < SIMS; n++) runs.push(simulate({ c06_guesses: a, c10_texts: c }, rng));
+function runPath(label, forced, forcedPrior) {
+  const runs = []; let hidden = 0, priorErr = null;
+  for (let n = 0; n < SIMS; n++) {
+    const p = PRIOR.length ? priorState(forcedPrior) : { st: makeState() };
+    if (p.err) { priorErr = p.err; break; }
+    const r = simulate(forced, rng, p.st);
+    if (r.forcedHidden) { hidden++; continue; }
+    runs.push(r);
+  }
+  if (priorErr) { E(`${label}: earlier-episode simulation failed: ${priorErr}`); return; }
+  if (!runs.length) { W(`${label}: fork option never visible (${hidden} sims)`); return; }
   const bad = runs.filter(r => r.err || !r.ended || r.implicit);
-  if (bad.length) E(`path c06=${a} c10=${c}: ${bad.length}/${runs.length} sims failed: ${bad[0].err || (bad[0].implicit ? 'implicit end (no end block)' : 'did not end')}`);
+  if (bad.length) E(`path ${label}: ${bad.length}/${runs.length} sims failed: ${bad[0].err || (bad[0].implicit ? 'implicit end (no end block)' : 'did not end')}`);
   runs.forEach(r => r.scenes.forEach(s => allSceneHits.add(s)));
   const ws = runs.map(r => r.words).sort((x, y) => x - y);
   const chIds = [...new Set(runs.flatMap(r => r.choices.map(c => c.id)))];
   const majors = runs.map(r => r.choices.filter(c => c.major).length), totals = runs.map(r => r.choices.length);
-  report.push({ path: `c06=${a} x c10=${c}`, scenes: runs[0].scenes.join(' > '), choices: chIds.map(i => MAJOR.has(i) ? i + '*' : i).join(' '),
+  const scenesSeen = [...new Set(runs.map(r => r.scenes.join(' > ')))];
+  report.push({ path: label + (hidden ? ` (${hidden} sims skipped: fork option hidden on that save)` : ''), scenes: scenesSeen.join('\n            | '), choices: chIds.map(i => MAJOR.has(i) ? i + '*' : i).join(' '),
     major: `${Math.min(...majors)}-${Math.max(...majors)}`, total: `${Math.min(...totals)}-${Math.max(...totals)}`,
     words: `min ${ws[0]} / avg ${Math.round(ws.reduce((x, y) => x + y, 0) / ws.length)} / max ${ws[ws.length - 1]}` });
 }
+const fmtCombo = c => Object.entries(c).map(([k, v]) => `${k}=${v}`).join(' x ') || '(no forks)';
+for (const c of combos) runPath(fmtCombo(c) + (PRIOR.length ? ' [random earlier saves]' : ''), c, null);
+if (canon) for (const c of combos) runPath(fmtCombo(c) + ' [canon save]', c, canon);
 for (const id of ids) if (!allSceneHits.has(id)) W(`scene ${id} never visited in simulation`);
 let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text && b.t !== 'choice') allWords += words(b.text); (b.items || []).forEach(it => allWords += words(it.text)); if (b.t === 'if') { count(b.then); count(b.else); } if (b.t === 'choice') { allWords += words(b.prompt); (b.options || []).forEach(o => { allWords += words(o.text); count(o.blocks); }); } } })([].concat(...ids.map(i => S[i].blocks)));
 
 console.log(`EPISODE ${EP.id} "${EP.title}" — ${ids.length} scenes, ${Object.keys(choiceIds).length} choice ids, ${allWords} words written across all branches`);
 console.log(`start=${EP.start}  phone ids: ${[...phoneIds].join(', ')}`);
+console.log(`forks: ${forks.map(f => f.id + '(' + f.n + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices' : ''}`);
 console.log('\nPATHS (major choices marked *; inline choices sampled ' + SIMS + 'x per path)');
 for (const r of report) console.log(`- ${r.path}: major ${r.major}, total choices ${r.total}, words ${r.words}\n    scenes: ${r.scenes}\n    choices: ${r.choices}`);
 console.log(`\nERRORS (${errs.length})`); errs.forEach(e => console.log('  ' + e));

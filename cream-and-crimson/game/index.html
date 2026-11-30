@@ -1072,6 +1072,7 @@ function doChoice(b, sc, tok){
 }
 let choiceKey = null, curChoiceEl = null;
 function pick(b, sc, idx, pre){
+  clearUndoButtons();
   const opt = b.options[idx];
   const snap = pre || clone(state); snap.undo = null; state.undo = snap;
   applyFx(opt.fx, sc);
