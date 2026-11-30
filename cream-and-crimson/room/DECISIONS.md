@@ -69,3 +69,9 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Save read for next episode: ArtifactData get saves/canon (and episodeLog/canon__<epId>).
 - S1E01 "Off the Record" aired: 22 scenes, 10 major + 5 minor choices per path, ~29k words per path (double-length pilot). Regular episodes target ~13-16k words per path (45-60 min).
 - Starting stats are set by a silent set block at the top of cold_open.
+
+## Showrunner notes after S1E01 (user played it; loved Caroline, Dani, the ensemble)
+- EPISODE LENGTH: PILOT LENGTH for every episode (~27-30k words per path, ~2 hours). Supersedes the 13-16k target.
+- WES IN BED: keep his early carefulness as CHARACTER (fear of his own hands, not a consent device); partners can tease it; it fades with comfort. WITH CAROLINE (when they finally start sleeping together, Era 3): she never wants him careful. She provokes and baits him out of it; she likes him rough and angry because she trusts him completely and knows he won't hurt her beyond what she wants. This is core to their dynamic. (Not before the room's Era timing.)
+- MORE WES + CAROLINE TIME: the bad-idea friendship that is clearly covering something else should get more screen time and blossom. Cutaway count: room decides per story.
+- FEATURE MORE: Floor crew + Isaiah; Caroline's girls (Bernie, Ruth Ann, Whitney, Kasia).
