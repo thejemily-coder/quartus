@@ -92,3 +92,20 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 
 ## Showrunner note after S1E02 (summary in intimate scenes)
 - A summary stretch inside an intimate scene ("for two hours they did everything that wasn't the thing…") is allowed ONLY as a bridge into a fully drawn-out sex scene that follows. If it would be the scene's primary intimacy, it must be dramatized on the page, not summarized.
+
+## Whitney Blanton and Wes (showrunner, after S1E02): CANON, multi-season
+- **Order of the secret era:**
+  1. An early, on-and-off Whitney fling. Whitney uses Wes to hurt Caroline; she is observant and works out that Wes, not Reid, is Caroline's soft spot.
+  2. Whitney is the PRECISE reason Caroline kisses Wes, and then sleeps with him.
+  3. During the secret era, Wes has the girlfriend(s) he truly cheats on (the "betrayed" endings).
+  4. Late in the secret era, Whitney comes back and they form an honest ANTI-RELATIONSHIP. It is his last relationship before Caroline.
+- Earlier hookups and fling stretches with Whitney go wherever the room thinks they fit.
+- **The anti-relationship:**
+  - They admit to each other who they actually want: Caroline and Reid. Both are doing it to finally pry Caroline and Reid apart.
+  - Whitney KNOWS Wes is sleeping with Caroline. She doesn't care about that "cheating"; she'd sleep with Reid in a heartbeat and tells Wes so.
+  - It turns out to be healthy and affectionate, the best either has had in a long time. It is built entirely around getting someone else, which hurts them both, almost a self-inflicted hurt.
+- **Their fights** are never about cheating. They're about not being discreet enough. When Wes or Caroline gets noticed, it dishonors Whitney on Greek row, where social reputation is currency (more for her than for him). She is also angry when his fraternity treats Caroline as his girl more than her, for the same reason.
+- **Caroline's knowledge of the pact:** not set; the room decides, defaulting to her not knowing. She sees a real girlfriend, which is the point.
+- **Ending:** it works, and they part as allies. They aren't close afterward, because Whitney and Caroline still have their whole thing. They become quiet friends who remember their good times and the success of the plan. This is a stated exception to "Dani is the only ex who stays a friend": Dani is the only CLOSE one.
+- **Whether Whitney gets Reid:** the room decides, depending on Reid's sealed arc.
+- **Seeding:** start Whitney's quiet attention to Caroline and Wes in Season 1.
