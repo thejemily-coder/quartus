@@ -1,0 +1,43 @@
+PART('walk_jordan', {
+  title: "The Visigoths Are Across the Street",
+  location: "Fee Lane to North Jordan Avenue",
+  time: "Wed Aug 26, 2009 · 9:50 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The heat had not broken so much as lain down. The eight of them went down the middle of Fee Lane in a loose wedge, because it was Welcome Week and the street belonged to whoever was walking on it." },
+    { t: 'p', text: "Naveen walked half a step ahead, hands in his pockets, narrating low and even, like the voice-over on a nature program about them." },
+    { t: 'p', text: "“To your left, the stadium, where the student section leaves at halftime. Ahead, the library, which some of you will enter for the first time in December, and weep. I’ve lived here eighteen years. *Breaking Away* is a documentary to us. We are the Cutters. Respectfully, you are tourists.”" },
+    { t: 'p', text: "“Laugh,” Lincoln said under his breath, marking it in the air with one finger. “Small laugh. Local audience.”" },
+    { t: 'p', text: "Juice had taken his glasses off at the Briscoe doors and announced that he was a different person at parties, a person with no glasses. The theory held for almost a block. Then the sidewalk bent and Juice didn’t, and he walked straight into a hedge with the soft, complete sound of a man entering a hedge." },
+    { t: 'p', text: "Sully howled. Teo pulled him out by the collar without breaking stride, like a lifeguard who has done this before. Juice stood there with leaves in the best hair on the floor. “I’m fine. I was checking the depth.”" },
+    { t: 'p', text: "“*Laugh,*” said Lincoln." },
+    { t: 'p', text: "Isaiah walked backward in front of them all, sober, grinning like a man who had brought the whole bus to church. Tanner kept checking Dez’s text like a boarding pass. Wes walked at the back. He hadn’t decided to; it was where he always ended up, where he could see everybody at once." },
+    { t: 'if', cond: "f.sliceVow", then: [
+      { t: 'p', text: "“Carmel’s on assignment,” Sully told the street. “Desk girl wants a slice. If he comes back without it, she signs him out of the building forever.”" },
+      { t: 'p', text: "“She didn’t say that.”" },
+      { t: 'p', text: "“She said it with her *eyes*, Carmel.”" }
+    ] },
+    { t: 'p', text: "They turned west on Tenth, then onto North Jordan, and the music found them." },
+    { t: 'p', text: "It came one bar at a time, the way music does across a street: the bass, then the synths, then the whole sky announcing that tonight was going to be a good night. It sounded better at a distance, coming through trees, the way a lot of things do." },
+    { t: 'p', text: "On the left, the source: a brick giant from before the First World War, with a two-story white portico and columns thick as oaks, floodlit from the lawn like a courthouse in a movie. Every window lit. Bass through the walls hard enough to feel in his back teeth from the sidewalk. Polos and sundresses streaming up the steps under two gold letters on green: ΖΧ." },
+    { t: 'p', text: "“Boar house,” Sully breathed, like a pilgrim. Tanner looked at the portico the way other people look at the ocean." },
+    { t: 'p', text: "Wes looked the other way. He couldn’t have said why. Directly across Jordan stood a limestone house, older and lower, gone gray at the edges, with a deep porch along its whole width and a single yellow bulb by the door. The paint on the rail had given up in places. It looked like a house where people read." },
+    { t: 'p', text: "“Phi Lambda Nu,” said Naveen, following his eyes. “Brainy, broke. Cheapest dues on Jordan. They hate Zeta in a way that predates all of us.”" },
+    { t: 'p', text: "There were three of them on the porch, if you counted the dog." },
+    { t: 'p', text: "The dog was asleep on the top step, a long low old thing, basset in the ears and legs and Labrador everywhere else, belly-up like a dropped coat. Under the bulb, a senior in a tweed blazer over a T-shirt was reading a paperback with a coffee mug at his elbow, dressed in August for a different century, on purpose." },
+    { t: 'p', text: "The third was standing at the rail. Wiry, not tall, a high-and-tight growing out badly under a University of Kentucky cap, which in Bloomington was either a joke or a dare. He was eating sunflower seeds one at a time, splitting each shell with his front teeth and spitting it neat into the hedge, and watching the Zeta lawn. Not the party. The lawn: the steps, the side yard, the gravel lot, the street. The way you watch a perimeter." },
+    { t: 'p', text: "“Kentucky hat’s a senior,” Naveen said, much quieter. “Tackett. Army. He’s twenty-four. He doesn’t come to anything. Don’t stare.”" },
+    { t: 'p', text: "The man in the tweed looked up and took in the eight of them, the ironed shirts and the hedge leaves and the hope, the way a museum guard takes in a school group. He raised his mug, gravely." },
+    { t: 'p', text: "“Gentlemen. The Visigoths are across the street. Mind the gate.”" },
+    { t: 'p', text: "“Who’s the Visigoths?” said Sully." },
+    { t: 'p', text: "“Rome’s problem,” said Wes, before he could stop himself, and the man in the tweed looked at him with brief interest, like a reader who has found a name in a footnote." },
+    { t: 'p', text: "Then the pack was crossing toward the light, Isaiah leading, Tanner half a step behind like a kid in line for a ride. Without deciding to, he went up the walk and dropped into a catcher’s squat at the foot of the steps, heels down, forearms on his knees, the way he’d sat behind a plate ten thousand times, and put his hand out to the dog." },
+    { t: 'p', text: "The dog opened one eye, considered him, and rolled the necessary two inches to put an ear under his fingers. It groaned like an old man getting into a bath." },
+    { t: 'p', text: "Up on the porch, the man in the Kentucky cap had stopped watching the Zeta lawn." },
+    { t: 'p', text: "He was watching Wes. First the knees: how he’d dropped, how he was balanced. Then the hands, the right one in the dog’s ear. Then the face, for a while. He said nothing. He split a seed and spat the shell into the hedge." },
+    { t: 'p', text: "“Carmel!” Sully, from the middle of Jordan. “*Boar house!*”" },
+    { t: 'p', text: "Wes gave the dog one more scratch and stood. Nobody on the porch said goodbye, and neither did he. He crossed toward the floodlights, and behind him the yellow bulb stayed on." }
+  ],
+  next: 'zeta_party'
+});

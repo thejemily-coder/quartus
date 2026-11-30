@@ -1,0 +1,93 @@
+PART('zeta_party', {
+  title: "Clockwise",
+  location: "Zeta Chi · the portico, the main floor, the Den",
+  time: "Wed Aug 26, 2009 · 10:15 PM",
+  pov: 'wes',
+  heat: 1,
+  blocks: [
+    { t: 'p', text: "The door was open because nobody had been able to close it since nine. A sophomore with a shaved head and a Lawrence North Basketball shirt stood in it like a bouncer who had been told to be nice, and when he saw Isaiah his whole face went off like a camera flash." },
+    { t: 'p', text: "“*Booker!*”" },
+    { t: 'p', text: "“Dez!”" },
+    { t: 'p', text: "They hugged the way AAU boys hug, a collision that turns into a back-slap that turns into a headlock. Dez Fuller looked over Isaiah’s shoulder at the seven of them on the steps, the ironed shirts and the hedge leaf still in Juice’s hair, and counted with one finger. “These all yours?”" },
+    { t: 'p', text: "“Every one. I vouch.”" },
+    { t: 'p', text: "“Then get in here before somebody cards you.” He stood aside and swept an arm at the house like a man presenting a car. Behind him, loud enough to be a policy, Asher Roth was telling four hundred people that he loved college." },
+    { t: 'p', text: "Inside, the Zeta Chi house was hunter green and gold and a hundred degrees. A crowned boar glared down from over the mantel, tusks varnished, wearing a pair of somebody’s Ray-Bans. Pledge paddles hung framed down the hall, decades of them, the oldest ones gone black with handling. Composites of every class since Truman watched from the walls. The air was beer and Axe and lemon wood polish and four hundred bodies in August, and a box fan in a window was losing to all of it with dignity." },
+    { t: 'p', text: "Wes found the exits the way other people find the bathroom. The front door behind him. A kitchen through a swinging door to the left. At the back of the main hall, past the class of 1988, a steel fire door propped open three inches with a brick. He didn’t decide to know that. He just knew it, and then he was holding a red cup of Keystone Light somebody had put in his hand, and the house closed over them like water." },
+    { t: 'p', text: "“That’s Reid,” said Dez, at Isaiah’s ear, nodding across the room. “Social chair. He’s gonna be president. Watch him. It’s like a nature show.”" },
+    { t: 'p', text: "Wes watched him." },
+    { t: 'p', text: "Tall, sandy, sunburned across the nose like he’d spent the summer on a boat and the boat had loved him. A white polo, Sperrys, no socks. He was working the room clockwise, and he was very good at it. He stopped at Dez’s elbow on the way past and said, “Tell Keisha the bracelet was a hit, she has taste,” and was gone before Dez could answer. A freshman held out a phone to him with a look of pure apology, and Reid took it without breaking stride and said into it, “Big man! How’s Little League? No, he’s doing great, he’s a legend here already,” and gave it back. A girl in a sundress was looking around for the keg with an empty cup, and Reid filled it from the pitcher in his other hand before she’d finished looking, and said, “You’re welcome, I’m Reid,” and she laughed like she’d known him for years." },
+    { t: 'p', text: "Thirty seconds. Three people. The smile arrived about half a second before he did, every time, so that by the time Reid got to you, you were already smiling back." },
+    { t: 'p', text: "“Oh, I like that guy,” said Sully, with real despair." },
+    { t: 'p', text: "Wes did too. He looked for the trick in it and couldn’t find one." },
+    { t: 'p', text: "At the foot of the main staircase, a man was standing with two older men who had alumni written all over them: golf tans, wedding rings, polos tucked in. He was maybe twenty-two and wore a fleece in August, which took commitment, with a little flag pin on the chest. He held a glass, not a cup. He was talking with his free hand open, palm up, and the alumni were nodding the way people nod at a fish fry when the man running for something comes by their table. Wes looked at him for a second, and the man looked back for exactly as long, pleasantly, and then the crowd moved and he was gone." },
+    { t: 'p', text: "The floor scattered the way a break scatters a rack. Sully went for the Den stairs, where the bar was rumored to be, with the purpose of a man returning to his homeland. Juice went toward a girl who was being nice to him and did not yet know about the hedge. Tanner saw a circle of Kelley juniors near the mantel talking about the Fed and slid into it like a salmon going home. Naveen announced that he was going to stand in the kitchen and aggregate. Teo found a wall with a sightline on the whole main room and put his back to it, and Lincoln went and stood next to Teo, because Teo was the best audience on the floor and Lincoln was working." },
+    { t: 'p', text: "Wes ended up on a wall too, near the staircase, half behind a ficus somebody had decorated with Mardi Gras beads. Through a doorway, a TV room he could just see into: a flat-screen on mute, CNN, the same photograph of Ted Kennedy they’d been running since morning, white hair and the Capitol behind him. Nobody in there was watching. Two guys were playing beer pong under it." },
+    { t: 'p', text: "Then he saw her." },
+    { t: 'p', text: "Across the room, in the exact center of a group of maybe ten people, stood a girl in pearls. Dark blonde, hair that had been told where to go and had gone. A wax jacket folded over one arm in this heat, like she was waiting for weather nobody else had been told about. Everyone around her was angled toward her the way plants angle toward a window. And she was not in it. He couldn’t have said how he knew. She was nodding, and she was listening, and some part of her was standing about four feet to the left." },
+    { t: 'p', text: "Reid came past on his circuit. Without stopping, his arm came around her waist and turned her ten degrees, toward a heavyset guy in a Colts jersey she apparently needed to meet. “My girl,” Reid said, to the Colts jersey." },
+    { t: 'p', text: "She laughed. It was a lovely laugh, silver, exactly the right length. Wes noticed that it stopped at her neck. Her shoulders didn’t move at all." },
+    { t: 'p', text: "He had no idea who she was. She looked up, across all of it, and for a second her eyes landed on the ficus, and on him. He looked away first." },
+    { t: 'p', text: "There were two girls with her who were not quite part of the group either. One was strawberry blonde in a high-school hoodie, FOREST PARK across the chest, in defiance of the temperature and possibly of God, eating pretzels out of a plastic bowl one at a time with the focus of a customs officer. The other was slight, no makeup, her long hair pinned up, holding a cup of something pink at arm’s length as if it might go off. She looked at the room like a map of a country she’d heard about in a sermon." },
+    { t: 'if', cond: "f.sliceVow", then: [
+      { t: 'p', text: "On the hall table by the staircase, six Papa John’s boxes lay open and gutted, not a crust among them. Wes made a note: find another box before he left. He’d promised." }
+    ] },
+    { t: 'p', text: "The DJ in the dining room found the song every DJ in America had been waiting all summer to find, and the Black Eyed Peas announced that tonight was going to be a good night. The whole first floor went up on its toes at once. Juice, across the room, had his arms in the air and was singing every word to a girl who was laughing at him in the good way." },
+    { t: 'p', text: "In the middle of it, Reid came back for his girl. He had a hand on the newel post of the staircase and was smiling up at the second floor like it was something he’d built." },
+    { t: 'p', text: "“Care. Come up for a sec, I want to show you what they did with the room.”" },
+    { t: 'p', text: "“I’ll wait down here.” She said it warmly, and fast. “Ruth Ann’s never been out past ten.”" },
+    { t: 'p', text: "“Is that true?” Reid asked the girl with the pink cup, delighted." },
+    { t: 'p', text: "“It’s ten-thirty,” the girl said, with wonder. “I’ve never seen ten-thirty from this side.”" },
+    { t: 'p', text: "Reid laughed, big and real, and pointed at her like she’d done a trick. The girl in pearls had come to stand beside the staircase. Her hand rested near the banister, an inch off the polished wood, and stayed there, not touching it. Reid kissed her temple, easy, the way you knock on a door you have a key to, and went up the stairs two at a time, alone." },
+    { t: 'p', text: "Wes saw it and didn’t see anything in it. Nobody would have. A girl who didn’t want to climb stairs in heels. He drank half his beer and listened to the strawberry blonde say, “Ruth Ann, these are the ones with salt on both sides, I did the research,” and Ruth Ann say, “Thank you, Bernie,” like she’d been handed a Bible." },
+    { t: 'card', kind: 'location', text: "The Den" },
+    { t: 'p', text: "Ten minutes later he went down for a refill, and the Den was a different country. Low ceiling, pool table, a bar built out of what looked like an old church pew, and more paddles, framed, under glass, the way other houses would hang diplomas. The floor was tacky in a way that made every step a small decision. Sully was at the bar explaining something to the keg with his entire body." },
+    { t: 'p', text: "The girl in pearls was at the foot of the Den stairs, talking to Dez, asking him something with her head tilted that was making Dez stand up very straight and tell her about his mother. Bernie and Ruth Ann had come down after the pretzels. Bernie had gone back up for more." },
+    { t: 'p', text: "Which was how Ruth Ann came to be alone by the pool table when a Zeta in a backward visor found her." },
+    { t: 'p', text: "He wasn’t a monster. He was a junior with a sunburned neck and a frat-tournament T-shirt and a big friendly voice, and he had his hand around her wrist, not hard. “Tour of the house,” he was saying. “C’mon. Everybody gets the tour. It’s like a rule. You can’t come to Zeta and not get the tour.”" },
+    { t: 'p', text: "“That’s very kind,” Ruth Ann said. She had not moved her feet. She was smiling, politely. “I think I’d rather stay where I was put.”" },
+    { t: 'p', text: "“Nobody puts anybody anywhere, that’s the point of college.” He laughed and pulled, gently, toward the back stairs. Her arm went straight. The pink drink slopped over her knuckles. She looked toward the Den stairs for Bernie, who wasn’t there." },
+    { t: 'p', text: "“Boom Boom Pow” came on. Somebody yelled. The bass came up through the floor into everybody’s shins." },
+    { t: 'p', text: "Wes stopped moving." },
+    { t: 'p', text: "Not all at once; it went out of him in order. His weight, which had been rocking from heel to heel all night with the music, settled and stayed. The cup that was on its way to his mouth stopped halfway there and did not go any farther. The fingers that had been drumming on his thigh went still. Around him the Den kept jumping, and he stood in the middle of it like a post in a river, and almost nobody noticed, because nobody notices the absence of a thing." },
+    { t: 'beat', text: "He was six feet away. He didn’t remember crossing the room." },
+    { t: 'p', text: "Only Ruth Ann, looking past the visor’s shoulder for Bernie, saw him arrive. She saw his face, and for one second she stopped pulling." },
+    { t: 'choice', id: 'c03_wrist', style: 'dialogue', prompt: "A Zeta’s hand on Ruth Ann’s wrist.", options: [
+      { tag: 'Push back', text: "“Hey, man. I think she’s leaving. I think you’re going to let her. I’d really like us both to have a good night.”",
+        fx: { stat: { 'wes.temper': 2, 'wes.rep': 1 }, flag: { wristLine: true }, log: "Asked a Zeta, politely, to let go of a freshman’s wrist." },
+        hint: "Something in you has gone very quiet.",
+        blocks: [
+          { t: 'p', text: "He said it pleasantly. He said it at the volume you’d use to ask someone to pass the salt, and somehow it went under the music instead of over it." },
+          { t: 'p', text: "Visor looked at him, and then at his cup, and then at the size of him, and decided to be amused. “Relax, bro.”" },
+          { t: 'p', text: "Something in Wes went lower and slower and very, very polite." },
+          { t: 'p', text: "“I am relaxed. I would like you to let go of her arm. Please.”" },
+          { t: 'p', text: "At his side, where nobody was looking, his left hand opened, all the way, and closed again. Slowly. Once." },
+          { t: 'p', text: "Visor let go. He couldn’t have told you why. He looked at his own hand like it had done it without him, laughed a little too high, said, “Okay, *okay*, Jesus, it’s a *tour*,” and went off toward the bar with his visor pulled down. Two guys by the pool table had stopped mid-shot and were watching Wes with their cues held up like flags. He didn’t look at them. He put his left hand in his pocket and kept it there." }
+        ] },
+      { tag: 'Deflect', text: "Find Dez. “Your brother’s got a freshman by the arm.”",
+        fx: { stat: { 'isaiah.bond': 1, 'wes.want': -1 }, log: "Got Dez to deal with a Zeta who grabbed a freshman." },
+        blocks: [
+          { t: 'p', text: "He made himself turn around. Dez was ten feet away at the foot of the stairs. Wes touched his elbow and said it low, and nodded at the pool table." },
+          { t: 'p', text: "Dez looked. His face closed like a shop. He crossed the floor without hurrying, put a hand flat on Visor’s chest, and said four words, none of them loud: “Pauly. Hands. Now. Thanks.”" },
+          { t: 'p', text: "Pauly’s hands came off. Pauly said, “Dude, I was giving her the *tour*,” and Dez said, “Give it to the keg,” and that was it. Nobody shouted. Nobody was touched again. It worked exactly the way it was supposed to." },
+          { t: 'p', text: "Wes watched it from six feet away with both hands in his pockets, and it worked, and he felt worse than if it hadn’t." }
+        ] },
+      { tag: 'Clever', text: "“Ruth Ann? Bernie’s looking for you. She said it’s urgent.”",
+        fx: { stat: { 'caroline.trust': 1 }, flag: { wristJob: true }, log: "Got Ruth Ann Yoder out of a bad tour with somebody else’s name." },
+        blocks: [
+          { t: 'p', text: "He’d heard both names upstairs. He used them now, easily, the way you’d tell a friend her ride was here, and he didn’t look at Visor at all. He looked at her, so that it was a message for her and nobody else." },
+          { t: 'p', text: "Ruth Ann seized it with both hands. “Oh! Oh, then I have to go. I’m so sorry. It’s urgent.” Her wrist slid out of Visor’s grip as if it had only ever been resting there." },
+          { t: 'p', text: "Visor shrugged, no harm, no foul, and turned around to find somebody else to be friendly to. Nobody had to be anything. A job had been handed to the right person, and she had taken it." }
+        ] }
+    ] },
+    { t: 'p', text: "Ruth Ann stood for a moment, rubbing her wrist with her thumb, the pink cup still in her other hand. Then she looked at Wes. It lasted about one second. There was gratitude in it, plain as a glass of water, and under the gratitude something else, something careful, the way you look at a horse that has stopped very suddenly in the road." },
+    { t: 'p', text: "“Thank you,” she said, very formally, as if she were signing for something. And she went up the Den stairs to find Bernie." },
+    { t: 'p', text: "At the foot of those stairs, the girl in pearls had watched all of it, from the first touch on the wrist to the last. Wes didn’t see her see it. He was looking at the floor." },
+    { t: 'if', cond: "has('wristJob')", then: [
+      { t: 'p', text: "If he had looked up he might have caught it: the corner of her mouth, going somewhere it hadn’t gone all night. Almost a smile. He had gone around instead of through." }
+    ] },
+    { t: 'p', text: "His pulse was going in his ears like a second song. The Den was too low and too hot and too full of other people’s breathing, and the bass had gotten into his teeth. He needed air. Not a window. Air." },
+    { t: 'p', text: "He knew exactly where the door was. He had known since he walked in." },
+    { t: 'p', text: "He went up the stairs and down the long hall, past the paddles and the composites, through four hundred people, toward the back, where a steel door stood propped open three inches with a brick, and through the gap the night was waiting, dark and a few degrees kinder and full of crickets." }
+  ],
+  next: 'fire_stairs_1'
+});

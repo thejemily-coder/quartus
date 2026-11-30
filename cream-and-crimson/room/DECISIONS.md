@@ -62,3 +62,9 @@ Wes's Briscoe roommate + floor crew; Caroline's pledge-class circle (best friend
 
 ## Spoiler policy
 User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arcs, set pieces, mystery premise at high level). Episode beat sheets, branch maps, twists, reveals stay SEALED in the room. Mystery flavor: ROOM DECIDES (may braid threads: Zeta hazing night, mothers' 1984-87 case, etc.).
+
+## Production
+- LIVE GAME: https://claude.ai/artifact/HE5ayESAQzUhUTNz2sEaKg (publish game/index.html with files episodes/*.js, capabilities {db:{}}). Every new episode: add PART files under room/drafts/<ep>/, header, assemble (room/tools/assemble.js), validate (room/tools/validate_ep.js), add to manifest, republish SAME file path / URL.
+- Save read for next episode: ArtifactData get saves/canon (and episodeLog/canon__<epId>).
+- S1E01 "Off the Record" aired: 22 scenes, 10 major + 5 minor choices per path, ~29k words per path (double-length pilot). Regular episodes target ~13-16k words per path (45-60 min).
+- Starting stats are set by a silent set block at the top of cold_open.

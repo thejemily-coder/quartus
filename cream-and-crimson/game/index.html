@@ -578,7 +578,7 @@ function lite(text){
 const smart = t => String(t ?? '').replace(/(^|[\s(\[{\u2014\u2013-])"/g,'$1\u201c').replace(/"/g,'\u201d').replace(/(^|[\s(\[{\u2014\u2013-])'/g,'$1\u2018').replace(/'/g,'\u2019');
 const prose = t => lite(smart(t));
 const fmt = t => prose(interp(t));
-const quoted = t => /^["\u201c\u2018']/.test(String(t||'').trim()) ? prose(t) : '\u201c' + prose(t) + '\u201d';
+const quoted = t => /^["\u201c\u2018']/.test(String(t||'').trim()) ? prose(t) : '<em>' + prose(t) + '</em>';
 
 /* ================= NAMES ================= */
 function castInfo(id){
@@ -649,7 +649,7 @@ async function initDb(){
   try{
     if(!window.claude || typeof window.claude.use !== 'function'){ setSync('local'); return; }
     setSync('connecting');
-    db = await Promise.race([ window.claude.use('db'), sleep(6000).then(()=>null) ]).catch(()=>null);
+    db = await Promise.race([ window.claude.use('db'), sleep(10000).then(()=>null) ]).catch(()=>null);
     if(!db){ setSync('local'); return; }
     const snap = await db.doc('saves/' + SLOT).get();
     let remote = snap && snap.exists ? snap.data() : null;
@@ -1393,7 +1393,8 @@ const ICONS = {
   web:`<svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="12" fill="#fff"/><path d="M17 7l3 10-3 10-3-10z" fill="#d22"/></svg>`,
   mail:`<svg viewBox="0 0 34 34"><rect x="4" y="9" width="26" height="17" rx="2" fill="#fff"/><path d="M4.5 10l12.5 9 12.5-9" stroke="#7a8aa5" stroke-width="1.6" fill="none"/></svg>`
 };
-const icon = (k, bg, label, badge, act) => `<button class="ic" ${act ? `data-app="${act}"` : 'tabindex="-1"'}><i style="background:${bg}">${ICONS[k]}</i>${label}${badge ? `<span class="bd">${badge}</span>` : ''}</button>`;
+function calIcon(){ const m = /\b(\d{1,2}),\s*\d{4}/.exec(sceneTimeStr() || ''); return m ? ICONS.cal.replace('>20<', '>' + m[1] + '<') : ICONS.cal; }
+const icon = (k, bg, label, badge, act) => `<button class="ic" ${act ? `data-app="${act}"` : 'tabindex="-1"'}><i style="background:${bg}">${k === 'cal' ? calIcon() : ICONS[k]}</i>${label}${badge ? `<span class="bd">${badge}</span>` : ''}</button>`;
 let browserOwner = 'wes', smsUnread = 0;
 function owners(){ const s = new Set(['wes']); Object.values(state.phone.threads).forEach(t=>s.add(t.owner)); state.phone.calls.forEach(c=>s.add(c.owner)); return [...s]; }
 function openBrowser(threadKey){
