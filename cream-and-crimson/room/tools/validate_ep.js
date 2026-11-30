@@ -1,4 +1,4 @@
-// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>] [--no-prior]
+// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>[,<save.md>...]] [--no-prior]
 //   e.g. node room/tools/validate_ep.js game/episodes/s1e02.js
 // Structural validator for a CC.registerEpisode file. Static checks + simulated playthroughs
 // (fork choices enumerated, inline choices sampled) using the engine's own block semantics.
@@ -13,7 +13,8 @@ const optVal = k => { const o = opts.find(a => a.startsWith('--' + k + '=')); re
 const file = path.resolve(pos[0] || __dirname + '/../../game/episodes/s1e01.js');
 const DEFAULT_MAJORS = {
   s1e01: 'c01_dock,c02_hand,c03_wrist,c06_guesses,c07_argument,c08_deserved,c09_herq,c09b_hisq,c10_texts,c11_last',
-  s1e02: 'e2c1_ruthann,e2c2_first,e2c3_ring,e2c4_seminar,e2c5_pyle,e2c6_eku,e2c7_youlie,e2c8_option,e2c9_rule4,e2c10_hisq'
+  s1e02: 'e2c1_ruthann,e2c2_first,e2c3_ring,e2c4_seminar,e2c5_pyle,e2c6_eku,e2c7_youlie,e2c8_option,e2c9_rule4,e2c10_hisq',
+  s1e03: 'e3c1_door,e3c2_kincaid,e3c3_warsaw,e3c4_kyle,e3c5_jackass,e3c6_whatarewe,e3c7_debate,e3c8_tack,e3c9_semicolon,e3c10_hisq'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
@@ -211,13 +212,23 @@ function simulate(forced, rng, st0, ep) {
 }
 let seed = 12345; const rng = () => (seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648;
 // canon save (forces earlier episodes' choices by tag)
-let canon = null;
+// One save file per earlier episode (room/story/save_after_<id>.md), or --save=a.md,b.md. Two line formats:
+//   "- c06_guesses Concede: ..."                        (E1 style: forced by tag)
+//   "- `e2c9_rule4` (lot_game) option 1 [Accept]: ..."   (E2 style: forced by option index)
+// Canon mode needs a save for EVERY earlier episode; choices are forced in all of them.
+let canon = null; const canonFiles = [];
 if (PRIOR.length) {
-  const prev = PRIOR[PRIOR.length - 1];
-  const sf = optVal('save') || path.join(__dirname, '../story/save_after_' + prev.id + '.md');
-  if (fs.existsSync(sf) && PRIOR.length === 1) {
-    canon = {}; for (const m of fs.readFileSync(sf, 'utf8').matchAll(/^- (\S+) ([^:\n]+?):/gm)) canon[m[1]] = m[2].trim();
-  }
+  const given = optVal('save') ? optVal('save').split(',') : null;
+  const files = given || PRIOR.map(pe => path.join(__dirname, '../story/save_after_' + pe.id + '.md'));
+  if (files.every(f => fs.existsSync(f))) {
+    canon = {};
+    const known = new Set(Object.keys(priorChoices));
+    for (const sf of files) {
+      const txt = fs.readFileSync(sf, 'utf8'); canonFiles.push(path.basename(sf));
+      for (const m of txt.matchAll(/^- `(\w+)` \([^)]*\) option (\d+)/gm)) canon[m[1]] = +m[2];
+      for (const m of txt.matchAll(/^- ([a-z]\w*) ([^:\n]+?):/gm)) if (known.has(m[1]) && canon[m[1]] === undefined) canon[m[1]] = m[2].trim();
+    }
+  } else W('canon save mode off: missing ' + files.filter(f => !fs.existsSync(f)).join(', '));
 }
 function priorState(forcedPrior) {
   const st = makeState();
@@ -234,14 +245,25 @@ for (const [cid, arr] of Object.entries(choiceIds)) {
   const x = arr[0]; const dest = new Set(x.opts.map(o => o.goto || o.then || '(stay)'));
   if (dest.size > 1) forks.push({ id: cid, n: x.n });
 }
+// flag-driven forks: a choice whose options set different values of a flag that an `if` reads to pick a goto
+// (e.g. e3c3_warsaw sets f.warsaw; tailgate_kyle later branches on it to ray_dock / two_days)
+const routeFlags = new Set();
+(function rf(arr) { for (const b of arr || []) {
+  if (b.t === 'if') { const g = x => (x || []).some(c => c && c.t === 'goto'); if (g(b.then) || g(b.else)) String(b.cond).replace(/\b(?:f|flag)\.([A-Za-z_$][\w$]*)|has\(\s*['"]([^'"]+)['"]\s*\)|\b(?:f|flag)\[['"]([^'"]+)['"]\]/g, (m, a, c, d) => (routeFlags.add(a || c || d), m)); rf(b.then); rf(b.else); }
+  if (b.t === 'choice') (b.options || []).forEach(o => rf(o.blocks)); } })([].concat(...ids.map(i => S[i].blocks || [])));
+for (const [cid, arr] of Object.entries(choiceIds)) {
+  if (forks.some(f => f.id === cid)) continue; const x = arr[0];
+  for (const fl of routeFlags) { const vals = new Set(x.opts.map(o => JSON.stringify(((o.fx || {}).flag || {})[fl]))); if (vals.size > 1) { forks.push({ id: cid, n: x.n, flag: fl }); break; } }
+}
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
 const allSceneHits = new Set();
 function runPath(label, forced, forcedPrior) {
-  const runs = []; let hidden = 0, priorErr = null;
+  const runs = [], recaps = []; let hidden = 0, priorErr = null;
   for (let n = 0; n < SIMS; n++) {
     const p = PRIOR.length ? priorState(forcedPrior) : { st: makeState() };
     if (p.err) { priorErr = p.err; break; }
+    const recap = (EP.previously || []).filter(x => typeof x === 'string' || evalCond(p.st, x.cond)).length; recaps.push(recap);
     const r = simulate(forced, rng, p.st);
     if (r.forcedHidden) { hidden++; continue; }
     runs.push(r);
@@ -256,7 +278,7 @@ function runPath(label, forced, forcedPrior) {
   const majors = runs.map(r => r.choices.filter(c => c.major).length), totals = runs.map(r => r.choices.length);
   const scenesSeen = [...new Set(runs.map(r => r.scenes.join(' > ')))];
   report.push({ path: label + (hidden ? ` (${hidden} sims skipped: fork option hidden on that save)` : ''), scenes: scenesSeen.join('\n            | '), choices: chIds.map(i => MAJOR.has(i) ? i + '*' : i).join(' '),
-    major: `${Math.min(...majors)}-${Math.max(...majors)}`, total: `${Math.min(...totals)}-${Math.max(...totals)}`,
+    major: `${Math.min(...majors)}-${Math.max(...majors)}`, recap: (EP.previously || []).length ? `${Math.min(...recaps)}-${Math.max(...recaps)}` : '-', total: `${Math.min(...totals)}-${Math.max(...totals)}`,
     words: `min ${ws[0]} / avg ${Math.round(ws.reduce((x, y) => x + y, 0) / ws.length)} / max ${ws[ws.length - 1]}` });
 }
 const fmtCombo = c => Object.entries(c).map(([k, v]) => `${k}=${v}`).join(' x ') || '(no forks)';
@@ -267,9 +289,9 @@ let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text
 
 console.log(`EPISODE ${EP.id} "${EP.title}" — ${ids.length} scenes, ${Object.keys(choiceIds).length} choice ids, ${allWords} words written across all branches`);
 console.log(`start=${EP.start}  phone ids: ${[...phoneIds].join(', ')}`);
-console.log(`forks: ${forks.map(f => f.id + '(' + f.n + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices' : ''}`);
+console.log(`forks: ${forks.map(f => f.id + '(' + f.n + (f.flag ? ', via flag ' + f.flag : '') + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices from ' + canonFiles.join(' + ') : ''}`);
 console.log('\nPATHS (major choices marked *; inline choices sampled ' + SIMS + 'x per path)');
-for (const r of report) console.log(`- ${r.path}: major ${r.major}, total choices ${r.total}, words ${r.words}\n    scenes: ${r.scenes}\n    choices: ${r.choices}`);
+for (const r of report) console.log(`- ${r.path}: major ${r.major}, total choices ${r.total}, recap lines ${r.recap}, words ${r.words}\n    scenes: ${r.scenes}\n    choices: ${r.choices}`);
 console.log(`\nERRORS (${errs.length})`); errs.forEach(e => console.log('  ' + e));
 console.log(`WARNINGS (${warns.length})`); warns.forEach(w => console.log('  ' + w));
 process.exit(errs.length ? 1 : 0);

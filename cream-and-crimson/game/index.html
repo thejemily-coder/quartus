@@ -589,7 +589,7 @@ function castInfo(id){
 }
 const nameOf = id => (castInfo(id)?.name) || titleCase(id);
 const shortName = id => nameOf(id).split(' ')[0];
-function initials(n){ return String(n||'?').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase(); }
+function initials(n){ return String(n||'?').split(/\s+/).map(w=>w.replace(/^["“”‘’'(]+/,'')).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase() || '?'; }
 function hue(n){ let h=0; for(const c of String(n)) h = (h*31 + c.charCodeAt(0)) >>> 0; return h % 360; }
 
 /* ================= PERSISTENCE ================= */

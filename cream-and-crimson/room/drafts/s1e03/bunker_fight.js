@@ -1,0 +1,52 @@
+PART('bunker_fight', {
+  title: "Service Project",
+  location: "The Phi Lambda Nu house · the bunker",
+  time: "Tue Sep 22, 2009 · 5:15 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'set', fx: { flag: { colinKnowsTack: true } } },
+    { t: 'p', text: "Tack said “It’s open” before Wes knocked, which meant he had heard him come down the back hall, and then stand outside for a count of ten deciding how to put it." },
+    { t: 'p', text: "The bunker had been a pantry, back when the house had a cook: one window over the alley the size of a cereal box, shelves floor to ceiling on the long wall. Tack had made the shelves a barracks. Six gray T-shirts in squares you could have leveled a table with. A geology text as thick as a cinder block. The Razr, battery taped. A coffee can of sunflower seeds. On the clock radio, low, Dwight Yoakam, the only man Tack let talk in here uninterrupted." },
+    { t: 'p', text: "On the top shelf, by itself, a photograph lay face-down. It was an unframed drugstore print, and it had curled the way drugstore prints curl, so that one corner lifted off the wood. In the inch the corner showed, there was a hand. Small. Holding on to a fistful of somebody’s shirt." },
+    { t: 'p', text: "Wes did not look at it a second time." },
+    { t: 'p', text: "Tack was on the cot with his back to the wall and the book open on his knees. He did not get up. “You know what an A4LD is, Catcher?”" },
+    { t: 'p', text: "“No.”" },
+    { t: 'p', text: "“It’s the transmission Ford put in my truck. Four-speed automatic. They built it in a spirit of optimism.” He turned a page he wasn’t reading. “Third gear goes first. Then the rest goes to keep third company. I got a man in Ellettsville’ll put one in for four hundred if I pull the old one myself. Can’t pull it in a gravel driveway on one jack stand somebody’s granddaddy bought in 1971. So she sits.” He looked up. “You didn’t come back here about my truck.”" },
+    { t: 'p', text: "“No.”" },
+    { t: 'p', text: "Wes did it the way he did everything he had decided on: plainly, and once. He took out his wallet. Three twenties came out of it, which left a single and a folded square of paper he did not take out. He set the twenties on the shelf by the T-shirts." },
+    { t: 'p', text: "“I’ve got more than I need this month,” he said. “It’s not a loan.”" },
+    { t: 'p', text: "Tack looked at the money as if it had been set on fire on his shelf. His voice was the softest thing in the house, and very even." },
+    { t: 'p', text: "“Pick that up.”" },
+    { t: 'p', text: "“Tack—”" },
+    { t: 'p', text: "“*Wesley.* Pick it up.”" },
+    { t: 'p', text: "He picked it up. Only one person at this school had called him that, and she had said it like a dare. From Tack it landed like a hand flat on a table." },
+    { t: 'p', text: "Tack shut the book. He still didn’t stand. It was not going to be loud; Wes understood that, and understood that loud would have been easier." },
+    { t: 'p', text: "“I’m not your service project, Catcher. I been hungrier than this in better company. I got a check coming from the United States government, and when it comes I’m gonna eat a steak in front of you. Bone-in. Slow.”" },
+    { t: 'p', text: "“When’s it coming?”" },
+    { t: 'p', text: "“It’s coming.”" },
+    { t: 'p', text: "“That’s not a date.”" },
+    { t: 'p', text: "Tack looked at him for a long time. Somewhere in the walls the radiator knocked twice and thought better of it." },
+    { t: 'p', text: "“No,” he said. “It ain’t.”" },
+    { t: 'if', cond: "f.debate === 'people'", then: [
+      { t: 'p', text: "“Somebody always decides,” Tack said. “That’s what you told thirty men in my basement last night. This you deciding? About me?”" },
+      { t: 'p', text: "“It’s me noticing.”" },
+      { t: 'p', text: "“Noticing’s free. That there cost sixty dollars.”" }
+    ], else: [
+      { t: 'p', text: "“How long you been counting my plates?”" },
+      { t: 'p', text: "“Since Thursday.”" },
+      { t: 'p', text: "“Thursday.” Tack nodded, checking the figure against his own. “Took you a week to come down the hall. You don’t rush.”" }
+    ] },
+    { t: 'p', text: "Wes did not say he was sorry. He was not sorry he had seen it: a blue box on this shelf with another man’s name on it in Sharpie. He could no more stop seeing a thing like that than stop hearing. It was the right instinct. He could tell from the room that it was the wrong hour, and that there might not have been a right one." },
+    { t: 'p', text: "“You know what your trouble is?” he said. “You think if you carry a thing for somebody, you’re square.” He let that sit. “With who, I don’t know yet.”" },
+    { t: 'p', text: "It went in under the ribs and stayed there, and Wes kept his face exactly where it was, which Tack also watched him do." },
+    { t: 'p', text: "Then Tack got up, crossed the four feet of floor, and opened the door for him, and stood beside it the way a man stands beside a door at a funeral home." },
+    { t: 'p', text: "“Supper’s at six,” he said. “Door sticks. Lift up a little when you pull it to.”" },
+    { t: 'p', text: "It was the most courteous anybody had ever thrown Wes out of anywhere." },
+    { t: 'p', text: "Colin was in the back hall." },
+    { t: 'p', text: "He was by the basement stairs with a paperback open in one hand, and he had not turned a page in some time. The doors back here were hollow-core, from a seventies renovation. You could hear a radiator through them. You could hear a man say *It ain’t.*" },
+    { t: 'p', text: "Colin did not say anything to Wes. He closed the book on his thumb and went up the back stairs two at a time, which Wes had never seen him do, and a moment later Wes heard him knock on a door on the second floor and say, not loudly, “Drew. Have you got the ledger?”" },
+    { t: 'p', text: "Wes stood in the hall with sixty dollars in his hand. He put it back in his wallet, next to the single and the square of paper, and the wallet was exactly as heavy as before." }
+  ],
+  next: 'open_mic'
+});

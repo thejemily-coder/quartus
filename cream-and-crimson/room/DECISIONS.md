@@ -116,3 +116,9 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Caroline/Reid scenes: explicitness is the room's call per scene.
 - Balance: keep E2's mix (Wes+Caroline time, floor crew + Isaiah, Caroline's girls, phone/Facebook).
 - User loved E2: "Caroline and Wes' moments are spectacular. Dani is great too. The ensemble is fun."
+
+## S1E03 "Rush" aired (2026-11-30)
+- 27 scenes, 21 choices, 10 majors; forks e3c8_tack × e3c3_warsaw (9 paths), ~28-29k words/path. Validator 0/0 on E1-E3, canon-save paths included.
+- Editor canon changes: IDS editor is Gretchen Pohl (Voss collided with Hannah's mother); e3m2 option "Ignore." (not "Not Now."); the quiet-road Monday reconciliation plays at the top of chem_pulse, after the VMAs; Wes's watch is "his watch". "Grandfather's" must be earned on page later; the band step-off is the drumline.
+- Clamps: E3 caps caroline and dani stats at 10 in-scene. The engine does not clamp, so later episodes must not assume 0-10 on random saves.
+- Open for later: on the E2 "Push" road numbers were never swapped, yet CORRECTIONS DESK texts still arrive (a structural fix is needed before that road matters); saidLambda is unread; Kyle has two feed ids (kyle_brandt / kyle); airDate stays 2009-09-11.
