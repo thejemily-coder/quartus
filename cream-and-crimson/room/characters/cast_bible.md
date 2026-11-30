@@ -1,0 +1,974 @@
+# CREAM & CRIMSON — CAST BIBLE (Season 1, locked cast)
+
+**Room document. Never published. Authoritative reference for every episode writer and the voice auditor.**
+
+**Order of authority:** `DECISIONS.md` > `leads.md` §§1-9 > **this bible** > pitch docs (`casting_*.md`, `ensemble_*.md`). Where this bible and a pitch doc disagree, this bible wins. Where this bible and DECISIONS/leads disagree, flag it to the showrunner; do not write around it.
+
+**Conventions**
+- Ages are as of **freshman move-in, Wed Aug 26, 2009** (verified, `research/s1_factcheck.md`; supersedes the "Thu Aug 27" in `casting_roommate.md`). Classes begin Mon Aug 31.
+- **†** marks a detail first assigned in this bible (gap-fill or collision fix). It is room canon until the showrunner overrides it.
+- **[WRITERS ONLY]** marks information the player must not learn early. Never put it in a "previously on," a recap, a dossier unlock, a hint toast or a phone thread before the story earns it.
+- **Minors rule.** Nora (16), Teddy (11), Maeve Halloran (16), and every other under-18 sibling never appear in sexual content or sexualized framing. Their romantic lives, if any, wait until they are 18 in-world.
+- **Sealed material** lives outside this document. Nothing here quotes, summarizes or gestures at it. Anything in this bible about Frankie Whitlock is the *official record* and is to be written sincerely.
+- **Real public figures** follow the guardrails in Part 10. All Greek organizations are fictional; all places are real.
+
+---
+
+## QUICK REFERENCE
+
+### S1 calendar spine (verified unless noted)
+| Date (2009) | Event |
+|---|---|
+| Tue Aug 25 | Ted Kennedy dies (night-one conversation fodder) |
+| **Wed Aug 26** | Freshman move-in, Briscoe; Welcome Week begins (Dani meet-cute; Isaiah's photo goes up) |
+| Welcome Week (late Aug) | Zeta Chi party, fire stairs: Wes meets Caroline (leads §4.2) |
+| Mon Aug 31 | Classes begin |
+| Thu Sep 3 | Football opener vs Eastern Kentucky, home, W 19-13 |
+| Wed Sep 9 | Obama joint session; Joe Wilson "You lie!" |
+| **Fri Sep 11** | IFC rush kickoff, Dunn Meadow, 2-5 pm; recruitment runs to ~Oct 11 |
+| Sun Sep 13 | Kanye/Taylor at the VMAs |
+| **Fri Oct 2** | Chicago eliminated first round, Copenhagen (Reid's face in the Zeta TV room; Halloran Development land deal turns desperate) |
+| Sat Oct 3 | Ohio State at home, L 14-33 (Brandi + Kaylee weekend) |
+| early Oct | Fraternity bids (exact date unverified) |
+| Fri Oct 16 | Hoosier Hysteria, Assembly Hall |
+| **Sat Oct 17** | **Homecoming**, Illinois night game, W 27-14 |
+| Sat Oct 24 | At Northwestern, blew a 25-point lead, L 28-29 |
+| **Sat Oct 31** | Halloween on Kirkwood (IU at Iowa; town is home-game-free). Hannah's 911 call. No Indiana medical amnesty until 2012 |
+| Wed Nov 11 | Veterans Day (Tack) |
+| **Fri Nov 13-Sun Nov 15** | IU Dance Marathon (19th; 36 hrs; record $1,520,418.21 for Riley) |
+| **Sat Nov 21** | Old Oaken Bucket, **in Bloomington**, Purdue 38-21 (corrects older research docs) |
+| Thu Nov 26 | Thanksgiving; break ~Wed Nov 25-Sun Nov 29 |
+
+### Housing map
+| Building | Who |
+|---|---|
+| **Briscoe Quad, 4th floor** | Wes Kincaid + Isaiah Booker; Juice Park + Teo Villarreal†; Sully Sullivan + Tanner Hollis†; Lincoln Zhou + Naveen Krishnamurthy† |
+| **Briscoe, 5th floor** | Dani Castellano |
+| **Briscoe front desk** | Dani's work-study job; the guest sign-in binder |
+| **Read Center**† | Caroline Whitlock + Ruth Ann Yoder (random assignment); Bernie Travers directly across the hall; Whitney Blanton in another wing (the laundry-room scene) |
+| **Collins LLC**† | Kasia Kowalczyk |
+| **Forest Quad** | Hannah Reyes |
+| **McNutt**† | Cole Mahler |
+| **Foster**† | Kyle Brandt |
+| **Phi Lambda Nu house**, N. Jordan Ave | Colin Ambrose, Tack Tackett (back room, "the bunker"†), Brick Brickman, Drew Lindquist, Rhett Strand. Freshman pledges live in dorms. |
+| **Zeta Chi house**, N. Jordan Ave, across from Lambda Nu | Reid Halloran, Garrett Strickland, Jimmy Calloway |
+| **Delta Eta Xi ("the Dex")**, E. 3rd St | Trip Vandermeer III |
+| **Kappa Rho** (Tudor, N. Jordan) | Bitsy Hargrove; Dot Pemberton (house mother) |
+| **Omega Eta Chi** (Georgian, E. 3rd St) | Kit Osborne |
+
+### Bid-day split (early Oct; player-shaped where noted)
+- **Lambda Nu:** Wes, Sully. **Teo**: no bid he can afford, OR a Lambda Nu bid whose dues Jim Kincaid quietly pays (major player choice). **Lincoln**: Lambda Nu if Wes makes his own bid conditional on Lincoln's (major player choice); otherwise no bid and a small permanent scar.
+- **Zeta Chi:** Juice, Tanner, Cole Mahler.
+- **Doesn't rush:** Naveen (documents it), Isaiah (no time, no money).
+
+---
+
+# PART 1 — THE LEADS
+
+## WES KINCAID
+**Wesley James Kincaid** · b. Mar 9, 1991 · **18** · freshman · Carmel, IN (cul-de-sac off 116th St) · Briscoe 4 · pre-business, Kelley track (the family route); secret love of history and teaching · 3rd of 5
+
+**Role:** The player's road. A gentle, dependable middle son who is the most physically dangerous person in almost any room and the least likely to tell you.
+
+**Look:** 6'1", 190, built like the catcher he was: thick legs and back, low center of gravity, drops into a squat to talk to kids, dogs, people on curbs. Brown hair his mother cuts at the kitchen table, always two weeks overdue; gray-green eyes that hold a beat too long. **The right hand:** the fifth knuckle sunk and flattened, a boxer's fracture healed a few degrees off. **The watch:** his grandfather's steel Hamilton field watch; nobody his age wears a watch in 2009.
+
+**VOICE GUIDE**
+- **Diction:** Midwestern, level, unhurried. Plain words. One clean sentence that lands, because at a table of seven you only get one.
+- **Rhythm:** Short declaratives and questions. He asks more than he tells (a catcher's job is to know what the pitcher needs first).
+- **Humor:** Understatement (a catastrophe is "not ideal"; the best night of his life is "pretty good"). **History as deflection**: an analogy arrives when a feeling gets close ("This is very Treaty of Versailles of you"; "You built a Maginot Line; I'm walking around through Belgium").
+- **Tics:**
+  - **"Okay"** as a whole sentence with at least six meanings: agreement; surrender; *I'm listening*; *we're done here*; *I love you*; and the dangerous one, quiet, at the end of someone else's sentence. Track which one it is every time.
+  - **Full first names** until invited otherwise (courtesy, and distance).
+  - **"Yes, ma'am," "No, sir"** to anyone over forty, unironically.
+  - **"Footnote,"** then the true thing, deadpan (with Caroline). **"Citation needed"** against her sweeping claims.
+  - **Answers a question with a more interesting question** when withholding. That is his lie.
+  - **He gets cleaner as he gets angrier**: casual swearing when relaxed; when it's real, profanity and contractions drop out and he turns exquisitely polite. "I'm sorry, could you say that again for me?" is the worst sentence he owns.
+- **Never says:** "Calm down." "I promise" (spent on Nora). "I'm a nice guy." Anything about his own courage. He never raises his voice at a woman; in a shouting fight he goes quieter.
+- **Sample lines:**
+  - "I'm not saying you're wrong. I'm saying if you were a primary source I'd want a second one."
+  - "Okay." (beat) "No, that was the *I heard you* okay. The *you're right* okay sounds different. You'll know it when you earn it."
+  - To a drunk Zeta with his hand on a freshman's wrist: "Hey, man. I think she's leaving. I think you're going to let her. I'd really like us both to have a good night."
+  - To his mother: "Accounting's fine. It's a language. I can learn a language."
+  - To Caroline: "You know what your problem is, Whitlock? Nobody's ever told you no in a way you believed."
+  - To Caroline, late: "I'd do it again. All of it. I want that on the record."
+
+**Want / Need / Wound**
+- **Want:** to be *good*, auditably: Kelley, a job in Indianapolis, a house twenty minutes from his parents. A life with no sharp edges, which he believes he owes.
+- **Need:** to stop treating himself as a debt; to see that what broke a boy's face and what carries a stranger's fridge up four flights are one thing; to choose history, a classroom and Caroline because he wants them.
+- **Wound:** for about forty seconds in April 2008 he was entirely at peace while hurting someone. Second wound, unlooked-at: his freedom was bought with his sister's silence.
+- **Defenses:** usefulness; the middle-child fade; humor at a historical remove; pre-emptive penance (the hard chair, the bad shift, the major he doesn't love); rules (no liquor when already angry; always know where the door is; hands in pockets when it starts).
+
+**The temper (writer's operating manual; full canon in leads §1.9)**
+- Kincaid men's version: a long fuse of real patience, then a switch to calm, focus and no governor. Triggered by threat to someone smaller, never by insult to himself. Family word: **"the quiet."**
+- **Tells, in order:** (1) stops moving; (2) voice drops, goes courteous, contractions vanish; (3) ears go red, face doesn't; (4) left hand opens and closes once, slowly; (5) a small, apologetic, real smile; (6) **the watch comes off and goes in his pocket**, without his knowing. By October the Lambda Nu brothers call it **"watch check."**
+- **De-escalates:** a hand on the back of his neck; a job ("Wes, I need you to walk me home right now"); a woman saying his name at normal volume; Nora's ringtone (opening of "Mr. Brightside"); a factual question ("What year was the Treaty of Ghent?").
+- **Worsens:** "Calm down." "Relax, bro." Being grabbed from behind by a man. Laughter. A woman crying behind him.
+- **The line he has never crossed:** never in anger on a woman, a child, family, or anyone he loves; never the first punch on his own behalf; never to win an argument or intimidate a partner. **The player never controls whether he would hurt someone he loves. It is not on the menu.**
+- **Room rule:** his violence is never cool. Fast, ugly, followed by vomiting, shaking, or days of silence. It costs Nora something every time.
+- Engine stat: `wes.temper` (0-10). High heat removes or locks calm options; at extremes the temper can choose.
+
+**Secret [WRITERS ONLY until the story earns it]:** April 12, 2008, the Dairy Queen lot on Range Line Road: he beat Grant Mahler (fractured orbital floor, wired jaw, three ribs, lacerated spleen, permanent partial vision loss) after seeing a photo of Nora. Sealed juvenile adjudication, ten months' probation, counseling with Dr. Paul Hartsock, civil settlement with mutual NDA, removed from baseball. Hand splinted at a Noblesville urgent care under a car-door story. See the Part 11 matrix for who knows what.
+
+**Relationships**
+- **Caroline:** "Whitlock" in public; "Caroline," all three syllables, in private. Never "Caro." The game is **Off the Record** (leads §4.4).
+- **Dani:** the fire; first appetite without history. **Hannah:** home, rest, the witness.
+- **Isaiah:** the brother who isn't afraid of him and wants things out loud. **Tack:** the senior who recognized the quiet on sight. **Colin:** the "you should teach" mentor.
+- **Reid:** likes him, genuinely, which is the problem. **Cole Mahler:** the threat with a face.
+- **Nora:** his favorite person; the price. **Connor:** the brother who pulled him off and hugs him a beat too carefully. **Jim:** the watching. **Ellen:** the decision.
+
+**S1 arc seed (Era 1, Wary Friends):** Fire stairs → Dani, hard and fast → rush (Sept 11) and a Lambda Nu bid → pledge pressure under Brick → Cole Mahler turns up as a Zeta pledge → floor-crew split → Isaiah's heart choice, Lincoln's essay choice, Tack's VA run → Halloween, where Hannah gives him a job → Dani ends it on the loading dock → late S1, Caroline's hand on the back of his neck in a doorway, and both go still → **S1 end-state:** the night before Thanksgiving break, one off-the-record answer too true to take back. Optional on the player's road: the Morse Reservoir relapse with Hannah over break.
+
+**Continuity**
+- **Phone:** black iPhone 3GS, 16GB, on the Kincaid AT&T family plan (Ellen sees the bill). Nora's ringtone is "Mr. Brightside." Engine skin `iphone3gs`.
+- **Car†:** 1999 silver Honda Accord, ~160k miles, passed from Maggie to Connor to Wes; kept in a far lot on a freshman permit. He drives everyone everywhere.
+- **Music:** Springsteen (*Darkness on the Edge of Town*, Ellen's record); Mellencamp from his dad's car; Wilco; buys the Avett Brothers' *I and Love and You* on release day (Sept 29, 2009)†. "Mr. Brightside" is Nora's.
+- **Drink:** Miller Lite at parties; Upland Wheat when he's buying. Coffee black. Never liquor when he's already angry.
+- **Politics:** **player-shaped** (`wes.politics`, starts at 0). Cultural Catholic; Ellen is a teachers'-union Democrat, Jim a quiet Lugar Republican†. He was 17 on Nov 4, 2008 and could not vote.
+- **Other:** wears shoes with socks; Colts fan; knows the Treaty of Ghent (1814); still has Hartsock's card.
+
+---
+
+## CAROLINE WHITLOCK
+**Caroline Eleanor Whitlock** · b. Feb 3, 1991 · **18** · freshman · Lake Forest, IL (Green Bay Road) · Read Center† · enrolled pre-business ("Kelley or something nice"); secretly journalism · 2nd of 2 · **K-Rho legacy-in-waiting** all S1 (Panhellenic recruitment is January 2010)
+
+**Role:** The other lead. Finished, gracious, lethal, and the most sealed person on campus. The only person who is not afraid of Wes, and the only one who can tell Reid and Wes apart.
+
+**Look:** 5'7" carried as 5'10". Dark blonde, expensive, three hours that read as none. Her mother's cheekbones and her father's wide, humorous mouth, which is where the real person shows. Ballet posture (eleven years, pulled out at fourteen). Her grandmother's pearls, worn without irony. A **Barbour jacket** in a North Face-and-Uggs year. **Tells:** she bites the inside of her left cheek when holding something back, hard enough to leave a permanent ridge; a tiny, slanted, fast reporter's hand in a **Moleskine she calls a planner.**
+
+**VOICE GUIDE**
+- **Diction:** complete sentences, subordinate clauses; she speaks in drafts that have already been edited. Hostess-fluent at eighteen; uses your hometown and your mother's name.
+- **Rhythm:** the **interview**: questions three deep with follow-ups; you leave feeling fascinating and having learned nothing about her.
+- **Humor:** **headlines** under stress or delight ("Local Girl Makes Poor Decision; Film at Eleven." "Area Man Has Opinion."); **corrections** in newspaper house style ("*Correction: An earlier version of this evening described Mr. Kincaid as 'fine.' He was, in fact, sulking. We regret the error.*").
+- **Tics:**
+  - **The compliment with a hinge:** "I love that you just wear that."
+  - **"Obviously,"** used when nothing is obvious and she needs it to be.
+  - **Grammar as armor:** when frightened she corrects yours.
+  - **Reproduces her own sentence verbatim:** "That's not what I said. What I said was..."
+  - **Names as registers:** "Kincaid" in public; "Wesley," all three syllables, when provoking; "Wes" only in private and only when it's real (a key change the audience learns to hear).
+  - **Lie tell:** the cheek, plus over-precision; she gives the time to the minute. She lies by curation, never by fabrication.
+  - **The honk:** a second laugh, graceless and sudden, that she's ashamed of. Wes gets it out of her inside ten minutes.
+  - **Semicolons**: nobody else on earth uses one like she does. It's how Wes knows the byline is hers.
+- **Never says:** "I need." "Help me." "I don't know" (she says "I haven't decided"). A plain "I'm sorry" (she says "That was unkind of me"). Her sister's name first. As the series opens, never "I want to be a journalist" aloud to another person.
+- **Sample lines:**
+  - "I'm not being mean. I'm being accurate. People confuse them because they so rarely encounter the second one."
+  - "Oh, I'm sure he's lovely. I'm sure they're all lovely. It's a house of forty lovely boys who've never been told no."
+  - On Reid: "He's very good to me." (Not *I love him.*)
+  - Night one: "You've been looking at the exits since I got here. Either you're casing the place or you're planning to leave, and I haven't decided which would insult me more."
+  - Era four, 3 a.m.: "Off the record." (long pause) "Stay."
+  - To Meredith, eventually: "You keep saying *our family* as though it were a place I could go."
+
+**Want / Need / Wound**
+- **Want:** to be chosen visibly and at cost, by someone with other options and something to lose. In a locked room: to be a political reporter, statehouse then Washington, the one who reads the 400-page bill.
+- **Need:** to believe she can be loved for free; to do one true thing with her own name on it, in public, and survive it.
+- **Wound (room-wide version):** she is the second daughter and the replacement. In spring 2005 her sister stopped being the K-Rho legacy and the North Shore bride, and fourteen-year-old Caroline watched a family take a daughter off the mantel. Lesson: *love here is a lease, and the terms are performance.*
+- **Defenses:** fluency; the interview; pre-emptive contempt; the plan; and **testing** (leads §2.10).
+
+**The cost-test (write it like an addiction: craving, test, relief, shame, tolerance).** She believes free things are worthless and love is proven only by the receipt. Wes is the only person for whom loving her is visibly expensive, and he pays without billing her. S1 tests are small (cancels, shows up with Reid, picks a fight to see if he'll still walk her home). The public provocations are seeded in S1 and arrive later. **Room rule: the show never endorses it.**
+
+**Secret:** Her deep secret is **not in this document.** Room-wide and safe: the Moleskine isn't a planner; she wants journalism; she walks past Ernie Pyle Hall four times in week one before going in. **[WRITERS ONLY]** She has faked it with Reid every time and thinks of it as a courtesy.
+
+**Relationships**
+- **Wes:** the locked door she looks at; *oh, there you are.* **Reid:** "Care"; the arrangement; a year of choreography. **Meredith:** preparation as love; Caroline has her wit with the mercy put back. **Graham:** sailing, and four newspapers read in a fixed order. **Nonny:** secret patron (pearls, the 1943 Royal typewriter). **Frankie:** "We're not close." Only Frankie ever called her **"Bird."**
+- **Bernie:** best friend, the one who says *he's just the wall you're throwing yourself at.* **Ruth Ann:** roommate; a life without performance. **Whitney:** rival and only real equal. **Kasia:** the honest outsider she coaches. **Dani:** class friction, then the truest friendship either has across that line ("You talk like a hostage video." "That's *very* good. Can I use that?"). **Lincoln:** calls her "Ambassador"; her first source. **Isaiah:** immune to her, so she adores him.
+
+**S1 arc seed:** Legacy-in-waiting: alumnae teas, K-Rho visits under no-contact rules everyone bends for her, the "19-Party." The fire stairs. Ernie Pyle Hall. **Byline mechanism: OPEN** (pseudonymous campus blog vs first-initial IDS briefs; room to decide with plot). Reid's darkening, stages 1-2 (the steering arm; jokes about "your little newspaper thing" and "your buddy Kincaid"). Bernie's money fight. The LaGrange County drive with Ruth Ann. Coaching Kasia. Whitney's Facebook album with the 1 a.m. porch photo. Learns about Lincoln's application and doesn't run it (seed of a later dilemma). **Cutaway rule:** each one shows her doing one thing the player wishes they could tell Wes about and one thing they're glad he can't see.
+
+**Continuity**
+- **Phone†:** black BlackBerry Bold 9000 on Whitlock, Pruitt & Co.'s corporate AT&T account (so the firm's collapse can reach her phone). BBM PIN. Reads the *Times* politics section on it under the brunch table. Engine skin `blackberry`.
+- **Car†:** navy 2006 Saab 9-3 SportCombi, **manual** (Reid taught her the clutch in a Lake Geneva parking lot). A gift at sixteen. Saab itself is in bankruptcy in 2009, which nobody in her family remarks on.
+- **Music†:** in public, whatever is playing. Private: Fleetwood Mac's *Rumours* (Graham's sailboat record), Regina Spektor's *Far* (June 2009), Simon & Garfunkel; WFIU's *Morning Edition* in the Saab.
+- **Drink†:** a gin and tonic at home (Hendrick's, Graham's bar); at frat parties one vodka soda with lime, nursed all night. She counts. Coffee in public: skim latte; in private, drip coffee with too much sugar.
+- **Politics:** private center-left institutionalist: for the public option, respects McCain, cried at the inauguration and will deny it. Publicly apolitical. Missed voting in 2008 by three months and is still furious. Family Republican; Nonny secretly voted Obama and told only Caroline.
+- **Other:** pearls from Nonny; the Royal typewriter (at home or in her Read room†, room's call); she never wears Pandora.
+
+---
+
+## REID HALLORAN
+**Reid Thomas Halloran** · **20** · junior · Winnetka, IL · Zeta Chi house · Kelley, finance · Loyola Academy '07 (good-not-great QB, student-body VP) · Zeta Chi social chair, president-apparent
+
+**Role:** Caroline's boyfriend. The golden boy whom the player must like. Looks safe and isn't. Darkens by *narrowing*, not by a personality change.
+
+**Look:** 6'2", sandy, sunburned across the nose into October; a rower's shoulders gone a little soft from two years of the house bar. An extraordinary smile that arrives half a second before he does. Patagonia vest, Sperrys, a Loyola Ramblers cap†.
+
+**VOICE GUIDE**
+- **Diction:** North Shore Catholic-school polish over Chicago Irish construction money. Sports and deal metaphors ("easy," "handle it," "we're good"). Warm, inclusive *we*.
+- **Rhythm:** works a room clockwise; short, upbeat, closing sentences. Always lands on a plan.
+- **Humor:** generous ribbing, nicknames for everyone. Laughs first, loudest, and sincerely.
+- **Tics:** calls your dad "sir" and your little brother "big man" and means both. Remembers pledges' girlfriends' names. **"Care"** for Caroline (never "Caroline," never "Bird"). **"My girl."** Apologizes fast, sincerely, and completely, which closes the subject.
+- **Darkening tells (stage by stage across 2+ seasons; S1 holds stages 1-2):** (1) possessive-as-flattery, an arm around her waist that steers; (2) jokes with an edge ("your little newspaper thing," "your buddy Kincaid"); later (3) information, (4) recruiting her mother, (5) the wrist on a staircase, (6) the weapon.
+- **Never says:** "I don't know." "I'm scared." Anything about what his family "handled" for Sean. Never asks a question he doesn't already know the answer to. Never curses in front of a girl's parents.
+- **Sample lines†:**
+  - To Wes, night one: "Kincaid, right? Carmel? Thanks for keeping her company, she hates these things. You rushing? Come by. I mean it."
+  - "Care. Look at me. Tonight's easy. You smile at Strickland's date, I handle Strickland, we're home by one."
+  - To a pledge's father: "Sir, it's a pleasure. Big man, you want to see the trophy room?"
+  - "She's gonna run the world, this one. I'm just trying to get her to run it from Winnetka."
+  - "I'm not mad. I'm asking. Those are different things, Care."
+
+**Want / Need / Wound**
+- **Want:** the future Caroline is the centerpiece of, and how he feels standing next to her. A door that opens because it always has.
+- **Need:** to ask the question he has spent five years not asking.
+- **Wound:** he's the spare, promoted to The One Who Doesn't Embarrass Us when Sean became a liability; it sits on him like a hand on the throat. Big Tom's temper, around which he has organized his whole personality.
+
+**Secrets [WRITERS ONLY]:** Adderall daily since Loyola, weekend cocaine he calls social (supplier: Trip Vandermeer at the Dex). His 2010 summer-analyst track died with the bank. He cheats compartmentally with **Kit Osborne** (O-Chi senior) and thinks of it as unrelated to Caroline, who is "for marrying." **The Zeta hazing night**, fall 2009, on his watch as the pledge class's de facto handler: a pledge is hospitalized and it's covered (Cole Mahler is in that class; Dani's sign-in binder can disprove the cover story). Since fifteen he has known his family "handled something" for Sean, and he has never asked what.
+
+**Relationships:** Caroline (the arrangement he believes is love); Jimmy Calloway (best friend since Loyola, his outsourced conscience); Strickland (mentor in darkness); Sean (the heir who failed); Big Tom (the fuse he lives around); Kitty (sees everything); Maeve (thinks Caroline hung the moon); Kit (the compartment); Trip (the supplier); Tanner and Juice (pledges who worship him); Cole (his pledge, later his source); Wes (likes him, genuinely, and then not).
+
+**S1 arc seed:** Welcome Week host. The engagement timetable the mothers set at a club lunch (engaged before his May 2011 graduation, married summer 2013). **Oct 2, Copenhagen:** the camera is on his face in the Zeta TV room while his brothers groan as if it were a lost game. The Wall Street door closes. The hazing night and its cover-up. Stages 1-2 only.
+
+**Continuity†:** white iPhone 3GS · black 2008 Range Rover Sport on a Halloran Development lease · Kenny Chesney, Dave Matthews Band, Jay-Z's "Run This Town" walking into a party · Crown and Coke, Bud Light at the house · votes Republican and talks about taxes while his father's money is Daley-machine Democrat; he has never noticed the contradiction.
+
+---
+
+## Contrast the show is built on
+Reid looks safe and isn't. Wes looks dangerous and is the safest place Caroline has ever stood. Caroline can tell the difference from the first night and cannot say how she knows.
+
+---
+
+# PART 2 — THE KINCAIDS (Carmel, IN)
+
+The house on a cul-de-sac off 116th Street: loud, warm, culturally Catholic (Our Lady of Mount Carmel, most Sundays), run on a whiteboard calendar and inside jokes. A genuinely loving family. Nobody there is a villain, and everyone took part. **Hart of Dixie register for Carmel beats.** Sibling group text run by Maggie.
+
+### DR. JAMES "JIM" KINCAID — father, 53
+- **Role:** orthopedic surgeon, sports medicine, Indianapolis group; half the athletes at Carmel High have been under his knife. Son of a South Bend tool-and-die man; first in the family through college (Notre Dame on scholarship, IU School of Medicine).
+- **Look:** surgeon's hands, reading glasses pushed into his hair, a fleece vest from a device rep†.
+- **Voice:** soft-spoken, exact, a joke that takes strangers a full minute to detect. Clinical vocabulary for feelings. Fixes things instead of saying things (the futon bolt on move-in day, in four minutes, without a word).
+  - *Never says:* what he saw in Grant Mahler's films. Raises his voice: never (not since 1979).
+  - "It'll hold. Don't sit on it like you're angry at it."†
+  - "I'm not worried. I'm observing. It's a different chart."†
+  - To Wes, looking at the hand: "How's the grip?" (He asks this at every dinner. It is not about the grip.)†
+  - To Ray Castellano, meaning well: "I could make a call. There's a device plant in Warsaw."
+- **Want/need/wound:** wants Wes safe; needs to tell him what the films showed; wound is his own father, and the temper he turned into a discipline in an operating room.
+- **Secret [WRITERS ONLY]:** he looked at Grant's films as a professional courtesy and recognized the mechanical signature of his own father's hands. He has the temper too.
+- **S1 seed:** move-in; Family Weekend (the Warsaw offer that humiliates Ray); the Teo dues choice and the Isaiah heart choice both route through him.
+- **Continuity†:** BlackBerry (hospital) · 2008 Audi A6 · Mellencamp, the Eagles · one Scotch on Saturdays · quiet Lugar Republican.
+
+### ELLEN KINCAID (née Brennan) — mother, 51
+- **Role:** AP English Literature teacher at Carmel High, 24 years; the one former students come back to see. Origin of Wes's love of narrative. **She made the April 2008 decision, in about four hours.**
+- **Look:** reading glasses on a beaded chain from a student†; clipboard on move-in day; cuts everyone's hair at the kitchen table.
+- **Voice:** quick, warm, bossy; quotes as punctuation; reads aloud at dinner. "Character is what you do with your worst day." Answers the phone "This is Ellen Kincaid"†.
+  - *Never says:* "Grant." "Mahler." She says "that spring."
+  - "You're not calling me. You're letting me hear you breathe and calling it a call."†
+  - "Eat something green. I don't care if it's a Jolly Rancher."†
+  - Of Hannah, every Sunday: "Have you talked to Hannah?"
+  - To Nora, too brightly: "Do you want to come with me? You don't have to come with me."†
+- **Wound:** chose between two children's futures and hasn't slept well since. Walked past Cole Mahler in the Carmel High halls for a year (he graduated in May 2009). Overcompensates with Nora, and Nora can tell. She and Maggie have not been right since.
+- **S1 seed:** move-in; loves Dani on sight and never says so; asks about Hannah; adopts Lincoln at Thanksgiving if he comes.
+- **Continuity†:** Motorola flip phone she texts with one finger · 2006 Honda Odyssey · Springsteen, Carole King · Chardonnay, one glass · Democrat, teachers' union.
+
+### MARGARET "MAGGIE" KINCAID — eldest, 24
+- **Role:** second-year at IU School of Medicine in Indianapolis. The heir, the organizer, the group-text admin.
+- **Voice:** brisk, competent, exhausted; texts in imperatives; med-school gallows humor. The one Kincaid who has said **"that was wrong"** out loud in the house.
+  - "Group text, mandatory. Mom's birthday is Saturday. Everyone owes me eleven dollars."†
+  - "I'm on call. If you're dying, text. If you're sad, also text, but later."†
+  - "Nobody asked her. I'm going to keep saying it until somebody does."†
+- **Wound/secret:** privately furious about how April 2008 was handled, on Nora's behalf; she was told after it was settled. Still emails Hannah.
+- **Continuity†:** BlackBerry Curve · first owner of the '99 Accord, now a 2004 Civic · Death Cab for Cutie · coffee as a food group · Democrat.
+
+### CONNOR KINCAID — second, 21
+- **Role:** Purdue senior, mechanical engineering, 6'4", the gentlest person in the family; apologizes to furniture. **He pulled Wes off Grant Mahler.** Wes nearly turned on him for half a second before recognizing him. Connor has never mentioned that half-second.
+- **Voice:** slow, kind, engineering metaphors, IU/Purdue trash talk as the safe channel.
+  - "Bucket's coming home with me. You can visit it at Thanksgiving."†
+  - "I'm not saying it's load-bearing. I'm saying I wouldn't lean on it."†
+  - "You good?" (He asks it twice. The second time he means it.)†
+- **Tell:** hugs Wes a beat too carefully. When he sees Caroline provoke Wes (later seasons), he has to leave the room.
+- **S1 seed:** Old Oaken Bucket, **Sat Nov 21, in Bloomington** (Purdue wins 38-21): Connor drives down, which puts him on Wes's ground for the first time since the parking lot.
+- **Continuity†:** LG enV · 2003 Ford F-150 · Kings of Leon · Miller High Life · votes rarely, libertarian-curious.
+
+### NORA KINCAID — fourth, 16 [MINOR]
+- **Role:** junior at Carmel High. Was a diver; quit. Now newspaper and darkroom. Wes's humor with the safety off. **The show exists to reach the scene where she says what she has never said.**
+- **Voice:** scorched, deadpan, dry as a darkroom; refuses to be handled like glass.
+  - "I'm fine. That's not a feeling, Mom, it's a forecast."†
+  - "Don't do the voice. You're doing the careful voice."†
+  - To Wes: "You're my favorite. That's not the compliment you think it is."†
+  - "I set your ringtone so you'd have to think of me every time you didn't pick up."†
+- **Want/need/wound [WRITERS ONLY]:** he is her favorite person; he did what she wanted someone to do; and doing it made him the emergency, so the family's whole crisis response went to saving him. She was asked at fifteen whether it was "all right" and said it was fine. She is done being quiet, on a timeline of her own.
+- **Design note:** Nora and Caroline must eventually meet and like each other on sight in a way that alarms Wes.
+- **S1 seed:** phone calls; possibly Thanksgiving. Hold the big scene for the room's chosen moment (Thanksgiving table or a Briscoe twin bed).
+- **Continuity†:** LG enV2 · no car (learner's permit) · Arcade Fire, Bright Eyes · Diet Coke · thinks politics is "a hostage situation with flags."
+
+### THEODORE "TEDDY" KINCAID — youngest, 11 [MINOR]
+- **Role:** sixth-grader; Little League catcher because Wes was; knows every IU basketball roster back to 1976. **Knows nothing.** The family's proof it is still a happy family.
+- **Voice:** box scores, rapid, encyclopedic, earnest.
+  - "Okay, 1981. Isiah Thomas, Ray Tolbert, Randy Wittman. Do you want bench guys? I can do bench guys."†
+  - "Is Crean going to be good? Dad says wait. I don't like wait."†
+- **Plot function:** **Sunday-night calls** to Wes (Kincaid kitchen cordless to Wes's cell). Lincoln barges in from next door and puts himself on speaker to learn basketball. On one of these calls in November, Teddy innocently says **there is no Booker on the '87 team, or any team** (Isaiah's legend; see Isaiah).
+- **Continuity:** no phone of his own; IU-Kentucky is his whole personality; Hannah's brother Luis is a Little League teammate.
+
+### FRANCIS "FRANK" KINCAID (1928-2004) — grandfather
+- Korea; 31 years at a South Bend tool-and-die shop; to grandchildren a gentle old man who whittled; to his sons a different man (a foreman's jaw in 1961, a neighbor's arm in 1970, and things inside the house Jim won't describe). Sober from 1981; amends in the form of birdhouses. **The Hamilton watch was his.** Refer to him in prose as "Grandpa Frank" or "Frank Kincaid," never "Frankie" (see Part 12).
+
+### DENNIS "DENNY" KINCAID — uncle, 49
+- **Role:** Jim's younger brother. Three and a half years at Pendleton for aggravated battery after a 1987 Mishawaka bar fight (the other man lost the sight in one eye). Repairs outboards and winterizes pontoons at a marina on **Lake Monroe, twenty minutes from campus.** The only living person who could tell Wes what the forty seconds are, and what life looks like on the far side of not stopping.
+- **Voice†:** few words, motor-oil practical, unhurried; jokes about himself before you can.
+  - "You can't fix an engine by being mad at it. Believe me, I tested that."
+  - "I know what you're carrying. I don't know the details. I don't need 'em."
+  - "Your dad put his in an operating room. I put mine in a bar in Mishawaka. Where you gonna put yours?"
+- **Secret:** never told about April 2008; **worked it out from a Christmas card.**
+- **S1 seed:** **hold until mid-S1 at the earliest.** Wes knows exactly where he is and hasn't gone.
+- **Continuity†:** Nokia candybar he forgets to charge · 1996 Chevy S-10 with a trailer hitch · Bob Seger · coffee; sober since prison · doesn't vote ("They took it away for a while; I got out of the habit").
+
+---
+
+# PART 3 — THE WHITLOCKS (Lake Forest, IL)
+
+The house on Green Bay Road: a 1920s Howard Van Doren Shaw-style brick Georgian, gravel drive, lilies and floor wax, so quiet you can hear the ice-maker. Dinner at seven-thirty. Nobody raises a voice. Things are not discussed; they are *handled*.
+
+### MEREDITH WHITLOCK (née Aldrich) — mother, 47
+- **Role:** born in Evansville, a Buick dealer's daughter and a church organist's (never mentioned). IU 1981 with two good sweaters and a plan; **K-Rho; chapter president 1984** (won by one vote over Whitney Blanton's mother); Phi Beta Kappa 1985; declined Northwestern Law to marry Graham. **K-Rho is the door she came through. If the door isn't real, neither is she.**
+- **Look:** immaculate, unhurried, a litigator's stillness at a luncheon. **Tell: touches her wedding ring when deciding something that will hurt someone.**
+- **Voice:** Caroline's wit without the mercy. Devastatingly funny. Love as *preparation*. Questions that are verdicts.
+  - *Never says:* "Evansville." "Frances" in the present tense. A raised word.
+  - "I'm not asking you to be happy, darling. I'm asking you to be ready."†
+  - "Dot Pemberton still makes that pound cake? Then the house is in good hands. Or in the oven."†
+  - "One vote, Caroline. Ask Ginger Blanton whether one vote is a small thing."†
+  - "Your father will handle it. That is what your father is for."†
+  - "Wear the pearls. Not because they're pretty. Because Kitty Halloran will count them."†
+- **Want/need/wound:** wants Caroline in the house, the pin, the club wedding; needs to forgive the girl from Evansville; wound is the glass wall she climbed with her fingernails and her cellular terror of the drop.
+- **Secret [WRITERS ONLY]:** has known about Diane Rasmussen for eleven years and treats her as a line item.
+- **S1 seed:** legacy letters; the club-lunch timetable with Kitty; calls to Dot and to Lorraine Rutledge; Reid's charm reaches her (stage 4 is later, but she is primed).
+- **Continuity†:** BlackBerry Curve · Mercedes E-Class wagon · Chopin on the Steinway, NPR she pretends not to like · one glass of Sancerre · Republican, on paper and at dinner.
+
+### GRAHAM WHITLOCK — father, 52
+- **Role:** third generation at **Whitlock, Pruitt & Co.**, a small private wealth firm on LaSalle Street. Delightful: does voices, slips you a twenty and a wink, taught Caroline to sail on Lake Michigan and to love newspapers (four on the breakfast table, read in a fixed order). Weak in the way of charming men who never had to be anything else. Loves Caroline best and has never once protected her from anything.
+- **Voice:** a raconteur's warmth; nicknames; deflects anything heavy with an anecdote and a refill.
+  - "Tribune, Sun-Times, Journal, Times. In that order. Civilization depends on it."†
+  - "Nobody ever went broke underestimating the Board of Trade. Wait, that's backward. Still."†
+  - "Kiddo, I'll take care of it." (He won't.)†
+  - "Big Tom's a good man. Loud, but a good man. Loud is a kind of good, in Chicago."†
+- **Secrets [WRITERS ONLY]:** (1) heavy Madoff-feeder exposure; **functionally insolvent since December 2008**, concealed from clients with decisions ranging from optimistic to criminal; (2) the house mortgaged to the gutters; (3) a twelve-year relationship with **Diane Rasmussen**, an Evanston art conservator; (4) since early 2009, a **private bridge loan from Big Tom Halloran** keeps LaSalle Street's lights on. Each family believes the other is the lifeboat.
+- **Continuity†:** BlackBerry Bold plus a second phone for Diane [WRITERS ONLY] · 1998 Mercedes SL he can't sell · Sinatra, Fleetwood Mac · Old Fashioned · Republican, Rotary-style.
+
+### FRANCES "FRANKIE" WHITLOCK — sister, 24 (OFFICIAL RECORD ONLY)
+- **The record:** pledged K-Rho at IU in January 2004 as the cherished legacy; struggled; withdrew in March 2005, sophomore year. "Exhaustion." Some months at a place in Arizona. Cooking school not finished; a tattoo; Chicago. Now a **line cook in Logan Square**; lives in **Pilsen** with a roommate and a three-legged cat. Not in the Green Bay Road house since Christmas 2006. Her sophomore composite hangs on the K-Rho stairs, and she is simply missing from the next year's row.
+- **Voice (for when she arrives):** warm, profane, sober, blunt. The only person who ever called Caroline **"Bird."** When the player meets her, the surprise must be how *well* she is.
+- **Hold:** not before Season 2 unless choices force it. The first time Wes hears someone call Caroline "Bird," a great deal should change.
+- **Continuity†:** Sidekick she never answers · no car · Neko Case, Wilco · club soda with bitters (sober) · votes, loudly.
+
+### ELEANOR "NONNY" WHITLOCK — paternal grandmother, 81
+- **Role:** in the coach house. The actual old money. Bryn Mawr '50, sharp as a tack. A lifelong Republican who **voted for Obama and told no one but Caroline.** Gave Caroline the pearls and, at sixteen, a **1943 Royal typewriter** that belonged to a great-aunt who filed from London during the Blitz. **The secret patron of the journalism dream and the only Whitlock who visits Frankie.**
+- **Voice†:** crisp, archaic, mischievous; Bryn Mawr Latin; deploys age as a weapon.
+  - "At my age, darling, discretion is merely a lack of opportunity."
+  - "Your great-aunt Lavinia wrote under bombs. You can write under your mother."
+  - "I voted for the young man. Don't tell your father; it would only confuse him."
+  - "Pearls go with everything, including bad decisions."
+- **Continuity†:** coach-house landline and a magnifying glass · a 1987 Volvo 240 she still drives to the Lake Forest Library · Ella Fitzgerald · a dry sherry at five · a secret Obama vote.
+
+### DIANE RASMUSSEN — offstage, ~50 [WRITERS ONLY]
+Evanston art conservator; Graham's partner of twelve years. Not on screen in S1.
+
+---
+
+# PART 4 — THE HALLORANS (Winnetka, IL)
+
+Two generations of Chicago Irish construction money turned commercial development. Cash, or the appearance of it, and no pedigree. **Halloran Development** is heavily leveraged on South Side parcels bought against Chicago's 2016 Olympic bid, and Chicago is eliminated on **Oct 2, 2009**. In Bloomington, Halloran Development is working with the Zeta Chi alumni board on a **land grab of the Phi Lambda Nu lot** (DECISIONS); after Copenhagen the small Bloomington deal turns desperate, so the same afternoon hits both leads' houses.
+
+### THOMAS "BIG TOM" HALLORAN — father, 58
+- **Role:** built Halloran Development from his father's paving company. Back-slapping, Mass-going, favor-trading; aldermen's cell numbers; a temper Reid organized his personality around not triggering. Extended Graham a private bridge loan in early 2009.
+- **Voice†:** big, Chicago, South Side vowels he never sanded off; everything is a deal or a favor; "kid," "pal," "boss."
+  - "Everybody's got a guy. I'm the guy's guy."
+  - "Pledge a house, buy a house, what's the difference? Paperwork."
+  - "Reid. Look at me. We don't lose. We wait for the other guy to get tired."
+  - On Copenhagen: (nothing; he hangs up. The silence is the line.)
+- **Continuity†:** BlackBerry plus a Nextel push-to-talk for the job sites · black Cadillac Escalade · Sinatra, the Chieftains · Jameson · machine Democrat who gives to both parties.
+
+### KATHLEEN "KITTY" HALLORAN — mother, 55
+- Soft, devout, white wine from four o'clock, and **sees everything.** Set the engagement timetable with Meredith at a club lunch.
+- **Voice†:** gentle, pious, devastatingly observant in a whisper. "I light a candle for all of you. Some of you need two." / "Caroline, you're so thin. Is Reid feeding you, or just looking at you?" / "Tom will be fine. Tom is always fine. That's his whole problem."
+- **Name note:** always "Kitty" (or "Mrs. Halloran"); **Kit Osborne** is always "Kit" or "Osborne." Never let the two share a scene without a deliberate beat (see Part 12).
+- **Continuity†:** iPhone Maeve set up for her · Lexus sedan · Irish tenors, the radio Mass · Pinot Grigio · Democrat by parish.
+
+### SEAN HALLORAN — older brother, 26
+- IU '05, **Zeta Chi president in his day**, now a VP at the family firm. Louder, less bright, the son Big Tom actually enjoys. **[WRITERS ONLY]** The family "handled something" for him when Reid was fifteen; Reid has never asked what. (Room to decide what; not in this bible.)
+- **Voice†:** frat-alum boom, sports-radio takes, calls Reid "Little Man." "I ran that house when you were in Pull-Ups, Little Man." / "Relax. I know a guy at the Board of Ed, at the Park District, at the IOC, probably."
+- **Kit Osborne's fiancé = Sean?** Optional detonation pitched in `casting_caroline_side.md`. **OPEN, not canon.**
+- **Continuity†:** BlackBerry · Audi S5 · Pearl Jam · Miller Lite by the case · Republican when it's cheaper.
+
+### MAEVE HALLORAN — sister, 16 [MINOR]
+- Woodlands Academy; thinks Caroline hung the moon. Texts Caroline outfit questions; the one Halloran who would tell Caroline the truth if she knew it.
+- **Voice†:** breathless, earnest, all caps when excited. "CARE. Homecoming dress emergency, I'm sending pics, DO NOT tell Reid."
+- **Continuity:** under-18; no romance content.
+
+---
+
+# PART 5 — WES'S WOMEN IN S1
+
+## HANNAH REYES — the HS ex, "The Witness"
+**18** · freshman · Carmel High '09 (family home on **Morse Reservoir, Noblesville**) · **Forest Quad** · IU Nursing direct-admit · dated Wes Oct 2006-July 2009
+
+**Role:** The road not taken, and the healthy one; the only non-family witness to April 2008. Proof that someone can know everything, love him, and still leave, which is exactly what he fears.
+
+**Look:** 5'5", a distance runner's build (all calf and collarbone); dark ponytail that never comes out; a Carmel cross-country hoodie with chewed cuffs; a black **Garmin Forerunner** on her left wrist (the only other watch in his old life; hers counts heartbeats). Sunburned nose in August, chapped hands by October from nursing hand-washing drills.
+
+**VOICE GUIDE**
+- **Diction:** plain and kind, with a nurse's flat matter-of-factness about bodies. **Rhythm:** nearly always a question. **Humor:** gentle, clinical, a little gross. **Tics:** "You eating?"; triage (finds the person who isn't okay within ten seconds and ends up next to them); sits on counters; says **"Okay"** his way, flat, as a complete sentence (learned from him; he hears himself and hates it a little); takes his pulse without asking.
+- **Never says:** "I told you so." A word about the car door to anyone. "I'm fine" when she isn't (she says "I'm tired").
+- **Sample lines:**
+  - "You eating? Not 'did you eat.' Are you *eating*."
+  - "I'm not mad. I'm just going to stand here until you're honest, and I have really good endurance."
+  - "My mom says everybody's brave at the end. It's the middle part people are bad at."
+  - "I don't need you to explain it. I was there. That's kind of the whole problem, Wes."
+  - To a drunk freshman in a Forest stairwell: "Hi. I'm Hannah. You're going to lie on your side for me, okay? Good. You're doing great. You're disgusting, but you're doing great."
+  - To Caroline, once: "He goes quiet when it matters. Don't take it personally. Take it seriously."
+
+**Want / Need / Wound:** wants to be light, to be eighteen, to not be the girl in the car. Needs to stop treating "being steady for someone" as love. Wound: she watched April 12 through the windshield of her Camry and **did not get out of the car**; she has never forgiven herself and never told anyone.
+
+**Secret [WRITERS ONLY]:** **She wrote the car-door story** on the drive to the Noblesville urgent care ("You shut your hand in my car door. My car, my fault."). In the waiting room Wes told her why: the photograph, and that it was Nora, the only time he has said it to anyone outside the family. Her limits are hard: she does **not** know the settlement, the NDA, how the adjudication worked, or that Nora was asked and said yes. Why it ended (canon): the dock on Morse, July 2009: "I love you, and I don't think I can be the person who knows, for the rest of my life. I need to be eighteen with somebody." He said "okay."
+
+**Relationships:** Wes (fluent; rest vs Caroline's weather); Caroline (quiet recognition; answers Caroline's three-deep interview honestly, which takes Caroline apart; Caroline's jealousy is about provenance, not sex); **Marcus Hale** (junior, rides for an independent Little 500 team, uncomplicated; her S1 boyfriend); Maggie (still emails her); Ellen (asks about her every Sunday); Nora (liked her, resents her a little: Hannah handled her like glass too); Juice (falls for her in Chem C117 lab, hopelessly, in arithmetic); Teo (respects the 911 call); Ruth Ann (fellow nursing freshman; see Part 8).
+
+**Family:** **Andrés Reyes** (born in Medellín, came to Indiana at nine; Walgreens pharmacist in Westfield, keeps every dosage in his head); **Linda Reyes, née Voss†** (labor-and-delivery nurse at St. Vincent Carmel, ~4,000 babies); brothers **Diego† (15)** and **Luis (12)** (Luis plays Little League with Teddy). Loud, Catholic, grace in two languages, a dented pontoon, a garage fridge full of Capri Suns. *(Brother renamed from "Mateo" to clear Teo Villarreal; mother's maiden name changed from "Hartmann" to clear Hartsock. See Part 12.)*
+
+**S1 arc seed (approved):** H1N1 flu-clinic volunteer; club cross-country. **Halloween night on Kirkwood:** she finds a freshman girl from her floor unresponsive in an apartment bathroom off Dunn Street. No Indiana medical amnesty until 2012, so a 911 call means police and MIP charges for everyone in the room, Marcus's teammates included. **She makes the call.** The girl lives. Pariah to some, hero to others; Marcus doesn't speak to her for two weeks. Wes arrives mid-crisis and she gives him a job ("hold her head, this angle, don't move"); Caroline sees it from the doorway and files it. *She couldn't get out of the car in April 2008; on Halloween 2009 she gets out of the car.* Beyond S1: EMT-Basic over winter break (Ivy Tech), a private ambulance crew by spring, and the student campaign toward the 2012 Lifeline Law. Optional on the player's road: the Thanksgiving-break relapse in her parents' basement on Morse ("Where were you just now?" "Bloomington.").
+
+**Night-one text:** "saw on fb you're at a zeta thing?? be careful. text me when you're home. not in a weird way."
+
+**Continuity:** 2001 Camry (the car from the DQ lot; she still drives it) · LG enV3 on Verizon† · Taylor Swift's *Fearless* on long runs, Mumford & Sons on repeat in November† · light beer she doesn't finish; Gatorade at 6 a.m.† · center-left, practical; turned 18 in October 2008 and voted Obama† · runs at six.
+
+---
+
+## DANI CASTELLANO — the move-in-day girl, "The Fire"
+**Daniela Castellano** · **18** · freshman · Merrillville, IN (the Region) · **Briscoe 5** · undeclared, pre-law in her head; IU mock trial (ferocious on cross) · 21st Century Scholar; work-study at the **Briscoe front desk**
+
+**Role:** S1's heat and first uncomplicated joy; the class knife that cuts Caroline's world open; the first person to say out loud what Caroline is to Wes. Ends it herself and stays in the ensemble as a real friend.
+
+**Look:** 5'2", dark curls that won't take a flat iron, gold hoops, chipped red nail polish, a Merrillville Pirates track shirt worn thin. **Chews the ice out of every cup.** Gorgeous with no effort, knows it, no time to care.
+
+**VOICE GUIDE**
+- **Diction:** pure Region: "da Region," "yous," the Hammond Bowl Hill nobody downstate has heard of. Profane, fast, very funny. **Rhythm:** talks to everyone at once; commands on her count ("Lift on three. Not your three. Mine."). **Humor:** roasts as affection; weather-report delivery for devastating observations. **Tics:** calls him **"Carmel"** from the first minute (and until the wedding); makes him sign for packages three times "for security"; peppermints from the desk jar; slaps down euchre cards; "Don't you dare okay me."
+- **Never says:** "I need help." "Slow down." Anything self-pitying about her dad (she reports it like weather).
+- **Sample lines:**
+  - "Carmel. *Carmel.* Come here, you look like a youth pastor, help me with this."
+  - "I don't do slow. Slow is for people with a backup plan."
+  - "My dad's been home since January. You know what that does to a house? It's like living with a ghost who watches *Judge Judy*."
+  - "I'm not jealous. I'm *observant*. Different muscle."
+  - "You don't look at me like that. You've never looked at anything like that." *(canon)*
+  - "I'm not gonna be somebody's nice thing before the real thing." *(canon)*
+
+**Want / Need / Wound:** wants all of it, right now, at a run. Needs to believe she's allowed to stay; college isn't a heist with a getaway car idling. Wound: her father's January 2009 layoff and the house it made.
+
+**Secret [WRITERS ONLY]:** The FAFSA redone on Ray's real 2009 income **raises her Pell Grant**: she can stay because he failed. She never tells him; he finds out. **The binder (approved):** the Briscoe guest sign-in binder records which Zeta signed in which pledge on the hazing night and can **disprove the Zeta cover story.** Whether she hands it over is her ethics exam. (This is the hazing thread's one paper witness; no second tape or witness device elsewhere.)
+
+**Relationships:** Wes (appetite with no history; she kisses the sunk knuckle without asking what happened, and for the first time in a year and a half he doesn't feel like a patient); Caroline (first meets her as a guest signing in "like she was checking into the Ritz"; "You talk like a hostage video"); **Teo** (Region siblings; shorthand nobody else follows. Lane split: Teo carries immigration and police; Dani carries law and money); Sully (euchre nemesis; she beats him every time); Juice (first girl on the floor to refuse his Adderall, loudly); Naveen (his gossip page posts the false rumor that she's dating Carmel for the money; it devastates her); Ellen (loves her on sight, never says).
+
+**Family:** **Ray Castellano** (Sicilian father's side, Mexican mother's; nineteen years at Gary Works, laid off Jan 2009; *Judge Judy*, WorkOne, rejection letters); **Denise Castellano** (dental hygienist, the only paycheck); **Gina (15), Ray Jr. "Little Ray" (12), Sophia (7)**; **Nonna Castellano** in the back bedroom. A bi-level off Broadway: Virgin Mary in the yard, Bears flag, Sunday euchre in the basement.
+
+**S1 arc seed:** **Move-in, Wed Aug 26:** alone on the loading dock (Ray unloaded in eleven minutes and drove back for a 2 p.m. Lowe's interview in Hobart); a futon frame jammed diagonally in the roll-up door; Wes with his mini-fridge; five flights of stairs because the elevator line is forty minutes; Jim fixes the missing bolt with a hex key and a washer from his pocket; that night, her first desk shift. Physical from the first weekend (her room on 5, cinderblock, the RA's knock, her hand over his mouth while she shakes with laughter). **Family Weekend:** Jim's Warsaw job offer humiliates Ray; she doesn't speak to Wes for two days. **October:** unemployment running out; saying goodbye before she's arrived. **Late October:** watches him argue with Caroline on a porch. Then the loading dock where they met. She is dry-eyed.
+
+**Night-one text:** "where r u?? i'm off at 12. if ur at a frat party i'll kill u. ok bring me back a slice tho"
+
+**Continuity†:** hand-me-down Motorola Razr V3 on a Virgin Mobile prepaid plan, rationing texts · no car · Lady Gaga, Rihanna, Lupe Fiasco, her dad's Springsteen she pretends to hate · whatever's free; a Smirnoff Ice as a joke; ice, always ice · pro-union Region Democrat, furious at banks · wears his Kelley lanyard by mid-September.
+
+---
+
+# PART 6 — WES'S SIDE: ROOMMATE AND FLOOR CREW (Briscoe 4)
+
+## ISAIAH BOOKER — roommate, "The Walk-On"
+**18** · freshman · Indianapolis east side (Warren Township); Warren Central point guard · **Briscoe 4, Wes's roommate** · Secondary Education (math) · Pell grant and loans · walk-on candidate in Tom Crean's second season
+
+**Role:** The brother who isn't afraid of Wes and wants things out loud; the living picture of the life Wes is too scared to want.
+
+**Look:** 6'2", slim, braces off for the first time this summer; an IU practice shirt he hasn't earned yet, bought at TIS; up at 5:15 to shoot at the SRSC; prays before free throws. The warmest presence on the floor.
+
+**VOICE GUIDE**
+- **Diction:** sunny, sports-radio fluent, with his father's preacher cadence. **Rhythm:** builds like a sermon, lands like a punchline. **Humor:** trash-talks entirely in compliments. **Tics:** "Desperate is a door"; prays out loud at bedtime, by name, for his roommate; calls out class differences with a smile, which is worse; "That's yours. You keep it."
+- **Never says:** a cynical word about Crean, IU or his daddy (until November). "I can't." Anything about the July blackout.
+- **Sample lines:**
+  - "Crean went six-and-twenty-five last year. You know what that means? Means the man's desperate. Desperate is a door, Wes."
+  - "I'm not trying to be a star. I'm trying to be the guy at the end of the bench in the picture with the ring."
+  - "You want to teach. Don't lie. You explained the Old Oaken Bucket to me for nine minutes. Nobody does that for money."
+  - Bedtime: "And bless my roommate Wes, who's from Carmel, which ain't his fault."
+  - To Caroline: "Caroline, sit down, you're making everybody nervous standing like that."
+  - "Not for me. Do not make this about you doing it for me."
+
+**Want / Need / Wound:** wants to make the team and wear the candy stripes. Needs to put down his father's story and play his own. Wound: Reggie, a good, proud man whose whole self is one autumn twenty-three years ago, who needs his son to finish it.
+
+**Secrets [WRITERS ONLY]:**
+1. **His heart (approved):** at an AAU tournament in July he blacked out for a few seconds in the fourth quarter. An ER doctor at Methodist told him to get an echocardiogram. He didn't. On IU's walk-on medical questionnaire, under "fainting during exercise," he **checked no.** Wes's father is a sports-medicine surgeon who knows what that can mean.
+2. **The legend:** Reggie was cut in tryouts; the 1986 practice-shirt photo was taken at a summer camp. Isaiah learns it from Teddy on a Sunday speakerphone call in November ("There's no Booker on the '87 team. There's no Booker on any team.").
+
+**Relationships:** Wes (rebounds for him at the SRSC every morning at 5:30, all season: a job, and the most honest hour either has because nobody talks); Teddy (worships him, which makes Isaiah a Kincaid); Caroline (immune, so she loves him; delegate math for an hour; later notices he's hiding something about his body); Lincoln (next door; the two of them on Teddy's speakerphone); a Zeta brother he knows from AAU invites him on night one, which is how Wes gets to the fire stairs.
+
+**Family:** **Reggie Booker**, 44, IndyGo driver twenty years, Baptist deacon; **Yvette Booker†**, manages a school cafeteria *(renamed from "Denise" to clear Dani's mother)*; sisters **Imani† (14)** and **Joy† (10)**.
+
+**S1 arc seed: "Fifteenth Man."** Walk-on tryouts early October (date unverified), ahead of **Hoosier Hysteria, Fri Oct 16**; by default he makes it as a practice player on a team that will go 10-21; introduced at Hysteria with Teddy on Wes's shoulders in the student section. **The heart choice:** Wes alone sees him grab the rail on the Briscoe stairs: keep the secret, call Jim, or tell the team (telling saves his life and ends his dream). **The legend** lands in November; the player chooses whether Wes drives him home to Warren Township for Thanksgiving. **Carmel:** he heard the conference-circuit rumor ("a Carmel catcher went psycho on a lacrosse kid") and works it out by mid-season; he is the first person at IU to ask Wes about it, directly and kindly.
+
+**Continuity†:** Samsung Instinct on Sprint · no car (IndyGo kid; rides with Wes) · gospel (Kirk Franklin) and Lil Wayne, which he prays about · doesn't drink ("Body's my job") · Obama believer; Indiana went blue and he takes it personally.
+
+## THE FLOOR CREW (locked: all six)
+Roommate pairs: **Juice + Teo**, **Sully + Tanner**, **Lincoln + Naveen** (all †). The pack rushes together from **Sept 11** and splits on bid day.
+
+### JASON "JUICE" PARK
+**18** · Fishers, IN · Biology/pre-med · Korean-American · parents own two dry-cleaners in Hamilton County
+- **Role:** the pre-med who wants to party exactly once; through him the show sees inside Zeta. **Takes the Zeta Chi bid** (they want his GPA and a "diverse" composite photo, and he half-knows it).
+- **Look:** glasses he takes off for parties, a Hollister hoodie, the best hair on the floor, maintained with grim devotion.
+- **Voice:** anxious, high-speed, **does the math out loud.** Never says "I don't want to be a doctor" (that's the arc).
+  - "If I drink tonight I lose Saturday, if I lose Saturday I fail orgo, if I fail orgo my mother learns English specifically to yell at me."
+  - "I'm not saying I'm a catch. I'm saying I'm a catch with a 4.0 and a parking pass."
+  - On Hannah: "Probability she notices me: low. Probability I survive her noticing me: lower. Expected value: still worth it."†
+  - "It's not dealing. It's a pharmacy with a waitlist."†
+- **Want/need/wound:** wants one semester of the American college movie; needs to admit he doesn't want medicine; wound: the "good son" to an older brother who dropped out of Purdue.
+- **Secret [WRITERS ONLY]:** buys Adderall from a Dex runner in Read (upstream: **Trip Vandermeer**); by Episode 5 he's selling it to half the floor. His pill business becomes Zeta's problem during IUDM week (Nov 13-15) and a turf problem with the Dex.
+- **Carmel link:** Fishers kid with a mutual enemy from Hamilton County rec basketball; may have heard the Carmel *rumor* (see matrix).
+- **S1 seed:** crush on Hannah (Chem C117 lab); Zeta pledgeship next to Cole Mahler; double agent between houses.
+- **Continuity†:** BlackBerry Curve 8330 on Verizon (runs the business on BBM, which shows D and R, the only read receipts in 2009) · no car · Drake's *So Far Gone*, Kid Cudi · Red Bull and vodka · apolitical; his parents are small-business Republicans.
+
+### MATEO "TEO" VILLARREAL
+**18** · East Chicago, IN · Criminal Justice · Mexican-American · father a union steelworker at ArcelorMittal Indiana Harbor on reduced hours; mother cleans offices
+- **Role:** the floor's big brother at eighteen; the one person who can talk Wes down physically. **Gets no bid he can afford, or a Lambda Nu bid that Jim Kincaid quietly pays for** (the big choice; the second humiliates him).
+- **Look:** stocky, a wrestler's ears, a Bulls Derrick Rose jersey, a crucifix.
+- **Voice:** warm and blunt; Region shorthand with Dani. Never says "cop" around his mother†.
+  - "Dues are eight hundred dollars? For what, the privilege of getting yelled at in a basement? My dad gets that for free at the mill."
+  - "You don't gotta hit him, Kincaid. You gotta want to hit him and then not. That's the whole thing. That's being a man."
+  - "Hands in your pockets. I'm not asking."†
+  - "Nobody look at the RA. Nobody. Look. At. The RA."†
+- **Want/need/wound:** wants to be a cop, then a detective, like the uncle who got him out of trouble; needs to see the system clearly; wound: his older brother is in **Westville Correctional** on a drug charge.
+- **Secret [WRITERS ONLY]:** his mother has no papers. His whole life is built around never drawing attention, and Wes's temper threatens that whenever Teo is standing next to him.
+- **S1 seed:** bid-day money choice; talks Wes down at least once; respects Hannah's 911 call (exactly what he would do).
+- **Continuity†:** Boost Mobile push-to-talk flip ("Where you at?") · no car · Vicente Fernández from his dad's truck, Kanye · Modelo, rarely · Democrat; watches immigration news like weather.
+
+### BRENDAN "SULLY" SULLIVAN
+**19** (gap year for knee rehab) · Beverly, Chicago · Sport Marketing · Irish Catholic · father a CPD sergeant; four sisters
+- **Role:** chaos and comedy that slowly turns into tragedy. **Pledges Lambda Nu with Wes**; comic engine of pledgeship; the one Wes has to physically stop from a fight (role reversal).
+- **Look:** red buzzcut, a scar through one eyebrow, a Sox hat, permanently in shorts.
+- **Voice:** loud, filthy, generous; the party starts when he enters. Calls Wes "Carmel" too, which Dani resents†.
+  - "I'm not saying I'm the best wingman in Indiana. I'm saying I've been banned from two Applebee's and I'm proud of one of them."
+  - "Your temper's cute, Carmel. Come to Beverly sometime. We got guys who'd make you look like a Lutheran."
+  - With Kaylee Tackett on his shoulders: "Rule one, kid: never trust a guy in a Cubs hat."†
+  - "Four sisters. I can braid. Don't make it weird."†
+- **Want/need/wound:** wants the brotherhood his knee took (he was a Mount Carmel football recruit); needs to grieve it; wound: the knee came from a drunken fight he started.
+- **Secret [WRITERS ONLY]:** still on OxyContin from the knee surgery. Slow S1-S2 burn; pays off at Little 500 2010.
+- **S1 seed:** turns out to be good with Kaylee on Brandi's Oct 3 weekend; euchre losses to Dani; Brick's favorite target.
+- **Continuity†:** Motorola Razr2, cracked, White Sox ringtone · no car · Dropkick Murphys, Bon Jovi · Old Style when he can find it, Keystone Light when he can't · cop's-kid Democrat who hates both parties.
+
+### TANNER HOLLIS
+**18** · Evansville, IN · Kelley finance · College Republicans · evangelical (Christian Fellowship megachurch) · father's regional HVAC company is *thriving*
+- **Role:** politics as character; the friendship 2009 America was losing. Courted by both houses; **takes the Zeta Chi bid** for the network. Worships Reid; Caroline's social bridge.
+- **Look:** square jaw, Southern Tide, a pocket Constitution, an unironic "Don't Tread on Me" sticker on his Tahoe.
+- **Voice:** sincere, magnetic, impossible to hate in person; "I'm just asking questions."
+  - "I'm not saying Obama's a socialist. I'm saying if he were, this is exactly what it'd look like, and I'm just asking questions."
+  - "Wes, man, I love you, but you can't punch a guy and then come to Bible study. Pick a lane. Or — no, come to Bible study. That's the lane."
+  - Sept 9: "He *did* lie. I mean, I don't think you should yell it. But."†
+  - To Bernie: "You're the only person on this campus who's to my right and I can't stand it."†
+- **Want/need/wound:** wants office by thirty; needs to learn his certainty is fear in a nice shirt; wound: a mother with bipolar disorder the family calls "Mom's tired spells."
+- **Secret [WRITERS ONLY]:** a purity ring from a ceremony at fourteen; by Halloween he is sleeping with a junior from a sorority† (not K-Rho or O-Chi by default) and going to church the next morning. (No dorm-girl faith arc was cast, so the faith-and-body story stays his.)
+- **S1 seed:** the Aug town halls, Sept 9; Zeta pledge class beside Cole and Juice; sparring with Bernie. Long-term: Wes's friend across a widening gulf, and late in the series the one who tells Wes something true about Reid.
+- **Continuity†:** BlackBerry Storm (the flop; he defends it) · black Chevy Tahoe · Casting Crowns, Toby Keith · Bud Light, guiltily · Republican; turned 18 in July 2009 and missed voting for McCain, which he mourns.
+
+### NAVEEN KRISHNAMURTHY
+**18** (birthday Aug 2; youngest on the floor) · Bloomington, IN (townie) · Computer Science/Informatics · mother an IU math professor; father teaches at Bloomington North · lives in Briscoe because his parents insisted
+- **Role:** information; the narrator-adjacent rumor engine. **Doesn't rush;** mocks it and documents it.
+- **Look:** skinny, Threadless shirt, the floor's only MacBook Pro; runs the floor's Facebook group.
+- **Voice:** deadpan townie expert; knows every bouncer and every secret; speaks in footnoted local lore.
+  - "Nick's won't card you on Tuesdays if you order the stromboli like you've ordered it before. Confidence is a fake ID."
+  - "I've lived here eighteen years. *Breaking Away* is a documentary to us. We are the Cutters. Respectfully, you are tourists."
+  - "My parents live eight minutes away. They're divorcing in a very Bloomington way: with a mediator and a casserole."†
+  - "I don't spread rumors. I aggregate them."†
+- **Want/need/wound:** wants out of his parents' town while living in it; needs to see home is a choice; wound: his parents' marriage visibly ending.
+- **Secret [WRITERS ONLY]:** builds and anonymously runs a proto-JuicyCampus gossip page, **"Jordan Ave Confidential"†**. In S1 it posts the false rumor that Dani is dating Wes for the Carmel money. Later it makes the leads' "worst-kept secret" era possible. **Guardrail:** if the page ever touches the Carmel incident, it can only carry the rumor (see matrix).
+- **S1 seed:** the Dani post and its fallout; Lincoln as roommate and test audience.
+- **Continuity†:** jailbroken iPhone 3G · his mom's Prius when he can get it · Animal Collective, Phoenix · Upland Dragonfly IPA because he's local · Bloomington progressive.
+
+### LINCOLN ZHOU (Zhou Linkang) — 6th member (hybrid, approved)
+**18** · Wenzhou, China · Kelley freshman (finance, because his family mortgaged a factory) · only child · father's factory makes metal cigarette lighters (export orders halved after Lehman); mother keeps the books; grandmother raised him
+- **Role:** the brother who never had one; would-be stand-up comic in his second language. **Named himself after *Prison Break*'s Lincoln** ("Michael is smart. Lincoln is the one somebody breaks into prison for.").
+- **Look:** 5'7"; aggressively American wardrobe from a Shanghai mall (an Abercrombie moose on everything; a Yankees cap though he doesn't know what baseball is); white iPhone 3GS; a Nikon D90; a contraband rice cooker; a *Prison Break* poster.
+- **Voice:** fast, direct, nosy by American standards (asks what your father makes in the first ten minutes). Plays his English like an instrument; mangles idioms on purpose to see who corrects him; **scores every conversation like a set** ("laugh / no laugh / STRONG AUDIENCE"). Notebook: AMERICAN ROOMMATE QUESTIONS.
+  - "In China I am a rich boy. In Indiana I am an international student. It is the same money. It is a different boy."
+  - "My father says America is a country where anyone can become anything. He says this as a warning."
+  - "Wes. Brother. Can I call you brother? I have never had one. I want to try it before I commit."
+  - "Your family protected the family. Of course. Mine too. The question is only who paid."
+  - To Caroline: "Ambassador. The dinner is not dinner. The dinner is a negotiation."
+- **Want/need/wound:** wants to be funny in English, understood all the way down; needs to stop translating himself; wound: his grandmother died in March while he was at an SAT cram school in Shanghai, and his parents didn't tell him until after the funeral so he wouldn't lose focus. *A family that buries the truth for your own good*: Wes's wound nine thousand miles away; neither knows.
+- **Secret [WRITERS ONLY] (approved):** **he didn't write his application.** A Wenzhou agency (~¥200,000) wrote his essays and arranged his TOEFL score; he has never read the essay all the way through. If IU finds out, he loses admission and visa. **This is Caroline's journalistic dilemma** (international-applicant fraud is about to become a national story; she will one day have it about a boy she loves). Second secret: the wire transfers are shrinking.
+- **Relationships:** Wes (reads his mail, asks about the hand on night one, won't let him fade); Naveen (roommate and test audience); Teddy (learns basketball from an eleven-year-old on speakerphone, one roster at a time); Nora and Ellen (if he comes to Thanksgiving: Ellen adopts him, Nora finds a comedy partner; he tells Wes, not knowing why it matters, "Your sister watches you like you are weather."); Tanner (sells jokes for his Young Republicans roast); Caroline ("Ambassador"; her first source and test audience).
+- **S1 seed:** **comedy:** bombs twice at the Comedy Attic open mic (2009 night unverified) with the floor in the audience; around Halloween kills with a bit about Wes, the gentle giant who calls everyone "sir." **Danger:** his Kelley business-writing instructor notices that his in-class writing doesn't match his file (slow-burn integrity referral); the player chooses coach / cover / come clean. **Money:** in November the transfers stop; he can't work off campus on his visa; he sells the Nikon, then the iPhone. **Bid day:** Lambda Nu only if Wes makes his own bid conditional on Lincoln's. Teaches the floor his grandmother's one Wenzhounese curse, which becomes the floor's word for everything (room to pick the word with a consultant).
+- **Continuity†:** white iPhone 3GS (sold in November; then a prepaid flip) · no car · Linkin Park, Jay Chou, Chris Rock albums on repeat · Tsingtao when he can find it, Natural Light when he can't, because it's "Natural" · admires American elections as theater; can't vote; thinks Obama is "a very good closer."
+
+---
+
+# PART 7 — THE HOUSES
+
+## PHI LAMBDA NU ("Lambda Nu") — Wes's house
+**Chassis (locked):** Tune + Rox blend. **The house:** a 1920s limestone-and-brick house on **North Jordan Ave**, beautiful from the street and a disaster inside (knocking radiators, a fake-wood-paneled basement chapter room). **The porch is famous** and faces **Zeta Chi's lights across Jordan.** A grand piano nobody can play†. The cheapest dues on the IFC. **Culture:** brainy and broke; history, journalism and music majors plus a few Kelley guys; Monday chapter is half Robert's Rules and half drunken debate; **the house where loving history is normal.** A Little 500 team that actually won once (1994) and talks about it every April. **The dog†:** **Herman B**, an elderly basset-lab mix named for Herman B Wells. **Watch check:** the brothers' phrase by October; if the watch is off, someone gets between Wes and the door. **Caroline's chair** and the philanthropy she ends up running better than they do arrive in Era 2 (S2+).
+**Rot and pressure:** (1) money: membership falling in the recession, the house corporation behind on its loan, the national's January deadline; (2) **the Halloran Development land grab** of the lot, brokered through Zeta's alumni board; Oct 2 makes it desperate; (3) **Brick's hell week** in a barn on a brother's family land in **Owen County**; (4) **the blood feud with Zeta across Jordan** (a 1990s stolen composite and a fire; the Illinois night game Oct 17; a stolen-letters prank that escalates into a fight on IUDM weekend).
+**Lean cast (S1):** Colin Ambrose, Tack Tackett, Brick Brickman, **Drew Lindquist**, **Rhett Strand**. (Mac Delaney is **not cast**; held in reserve.)
+
+### COLIN AMBROSE — president and mentor
+**22** · senior · Gary, IN · History (honors thesis on the **1919 steel strike**) · working-class Irish-Croatian · bound for a PhD and teaching
+- **Role:** the "you should teach" mentor; gets Wes into his first history course (an honors seminar). The only brother who can quote Herman B Wells. Lovingly pompous.
+- **Look†:** tweed blazer over a Lambda Nu T-shirt, a library-sale paperback in every pocket, reading glasses he doesn't need.
+- **Voice:** professorial cadence, mock-grand, footnotes everything (a rival to Wes's "footnote"); Robert's Rules as comedy.
+  - "Every institution worth belonging to is one bad semester from bankruptcy. That's what makes it worth belonging to."
+  - "You're a historian, Kincaid. Historians don't fight people. They outlive them and write the footnotes."
+  - "The chair recognizes the drunk gentleman from Beverly, briefly, and with regret."†
+  - "Herman B Wells kept this university open to everyone when the legislature wanted otherwise. We can keep a porch open."†
+- **Want/need/wound:** wants to save the house and get to a PhD program; needs to tell the brothers the truth; wound†: his great-grandfather was blacklisted after the 1919 strike, and his family has been "almost" ever since. (His parents are not steel: a Gary public-school librarian and a nurse at Methodist Hospital Gary†, which keeps the Region steel engine capped at Dani and Teo.)
+- **Secret [WRITERS ONLY]:** he hasn't told the house the national gave them a January deadline.
+- **Continuity†:** Nokia candybar; texts like telegrams · a Raleigh bike (Little 500 house) · Springsteen's "Youngstown," Woody Guthrie, Wilco · cheap Jameson in a coffee mug · labor Democrat, sentimental about it.
+
+### LYLE "TACK" TACKETT — senior brother (hybrid, approved)
+**24** · **senior** · Pikeville, KY (a hollow outside town) · Geology · Iraq veteran, 101st Airborne · lives in the house's back room ("the bunker"†)
+- **Corrected timeline† (DECISIONS makes him a senior, which the roommate-pitch timeline couldn't support):** b. June 1985; Pike County High '03; enlisted July 2003 (the choices were the mine, the Army, or the bottle his uncles picked); one Iraq tour with the 101st, **northern Iraq 2005-06**; honorable discharge as a sergeant, July 2006; enrolled at IU **fall 2006** on the Montgomery GI Bill, night shifts and loans, because IU's geology program runs the **Montana field camp** his friend Bobby wanted; switched to the **Post-9/11 GI Bill** when it took effect **Aug 1, 2009**, and the checks stalled in the VA's fall-2009 backlog.
+- **Role:** the senior who recognizes the quiet on sight and won't pretend he didn't. Not a de-escalator; he tells Wes the truth afterward. The older-brother skeptic of Caroline, and the first to admit he was wrong.
+- **Look:** 5'9", wiry, a high-and-tight growing out badly; gray T-shirts folded into perfect squares; **sunflower seeds** (he quit dip for his daughter); a **University of Kentucky cap** in Bloomington every day, on purpose.
+- **Voice:** soft eastern Kentucky; "reckon" sparingly, Army shorthand constantly; patient like a man who has waited out worse. Calls Wes **"Catcher"** (clocked it from his knees); **"Wesley"** when serious. Never says "thank you for your service" back.
+  - "Everybody in this house is scared of the wrong thing. They're scared of me. You're the one sits with his back to the wall."
+  - "I'm not taking it off. I been shot at by people who wanted it off worse than y'all do."
+  - "That boy's gonna touch her again, and then you're gonna do something, and then I'm gonna have to do something, and I got a geology midterm."
+  - "You weren't angry. You were happy. I know that face. Don't lie to me in my own house."
+  - "I did a pledge period. It was called Basic." (Said to Brick, about hell week.)
+  - On Caroline: "That girl's walking point. She's gonna get you killed, and you're gonna say thank you."
+- **Want/need/wound:** wants to be the age he skipped; needs to let someone take a watch for him; wound: **Bobby Ratliff†** (renamed from "Danny" to clear Dani), a boy from his hollow whom Tack talked into enlisting, killed by an IED near Tikrit in 2006. Tack wrote the letter home. Bobby's mother still sends a Christmas card. Geology was their plan together; Tack is living a dead friend's half of it.
+- **Secret [WRITERS ONLY]:** a **four-year-old daughter, Kaylee**, in Clarksville, TN (outside Fort Campbell), with her mother **Brandi**, whom he never married. Most of the housing allowance is promised to child support, and it hasn't come. Behind on support, eating the pledges' Easy Mac, too proud to say a word.
+- **S1 seed: "The Check."** September: goes broke in silence; Wes notices; Wes offers his father's money and Tack's pride makes it their first fight. Early October: the VA's emergency advance payments (up to $3,000 at regional offices); Wes drives him to Indianapolis in the Accord (Tack's Ranger has a dead transmission); Wes learns about Kaylee in a VA parking lot; Tack learns Wes has a sister he talks about the way soldiers talk about home. **Ohio State weekend, Oct 3:** Brandi arrives with Kaylee; the pledges babysit; Sully is good at it. **Halloween on Kirkwood:** a car backfires, and Wes sees Tack's version of the quiet, which is fear. **Veterans Day, Nov 11:** he won't go to the ceremony; player chooses whether Wes goes, stays, or brings Caroline. Late S1: Tack takes the watch off Wes's wrist, gently, before a fight can start, and hands it back the next morning; Wes doesn't speak to him for a day, then says "okay" (the *you're right* okay). Caroline asks him "What did it smell like?" and later is the only one who gets him to talk about Bobby on the record.
+- **Continuity†:** Motorola Razr V3 he's had since Fort Campbell, battery taped · 1994 Ford Ranger, dead transmission in September · Dwight Yoakam, Ralph Stanley, Drive-By Truckers · Wild Turkey, rarely; mostly coffee · coal-country Democrat turned nothing; votes on mining, against his own major.
+- **Long game:** meets Uncle Denny at the Lake Monroe marina; Wes's best man; Kaylee's "Uncle Wes."
+
+### KURT† "BRICK" BRICKMAN — pledge educator (the hazer)
+**20** · junior · Huntington, IN · Exercise Science · IU club rugby
+- **Role:** the Euphoria-dark side of the found family. Loves the pledges sincerely and hurts them anyway. Runs the Owen County barn. **Does NOT know Wes's backstory** and has heard nothing; he notices the stillness himself and decides to find out what's behind it. *(Given name changed from "Doug" to clear Douglas Mahler.)*
+- **Look†:** cauliflower ear, rugby thighs, a whistle he wears ironically until it isn't ironic.
+- **Voice:** good-ol'-boy tradition talk; coach clichés; affectionate menace.
+  - "I got hazed. My dad got hazed. You're welcome."
+  - "Kincaid, you got a look. Like you're waiting on something. I'm gonna find out what."† *(replaces the pitch's "I heard about your temper")*
+  - "Nobody quits in the barn. People quit in the truck on the way home. That's allowed."†
+  - "This is love, pledge. It just doesn't have a good publicist."†
+- **Secret [WRITERS ONLY]:** fall 2007, his own pledge class: a pledge brother went to Bloomington Hospital with alcohol poisoning, and the house covered it. (Distinct from the Zeta 2009 hospital night; the two covered-up nights should rhyme on purpose, and Wes's house is not clean.)
+- **S1 seed:** pushes Wes to the edge during pledgeship (watch-check territory). **Major player choice: break, quit, or report.**
+- **Continuity†:** LG enV · 2000 Dodge Ram · Kid Rock, Garth Brooks · Busch Light, by the thirty-rack · Republican, "but not, like, political."
+
+### DREW LINDQUIST — treasurer (renamed from Tune's "Kyle Brandt")
+**21** · junior · Zionsville, IN · Kelley finance · a **Zeta Chi legacy** who de-pledged Zeta as a freshman
+- **Role:** the ticking-bomb witness to Reid's darkening and the money mind of the land-grab fight. Knows exactly how much Zeta owes the bank and what the Zeta alumni board and Halloran Development have discussed.
+- **Voice:** dry, numbers-first, a careful non-answer when asked about Zeta.
+  - "My dad still asks when I'm transferring houses. It's been two years. I keep telling him I'm happy. He keeps hearing 'stupid.'"
+  - "I know exactly how much Zeta owes the bank. I'm saying it out loud for the first time right now."
+  - "That's not a land deal. That's a lifeboat with our porch on it."†
+- **Secret [WRITERS ONLY]:** he left Zeta after seeing Reid do something at a mixer his freshman year. **What he saw is OPEN** (room to decide; it must fit Reid's stages and not jump ahead of them).
+- **Continuity†:** BlackBerry Curve · 2005 Acura TL · Coldplay, John Mayer · Sam Adams · fiscal conservative who likes Obama personally and hates admitting it.
+
+### RHETT STRAND — social chair (renamed from Rox's "Rhett Calloway")
+**20** · junior · Indian Hill (Cincinnati), OH† *(moved from Lexington to thin out the Kentucky cluster)* · Telecommunications · family money (consumer-goods fortune†) gone slightly feral · openly bisexual, rare and loud on 2009 Jordan Ave
+- **Role:** chaos agent; the pledges' favorite and most dangerous upperclassman; throws the parties where "nobody's watching her," which is why Caroline comes to them. Sees Wes and Caroline before anyone does and says so in public.
+- **Voice:** arch, theatrical, gleefully indiscreet.
+  - "I don't haze, I curate experiences."
+  - "Your little Lake Forest friend comes to our parties because ours are the only ones where nobody's watching her. Think about that, pledge."
+  - "Darling, everyone on Jordan is bisexual after the second keg. I'm just punctual."†
+- **NOT canon:** the pitch's Nantucket hookup between Rhett and Reid. It adds bisexuality to Reid's canon and requires the showrunner's explicit sign-off. Rhett hates Reid personally; the reason stays unspecified.
+- **Continuity†:** iPhone 3GS in a rhinestone case · Jeep Wrangler with the doors off until October · Lady Gaga, Robyn, MGMT · champagne from a Solo cup · Democrat, gay-rights single-issue voter.
+
+## ZETA CHI ("Zeta") — Reid's house
+**Chassis (locked):** the Boars. **The house:** a 1911 red-brick neoclassical giant on **North Jordan**, a two-story portico, a trophy room, a basement **"Den"** (bar, pool tables, old pledge paddles framed on the wall); **steel exterior fire stairs† at the back** (a 1970s code retrofit), where Wes and Caroline meet on night one. Colors hunter green and gold; a crowned boar. **The Boar's Head Ball** in December. **Culture:** old Indianapolis, Chicago and Louisville money; lawyers', bankers' and politicians' sons; a Goldman pipeline; Obama jokes at every party. **Rot:** **the Hog Pit** (basement drinking ritual for pledges; the engine of the **2009 hazing night**, a pledge hospitalized and covered, Reid the de facto handler) and **the Swine List** (ranked roster of freshman girls the pledges compete to sleep with; Caroline's circle is on it). Feud with Lambda Nu across Jordan. Alumni board brokering Halloran Development's land grab. Sean Halloran ('05) was president in his day; Reid is social chair and president-apparent. **2009 pledge class includes Cole Mahler, Juice Park and Tanner Hollis.**
+
+### GARRETT "THE SENATOR" STRICKLAND — chapter president (renamed from "Holloway")
+**22** · senior · **Noblesville, IN** · Political Science · son of a (fictional) Indiana state senator†, Sen. Gordon Strickland (R)
+- **Role:** institutional evil and Reid's mentor in darkness. Charming in public, predatory in private. Runs the Pit and the List.
+- **Look†:** expensive haircut, a flag pin on a fleece, the handshake of a man who's been to a lot of Lincoln Day dinners.
+- **Voice:** a politician's warmth with a lawyer's precision; "we take care of our own"; threats phrased as advice.
+  - "In this house, we take care of our own. Which means we take care of problems."
+  - After Cole gives him the Carmel rumor: "Your little Briscoe friend should be careful. Some temper looks great on a résumé. Some looks great on a police report."
+  - "Nobody's on a list, sweetheart. Lists are for groceries."†
+  - To Reid: "You're not responsible for what happened. You're responsible for what happens next. Those are different jobs."†
+- **Secret [WRITERS ONLY]:** the predatory history the room decides; at minimum, the Swine List is his and he covered (or is covering) the hazing night. Knows at most the **Carmel rumor**, via Cole, never the truth.
+- **Noblesville note:** same town as the Reyes house on Morse and the urgent care where Wes's hand was splinted. Use for texture only; Strickland knows nothing about either.
+- **Continuity†:** BlackBerry Bold · black Chevy Tahoe · Kenny Chesney, Toby Keith at the tailgate, Sinatra when he's selling · Maker's Mark · Republican, ambitious, means to be governor.
+
+### JAMES "JIMMY" CALLOWAY — Reid's best friend
+**21** · junior · Lake Bluff, IL · Kelley finance · **Loyola Academy '07 with Reid** (Rambler buddies since freshman year)
+- **Role:** the conscience Reid has outsourced. Best-man-in-waiting at the planned engagement. **Closeted; in love with Caroline for years and will never act on it.** Over the series, the inside source who shows Caroline who Reid is becoming, and a late ally for Wes.
+- **Look†:** handsome, gentle, a cardigan at a frat party, the only Zeta who reads novels.
+- **Voice:** soft, wry, loyal to a fault; says true things as if they were jokes.
+  - "He's my brother, Caro. That means I know exactly what he is."
+  - "You're the only person in Lake Forest I've ever wanted to tell the truth to."
+  - "I'm not jealous of Kincaid. I'm jealous of how bad he is at hiding it."†
+  - "Some of us aren't built to want things out loud."†
+- **Orientation: OPEN** (pitch: "gay or bi, room's call"; DECISIONS: "closeted best friend in love with Caro"). Do not resolve on the page until the showrunner rules.
+- **Continuity†:** iPhone 3GS · Jeep Grand Cherokee · Death Cab, Rufus Wainwright, which he hides · gin martini · moderate Republican who quietly gave money to Obama.
+
+### COLE MAHLER — pledge
+**18** · freshman · Carmel High '09 (Wes's own class) · **McNutt**† · Kelley (pre-business)† · Grant Mahler's younger brother
+- **Role:** the threat with a face. Rushes Zeta in September, gets a bid, pledges in Reid's class. **Not a cartoon:** he has spent sixteen months watching his brother learn to drive again with a blind spot. From where he stands, Wes is the violent one who got away with it.
+- **Look†:** lacrosse build like his brother, a Carmel Greyhounds lanyard, a polite smile that doesn't reach.
+- **Voice†:** clipped, polite in public, venom in private; never says Wes's first name.
+  - "Kincaid." (That's the whole line, the first time.)
+  - "My brother can't see a car coming on his left. Ask your boy how his hand's doing."
+  - "You think I want to be in a room with him? I'm in the house. He's across the street. That's the closest I can stand."
+- **What he knows [WRITERS ONLY]:** see the matrix. Default†: he knows the beating in full detail and that "the lawyers settled it." The family told him the fight was over "a girl Grant was seeing." **He does not know about the photographs or that the girl was Nora.**
+- **S1 seed:** arrives in Wes's world in September; the "Kincaid" moment on Jordan; in the 2009 pledge class on the hazing night; gives Strickland the Carmel rumor. Ellen walked past him in the Carmel High halls for a year.
+- **Continuity†:** iPhone 3G · his brother's old Jeep Liberty · Dave Matthews, Lil Wayne · whatever the pledge educator hands him · Republican like his father.
+
+### Also in Zeta's 2009 pledge class: Juice Park and Tanner Hollis (Part 6).
+
+## DELTA ETA XI ("the Dex") — the separate house where Reid's dealer lives
+**The house:** a 1960s brick-and-glass house on **E. 3rd St**, rebuilt after a 1968 fire; a rooftop tailgate deck; a "trading floor" of flat screens; a basement gym. Black and silver; an owl with a key ("Know. Hold. Rise."). **Culture:** the Wall Street house; Ayn Rand quotes; anti-bailout chic; **Bull Run**, a drinking marathon up Kirkwood. **Rot:** the crash broke half their fathers, and the house is **an Adderall-and-cocaine pipeline** for Kelley.
+
+### TRIP VANDERMEER III (renamed from "Aldridge")
+**22** · senior · Kenilworth, IL · Kelley finance · house treasurer and dealer · father's hedge fund under SEC investigation
+- **Role:** Reid's supplier; upstream of Juice's pill business; the thriller thread's chemistry. Soft-spoken, handsome, without conscience.
+- **Voice:** quiet, courteous, transactional; speaks to everyone as a customer.
+  - "Everybody here is a customer, Caroline. Even you. Especially you."
+  - "Your boyfriend's very good at keeping secrets. I'd know. I'm one of them."
+  - "I don't sell anything. I provide liquidity."†
+  - To Juice: "You're not competition. You're a franchise. Franchises pay a fee."†
+- **Secret [WRITERS ONLY]:** the pipeline, his father's investigation, and how much Reid owes him.
+- **Continuity†:** two phones (BlackBerry for business, iPhone for everything else) · BMW M3 · Girl Talk, Daft Punk · Grey Goose, never his own product · libertarian, Ron Paul sticker on a laptop as a joke he believes.
+
+## KAPPA RHO ("K-Rho," "the Lambs") — Caroline's sorority (legacy-in-waiting; recruitment Jan 2010)
+**Chassis (locked):** the Lambs. **The house:** a Tudor-revival mansion on **North Jordan**, ivy to the eaves, a sweeping staircase, a formal living room nobody may sit in. Composites back to 1921; **Meredith's 1984 composite hangs in the main hall**; **Frankie's sophomore composite is on the stairs, and she is missing from the next year's row.** Colors **cream and gold**. Motto "Lead, Lamb, Light." **Rituals:** the **Lantern Walk** before Bid Day; the **candlelight ceremony** (a candle passed means a ring is coming: Caroline's arranged future in one image). **Rot:** a banned **weight board** the seniors still keep; a **standards panel** that punishes girls seen "with the wrong boys" (a live threat to every hour Caroline spends on the Lambda Nu porch). Panhellenic no-contact rules apply all fall, and everyone bends them for Caroline ("dirty rush").
+
+### ELIZABETH "BITSY" HARGROVE — chapter president
+**21** · senior · Lexington, KY · Kelley accounting
+- **Role:** blonde steel; the ideal president, secretly drowning. Has to choose between Caroline and Whitney in January. First sign that the system that raised Caroline is breaking.
+- **Voice:** chapter-meeting polish with a drill sergeant underneath; compliments as audits.
+  - "We are not a sorority. We are a family with a mortgage."
+  - "Caroline, your mother is a legend. That's a lot to live up to. Or down to."
+  - "I don't do favors. I do *precedent*."†
+  - "Smile like you mean it, ladies. Nationals can hear frowns."†
+- **Secret [WRITERS ONLY]:** every Big Four firm is in a hiring freeze; her fiancé, a **Zeta Chi alum**, cheated. Close with the Zeta officers, which gives Reid a pipeline into the house.
+- **Continuity†:** pink BlackBerry Curve · Jeep Grand Cherokee · Taylor Swift, Lady Antebellum · white wine spritzer · Republican.
+
+### MRS. DOROTHY "DOT" PEMBERTON — house mother, 67
+- Terre Haute; widow; a Lamb herself, IU class of 1964; **house mother for 27 years (since 1982)**, so she knew Meredith at nineteen, which is a frightening thing for Caroline to sit across from. Keeps every key; **the best pound cake on Jordan.** Wes says "yes, ma'am" to her unironically and is fed pound cake for life.
+- **Voice:** Hoosier-grandmother warmth over a perfect memory; aphorisms that are warnings.
+  - "In my day we didn't have the Facebook. We had the telephone in the hall and an excellent memory."
+  - "Honey, I've seen girls run this house into the ground and I've seen them hold it up with their bare hands. Guess which ones I like."
+  - "Your mother sat in that exact chair. She had better posture and worse judgment about shoes."†
+  - "Young man, a gentleman takes the second slice only when it's offered. Here. It's offered."†
+- **Possible keyholder (room's call):** what Dot knows about the house's past is not specified here.
+- **Continuity†:** the hall landline and a Jitterbug phone · 1999 Buick LeSabre · Patsy Cline, the Lawrence Welk reruns · Sanka; sherry at Christmas · Eisenhower Republican.
+
+## OMEGA ETA CHI ("O-Chi") — the rival house, the money house
+**The house:** a columned 1950s Georgian on **E. 3rd St**, gut-renovated in 2007 (granite, flat screens, donor wall). Navy and "Chi Rose"; an anchor crest. **Culture:** North Shore, Dallas and Indy hedge-fund daughters; the biggest parents' weekend; the best mixers; the cruelest reputation; a rule about which photos can go on Facebook. **Rot:** a shadow rank list of boys; competitive eating disorders; **the largest debt on the row** (the renovation mortgage curdled after 2008), so they are quietly recruiting for money.
+
+### KATHERINE "KIT" OSBORNE — president
+**22** · fifth-year senior · Winnetka, IL (Reid's town) · Journalism/PR
+- **Role:** Caroline in four years: beautiful, terrifying, engaged to a man she doesn't love. **The canon "senior in another house" Reid sleeps with.** Her journalism-to-PR path is Caroline's dream with the nerve taken out.
+- **Voice:** languid, aphoristic, a cigarette voice without the cigarette.
+  - "Darling, nobody is happy. We're just organized."
+  - "Do you want to be a girl who writes about women like us? Because I'll tell you exactly how it ends."
+  - "Reid is a lovely boy. Lovely boys are a renewable resource."†
+- **Fiancé: OPEN.** The Sean Halloran option is not canon.
+- **Name note:** never "Kitty" (that is Reid's mother).
+- **Continuity†:** BlackBerry Bold · white Audi A4 · Florence + the Machine on import, Sade · Veuve Clicquot, or nothing · votes for whoever her fiancé's father funds.
+
+### LORRAINE RUTLEDGE — chapter adviser, 46 (renamed from "Diane Rutledge-Cole")
+- Indianapolis; IU Foundation development officer; controls the alumnae network, the house corporation board and the recommendation letters; an old ally-or-rival of Meredith from the 1980s (room's call which).
+- **Voice:** fundraiser's warmth with a closer's math.
+  - "Recruitment is a market, Caroline. You're the most valuable stock on it."
+  - "Your mother called me. Of course she called me."
+  - "Gratitude is a pledge, sweetheart. It comes due."†
+- **Continuity†:** BlackBerry · Lexus RX · smooth jazz in the car, *Wicked* on repeat · Chardonnay · Republican donor, bipartisan fundraiser.
+
+---
+
+# PART 8 — CAROLINE'S CIRCLE (the girls who intend to go through recruitment together, Jan 2010)
+Every friendship carries the clock: **will the house cut one of us in January?**
+
+## BERNADETTE "BERNIE" TRAVERS — best friend (renamed from "HJ")
+**19** (b. Oct 1990†, the oldest of the circle) · freshman · **Ferdinand, IN** (Dubois County; the Benedictine convent on the hill) · **Read Center, across the hall from Caroline** (NOT her roommate) · Hutton Honors, Political Science, full ride · fifth of seven
+- **Role:** the friend who sees the cost-testing accurately and says so: *"You know that's not about him, right? You know he's just the wall you're throwing yourself at."* In a later era she lies to Meredith's face. The ensemble's political conscience from the right: working-class, Catholic, never a cartoon. The friend Caroline can't buy.
+- **Look:** strawberry blonde, freckled, a JV basketball build, a Forest Park Rangers† hoodie (Ferdinand's high school) and the same jeans three days running; cleans up in heels into someone startling and has no idea.
+- **Voice:** flat southern-Indiana deadpan; rare words, all precise; Catholic-funny about sin; says "Huh." as a verdict.
+  - "So your boyfriend's family builds half of Chicago and you're not allowed to pick your major. I share a room at home with three sisters and I can major in anything. Huh."
+  - "I'm not judging. I'm Catholic. I'm keeping score for later."
+  - "I don't want your money, Caroline. I want you to stop looking at me like I'm a charity you're on the board of."†
+  - On Reid: "I don't dislike him. I dislike him the way you dislike a dog that's too friendly."
+  - On Wes: "He scares me a little. I'm going to his room anyway; he has the good microwave."†
+  - *Never says:* how she voted, in front of North Shore girls. Never takes the check.
+- **Want/need/wound:** wants to get out without forgetting where she's from; law school someday. Needs to want things for herself, not for the family. Wound: a brother who overdosed on pills in 2008 (handled later, in Euphoria register).
+- **Secret [WRITERS ONLY]:** she accepted Caroline paying her recruitment registration fee and lending her clothes before she understood what it meant, and she is mortified. She voted McCain in 2008 and is quietly pro-life; the North Shore girls assume she agrees with them about everything else.
+- **Fearlessness fix (DECISIONS):** she **is** afraid of Wes, says so plainly, and comes to his room anyway. Caroline's fearlessness stays unique.
+- **S1 seed:** class shock in both directions. **Her father's furniture plant closes the week before Halloween**; she may not be back in January. Caroline tries to fix it with Whitlock money; **Bernie refuses** (the season's best fight between two women). The irony only the audience sees: the Whitlock money is already gone. Political sparring with Tanner.
+- **Family:** father a line supervisor at a Dubois County furniture plant; mother a parish secretary; six siblings.
+- **Continuity†:** hand-me-down Motorola Razr V3 with a cracked screen · no car (rides home with a Jasper kid) · Garth Brooks, Carrie Underwood, Gregorian chant when she studies · Busch Light; boxed wine at a push · conservative Catholic Republican; voted McCain; pro-life.
+
+## WHITNEY ASHFORD BLANTON — the rival legacy
+**18** · freshman · Louisville, KY (Mockingbird Valley; Derby boxes) · **Read Center, another wing** · Kelley finance (and she means it) · fourth-generation K-Rho legacy
+- **Role:** the throne fight; the Blair to Caroline's Serena; eventually VP, rival, and best toast at the wedding. **Her mother lost the 1984 chapter presidency to Meredith by one vote**, and Whitney was raised on it like a fairy tale with a villain.
+- **Look:** platinum, pageant-precise, monogrammed down to the shower caddy; a laugh she can switch on like a lamp; Kentucky Oaks cotillion girl.
+- **Voice:** sweet tea with a razor blade; compliments that are knives; Southern endearments as distance.
+  - "Caroline, you look so rested. Is that a choice, or just genetic?"
+  - "Oh honey, I don't want your throne. I want the room it's in."
+  - "Mama says one vote is a rounding error. Mama is lying, and so am I, and isn't this fun."†
+  - 3 a.m., Read laundry room: "Do you ever get to be tired? Like, actually tired, where nobody's watching?"†
+  - *Never says:* a number with a dollar sign. "Vanderbilt."
+- **Want/need/wound:** wants to be president and beat a Whitlock this time; needs to stop living her mother's grudge; wound: her mother has never once said she was proud of her, only "Don't let them take it again."
+- **Secret [WRITERS ONLY]:** the family's **bourbon distributorship** is quietly bankrupt (the crash, a bad expansion, a lawsuit); she's at IU because Vanderbilt became unaffordable; her mother has told her there is nothing at home unless she marries well. **She is eyeing Reid** as a long-game backup.
+- **Mother†:** **Virginia "Ginger" Ashford Blanton**, K-Rho '85. Firm†: **Ashford-Blanton Distributing** (wholesale). **Guardrail:** no relation to the real Blanton's bourbon brand; never imply one. Characters may make the joke once and be corrected.
+- **S1 seed:** a shadow campaign (alumnae network, Bitsy, Zeta Chi) so Caroline reaches January looking like a liability; a Facebook album with tags, untags and **one 1 a.m. photo of Caroline on the Lambda Nu porch**; the laundry-room near-friendship; by Thanksgiving she has caught the "just friends" lie, and only the lie. Flirts with Wes to wound Caroline, then actually likes him.
+- **Continuity†:** iPhone 3GS in a monogrammed case · white Lexus RX on a lease the family can't afford · Taylor Swift, Kenny Chesney, Beyoncé's *Sasha Fierce* · bourbon and ginger, ostentatiously · Republican by inheritance.
+
+## KASIA KOWALCZYK — the misfit (renamed from "Dani")
+**18** · freshman · **Kokomo, IN** · **Collins LLC**† · printmaking, Hope School of Fine Arts · Polish-Catholic working class
+- **Role:** the honest outsider who refuses to perform: the exact thing Caroline wants and is afraid to be. Fully raw Euphoria register (art school, queer desire, grief, class).
+- **Look:** septum ring she flips up for recruitment events; dyed black hair with a grown-out bleach stripe; Misfits hoodie and Docs; the bone structure of a Polish film star.
+- **Voice:** Hoosier-rough and profane (Kokomo, not the Region: no "da Region," no Chicago vowels†); says the thing; mocks ritual as anthropology.
+  - "I'm not a mean girl, I'm from Kokomo. We just say the thing."† *(pitch line relocated from Hammond)*
+  - "You people have a song for walking into a room. A song. For walking."
+  - To Reid: "You're a Patagonia vest with a pulse."
+  - "Who taught you to smile like that?" / Caroline: "My mother. She was a sniper."
+  - "Babcia says smile with the bottom teeth. She says that's where the truth is."†
+- **Want/need/wound:** wants to honor Babcia and survive it; needs to believe she can belong without betraying where she's from; wound: her older brother is in the **Howard County jail**† on a possession charge, and the family has stopped saying his name at dinner.
+- **Family:** father† at the **Chrysler Kokomo Transmission** plant, idled through the April-June 2009 Chrysler bankruptcy and still not back full-time; mother a CNA at a nursing home; **Babcia**, who went to IU in 1961 on scholarship and was initiated into K-Rho as its first working-class Polish girl. **Babcia is dying this fall** and made Kasia promise to rush.
+- **Secrets [WRITERS ONLY]:** bisexual, out to her art friends and not her family. A **Halloween-on-Kirkwood hookup with a K-Rho senior** (identity OPEN; not Bitsy by default), which is both her ticket in and her biggest danger in January.
+- **S1 seed:** grief on a clock; Caroline as her recruitment coach; **Babcia dies around IUDM weekend (Nov 13-15)**, the gut-punch before Thanksgiving. **The Sidekick outage†:** in October 2009 the real Danger/T-Mobile server failure wipes her Sidekick, including the only photos and voicemails she has of Babcia (a real corporate event; no real person blamed). Drinking buddies with Wes (two tempers without shame); spark with Juice is available later.
+- **Continuity†:** T-Mobile Sidekick LX · a rusted Schwinn · the Misfits, Bikini Kill, Neko Case, PJ Harvey · Pabst, or whiskey from a flask · Obama voter's daughter with union parents, to their left.
+
+## RUTH ANN YODER — Caroline's roommate
+**18** · freshman · **LaGrange County, IN** · **Read Center, Caroline's roommate** (random assignment) · Nursing, on scholarship · raised Amish until fourteen; family now conservative Mennonite; first in her family past eighth grade (GED at 17, Ivy Tech credits, then IU)
+- **Role:** shows Caroline a life without performance; asks the show's quiet question, *what is a family for?* Caroline's daily S1 life.
+- **Look:** jeans for the first time at IU; long hair still pinned up; no makeup; sensible shoes; a startling laugh.
+- **Voice:** direct, old-fashioned, endlessly curious; asks the question everyone else is too polite to; scripture cadence without quoting scripture.
+  - "I've never seen a hair straightener. Does it hurt? Is it a sin? I'm asking for me."
+  - "Where I come from, girls get married at nineteen. You're getting married at twenty-two. That's so modern."
+  - "You said 'fine' four times at dinner. I counted. That's three more than a person needs."†
+  - About Wes, plainly: "He frightens me. Not because he's unkind. Because he's so careful. My father's brother was careful like that."†
+  - *Never says:* her brother's name to strangers. A lie (she can't; she goes silent instead).
+- **REVISED WOUND† (per DECISIONS, so it no longer echoes Nora):** In **February 2005**, when she was fourteen, her three-year-old brother **Samuel** ran a fever on a Tuesday. The district's way was to wait, pray and use the remedies; Ruth Ann sat up with him and felt the fever climb and was told to wait. By Thursday it was **Hib meningitis**, which a vaccine prevents; he died at the hospital in Fort Wayne. Her father, **Levi**, left the church that spring in grief and fury, and the family became Mennonite. Her mother's people still keep their distance, and her mother has never fully forgiven Levi for leaving, or herself for agreeing to wait. Ruth Ann believes it was her fault for not running for the neighbor's phone. **Nursing is the need.** (No sexual violence, no silenced sister: the Kincaid echo is gone. It rhymes with Wes's wound only as *a family's choice at a crisis, and who carried it*.)
+- **Secret [WRITERS ONLY]:** the guilt about Samuel; and a crush on a girl in her nursing cohort (unnamed†; **not** Hannah by default).
+- **Fearlessness fix (DECISIONS):** she is **afraid** of Wes, says so politely, and stays kind to him anyway. She is **not** "the one who's seen worse."
+- **Relationships:** Caroline (each other's guide to a new world); Hannah (fellow nursing freshman; both volunteer at the **H1N1 flu clinics**, which for Ruth Ann is personal); Wes (they connect over family, warily); Bernie (Catholic and ex-Amish, mutually baffled and fond).
+- **S1 seed:** firsts (first party, first drink, first kiss). **The flu clinics** (vaccines, and why she cries in the supply closet). Midseason a family crisis† (her father's heart, or her mother's people relenting for a funeral; room's call) calls her home, and **Caroline drives her to LaGrange County**: the first episode where Caroline leaves campus without a plan (Hart of Dixie register).
+- **Family†:** father **Levi** (runs a small pallet shop); mother **Miriam**; five living siblings; grandparents still Amish down the road.
+- **Continuity†:** her first-ever cell phone, a prepaid Tracfone flip from the Walmart in Bloomington · no car; can drive a buggy · has never heard most music; falls hard for Taylor Swift and Mumford & Sons · first drink ever is a Mike's Hard Lemonade; she hates it · hasn't voted; leans the way her church does, and is starting to ask why.
+
+---
+
+# PART 9 — RECURRING ADULTS AND THE APRIL 2008 FIGURES
+
+### DR. PAUL HARTSOCK — counselor, Fishers, IN, ~60
+- The decent man who ran Wes's court-ordered anger-management counseling. **Wes still has his card.** Bound by confidentiality; knows Wes's account of April 2008.
+- **Voice†:** gentle, Socratic, unhurried, a little corny on purpose. "You don't have to like the question. You just have to stay in the room with it." / "What did your body do right before? Not your head. Your body." / "Calling me isn't failing, Wes. It's maintenance."
+- **S1 use:** a phone call Wes almost makes. Use sparingly.
+- **Continuity†:** landline office, voicemail box · Buick · NPR · coffee · unknown.
+
+### DR. ADRIAN LOWELL† — IU History professor
+- Teaches the honors seminar Colin gets Wes into ("The Uses of the Past"†). Fifties, rumpled, delighted by freshmen who argue. The first adult at IU who tells Wes he writes like a historian.
+- **Voice†:** "Forces or people, Mr. Kincaid? Pick one and defend it until I'm bored." / "That's not an opinion, it's a mood. Cite something."
+- Keep him lean; no secrets.
+
+### KYLE BRANDT — Carmel '09, IU freshman (leads canon)
+- Wes's former Carmel teammate who showed him the photo on his phone in the DQ lot, **not knowing who the girl was.** Now an IU freshman in **Foster**†, playing club baseball†. The ready-made **"wait, *Kincaid* Kincaid?"** moment. Knows *that* it happened and the Carmel version ("Kincaid went psycho on Mahler over some girl"); does not know why.
+- **Voice†:** cheerful, oblivious, loud in a bar. "Dude! Catcher! Holy— you remember Mahler? Whatever happened with that?"
+
+### GRANT MAHLER — offstage, 19 [WRITERS ONLY context]
+- Miami of Ohio; permanent partial loss of peripheral vision in his left eye. Learned to drive again with a blind spot. Not on screen in S1.
+
+### DOUGLAS MAHLER — offstage
+- Partner at a prominent Indianapolis law firm; intended to charge Wes as an adult until he understood what his son's phone would put into evidence.
+
+### MARCUS HALE — Hannah's S1 boyfriend
+- Junior; rides for an independent Little 500 team; uncomplicated in a way Wes never was. Doesn't speak to Hannah for two weeks after Halloween. **Voice†:** easygoing, bike-nerd. "It's not a bike, it's a lifestyle with a chain."
+
+### RAY CASTELLANO, REGGIE BOOKER, the REYES PARENTS — see their children's entries.
+### BRANDI and KAYLEE — see Tack.
+
+### Unnamed-by-design
+- The Briscoe 4 RA, the Read RA, Dani's mock-trial coach, Lincoln's Kelley business-writing instructor, the IDS editors, the Zeta pledge who is hospitalized. Name them when first needed and check Part 12 before you do.
+
+---
+
+# PART 10 — REAL PUBLIC FIGURES LIKELY IN S1 (portrayal guardrails)
+
+**Global rules (DECISIONS):** real public figures are fully in play and may appear as characters in scenes. Keep every portrayal plausible to the public persona as of fall 2009. **Never invent crimes, private scandals, illnesses, affairs or misconduct for a real person.** Prefer public settings (a podium, a court, a TV, a crowd). Dialogue should be brief and in keeping with what that person said or would plausibly say publicly. Real private individuals who appear in the research (IFC officers Colin Nabity and T.J. Blair; students, bartenders, local residents) are **not** to be used as characters.
+
+| Figure | Likely S1 use | Guardrails |
+|---|---|---|
+| **Barack Obama** | TV: health-care address (Sept 9), Copenhagen pitch (Oct 2), Nobel (Oct 9); arguments about him everywhere | Public statements only; no invented private moments. Characters may hold any view of him; the show doesn't editorialize through him. |
+| **Joe Wilson** | "You lie!" on the lounge TV, Sept 9 | The real outburst only. |
+| **Ted Kennedy** | Died Aug 25; the night-one argument (great senator or lucky one) | Public record; no invented private details. |
+| **Mitch Daniels** (Gov., R) | Caroline's statehouse daydream; possible public appearance | Popular, wonkish public persona; no invented scandals. |
+| **Evan Bayh, Dick Lugar** (Sens.), **Baron Hill** (Rep., IN-9, Bloomington) | Political texture; Tanner and Bernie arguments | Public positions only. Bayh's 2010 retirement is S2. |
+| **Tom Crean** (IU men's basketball, yr 2) | Hoosier Hysteria Oct 16; Isaiah's walk-on world; brief in-scene appearances | Relentless, upbeat, intense. No invented recruiting violations, abuse or private conflicts. **Isaiah's tryout and medical form are fictional; the failure is Isaiah's concealment, not negligence by any real or named staff.** |
+| **IU players 2009-10** (e.g., Verdell Jones III, Christian Watford, Jordan Hulls, Maurice Creek, Tom Pritchard) | Background at Hysteria/practice; Teddy's roster talk | Public on-court facts only. Isaiah never displaces a real player in a way that rewrites the record. Creek's December injury is S2-adjacent; real events only. |
+| **Bill Lynch** (IU football), **Ben Chappell** (QB) | Game days; the Northwestern collapse | Real results only (see calendar). No invented locker-room drama. |
+| **Michael McRobbie** (IU president) | Distant: a convocation, an email | Institutional voice; no invented conduct. |
+| **Mark Kruzan** (Bloomington mayor, likely) | Town-gown texture at most | Verify before use. |
+| **Kanye West / Taylor Swift** | VMAs, Sept 13, on TV | The real incident only. |
+| **Jacques Rogge / IOC** | Reading the Copenhagen result on TV | Real result only (Chicago out first round, 18 votes). |
+| **Peyton Manning** | Colts' 14-0 start; Wes's jersey | Public football only. |
+| **N.E.R.D. / Pharrell** | Welcome Week concert (single-source; verify) | Performance only; no backstage invention. |
+| **Herman B Wells** (deceased, 2000) | Statue; Colin's quotations | Quote only real, verifiable lines. |
+
+---
+
+# PART 11 — WHO KNOWS WHAT: THE WES INCIDENT (April 12, 2008)
+
+**Canon (DECISIONS):** **nobody at IU knows the truth.** Some people at IU know the **Carmel rumor**. Read this alongside leads §1.9, which lists the high-school ex as knowing more than the rumor in the same breath as "nobody at IU knows." **Room reading†:** *no one Wes meets at IU learns the truth at IU in S1.* The only people physically at IU who carry more than the rumor arrived from Carmel already carrying it: **Hannah** (the why, not the burial) and **Cole Mahler** (the beating, not the why). Both are flagged for showrunner confirmation in Part 13.
+
+**Layers:** **R** = the Carmel rumor ("Kincaid went psycho on Mahler over some girl") · **F** = the fight in fact (who, where, the injuries) · **W** = the why (Grant's photos; the girl was Nora) · **B** = the burial (sealed adjudication, probation, Hartsock, settlement, NDA, the lake-house money) · **N** = Nora was asked if it was "all right" and said yes · **H** = the hand (the car-door cover story is false)
+
+✓ knows · ~ partial or inferred · — does not know
+
+| Who | R | F | W | B | N | H | Notes |
+|---|---|---|---|---|---|---|---|
+| Wes | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | No memory of taking off the watch (Connor told him) |
+| Jim, Ellen | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Ellen made the decision. Jim saw the films |
+| Maggie | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Told after it was settled; said "that was wrong" |
+| Connor | ✓ | ✓ | ✓ | ✓ | ~ | ✓ | Pulled Wes off. Never mentions the half-second |
+| Nora | ✓ | ✓ | ~ | ✓ | ✓ | ✓ | No complete memory of the room; knows the photos existed |
+| Teddy | — | — | — | — | — | — | Knows nothing. Protected |
+| Uncle Denny | — | ~ | — | — | — | ~ | Worked out *that* something happened from a Christmas card |
+| Douglas and Grant Mahler | ✓ | ✓ | ✓ | ✓ | — | — | |
+| **Cole Mahler (IU, Zeta pledge)** | ✓ | ✓ | — | ~ | — | — | **Default†:** told it was over "a girl Grant was seeing"; knows "the lawyers settled it." Thinks Wes is the violent one who got away with it |
+| Two lawyers, judge, probation officer, Dr. Hartsock | ✓ | ✓ | ✓ | ✓ | ~ | ~ | Hartsock has Wes's account |
+| **Hannah Reyes (IU, Forest)** | ✓ | ✓ | ✓ | — | — | ✓ | Saw it from her Camry; **wrote the car-door story**; told the why in the urgent-care waiting room. Does not know the settlement, NDA or Nora's "yes." Has never told anyone |
+| Kyle Brandt (IU, Foster) | ✓ | ~ | ~ | — | — | — | Showed Wes the photo without knowing the girl. Knows *that*, not *why* |
+| Carmel diaspora at IU | ~ | — | — | — | — | — | "Kincaid went psycho on Mahler"; source of the "*Kincaid* Kincaid?" moment |
+| Isaiah Booker | ~ | — | — | — | — | — | Conference-circuit rumor ("a Carmel catcher went psycho on a lacrosse kid"); works out it's Wes mid-season and asks kindly |
+| Juice Park | ~ | — | — | — | — | — | Fishers; may have heard the rumor. Room's call whether he connects it |
+| Garrett Strickland | ~ | — | — | — | — | — | Only via Cole; the police-report line |
+| Reid Halloran | — | — | — | — | — | — | Nothing in S1. Learns more through Cole later (stage 6); still never the truth unless the room decides otherwise |
+| Caroline | — | — | — | — | — | — | Sees the watch, the knuckle, the exits. *Oh, there you are.* Wes tells her voluntarily in Era 4 |
+| Tack Tackett | — | — | — | — | — | — | Recognizes the quiet itself; knows no history |
+| Brick Brickman | — | — | — | — | — | — | Notices the stillness himself. **Has heard nothing** |
+| Lincoln, Dani, Teo, Sully, Tanner, Naveen | — | — | — | — | — | — | Lincoln asks about the hand on night one (Wes skips the question). Dani kisses the knuckle without asking. Any of them can hear the rumor if a scene delivers it |
+| Colin, Drew, Rhett; all of Caroline's circle; K-Rho; O-Chi | — | — | — | — | — | — | |
+
+**Gates where it can leak (leads §1.9):** Cole; the Carmel diaspora; Hannah; any arrest at IU (a sealed record stays sealed until a nineteen-year-old is charged with battery on Kirkwood); Denny; Nora on her own timeline; background-check doors (Kelley honor code, fraternity nationals' risk forms, later a teaching license). **Naveen's gossip page may only ever carry the rumor.**
+
+---
+
+# PART 12 — NAME COLLISIONS: RESOLVED
+
+| Collision | Resolution | Source |
+|---|---|---|
+| Dani Castellano / Dani Kowalczyk | Misfit is **Kasia Kowalczyk**, moved to Kokomo (Chrysler) | DECISIONS |
+| HJ Travers / Hannah Reyes | **Bernadette "Bernie" Travers**; Jasper → **Ferdinand** | DECISIONS |
+| Rhett Calloway / Jimmy Calloway | **Rhett Strand**; Jimmy keeps Calloway | DECISIONS |
+| Kyle Brandt (Tune treasurer) / Kyle Brandt (leads, Carmel) | Treasurer is **Drew Lindquist**; Kyle Brandt stays a Carmel freshman at IU | DECISIONS, Part C |
+| Garrett Holloway / Halloran / Hollis | **Garrett Strickland**, Noblesville | DECISIONS |
+| Trip Aldridge / Meredith née Aldrich | **Trip Vandermeer III** | DECISIONS |
+| Diane Rutledge-Cole / Diane Rasmussen, Cole Mahler | **Lorraine Rutledge** | DECISIONS |
+| Zionsville ×3 | Strickland → Noblesville; Drew Lindquist keeps Zionsville (Parker not cast) | Part C |
+| **Mateo** (Hannah's brother) / **Mateo "Teo"** Villarreal | Hannah's brother is **Diego** | † this bible |
+| **Denise** (Dani's mother) / **Denise** (Isaiah's mother) | Isaiah's mother is **Yvette** | † this bible |
+| **Doug** Brickman / **Douglas** Mahler | Brick is **Kurt** Brickman | † this bible |
+| **Danny** Ratliff (Tack's friend) / **Dani** | **Bobby** Ratliff | † this bible |
+| Linda **Hartmann** Reyes / Dr. Paul **Hartsock** | Linda's maiden name is **Voss** | † this bible |
+| Kentucky cluster (Tack, Bitsy, Whitney, Rhett) | Rhett moved to Indian Hill, Cincinnati | † this bible |
+| Region-steel cluster (Dani, Teo, Kasia, Colin) | Capped at two (Dani, Teo). Kasia → Kokomo; Colin's parents are a librarian and a nurse; the steel is family history | † this bible |
+| "Blanton" / the real Blanton's bourbon | Family firm is Ashford-Blanton *Distributing* (wholesale); no brand relation, ever | † this bible |
+| Joss Okafor, Maddie Pruett, Shiloh, Priya, Mimi, Josie, Parker, Sloane, Grace, Maya, Jenny, Rafe Dunning/Montoya, Romeo Vasquez, Joe Kowalczyk, Gus, Saint, Mac Delaney | **Not cast.** Do not use these names for new characters without checking | — |
+
+**Soft collisions kept (both names locked); handle on the page:**
+- **Frank Kincaid / Frankie Whitlock.** Never call the grandfather "Frankie"; prose uses "Grandpa Frank" or "Frank Kincaid." Never set the two names in the same paragraph by accident.
+- **Kitty Halloran / Kit Osborne.** Reid's mother and his affair share a root. Always "Kitty" vs "Kit"/"Osborne." If they ever share a scene, make it a deliberate beat.
+- **Colin Ambrose / Cole Mahler / Connor Kincaid.** In house talk use "Ambrose" for Colin; Cole is "Mahler" to Wes.
+- **Teo / Teddy / Tack / Tanner / Tom.** Lots of T's; use surnames or roles in crowded scenes.
+- **Nonna Castellano / Nonny Whitlock.** Different words, different worlds; fine.
+- **Tom Crean / Big Tom Halloran.** Always "Crean" for the coach.
+
+---
+
+# PART 13 — OPEN ITEMS FOR THE SHOWRUNNER
+1. **"Nobody at IU knows" vs Hannah and Cole.** This bible reads it as *no one learns it at IU in S1*; Hannah (knows the why) and Cole (knows the beating, not the why) arrive already knowing. Confirm, or rule Hannah's knowledge down to the rumor (which would cost her approved "Witness" engine).
+2. **Cole Mahler's knowledge**: default set to "not the photos." Confirm.
+3. **Jimmy Calloway's orientation**: gay or bi, open.
+4. **Caroline's byline mechanism**: pseudonymous blog vs first-initial IDS briefs.
+5. **What Drew Lindquist saw Reid do** at a freshman-year mixer.
+6. **Kit Osborne's fiancé** (the Sean Halloran option is not canon). **Kasia's K-Rho senior** (identity open).
+7. **Rhett/Reid Nantucket history**: not canon without explicit sign-off.
+8. **Tack's corrected timeline** (one tour 2005-06, IU from fall 2006): confirm.
+9. **Ruth Ann's revised wound** (Samuel, Hib meningitis, Feb 2005): confirm.
+10. Unverified dates: fraternity bid day; walk-on tryouts; the Comedy Attic open-mic night; the Welcome Week Zeta party date.
