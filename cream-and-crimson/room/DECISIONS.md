@@ -105,7 +105,7 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - Whitney KNOWS Wes is sleeping with Caroline. She doesn't care about that "cheating"; she'd sleep with Reid in a heartbeat and tells Wes so.
   - It turns out to be healthy and affectionate, the best either has had in a long time. It is built entirely around getting someone else, which hurts them both, almost a self-inflicted hurt.
 - **Their fights** are never about cheating. They're about not being discreet enough. When Wes or Caroline gets noticed, it dishonors Whitney on Greek row, where social reputation is currency (more for her than for him). She is also angry when his fraternity treats Caroline as his girl more than her, for the same reason.
-- **Caroline's knowledge of the pact:** not set; the room decides, defaulting to her not knowing. She sees a real girlfriend, which is the point.
+- **Caroline's knowledge of the pact:** the room decides what she figures out, and when. Wes and Caroline fight about Whitney often and viciously. Caroline reads Wes plainly, so she can tell which of her accusations and suspicions land true and which don't. Those fights are how she pieces it together.
 - **Ending:** it works, and they part as allies. They aren't close afterward, because Whitney and Caroline still have their whole thing. They become quiet friends who remember their good times and the success of the plan. This is a stated exception to "Dani is the only ex who stays a friend": Dani is the only CLOSE one.
 - **Whether Whitney gets Reid:** the room decides, depending on Reid's sealed arc.
 - **Seeding:** start Whitney's quiet attention to Caroline and Wes in Season 1.
