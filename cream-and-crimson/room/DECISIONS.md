@@ -315,3 +315,12 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - They may have hooked up earlier (S4-S5, within the Whitney rules) without her using it: she keeps it to play later.
 - Throwing it in Caroline's face pushes Caroline into a fight with Wes that ENDS WITH THEIR FIRST KISS. The fight is very heated, and the kiss comes out of it.
 - This is the hinge into the kiss era (sophomore). Per the era pacing, the kissing then runs across most of that season, and they first sleep together at its finale.
+
+### RUTH ANN AND WES (user). Canon timing and build.
+- The Ruth Ann storyline (the talking stage toward maybe a kiss, which SHE keeps as friends) lands BEFORE THE END OF FRESHMAN YEAR, most likely before the admission of mutual feelings between Wes and Caroline. That puts it in S3-S4, spring 2010. Per earlier canon it never overlaps the kissing or sleeping eras.
+- Before it can happen, the room must BUILD three things:
+  1. More moments of Wes's protectiveness of her (cf. E2's lawn, Strickland).
+  2. Her estimation of him growing.
+  3. Ruth Ann noticing MORE of Wes and Caroline together. She is already gathering, so keep that simmering.
+- Why she stops it: what she has seen of Wes and Caroline is the reason she keeps their talking and kidding from growing into anything more. She chooses friendship clear-eyed, not hurt.
+- The cheating rule applies: it cannot overlap a girlfriend of Wes's. Place it between girlfriends or in a single stretch.
