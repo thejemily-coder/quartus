@@ -268,3 +268,4 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - If he thinks she is staying, he goes medicinal.
   - This is the same trigger as the Whitney rule (b).
 - The cheating rule still holds: no girlfriend is cheated on before Caroline.
+- HANNAH IN THE FIRST SUMMER: when Wes turns elsewhere, Hannah is the likely first place, because they don't hurt each other (honest relapses, both clear-eyed). But eventually he looks for a RELATIONSHIP, and Hannah won't want one with him, so he goes elsewhere for that. Hannah stays the honest outlet; the relationship-seeking points toward someone new.
