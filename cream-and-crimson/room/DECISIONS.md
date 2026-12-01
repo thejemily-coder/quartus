@@ -269,3 +269,9 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - This is the same trigger as the Whitney rule (b).
 - The cheating rule still holds: no girlfriend is cheated on before Caroline.
 - HANNAH IN THE FIRST SUMMER: when Wes turns elsewhere, Hannah is the likely first place, because they don't hurt each other (honest relapses, both clear-eyed). But eventually he looks for a RELATIONSHIP, and Hannah won't want one with him, so he goes elsewhere for that. Hannah stays the honest outlet; the relationship-seeking points toward someone new.
+
+### DANI AFTER THE BREAKUP. Canon, from the user.
+- During Wes's first few relationships after her, Dani is PISSED at him. It is not because the girl isn't her. It is because he is willfully doing to other girls what she ended things to keep from happening to her: being the good thing before the real thing.
+- It does not hurt their friendship. Over time her anger turns to pity.
+- Occasional relapses are possible, but Dani is usually FIRM about avoiding them, precisely because she wants it. She knows their feelings are still real, and she knows how Wes feels about Caroline is real too, and more obvious with every passing week.
+- Any relapse is rare, honest and costly to her. It never happens while he has a girlfriend, under the cheating rule.
