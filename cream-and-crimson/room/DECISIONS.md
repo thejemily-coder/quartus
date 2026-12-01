@@ -283,3 +283,16 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Halloween: big fun, sharp turn. A full, funny ensemble night in costume, then something real cuts through it late. The shape is like E5 but lighter.
 - PRIVACY RULE vs BIBLE E7: the bible's E7 porch fight happens on the Lambda Nu porch with Rhett's party watching ("Oh, good, they've started") and Caroline as a chapter guest. That conflicts with the CANON that the friendship stays private until January (she never sets foot on Lambda Nu property; they are not a known pair). Relocate or restage the fight so it stays private or deniable. Dani's witnessing it can stay, and may be her first real moment.
 - THE FIGHT (E7, user): even a PRIVATE fight between them is very interesting, because Caroline would have to realize what being mad at him over Dani would ADMIT. Use this. Whatever the fight is ostensibly about (the page, the story, his evasions), the Dani-shaped anger is underneath. She catches herself at the edge of it, sees what saying it would confess, and pivots or swallows it. Wes may half-read it; per DECISIONS Caroline reads Wes plainly, but here SHE is the one exposed. She never says it. The cost of not saying it shows. Do not let narration explain it.
+
+### SEASON MAP, freshman year (user, during S1E07 production). Guidance; the room may adjust.
+- S1: Aug - Thanksgiving 2009.
+- S2: December (finals, Dani's breakup if not in the S1 finale) plus WINTER BREAK in full. It may reach into the start of spring semester.
+- S3 and S4: spring semester 2010 (January recruitment, the new girlfriend, Caroline's pledgeship then sisterhood). S4 pushes into the FIRST SUMMER (the admission at or before the end of freshman year; ache and longing).
+- Sophomore seasons follow (the kiss era; first time at the finale of the first sophomore season; then the secret era).
+
+### The new girlfriend (spring 2010)
+- The room invents her from scratch.
+- A sorority girl is most likely: until he is 21, Greek functions and parties are where Wes meets new people. A non-Greek girl met at a party is also possible. The room decides.
+
+### Winter break, POV shape
+- Mostly Wes (Carmel), with ensemble cutaways. Caroline is the main cutaway (Lake Forest), and others are included too.
