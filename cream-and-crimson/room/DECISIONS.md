@@ -309,3 +309,9 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - Whitney no earlier than the end of girlfriend #2, and not in S2. On this calendar, S4 at the earliest, and only once both Whitney conditions are met.
   - Dani is angry at him through girlfriends #2 and #3, turning to pity.
   - The flings turn medicinal only once he believes Caroline won't leave Reid.
+
+### WHITNEY → THE FIRST KISS (user). Canon.
+- The first Whitney hookup or fling that Whitney THROWS IN CAROLINE'S FACE happens EARLY IN S6 (sophomore fall) AT THE LATEST.
+- They may have hooked up earlier (S4-S5, within the Whitney rules) without her using it: she keeps it to play later.
+- Throwing it in Caroline's face pushes Caroline into a fight with Wes that ENDS WITH THEIR FIRST KISS. The fight is very heated, and the kiss comes out of it.
+- This is the hinge into the kiss era (sophomore). Per the era pacing, the kissing then runs across most of that season, and they first sleep together at its finale.
