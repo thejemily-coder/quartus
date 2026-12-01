@@ -230,7 +230,7 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
    - After Caroline's January recruitment, the public friendship grows, but it is still constrained by how busy and monitored she is as a pledge.
    - Once Caroline is a full sister and with Wes constantly, especially at his fraternity, the girlfriend's jealousy grows quickly and snaps.
    - Reid hears about it and finds it funny. He laughs it off because Caroline is Caroline, and he has heard about Wes moving through other girls (maybe partly from Caroline). He may joke to Wes about using studying with Caroline as a cover for his extracurriculars: "you sly dog, you."
-4. Whitney's arc starts only after this, and only once BOTH:
+4. Whitney's arc starts NO EARLIER than the end of the new girlfriend's relationship. It need not follow right after; other girls may come between. It starts only once BOTH:
    (a) Whitney knows enough to know, or strongly suspect, that it would hurt Caroline; and
    (b) Wes believes Caroline will not leave Reid despite how she feels about him. That belief is what turns his flings from fun to medicinal.
 - From there the earlier Whitney canon applies: on-and-off fling → the precise reason Caroline kisses and then sleeps with Wes → secret era → late honest anti-relationship as his last before Caroline.
@@ -253,3 +253,8 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - They are sleeping together through the rest of the sophomore seasons (the secret era).
 - JUNIOR YEAR: worst-kept secret, for at least the first junior season. Then they finally get together.
 - After that: together → fights and make-ups → forever (post-college).
+
+### CHEATING RULE (user clarification, after S1E06). Overrides any earlier wording.
+- Wes NEVER cheats on any girlfriend until he cheats WITH CAROLINE (the secret era). Whitney does NOT get him to cheat on the new girlfriend, or on anyone before Caroline.
+- After he has crossed that line with Caroline, he may cheat with other girls too, whenever he is hurting over Caroline still being with Reid (per the earlier love-life canon: girlfriends as cover and balm during the secret era).
+- Whitney's arc begins no earlier than the end of the new girlfriend's relationship. Other girls may come between.
