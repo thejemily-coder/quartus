@@ -258,3 +258,13 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Wes NEVER cheats on any girlfriend until he cheats WITH CAROLINE (the secret era). Whitney does NOT get him to cheat on the new girlfriend, or on anyone before Caroline.
 - After he has crossed that line with Caroline, he may cheat with other girls too, whenever he is hurting over Caroline still being with Reid (per the earlier love-life canon: girlfriends as cover and balm during the secret era).
 - Whitney's arc begins no earlier than the end of the new girlfriend's relationship. Other girls may come between.
+
+### THE FIRST SUMMER (after freshman year, summer 2010). Canon, from the user.
+- By the first summer, Caroline and Wes have ADMITTED how they feel about each other. The admission comes at or before the end of freshman year; when and how is the room's call.
+- There is still no kiss: the kissing era is sophomore year. The admission is words, not touch.
+- The summer is marked by mutual ache and longing. They are apart (Carmel and Lake Forest), she is still with Reid, and both know.
+- How much Wes sleeps with or dates other girls that summer correlates directly with what he believes will happen with Caroline and Reid:
+  - If he thinks she is leaving Reid, he waits.
+  - If he thinks she is staying, he goes medicinal.
+  - This is the same trigger as the Whitney rule (b).
+- The cheating rule still holds: no girlfriend is cheated on before Caroline.
