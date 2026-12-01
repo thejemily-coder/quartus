@@ -296,3 +296,16 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 
 ### Winter break, POV shape
 - Mostly Wes (Carmel), with ensemble cutaways. Caroline is the main cutaway (Lake Forest), and others are included too.
+
+### WES'S GIRLS, FRESHMAN YEAR BY SEASON (user). Canon guidance; it supersedes the season map's S4-summer note.
+- **S1:** Dani.
+- **S2:** Dani (through the breakup); then a hookup or two in December before he goes home for Christmas (NOT Whitney); then Hannah over winter break (several hookups, going nowhere).
+- **S3:** a hookup; then GIRLFRIEND #2. She ends a couple of weeks after Caroline is a full sister and partying with Wes frequently.
+- **S4:** girlfriend #2 continues ONLY if the breakup conditions are not met yet; hookups and flings; GIRLFRIEND #3 (another breakup caused by Caroline); more hookups.
+- **S5 = THE FIRST SUMMER, back in Carmel:** Hannah. They sleep together regularly but deliberately do not date. She sees he is miserable about Caroline.
+- Season map update: the first summer is its own season (S5), not the tail of S4.
+- Standing rules still apply:
+  - The CHEATING RULE: no girlfriend is cheated on before Caroline.
+  - Whitney no earlier than the end of girlfriend #2, and not in S2. On this calendar, S4 at the earliest, and only once both Whitney conditions are met.
+  - Dani is angry at him through girlfriends #2 and #3, turning to pity.
+  - The flings turn medicinal only once he believes Caroline won't leave Reid.
