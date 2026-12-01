@@ -17,7 +17,7 @@ PART('cut_midnight', {
     { t: 'p', text: "“Nothing happened. It’s fine.”" },
     { t: 'p', text: "Ruth Ann could not tell a lie. So she knew the grain of one, as you know which way a board will split. These were not lies. There was nothing in them to be false. It was one word being used as a door, and each time it shut she could hear how much room there was behind it." },
     { t: 'p', text: "The BlackBerry was on the desk, face down. It had not lit since she came in." },
-    { t: 'p', text: "At 11:57 Caroline looked at it. It was exact; the clock radio turned over as her head turned. Every night since September, at that minute, she had picked it up and typed something short with both thumbs, and nearly smiled, and set it down. Tonight she looked at it. It did not light, and she did not pick it up. She looked for as long as the minute lasted. At 11:58 she unplugged the iron." },
+    { t: 'p', text: "At 11:57 Caroline looked at it. It was exact; the clock radio turned over as her head turned. Most nights since September, at that minute, she had picked it up and typed something short with both thumbs, and nearly smiled, and set it down. Tonight she looked at it. It did not light, and she did not pick it up. She looked for as long as the minute lasted. At 11:58 she unplugged the iron." },
     { t: 'p', text: "Then she stood at the mirror on the closet door. Nobody had asked her anything." },
     { t: 'p', text: "“Fine,” said Caroline, to the girl in it, quietly, the way you try a lock." },
     { t: 'p', text: "Ruth Ann turned over and faced the wall. It was three more than a person needed." },

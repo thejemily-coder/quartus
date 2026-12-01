@@ -12,9 +12,9 @@ PART('desk_open', {
     { t: 'p', text: "Every phone in the building had gone back an hour by itself. The Hamilton had not. It had been wrong since two, for the first time since he was given it, and he had worn it wrong through a walk-up on Dunn Street and all the way home." },
     { t: 'p', text: "He did not take it off. He pulled the crown out with his thumbnail and turned the hands back, on his wrist, under the hall light. It took a while. A sunk knuckle is not built for a crown that size. Half past five. Five. He stopped it at 4:51 and pushed the crown in." },
     { t: 'p', text: "*You have to tell it.*" },
-    { t: 'p', text: "The phone buzzed on the linoleum beside him. It had been six nights." },
+    { t: 'p', text: "The phone buzzed on the linoleum beside him. It had been seven nights." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'CORRECTIONS DESK', text: "Correction: On Sunday this desk described Mr. Kincaid as 'careful.' It was the wrong word. The right one is being checked.", time: 'Sun 4:51 AM' }
+      { from: 'CORRECTIONS DESK', text: "Correction: On Sunday the 25th this desk described Mr. Kincaid as 'careful.' It was the wrong word. The right one is being checked.", time: 'Sun 4:51 AM' }
     ] },
     { t: 'p', text: "He read it by the hall light. There was no regret in it, and no error. There was a word taken back, and the place where the next one would go, held open." },
     { t: 'p', text: "A minute went by on the watch, which was right now. Then there was a second text. It was four words. They were not the four words it had been every night since September." },
@@ -23,7 +23,7 @@ PART('desk_open', {
     ] },
     { t: 'p', text: "He read it twice." },
     { t: 'p', text: "He did not reply. He never had, to a goodnight. He sat against the door with a stranger’s sick on his sleeve and the phone face up on his chest, and he understood that it had not been a goodnight." },
-    { t: 'set', fx: { flag: { deskOpen: true }, log: "Six nights. Then the desk, at ten to five." } }
+    { t: 'set', fx: { flag: { deskOpen: true }, log: "Seven nights. Then the desk, just before five." } }
   ],
   next: 'tag_queue'
 });

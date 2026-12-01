@@ -32,7 +32,7 @@ PART('lincoln_kills', {
     { t: 'p', text: "Lincoln looked at the paper for a long moment." },
     { t: 'p', text: "“I see,” he said. “Yes. My essays.”" },
     { t: 'p', text: "He folded it in half, and again, and again, until it was the size of a stamp, and put it in the pocket where the notebook did not go. The light changed. Dani was doing the *sir* voice to Teo, badly, and Teo was doing it back." },
-    { t: 'p', text: "Lincoln walked beside Wes all the way up Walnut and did not say one funny thing. Wes noticed it the way you notice a radio that has been on all night go off. He did not ask. At Briscoe he held the door, and Lincoln went through it without looking up." }
+    { t: 'p', text: "Lincoln walked beside Wes all the way up through the Gates and north on Fee Lane and did not say one funny thing. Wes noticed it the way you notice a radio that has been on all night go off. He did not ask. At Briscoe he held the door, and Lincoln went through it without looking up." }
   ],
   next: 'dani_rosie'
 });

@@ -32,8 +32,8 @@ HEADER({
   castIntro: ['marcus', 'paige'],
   cast: {
     // ---- new this episode ----
-    marcus:    { name: 'Marcus Hale', role: 'Cutters · Little 500',
-                 bio: 'Tall and easy, with grease to the elbow and a bicycle wheel that comes through the door before he does. Rides for Cutters, which in this town is a team and not a costume. Explains gear ratios with his hands. Calls Hannah “Reyes,” and she lets him.' },
+    marcus:    { name: 'Marcus Hale', role: 'Limekiln · Little 500',
+                 bio: 'Tall and easy, with grease to the elbow and a bicycle wheel that comes through the door before he does. Rides for Limekiln, a Little 500 team with no house behind it. Explains gear ratios with his hands. Calls Hannah “Reyes,” and she lets him.' },
     paige:     { name: 'Paige Lindner', role: 'Freshman · Forest Quad',
                  bio: 'Eighteen. Lives on Forest 4, three doors down from Hannah Reyes. There was a sheet cake for her in the lounge in September.' },
 

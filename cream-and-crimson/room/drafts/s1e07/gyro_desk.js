@@ -11,19 +11,23 @@ PART('gyro_desk', {
     { t: 'p', text: "He sat down in the desk chair. It was forty-three minutes since the phone had gone in the lounge, and eleven since a Saab had left the lot. She had a napkin in her fist and was looking down at him pleasantly, the way she looked at a resident who had lost a key and was about to explain how. Somebody had been under the tree. He had not asked himself for how long." },
     { t: 'choice', id: 'e7m6_gyro', style: 'dialogue', prompt: "*She hasn’t asked.*", options: [
       { tag: 'Tell her', text: "All of it you can give. “That was Caroline Whitlock. Zeta knows there’s a book at the desk; a pledge told them last night. She wanted me to give her your name. I didn’t.”",
-        fx: { stat: { 'dani.trust': 1 }, flag: { gyro: 'told', daniKnowsZetaKnows: true } },
+        fx: { stat: { 'dani.trust': 1 }, flag: { gyro: 'told', daniKnowsZetaKnows: true }, log: "Sunday, 11:35 PM. Dani, a cold gyro, and all of it you could give." },
         blocks: [
           { t: 'p', text: "“That was Caroline Whitlock,” he said. “Zeta knows there’s a book at the desk. A pledge told them last night. She wanted me to give her your name. I didn’t.”" },
           { t: 'p', text: "“They know about the book.”" },
           { t: 'p', text: "She did the job first. She always would. He watched her go down to the lobby in her head and stand at the binder." },
-          { t: 'p', text: "“Okay. Okay. Then the page ain’t safe in it.” She chewed the inside of her lip. “And I can’t move it. I move it, I’m the girl who took a page out. I leave it, it’s sitting there with a church kid’s name on it like a tip jar.”" },
+          { t: 'if', cond: "f.daniOffDesk", then: [
+            { t: 'p', text: "“Okay. Okay. Then the page ain’t safe in it.” She chewed the inside of her lip. “And it ain’t mine to touch no more. It’s sitting there with a church kid’s name on it like a tip jar, and I’m upstairs.”" }
+          ], else: [
+            { t: 'p', text: "“Okay. Okay. Then the page ain’t safe in it.” She chewed the inside of her lip. “And I can’t move it. I move it, I’m the girl who took a page out. I leave it, it’s sitting there with a church kid’s name on it like a tip jar.”" }
+          ] },
           { t: 'p', text: "“I know.”" },
           { t: 'p', text: "“I ain’t even gonna ask what she wants my name for. I got a list of what I’m not asking. It’s laminated.” She folded the napkin in half. “And she came here. To the lot. At eleven.”" },
           { t: 'p', text: "“Yes.”" },
           { t: 'p', text: "“Huh,” said Dani." }
         ] },
       { tag: 'Short', text: "The short true version. “Study group. We had a fight. About the story.”",
-        fx: { flag: { gyro: 'short' } },
+        fx: { flag: { gyro: 'short' }, log: "Sunday, 11:35 PM. Dani, a cold gyro, and the short true version." },
         blocks: [
           { t: 'p', text: "“Study group,” he said. “We had a fight. About the story.”" },
           { t: 'p', text: "“I saw.”" },
@@ -34,7 +38,7 @@ PART('gyro_desk', {
           { t: 'p', text: "He waited for her to tell him what was in the picture. She didn’t. She put the napkin in her pocket, as she would have put away a receipt." }
         ] },
       { tag: 'Wait', text: "Wait for her to ask.",
-        fx: { stat: { 'dani.trust': -1 }, flag: { gyro: 'waited' } },
+        fx: { stat: { 'dani.trust': -1 }, flag: { gyro: 'waited' }, log: "Sunday, 11:35 PM. Dani, a cold gyro, and nothing said." },
         blocks: [
           { t: 'p', text: "He unwrapped the foil and waited for her to ask." },
           { t: 'p', text: "She didn’t ask. She watched him wait. It took her about as long as it took to read a guest’s name upside down, and then she put the napkin in her pocket and crossed her ankles." },

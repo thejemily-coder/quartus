@@ -14,7 +14,7 @@ PART('midterm_wed', {
     { t: 'p', text: "“Mr. Pruitt is correct, which I’d like the record to show is a first.” Lowell pushed his reading glasses up into his hair and left them there. “Blue books are on the radiator. Ninety minutes. Pen or pencil, I don’t care. Partial credit is a force. Resist it.”" },
     { t: 'p', text: "Ms. Ferris passed the stack down. Wes took one off the top and opened it flat. The paper was faintly blue and very thin, the lines a little crooked, and the whole thing smelled like a filing cabinet. Eight pages. Nobody had written anything in it yet. That was the most frightening thing about it." },
     { t: 'p', text: "No France. He had been leaning on four pounds of bread since August and somebody had just taken it out from under him, kindly, in chalk." },
-    { t: 'p', text: "In September he had stood up in a basement under a stain shaped like Ohio and said *forces* to a room of men with a radiator knocking, and he had meant it. Hail on the wheat. The price of a loaf. Swap every name in Paris for a different one. He had liked the argument because it let a person off. You could stand anywhere in it and not be the one." },
+    { t: 'p', text: "In September he had stood up in a basement under a stain shaped like Ohio and said *forces* to a room of twelve with a radiator knocking, and he had meant it. Hail on the wheat. The price of a loaf. Swap every name in Paris for a different one. He had liked the argument because it let a person off. You could stand anywhere in it and not be the one." },
     { t: 'p', text: "Since September: a boy on a landing, already on his side. A clerk on the night shift who copied two names off two IDs because copying names was his job, and did it neatly. A girl with a ruler who looked at the neat thing on a Monday and did not look away from it." },
     { t: 'if', cond: "f['page.road'] === 'LEVERAGE'", then: [
       { t: 'p', text: "The page was on a shelf on Jordan Avenue tonight, in a borrowed book, between fish and a green margin. His bag was lighter by a sheet of paper. He kept noticing it, the way you keep noticing a tooth." }
@@ -45,14 +45,15 @@ PART('midterm_wed', {
         blocks: [
           { t: 'p', text: "He wrote *Neither* at the top, crossed it out, and wrote *Whoever writes it down.*" },
           { t: 'p', text: "*A record is a force. It sits in a building and does nothing, and it is very patient. A binder on a desk is a force until somebody opens it. Then it is a person, and the question is no longer what happened but who is willing to have read it.*" },
-          { t: 'p', text: "It was the Rubicon again, the goats and the farmers, the ones somebody could afford to keep. He had said it to this room in August and not known yet that it was about him. He knew now. He wrote faster." }
+          { t: 'p', text: "It was the Rubicon again, the goats and the farmers, the ones somebody could afford to keep. He had said it to this room in September and not known yet that it was about him. He knew now. He wrote faster." }
         ] }
     ] },
     { t: 'p', text: "He wrote for eighty-eight minutes and did not look at the door once. When he finally lifted his head the radiator was ticking and Pruitt was asleep sitting up and the window had gone from white to gold." },
     { t: 'p', text: "He took the book up himself. Lowell turned it over in his hands and opened it to the first page and looked at the ink, not the words." },
     { t: 'p', text: "“You wrote in pen.”" },
     { t: 'p', text: "“Yes, sir.”" },
-    { t: 'p', text: "“Reckless.” He closed it and put it on top of the stack, squared. “Good.”" }
+    { t: 'p', text: "“Reckless.” He closed it and put it on top of the stack, squared. “Good.”" },
+    { t: 'if', cond: "f['page.road'] === 'PRESS'", then: [ { t: 'goto', scene: 'page_press' } ] }
   ],
   next: 'cut_fifth'
 });

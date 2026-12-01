@@ -27,7 +27,7 @@ PART('cut_hannah', {
     { t: 'p', text: "The bathroom door was shut. There was no light under it. She knocked." },
     { t: 'p', text: "Her mother worked labor and delivery, and Hannah had grown up on what came home from it. She knew a quiet from a quiet." },
     { t: 'p', text: "It was Paige Lindner, from Forest 4, three doors down. She was eighteen; there had been a sheet cake in the lounge in September. Yellow tights, black stripes, a wire wing bent flat under her. She was on the tile on her back. Her lips were the wrong color. She had been sick. She was breathing, and then she was not, and then she was." },
-    { t: 'p', text: "Hannah’s hands had her on her side before Hannah had decided anything. A knee bent. A chin tipped. She counted. She looked at the Garmin, because it was a watch." },
+    { t: 'p', text: "Hannah’s hands had her on her side before Hannah had decided anything. She counted. She looked at the Garmin, because it was a watch." },
     { t: 'p', text: "*I taught this to a boy on my parents’ carpet when I was sixteen, so that I would never be the one who needed it.*" },
     { t: 'p', text: "“Oh— no. No no.” There was somebody in the doorway. It was Brody, who rode third and had been nice to her all night, and had found her a cup with nothing in it. He was very big in a door. “Reyes. She’s just out. She does this. Let her sleep it off.”" },
     { t: 'p', text: "“She’s breathing six times a minute.”" },
@@ -45,7 +45,7 @@ PART('cut_hannah', {
     { t: 'p', text: "Through the wall she heard Marcus say her name. He said it like a question." },
     { t: 'p', text: "He did not come through the door after it." },
     { t: 'p', text: "The dispatcher was asking her things, and she was answering. She needed hands. Hers were on the head. They could not also be at the door, and on the stairs, and at the curb. She knew one person inside four blocks whom she had trained herself, nine times through, and who she knew for a fact had kept the angle." },
-    { t: 'p', text: "“I’m not hanging up,” she told the dispatcher. “I’m adding somebody. Stay there.” Her father added her mother to calls with the green key, every Sunday, to settle things. She waited for a breath, and got one. She pressed it, and dialed ten digits she had never once had to look up." },
+    { t: 'p', text: "“I’m not hanging up,” she told the dispatcher. “I’m adding somebody. Stay there.” She waited for a breath, and got one. She had never once had to look up a number that mattered. She pressed the green key to add a line, and dialed ten digits she knew by heart." },
     { t: 'p', text: "She called him." }
   ],
   next: 'dunn_street'

@@ -21,6 +21,18 @@ PART('echo_follow', {
     { t: 'p', text: "“That’s generous.” He wrote it anyway, *3:14 riding w/ Wes,* in the small capitals he used for box scores. Then: “Famous man driving me. I read it twice. Whoever wrote that don’t like a box either.” Two blocks. “You gonna tell your daddy?”" },
     { t: 'p', text: "“He’ll call. He’ll find a reason. I’ll tell him you went.”" },
     { t: 'p', text: "“That’s fine. That’s a fact. Give him the fact.”" },
+    { t: 'if', cond: "f['page.road'] === 'DEAN'", then: [
+      { t: 'card', kind: 'time', text: "5:14 PM" },
+      { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
+        { from: 'dani', text: "okafor called", time: '5:14 PM' },
+        { from: 'dani', text: "off the desk. pending review. NOT fired. paid thru the 15th", time: '5:14 PM' },
+        { from: 'dani', text: "she said thank u for coming forward. like i walked out of a lake", time: '5:15 PM' },
+        { from: 'wes', text: "Coming down.", time: '5:15 PM' },
+        { from: 'dani', text: "no. im studying. im fine", time: '5:16 PM' },
+        { from: 'dani', text: "both of us. u said. so ur on the hook for pizza", time: '5:16 PM' }
+      ] },
+      { t: 'p', text: "He went down anyway, at six, with the pizza. There was a sophomore he didn’t know at the Center Desk, a boy with a lanyard and a biology textbook, who asked to see his ID although he lived there. Behind the boy, on the shelf between the lost-and-found log and the key log, the binder stood where it always stood, spine out, with every page in it." },
+      ] },
     { t: 'card', kind: 'time', text: "8:40 PM" },
     { t: 'p', text: "The phone said DAD. Wes took it into the hall and leaned on the cinder block by the drinking fountain, in the voice for the hall, where it would not carry through a door with a man behind it wearing a box." },
     { t: 'p', text: "“Wes.”" },

@@ -7,7 +7,7 @@ PART('cut_gyros', {
   blocks: [
     { t: 'p', text: "Two gyros in foil, from the place on Kirkwood that stayed open for people with bad judgment. One had extra sauce. He never asked for it and he always wanted it." },
     { t: 'p', text: "Dani had no gloves, so she carried one in each hand, for the heat. She cut through the lot because it was shorter." },
-    { t: 'p', text: "She saw the Accord first, because she knew it. It was backed in under the one light that worked, same as always. Then she saw him. Then a girl by a little foreign car, with her arms crossed, in the jacket from the food bins." },
+    { t: 'p', text: "She saw the Accord first, because she knew it. It was backed in under the one light that worked, same as always. Then she saw him. Then a girl by a little foreign car, with her arms crossed, in the jacket from the can drive." },
     { t: 'p', text: "Study group. Dani had signed her into the building herself, and liked her. The girl wrote in the guest book like she was closing on a house." },
     { t: 'p', text: "There was no sound. They were sixty yards off, and the light buzzed louder than either one of them talked. Dani stopped under the tree by the sidewalk. Walking up on somebody else’s fight with a sandwich in each hand was rude, and she was raised right." },
     { t: 'p', text: "So she stood there. This is what she saw, in the order she saw it." },

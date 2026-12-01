@@ -16,7 +16,7 @@ PART('cut_minutes', {
     { t: 'p', text: "No, she had not. There was a line under it, smaller, squeezed in like a thing a secretary is told to add." },
     { t: 'p', text: "*One aye recorded by proxy (soph., withdrew from the University, Nov. 1984). Proxy ruled in order by the Chair.*" },
     { t: 'p', text: "Whitney read it three times. She read it the way she read a restaurant bill, for the item that should not be there." },
-    { t: 'p', text: "Forty girls had raised their hands for Meredith. Forty had raised them for Ginger Ashford. And one girl had not been in the room. She had not been in the *school.* Her vote had been carried in by somebody else and counted, and it was the one. Take it out and it was forty to forty, and a second ballot, and a different mother at Christmas." },
+    { t: 'p', text: "Forty girls had raised their hands for Meredith. Forty had raised them for Ginger Ashford, who would be Ginny Blanton by 1990. And one girl had not been in the room. She had not been in the *school.* Her vote had been carried in by somebody else and counted, and it was the one. Take it out and it was forty to forty, and a second ballot, and a different mother at Christmas." },
     { t: 'p', text: "She did not wonder about the sophomore. There was no name, and a person with no name was a technicality. It was what she had been raised to look for." },
     { t: 'p', text: "The iPhone was in her cardigan pocket, in its case, with a *W* on it the size of a quarter. She thumbed the switch on the side so it would keep quiet, held it flat over the page under the bulb, and took the picture. Then she took it again, in case of her own hand." },
     { t: 'p', text: "*Mama says one vote is a rounding error,* thought Whitney. Mama had been lying about that for twenty-five years, and had not known the half of it." },
@@ -27,7 +27,8 @@ PART('cut_minutes', {
     { t: 'p', text: "She hung the key on its nail. Her hand was around the phone in her pocket. She was already composing her mother’s face." },
     { t: 'p', text: "“That was a hard fall,” said Mrs. Pemberton, to the batter." },
     { t: 'p', text: "Whitney was busy being pleased, and did not hear it. She said the cake smelled like heaven, and let herself out the kitchen way, as a freshman had to." },
-    { t: 'set', fx: { flag: { whitneyPhoto1984: true } } }
+    { t: 'set', fx: { flag: { whitneyPhoto1984: true } } },
+    { t: 'if', cond: "f['page.road'] === 'OWEN'", then: [ { t: 'goto', scene: 'page_owen' } ] }
   ],
   next: 'cut_bernie'
 });

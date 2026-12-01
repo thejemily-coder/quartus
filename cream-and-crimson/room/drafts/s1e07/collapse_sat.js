@@ -6,7 +6,14 @@ PART('collapse_sat', {
   heat: 0,
   blocks: [
     { t: 'if', cond: "f['page.road'] === 'OWEN'", then: [
-      { t: 'p', text: "He dropped Dani at the Briscoe dock with her index cards and came in the side door of Lambda Nu at the half, still smelling like a stranger’s kitchen. The radio had told him most of it. The room told him the rest." },
+      { t: 'card', kind: 'location', text: "Batesville · 12:50 PM" },
+      { t: 'p', text: "Julie walked them to the car. Dani had already got in and found the radio. Julie stood at the driver’s window with her arms folded against the wind and did not ask him what had been on the paper. He watched her not ask it. He had seen her want a name across a waiting room, and she wanted one now, and she let him keep his mouth shut, and that cost her too." },
+      { t: 'p', text: "“He asked me to leave my own kitchen,” she said. “That’s the first thing he’s wanted in two weeks.” She looked back up the ramp. “I’m writing it down under good news.”" },
+      { t: 'p', text: "Going west on 46 the hills were still on fire, and the game came in out of Evanston over a lot of static. Indiana had run a kickoff back ninety-three yards. Indiana led twenty-eight to three with the second quarter still going. The man on the radio was losing his voice about it." },
+      { t: 'p', text: "Dani turned it up and put her feet back on the dash." },
+      { t: 'p', text: "“Up twenty-five,” she said. “Nobody blows twenty-five, Carmel. That’s a *law.*”" },
+      { t: 'p', text: "Somewhere past Greensburg she said, to the window, “He folded it in thirds.” She didn’t say anything else, and Wes drove, and the radio said the defense was flying around out there." },
+      { t: 'p', text: "He dropped Dani at the Briscoe dock with her index cards and came in the side door of Lambda Nu as the fourth quarter started, with Indiana still up nine, twenty-eight to nineteen, still smelling like a stranger’s kitchen. The radio had told him most of it. The room told him the rest." },
       { t: 'p', text: "On the coffee table, on Drew’s legal pad, under a column of arrears, somebody had written in Drew’s small square hand: *Sullivan happy. 1:02 PM.*" },
       { t: 'p', text: "“He asked,” said Drew, without looking up. “For the record.”" },
       { t: 'p', text: "Brick was counting heads by the door, out of habit, lips moving. He got to the end and frowned and started over and came out one higher. “Kincaid. You’re late to a football game.”" },

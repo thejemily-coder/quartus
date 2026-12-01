@@ -58,16 +58,9 @@ PART('page_owen', {
     { t: 'p', text: "“And not her either. Not the names.” Owen coughed, and waited it out. “She’ll drive up there with the pad.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "It was Owen’s, and he had decided it, and Wes put it back in chapter eight the way it had been handed to him, in thirds." },
-    { t: 'card', kind: 'time', text: "1:30 PM" },
-    { t: 'p', text: "Julie walked them to the car. Dani had already got in and found the radio. Julie stood at the driver’s window with her arms folded against the wind and did not ask him what had been on the paper. He watched her not ask it. He had seen her want a name across a waiting room, and she wanted one now, and she let him keep his mouth shut, and that cost her too." },
-    { t: 'p', text: "“He asked me to leave my own kitchen,” she said. “That’s the first thing he’s wanted in two weeks.” She looked back up the ramp. “I’m writing it down under good news.”" },
-    { t: 'p', text: "Going west on 46 the hills were still on fire, and the game came in out of Evanston over a lot of static. Indiana had run a kickoff back ninety-three yards. Indiana led twenty-eight to three with the second quarter still going. The man on the radio was losing his voice about it." },
-    { t: 'p', text: "Dani turned it up and put her feet back on the dash." },
-    { t: 'p', text: "“Up twenty-five,” she said. “Nobody blows twenty-five, Carmel. That’s a *law.*”" },
-    { t: 'p', text: "Somewhere past Greensburg she said, to the window, “He folded it in thirds.” She didn’t say anything else, and Wes drove, and the radio said the defense was flying around out there." },
     { t: 'set', fx: { stat: { 'owen.trust': 2, 'julie.trust': 1, 'case.owen': -1, 'dani.bond': 1 }, flag: { owenKnowsPage: true, owenReturn: 'nov9', wesHasCopy: true } } },
     { t: 'if', cond: "s['owen.trust'] > 10", then: [ { t: 'set', fx: { setStat: { 'owen.trust': 10 } } } ] },
     { t: 'if', cond: "s['dani.bond'] > 10", then: [ { t: 'set', fx: { setStat: { 'dani.bond': 10 } } } ] }
   ],
-  next: 'collapse_sat'
+  next: 'cut_bernie'
 });

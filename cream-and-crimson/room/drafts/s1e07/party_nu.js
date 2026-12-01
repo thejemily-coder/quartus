@@ -11,7 +11,7 @@ PART('party_nu', {
     { t: 'p', text: "“It’s a *house.*”" },
     { t: 'p', text: "“It’s a house with a mortgage.”" },
     { t: 'p', text: "Dani took one look at the clicker and was running the porch inside ten minutes. She put the line on the left of the steps and sent a Zorro back to the sidewalk to finish his beer “like a citizen.” Teo let her. It was a Region thing, a shorthand that was mostly eyebrows." },
-    { t: 'p', text: "Rhett watched all of it from the porch rail, where he sat sidesaddle in red lace from his boots to a crown. A veil of it covered his whole face. He was the singer from the awards show in September, the way she had come up to collect her prize, and he had champagne in a Solo cup. On Wednesday the President had signed the hate-crimes bill. Rhett had been toasting it for three days, to anyone. On Thursday at seven Colin had found him toasting the toaster." },
+    { t: 'p', text: "Rhett watched all of it from the porch rail, where he sat sidesaddle in red lace from his boots to a crown. A veil of it covered his whole face. He was Gaga at the VMAs in September, the red lace she had worn up to collect her prize, and he had champagne in a Solo cup. On Wednesday the President had signed the hate-crimes bill. Rhett had been toasting it for three days, to anyone. On Thursday at seven Colin had found him toasting the toaster." },
     { t: 'p', text: "“Who is *that,*” said Rhett, through the lace." },
     { t: 'p', text: "“My girlfriend.”" },
     { t: 'p', text: "“She’s management. Marry it.” He lifted the cup at a Zorro going past. “Darling, don’t. I’m federally protected. Touch the veil and it’s a felony.”" },

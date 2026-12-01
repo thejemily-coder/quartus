@@ -42,7 +42,7 @@ PART('lecture_thu', {
     { t: 'p', text: "Then the pen came down and tapped the second paragraph, twice." },
     { t: 'choice', id: 'e7m3_where', style: 'dialogue', prompt: "*“They got your whole name in here, Carmel. Where’s theirs?”*", options: [
       { tag: 'Truth, his half', text: "“I said they could use it. That was the deal. Mine, not theirs.”",
-        fx: { flag: { where: 'deal' }, log: "Thursday. Your name was in the paper. Somebody said “that’s one case.”" },
+        fx: { flag: { where: 'deal' }, log: "Thursday. Your name was in the paper, and a lecture hall read it." },
         blocks: [
           { t: 'p', text: "“I said they could use it. That was the deal. Mine, not theirs.”" },
           { t: 'p', text: "“You made a deal with a person, and you ain’t gonna tell me the person.”" },
@@ -53,7 +53,7 @@ PART('lecture_thu', {
           { t: 'p', text: "“Go eat something,” she said. “You’re famous now. You’re gonna need your strength.”" }
         ] },
       { tag: 'Lie', text: "“I don’t know.”",
-        fx: { stat: { 'dani.trust': -3, 'wes.temperFloor': 1 }, flag: { where: 'lie' }, log: "Thursday. Your name was in the paper. Somebody said “that’s one case.”" },
+        fx: { stat: { 'dani.trust': -3, 'wes.temperFloor': 1 }, flag: { where: 'lie' }, log: "Thursday. Your name was in the paper, and a lecture hall read it." },
         blocks: [
           { t: 'p', text: "“I don’t know.”" },
           { t: 'p', text: "He was bad at it. He had never had the practice. She watched him be bad at it for about as long as it takes to read a name tag." },
@@ -62,7 +62,7 @@ PART('lecture_thu', {
           { t: 'p', text: "It was the first lie he had told her. It was Thursday the twenty-second, a quarter past twelve, under a muted television. He knew before he was out of the lobby that she had the date." }
         ] },
       { tag: 'Protect', text: "“Somebody with more to lose than me. That’s all I can say.”",
-        fx: { stat: { 'dani.trust': -1 }, flag: { where: 'more' }, log: "Thursday. Your name was in the paper. Somebody said “that’s one case.”" },
+        fx: { stat: { 'dani.trust': -1 }, flag: { where: 'more' }, log: "Thursday. Your name was in the paper, and a lecture hall read it." },
         blocks: [
           { t: 'p', text: "“Somebody with more to lose than me. That’s all I can say.”" },
           { t: 'p', text: "“More to lose than *you.*” She looked at his right hand. She couldn’t help it. “Who’s got more to lose than you and writes like a lawyer’s daughter?”" },
@@ -73,14 +73,15 @@ PART('lecture_thu', {
     ] },
     { t: 'card', kind: 'time', text: "12:40 PM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-      { from: 'nora', text: "you're in a blog. with your whole name. mom doesn't know what a blog is yet. it's good. whoever wrote it didn't make it nice.", time: '12:40 PM' },
+      { from: 'nora', text: "you're in a blog. with your whole name. mom keeps calling it your 'website'. it's good. whoever wrote it didn't make it nice.", time: '12:40 PM' },
       { from: 'nora', text: "don't answer in the careful voice. i can hear it in type.", time: '12:41 PM' }
     ] },
     { t: 'p', text: "He wrote three answers on the Briscoe steps, and he could hear it in every one of them. In the end he sent her two letters, lowercase, the way she typed." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
       { from: 'wes', text: "ok", time: '12:46 PM' }
     ] },
-    { t: 'p', text: "She would know which okay it was. Somebody had taught him there was a catalog." }
+    { t: 'p', text: "She would know which okay it was. Somebody had taught him there was a catalog." },
+    { t: 'if', cond: "f['page.road'] === 'DEAN'", then: [ { t: 'goto', scene: 'page_dean' } ] }
   ],
   next: 'echo_follow'
 });

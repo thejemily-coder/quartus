@@ -52,7 +52,7 @@ PART('wells_three', {
     { t: 'p', text: "“That’s the most American sentence in this book.”" },
     { t: 'p', text: "“It’s the only one. The rest is Venetian.”" },
     { t: 'p', text: "The recess was hers, and she spent it on the papers." },
-    { t: 'p', text: "“The balloon was a hoax. The sheriff has said so. A family invented a story, every network ran it for two hours at the wrong address, and it was the six-year-old who told the truth, on live television, because nobody had explained to him that it was a secret.” She turned the page. “I’d like to hire the six-year-old.”" },
+    { t: 'p', text: "“The balloon was a hoax. The sheriff has said so. A family invented a story, every network ran it live for two hours, the balloon was empty, and it was the six-year-old who told the truth, on live television, because nobody had explained to him that it was a secret.” She turned the page. “I’d like to hire the six-year-old.”" },
     { t: 'p', text: "“He’d never keep a source.”" },
     { t: 'p', text: "“He wouldn’t need to. He’s the only one in the house who’d go on the record.”" },
     { t: 'p', text: "She heard that one after she had said it, and went looking for the Senate." },
@@ -135,7 +135,7 @@ PART('wells_three', {
       { t: 'p', text: "He looked at the whiteboard. It took her about a second to read that too." },
       { t: 'p', text: "“A copy of a record,” said Caroline, “from a person you won’t name. Gretchen would hand it back.”" },
       { t: 'p', text: "“You’re not Gretchen.”" },
-      { t: 'p', text: "“No. I’m worse. I have a reason to want it to be false and a reason to want it to be true, and I’d have to print it with both.”" },
+      { t: 'p', text: "“No. I’m worse. I’m somebody’s girlfriend and somebody’s reporter, and I’d have to print it as both.”" },
       { t: 'p', text: "He did not ask which was which. It was a question about that house, and there was a rule." },
       { t: 'p', text: "She opened the notebook to the page with his minute on it. She took the entry down under it in her own hand, word for word, with capitals where the clerk had put capitals, and both times, and then the time by the wall. She checked hers against his with the point of the pencil. Then she turned the pencil around, set the eraser on the sheet and sent it back across the table, by the road the Emperor had come." },
       { t: 'p', text: "“I don’t hold other people’s paper.”" },
@@ -148,7 +148,7 @@ PART('wells_three', {
     ], else: [
       { t: 'choice', id: 'e7c3_names', style: 'dialogue', prompt: "*She knows you’re holding something. It is eight inches from her left hand.*", options: [
         { tag: 'Tell her', text: "“Statement. There’s a record of who came into my building at 2:51 that morning. Two guests. One of them is Reid.”",
-          fx: { stat: { 'caroline.trust': 3, 'caroline.tension': 1, 'reid.radar': 1 }, flag: { toldCarolineNames: true } },
+          fx: { stat: { 'caroline.trust': 3, 'caroline.tension': 1, 'reid.radar': 1 }, flag: { toldCarolineNames: true }, log: "Tuesday, Wells. A record, and one name, across a table." },
           blocks: [
             { t: 'p', text: "“Statement,” he said, to the whiteboard. “There’s a record of who came into my building at 2:51 that morning. Two guests. One of them is Reid.”" },
             { t: 'p', text: "He had not asked her anything. There was a rule about questions and that house. There was a gap in it the width of a statement, and she was the one who had shown him where the gaps were." },
@@ -165,7 +165,7 @@ PART('wells_three', {
             { t: 'p', text: "She did not ask who had shown it to him. She knew who kept a book in that building. Everyone who had ever signed it did. The pencil in her hand was very straight." }
           ] },
         { tag: 'Not yet', text: "“I’m holding something. It isn’t mine to hand you yet. When it is, you’re first.”",
-          fx: { stat: { 'caroline.trust': 1 }, flag: { names: 'notyet' } },
+          fx: { stat: { 'caroline.trust': 1 }, flag: { names: 'notyet' }, log: "Tuesday, Wells. Not yet, to the one person who asked." },
           blocks: [
             { t: 'p', text: "“I’m holding something. It isn’t mine to hand you yet. When it is, you’re first.”" },
             { t: 'p', text: "Her eyes went to the book under his arm, and came away." },
@@ -176,7 +176,7 @@ PART('wells_three', {
             { t: 'p', text: "“…Fine,” said Caroline. “I can work with a schedule.”" }
           ] },
         { tag: 'Never', text: "A more interesting question. “What’s the oldest thing on your shelf?”",
-          fx: { stat: { 'caroline.trust': -2 }, flag: { names: 'never' } },
+          fx: { stat: { 'caroline.trust': -2 }, flag: { names: 'never' }, log: "Tuesday, Wells. A more interesting question, eight inches from her hand." },
           blocks: [
             { t: 'p', text: "“What’s the oldest thing on your shelf?”" },
             { t: 'p', text: "She looked at him for a full second." },
@@ -214,8 +214,6 @@ PART('wells_three', {
       { t: 'p', text: "He laughed on the top bunk, once. In twenty-three hours his name would be on the internet in her sentences, and hers would be nowhere near it. He put the six pages in the accounting book, where he kept the paper nobody was to see. There were two photocopies in it now. He shut it." }
     ] },
     { t: 'if', cond: "f['page.road'] === 'DANI'", then: [ { t: 'goto', scene: 'page_dani' } ] },
-    { t: 'if', cond: "f['page.road'] === 'DEAN'", then: [ { t: 'goto', scene: 'page_dean' } ] },
-    { t: 'if', cond: "f['page.road'] === 'PRESS'", then: [ { t: 'goto', scene: 'page_press' } ] },
     { t: 'if', cond: "f['page.road'] === 'LEVERAGE'", then: [ { t: 'goto', scene: 'page_keep' } ] }
   ],
   next: 'midterm_wed'

@@ -25,6 +25,9 @@ PART('cut_fifth', {
     ] },
     { t: 'p', text: "She typed *Which blog?*" },
     { t: 'p', text: "It was a question. Questions were not lies; she had built a good deal on that. She sent it, and watched the small D beside it turn into an R." },
+    { t: 'phone', app: 'bbm', owner: 'caroline', thread: 'reid', items: [
+      { from: 'caroline', text: "Which blog?", time: '10:52 PM' }
+    ] },
     { t: 'p', text: "He did not answer. He would be laughing in a hallway with somebody. He was very good to her." },
     { t: 'p', text: "*Caroline Eleanor Whitlock,* as on a diploma. Deleted. 10:53." },
     { t: 'p', text: "The fourth time she typed only the surname, the way one person said it, across a table, on the fourth floor of a library. It sat eleven lines under *Wesley Kincaid* and looked like a word. She left it longer than the others." },

@@ -626,6 +626,11 @@ Every plant must work as innocent texture on first viewing. **No plant may be ex
 | 18 | **"Bird."** A voicemail she deletes without finishing; we hear one word of a woman's voice. | Thanksgiving, S1 finale | Who's that? | Frankie called back. Once. | S2 opener |
 | 19 | **She is drawn to Nora on sight** and gives her a real phone number, and tells her, unprompted: "If you ever want to say something and have it be yours, call me. I'm good at that." | First meeting | Sweet | Trying to be for Nora what she wasn't | S5 |
 | 20 | **The dead girl.** An IDS archive clipping, 2007, a student death at an off-campus apartment, taped inside the back cover of the notebook. Seen for four frames. | Late S1 or S2 | Unreadable | Pattern | S4 |
+| P21 | **The 1984 minutes.** Kappa Rho chapter minutes, fall 1984: 41-40, one aye carried by proxy for a sophomore who "withdrew from the University, Nov. 1984." Whitney photographs the page. | Ep 7 | Her mother was robbed on a technicality | [SEALED] | S6+ |
+
+**Use log.**
+- #12 (Duke lacrosse): laid S1E07 `lecture_thu` (Thu Oct 22, accounting lecture hall). Verbatim "That's one case," then a changed subject. Unexplained.
+- P21 (the 1984 minutes): laid S1E07 `cut_minutes` (Fri Oct 23, K-Rho archive closet). No name, no reason; Dot's "That was a hard fall" goes unheard.
 
 **S1 budget:** plants 1, 2, 4, 7, 8 in the first two episodes; no more than two new plants per episode after; #18 is the season's last image before the cut to black, or the last cutaway before Wes's final scene.
 

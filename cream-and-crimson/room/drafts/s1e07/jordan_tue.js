@@ -6,7 +6,7 @@ PART('jordan_tue', {
   heat: 1,
   blocks: [
     { t: 'p', text: "Teo kept the kitchen ledger in a green composition book and initialed Wes’s line without looking up from the walk-in: *KINCAID, steward, 6:40 to 8:35, pans.* “You missed a spot on the big one.” “I didn’t.” “No. I was seeing if you’d argue. Go to class.”" },
-    { t: 'p', text: "Out the side door the cold met him at the step. Forty-four degrees by the thermometer Tack had screwed to the porch post. Wet leaves pasted flat in the gutters of North Jordan. In the side yard the surveyor’s stakes were still in the grass where a man named Dale had left them a month ago, and the orange ribbons had frost on them and stood out stiff, like flags in a photograph." },
+    { t: 'p', text: "Out the side door the cold met him at the step. Forty-four degrees by the thermometer Tack had screwed to the porch post. Wet leaves pasted flat in the gutters of North Jordan. In the side yard the surveyor’s stakes were still in the grass where a man named Dale had left them a month ago, and the pink ribbons had frost on them and stood out stiff, like flags in a photograph." },
     { t: 'p', text: "He had the Kelley accounting book under his arm. It weighed what it always weighed. He knew to the page what was folded inside it." },
     { t: 'p', text: "He was two steps into the crosswalk when a navy fleece fell into step beside him." },
     { t: 'p', text: "Quarter-zip. A small enamel flag on the chest. A haircut that had cost money and been made to look as though it hadn’t. Wes had seen the man across a lawn, across a tent, across this street. He had never been this close. Up close Garrett Strickland was handsome the way a brochure is, every part of it approved." },

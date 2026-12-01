@@ -43,7 +43,11 @@ PART('lot_fight', {
     { t: 'p', text: "“So I want a name. Not for print. Not for the notebook; you’ll have noticed that I didn’t bring it. For me. So that I can go to a person and ask for a page the way a page is asked for, before the people on it decide it was never there.” Her arms tightened. “A document I can’t trace is a rumor with a ruled line under it.”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "She waited for the rest. With him there was usually a more interesting question along in a moment. There wasn’t one." },
-    { t: 'p', text: "“The person has a job,” he said. “As of two weeks ago the job has a written warning on it. And she didn’t show it to a newspaper. She showed it to me.”" },
+    { t: 'if', cond: "f.daniOffDesk", then: [
+      { t: 'p', text: "“The person has a job,” he said. “Had. As of Thursday it’s pending a review, because of what she gave a Dean. And she didn’t show it to a newspaper. She showed it to me.”" }
+    ], else: [
+      { t: 'p', text: "“The person has a job,” he said. “As of two weeks ago the job has a written warning on it. And she didn’t show it to a newspaper. She showed it to me.”" }
+    ] },
     { t: 'p', text: "*She.*" },
     { t: 'p', text: "It was not news to either of them. The air changed anyway, as it does when a door is opened in another part of a house." },
     { t: 'p', text: "“I didn’t say *she,*” said Caroline." },
@@ -61,7 +65,7 @@ PART('lot_fight', {
     { t: 'p', text: "“It happened to her at work. She has a file now, with one page in it, and I’m how it got there. I’m not giving it a second page so that you can get somewhere ahead of Garrett Strickland.”" },
     { t: 'p', text: "“That is not why I—”" },
     { t: 'p', text: "“It’s some of why.”" },
-    { t: 'p', text: "Her mouth opened and shut. She would not say a thing that wasn’t so, not even to win. It was the most inconvenient thing about fighting her, and he was finding it out as he went." },
+    { t: 'p', text: "Her mouth opened and shut. She would not say a thing that wasn’t so, not even to win." },
     { t: 'p', text: "“…It’s some of why,” said Caroline." },
     { t: 'p', text: "It was coming out in order. Every clause had a place to stand. He could see three sentences ahead, the way he had once been able to see a whole infield, and it frightened him a little, how much of it there was. He was angry at her. He looked for what usually came with that, and it was not there. There was only the anger, and it could talk." },
     { t: 'p', text: "“And you’d never burn a source,” he said. “You’d sooner lose the story. I’m not going to do it for you.”" },
@@ -80,13 +84,13 @@ PART('lot_fight', {
     { t: 'p', text: "There was a sentence available to him. He could feel the shape of it. It had a name in it." },
     { t: 'choice', id: 'e7m5_rule4', style: 'dialogue', prompt: "*There is a sentence with Reid in it. It is a question.*", options: [
       { tag: 'Hold', text: "Don’t. Rule four.",
-        fx: { stat: { 'caroline.trust': 1 }, flag: { rule4: 'held' } },
+        fx: { stat: { 'caroline.trust': 1 }, flag: { rule4: 'held' }, log: "Sunday night. The lot. A rule, held." },
         blocks: [
           { t: 'p', text: "He let the seven seconds be seven seconds. He put nothing into them." },
           { t: 'p', text: "She noticed what had not been asked. She always did. He saw her do it, at the edge of her eye, the way you see a figure go into a column." }
         ] },
       { tag: 'The gap', text: "Make it a statement. “Statement. Somebody told you there was a book, at a table, and didn’t know what he was telling you.”",
-        fx: { stat: { 'caroline.tension': 1 }, flag: { rule4: 'gap' } },
+        fx: { stat: { 'caroline.tension': 1 }, flag: { rule4: 'gap' }, log: "Sunday night. The lot. A gap in a rule, the width of a statement." },
         blocks: [
           { t: 'p', text: "“Statement,” he said. “Somebody told you there was a book. At a table. And didn’t know what he was telling you.”" },
           { t: 'p', text: "“Received.”" },
@@ -95,7 +99,7 @@ PART('lot_fight', {
           { t: 'p', text: "“I invented it for *me.*”" }
         ] },
       { tag: 'Break it', text: "Ask it. “Does Reid know what you do at eleven o’clock on a Wednesday?”",
-        fx: { stat: { 'caroline.trust': -2 }, flag: { rule4: 'broke', rule4Pushed: true } },
+        fx: { stat: { 'caroline.trust': -2 }, flag: { rule4: 'broke', rule4Pushed: true }, log: "Sunday night. The lot. The one question you agreed not to ask." },
         blocks: [
           { t: 'p', text: "“Does Reid know what you do at eleven o’clock on a Wednesday?”" },
           { t: 'p', text: "He had never said that name to her as the subject of a question. It sounded, out loud in a parking lot, like something knocked off a shelf." },
@@ -107,15 +111,15 @@ PART('lot_fight', {
     { t: 'if', cond: "s['caroline.tension'] > 10", then: [ { t: 'set', fx: { setStat: { 'caroline.tension': 10 } } } ] },
     { t: 'p', text: "She came back from it on the attack. It was how she came back from anything. She did not raise her voice. She never had. It only got more exact, like a thing being typed." },
     { t: 'if', cond: "f.rule4 === 'broke'", then: [
-      { t: 'p', text: "“You’re being careful with me. You have been since Tuesday. You answer a question with a question, and you stand a car away, and then you ask the one question you agreed not to, and you ask it *carefully.* I didn’t agree to careful. I agreed to someone who’d tell me I was wrong to my face in a library. And now you go upstairs and you make it official on the internet and since then you’re careful, and it’s all for—”" }
+      { t: 'p', text: "“You’re being careful with me. You have been since Tuesday. You answer a question with a question, and you stand a car away, and then you ask the one question you agreed not to, and you ask it *carefully.* I didn’t agree to careful. I agreed to someone who’d tell me I was wrong to my face in a library. And now you’re careful, and it’s all for—”" }
     ], else: [
-      { t: 'p', text: "“You’re being careful with me. That’s what this is. You’ve been careful with me since Tuesday. I have watched you be careful with a vending machine, Kincaid, I know what it looks like. You answer a question with a question and you stand a car away and you’re so *reasonable.* I didn’t agree to careful. I agreed to someone who’d tell me I was wrong to my face in a library. And now there’s a—you go upstairs and you make it official on the internet and since then you’re careful, and it’s all for—”" }
+      { t: 'p', text: "“You’re being careful with me. That’s what this is. You’ve been careful with me since Tuesday. I have watched you be careful with a vending machine, Kincaid, I know what it looks like. You answer a question with a question and you stand a car away and you’re so *reasonable.* I didn’t agree to careful. I agreed to someone who’d tell me I was wrong to my face in a library. And now you’re careful, and it’s all for—”" }
     ] },
     { t: 'p', text: "She stopped." },
     { t: 'p', text: "It was not a trailing off. It was a stop, like a hand closed on a wire. Her mouth was still in the shape of the next word. Her eyes went up to the fifth-floor windows and came back, fast, and she knew that he had seen them go. The cheek went in. He could see it from a car away." },
     { t: 'p', text: "What she said next was level. It came half a second late, and she said it to the asphalt." },
     { t: 'p', text: "“—for things that break. You save it for things that break. I’m not one.” A breath. “That’s all I meant.”" },
-    { t: 'p', text: "He had half of it. He knew which word she had swallowed. He did not know what it would have cost her to say it. He knew only that it would have cost something, because he had never before seen her pay to keep a sentence in." },
+    { t: 'p', text: "He had half of it. He knew which word." },
     { t: 'p', text: "His hands were still out. The light buzzed over the two of them." },
     { t: 'choice', id: 'e7c5_fight', style: 'dialogue', prompt: "*“That’s all I meant.”*", options: [
       { tag: 'Don’t press', text: "Let her have it. “Okay.” The *I heard you* one.",
@@ -124,7 +128,7 @@ PART('lot_fight', {
           { t: 'p', text: "“Okay.”" },
           { t: 'p', text: "“Which—” It was reflex. She shut her eyes on it. “No. Don’t tell me which.”" },
           { t: 'p', text: "He didn’t." },
-          { t: 'p', text: "He had let the sentence stand, in front of the one other person who knew what it was standing in for, and she opened her eyes in time to watch him do it. He had the clear impression that of everything he could have said, it was the thing she would find hardest to forgive. It had been kind." }
+          { t: 'p', text: "He had let the sentence stand, in front of the one other person who knew what it was standing in for, and she opened her eyes in time to watch him do it." }
         ] },
       { tag: 'The exhibit', text: "The binder. “In nine-forty-one. Out nine-forty-three. October third. I never asked you. I’m not asking now. I’m telling you I can read small writing.”",
         fx: { stat: { 'caroline.tension': 1, 'caroline.trust': -1 }, flag: { fight: 'binder', usedBinder: true, lotFight: true }, log: "Sunday night. The Briscoe lot. The room has been released." },
@@ -176,8 +180,7 @@ PART('lot_fight', {
     { t: 'p', text: "It did not turn over. They both waited through that, she inside it and he out. On the second try it caught. She did not knock on anything. She did not say good night. The taillights went along the row and out onto Fee Lane, and he knew, as you know weather, that nothing would come at 11:57." },
     { t: 'p', text: "He stood there. His hands were still out of his pockets. He looked at them, and put them away." },
     { t: 'p', text: "At the far edge of the lot, by the sidewalk, somebody small was standing very still under a tree, holding something in both hands. By the time he was sure, she was walking toward the dock door. She was not walking fast. He did not know how long she had been there." },
-    { t: 'p', text: "Behind him a Jeep with its doors off went down Fee Lane, with a bulldog in the passenger seat. He did not turn around for it." },
-    { t: 'p', text: "(In the Jeep, Rhett Strand had seen two shapes under a light, a car’s width apart, and had known the posture of both. “Oh, good,” he said to Herman B. “They’ve started.” The dog did not answer. There was nobody else in the Jeep.)" }
+    { t: 'p', text: "Behind him a Jeep with its doors off went down Fee Lane, with a bulldog in the passenger seat. He did not turn around for it." }
   ],
   next: 'cut_gyros'
 });

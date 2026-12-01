@@ -17,7 +17,6 @@ PART('backfire', {
     { t: 'p', text: "He was behind the front wheel of a parked Civic, down on one knee, and he was small. Wes had not known he could be small. He had both hands flat over his ears and his mouth open, the way a man opens his mouth on a plane when the pressure changes. His eyes were open too. They were not on anything on this street." },
     { t: 'p', text: "The Kentucky cap lay on the asphalt by the curb, upside down." },
     { t: 'p', text: "It had taken less than a second. Nobody had seen it but Wes, and Teo, and a girl dressed as a crayon. She was Burnt Sienna, according to her hat, and she had stopped with a phone halfway to her ear." },
-    { t: 'p', text: "Wes knew exactly what he was looking at. He had been on the inside of something with that shape. He had always wondered what it looked like from out here." },
     { t: 'p', text: "It looked like a person who was somewhere else, and very busy." },
     { t: 'p', text: "A pirate stopped. Then a couple in matching togas. The crayon said, “Is he—?” to nobody." },
     { t: 'choice', id: 'e7c7_tack', style: 'action', prompt: "*He is behind a wheel with his hands over his ears. People are starting to look.*", options: [

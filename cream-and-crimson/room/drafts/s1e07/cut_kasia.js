@@ -16,7 +16,7 @@ PART('cut_kasia', {
     { t: 'p', text: "Audra kissed back like somebody who had stood at attention for three years and had just been told at-ease. She tasted like lime. Then she spoke, against Kasia’s mouth." },
     { t: 'p', text: "“Not here. I *police* this stairwell.”" },
     { t: 'card', kind: 'location', text: "East Second Street" },
-    { t: 'p', text: "It was a senior’s place, with one lamp. A laptop was playing the new Tegan and Sara, four days old, turned low. On the wall over the desk was a framed composite, and it was hung with its face to the plaster. Kasia noticed it and said nothing. That was new for her." },
+    { t: 'p', text: "It was a senior’s place, with one lamp. A laptop was playing the new Tegan and Sara, four days old, turned low. On the desk a laptop sat shut, with a Standards binder on top of it like a paperweight. Kasia noticed it and said nothing. That was new for her." },
     { t: 'p', text: "Audra undressed neatly. She folded the scarf, and the jacket over the chair, and the trousers on their crease. She kept on a gray Kappa Rho T-shirt, soft from three years of washing. Kasia did not fold anything. The black dress went on the floor with the white collar still buttoned, and the Docs after it, one at a time, loudly." },
     { t: 'p', text: "On the bed Audra was sure with her hands and unsure with her face. She had done this before. She had never done it with somebody she would have to look at across a chapter room." },
     { t: 'p', text: "Kasia put her mouth on her throat, under the jaw, where the pulse was going. She pushed the T-shirt up and put her mouth on her breasts. They were small and pale. The nipple was hard on her tongue, and Audra’s breath caught, and her shoulders came up off the sheet. Kasia kissed the soft inside of her arm, up by the elbow, where nobody is touched. Audra made a low sound and looked away at the lamp." },
@@ -41,11 +41,11 @@ PART('cut_kasia', {
     { t: 'p', text: "“You can’t tell anyone,” Audra said, to the ceiling." },
     { t: 'p', text: "It was not cruel. She said it like the date of something." },
     { t: 'p', text: "“If it’s known, I can’t be in the room when your name comes up. And if I’m not in the room, you don’t get in. That isn’t a threat. That’s how the room works.”" },
-    { t: 'p', text: "Kasia was the one who said the thing. She had told a house mother it was a costume. She had a ring in her nose that she flipped up for them and down for herself. She looked at the composite, with its face to the wall. *Smile with the bottom teeth, Kasiu. That’s where the truth is.*" },
+    { t: 'p', text: "Kasia was the one who said the thing. She had told a house mother it was a costume. She had a ring in her nose that she flipped up for them and down for herself. She looked at the binder on the shut laptop. *Smile with the bottom teeth, Kasiu. That’s where the truth is.*" },
     { t: 'p', text: "She opened her mouth. For the first time in her life, she chose." },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "It was Bernie’s word, and Caroline’s, and the Carmel boy’s. It tasted like a cardigan. Beside her Audra let her breath out, all of it." },
-    { t: 'p', text: "On the nightstand the Sidekick lit. Everybody was in it but one. The clock said 1:59. She watched it get to the end of the minute, and think, and say 1:00." },
+    { t: 'p', text: "On the nightstand the Sidekick lit. Everybody was in it but one." },
     { t: 'set', fx: { flag: { kasiaAudra: true } } }
   ],
   next: 'cut_hannah'

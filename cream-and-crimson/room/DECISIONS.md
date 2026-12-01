@@ -331,3 +331,12 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - So thresholds written in earlier episodes (e.g. "trust >= 8") keep their meaning. New thresholds above the old cap describe new territory: an intensity the story has not yet shown.
 - Mechanics: the engine does not clamp, and scenes clamp in place, so the season's cap is whatever the episode clamps write. Log each season's caps in the bible §5 and in the first beat sheet of the season. Never let a stat sit pinned at the cap for a whole season with nowhere to go.
 - The S1 caps stay at 10 through the S1 finale. The S2 caps are decided when S2 is broken.
+
+## S1E07 "Thriller" aired (2026-12-01)
+- 37 scenes. Forks e7c1_page (5 roads) × e7c6_drew (2). About 30.4-32k words per path, canon-only. Validator 0/0 on E1-E7.
+- The fight is private (the far row of a lot, a car's width apart, nobody in earshot). The Dani-shaped anger is underneath: she stops physically, then pivots a half-second late. She never names Dani. Dani's first real moment is in cut_gyros.
+- Editor canon changes:
+  - Hannah's lesson is in the basement (E5 canon).
+  - Sat Oct 31 is the seventh night.
+  - All roads now run forward in time.
+- Deferred to the room: episode-wide voice tics (watched / squared / said-to-an-object). Trim them in the next drafts.

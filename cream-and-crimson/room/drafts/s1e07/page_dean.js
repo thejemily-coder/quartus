@@ -41,17 +41,7 @@ PART('page_dean', {
     { t: 'p', text: "“…Yes.”" },
     { t: 'p', text: "She drank from the fountain for a long time, bent over in the blazer, as if it had ice in it. Then she straightened and wiped her mouth with the back of her wrist." },
     { t: 'p', text: "“I’m gonna be a great lawyer, Carmel,” she said, “’cause I already hate it.”" },
-    { t: 'card', kind: 'time', text: "5:14 PM" },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
-      { from: 'dani', text: "okafor called", time: '5:14 PM' },
-      { from: 'dani', text: "off the desk. pending review. NOT fired. paid thru the 15th", time: '5:14 PM' },
-      { from: 'dani', text: "she said thank u for coming forward. like i walked out of a lake", time: '5:15 PM' },
-      { from: 'wes', text: "Coming down.", time: '5:15 PM' },
-      { from: 'dani', text: "no. im studying. im fine", time: '5:16 PM' },
-      { from: 'dani', text: "both of us. u said. so ur on the hook for pizza", time: '5:16 PM' }
-    ] },
-    { t: 'p', text: "He went down anyway, at six, with the pizza. There was a sophomore he didn’t know at the Center Desk, a boy with a lanyard and a biology textbook, who asked to see his ID although he lived there. Behind the boy, on the shelf between the lost-and-found log and the key log, the binder stood where it always stood, spine out, with every page in it." },
     { t: 'set', fx: { stat: { 'strickland.grudge': 1 }, flag: { daniOffDesk: true, deanHasCopy: true, zetaNoticed: true } } }
   ],
-  next: 'midterm_wed'
+  next: 'echo_follow'
 });

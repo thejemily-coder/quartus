@@ -7,7 +7,7 @@ PART('cut_bernie', {
   blocks: [
     { t: 'p', text: "The pay-phone alcove in the Read lobby had a bench and a door that almost shut. Bernie Travers took her calls from home there, on the cracked Razr, with her knees against the wall." },
     { t: 'p', text: "“They put it on the break-room board,” her mother said. “Friday, at shift change, so both shifts would see. Sixty days.”" },
-    { t: 'p', text: "Bernie counted it. It came out two days before Christmas." },
+    { t: 'p', text: "Bernie counted it. It came out the Tuesday before Christmas." },
     { t: 'p', text: "“What did Dad do?”" },
     { t: 'p', text: "“He read it. Standing up, all the way down. Then he sat and ate his sandwich.”" },
     { t: 'p', text: "“He ate his *sandwich,* Mom?”" },
@@ -29,8 +29,7 @@ PART('cut_bernie', {
     { t: 'p', text: "“I gotta go watch us lose.”" },
     { t: 'p', text: "“We’re favored?”" },
     { t: 'p', text: "“No. I just know.”" },
-    { t: 'p', text: "She let him go without telling him about the dust. She was keeping score for later." },
-    { t: 'if', cond: "f['page.road'] === 'OWEN'", then: [ { t: 'goto', scene: 'page_owen' } ] }
+    { t: 'p', text: "She let him go without telling him about the dust. She was keeping score for later." }
   ],
   next: 'collapse_sat'
 });

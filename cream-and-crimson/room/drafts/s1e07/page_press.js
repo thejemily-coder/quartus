@@ -29,7 +29,7 @@ PART('page_press', {
     { t: 'p', text: "“Is she gonna run her own boyfriend?”" },
     { t: 'p', text: "“I don’t know.”" },
     { t: 'p', text: "“Do *you* want her to?”" },
-    { t: 'p', text: "He took the question seriously, because it was hers. Reid Halloran had set a sandwich on a rolled towel and squared it with two fingers. Reid Halloran had been in this building for thirteen minutes at ten to three in the morning, and a boy had been found one floor down at twenty past five. Wes wanted those thirteen minutes in print. He was sure of that much." },
+    { t: 'p', text: "He took the question seriously, because it was hers. Reid Halloran had set a sandwich on a rolled towel and squared it with two fingers. Reid Halloran had been in this building for thirteen minutes at nine to three in the morning, and a boy had been found one floor down at twenty past five. Wes wanted those thirteen minutes in print. He was sure of that much." },
     { t: 'p', text: "It was the rest of it. Somebody would have to be the one who printed them. He went down to see what he wanted there, and there was more at the bottom than the question had asked for, and he came back up without it." },
     { t: 'p', text: "“I don’t know that either.”" },
     { t: 'p', text: "It was true. Dani could always tell, and she could tell now. The answer had been five words long. She looked at him somewhat longer than five words takes." },
@@ -39,5 +39,5 @@ PART('page_press', {
     { t: 'p', text: "“I know you will. That’s the thing about you, you’re a real pain in the ass.” She bent and kissed him, quick, with a cold mouth, and went in through the steel door to her lobby. On Monday night she had said *we.* He noticed, a little after the door shut, that she had not said it once on the dock." },
     { t: 'set', fx: { flag: { pressGaveBack: true, wesHasCopy: true } } }
   ],
-  next: 'midterm_wed'
+  next: 'cut_fifth'
 });

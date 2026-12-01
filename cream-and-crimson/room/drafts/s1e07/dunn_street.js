@@ -9,13 +9,13 @@ PART('dunn_street', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "HANNAH · incoming call", time: '1:42 AM' }
     ] },
-    { t: 'p', text: "Hannah did not call. She texted, in lowercase, with a question in it. He knew before his thumb got to the button." },
+    { t: 'p', text: "Hannah never called. She texted, in lowercase, with a question in it. Tonight the phone rang, and the screen said HANNAH, and he knew before his thumb got to the button." },
     { t: 'p', text: "“Wes. Dunn Street, the yellow house, upstairs. I need your hands. Run.”" },
     { t: 'p', text: "There was no question in it anywhere. Behind her a woman’s voice, small and level, was asking for a number. Then Hannah was talking to that voice, and not to him." },
     { t: 'p', text: "His watch said 2:42. Every phone on Kirkwood said 1:42. He did not look at it again that night." },
     { t: 'p', text: "He ran. The slice went in the street. Dani did not ask. She ran behind him in her father’s shirt, and Teo ran behind her. At the corner the fedora came off. It was his grandfather’s good hat. He let it go." },
     { t: 'p', text: "The yellow house had its stairs up the outside. People were coming down them as he went up, fast, in costume: a cat, a girl carrying her shoes, two boys with a cooler between them. Nobody looked at him. They looked at their feet." },
-    { t: 'p', text: "There was a hall, and at the end of it an open door and a tile floor. A big kid in a CUTTERS shirt stood in the door with his back to the hall. One hand was up on the frame. His voice was up too." },
+    { t: 'p', text: "There was a hall, and at the end of it an open door and a tile floor. A big kid in a LIMEKILN shirt stood in the door with his back to the hall. One hand was up on the frame. His voice was up too." },
     { t: 'p', text: "“—just hang *up,* tell them it was a mistake, you’re gonna wreck six people over a girl who’s *breathing*—”" },
     { t: 'p', text: "Past his shoulder was Hannah. She was on her knees on the tile in a striped shirt. She had a girl’s head in her hands and a phone held under her jaw. The girl wore yellow tights, and she was not moving. Hannah did not look up." },
     { t: 'p', text: "His hand was on the frame, over her. He was not touching her. He was over her. He was twice her size, and the word he had for her was *relax.*" },
@@ -27,7 +27,7 @@ PART('dunn_street', {
     { t: 'p', text: "Wes’s ears were hot. He knew it as you know a stove is on in another room. His left hand hung at his side. It opened, all the way, and slowly began to close." },
     { t: 'p', text: "Teo was on the top stair behind Dani. He could see the back of a neck, and what color it had gone." },
     { t: 'p', text: "“Kincaid—” Low." },
-    { t: 'set', fx: { stat: { 'wes.temper': 4 } } },
+    { t: 'if', cond: "s['wes.temper'] < 5", then: [ { t: 'set', fx: { setStat: { 'wes.temper': 5 } } } ] },
     { t: 'p', text: "Hannah did not look up. She did not raise her voice. It was the one from her parents’ basement, when she was sixteen and he had his hands on the wrong part of a rubber jaw." },
     { t: 'p', text: "“Wes. Come here. Kneel on her other side.”" },
     { t: 'p', text: "He was already moving. The big kid was no longer the thing in the doorway. Wes went past him as you go past a chair. Nothing touched." },
@@ -104,7 +104,7 @@ PART('dunn_street', {
         fx: { stat: { 'hannah.bond': 2, 'wes.exposure': 1, 'wes.rep': 1 }, flag: { stmtDunn: 'all', citedHalloween: true }, log: "One-forty, the second time. A walk-up off Dunn Street." },
         blocks: [
           { t: 'p', text: "“Two beers, sir. She called before I got here. She had the girl on her side already. There was a guy in the door telling her to hang up.”" },
-          { t: 'p', text: "It was what he saw, in order, and not one thing he thought. He had been taught that in a bathroom three weeks ago, by a cop’s son." },
+          { t: 'p', text: "It was what he saw, in order, and not one thing he thought. He had been taught that by Sully, in a bathroom, three weeks ago." },
           { t: 'p', text: "The officer wrote for some time. Then he tore off a second sheet. Illegal consumption. A court date in November, on pink paper." },
           { t: 'p', text: "“For the record, son, that’s the right answer and I still have to.”" },
           { t: 'p', text: "“Yes, sir.”" },

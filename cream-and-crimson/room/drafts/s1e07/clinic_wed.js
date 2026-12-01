@@ -58,7 +58,7 @@ PART('clinic_wed', {
           { t: 'p', text: "He looked, as he would have looked at a runner coming home. It was true. She let him check." }
         ] }
     ] },
-    { t: 'p', text: "A bicycle wheel came through the door, and after it the person carrying it. He was tall and easy, with black grease to the elbow, in a T-shirt that said CUTTERS. In this town that was not a costume. It was a team, and he meant it." },
+    { t: 'p', text: "A bicycle wheel came through the door, and after it the person carrying it. He was tall and easy, with black grease to the elbow, in a T-shirt that said LIMEKILN. It was not a costume. It was a Little 500 team with no house behind it, and he meant it." },
     { t: 'p', text: "“Reyes. They gave you the cookies. That’s the whole operation, they just handed it to you.”" },
     { t: 'p', text: "“Is that a bike?” said Sully." },
     { t: 'p', text: "“It’s a wheel. The rest is locked to a tree.” He considered Sully kindly. “It’s not a bike, it’s a lifestyle with a chain.”" },
