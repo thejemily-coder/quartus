@@ -324,3 +324,10 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   3. Ruth Ann noticing MORE of Wes and Caroline together. She is already gathering, so keep that simmering.
 - Why she stops it: what she has seen of Wes and Caroline is the reason she keeps their talking and kidding from growing into anything more. She chooses friendship clear-eyed, not hurt.
 - The cheating rule applies: it cannot overlap a girlfriend of Wes's. Place it between girlfriends or in a single stretch.
+
+### METER REVIEW EACH SEASON (user, during S1E07). Standing rule.
+- At every season boundary the showrunner evaluates the hidden meters (caroline.bond/tension/trust, dani.*, and any others that are pinned) and, where the story needs room, RAISES THE CAP (for example S1 cap 10 → S2 cap 20).
+- VALUES CARRY UNCHANGED: a value means the same thing in the narrative whatever the cap. 10/10 at the end of S1 reads exactly like 10/20 at the start of S2. The new headroom is only for further escalation and intensity, not a reset or a rescale.
+- So thresholds written in earlier episodes (e.g. "trust >= 8") keep their meaning. New thresholds above the old cap describe new territory: an intensity the story has not yet shown.
+- Mechanics: the engine does not clamp, and scenes clamp in place, so the season's cap is whatever the episode clamps write. Log each season's caps in the bible §5 and in the first beat sheet of the season. Never let a stat sit pinned at the cap for a whole season with nowhere to go.
+- The S1 caps stay at 10 through the S1 finale. The S2 caps are decided when S2 is broken.
