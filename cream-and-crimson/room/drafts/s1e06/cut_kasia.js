@@ -1,6 +1,6 @@
 PART('cut_kasia', {
   title: "Almost Certainly",
-  location: "Collins LLC · Kasia’s room; the hall pay phone",
+  location: "Collins LLC · Kasia’s room; the hall phone",
   time: "Sat Oct 10, 2009 · 2:20 PM",
   pov: 'kasia',
   heat: 0,
@@ -19,7 +19,7 @@ PART('cut_kasia', {
     { t: 'p', text: "“You know what Babcia said when I told her? I told her the phone ate her. She said, *I’m not in the telephone, I’m in Kokomo.*”" },
     { t: 'p', text: "The laugh came out of Caroline like a goose off a pond. No hand went up. Three people got it that way now, and Kasia had been counting." },
     { t: 'card', kind: 'time', text: "4:10 PM" },
-    { t: 'p', text: "The Sidekick would not hold a call, and she was not going to ask for the BlackBerry. So it was the pay phone at the end of the hall. Somebody had the Virginia game on with the door open. It was going badly. She could tell from the quality of the groans." },
+    { t: 'p', text: "The Sidekick would not hold a call, and she was not going to ask for the BlackBerry. So it was the hall phone the RA kept for lockouts. Somebody down the hall had the Virginia game streaming on a laptop, the only place it was on, with the door open. It was going badly. She could tell from the quality of the groans." },
     { t: 'p', text: "Babcia answered on the sixth ring, very small in the receiver, with not much breath behind any one word. She wanted to know if Kasia had a dress for the January thing. A real one. Not black." },
     { t: 'p', text: "“Babcia. Say the thing. I’ve got somebody here.”" },
     { t: 'p', text: "Kasia held the receiver out into the hall. It came through in English, with enormous dignity, from a hundred miles north." },

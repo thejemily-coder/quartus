@@ -13,13 +13,13 @@ PART('julie_friday', {
       { t: 'p', text: "“Mrs. Renner. I’m on four. I can carry.”" },
       { t: 'p', text: "“I’ll take it,” she said, and gave him the boxes without looking to see who she had got." }
     ], else: [
-      { t: 'p', text: "She had asked the desk to call up to four for him by name. Dani had done it herself: “Carmel. Lobby. Wear shoes.” Julie handed him the flattened boxes like a man she had hired before." }
+      { t: 'p', text: "She had asked the desk to call up to four for him by name. Dani had done it herself: “Carmel. Lobby. Wear shoes.” Julie handed him the flattened boxes like a foreman handing out tools." }
     ] },
     { t: 'p', text: "Dani was on the desk, with a cup of ice. Guests did not sign before seven. She said so, politely, and Julie heard her out." },
     { t: 'p', text: "“I’d like the book anyway. I sign for things. It’s a habit of the industry.”" },
     { t: 'p', text: "Dani took the binder off its shelf. She opened it to the day and turned it around on the counter with both hands. The page was ruled in her own columns, and it was empty. Julie wrote in a clear slanted hand." },
     { t: 'p', text: "*J. RENNER. Host: O. RENNER, 3N. In 1:34.*" },
-    { t: 'p', text: "It went in three pages past a page that Dani Castellano knew by heart. Wes did not know that. He saw her face do something while the pen was moving. The mouth went tight, and then it was made to stop. He took it for sympathy." },
+    { t: 'p', text: "It went in a dozen pages past a page that Dani Castellano knew by heart. Wes did not know that. He saw her face do something while the pen was moving. The mouth went tight, and then it was made to stop. He took it for sympathy." },
     { t: 'p', text: "Dani initialed the line. *D.C.* Her hand was steady. It was steady because she made it be, and he took that for sympathy too." },
     { t: 'p', text: "“Thank you, honey,” Julie said. “That’s a real nice book. Somebody keeps it right.”" },
     { t: 'p', text: "Dani said nothing. She put the binder back on its shelf, square." },
@@ -55,7 +55,7 @@ PART('julie_friday', {
     { t: 'if', cond: "f.sweatshirt === 'julie'", then: [
       { t: 'p', text: "Under the pad lay a navy sweatshirt. It had been washed twice since Wednesday, and it was folded as she folded things, with the letters turned in. She had not found the boy yet. She had not stopped expecting to." }
     ] },
-    { t: 'p', text: "He carried both boxes down with the paddle laid across the top. She carried the tote. At the car Owen had the window down four inches. He was gray, and upright, with a hospital band still on his wrist. He looked at the paddle. Then he looked at Wes." },
+    { t: 'p', text: "He carried both boxes down with the paddle laid across the top. She carried the tote. At the car Owen had the window down four inches. He was gray, and upright, with a pale stripe on his wrist where a hospital band had been. He looked at the paddle. Then he looked at Wes." },
     { t: 'p', text: "“Kincaid. Hysteria’s tonight.”" },
     { t: 'p', text: "“Yeah.”" },
     { t: 'p', text: "“Tell your roommate—” He coughed. It went on a while. His mother stood at the trunk with her back to it and waited it out. “Tell him he was first. Tell him I said go get his name called.”" },
@@ -65,7 +65,7 @@ PART('julie_friday', {
     { t: 'p', text: "*Julie Renner. (812) 555-0163. If anything.*" },
     { t: 'p', text: "“Now we both have one,” she said." },
     { t: 'set', fx: { stat: { 'owen.trust': 1 }, flag: { julieNumber: true }, log: "Friday. Owen went home." } },
-    { t: 'p', text: "The Buick used its turn signal to leave a fire lane. It was two o’clock. In five hours he was going to be in Assembly Hall in the dark, screaming with everybody else." },
+    { t: 'p', text: "The Buick used its turn signal to leave a fire lane. It was two o’clock. In four and a half hours he was going to be in Assembly Hall in the dark, screaming with everybody else." },
     { t: 'p', text: "He went back in past the desk. Dani had the binder shut. Both her hands were flat on the cover, and the ice was melting in the cup." },
     { t: 'p', text: "“You okay?” he said." },
     { t: 'p', text: "“I’m at work, Carmel.”" },

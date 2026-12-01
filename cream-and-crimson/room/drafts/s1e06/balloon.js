@@ -15,7 +15,7 @@ PART('balloon', {
       { from: 'wes', text: "Yes. Lounge. Juice says it can't lift a kid.", time: 'Thu 2:32 PM' },
       { from: 'CORRECTIONS DESK', text: "Bernie is praying. Kasia is rooting for the balloon. Kasia's telephone company says today it has found most of what it lost. She won't let anyone say \"most.\"", time: 'Thu 2:34 PM' }
     ] },
-    { t: 'p', text: "“Brother.” Lincoln had read it over his shoulder. Lincoln read everything over his shoulder. “The Ambassador texts you in complete sentences.”" },
+    { t: 'p', text: "“Brother.” Lincoln had read it over his shoulder. Lincoln read everything over his shoulder. “Your study group texts you in complete sentences.”" },
     { t: 'p', text: "“It’s a study group.”" },
     { t: 'p', text: "“I have written this down.” He had. Nobody on either couch looked around." },
     { t: 'p', text: "Wes put the phone away. It had come to three texts. Dani was in a lecture hall until three." },
@@ -54,7 +54,7 @@ PART('balloon', {
           { t: 'p', text: "“*Right* now.”" },
           { t: 'p', text: "“You’ve got a shift. I want it done before you can think of something better.”" },
           { t: 'p', text: "She looked at him as she had looked at a futon on a loading dock, once she saw it was going to fit. “Oh, he *wants* things,” she said, and went through the fire door ahead of him, yelling for Naveen." },
-          { t: 'p', text: "Naveen gave up the MacBook like a man handing over a child. Wes found the box and chose her name from a list of one. It asked him if he was sure. Nothing else in Bloomington had asked him that all week." },
+          { t: 'p', text: "Naveen gave up the MacBook. Wes found the box and chose her name from a list of one. It asked him if he was sure. Nothing else in Bloomington had asked him that all week." },
           { t: 'p', text: "She confirmed it downstairs, from the desk computer, at 6:04. He stood on the wrong side of the counter and watched her do it, with both fists in the air." },
           { t: 'phone', app: 'fb', owner: 'wes', items: [
             { kind: 'news', from: 'wes', text: "is in a relationship with **Dani Castellano**.", time: 'Today at 6:04pm' }
@@ -94,7 +94,7 @@ PART('balloon', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Correction: A boy reported for two hours to be in a balloon was at no time in the balloon. Every network had the wrong address. The desk is thinking about that.", time: 'Thu 6:20 PM' }
     ] },
-    { t: 'p', text: "He read it in the stairwell. There was no question in it, so there was nothing to send back. He knew what else the desk was thinking about, and he was thinking about it too. A boy had been reported alone in his room, and he had not been in his room." },
+    { t: 'p', text: "He read it in the stairwell. There was no question in it, so there was nothing to send back." },
     { t: 'card', kind: 'time', text: "9:30 PM" },
     { t: 'p', text: "He took a hot dog down to the desk in foil. He had brought her one in September, and that made it a custom." },
     { t: 'if', cond: "f.official === 'no'", then: [

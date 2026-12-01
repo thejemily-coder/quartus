@@ -18,13 +18,13 @@ PART('call_desk', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“…You call now.”" },
     { t: 'p', text: "“The desk has a telephone. It was established on Friday that it rings. I’m using the precedent once.”" },
-    { t: 'p', text: "Her voice was low and close. Somebody was asleep at her end too. He could hear a radiator ticking, and once, a page." },
+    { t: 'p', text: "Her voice was low and close. Somebody was asleep at her end too. He could hear a clock ticking, and once, a page." },
     { t: 'p', text: "“I was at the hospital on Saturday. In another capacity. Mrs. Renner keeps a list.”" },
     { t: 'if', cond: "f.julie === 'all'", then: [
       { t: 'p', text: "He had read that list upside down on a legal pad. *Reid’s girl (pearls): nothing; asked what time they called me.*" },
       { t: 'p', text: "“You’re on it now. With a paragraph under you.” The page again. “On the record. Is the paragraph what you told me?”" },
       { t: 'p', text: "“Yes. All of it.”" },
-      { t: 'p', text: "A silence. The radiator took two ticks of it." },
+      { t: 'p', text: "A silence. The clock took two ticks of it." },
       { t: 'p', text: "“Then she had it before my editor did,” said Caroline. “…Good. That’s the right order. I hadn’t thought about the order.”" }
     ], else: [
       { t: 'if', cond: "f.julie === 'soft'", then: [
@@ -45,7 +45,7 @@ PART('call_desk', {
           { t: 'p', text: "The silence was long, and it had a shape." },
           { t: 'p', text: "“…Nobody does that.”" },
           { t: 'p', text: "“It’s her kid.”" },
-          { t: 'p', text: "“Statement—no. It’s night. I don’t get statements at night; I’ve just made that rule up.” He could hear her breathing. “Good night, Kincaid.”" },
+          { t: 'p', text: "“It’s night. I don’t take statements at night. I’ve just made that rule up.” He could hear her breathing. “Good night, Kincaid.”" },
           { t: 'p', text: "She did not go." }
         ], else: [
           { t: 'p', text: "“You’re not on it.”" },
@@ -59,11 +59,11 @@ PART('call_desk', {
       ] }
     ] },
     { t: 'p', text: "There was a question that went next. It was about Friday, and a black notebook, and what a paper does. He had promised in a parking lot not to ask it. He let the place where it went stay empty, and listened to her hear him do that." },
-    { t: 'p', text: "“The newspaper is running three inches in the morning,” she said, to the radiator. “I didn’t write them. I’d like that noted somewhere, and this is the only place I have.”" },
+    { t: 'p', text: "“The newspaper is running three inches in the morning,” she said, to the clock. “I didn’t write them. I’d like that noted somewhere, and this is the only place I have.”" },
     { t: 'p', text: "“It’s on file.”" },
     { t: 'p', text: "“Hm.”" },
     { t: 'p', text: "That was the end of the business. Neither of them hung up. It was a new skill, and they were both bad at it." },
-    { t: 'p', text: "“Economics is in six hours,” she said." },
+    { t: 'p', text: "“Economics is in under five hours,” she said." },
     { t: 'p', text: "“The Nobel.”" },
     { t: 'p', text: "“It’s the one I can’t handicap. I never have a pick. It always goes to a man from Chicago who has proved that people are selfish.”" },
     { t: 'p', text: "“Maybe this year it’s somebody who proved they’re not.”" },

@@ -14,12 +14,12 @@ PART('echo_tue', {
     ], else: [
       { t: 'p', text: "It was the building Owen Renner was in. A different door." }
     ] },
-    { t: 'p', text: "The waiting room had carpet the color of oatmeal and a fish tank against the far wall, with one angelfish in it going back and forth like a man waiting on a call. Isaiah looked at it with real pleasure." },
+    { t: 'p', text: "The waiting room had carpet the color of oatmeal and a fish tank against the far wall, with one angelfish in it going back and forth. Isaiah looked at it with real pleasure." },
     { t: 'p', text: "“Everybody in this town with bad news has got a fish tank,” he said, sunny, and took the clipboard from the window." },
     { t: 'p', text: "Wes read it over his shoulder, because he was a surgeon’s son and could not help reading forms. Name. Date of birth. Medications. Then, halfway down, in the same type as everything else: *Have you ever fainted or nearly fainted during exercise?*" },
     { t: 'p', text: "Isaiah held the pen over it. He looked at Wes. He did not say anything, and Wes did not either." },
     { t: 'p', text: "He checked *yes.* It took him about as long as a free throw." },
-    { t: 'p', text: "Then he went on to the next one, which was allergies, and wrote NONE in capitals, like a man who had finally been handed an easy one." },
+    { t: 'p', text: "Then he went on to the next one, which was allergies, and wrote NONE in capitals." },
     { t: 'p', text: "At ten past ten a woman in a cardigan opened the inside door with a chart against her chest. “Isaiah?”" },
     { t: 'p', text: "He stood up. He buttoned the top button of the shirt, which he had left open in the car, and then he turned around in the middle of the oatmeal carpet." },
     { t: 'p', text: "“You coming in, or you holding the door?”" },

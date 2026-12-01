@@ -39,7 +39,7 @@ PART('concourse', {
         fx: { stat: { 'nora.trust': 1, 'caroline.trust': 1 }, flag: { nora: 'let' }, log: "My sister met Caroline Whitlock." },
         blocks: [
           { t: 'p', text: "Six feet was the width of a hallway. He had crossed more than that, faster, for less. He leaned on the bin and became a person waiting for a Diet Coke. It was harder than a stadium step. He read the sign. It said *Hoosier Hills Food Bank,* and he read it four times." },
-          { t: 'p', text: "Neither of them had seen him. The girl in pearls was looking at the camera." }
+          { t: 'p', text: "Caroline had not seen him. Nora had, and was not saying. The girl in pearls was looking at the camera." }
         ] },
       { tag: 'Introduce', text: "Walk up and do it properly. “Nora, this is Caroline Whitlock. She’s in my accounting lecture, and she’s the best argument I’ve had in Indiana. Whitlock: my sister. She set my ringtone.”",
         fx: { stat: { 'nora.trust': 2, 'caroline.bond': 1 }, flag: { nora: 'introduced' }, log: "My sister met Caroline Whitlock." },
@@ -93,11 +93,11 @@ PART('concourse', {
     { t: 'p', text: "Nora took the paper. She read the handwriting, and turned it to the light." },
     { t: 'p', text: "“It’s so small.”" },
     { t: 'p', text: "“It saves paper.”" },
-    { t: 'p', text: "She put the Diet Coke down. She turned the enV2 sideways and typed the number in with both thumbs. Then she folded the corner of the roster once and kept that too, in the breast pocket of the army jacket, where the film went." },
+    { t: 'p', text: "She put the Diet Coke down. She folded the corner of the roster once and kept it, in the breast pocket of the army jacket, where the film went." },
     { t: 'set', fx: { flag: { noraHasNumber: true } } },
     { t: 'p', text: "He could not ask either of them one thing. He had a rule with the first, and a great deal of practice with the second. He stood in a hallway that smelled of nacho cheese and was frightened by two people being kind to each other." },
     { t: 'p', text: "Dani and Teddy arrived at a run. Teddy was on her back with a tray of nachos held out to one side like a waiter’s." },
-    { t: 'p', text: "“Carmel! Your brother knows the whole 1976—” She saw the pearls. “Hostage video! You came to a *basketball thing.*”" },
+    { t: 'p', text: "“Carmel! Your brother knows the whole 1976—” She saw the pearls. “Pearls! You came to a *basketball thing.*”" },
     { t: 'p', text: "“Under protest, and under Bernie.”" },
     { t: 'p', text: "“This is Nora. She’s the best one.”" },
     { t: 'p', text: "“We’ve met.”" },
@@ -123,7 +123,6 @@ PART('concourse', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "There was a steel food bin at her elbow. It would have rung like a bell. She looked at it. She looked at his sister, and at his girlfriend’s hands on his sleeve. Then she nodded instead, and went." },
-    { t: 'p', text: "He understood it. Not knocking, in front of people, was something she could do on purpose now. He understood that it was for him." },
     { t: 'if', cond: "f.nora === 'let'", then: [
       { t: 'p', text: "In the portal, with the noise coming up at them, Nora spoke to the court. “You just stood there.”" },
       { t: 'p', text: "“It was yours.”" },

@@ -57,7 +57,7 @@ PART('cold_lineup', {
     { t: 'p', text: "“This is what they said at the bid.”" },
     { t: 'p', text: "Somebody laughed, and then the whole side yard did, all ten of them, steaming. It was the first time anyone had laughed at that. Lincoln had made them. He wrote it down, and Wes could see the page from where he stood: *STRONG AUDIENCE (about myself).*" },
     { t: 'card', kind: 'location', text: "The kitchen" },
-    { t: 'p', text: "Hysteria was tomorrow, and admission was one canned good, and forty brothers had discovered Teo’s walk-in." },
+    { t: 'p', text: "Hysteria was tomorrow, and admission was free if you brought a can, and forty brothers had discovered Teo’s walk-in." },
     { t: 'p', text: "Teo stood in front of it with a ledger on a clipboard and his arms folded over it. “One can each. You sign. Nobody takes the chickpeas. The chickpeas are *spoken for.*”" },
     { t: 'p', text: "Sully signed for creamed corn. He signed with a flourish, then took the can to the counter by the window and stood there with his back to the room. From the sink Wes could see his hands. An amber bottle, a white cap, a Chicago pharmacy’s label, and folded around it the pale corner of a refill slip. One pill, dry. The bottle went back into the shorts. The hand closed on nothing." },
     { t: 'p', text: "“Knee,” Sully said. He did not turn around. “It’s for the knee.”" },

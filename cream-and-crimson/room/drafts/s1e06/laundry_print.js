@@ -25,7 +25,7 @@ PART('laundry_print', {
     { t: 'p', text: "White block letters went across the chest, cracked from a dryer. **CARMEL LACROSSE.** Under them, small: *’09.*" },
     { t: 'p', text: "He stopped moving. All of it stopped: the hand that had been going for the detergent, the weight coming off the bad knee. He stood there in gym shorts with one arm out." },
     { t: 'p', text: "Dani had seen him still. She had watched him hold still for two hours under a sleeping four-year-old, on purpose, and had liked him for it. This was a different still, and she knew that in under a second. She did not say his name. She held the sweatshirt exactly where it was, at arm’s length, like something that might go off." },
-    { t: 'p', text: "*He knew one person at Indiana who had played lacrosse for Carmel in the class of 2009. He had known it since the letters came around. The sweatshirt had been under a kid’s head on a landing, folded, with care, by that boy.*" },
+    { t: 'p', text: "*He knew one person at Indiana who had played lacrosse for Carmel in the class of 2009. He had known it since the letters came around. The sweatshirt had been under a kid’s head on a landing, folded, with care, by somebody.*" },
     { t: 'p', text: "A dryer buzzed, long and flat. He breathed. His arm came down." },
     { t: 'p', text: "“Whose is it, Carmel?”" },
     { t: 'choice', id: 'e6m2_print', style: 'dialogue', prompt: "*She is holding it at arm’s length.*", options: [

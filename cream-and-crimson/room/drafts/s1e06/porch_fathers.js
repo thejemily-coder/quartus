@@ -5,6 +5,10 @@ PART('porch_fathers', {
   pov: 'wes',
   heat: 0,
   blocks: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "Correction: The desk met a photographer this evening. The desk is closed.", time: 'Sat 12:10 AM' }
+    ] },
+    { t: 'p', text: "It had come in at ten past twelve. *A photographer.* Not *a sister.* He read it four times before breakfast and sent nothing." },
     { t: 'p', text: "Forty-eight degrees and bright, the one good Saturday. The display was finished: twelve feet of tissue-paper Herman B Wells in candy stripes, hanging off the rim over a very small president. Brats on half an oil drum. “Pink Houses” on the porch speaker, and from across the street, losing by a few decibels, Toby Keith." },
     { t: 'p', text: "Teo ran the kitchen window like a line cook. Mrs. Fairbanks of Linton had arrived at noon with a casserole in a quilted carrier and was looking at Brick the way a 4-H judge looks at a hog. Brick had called her ma’am eleven times." },
     { t: 'p', text: "Jim Kincaid sat on the porch steps with a brat on a paper towel, in the fleece vest from a device rep, glasses pushed up into his hair. Herman B came down to see about the brat, and Jim looked at the dog’s neck." },
@@ -42,12 +46,12 @@ PART('porch_fathers', {
     { t: 'p', text: "“He’s the president across the street.”" },
     { t: 'p', text: "“He looked at your hand.”" },
     { t: 'p', text: "A beat. “…Everybody does, Dad.”" },
-    { t: 'p', text: "Four fathers on one block of North Jordan, Wes would think later, if you counted the dead one: a Zeta of 1981 whose son had gone home to Batesville yesterday in the passenger seat of his mother’s car, under a blue blanket. Five, if you counted Tack. Only Wes did." },
+    { t: 'p', text: "Four fathers on one block of North Jordan, if you counted the dead one: a Zeta of 1981 whose son had gone home to Batesville yesterday in the passenger seat of his mother’s car, under a blue blanket. Five, if you counted Tack. Only Wes did." },
     { t: 'card', kind: 'time', text: "4:05 PM" },
     { t: 'p', text: "Graham Whitlock crossed Jordan against the traffic with a plastic cup, alone, delighted to be anywhere." },
     { t: 'p', text: "“Is this the house with the newspaper? No, the house *in* the newspaper. I had it backwards.” Then, to Wes: “The accountant! We met on a sidewalk. You were holding a child.” And then, with his whole face, to the steps: “And you must be the knees. Dr. Kincaid. Graham Whitlock.”" },
     { t: 'p', text: "Jim stood and shook the hand." },
-    { t: 'p', text: "Graham turned the whole of himself on Jim. “Your son and my daughter are in an accounting class together. Do you know my wife received an *erratum* about him? In writing. Caroline had told her mother in September he was weak on—something, accruals—and a week ago Tuesday a correction arrives. Formally. ‘Weak on nothing but confidence.’ I have been married twenty-six years and I have never once seen that woman receive a correction.”" },
+    { t: 'p', text: "Graham turned the whole of himself on Jim. “Your son and my daughter are in an accounting class together. Do you know my wife received an *erratum* about him? In writing. Caroline had told her mother in September he was weak on—something, accruals—and a week ago Tuesday a correction arrives. Formally. ‘Weak on nothing but confidence.’ I have been married twenty-four years and I have never once seen that woman receive a correction.”" },
     { t: 'p', text: "“A correction,” said Jim." },
     { t: 'p', text: "“She framed it.” A sip. “I’m lying. She filed it.”" },
     { t: 'p', text: "Jim looked at his son. It was the surgeon’s face, the one that had already seen the film." },
@@ -84,9 +88,20 @@ PART('porch_fathers', {
     { t: 'p', text: "At the cooler by the side steps Jim fished out a Coke, wiped it on his vest, and handed it to his son." },
     { t: 'p', text: "“How’s the grip?”" },
     { t: 'p', text: "He asked it at every dinner. It had never once been about the grip. This time he didn’t go back to the steps." },
-    { t: 'p', text: "“Your mother said you gave them all of it.”" },
-    { t: 'p', text: "“Yes.”" },
-    { t: 'p', text: "“Good. That’s—” Jim stopped. “Last time we—”" },
+    { t: 'if', cond: "f.ellen === 'handled'", then: [
+      { t: 'p', text: "“Your mother said you told her it was handled.”" },
+      { t: 'p', text: "“It is.”" },
+      { t: 'p', text: "“…Is it.” He did not make it a question. “That’s—” Jim stopped. “Last time we—”" }
+    ], else: [
+      { t: 'if', cond: "f.ellen === 'fine'", then: [
+        { t: 'p', text: "“Your mother said you’re fine.”" },
+        { t: 'p', text: "“I am.”" }
+      ], else: [
+        { t: 'p', text: "“Your mother said you gave them all of it.”" },
+        { t: 'p', text: "“Yes.”" }
+      ] },
+      { t: 'p', text: "“Good. That’s—” Jim stopped. “Last time we—”" }
+    ] },
     { t: 'p', text: "He took the glasses out of his hair and looked at them, as if they had said it. He put them back." },
     { t: 'p', text: "“How’s the grip.”" },
     { t: 'p', text: "“It’s fine, Dad.”" },

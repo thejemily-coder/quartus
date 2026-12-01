@@ -25,7 +25,7 @@ PART('cut_list', {
     { t: 'p', text: "“I don’t do favors,” she said, to the laptop, to no one. “I do *precedent.*”" },
     { t: 'p', text: "Audra was looking at Whitney over the cup. She looked a moment longer than she had looked at the screen." },
     { t: 'p', text: "“It’s never about boys, you know. It’s about *which* boys.”" },
-    { t: 'p', text: "“Yes, ma’am,” said Whitney, to a girl of twenty-one, and took up her pen. Forty thank-yous. Nobody at the table had said one word about a boy in a hospital, and nobody was going to write him a card." },
+    { t: 'p', text: "“Yes, ma’am,” said Whitney, to a girl of twenty-one, and took up her pen. *She had spent nothing. She now owned a girl’s whole column and a photograph, and a person could live a long time on that.* Forty thank-yous. Nobody at the table had said one word about a boy in a hospital, and nobody was going to write him a card." },
     { t: 'p', text: "At the sink Mrs. Pemberton was drying a plate. She had been drying the one plate for a long time. She did not turn around." },
     { t: 'p', text: "“Whitney, honey. Take a second slice. It’s offered.”" },
     { t: 'set', fx: { stat: { 'whitney.interest': 1 } } }

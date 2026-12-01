@@ -54,7 +54,7 @@ PART('icu_alone', {
           { t: 'p', text: "“That’s the nice one,” Julie said. She was not unkind about it. She sounded like a woman naming a pattern of china. “I’ve had the nice one from four people now. Yours is the best. You were in it.”" },
           { t: 'p', text: "She patted his hand where it lay on the arm of the chair. It was the right one. Her thumb went over the knuckle that sat lower than the others, and it stopped there about a second. Then she took her hand back. She did not ask." },
           { t: 'p', text: "She wrote nothing down. The pen stayed capped." },
-          { t: 'p', text: "A kitchen in Carmel had done this for him once. People who loved him had sat him down and told him what he could take, and they had meant well by every word. He had just done it to a woman who counted signatures. He did not see it yet. He would see it in the elevator, between two and one." }
+          { t: 'p', text: "A kitchen in Carmel had done this for him once. People who loved him had sat him down and told him what he could take, and they had meant well by every word. He had just done it to a woman who counted signatures." }
         ] },
       { tag: 'Ask', text: "“What do you want to know? Ask me. I’ll answer whatever you ask, and I won’t pick for you.”",
         fx: { stat: { 'wes.asks': 1, 'owen.trust': 2, 'case.owen': 1, 'julie.trust': 3 }, flag: { julie: 'asked' }, log: "Sunday. A waiting room, and a list of who sent what." },

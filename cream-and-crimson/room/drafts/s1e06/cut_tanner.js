@@ -7,7 +7,7 @@ PART('cut_tanner', {
   blocks: [
     { t: 'p', text: "The dry weekend had been declared over at the final gun. By ten to midnight the Den was making up the time. The speakers had the song about going down, baby, down, and the floor was doing as it was told." },
     { t: 'p', text: "Tanner Hollis was eighteen. He had a Bud Light that he was holding and not drinking, and he had been standing beside the framed paddles for an hour. It was the one wall with no door in it." },
-    { t: 'p', text: "On his right hand was a silver band. He had worn it since a ceremony when he was fourteen. For nine days he had been turning it." },
+    { t: 'p', text: "On his right hand was a silver band. He had worn it since a ceremony in a church gym. For nine days he had been turning it." },
     { t: 'p', text: "She came down the wall toward him like somebody who had picked a lane. Mallory Keene was twenty, a junior from Fort Wayne, in elementary ed. Her house was on Third Street, and it was neither Kappa Rho nor O-Chi. She had a laugh like she had decided to have a good time out of spite. Across the room her ex had his thumb in a sophomore’s belt loop. She looked at that once. Then she picked Tanner, the way you pick the one clean glass." },
     { t: 'p', text: "“You look like you’ve never been late to anything in your life.”" },
     { t: 'p', text: "“No, ma’am.”" },
@@ -50,10 +50,10 @@ PART('cut_tanner', {
     { t: 'p', text: "“Nothing. A thing at my dorm.”" },
     { t: 'p', text: "She was asleep." },
     { t: 'card', kind: 'time', text: "Sunday · 9:30 AM" },
-    { t: 'p', text: "It was a big room, with a band, and a screen with the words on it. He knew all of them. The song was the one about how great, and around him four hundred people had their hands up,." },
+    { t: 'p', text: "It was a big room, with a band, and a screen with the words on it. He knew all of them. The song was the one about how great our God is, and around him four hundred people had their hands up." },
     { t: 'p', text: "His mouth was open and nothing came out of it. It was like the dream where you cannot run. He turned the ring. He got as far as the second chorus. Then he went up the aisle, past an usher who put a hand on his arm and said, “God bless you, brother,” and meant it." },
     { t: 'card', kind: 'location', text: "Seventeenth Street · 10:35 AM" },
-    { t: 'p', text: "Mass was letting out at St. Paul’s. On the steps, in a green dress and heels, was a girl from Ferdinand who had once sat down next to him and asked nothing." },
+    { t: 'p', text: "Mass was letting out at St. Paul’s. He was in his father’s Tahoe, which a freshman was not supposed to have on campus. On the steps, in a green dress and heels, was a girl from Ferdinand who had once sat down next to him and asked nothing." },
     { t: 'p', text: "He slowed. The Tahoe slowed, and she saw it slow. She saw who was driving." },
     { t: 'p', text: "He did not stop. In the mirror she had her hand up. She was not waving. It was just up." },
     { t: 'set', fx: { flag: { tannerFirst: true, bernieSawTanner: 2 } } }

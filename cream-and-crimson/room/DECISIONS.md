@@ -186,3 +186,14 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Until then the friendship stays private or deniable: a study group with an alibi in her phone, the Corrections Desk, the off-the-record nights, chance meetings. In public they are acquaintances who know each other from class or the floor. Caroline does not hang out at Lambda Nu, and they are not a known pair on campus or Greek row.
 - The charge, honesty and intimacy can keep deepening in private, per the meters. What waits is the public, codependent, everyone-is-talking version, and the fraternity treating her like his girl.
 - SRSC 5:15 stays as series canon (creative license).
+
+## S1E06 "Hysteria" aired (2026-12-01)
+- 33 scenes. Forks: voicemail × icu. About 30.5-31.5k words per path. The validator runs canon-only (standing rule) and reports 0/0 on E1-E6.
+- The friendship stays private:
+  - In public they are "Kincaid"/"Whitlock". She never sets foot on Lambda Nu property.
+  - The coat walk is deniable, and Wes tells Dani within the hour.
+  - The Corrections column stays empty "until January".
+- Safety fixes: dani_monday's "year and a half" duration phrase is cut, and a future-narrator line is cut.
+- Open:
+  - Reid's number still shows as (847) 555-0142 in the phone because the engine can't rename a thread.
+  - The ten names of the pledge-class roster are not yet set.

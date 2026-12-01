@@ -14,7 +14,7 @@ PART('sunday_correction', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "The desk notes that outerwear is a matter of public record. It was seen. The desk will dress for the weather from now on, and asks Mr. Kincaid not to carry a spare. This is a request.", time: 'Sun 9:22 AM' }
     ] },
-    { t: 'p', text: "He understood it exactly. A column was to stay empty until January, and she had put a brown coat in it for a mile. One man had folded it. She was not taking back *warm.* She was telling him the price of it, in writing, so that he would have it." },
+    { t: 'p', text: "He understood it exactly. A column was to stay empty until January, and she had put a brown coat in it for a mile. She was not taking back *warm.* She was telling him the price of it." },
     { t: 'p', text: "Neither one was a question. He sent nothing." },
     { t: 'p', text: "He was not hurt. He checked, as you check a knee, and it held. What he was instead he had no word for, or none that he was allowed. He looked at the coat." },
     { t: 'p', text: "Isaiah was on the bottom bunk, lacing for church. “You smiling at a phone, Wes.”" },

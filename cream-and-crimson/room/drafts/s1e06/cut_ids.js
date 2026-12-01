@@ -23,7 +23,7 @@ PART('cut_ids', {
     { t: 'p', text: "“I know the student who found him.”" },
     { t: 'p', text: "“And the house? You know anybody in the house?”" },
     { t: 'p', text: "A good editor asked that. Caroline had known since Friday noon that a good one would." },
-    { t: 'p', text: "Her cheek went in. There were sentences available. *Socially.* *Everyone knows someone in that house.* Each was true, and cut to fit. She had got through eighteen years on what she left out. She had never once answered a direct question with a thing that was not so, and she found she was not going to begin under a police scanner." },
+    { t: 'p', text: "Her cheek went in. There were sentences available. *Socially.* *Everyone knows someone in that house.* Each was true, and cut to fit. She had got through eighteen years on what she left out. She had never once answered a direct question from an editor with a thing that was not so, and she found she was not going to begin under a police scanner." },
     { t: 'p', text: "“I’m seeing their social chair.”" },
     { t: 'p', text: "Gretchen put the pen down on the desk." },
     { t: 'p', text: "“Then you’re not a reporter on this,” she said. It was not unkind. She said it as you would read back a phone number. “You’re a source who won’t talk. Go home.”" },
@@ -33,7 +33,7 @@ PART('cut_ids', {
     { t: 'p', text: "*Sources on record: 1.*" },
     { t: 'p', text: "*Conflicts: 1.*" },
     { t: 'p', text: "Under them she wrote the time. *9:31.*" },
-    { t: 'p', text: "She gave the minute when she was lying. She had known that about her mouth for years, and about her pencil for five days. So she went through what she had put down for the lie, as she would have gone through anyone’s." },
+    { t: 'p', text: "She gave the minute when she was lying. She had known that about her mouth for years, and about her pencil for five days. So she went through the two lines for the lie, as she would have gone through anyone’s." },
     { t: 'p', text: "She could not find it." },
     { t: 'p', text: "There was another paper. It had no editor, and no chair to turn around. Nobody would ask it that question." },
     { t: 'p', text: "She had not decided. She put the elastic back on and stood a while longer in front of a dead man’s typewriter, with the book shut in both hands." }

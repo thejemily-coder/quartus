@@ -7,7 +7,7 @@ PART('cut_tailgate', {
   blocks: [
     { t: 'p', text: "There was a tent on the Zeta Chi lawn, and a caterer, and a banner across the portico: WELCOME HOME BOARS. Under it stood forty alumni in quarter-zips, holding plates. Whitney Blanton was in houndstooth and she was working them like a Derby box." },
     { t: 'p', text: "She could do it in her sleep. She told a man from Naperville his tie was brave. Nobody on that grass knew the name on a certain lawsuit in Jefferson County, and so for an afternoon it was a pleasure to be a Blanton." },
-    { t: 'p', text: "She had been kind to Reid Halloran all week, in small amounts, the way you feed a horse. He was by the tent pole in a blazer with the alumni board around him. He looked like a man holding a door shut with his back. He had no fingernails left to speak of." },
+    { t: 'p', text: "She had been kind to Reid Halloran all week, in small amounts, the way you feed a horse. He was by the tent pole in a blazer with the alumni board around him. He looked like a man holding a door shut with his back." },
     { t: 'p', text: "Then the brother came up the walk, the way weather comes." },
     { t: 'p', text: "Sean Halloran was twenty-six and big, and going soft along the jaw. He had a visor on and a red cooler by one handle. Behind him somebody’s Tahoe had all four doors open and Pearl Jam coming out of it, the new one, “The Fixer.”" },
     { t: 'p', text: "“Hairy Bears!” he told the lawn. “Don’t ask what’s in it. I ran this house and *I* don’t know. It’s tradition.”" },

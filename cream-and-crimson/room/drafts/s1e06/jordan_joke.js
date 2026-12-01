@@ -5,7 +5,7 @@ PART('jordan_joke', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "Jim had taken Nora and Teddy on ahead to find the seats, with the sign rolled under his arm like a set of films. The rest of them walked north up the east sidewalk of Jordan at six, in a crowd going the same way, the sun low and orange behind them and the cold already coming up out of the ground." },
+    { t: 'p', text: "Jim had taken Nora and Teddy on ahead to find the seats, with the sign rolled under his arm like a set of films. The rest of them walked north up the east sidewalk of Jordan at six, in a crowd going the same way, the sun low and orange off their left shoulders and the cold already coming up out of the ground." },
     { t: 'p', text: "Teo on the curb side, hands in his jacket. Sully limping as if it were a style. Lincoln with the Nikon around his neck, shooting nothing, scoring everything. And Isaiah." },
     { t: 'if', cond: "f.hysteria === 'line' || f.hysteria === 'still'", then: [
       { t: 'p', text: "Isaiah was still lit from last night. He had a team backpack on, crimson, with the block I on it, and he kept reaching back to touch the strap as if to make sure it was still issued to him." }
@@ -16,10 +16,10 @@ PART('jordan_joke', {
     { t: 'p', text: "They passed the Zeta lawn. The tent, the caterer, the banner: WELCOME HOME BOARS. Forty men in quarter-zips and a smell of charcoal and money." },
     { t: 'p', text: "Across the grass Cole Mahler was carrying a tub of ice from the side door to the tent, in a T-shirt, in the cold. He saw Wes. He did not stop." },
     { t: 'if', cond: "f.sweatshirt === 'iupd'", then: [
-      { t: 'p', text: "No. He did stop, for one second, with the tub against his hip. It was not a look Wes had had from him before. It was past the hate and out the other side, into something tired, like a man looking at a bill he already knew he would pay. Then he went on to the tent." }
+      { t: 'p', text: "No. He did stop, for one second, with the tub against his hip. It was not a look Wes had had from him before. It was past the hate and out the other side, into something tired. Then he went on to the tent." }
     ] },
     { t: 'if', cond: "f.sweatshirt === 'kept'", then: [
-      { t: 'p', text: "His arms were red to the elbow from the ice. On a shelf in Briscoe, a mile south, there was a navy sweatshirt folded in a square, inside out again. Wes did not know why that was the thing he thought of. He thought of it." }
+      { t: 'p', text: "His arms were red to the elbow from the ice. On a shelf in Briscoe, a few blocks north, there was a navy sweatshirt folded in a square, inside out again. Wes did not know why that was the thing he thought of. He thought of it." }
     ] },
     { t: 'if', cond: "f.sweatshirt === 'julie'", then: [
       { t: 'p', text: "His arms were red to the elbow from the ice. Wes thought of a woman from Batesville with a tote bag, holding something by the shoulders, and of a sentence she wanted said to somebody’s face." }

@@ -5,9 +5,9 @@ PART('purcell_wed', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Same chair. Same fish. Somebody had fed it again; the flakes rode the water, and the pump hummed under the fire-drill maps like a man with nothing to add." },
+    { t: 'p', text: "Same chair. Same fish. Somebody had fed it again; the flakes rode the water, and the pump hummed under the fire-drill maps." },
     { t: 'p', text: "Officer R. Purcell had asked the RA to find him. She could have mailed a form. She had a folder under her hand, and waited until he sat." },
-    { t: 'p', text: "“I’m closing it,” she said. “Accidental. Alcohol. Self-administered. Hospital’s number was point three one.”" },
+    { t: 'p', text: "“I closed it this afternoon,” she said. “Accidental. Alcohol. Self-administered. Hospital’s number was point three one.”" },
     { t: 'p', text: "“Point three one.”" },
     { t: 'p', text: "“You know what that is?”" },
     { t: 'p', text: "“My dad’s a surgeon.”" },
@@ -67,8 +67,9 @@ PART('purcell_wed', {
       { t: 'p', text: "He held it out. “This was under his head. It isn’t his.”" },
       { t: 'p', text: "She took it by the shoulders, the way she would have at work, and turned it once to read the front. CARMEL LACROSSE. She looked at the letters a long time." },
       { t: 'p', text: "“Then somebody was kind to my son,” Julie Renner said." },
-      { t: 'p', text: "“Somebody washed it on cold. I’ll do it again.” She folded it with the letters turned in, and laid it in the tote on top of the legal pad. “You find out who, you tell him Julie Renner has his sweatshirt. And she wants to say thank you to his face.”" },
-      { t: 'p', text: "He said he would. In the elevator, between four and one, he thought about a line on her list in her own capitals, about a boy by these elevators on Saturday night, in a T-shirt, in forty degrees." }
+      { t: 'p', text: "“Somebody washed it on cold,” Wes said. “I just put it in front of you.”" },
+      { t: 'p', text: "She folded it with the letters turned in, and laid it in the tote on top of the legal pad. “You find out who, you tell him Julie Renner has his sweatshirt. And she wants to say thank you to his face.”" },
+      { t: 'p', text: "He said he would. In the elevator, between four and one, he thought about a line on her list in her own hand, about a boy by these elevators on Saturday night, in a T-shirt, in forty degrees." }
     ] }
   ],
   next: 'cold_lineup'
