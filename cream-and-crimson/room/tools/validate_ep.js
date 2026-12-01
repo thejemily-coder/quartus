@@ -1,4 +1,6 @@
-// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>[,<save.md>...]] [--no-prior] [--fork=<choiceId>[,...]]
+// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>[,<save.md>...]] [--no-prior] [--fork=<choiceId>[,...]] [--canon-only|--random-too]
+//   --canon-only: run only the canon-save paths (no random-earlier-save sims); a missing save file is then an ERROR.
+//   Default ON from S1E06 (STANDING RULE in DECISIONS: write only for the player's path); --random-too turns it off.
 //   --fork= also enumerates the named inline choices as forks (e.g. --fork=e4c9_numbers for E4's short "Ask" road).
 //   Canon mode reads room/story/save_after_<id>.md for EVERY earlier episode in the manifest (for s1e04: s1e01 + s1e02 + s1e03).
 //   e.g. node room/tools/validate_ep.js game/episodes/s1e02.js
@@ -18,12 +20,14 @@ const DEFAULT_MAJORS = {
   s1e02: 'e2c1_ruthann,e2c2_first,e2c3_ring,e2c4_seminar,e2c5_pyle,e2c6_eku,e2c7_youlie,e2c8_option,e2c9_rule4,e2c10_hisq',
   s1e03: 'e3c1_door,e3c2_kincaid,e3c3_warsaw,e3c4_kyle,e3c5_jackass,e3c6_whatarewe,e3c7_debate,e3c8_tack,e3c9_semicolon,e3c10_hisq',
   s1e04: 'e4c1_half,e4c2_line,e4c3_sister,e4c4_kaylee,e4c5_mahler,e4c6_lincoln,e4c7_teo,e4c8_isaiah,e4c9_numbers,e4c10_hisq',
-  s1e05: 'e5c1_lineup,e5c2_owen,e5c3_hour,e5c4_colin,e5c5_stay,e5c6_isaiah,e5c7_call,e5c8_statement,e5c9_record'
+  s1e05: 'e5c1_lineup,e5c2_owen,e5c3_hour,e5c4_colin,e5c5_stay,e5c6_isaiah,e5c7_call,e5c8_statement,e5c9_record',
+  s1e06: 'e6c2_icu,e6c3_julie,e6c5_notebook,e6c6_sweatshirt,e6c7_official,e6c8_voicemail,e6c9_nora,e6c10_graham,e6c11_joke,e6c12_jacket'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
 const EP = loadEp(file);
 if (!EP) { console.log('FAIL: no registerEpisode'); process.exit(1); }
+const CANON_ONLY = opts.includes('--canon-only') || (!opts.includes('--random-too') && ((EP.season ?? 1) * 1000 + (EP.number ?? 0)) >= 1006);
 const MAJOR = new Set((pos[1] && pos[1] !== '-' ? pos[1] : (DEFAULT_MAJORS[EP.id] || '')).split(',').filter(Boolean));
 /* ---------- earlier episodes (cross-episode continuity) ---------- */
 const PRIOR = [];
@@ -232,7 +236,7 @@ if (PRIOR.length) {
       for (const m of txt.matchAll(/^- `(\w+)` \([^)]*\) option (\d+)/gm)) canon[m[1]] = +m[2];
       for (const m of txt.matchAll(/^- ([a-z]\w*) ([^:\n]+?):/gm)) if (known.has(m[1]) && canon[m[1]] === undefined) canon[m[1]] = m[2].trim();
     }
-  } else W('canon save mode off: missing ' + files.filter(f => !fs.existsSync(f)).join(', '));
+  } else (CANON_ONLY ? E : W)('canon save mode off: missing ' + files.filter(f => !fs.existsSync(f)).join(', '));
 }
 function priorState(forcedPrior) {
   const st = makeState();
@@ -290,7 +294,7 @@ function runPath(label, forced, forcedPrior) {
     words: `min ${ws[0]} / avg ${Math.round(ws.reduce((x, y) => x + y, 0) / ws.length)} / max ${ws[ws.length - 1]}` });
 }
 const fmtCombo = c => Object.entries(c).map(([k, v]) => `${k}=${v}`).join(' x ') || '(no forks)';
-for (const c of combos) runPath(fmtCombo(c) + (PRIOR.length ? ' [random earlier saves]' : ''), c, null);
+if (!CANON_ONLY || !PRIOR.length) for (const c of combos) runPath(fmtCombo(c) + (PRIOR.length ? ' [random earlier saves]' : ''), c, null);
 if (canon) for (const c of combos) runPath(fmtCombo(c) + ' [canon save]', c, canon);
 for (const id of ids) if (!allSceneHits.has(id)) W(`scene ${id} never visited in simulation`);
 let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text && b.t !== 'choice') allWords += words(b.text); (b.items || []).forEach(it => allWords += words(it.text)); if (b.t === 'if') { count(b.then); count(b.else); } if (b.t === 'choice') { allWords += words(b.prompt); (b.options || []).forEach(o => { allWords += words(o.text); count(o.blocks); }); } } })([].concat(...ids.map(i => S[i].blocks)));
@@ -298,7 +302,7 @@ let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text
 console.log(`EPISODE ${EP.id} "${EP.title}" — ${ids.length} scenes, ${Object.keys(choiceIds).length} choice ids, ${allWords} words written across all branches`);
 console.log(`start=${EP.start}  phone ids: ${[...phoneIds].join(', ')}`);
 console.log(`forks: ${forks.map(f => f.id + '(' + f.n + (f.flag ? ', via flag ' + f.flag : '') + (f.forced ? ', via --fork' : '') + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices from ' + canonFiles.join(' + ') : ''}`);
-console.log('\nPATHS (major choices marked *; inline choices sampled ' + SIMS + 'x per path)');
+console.log('\nPATHS (major choices marked *; inline choices sampled ' + SIMS + 'x per path)' + (CANON_ONLY && PRIOR.length ? ' [CANON-ONLY: earlier episodes forced to the canon save]' : ''));
 for (const r of report) console.log(`- ${r.path}: major ${r.major}, total choices ${r.total}, recap lines ${r.recap}, words ${r.words}\n    scenes: ${r.scenes}\n    choices: ${r.choices}`);
 console.log(`\nERRORS (${errs.length})`); errs.forEach(e => console.log('  ' + e));
 console.log(`WARNINGS (${warns.length})`); warns.forEach(w => console.log('  ' + w));
