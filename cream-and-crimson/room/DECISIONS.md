@@ -177,5 +177,12 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 ## Showrunner notes after S1E05 (for E6)
 - User: "Great and heavy episode."
 - Aftermath: a shadow under the fun. Hysteria and Homecoming bring the energy and laughs back, but the fallout is present in every scene and the characters are visibly changed.
-- Caroline: closer, and it shows. Keep following the meters. The crisis bonded them (his first call was to her; his account went on the record), and other people begin to notice how close they are. The milestones still do not move: no cheating, no Reid admission, no kiss.
+- Caroline: closer, and it shows, BUT PRIVATELY (CORRECTED by the user, see the rule below). The crisis bonded them (his first call was to her; his account went on the record). The closeness deepens in private and semi-private places: the phone, the study group, the lot, porches, late nights. People who already watch closely (Dani, Whitney, Rhett, Strickland, Ruth Ann, Nora) may register one detail apiece and keep it to themselves. The milestones still do not move: no cheating, no Reid admission, no kiss.
+
+## CANON (user, during S1E06 prep): WHEN THE FRIENDSHIP GOES PUBLIC
+- The very public best friendship, the one that is constant, fun, eyebrow-raising to everyone around them and borderline mutually codependent, does NOT begin until BOTH of these have happened:
+  1. Dani has broken up with Wes. Wes does nothing wrong with Caroline while he is with Dani.
+  2. Caroline has gone through her own sorority recruitment (January, Era 2). Until then, a regular presence at Wes's fraternity would raise questions in her sorority world, because she is dating Reid.
+- Until then the friendship stays private or deniable: a study group with an alibi in her phone, the Corrections Desk, the off-the-record nights, chance meetings. In public they are acquaintances who know each other from class or the floor. Caroline does not hang out at Lambda Nu, and they are not a known pair on campus or Greek row.
+- The charge, honesty and intimacy can keep deepening in private, per the meters. What waits is the public, codependent, everyone-is-talking version, and the fraternity treating her like his girl.
 - SRSC 5:15 stays as series canon (creative license).
