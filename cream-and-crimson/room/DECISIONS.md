@@ -122,3 +122,10 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Editor canon changes: IDS editor is Gretchen Pohl (Voss collided with Hannah's mother); e3m2 option "Ignore." (not "Not Now."); the quiet-road Monday reconciliation plays at the top of chem_pulse, after the VMAs; Wes's watch is "his watch". "Grandfather's" must be earned on page later; the band step-off is the drumline.
 - Clamps: E3 caps caroline and dani stats at 10 in-scene. The engine does not clamp, so later episodes must not assume 0-10 on random saves.
 - Open for later: on the E2 "Push" road numbers were never swapped, yet CORRECTIONS DESK texts still arrive (a structural fix is needed before that road matters); saidLambda is unread; Kyle has two feed ids (kyle_brandt / kyle); airDate stays 2009-09-11.
+
+## Showrunner notes after S1E03 (for E4)
+- User: "Finished, good episode."
+- Canon save: Dani is OFFICIAL (daniDefined 'yes': "Kyle already told everybody. I'm fine with what he said."). warsaw 'dad', tack 'food'. caroline tension 10 (cap) / trust 9 / bond 7. rule8 'no'. Blog comment left; knowsBlog.
+- Caroline's jealousy (E4): she keeps covering, but ONE leak gets past her cover that she cannot deny, and both of them know it. Wes does not call it out yet. Still never unkind to Dani's face.
+- Wes and Dani (E4): deeper and more tender. Walls come down; that scares one of them. Jokes stay.
+- Balance: the same as E3 (leads / Dani / ensemble).
