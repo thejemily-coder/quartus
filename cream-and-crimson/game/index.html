@@ -1048,7 +1048,9 @@ function applyFx(fx, sc){
   }
   if(fx.cast) for(const [cid,info] of Object.entries(fx.cast)) state.cast[cid] = Object.assign({}, state.cast[cid]||{}, info);
 }
-function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6) }, it)); }
+const dayOf = t => String(t||'').split('\u00b7')[0].trim();
+function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6), day: dayOf(sceneTimeStr()) }, it)); }
+function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^Today at /i, ''); }
 
 /* ---- choices ---- */
 function visibleOptions(b){
@@ -1485,7 +1487,7 @@ function fbStory(it, isNew){
     : it.kind === 'relationship' ? '<svg class="ic16" viewBox="0 0 12 12"><path d="M6 11S1 7.6 1 4.3A2.6 2.6 0 0 1 6 3a2.6 2.6 0 0 1 5 1.3C11 7.6 6 11 6 11z" fill="#d34"/></svg>' : '';
   const likes = it.likes && it.likes.length ? `<div class="likes">${likesText(it.likes)}</div>` : '';
   const cm = (it.comments||[]).map(c=>`<div class="cmt">${fbAvatar(c.from, true)}<div>${fbName(c.from)} ${lite(interp(c.text))}<div class="meta" style="margin-top:2px">${esc(c.time||it.time||'')}</div></div></div>`).join('');
-  return `<div class="fbs${isNew?' new':''}">${fbAvatar(it.from)}<div><div class="tx">${icon}${fbLine(it)}</div>${it.kind==='photo' ? '<div class="ph"><div></div></div>' : ''}<div class="meta">${esc(it.time||'')} · <a>Comment</a> · <a>Like</a></div>${likes}${cm}</div></div>`;
+  return `<div class="fbs${isNew?' new':''}">${fbAvatar(it.from)}<div><div class="tx">${icon}${fbLine(it)}</div>${it.kind==='photo' ? '<div class="ph"><div></div></div>' : ''}<div class="meta">${esc(fbTime(it))} · <a>Comment</a> · <a>Like</a></div>${likes}${cm}</div></div>`;
 }
 function likesText(l){ const n = l.map(nameOf); if(n.length === 1) return `<a>${esc(n[0])}</a> likes this.`; if(n.length === 2) return `<a>${esc(n[0])}</a> and <a>${esc(n[1])}</a> like this.`; return `<a>${esc(n[0])}</a> and <a>${n.length-1} others</a> like this.`; }
 function renderFb(newIds, onClose, closeLabel){
@@ -1496,7 +1498,7 @@ function renderFb(newIds, onClose, closeLabel){
     <div class="fbbody"><div class="fbl"><div class="me">${fbAvatar(me, true)}<span>${esc(nameOf(me))}</span></div><ul><li class="on">News Feed</li><li>Messages</li><li>Events</li><li>Photos</li><li>Friends</li></ul></div>
     <div class="fbm"><h2>News Feed <span>Top News · <b>Most Recent</b></span></h2><div class="fbpub"><span class="ta">What’s on your mind?</span><span class="fbsh">Share</span></div>
     ${feed.length ? feed.map(it=>fbStory(it, newIds && newIds.includes(it.id))).join('') : '<p style="padding:20px 0;color:#999">No news to show.</p>'}</div>
-    <div class="fbr"><h3>Requests</h3><p>1 friend request</p><h3>Events</h3><p>Welcome Week<br><span style="color:#999">Friday · IU Auditorium</span></p><h3>Sponsored</h3><p><a>Kilroy’s on Kirkwood</a><br>$2 wells Thursday. Must be 21.</p></div></div></div>
+    <div class="fbr"><h3>Requests</h3><p>1 friend request</p><h3>Sponsored</h3><p><a>Kilroy’s on Kirkwood</a><br>$2 wells Thursday. Must be 21.</p></div></div></div>
     <div class="pctl"><button class="btn small primary" id="fbDone">${esc(closeLabel||'Close')}</button></div>`;
   $('#fb').hidden = false; fbOpen = true;
   const el = wrap.querySelector('.win'); if(!reduced()) el.classList.add('pop');

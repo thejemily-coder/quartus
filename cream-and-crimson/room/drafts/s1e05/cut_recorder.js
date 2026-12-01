@@ -1,0 +1,42 @@
+PART('cut_recorder', {
+  title: "Instrument Number",
+  location: "Monroe County Recorder’s office · the courthouse square",
+  time: "Tue Oct 6, 2009 · 2:50 PM",
+  pov: 'caroline',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The Monroe County Recorder kept forty years of other people’s debts behind a counter with a bell on it. Caroline Whitlock did not ring the bell. She had been raised not to ring for people." },
+    { t: 'p', text: "Mrs. Pruett came anyway, in a cardigan the color of the counter. For thirty years title men had asked her for mortgages. None of them had been eighteen, or in pearls." },
+    { t: 'p', text: "“You with a title company, hon?”" },
+    { t: 'p', text: "“I’m with a class.”" },
+    { t: 'p', text: "She was in a class. The class had not sent her." },
+    { t: 'p', text: "The index was a ledger the size of a paving stone. “Grantor or grantee?” said Mrs. Pruett." },
+    { t: 'p', text: "“Which is the one who owes?”" },
+    { t: 'p', text: "“On a mortgage, that’s your grantor. Last column’s your instrument number. Everything anybody ever promised in this county has got one.”" },
+    { t: 'p', text: "Caroline wrote that down. It was not for the story." },
+    { t: 'p', text: "She had a legal pad ruled in two columns, copied in ink from Sunday night. *SAW.* *WAS TOLD.* On Sunday all of it had gone on the right, because she had seen none of it. A boy on a porch had read a name off a clipboard, and a brother had told him the rest, and he had kept the two apart for her without being asked twice. She was here to move things from the right-hand column to the left. What would not move, she would leave out." },
+    { t: 'p', text: "2006. ZX Housing Corp. of Indiana, grantor. One million, three hundred and forty thousand dollars: recorded, stamped, nine pages. Copies were a dollar a page. She paid in quarters, out of the roll she had bought for the pay phone, like a person feeding a meter." },
+    { t: 'p', text: "The pages came through the window warm, and what she felt, holding them, alarmed her. It was joy. Nobody had told her it was like this. You could walk into a building and ask, and a woman in a cardigan would hand you the thing itself, with a stamp on it." },
+    { t: 'p', text: "She wrote the instrument number under *SAW.* Her handwriting had come out twice its size. She let it." },
+    { t: 'p', text: "“You’re smiling at a mortgage,” said Mrs. Pruett." },
+    { t: 'p', text: "“I am. Thank you. It’s a very good one.”" },
+    { t: 'p', text: "It was the wide smile, and there was nothing arranged in front of it. Nobody at Read had been shown that face, and nobody in Lake Forest. It went to a county clerk and nine photocopies." },
+    { t: 'p', text: "She used the pay phone on the square, because a BlackBerry has a name on it. The corporation’s registered agent was an attorney; she could see his window from the booth. His machine picked up." },
+    { t: 'p', text: "“This is a reporter with *The Fifth Paper.* I’m calling about the corporation’s interest in a lot on North Jordan.”" },
+    { t: 'p', text: "She left a Gmail address and no number. She had never said the first four words aloud. She said them to a machine and they were true while she said them." },
+    { t: 'p', text: "By five a man in a fleece would have heard it, in a house on North Jordan. She had allowed for that. A paper calls first." },
+    { t: 'p', text: "At the bakery counter on the corner she wrote the paragraph with the partner in it. *Halloran Development.* She looked at the name in her own handwriting for as long as the coffee lasted." },
+    { t: 'p', text: "She had it from one source, and he had been told it. He had said so, which was why she believed him." },
+    { t: 'p', text: "She struck it, with a single line, and wrote above it: *a development partner this paper could not confirm.*" },
+    { t: 'p', text: "It was correct practice. She knew it was not the only reason, and she knew which reason had got to the pencil first. In the margin she wrote *3:41.* She gave the minute when she was lying. She had not known until today that she did it on paper too." },
+    { t: 'phone', app: 'sms', owner: 'caroline', thread: 'reid', items: [
+      { from: 'reid', text: "where r u. dad still hasn't called", time: '3:44 PM' },
+      { from: 'caroline', text: "The courthouse. A class thing.", time: '3:45 PM' },
+      { from: 'reid', text: "nerd. dinner? tonight, or thurs before my house thing", time: '3:45 PM' },
+      { from: 'caroline', text: "Thursday I'm with Kasia. Tonight I have study group.", time: '3:47 PM' }
+    ] },
+    { t: 'p', text: "She had not asked Kasia yet. She had Thursday in mind for something else." },
+    { t: 'p', text: "It was the last sentence she looked at. She had typed it to Lake Forest every week since August, and it had never once been true. Tonight, at half past eight, it was going to be." }
+  ],
+  next: 'wells_group'
+});

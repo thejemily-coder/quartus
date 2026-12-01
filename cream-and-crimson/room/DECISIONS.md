@@ -148,3 +148,21 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Tone (E5): prestige weight. Humor and romance carry the first half; then the episode takes the dark turn fully seriously and does not joke its way out.
 - Dani (E5): still deepening, the relationship at its happiest. Any shadow comes from outside, not from Caroline yet.
 - No Replay button. One canon playthrough only.
+
+## S1E05 "Forty Minutes" aired (2026-12-01)
+- 29 scenes. Forks: e5c5_stay × e5c7_call (8 paths). 9 majors, 17 choices, about 28.5k words per path. Validator 0/0 on E1-E5.
+- Safety fixes:
+  - cut_saab: all three "a year" duration lines are gone (they implied Caroline's sexual history began before 18). DOCTRINE: no duration phrasing in any sex scene that reaches back before a character turned 18.
+  - Stairwell first aid: non-instructional, and the call comes first.
+  - dani_a: the four-year-old's line is cut from the afterglow.
+- Beat-sheet canon lines changed:
+  - Two future-narrator lines cut.
+  - The e5c6 prompt is now interpolated by day and by isaiah.heart.
+  - Dani's "don't say it like her" became "like a court reporter". There is no Caroline shadow in Dani's room yet.
+- OPEN, non-canon saves only:
+  - kitchen_post sets postRan unconditionally.
+  - Teo and Lincoln appear without checks on f.teo / lincolnPledged.
+  - The stairwell material ignores isaiah.heart.
+  - "Nine other men" is correct only on canon.
+  - These need a writer pass before any non-canon road matters.
+- OPEN, needs a showrunner call: the SRSC opens at 6:00 in reality, but series canon has 5:15 sessions. Keep canon unless the user objects.
