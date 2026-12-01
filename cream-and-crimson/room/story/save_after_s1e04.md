@@ -1,0 +1,122 @@
+# Canon save after S1E04 (read from the shared DB, saves/canon)
+
+Completed: s1e01, s1e02, s1e03, s1e04
+
+## E4 choices (in order)
+- `e4m1_landing` (cold_open) option 0 [Cover]: Stop on the landing and retie a shoe that doesn’t need it.  — log: Retied a shoe on the north stairs.
+- `e4c1_half` (grade_sheet) option 0 [Pay]: “I hate it. I’m good enough at it to know.”  — log: October first. A debt from August, in a hallway.
+- `e4m2_clip` (lot_clip) option 0 [Read]: Read it again under the dome light, and say one true thing. “I know when to show up now.”  — log: Read page five in a parking lot.
+- `e4c2_line` (va_line) option 1 [Answer]: Answer from the chair. One line. “In a federal building. The TV’s on. I saw.”  — log: A waiting room in Indianapolis. Number 214.
+- `e4c3_sister` (va_lot) option 2 [The edge of it]: “A sister. My family had a thing. With her. I was part of how it got handled.”  — log: A photograph on a dashboard.
+- `e4m3_chicago` (floor_friday) option 0 [Her]: To CORRECTIONS DESK: “Sorry about Chicago.”  — log: Texted the desk about Chicago.
+- `e4m4_graham` (jordan_sidewalk) option 0 [Plain]: “He’s an orthopedic surgeon, sir. In Indianapolis.”  — log: Answered a question on North Jordan.
+- `e4m5_survey` (lounge_kaylee) option 0 [Keep]: “A property line. Boring.”  — log: (none)
+- `e4c4_kaylee` (lounge_kaylee) option 0 [Still]: Stay exactly where he is.  — log: Saturday night, the fourth floor. A guest, age four.
+- `e4m6_slow` (dani_slow) option 2 [Tease]: “You’re doing two voices. Pick one.”  — log: (none)
+- `e4c5_mahler` (dani_slow) option 0 [The door]: “The worst thing I know about myself has that name on it. I’m not ready to hand it to you. That isn’t about you.”  — log: Saturday night, the fifth floor. No clock.
+- `e4c6_lincoln` (sunday_curb) option 1 [Ask]: “Will you ask them for me? No conditions. Just ask.”  — log: Sunday, a porch. What a bid costs.
+- `e4c7_teo` (teo_stairs) option 1 [A plan]: “Give me one hour and Drew’s ledger. Not money. Arithmetic.”  — log: Sunday, the stairs. Sixty-one dollars.
+- `e4c8_isaiah` (sunday_call) option 3 [Ask him]: “What do you want me to do?”  — log: Sunday night. A question on the stairs.
+- `e4c9_numbers` (porch_rail) option 0 [Volunteer]: “I’m going to say a thing. It isn’t a question.”  — log: Volunteered something on a porch.
+- `e4m7_record` (porch_rail) option 1 [On]: “On the record.”  — log: Chose which way a fact would go.
+- `e4m8_herq` (porch_rail) option 0 [Truth]: “The page didn’t have your name on it. I figured that was yours to put there.”  — log: Answered Caroline’s fourth off-the-record question.
+- `e4c10_hisq` (porch_rail) option 1 [Her]: “August. Three guesses. What did you get wrong?”  — log: Night four. A rail on North Jordan.
+- `e4m9_audit` (desk_audit) option 0 [Truth]: “To the door. She saw the couch and left.”  — log: (none)
+- `e4m10_brick` (bid_night) option 0 [Own it]: “Yes.”  — log: Gave Brick one word on bid night.
+
+## Stats (end of E4)
+- brandi.read: 2
+- brick.interest: 1
+- caroline.bond: 10
+- caroline.ledger: 0
+- caroline.tension: 10
+- caroline.trust: 10
+- cole.thaw: -2
+- colin.bond: 6
+- dani.bond: 10
+- dani.trust: 10
+- fatherSon: 5
+- hannah.bond: 6
+- isaiah.bond: 7
+- lambda.standing: 7
+- lincoln.bond: 6
+- lot.odds: 6
+- nora.trust: 8
+- otr.played: 4
+- ray.respect: 2
+- reid.radar: 0
+- ruthann.bond: 3
+- sully.bond: 1
+- tack.bond: 6
+- teo.bond: 4
+- wes.asks: 2
+- wes.exposure: 4
+- wes.grades: 6
+- wes.politics: 0
+- wes.rep: 0
+- wes.temper: 0
+- wes.temperFloor: 0
+- wes.want: 6
+- whitney.interest: 2
+
+## Flags
+- askedRuthAnn: True
+- blogComment: True
+- chicago: her
+- citationNeeded: True
+- daniDefined: yes
+- daniKnowsDoorway: True
+- daniMahler: door
+- debate: forces
+- e3cole: nod
+- e3door: followed
+- e3kyle: steered
+- e3q: leak
+- e4q: wrong
+- firstCorrectionText: True
+- floorHasLink: True
+- grahamKnowsJim: True
+- half: paid
+- hasDesk: True
+- historyBanter: True
+- hotdog: True
+- isaiah.heart: asked
+- jackass: history
+- kaylee: stayed
+- knowsBlog: True
+- leak: history
+- lincoln: asked
+- line: answered
+- lot: on
+- noraRingtoneKept: True
+- numbers: told
+- numbersSwapped: True
+- pokerNight: True
+- pyle: door
+- rebounds: True
+- rule4: plain
+- rule8: no
+- saidHeDid: True
+- sawRail: True
+- seminar: True
+- sliceVow: True
+- surveyorCard: True
+- tack: food
+- tack.food: True
+- tackKnowsThing: True
+- teo: plan
+- teoPledged: True
+- toldDaniHannah: True
+- toldTeach: True
+- warsaw: dad
+- wesCorrection: True
+- wesInvoked: True
+- wesTexted: True
+- whitneyFriend: True
+- withheld: called
+- wristJob: True
+- youlie: sumner
+- zetaVisit: True
+
+## Notes
+- E1-E3 choices are in save_after_s1e01.md, save_after_s1e02.md and save_after_s1e03.md.

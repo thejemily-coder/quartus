@@ -140,3 +140,11 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Open: the editor asked whether finished episodes should get a Replay button. Deferred to the user.
 - Open: Whitney's stale friend request is still in carried phone state.
 - Open: the beat sheet gives Reid a blackberry, but the header keeps him on the iphone3gs.
+
+## Showrunner notes after S1E04 (for E5)
+- User: "Great episode. The building tension with Caroline and Wes is fantastic."
+- Canon save: caroline bond 10 / tension 10 / trust 10 (all at the cap). dani.trust 10. Key choices: isaiah.heart 'asked'; kaylee stayed; daniMahler 'door'; lincoln 'asked'; teo 'plan' (teoPledged); numbers told; e4m7 "On the record."; his question was "August. Three guesses. What did you get wrong?"
+- CAROLINE (E5), CANON: FOLLOW THE METERS. There is more charge between them. She lets herself be freer with him. They are more open and honest with each other and find excuses to spend time together. The shift toward the best-friends era may start a little earlier than the bible planned, because it is earned. The big things still wait: no cheating yet, no admission that she doesn't want to be with Reid, no kiss, nothing physical beyond the bible's row. The relationship deepens; the milestones don't move.
+- Tone (E5): prestige weight. Humor and romance carry the first half; then the episode takes the dark turn fully seriously and does not joke its way out.
+- Dani (E5): still deepening, the relationship at its happiest. Any shadow comes from outside, not from Caroline yet.
+- No Replay button. One canon playthrough only.
