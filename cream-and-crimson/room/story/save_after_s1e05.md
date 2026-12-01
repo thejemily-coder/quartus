@@ -1,0 +1,151 @@
+# Canon save after S1E05 (read from the shared DB, saves/canon)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05
+
+## E5 choices (in order)
+- `e5c1_lineup` (cold_open) option 1 [Cover]: Go slow. Go so slow that the count has to wait for him, and Sully gets his breath behind it.  — log: Tuesday, six a.m. A lawn on North Jordan.
+- `e5c2_owen` (laundry_owen) option 2 [Offer]: Tear the top off the dryer-sheet box and write on it: *KINCAID, 4 North. If anything.*  — log: Met a kid from Batesville in the laundry room.
+- `e5m1_statement` (wells_group) option 0 [The hand]: “Statement. My dad looks at my hand at every dinner. He’s never said a word about it.”  — log: (none)
+- `e5c3_hour` (wells_group) option 0 [The I-heard-you one]: “Okay.”  — log: A study group met for the first time.
+- `e5c4_colin` (kitchen_post) option 1 [Curate]: “She had the yard. I told her what I saw in the yard.”  — log: A page on a kitchen counter.
+- `e5m2_desk` (desk_wed) option 0 [Own it]: Hold her eye. One small nod: *yes, I did.*  — log: (none)
+- `e5m3_tag` (open_mic) option 2 [Comment]: Comment: “22 percent. STRONG AUDIENCE.”  — log: (none)
+- `e5m4_stairs` (stairs_thu) option 0 [Word]: “I’ll be on the stairs at five-twelve.”  — log: Thursday morning on the north stairs.
+- `e5m5_want` (dani_a) option 0 [Say it]: “I want my mouth on you. And I want you to stop talking only if you can’t help it.”  — log: (none)
+- `e5c5_stay` (dani_b) option 0 [Want]: Stay.  — log: Thursday night, the fifth floor. A quarter after one.
+- `e5m6_owen` (stairwell) option 0 [Name]: Say his name. Keep saying it.  — log: Said his name on the landing.
+- `e5c6_isaiah` (stairwell) option 0 [Keep the deal]: Sit down next to him. Count it with him. Out loud.  — log: Friday, 5:20 a.m. The north stairs.
+- `e5c7_call` (stairwell) option 1 [First call]: CORRECTIONS DESK. Not a text.  — log: Ten to six. Made a phone call.
+- `e5m7_tanner` (floor_morning) option 0 [Knock]: Knock.  — log: Knocked on Tanner’s door.
+- `e5c8_statement` (floor_morning) option 1 [What he saw]: All of it. The number on the palm. The side he was lying on. The blood.  — log: Gave a statement to IUPD.
+- `e5m8_nobel` (nobel_lounge) option 2 [None]: “Ask me in ten years. That’s the only honest answer anyone’s got.”  — log: (none)
+- `e5c9_record` (lot_record) option 0 [On]: “On.”  — log: Friday, the Briscoe lot. She wanted it on the record.
+
+## Stats (end of E5)
+- brandi.read: 2
+- brick.interest: 2
+- caroline.bond: 10
+- caroline.ledger: 0
+- caroline.tension: 10
+- caroline.trust: 10
+- case.owen: 3
+- cole.thaw: -2
+- colin.bond: 5
+- dani.bond: 10
+- dani.trust: 10
+- fatherSon: 5
+- hannah.bond: 6
+- isaiah.bond: 7
+- lambda.standing: 7
+- lincoln.bond: 7
+- lot.odds: 6
+- nora.trust: 8
+- otr.played: 4
+- owen.trust: 3
+- ray.respect: 2
+- reid.radar: 0
+- ruthann.bond: 4
+- strickland.grudge: 3
+- sully.bond: 3
+- tack.bond: 6
+- teo.bond: 4
+- wes.asks: 2
+- wes.exposure: 5
+- wes.grades: 6
+- wes.politics: 0
+- wes.rep: 0
+- wes.temper: 1
+- wes.temperFloor: 1
+- wes.want: 9
+- whitney.interest: 4
+
+## Flags
+- askedRuthAnn: True
+- bernieSawTanner: True
+- blogComment: True
+- carolineHeardLibrary: True
+- chicago: her
+- citationNeeded: True
+- colin: yard
+- daniDefined: yes
+- daniKnowsDoorway: True
+- daniMahler: door
+- daniSaid: True
+- daniWrittenUp: True
+- debate: forces
+- deskOwned: True
+- e3cole: nod
+- e3door: followed
+- e3kyle: steered
+- e3q: leak
+- e4q: wrong
+- e5desk: owned
+- e5hour: okay
+- e5lineup: covered
+- e5tag: commented
+- firstCall: wes
+- firstCorrectionText: True
+- floorHasLink: True
+- fri: on
+- grahamKnowsJim: True
+- half: paid
+- hasDesk: True
+- hasSweatshirt: True
+- historyBanter: True
+- hotdog: True
+- isaiah.heart: asked
+- isaiahFri: counted
+- jackass: history
+- kaylee: stayed
+- knowsBlog: True
+- leak: history
+- lincoln: asked
+- line: answered
+- lot: on
+- nobel: ten
+- noraRingtoneKept: True
+- numbers: told
+- numbersSwapped: True
+- owen: room
+- pokerNight: True
+- postRan: True
+- pyle: door
+- rebounds: True
+- reidNumber: True
+- rule4: plain
+- rule8: no
+- ruthAnnSaw410: True
+- saidHeDid: True
+- saidStairs: True
+- sawRail: True
+- seminar: True
+- sixAM: caroline
+- sliceVow: True
+- statement: palm
+- stayedOver: True
+- stmt: hand
+- stricklandKnowsSource: True
+- studyGroup: True
+- surveyorCard: True
+- tack: food
+- tack.food: True
+- tackKnowsThing: True
+- tannerDoor: knocked
+- teo: plan
+- teoPledged: True
+- toldDaniHannah: True
+- toldTeach: True
+- warsaw: dad
+- watchCheck: True
+- wesCorrection: True
+- wesInvoked: True
+- wesTexted: True
+- whitneyFriend: True
+- whitneySaw345: True
+- withheld: called
+- wristJob: True
+- youlie: sumner
+- zetaVisit: True
+
+## Notes
+- E1-E4 choices are in save_after_s1e01.md through save_after_s1e04.md.

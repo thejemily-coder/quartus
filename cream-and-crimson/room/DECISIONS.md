@@ -166,3 +166,16 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - "Nine other men" is correct only on canon.
   - These need a writer pass before any non-canon road matters.
 - OPEN, needs a showrunner call: the SRSC opens at 6:00 in reality, but series canon has 5:15 sessions. Keep canon unless the user objects.
+
+## STANDING RULE (user, after S1E05): WRITE ONLY FOR THE PLAYER'S PATH
+- Do not smooth, hedge or branch prose to cover earlier choices the player did not make. Do not do replayability work. Do not genericize.
+- Every episode is written for the canon save as a single, specific, rich continuation: callbacks, recaps, cast bios and continuity assume exactly what the player chose.
+- Choices INSIDE the new episode still need real, fully written outcomes, because the player has not made them yet. Those outcomes follow from the canon path, not from hypothetical ones.
+- Validation, audits and playtests run on the canon save only. Random-earlier-save sims are not required, and contradictions on non-canon earlier roads are NOT bugs.
+- The OPEN items logged for S1E05 non-canon saves are void.
+
+## Showrunner notes after S1E05 (for E6)
+- User: "Great and heavy episode."
+- Aftermath: a shadow under the fun. Hysteria and Homecoming bring the energy and laughs back, but the fallout is present in every scene and the characters are visibly changed.
+- Caroline: closer, and it shows. Keep following the meters. The crisis bonded them (his first call was to her; his account went on the record), and other people begin to notice how close they are. The milestones still do not move: no cheating, no Reid admission, no kiss.
+- SRSC 5:15 stays as series canon (creative license).
