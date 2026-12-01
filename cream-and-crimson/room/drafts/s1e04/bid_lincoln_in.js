@@ -1,0 +1,33 @@
+PART('bid_lincoln_in', {
+  title: "A Document",
+  location: "Briscoe Quad · Lincoln and Naveen’s door, fourth floor",
+  time: "Mon Oct 5, 2009 · 5:44 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Colin knocked on the door with the poster, twice, not like a process server this time. Like a man returning something he had borrowed." },
+    { t: 'p', text: "“Mr. Zhou.”" },
+    { t: 'p', text: "Lincoln opened it with the notebook already in his hand, a finger in the page. In the Abercrombie moose and the Yankees cap, he looked at the envelope the way he looked at mail from the consulate: before he touched it, all the way around the edges, for the thing that would be wrong." },
+    { t: 'p', text: "“This is a document,” he said." },
+    { t: 'p', text: "“It is.”" },
+    { t: 'p', text: "“Does it expire?”" },
+    { t: 'p', text: "“Only if you do.”" },
+    { t: 'p', text: "Lincoln took it. He read the card. He read it again, and then a third time, moving his lips on the Latin, the way he read a visa, a lease, a syllabus, anything with a stamp on it that a country could take back. The notebook stayed shut on his finger. He did not write a score for it." },
+    { t: 'p', text: "“I was told there would be a no.”" },
+    { t: 'p', text: "“There were two,” said Colin. “One of them changed his mind.”" },
+    { t: 'p', text: "He did not say how. Lincoln looked past him, down the hall, past Sully in his towel and the hunter-green envelopes, to where Wes stood with his own card held by its edges." },
+    { t: 'p', text: "He was the most observant person on the floor. He kept a notebook titled AMERICAN ROOMMATE QUESTIONS, and on the first night it had been the little finger on Wes’s right hand he asked about, not his face. He knew in one look. Wes watched it arrive: a small adjustment behind the eyes, a figure carried to the next column." },
+    { t: 'p', text: "He did not thank him. It was the kindest thing anyone did for Wes that week." },
+    { t: 'p', text: "“Wes.” A pause. “Brother.”" },
+    { t: 'p', text: "Another pause, longer, the one he had learned on a stage off Walnut Street from a room that had laughed in it." },
+    { t: 'p', text: "“I have committed.”" },
+    { t: 'p', text: "At Colin’s elbow, Naveen had lowered the Flip for the first time all afternoon. He was looking at his roommate." },
+    { t: 'p', text: "“I’m losing my Monday nights,” he said. “Aren’t I.”" },
+    { t: 'p', text: "Lincoln considered this like a man drafting a treaty. “You may come. You may sit outside, by the window. Like the press.”" },
+    { t: 'p', text: "“That’s literally what I already do.”" },
+    { t: 'p', text: "“Then nothing is lost.” He tucked the envelope inside the notebook, at the front, where it would be the first page. “Only formalized.”" },
+    { t: 'p', text: "At the end of the hall the stairwell door stood propped on Brick’s boot. He had driven Colin over and come no farther. Arms folded, whistle on his chest. He had been watching Wes since the card changed hands. Not angry; that was the trouble with it. Interested, the way a man looks at a truck he is thinking of buying, and lifts the hood." },
+    { t: 'p', text: "“Leverage,” he said, to nobody, and let the door go shut behind him on the stairs." }
+  ],
+  next: 'bid_night'
+});

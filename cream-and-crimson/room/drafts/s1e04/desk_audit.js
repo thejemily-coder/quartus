@@ -1,0 +1,70 @@
+PART('desk_audit', {
+  title: "Monday I Count ’Em",
+  location: "Briscoe Quad · the Center Desk",
+  time: "Mon Oct 5, 2009 · 4:30 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "He brought her a slice from the Union, pepperoni, on a paper plate going clear in the middle. It was the fourth time since August. A vow was a vow." },
+    { t: 'p', text: "Dani took it without looking up. She had the binder open flat and a wooden ruler laid under one line of it, and she was doing the week. Every *in* got checked for an *out.* The ruler went down a line. At the foot of each page she put two letters in the corner, *D.C.,* like a notary." },
+    { t: 'p', text: "“Residential Programs wants ’em Monday by six,” she said, “or I get a email with the word *reminder* in it.” She folded the slice the long way and ate a third of it. “Don’t talk. I’m in Thursday.”" },
+    { t: 'p', text: "He leaned on the counter and watched her audit a dormitory. Thursday had a pizza man who had never left. She found him on Friday’s page, leaving, and drew a small arrow." },
+    { t: 'p', text: "Saturday’s page. *K. TACKETT (age 4),* and next to it a K the size of a quarter, facing the wrong way. Dani grinned at it and moved the ruler down. And down. On the third line it stopped." },
+    { t: 'p', text: "He could read it from where he stood. It was the smallest handwriting on the page, slanted like grass in a wind. *C. WHITLOCK. Host L. ZHOU, 4N. In 9:41. Out 9:43.*" },
+    { t: 'p', text: "She read it twice." },
+    { t: 'p', text: "“Carmel. Who visits for two minutes?”" },
+    { t: 'p', text: "She had been right there, with her eyes shut and her hand on his ribs. She looked up at him now. It wasn’t the jealous look; he had been braced for that one. It was the second-chair look, the one she got when a witness list had a name on it nobody had deposed." },
+    { t: 'p', text: "“Did she come in?”" },
+    { t: 'choice', id: 'e4m9_audit', style: 'dialogue', prompt: "“Did she come in?”", options: [
+      { tag: 'Truth', text: "“To the door. She saw the couch and left.”",
+        fx: { stat: { 'dani.trust': 2 }, flag: { daniKnowsDoorway: true } },
+        blocks: [
+          { t: 'p', text: "“To the door,” he said. “She saw the couch and left.”" },
+          { t: 'p', text: "“Saw the *couch.*” She played it back, with the ruler for a pointer. “Saw *us.* With a kid. And turned around.” She whistled through her teeth, low. “Oh, that’s—huh. Okay.”" },
+          { t: 'p', text: "She initialed the corner. She was gentler about it than he had expected, and that made him feel worse." }
+        ] },
+      { tag: 'Redirect', text: "“Lincoln signed her in. Ask Lincoln.”",
+        fx: { stat: { 'dani.trust': -1 } },
+        blocks: [
+          { t: 'p', text: "“Lincoln signed her in,” he said. “Ask Lincoln.”" },
+          { t: 'p', text: "“I’m asking *you.* You were the one with your eyes open.”" },
+          { t: 'p', text: "She waited. He had answered one question with the answer to another, and she had him on the stand, and she knew it, and after a moment she let him step down." },
+          { t: 'p', text: "“Okay. I’ll ask Lincoln.” She would. She initialed the corner." }
+        ] },
+      { tag: 'Lie', text: "“I didn’t see.”",
+        fx: { stat: { 'dani.trust': -2 } },
+        blocks: [
+          { t: 'p', text: "“I didn’t see.”" },
+          { t: 'p', text: "He lied seldom, and it showed in the workmanship." },
+          { t: 'p', text: "“You didn’t see. A girl in pearls, in a doorway, eight feet from your face.” She looked at the binder and not at him. “The book says nine forty-one. The book doesn’t got a reason to lie.”" },
+          { t: 'p', text: "She initialed the corner hard enough to dent the page under it." }
+        ] }
+    ] },
+    { t: 'if', cond: "s['dani.trust'] > 10", then: [ { t: 'set', fx: { setStat: { 'dani.trust': 10 } } } ] },
+    { t: 'p', text: "She moved the ruler to Sunday and gave him her finding, the way she gave all of them, as weather." },
+    { t: 'p', text: "“She’s got a boyfriend who looks like a catalog, and she came up four floors for two minutes on a Saturday night and walked back out.” A line. Another line. “I’m not jealous. I’m observant. Different muscle.”" },
+    { t: 'p', text: "“I like her.” It annoyed her, and she was too fair to leave it out. “That’s what’s weird. I keep liking her.”" },
+    { t: 'p', text: "She went back into Sunday. She had read Caroline Whitlock off a ruled line, quickly and almost right." },
+    { t: 'card', kind: 'time', text: "5:18 PM" },
+    { t: 'p', text: "The front doors let in cold air and Reid Halloran. He had a shoebox under his arm, full of hunter-green envelopes standing on end, and the nose had peeled. Through the glass behind him a Jeep Grand Cherokee sat in the fire lane with its engine running. There was a cardigan at the wheel, and it was not getting out. In the passenger seat were a camel coat and a perfect head of hair, facing straight ahead." },
+    { t: 'p', text: "Wes looked at the back of the head for as long as it took to know it. Then he looked at the shoebox." },
+    { t: 'p', text: "“Sign in,” Dani said." },
+    { t: 'p', text: "“I’m just running up to—”" },
+    { t: 'p', text: "“Sign in. Name, host, time. I don’t care if you’re the Pope.”" },
+    { t: 'p', text: "Reid laughed. It was the real one. He set the shoebox on the counter and took the pen on its string and signed, large and easy, without squaring the page. *R. Halloran. Host J. Park, 4N. 5:19.*" },
+    { t: 'p', text: "“And again. For security.”" },
+    { t: 'p', text: "He did it again. He was charmed. So was she, against her will; Wes watched her fight it and lose by a point." },
+    { t: 'p', text: "“You’re the boyfriend,” Dani said." },
+    { t: 'p', text: "“I’m *a* boyfriend.”" },
+    { t: 'p', text: "“You’re *the* boyfriend. She signs like she owns the place. You sign like you’re buying it.”" },
+    { t: 'p', text: "He loved that. He took the pen back and wrote it on the heel of his hand, the way Juice wrote down everything Reid said. Then he saw who was leaning on the counter." },
+    { t: 'p', text: "“Honest man!” The hand came across, warm, with ink on it. “You’re going to be very happy tonight, I hear. Wrong color. I forgive you.”" },
+    { t: 'p', text: "He picked up his shoebox. He had not asked for a number, and he did not offer one." },
+    { t: 'p', text: "“Tell your driver the fire lane’s a fire lane,” Dani said. “Again.”" },
+    { t: 'p', text: "“He won’t come in. He never comes in. He’s shy.” And he went up the stairs two at a time, with the box under his arm." },
+    { t: 'p', text: "Out in the fire lane, nobody in the Jeep had moved. Dani watched the two signatures dry. She put her ruler under them." },
+    { t: 'p', text: "“That’s a real nice guy,” she said." },
+    { t: 'p', text: "She was frowning, the small frown. He had seen girls get it about him, across a cafeteria, at home. She didn’t know what she was frowning at. She initialed the corner anyway, *D.C.,* and turned the page." }
+  ],
+  next: 'bid_hall'
+});

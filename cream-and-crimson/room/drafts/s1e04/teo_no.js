@@ -1,0 +1,30 @@
+PART('teo_no', {
+  title: "Outside",
+  location: "Briscoe Quad · the north stairwell, the landing above four",
+  time: "Sun Oct 4, 2009 · 5:15 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "“Okay. Then it’s no. I heard you.”" },
+    { t: 'p', text: "Teo had been braced for an argument. Wes watched him find out he wasn’t going to get one, and then have to put the brace down somewhere, like a man who braced for a full box and lifted nothing. His shoulders came down half an inch." },
+    { t: 'p', text: "“…That’s it?”" },
+    { t: 'p', text: "“You said it to me first so I wouldn’t do a thing. I’m not doing a thing.”" },
+    { t: 'p', text: "“Huh.”" },
+    { t: 'p', text: "It was short, and it was his own. He looked at Wes for a while as if Wes were a sheet he had already done four ways and had to do a fifth." },
+    { t: 'p', text: "Wes kept his hands where they were. It took more than it should have. The sentence he had not said was still in his mouth, and it was a good sentence, warm and reasonable and eight hundred dollars long. He let it sit. He made himself look at the window, at the lot, at nothing." },
+    { t: 'p', text: "Teo refolded the sheet. One, two, along the soft creases, into the four it lived in." },
+    { t: 'p', text: "“I’ll still come to the porch,” he said. “They can’t dues me for a porch.”" },
+    { t: 'p', text: "“Colin’d say the porch is open.”" },
+    { t: 'p', text: "“Colin says a lot.” He put the sheet in his back pocket, and then, after a second, moved it to the front one, as if it had been demoted. “Somebody ought to be on the outside anyway. You’re all gonna be in a basement swearing oaths with a croquet hammer. Somebody’s gotta be the guy who says what it looks like from the sidewalk.”" },
+    { t: 'p', text: "“What’s it look like from the sidewalk?”" },
+    { t: 'p', text: "“Don’t know yet. I just got there.”" },
+    { t: 'p', text: "He got up the wrestler’s way, all at once with no hands, and stood on the landing with the window behind him, stocky and square in the Bulls jersey, the crucifix gone crooked on its chain. He straightened it with two fingers without looking down." },
+    { t: 'p', text: "Wes stayed where he was, two steps down. The knuckle had gone white again. He opened the hand and laid it flat on his knee, because that was what you did with it." },
+    { t: 'p', text: "Teo had his hand on the door to four. He stopped with it half open; the hall noise came in, Sully and Juice arguing about whether a ladybug was technically a beetle." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "Wes looked up." },
+    { t: 'p', text: "“It cost you something to not fix that.” Teo was looking at the hand on the knee, and then he wasn’t. “I saw it. I’m just saying I saw it.”" },
+    { t: 'p', text: "The door swung shut behind him on its closer, slow, the way they all did in that building, and the stairwell had only the popcorn in it again, and Wes, and sixty-one dollars that were his and stayed his." }
+  ],
+  next: 'sunday_call'
+});

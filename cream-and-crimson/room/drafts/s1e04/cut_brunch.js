@@ -1,0 +1,50 @@
+PART('cut_brunch', {
+  title: "To My Girl",
+  location: "The Tudor Room · Indiana Memorial Union",
+  time: "Sun Oct 4, 2009 · 11:15 AM",
+  pov: 'ruthann',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The Tudor Room had dark wood up the walls, and linen, and a man at a piano playing something slow that Mr. Whitlock said was “Autumn Leaves,” and a buffet as long as a church bench. Kasia had been right. It was one fork." },
+    { t: 'p', text: "Ruth Ann Yoder had on her one good skirt. On the heel of her left hand were the gray remains of a word she had mostly washed off. *COUNT.*" },
+    { t: 'p', text: "There were five at the table. Mr. Whitlock, in tweed. Mrs. Whitlock, who sat as though the chair had been measured for her. Caroline, in the pearls, and a camel coat her mother had brought down from Lake Forest. And Reid Halloran in a blazer, very clean, and gray under his sunburn, drinking ice water like a man working a shift." },
+    { t: 'p', text: "“My dad had to get back,” Reid said, when the chairs were counted. He said it again when the coffee came, the same way, word for word. Ruth Ann put a mark by it." },
+    { t: 'p', text: "She counted, as instructed. Caroline said *lovely* five times and *fine* four. *That is three more than a person needs,* Ruth Ann thought, and kept it in her head. She was a guest." },
+    { t: 'p', text: "Mr. Whitlock gave the waiter a voice, a baritone with a title, and asked it whether the bacon had been presented at court. The waiter was a sophomore from Terre Haute. He loved Mr. Whitlock by the second visit and brought rolls nobody had asked for." },
+    { t: 'p', text: "Mrs. Whitlock asked Ruth Ann eleven questions. Each one was a small room with one door. LaGrange County. Nursing. “And your people are farmers.” “And was it difficult, leaving.”" },
+    { t: 'p', text: "Ruth Ann could not lie, and so she answered every one. Yes. Yes. My father has a pallet shop now. Yes, ma’am, it was. About halfway through she understood that she was being weighed. She had been weighed before, by a bishop, and had known what that scale was for. She had no idea what this one was for." },
+    { t: 'if', cond: "chose('e4m4_graham', 2)", then: [
+      { t: 'p', text: "“We met a study partner of Caroline’s on the street yesterday,” Mrs. Whitlock said, to the table. “A Carmel boy. Lovely manners. He was holding a baby.”" }
+    ], else: [
+      { t: 'p', text: "“We met a study partner of Caroline’s on the street yesterday,” Mrs. Whitlock said, to the table. “A surgeon’s son. Lovely manners. He was holding a baby.”" }
+    ] },
+    { t: 'p', text: "“She was four,” Caroline said." },
+    { t: 'p', text: "“Was she.” The pause was exactly long enough. “One does wonder about the hand.”" },
+    { t: 'p', text: "Caroline cut a strawberry into four. Ruth Ann knew whose hand. She had a current reading on its owner; she had given it to him herself, on a porch, over a Coke. She ate a roll." },
+    { t: 'p', text: "“Ruth Ann.” Reid had turned his whole chair. “Real question. Do the Amish have football?”" },
+    { t: 'p', text: "He meant it kindly. She could tell the ones who didn’t." },
+    { t: 'p', text: "“Volleyball. After church, and at weddings. I have a serve.”" },
+    { t: 'p', text: "“You have a *serve.*” He laughed in the right place, from the chest, and asked whether it was overhand, and listened to all of the answer. “Care, she’s got a serve. We’re putting her on the house team. I’m not kidding.”" },
+    { t: 'p', text: "He was nice. She had decided so before, and she decided it again. Under the table his knee was going like a treadle. Caroline’s hand rested on it once, lightly. It stopped. She took her hand back." },
+    { t: 'p', text: "Then Mr. Whitlock rose a little, as a man does who has always stood, with orange juice in a wine glass." },
+    { t: 'p', text: "“To the Hoosiers, who tried. To Ohio, who are ghastly. And to my girls.”" },
+    { t: 'p', text: "A half-beat. He did not stumble. He was too good for that. He said the next thing as though it had been the thing." },
+    { t: 'p', text: "“To my girl.”" },
+    { t: 'p', text: "He tipped the glass at Caroline. Mrs. Whitlock touched her wedding ring. She turned it a quarter-turn, and let it go." },
+    { t: 'p', text: "Ruth Ann counted it. It was the only thing Mr. Whitlock had said all morning that he said twice. She had been told that was the part a person meant." },
+    { t: 'p', text: "She looked at Caroline. Caroline’s face had not changed in any respect, and her fork had stopped halfway. Ruth Ann did not ask the question. She was a guest; and not asking was the one piece of Lake Forest manners LaGrange County had already taught her." },
+    { t: 'p', text: "The man at the piano started “Autumn Leaves” over again, or had never stopped." },
+    { t: 'card', kind: 'time', text: "12:40 PM" },
+    { t: 'p', text: "They walked back to Read along the creek, the two of them, with a wind in the camel coat." },
+    { t: 'p', text: "“Your father is very funny,” Ruth Ann said." },
+    { t: 'p', text: "“He is.”" },
+    { t: 'p', text: "“Your mother asked me eleven things.”" },
+    { t: 'p', text: "“She liked you. She asks twelve of people she doesn’t.”" },
+    { t: 'p', text: "“Caroline. You said ‘fine’ four times.”" },
+    { t: 'p', text: "Caroline stopped on the path. Then the honk: a small one, the first in days, and her hand over it at once." },
+    { t: 'p', text: "“Don’t count me, Ruth Ann.”" },
+    { t: 'p', text: "“I’m not counting *you.* I’m counting ‘fine.’”" },
+    { t: 'p', text: "They went on. The BlackBerry rode in the pocket of the camel coat. It had sent nothing to anyone since forty-one minutes past midnight on Friday night. Ruth Ann had no way of knowing that, and would not have known to count it." }
+  ],
+  next: 'sunday_curb'
+});

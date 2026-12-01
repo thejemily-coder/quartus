@@ -129,3 +129,14 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Caroline's jealousy (E4): she keeps covering, but ONE leak gets past her cover that she cannot deny, and both of them know it. Wes does not call it out yet. Still never unkind to Dani's face.
 - Wes and Dani (E4): deeper and more tender. Walls come down; that scares one of them. Jokes stay.
 - Balance: the same as E3 (leads / Dani / ensemble).
+
+## S1E04 "Copenhagen" aired (2026-12-01)
+- 30 scenes, 20 choices; forks e4c6_lincoln × e4c7_teo (9 paths) plus the porch_rail e4c9_numbers short road ("Ask" breaks rule four, ends the night, no game). About 28-29k words per path. Validator 0/0 on E1-E4.
+- Changes the editor made to beat-sheet canon:
+  - e4c1 "I'm here for the yet." stays on Concede saves only; other saves get "I'm here for the third."
+  - The Chicago Copenhagen news time is "late in the morning".
+  - The Corrections Desk count is three weeks (twenty-two days).
+- Safety fix: cut_night no longer implies Caroline had sexual history before 18 ("She was eighteen.").
+- Open: the editor asked whether finished episodes should get a Replay button. Deferred to the user.
+- Open: Whitney's stale friend request is still in carried phone state.
+- Open: the beat sheet gives Reid a blackberry, but the header keeps him on the iphone3gs.

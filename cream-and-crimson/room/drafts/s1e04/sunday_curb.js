@@ -1,0 +1,71 @@
+PART('sunday_curb', {
+  title: "Conditions",
+  location: "Phi Lambda Nu · the curb and the porch, North Jordan Avenue",
+  time: "Sun Oct 4, 2009 · 1:20 PM",
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The Cavalier was loaded by one-twenty: a duffel, chili in a cottage-cheese tub, and a ladybug backpack that now contained, according to its owner, “all of Indiana.”" },
+    { t: 'p', text: "Kaylee would not get in the car until the porch had made promises. She went down the row collecting." },
+    { t: 'p', text: "Rhett promised a tiara. “A real one. Paste. From my grandmother’s *divorce.*”" },
+    { t: 'p', text: "Brick was at the rail with the whistle on. Kaylee looked at the whistle for a long time. Brick looked at the sky like a man who could feel what was about to happen to him." },
+    { t: 'p', text: "“…I’ll mail you a whistle,” he said, appalled. “Don’t blow it in the car.”" },
+    { t: 'p', text: "Sully was on the bottom step with his bad leg out straight. “What do you want from me, boss?”" },
+    { t: 'p', text: "“Rule three.”" },
+    { t: 'p', text: "“There *isn’t* a rule three.”" },
+    { t: 'p', text: "“Make one.”" },
+    { t: 'p', text: "Sully put his hand on the Sox logo. “Rule three. By Christmas. On my sisters.” She found the collateral adequate." },
+    { t: 'p', text: "Then she was in front of Wes, head tipped back the long way." },
+    { t: 'p', text: "“You keep your mask at home.”" },
+    { t: 'p', text: "“Yes, ma’am.”" },
+    { t: 'p', text: "“That’s dumb.”" },
+    { t: 'p', text: "She went down the walk satisfied, as if she had settled him." },
+    { t: 'p', text: "Tack did the booster seat himself. He took the Kentucky cap off to lean into the back and did not put it on again. He buckled her in and checked the straps twice; Wes counted. Then he put his mouth on the top of her head for about a second, a man making sure of a thing, and shut the door with his hip." },
+    { t: 'p', text: "Brandi had the engine going. She rolled the window down." },
+    { t: 'p', text: "“You came through, Lyle.” She put it in gear. “Late. But through.”" },
+    { t: 'p', text: "The Cavalier went up North Jordan with a small hand flat against the back window, and turned onto Seventeenth. Tack stood in the street, not on the curb, with the cap in his hand. He stayed after the car was gone, and after the corner was only a corner again. A kid on a bicycle went around him. There was nothing left to stand for, and he stood for it." },
+    { t: 'p', text: "Then he put the cap back on, and came back up the walk, and stopped on the step below Wes without turning around." },
+    { t: 'p', text: "“Don’t say anything nice.”" },
+    { t: 'p', text: "“I wasn’t going to.”" },
+    { t: 'p', text: "“Good man.” The screen door clapped twice behind him." },
+    { t: 'card', kind: 'time', text: "1:34 PM" },
+    { t: 'p', text: "From a second-floor window Springsteen was doing “Youngstown,” low, the way Colin always played it, like a relative who had come to stay." },
+    { t: 'p', text: "Colin was on the top step with a legal pad, tweed over the T-shirt, the glasses he did not need pushed up into his hair. He patted the step." },
+    { t: 'p', text: "“The brothers vote tonight. You know that. You are not supposed to know how.” He turned a page. “You’re going to anyway, because the chair has decided you are a historian, and historians get the documents.”" },
+    { t: 'p', text: "He went down the pad with a pencil. “Kincaid: yes. Don’t look modest; it’s bad for your face. Sullivan: yes, by acclamation and against judgment. Villarreal: yes, if Villarreal wants it.” The pencil hesitated and moved on." },
+    { t: 'p', text: "The pencil stopped." },
+    { t: 'p', text: "“Zhou.” Colin put the glasses on, which he did when he was about to say something he would have to stand behind. “There will be a no. There may be three. Nobody will say why, because the why is that he is foreign and funny, and they cannot tell which one they’re laughing at, and nobody in this house is brave enough to hear himself say that out loud. Brick will say ‘bit.’ It takes two to sink him.”" },
+    { t: 'p', text: "Wes thought of a porch on Thursday night. A pen that stopped and then went on. *NO LAUGH,* not underlined." },
+    { t: 'p', text: "“You could carry him.” Colin did not look up. “I’d rather you didn’t know that. But you would have worked it out.”" },
+    { t: 'choice', id: 'e4c6_lincoln', style: 'dialogue', prompt: "“It takes two to sink him.”", options: [
+      { tag: 'Condition', text: "“Then tell them I’m not coming without him.”",
+        hint: "The house will remember that.",
+        fx: { stat: { 'lambda.standing': -1, 'lincoln.bond': 3, 'brick.interest': 1, 'colin.bond': 1 }, flag: { lincoln: 'conditional', lincolnPledged: true }, log: "Sunday, a porch. What a bid costs." },
+        blocks: [
+          { t: 'p', text: "“Then tell them I’m not coming without him.”" },
+          { t: 'p', text: "Colin took the glasses off and folded them. It took a while." },
+          { t: 'p', text: "“That,” he said, “is leverage.”" },
+          { t: 'p', text: "“Yes.”" },
+          { t: 'p', text: "“Brick despises leverage. He considers it unsporting, which, from a man who owns a whistle, is rich.” He wrote one line and underlined it. “I’ll carry it in. I’ll say it’s mine. They’ll know it’s yours by the second sentence.”" }
+        ] },
+      { tag: 'Ask', text: "“Will you ask them for me? No conditions. Just ask.”",
+        fx: { stat: { 'lincoln.bond': 1, 'colin.bond': 1 }, flag: { lincoln: 'asked' }, log: "Sunday, a porch. What a bid costs." },
+        blocks: [
+          { t: 'p', text: "“Will you ask them for me? No conditions. Just ask.”" },
+          { t: 'p', text: "Colin looked at him over the glasses, reading the fine print." },
+          { t: 'p', text: "“I’ll ask,” he said. “I’ll ask well.” He wrote it down. “Rhett will want to speak. God help us, he may cite Kentucky.”" }
+        ] },
+      { tag: 'Silent', text: "Say nothing. It’s their house.",
+        fx: { stat: { 'lincoln.bond': -1, 'wes.want': -1 }, flag: { lincoln: 'silent' }, log: "Sunday, a porch. What a bid costs." },
+        blocks: [
+          { t: 'p', text: "Wes said nothing. It was their house." },
+          { t: 'p', text: "Colin waited the length of a held breath. Then he nodded, and wrote nothing down." },
+          { t: 'p', text: "“It is their house,” he agreed. The agreement had a small sound in it, like a drawer closing somewhere in another room." }
+        ] }
+    ] },
+    { t: 'p', text: "Upstairs, “Youngstown” ended, and nobody started it again." },
+    { t: 'p', text: "“For the record, Kincaid.” He stood. “I’m not sure which of those I’d have done at eighteen.” He tucked the pad under his arm. “I know which one I’d have told people I did.”" },
+    { t: 'p', text: "He went in. Wes stayed on the step. Across Jordan, Zeta’s floodlights were off in the daylight and looked like what they were, which was hardware." }
+  ],
+  next: 'teo_stairs'
+});

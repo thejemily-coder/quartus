@@ -1,4 +1,6 @@
-// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>[,<save.md>...]] [--no-prior]
+// usage: node validate_ep.js [episode.js] [majorIds comma list|-] [sims per fork path] [--save=<save.md>[,<save.md>...]] [--no-prior] [--fork=<choiceId>[,...]]
+//   --fork= also enumerates the named inline choices as forks (e.g. --fork=e4c9_numbers for E4's short "Ask" road).
+//   Canon mode reads room/story/save_after_<id>.md for EVERY earlier episode in the manifest (for s1e04: s1e01 + s1e02 + s1e03).
 //   e.g. node room/tools/validate_ep.js game/episodes/s1e02.js
 // Structural validator for a CC.registerEpisode file. Static checks + simulated playthroughs
 // (fork choices enumerated, inline choices sampled) using the engine's own block semantics.
@@ -14,7 +16,8 @@ const file = path.resolve(pos[0] || __dirname + '/../../game/episodes/s1e01.js')
 const DEFAULT_MAJORS = {
   s1e01: 'c01_dock,c02_hand,c03_wrist,c06_guesses,c07_argument,c08_deserved,c09_herq,c09b_hisq,c10_texts,c11_last',
   s1e02: 'e2c1_ruthann,e2c2_first,e2c3_ring,e2c4_seminar,e2c5_pyle,e2c6_eku,e2c7_youlie,e2c8_option,e2c9_rule4,e2c10_hisq',
-  s1e03: 'e3c1_door,e3c2_kincaid,e3c3_warsaw,e3c4_kyle,e3c5_jackass,e3c6_whatarewe,e3c7_debate,e3c8_tack,e3c9_semicolon,e3c10_hisq'
+  s1e03: 'e3c1_door,e3c2_kincaid,e3c3_warsaw,e3c4_kyle,e3c5_jackass,e3c6_whatarewe,e3c7_debate,e3c8_tack,e3c9_semicolon,e3c10_hisq',
+  s1e04: 'e4c1_half,e4c2_line,e4c3_sister,e4c4_kaylee,e4c5_mahler,e4c6_lincoln,e4c7_teo,e4c8_isaiah,e4c9_numbers,e4c10_hisq'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
@@ -255,6 +258,10 @@ for (const [cid, arr] of Object.entries(choiceIds)) {
   if (forks.some(f => f.id === cid)) continue; const x = arr[0];
   for (const fl of routeFlags) { const vals = new Set(x.opts.map(o => JSON.stringify(((o.fx || {}).flag || {})[fl]))); if (vals.size > 1) { forks.push({ id: cid, n: x.n, flag: fl }); break; } }
 }
+for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
+  if (!choiceIds[cid]) { E(`--fork=${cid}: no such choice in this episode`); continue; }
+  if (!forks.some(f => f.id === cid)) forks.push({ id: cid, n: choiceIds[cid][0].n, forced: true });
+}
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
 const allSceneHits = new Set();
@@ -289,7 +296,7 @@ let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text
 
 console.log(`EPISODE ${EP.id} "${EP.title}" — ${ids.length} scenes, ${Object.keys(choiceIds).length} choice ids, ${allWords} words written across all branches`);
 console.log(`start=${EP.start}  phone ids: ${[...phoneIds].join(', ')}`);
-console.log(`forks: ${forks.map(f => f.id + '(' + f.n + (f.flag ? ', via flag ' + f.flag : '') + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices from ' + canonFiles.join(' + ') : ''}`);
+console.log(`forks: ${forks.map(f => f.id + '(' + f.n + (f.flag ? ', via flag ' + f.flag : '') + (f.forced ? ', via --fork' : '') + ')').join(', ') || 'none'}  earlier episodes: ${PRIOR.map(p => p.id).join(', ') || 'none'}${canon ? '  canon save: ' + Object.keys(canon).length + ' choices from ' + canonFiles.join(' + ') : ''}`);
 console.log('\nPATHS (major choices marked *; inline choices sampled ' + SIMS + 'x per path)');
 for (const r of report) console.log(`- ${r.path}: major ${r.major}, total choices ${r.total}, recap lines ${r.recap}, words ${r.words}\n    scenes: ${r.scenes}\n    choices: ${r.choices}`);
 console.log(`\nERRORS (${errs.length})`); errs.forEach(e => console.log('  ' + e));
