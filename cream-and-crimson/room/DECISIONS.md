@@ -197,3 +197,59 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Open:
   - Reid's number still shows as (847) 555-0142 in the phone because the engine can't rename a thread.
   - The ten names of the pledge-class roster are not yet set.
+
+## SERIES DIRECTION (user, after S1E06). Canon guidance; the room keeps creative freedom inside it.
+
+### Calendar note
+- Season 1 ends at Thanksgiving (E10 runs Nov 16-27, 2009). Dani's breakup comes "before winter break", so it can land in the S1 finale or in the early December stretch that opens S2. The room decides. Winter break is covered IN FULL.
+
+### 1. Dani ends it (before winter break)
+- Why she ends it: they are talking about seeing each other over break and meeting each other's families, and she can see how he feels about Caroline ("I don't want to be just a good thing before the real thing"). She does not want to get in deeper and have it hurt that much more.
+- She ends it while he has done nothing wrong, on purpose, so they part on a good note: she will remember him well and they can be friends down the line.
+- She is as sad as he is. She says plainly that it hurts her a lot too, and may be teary-eyed during it.
+- She asks him not to text or call until they are back on campus in January, because she does not know whether she would be strong enough to do this twice.
+- Wes is hurt but NOT angry. He wants to go to Caroline and does not; instead he drinks at the fraternity house. Caroline may see him there or afterward.
+- THAT NIGHT IS THE BIG CRACK between Wes and Caroline (Q4). It is the moment the friendship visibly breaks open toward more. Milestones still per the era plan below: no kiss.
+
+### 2. Wes's family
+- Keep the current plan. The room decides when to expand Nora and Jim.
+
+### 3. Caroline/Reid on the page
+- Good as is. Keep those scenes SHORT: Caroline uninterested but dutiful. They are brutal enough at their current length; do not lengthen them.
+
+### 5. Winter break (cover in full)
+- Wes and Caroline's clearly-more-than-friends friendship picks up steam over break, apart, by phone and text, and in person if the room finds a way.
+- A Hannah-Wes relapse is well timed here. They sleep together a couple of times over break and it goes nowhere.
+
+### 6. Whitney comes LATER. The order of Wes's love life after Dani:
+1. Hannah relapse over winter break (a couple of times; it goes nowhere).
+2. Wes meets someone new. Maybe one or two hookups with other girls first, and maybe one of them turns into this.
+3. THE NEW GIRLFRIEND is his first relationship that his friendship with Caroline will ruin.
+   - He likes her quite a bit, and they are happy early on.
+   - She reasonably likes Caroline, while Caroline keeps the friendship relatively small in public, so Caroline seems safe, especially because of Reid.
+   - After Caroline's January recruitment, the public friendship grows, but it is still constrained by how busy and monitored she is as a pledge.
+   - Once Caroline is a full sister and with Wes constantly, especially at his fraternity, the girlfriend's jealousy grows quickly and snaps.
+   - Reid hears about it and finds it funny. He laughs it off because Caroline is Caroline, and he has heard about Wes moving through other girls (maybe partly from Caroline). He may joke to Wes about using studying with Caroline as a cover for his extracurriculars: "you sly dog, you."
+4. Whitney's arc starts only after this, and only once BOTH:
+   (a) Whitney knows enough to know, or strongly suspect, that it would hurt Caroline; and
+   (b) Wes believes Caroline will not leave Reid despite how she feels about him. That belief is what turns his flings from fun to medicinal.
+- From there the earlier Whitney canon applies: on-and-off fling → the precise reason Caroline kisses and then sleeps with Wes → secret era → late honest anti-relationship as his last before Caroline.
+- Ordering note for the room: dark medicinal hookups follow the same trigger (b). Before it, his flings can be fun or warm.
+
+### 7. How far the series goes
+- Past college, into the FOREVER era.
+- A significant chunk of the ensemble relocates to Indianapolis, Chicago or somewhere similar, and new cast members come in.
+- The old ensemble regathers in Bloomington for Homecoming and big IU basketball and football games.
+- The game stays oriented around their Indiana connection, but the post-college seasons change dramatically, with very different storylines and people.
+
+### 8. Season structure
+- Episode count and the time each season covers are whatever the story needs.
+
+### 9. ERA PACING (the spine)
+- Freshman year: wary friends → best friends. Private until Dani's breakup AND Caroline's January recruitment; public and codependent after.
+- SOPHOMORE YEAR (it may span more than one season): the kiss era and the secret era.
+  - The kissing runs across most of the first sophomore season.
+  - They first sleep together at the FINALE of the first sophomore season.
+  - They are sleeping together through the rest of the sophomore seasons (the secret era).
+- JUNIOR YEAR: worst-kept secret, for at least the first junior season. Then they finally get together.
+- After that: together → fights and make-ups → forever (post-college).
