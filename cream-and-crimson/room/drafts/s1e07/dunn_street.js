@@ -1,0 +1,160 @@
+PART('dunn_street', {
+  title: "This Angle",
+  location: "Kirkwood at Dunn · the yellow walk-up off Dunn Street: the outside stairs, a hall, a bathroom",
+  time: 'Sun Nov 1, 2009 · 1:42 AM, the second one',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "At Kirkwood and Dunn he had a slice folded in his hand, his second. Dani had the cup of ice. Teo was counting pledges." },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'hannah', items: [
+      { from: 'hannah', text: "HANNAH · incoming call", time: '1:42 AM' }
+    ] },
+    { t: 'p', text: "Hannah did not call. She texted, in lowercase, with a question in it. He knew before his thumb got to the button." },
+    { t: 'p', text: "“Wes. Dunn Street, the yellow house, upstairs. I need your hands. Run.”" },
+    { t: 'p', text: "There was no question in it anywhere. Behind her a woman’s voice, small and level, was asking for a number. Then Hannah was talking to that voice, and not to him." },
+    { t: 'p', text: "His watch said 2:42. Every phone on Kirkwood said 1:42. He did not look at it again that night." },
+    { t: 'p', text: "He ran. The slice went in the street. Dani did not ask. She ran behind him in her father’s shirt, and Teo ran behind her. At the corner the fedora came off. It was his grandfather’s good hat. He let it go." },
+    { t: 'p', text: "The yellow house had its stairs up the outside. People were coming down them as he went up, fast, in costume: a cat, a girl carrying her shoes, two boys with a cooler between them. Nobody looked at him. They looked at their feet." },
+    { t: 'p', text: "There was a hall, and at the end of it an open door and a tile floor. A big kid in a CUTTERS shirt stood in the door with his back to the hall. One hand was up on the frame. His voice was up too." },
+    { t: 'p', text: "“—just hang *up,* tell them it was a mistake, you’re gonna wreck six people over a girl who’s *breathing*—”" },
+    { t: 'p', text: "Past his shoulder was Hannah. She was on her knees on the tile in a striped shirt. She had a girl’s head in her hands and a phone held under her jaw. The girl wore yellow tights, and she was not moving. Hannah did not look up." },
+    { t: 'p', text: "His hand was on the frame, over her. He was not touching her. He was over her. He was twice her size, and the word he had for her was *relax.*" },
+    { t: 'p', text: "“Reyes. *Relax.*”" },
+    { t: 'p', text: "Wes stopped moving at the head of the stairs. All of him stopped: the breath from the run, the hands, the weight going from foot to foot. Dani came up against his back, and he did not feel it." },
+    { t: 'p', text: "“Excuse me,” he said. “I need to get by you.”" },
+    { t: 'p', text: "It was quiet, and it was courteous. There was not a contraction in it." },
+    { t: 'p', text: "The big kid turned his head. He did not finish his sentence." },
+    { t: 'p', text: "Wes’s ears were hot. He knew it as you know a stove is on in another room. His left hand hung at his side. It opened, all the way, and slowly began to close." },
+    { t: 'p', text: "Teo was on the top stair behind Dani. He could see the back of a neck, and what color it had gone." },
+    { t: 'p', text: "“Kincaid—” Low." },
+    { t: 'set', fx: { stat: { 'wes.temper': 4 } } },
+    { t: 'p', text: "Hannah did not look up. She did not raise her voice. It was the one from her parents’ basement, when she was sixteen and he had his hands on the wrong part of a rubber jaw." },
+    { t: 'p', text: "“Wes. Come here. Kneel on her other side.”" },
+    { t: 'p', text: "He was already moving. The big kid was no longer the thing in the doorway. Wes went past him as you go past a chair. Nothing touched." },
+    { t: 'p', text: "“Hold her head. This angle. Don’t move.”" },
+    { t: 'p', text: "She put his hands where hers had been, one at a time. The right one went under the jaw. The sunk knuckle lay against a stranger’s ear." },
+    { t: 'set', fx: { stat: { 'wes.temper': -2 } } },
+    { t: 'choice', id: 'e7c8_hannah', style: 'action', prompt: "*“Hold her head. This angle. Don’t move.”*", options: [
+      { tag: 'Exactly', text: "Do exactly that. Nothing else. Be a pair of hands.",
+        fx: { stat: { 'hannah.bond': 3, 'wes.temper': -2 }, flag: { dunn: 'exact' }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "He did exactly that. He did nothing else. He did not ask what she had taken or how long it had been. Somebody competent was using him, and for eleven minutes he was a pair of hands at an angle. It was the calmest he had been since a Thursday." },
+          { t: 'p', text: "Hannah spoke between counts, without looking." },
+          { t: 'p', text: "“Good. That’s it. Stay boring.”" },
+          { t: 'p', text: "It was the highest praise she had." }
+        ] },
+      { tag: 'Questions', text: "Hold it, and ask. “What’d she take? How long’s she been down? Is she—”",
+        fx: { flag: { dunn: 'asked' }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "“What’d she take? How long’s she been down? Is she—”" },
+          { t: 'p', text: "“Wes.” It was flat. “I’ve got the questions. You’ve got the head.”" },
+          { t: 'p', text: "He shut up. She was right. None of the answers would have changed where his hands went. He had been asking so as to be doing more than he had been asked. She had let him know that she knew. It took her seven words, and she did not look up from a wrist." }
+        ] },
+      { tag: 'Take over', text: "Hold it, and get your own phone out with the other hand. “I’m calling it in too, in case—”",
+        fx: { stat: { 'hannah.bond': -1, 'wes.temper': 1 }, flag: { dunn: 'took' }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "He kept the right hand where she had put it. He got his phone out with the left. “I’m calling it in too, in case—”" },
+          { t: 'p', text: "“I *called.*” She looked up at last. “I called before I called you.”" },
+          { t: 'p', text: "It was the only sharp thing she said all night." },
+          { t: 'p', text: "“Both hands. I didn’t get out of the— just, both hands, Wes.”" },
+          { t: 'p', text: "She did not finish it. He put the phone face down on the tile and put the hand back. He did not know which sentence it had been." }
+        ] }
+    ] },
+    { t: 'if', cond: "s['wes.temper'] < 1", then: [ { t: 'set', fx: { setStat: { 'wes.temper': 1 } } } ] },
+    { t: 'p', text: "Hannah had her hands free now, and she used them. She counted breaths against the Garmin. She gave numbers to the phone on the tile. Then she spoke to the doorway, without turning her head." },
+    { t: 'p', text: "“Brody. Go downstairs and stand at the curb and wave. That’s your job. *Go.*”" },
+    { t: 'p', text: "He went. A job worked on him too. Wes heard him take the outside stairs two at a time." },
+    { t: 'p', text: "Then she saw a girl at the end of the hall, in a red bandana and a work shirt with a name on it. It took four seconds." },
+    { t: 'p', text: "“You’re Dani.”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "“Hi. They’ll go to the wrong door. Get to the corner and make them see you.”" },
+    { t: 'p', text: "“On it.”" },
+    { t: 'p', text: "Dani was gone down the stairs, and Teo with her. So that was how they met. Hannah had given her something to do. It was the right thing, and Dani had known it, and gone." },
+    { t: 'p', text: "He held a head. The tile was cold through his knees. A wire wing was bent under the girl’s shoulder. He did not fix it, because he had been told not to move. There was vomit on his sleeve, on the brown leather." },
+    { t: 'p', text: "He had done this before. It was three weeks ago, on linoleum, under a window. That boy had a piece of cardboard in his pocket with Wes’s name on it, and Wes had known his. This one was a stranger. He did not know what she was called." },
+    { t: 'p', text: "“You’re okay,” he told her. “You’re doing great.”" },
+    { t: 'p', text: "It came out level, with a small lift at the end. He heard whose it was." },
+    { t: 'p', text: "There were sirens, and then they stopped, at the right door. The hall had filled with people who had come up behind the noise. He looked up once. Hannah had told him not to move his hands. She had said nothing about his eyes." },
+    { t: 'p', text: "A girl in gingham was pushing through, with two braids and a basket." },
+    { t: 'p', text: "“I’m a nursing student, I’m in her cohort— Hannah?”" },
+    { t: 'p', text: "“Yoder. Good. Gloves in my bag.”" },
+    { t: 'p', text: "Behind Ruth Ann, in the frame of the hall door, not coming in, there was a pale blue dress. White gloves. Pearls." },
+    { t: 'p', text: "She had a manner for rooms, and she was not using it. Both gloved hands were at her sides. She was looking at his hands." },
+    { t: 'p', text: "“Wes. Still,” said Hannah, at normal volume, to the Garmin." },
+    { t: 'p', text: "“Still.”" },
+    { t: 'p', text: "She looked at that: a girl in a striped shirt saying a thing to him, and him doing it. Then she looked at the side of his neck. It had gone back to its own color. He could feel that it had." },
+    { t: 'p', text: "He had never seen that face on her. He had heard it once. On the ninth, at ten to six in the morning, a telephone had gone silent for a long time, and then asked him to say a thing again in the exact words. This was that, with a face on it. It was completely still. She was taking something down, and there was no notebook." },
+    { t: 'p', text: "Their eyes met for about as long as it takes to read a headline." },
+    { t: 'p', text: "She did not say “Kincaid.” There was no voice for this building." },
+    { t: 'p', text: "Then there were two medics in the door, and a board. They took the head from him with the words they use for it. His hands came away with nothing in them. When he looked at the hall door again there were other people in it." },
+    { t: 'p', text: "“Paige Lindner,” Hannah was telling a medic. “Eighteen. Lindner, with a D.”" },
+    { t: 'p', text: "They carried her down the outside stairs. At the turn Paige Lindner made a sound. It was wet and ugly and furious. It was the best sound in the building." },
+    { t: 'p', text: "A car went by on Dunn with its windows down. It was playing the song about ten thousand lightning bugs. Then it was past." },
+    { t: 'p', text: "The apartment had four people left in it: Hannah; Wes; Ruth Ann, in gloves from Hannah’s bag; and the bee’s roommate, who was a cat, crying on a couch. The ambulance was still at the curb. Its light went around the ceiling." },
+    { t: 'p', text: "A Bloomington police officer came up with a citation book. He was not unkind. He was tired. It was the second one-forty of his shift." },
+    { t: 'p', text: "“Who made the call?”" },
+    { t: 'p', text: "“I did. Hannah Reyes.”" },
+    { t: 'p', text: "“You been drinking tonight, Hannah?”" },
+    { t: 'p', text: "Wes watched her look for some other answer. She had never had one in her life." },
+    { t: 'p', text: "“Half a beer.”" },
+    { t: 'p', text: "He wrote. She watched him write her a ticket for calling an ambulance. Her face did not change at all." },
+    { t: 'p', text: "“And you, Indiana Jones?”" },
+    { t: 'choice', id: 'e7c9_statement', style: 'dialogue', prompt: "*“You been drinking tonight?” Two beers, since nine. You’re eighteen.*", options: [
+      { tag: 'All of it', text: "Stay. Tell him what you saw, and answer the question. “Two beers, sir. She called before I got here. She had the girl on her side already. There was a guy in the door telling her to hang up.”",
+        fx: { stat: { 'hannah.bond': 2, 'wes.exposure': 1, 'wes.rep': 1 }, flag: { stmtDunn: 'all', citedHalloween: true }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "“Two beers, sir. She called before I got here. She had the girl on her side already. There was a guy in the door telling her to hang up.”" },
+          { t: 'p', text: "It was what he saw, in order, and not one thing he thought. He had been taught that in a bathroom three weeks ago, by a cop’s son." },
+          { t: 'p', text: "The officer wrote for some time. Then he tore off a second sheet. Illegal consumption. A court date in November, on pink paper." },
+          { t: 'p', text: "“For the record, son, that’s the right answer and I still have to.”" },
+          { t: 'p', text: "“Yes, sir.”" },
+          { t: 'p', text: "His name was in a second police file in three weeks. This one had a charge on it." },
+          { t: 'p', text: "Hannah looked at the two pink slips, his and hers." },
+          { t: 'p', text: "“We match.”" },
+          { t: 'p', text: "She did not smile. Under the open window, in the yard, three men in team shirts had heard a stranger describe one of them to a police officer. They looked up at the window for a while." }
+        ] },
+      { tag: 'Half', text: "Stay. Back her account. Decline the question. “I’d rather not answer that one, sir. I can tell you what I saw.”",
+        fx: { stat: { 'hannah.bond': 1 }, flag: { stmtDunn: 'half' }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "“I’d rather not answer that one, sir. I can tell you what I saw.”" },
+          { t: 'p', text: "The officer looked at him for a moment. He saw a polite kid, steady on his feet, with a stain down one sleeve. He let it go." },
+          { t: 'p', text: "“Go ahead.”" },
+          { t: 'p', text: "Wes told him: she had called before he got there, the girl was on her side already, there was a man in the door telling her to hang up. The officer wrote the name *Kincaid* down as a witness and shut the book. It was not a lie. Nobody had told one." },
+          { t: 'p', text: "Hannah said it going out, at the top of the outside stairs, with her own pink paper in her hand." },
+          { t: 'p', text: "“That was smart.”" },
+          { t: 'p', text: "“It didn’t feel like much.”" },
+          { t: 'p', text: "“It wasn’t supposed to feel like anything. You’re allowed to be smart.”" }
+        ] },
+      { tag: 'Slip out', text: "Go, when the medics go. She has it.",
+        fx: { stat: { 'hannah.bond': -1, 'wes.want': -1 }, flag: { stmtDunn: 'left' }, log: "One-forty, the second time. A walk-up off Dunn Street." },
+        blocks: [
+          { t: 'p', text: "Down on Dunn the ambulance doors shut. The officer had turned to ask the girl on the couch her name." },
+          { t: 'p', text: "She had it. She had had it before he was in the building. He went when the medics went, down the outside stairs, and was on the sidewalk before the light got to the corner." },
+          { t: 'p', text: "Dani was at the corner. She had waved an ambulance in with a red bandana. She looked at him, and at the stairs, and at him." },
+          { t: 'p', text: "“You left her up there with the cop?”" },
+          { t: 'p', text: "He did not have an answer that was shorter than the question." }
+        ] }
+    ] },
+    { t: 'if', cond: "s['hannah.bond'] > 10", then: [ { t: 'set', fx: { setStat: { 'hannah.bond': 10 } } } ] },
+    { t: 'if', cond: "s['wes.exposure'] > 9", then: [ { t: 'set', fx: { setStat: { 'wes.exposure': 9 } } } ] },
+    { t: 'if', cond: "f.stmtDunn === 'left'", then: [
+      { t: 'p', text: "She came down the outside stairs alone a few minutes later, with a pink paper folded in four." }
+    ], else: [
+      { t: 'p', text: "She went down the outside stairs ahead of him, with the pink paper folded in four." }
+    ] },
+    { t: 'p', text: "Marcus was at the bottom. FOUND HIM, and the arrow, and his hands in his pockets. Three teammates stood behind him. None of them would look at her." },
+    { t: 'p', text: "“You could’ve come and got me first, Reyes.”" },
+    { t: 'p', text: "“There wasn’t a first.”" },
+    { t: 'p', text: "He did not come up the last three steps. She gave him time to. Then she nodded, once, as she did at a number on a watch." },
+    { t: 'if', cond: "f.stmtDunn === 'left'", then: [
+      { t: 'p', text: "She walked past all four of them to the sidewalk, where Wes was. She was not angry. He looked for it." },
+      { t: 'p', text: "“You came when I called. That was the ask.”" },
+      { t: 'p', text: "It was exactly what she had asked. It sat wrong anyway. Then she went back up, because there was a girl on a couch." }
+    ], else: [
+      { t: 'p', text: "Wes was two steps above her. His hand wanted to be on her shoulder. He put it in his pocket, because she had not asked for one." },
+      { t: 'p', text: "She turned around and went back up past him, because there was a girl on a couch." }
+    ] },
+    { t: 'p', text: "He waited on the sidewalk to walk her home. At the curb Teo was holding a fedora by the crown. He did not bring it over. It was not the time." }
+  ],
+  next: 'cut_stairs'
+});

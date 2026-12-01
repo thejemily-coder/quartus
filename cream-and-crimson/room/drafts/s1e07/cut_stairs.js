@@ -1,0 +1,31 @@
+PART('cut_stairs', {
+  title: "Seriously",
+  location: "The walk-up off Dunn Street · the outside stairs",
+  time: 'Sun Nov 1, 2009 · 2:28 AM',
+  pov: 'caroline',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "She was on the landing because Ruth Ann was still inside, helping a girl on a couch breathe into a paper bag. The gloves were off. She had them both in one fist." },
+    { t: 'p', text: "The girl in the striped shirt came out for air, with a pink paper folded in four. She sat down on the top step the way some people sit on counters. She looked up. It took her less than ten seconds to find the person on those stairs who was not all right. Caroline watched herself be found." },
+    { t: 'p', text: "“You’re the study group.”" },
+    { t: 'p', text: "“I’m Caroline.”" },
+    { t: 'p', text: "“Hannah. I know. You came to the hospital with the nice one, the boyfriend. You asked a mother what time they called her.” A beat. “That was a good question.”" },
+    { t: 'p', text: "The interview was right there. It was loaded three deep, as it always was: *how long, since when, what was he like at sixteen.* She asked one." },
+    { t: 'p', text: "“You taught him that. The angle.”" },
+    { t: 'p', text: "“In my parents’ kitchen. On my little brother.”" },
+    { t: 'p', text: "“Why?”" },
+    { t: 'p', text: "Hannah Reyes thought about it. Nobody did that for Caroline. People gave her the answer they had ready." },
+    { t: 'p', text: "“Because I figured if one of us was going to need it, I wanted it to be me who knew and him who did it. He’s better at doing. I’m better at knowing when.”" },
+    { t: 'p', text: "She stood. The stairs were narrow and she had to pass. She did it sideways, with her back to the rail, kindly, as you pass someone in a hospital corridor." },
+    { t: 'p', text: "“He goes quiet when it matters. Don’t take it personally. Take it seriously.”" },
+    { t: 'p', text: "She went on down, to where a boy in a T-shirt was not coming up." },
+    { t: 'p', text: "Caroline stayed where she was. She said the sentence over once, moving her lips and making no sound, to have it right. *Goes.* Not *gets.* Then she took the pencil out of her bag. The notebook was at Read, on a desk. She turned her bare left hand over and wrote on the heel of it, very small: one line, and under it the time." },
+    { t: 'p', text: "Ruth Ann was in the door behind her, with the basket. She had been there for all of it: the stairs, the lips, the pencil. Ruth Ann had been in the hall, too, half an hour ago, when a boy knelt down on a tile floor for another girl’s voice. She had been standing where she could see Caroline’s face. Caroline did not know what it had been doing. She could usually say." },
+    { t: 'p', text: "Ruth Ann could not lie. So she did not ask people questions they would have to lie to answer. She asked the other kind." },
+    { t: 'p', text: "“Are you fine?”" },
+    { t: 'p', text: "Caroline had said it four times on a Sunday, and been counted. She opened her mouth for it now, and the word was not there. She looked. It had always been there." },
+    { t: 'p', text: "“I haven’t decided.”" },
+    { t: 'p', text: "They walked home the long way." }
+  ],
+  next: 'desk_open'
+});

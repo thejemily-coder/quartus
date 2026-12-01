@@ -21,7 +21,8 @@ const DEFAULT_MAJORS = {
   s1e03: 'e3c1_door,e3c2_kincaid,e3c3_warsaw,e3c4_kyle,e3c5_jackass,e3c6_whatarewe,e3c7_debate,e3c8_tack,e3c9_semicolon,e3c10_hisq',
   s1e04: 'e4c1_half,e4c2_line,e4c3_sister,e4c4_kaylee,e4c5_mahler,e4c6_lincoln,e4c7_teo,e4c8_isaiah,e4c9_numbers,e4c10_hisq',
   s1e05: 'e5c1_lineup,e5c2_owen,e5c3_hour,e5c4_colin,e5c5_stay,e5c6_isaiah,e5c7_call,e5c8_statement,e5c9_record',
-  s1e06: 'e6c2_icu,e6c3_julie,e6c5_notebook,e6c6_sweatshirt,e6c7_official,e6c8_voicemail,e6c9_nora,e6c10_graham,e6c11_joke,e6c12_jacket'
+  s1e06: 'e6c2_icu,e6c3_julie,e6c5_notebook,e6c6_sweatshirt,e6c7_official,e6c8_voicemail,e6c9_nora,e6c10_graham,e6c11_joke,e6c12_jacket',
+  s1e07: 'e7c1_page,e7c2_strickland,e7c3_names,e7c4_tanner,e7c5_fight,e7c6_drew,e7c7_tack,e7c8_hannah,e7c9_statement'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };

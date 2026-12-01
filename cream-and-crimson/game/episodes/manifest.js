@@ -9,5 +9,6 @@ CC.manifest([
   { id: 's1e03', season: 1, number: 3, title: 'Rush', airDate: '2009-09-11', file: 's1e03.js' },
   { id: 's1e04', season: 1, number: 4, title: 'Copenhagen', airDate: '2009-10-01', file: 's1e04.js' },
   { id: 's1e05', season: 1, number: 5, title: 'Forty Minutes', airDate: '2009-10-06', file: 's1e05.js' },
-  { id: 's1e06', season: 1, number: 6, title: 'Hysteria', airDate: '2009-10-10', file: 's1e06.js' }
+  { id: 's1e06', season: 1, number: 6, title: 'Hysteria', airDate: '2009-10-10', file: 's1e06.js' },
+  { id: 's1e07', season: 1, number: 7, title: 'Thriller', airDate: '2009-10-19', file: 's1e07.js' }
 ]);

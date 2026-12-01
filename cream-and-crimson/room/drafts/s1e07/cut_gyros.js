@@ -1,0 +1,31 @@
+PART('cut_gyros', {
+  title: "Two",
+  location: "The Briscoe lot · the sidewalk on the east edge",
+  time: 'Sun Oct 25, 2009 · 11:09 PM',
+  pov: 'dani',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Two gyros in foil, from the place on Kirkwood that stayed open for people with bad judgment. One had extra sauce. He never asked for it and he always wanted it." },
+    { t: 'p', text: "Dani had no gloves, so she carried one in each hand, for the heat. She cut through the lot because it was shorter." },
+    { t: 'p', text: "She saw the Accord first, because she knew it. It was backed in under the one light that worked, same as always. Then she saw him. Then a girl by a little foreign car, with her arms crossed, in the jacket from the food bins." },
+    { t: 'p', text: "Study group. Dani had signed her into the building herself, and liked her. The girl wrote in the guest book like she was closing on a house." },
+    { t: 'p', text: "There was no sound. They were sixty yards off, and the light buzzed louder than either one of them talked. Dani stopped under the tree by the sidewalk. Walking up on somebody else’s fight with a sandwich in each hand was rude, and she was raised right." },
+    { t: 'p', text: "So she stood there. This is what she saw, in the order she saw it." },
+    { t: 'p', text: "He was not standing how he stood. He stood back on his heels with his hands put away, like a guy waiting on a bus he could take or leave. Not tonight." },
+    { t: 'p', text: "His hands were out of his pockets." },
+    { t: 'p', text: "He was talking with them. The right one, the one with the knuckle, was open in the air between him and that girl, palm up, like a man explaining a play. It turned over. Then he had both of them out, a foot apart, showing her the size of something." },
+    { t: 'p', text: "Sixty days. She’d had those hands on every part of her. She knew what each one weighed. She had not known they did that." },
+    { t: 'p', text: "The girl said something long. Her mouth went a good while, and nothing else on her moved. Then she stopped. It was the middle. Even from the sidewalk you could tell it was the middle." },
+    { t: 'p', text: "The girl looked up. She looked at the building, at about the fifth floor, at about the fourth window from the end." },
+    { t: 'p', text: "Dani lived behind the fourth window. She took one step back under the tree. She had not decided to. Her feet did it, and she looked down at them like they had talked out of turn." },
+    { t: 'p', text: "He answered. She couldn’t hear a word of it. All of him was saying it anyway. She had seen him be polite. She had seen him still, and kind, and funny about nine seconds late. She had seen him want her, plenty, up close, with the lights on. She stood there and tried to think of one time she had seen him *argue.*" },
+    { t: 'p', text: "She went back through it like a binder. August. September. Her father’s truck. The morning with the stairs. She was still turning pages when she remembered she was holding supper." },
+    { t: 'p', text: "She looked at the two gyros. She’d had one job, and it was two sandwiches." },
+    { t: 'p', text: "She unwrapped hers. She ate it standing up under the tree, all of it, watching, the way you watch the end of a game when you already know the score. The other one went cold in her other hand." },
+    { t: 'p', text: "The girl put her hands in her jacket pockets. She got in the little car. It didn’t start, and then it did, and it went down the row and out. He stood there by himself. He looked at his hands, and then he put them away." },
+    { t: 'p', text: "Dani walked to the dock door at a regular speed. On the way she started to count on her fingers, out of habit. She did everything in threes." },
+    { t: 'p', text: "It wasn’t three things this time. It was one. She closed the finger back into her fist, and kept it there, and went in." },
+    { t: 'set', fx: { flag: { daniSawLot: true } } }
+  ],
+  next: 'gyro_desk'
+});

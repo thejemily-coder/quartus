@@ -1,0 +1,33 @@
+PART('cut_minutes', {
+  title: "Forty-One to Forty",
+  location: "Kappa Rho · the archive closet off Mrs. Pemberton’s back kitchen",
+  time: 'Fri Oct 23, 2009 · 3:30 PM',
+  pov: 'whitney',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Kappa Rho would be a hundred and twenty-five in the spring, and there was going to be a slideshow. Somebody had to scan the old composites for it. Whitney Blanton had volunteered before Bitsy finished the sentence." },
+    { t: 'p', text: "It got a freshman legacy a brass key and forty minutes. The key was to the closet off the back kitchen, and the forty minutes were Mrs. Pemberton’s, who was making pound cake and could see the door from the mixer." },
+    { t: 'p', text: "It had a pull-chain bulb, a scanner the size of a pizza box, and banker’s boxes to the ceiling, by decade, labeled in four generations of good handwriting. It smelled like a hymnal." },
+    { t: 'p', text: "She did what she was there to do, so that it would be done. 1961, the girls in white gloves. 1973, the girls in a great deal of hair." },
+    { t: 'p', text: "The eighties were at knee height. Under the composites were the ledgers, green cloth, with the years on the spines in white ink. *Minutes, 1984–85.*" },
+    { t: 'p', text: "Whitney opened it on her knees. The secretary had a round hand, a happy one, with circles for the dots. There was a motion on the price of a tent. Then came November. *Elections.*" },
+    { t: 'p', text: "*President: M. Aldrich 41, V. Ashford 40.*" },
+    { t: 'p', text: "She had known the number all her life. She had heard it at Derby and at Christmas, in her mother’s voice, as a bedtime story with a villain. She had never once seen it written down by somebody who did not care how it came out. It took up less than a line. The girl with the circles had gone straight on to Vice President." },
+    { t: 'p', text: "No, she had not. There was a line under it, smaller, squeezed in like a thing a secretary is told to add." },
+    { t: 'p', text: "*One aye recorded by proxy (soph., withdrew from the University, Nov. 1984). Proxy ruled in order by the Chair.*" },
+    { t: 'p', text: "Whitney read it three times. She read it the way she read a restaurant bill, for the item that should not be there." },
+    { t: 'p', text: "Forty girls had raised their hands for Meredith. Forty had raised them for Ginger Ashford. And one girl had not been in the room. She had not been in the *school.* Her vote had been carried in by somebody else and counted, and it was the one. Take it out and it was forty to forty, and a second ballot, and a different mother at Christmas." },
+    { t: 'p', text: "She did not wonder about the sophomore. There was no name, and a person with no name was a technicality. It was what she had been raised to look for." },
+    { t: 'p', text: "The iPhone was in her cardigan pocket, in its case, with a *W* on it the size of a quarter. She thumbed the switch on the side so it would keep quiet, held it flat over the page under the bulb, and took the picture. Then she took it again, in case of her own hand." },
+    { t: 'p', text: "*Mama says one vote is a rounding error,* thought Whitney. Mama had been lying about that for twenty-five years, and had not known the half of it." },
+    { t: 'p', text: "She closed the ledger. She put it back between ’83 and ’85, spine out, flush, exactly, so that nobody would know it had been out. There was a girl in the other wing of Read who put things back like that. Whitney had learned it by watching her." },
+    { t: 'p', text: "When she came out with the key, Mrs. Pemberton was scraping batter into the pan. Patsy Cline was on the windowsill radio, falling to pieces." },
+    { t: 'p', text: "“Find what you needed, honey?”" },
+    { t: 'p', text: "“I found the fall of ’84.”" },
+    { t: 'p', text: "She hung the key on its nail. Her hand was around the phone in her pocket. She was already composing her mother’s face." },
+    { t: 'p', text: "“That was a hard fall,” said Mrs. Pemberton, to the batter." },
+    { t: 'p', text: "Whitney was busy being pleased, and did not hear it. She said the cake smelled like heaven, and let herself out the kitchen way, as a freshman had to." },
+    { t: 'set', fx: { flag: { whitneyPhoto1984: true } } }
+  ],
+  next: 'cut_bernie'
+});
