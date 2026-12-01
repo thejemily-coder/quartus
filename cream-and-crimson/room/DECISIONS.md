@@ -275,3 +275,10 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - It does not hurt their friendship. Over time her anger turns to pity.
 - Occasional relapses are possible, but Dani is usually FIRM about avoiding them, precisely because she wants it. She knows their feelings are still real, and she knows how Wes feels about Caroline is real too, and more obvious with every passing week.
 - Any relapse is rare, honest and costly to her. It never happens while he has a girlfriend, under the cheating rule.
+
+## Showrunner notes after S1E06 (for E7)
+- User: "Great episode. Caroline and Wes slow burn is picking up. The needing to not be seen anywhere until January and the forewarning about what voice she's going to talk to him in front of people are saying a whole lot more than they're literally saying. Ruth Ann and Whitney are both gathering information too." Keep doing exactly this: rules that say more than they literally say.
+- Dani (E7): her FIRST REAL MOMENT of seeing it. She sees one thing that lands. She doesn't say it yet, but the player can tell she has filed it. This is the start of the road to her pre-winter-break breakup.
+- Ruth Ann and Whitney: keep simmering. Each adds a piece or two per episode, and neither acts in S1.
+- Halloween: big fun, sharp turn. A full, funny ensemble night in costume, then something real cuts through it late. The shape is like E5 but lighter.
+- PRIVACY RULE vs BIBLE E7: the bible's E7 porch fight happens on the Lambda Nu porch with Rhett's party watching ("Oh, good, they've started") and Caroline as a chapter guest. That conflicts with the CANON that the friendship stays private until January (she never sets foot on Lambda Nu property; they are not a known pair). Relocate or restage the fight so it stays private or deniable. Dani's witnessing it can stay, and may be her first real moment.
