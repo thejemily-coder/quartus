@@ -1,0 +1,33 @@
+PART('cut_fafsa', {
+  title: "Special Circumstances",
+  location: "The financial-aid office · the counter",
+  time: 'Tue Nov 3, 2009 · 2:15 PM',
+  pov: 'dani',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "There was a counter, and a candy dish with butterscotch in it, which told you who they figured came in here. The man had a lanyard and a form. The form said *Special Circumstances: Loss of Income.*" },
+    { t: 'p', text: "He explained it kindly, like directions to a parking garage. Her aid for this year got figured on last year. Last year her father had nineteen years in at the mill, and overtime. On paper Ray Castellano was still doing great. The form wanted proof that 2009 was not 2008. It wanted the separation letter from January. It wanted the notice that came last week, the one that said his benefits were exhausted." },
+    { t: 'p', text: "“Exhausted,” Dani said. “That’s their word?”" },
+    { t: 'p', text: "“That’s the word on the notice.”" },
+    { t: 'p', text: "She went out in the hall and called Merrillville. Daytime minutes. She had eleven left for the month and it was the third." },
+    { t: 'p', text: "He picked up on the second ring, because where else was he. *Judge Judy* was on under him. Somebody was getting told." },
+    { t: 'p', text: "“They want it in writing I got nothing?”" },
+    { t: 'p', text: "“They want it in writing, Dad.”" },
+    { t: 'p', text: "It was quiet a long time. She listened to a lady in Burbank lose a security deposit. That cost her a minute and she paid it." },
+    { t: 'p', text: "“Top drawer,” Ray said. “Under the union card. Your mother’ll fax it from the dentist’s.”" },
+    { t: 'p', text: "He didn’t ask what it was for. He knew what it was for. He said eat something, and hung up, and saved her the rest of the minute." },
+    { t: 'p', text: "The fax came through at ten to three, two pages, with a cartoon tooth on the cover sheet. The man with the lanyard did the arithmetic out loud. He thought it was good news, and he wanted to watch her get it." },
+    { t: 'p', text: "The scholarship covered tuition, same as always. With the household income cut by more than half, the grant went to the maximum. The balance would post to her account in January." },
+    { t: 'p', text: "“That plus work-study is your room and board through May, mostly.”" },
+    { t: 'p', text: "“So I can stay.”" },
+    { t: 'p', text: "“You can stay.”" },
+    { t: 'p', text: "“Because he—”" },
+    { t: 'p', text: "She shut her mouth on it. The man waited, smiling, for the rest. There wasn’t going to be a rest. She took his pen and signed where the X was, slow, every letter, the whole *Daniela,* like closing on a house." },
+    { t: 'p', text: "He gave her the pink copy. She folded it in three and put it down the inside pocket of the fleece, and zipped the pocket. She took a butterscotch. She figured she’d paid for it." },
+    { t: 'p', text: "Outside it was cold and bright, and she stood on the steps and counted on her fingers by threes, like always. A page. A website. This." },
+    { t: 'p', text: "It was the first good news since a futon came through a roll-up door. She had spent since September packing in her head. She could quit that now. And she couldn’t tell a soul, because there was no way to say the sentence without her father in it, and she was not going to stand in a dorm and say her father." },
+    { t: 'p', text: "She left the third finger up a second, looking at it. Then she walked to the Union and bought a cup of ice with the last dollar on her card, and went to work." },
+    { t: 'set', fx: { flag: { daniCanStay: true } } }
+  ],
+  next: 'wells_four'
+});

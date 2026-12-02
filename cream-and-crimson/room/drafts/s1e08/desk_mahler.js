@@ -1,0 +1,30 @@
+PART('desk_mahler', {
+  title: "Host",
+  location: "Briscoe Quad · the Center Desk",
+  time: 'Wed Nov 4, 2009 · 4:20 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The hall phone on 4 North rang at twenty past four, and Lincoln got to it first, as he got to everything. He held the receiver out at arm’s length. “Brother. It is the desk. She is using the work voice.”" },
+    { t: 'p', text: "She was. “Carmel. I got a Mahler at my desk. He says you’re his host. He’s being real polite about it. You want him signed in or you want him gone? Say which. I got the pen.”" },
+    { t: 'p', text: "“I’ll come down.”" },
+    { t: 'p', text: "Cole Mahler stood at the counter in pledge khakis and a blue oxford, with the Greyhounds lanyard hanging out of his pocket and his hands at his sides. He did not turn around." },
+    { t: 'p', text: "Wes stopped at the foot of the stairs. There were thirty feet of lobby left, and he did not use them." },
+    { t: 'p', text: "“You’re doing the bus-stop thing,” Dani said. She had her back to him. She was unlocking the office." },
+    { t: 'p', text: "He came the rest of the way." },
+    { t: 'p', text: "She brought the binder out against her chest and opened it on the counter to the day. Cole reached for the pen on its chain, and her hand was already on it." },
+    { t: 'p', text: "“Clerk writes it. House rule since Monday.”" },
+    { t: 'p', text: "“Yes, ma’am.”" },
+    { t: 'p', text: "She took his student ID and printed the line herself, in capitals that leaned a little to the right, because nothing in that book was going in Trevor’s hand again. ***Guest: C. Mahler. Host: W. KINCAID, 4N. In 4:26.*** She laid the straightedge under it and ran the red pen along it, and then went back over the line a second time." },
+    { t: 'p', text: "Wes read his own name upside down, in her capitals, with a Mahler on the same line." },
+    { t: 'p', text: "“I signed my real name last time too,” Cole said, mildly." },
+    { t: 'p', text: "Her pen stopped on the ruler." },
+    { t: 'p', text: "She looked up at him. It was the look she kept for a hostile witness who has just volunteered something. She let about two seconds of it go by. She did not ask." },
+    { t: 'p', text: "“Thank you,” she said, and handed Cole his ID, and turned to Wes. “He’s yours till he’s out. That’s what *host* means.”" },
+    { t: 'p', text: "The front door let in some cold and Tanner Hollis, with a backpack on one shoulder. He got four steps onto the tile. He saw a Mahler and a Kincaid at the desk, and the girl capping a red pen over the pair of them, and he stopped as if he had left something in the car. Then he went back out the way he had come, to try a different door. Nobody said anything about it." },
+    { t: 'p', text: "“Stairs,” Wes said." },
+    { t: 'p', text: "Cole went ahead. He knew which stairs." },
+    { t: 'p', text: "“Hey.” Dani had not raised her voice. Both of them turned. “I can see the lot from here. I can’t see the landing. So keep your hands where you’d want ’em on the record.” She pointed the capped pen at one and then the other. “Both of yous.”" }
+  ],
+  next: 'landing_cole'
+});

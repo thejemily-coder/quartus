@@ -370,3 +370,13 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - The bible's Wes/Hannah Reyes-basement branch at Thanksgiving is CUT (cheating rule: he is with Dani). The Hannah relapse belongs to winter break, after the breakup.
   - Any E10 line that presumes the breakup has happened is void.
 - The E8 showrunner's re-plan of E9-E10 (bible §10.G) must honor this.
+
+## S1E08 "Watch Check" aired (2026-12-02)
+- 38 scenes. Forks: e8c6_saturday × e8c8_brick (9 paths). About 29.6-31k words per path. Canon-only. Validator 0/0 on E1-E8.
+- Dani: no breakup and no "last time". The explicit scene is in daylight. What she sees comes through his own honesty, and she counts it without saying what she is counting.
+- No Whitney with Wes. Ruth Ann's kiss is with a boy from home.
+- Bible §10.G (#124-149) re-plans E9-E10: no breakup in S1; the finale porch is closest without crossing; "You." is locked; the Reyes basement is cut.
+- Editor fixes:
+  - Thursday/Friday ordering repaired with a new part, fort_hood_pm.
+  - Okafor moved to 8:15.
+  - Narration that named the Brick bargain cut.

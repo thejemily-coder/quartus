@@ -22,7 +22,8 @@ const DEFAULT_MAJORS = {
   s1e04: 'e4c1_half,e4c2_line,e4c3_sister,e4c4_kaylee,e4c5_mahler,e4c6_lincoln,e4c7_teo,e4c8_isaiah,e4c9_numbers,e4c10_hisq',
   s1e05: 'e5c1_lineup,e5c2_owen,e5c3_hour,e5c4_colin,e5c5_stay,e5c6_isaiah,e5c7_call,e5c8_statement,e5c9_record',
   s1e06: 'e6c2_icu,e6c3_julie,e6c5_notebook,e6c6_sweatshirt,e6c7_official,e6c8_voicemail,e6c9_nora,e6c10_graham,e6c11_joke,e6c12_jacket',
-  s1e07: 'e7c1_page,e7c2_strickland,e7c3_names,e7c4_tanner,e7c5_fight,e7c6_drew,e7c7_tack,e7c8_hannah,e7c9_statement'
+  s1e07: 'e7c1_page,e7c2_strickland,e7c3_names,e7c4_tanner,e7c5_fight,e7c6_drew,e7c7_tack,e7c8_hannah,e7c9_statement',
+  s1e08: 'e8c1_post,e8c2_ledger,e8c3_cole,e8c4_tack,e8c5_barn,e8c6_saturday,e8c7_inside,e8c8_brick,e8c9_hour'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };

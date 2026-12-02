@@ -1,0 +1,72 @@
+PART('chapter_nine', {
+  title: "Question Nine",
+  location: "Phi Lambda Nu · the basement chapter room",
+  time: 'Mon Nov 2, 2009 · 9:00 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Colin’s record before the gavel was Wilco. “Jesus, Etc.,” violins and a tired man being gentle with somebody. He let the whole song run. It was the one part of chapter nobody had ever moved to amend." },
+    { t: 'p', text: "Drew came down the back wall while it played, dealing paper off a stack. Two pages, stapled, the national’s crest at the top. *Member Risk Acknowledgment.* Due Monday the ninth." },
+    { t: 'p', text: "“Read it,” Drew said. “Don’t have a friend read it for you.”" },
+    { t: 'p', text: "He did not look at Wes when he said it, and that was how Wes knew he was being looked after. Two weeks ago, in a crosswalk, a man with a flag pin had given him the same advice. Now he had it from both sides of Jordan Avenue." },
+    { t: 'p', text: "One through eight were a name, an emergency contact, and several ways of promising to have read a hazing policy. Nine was at the top of the second page." },
+    { t: 'p', text: "***9. Have you ever been arrested, charged, adjudicated, or placed under court supervision for any offense other than a minor traffic violation, as an adult or as a juvenile? If yes, attach a statement.***" },
+    { t: 'p', text: "It was one sentence, with four verbs in it and two boxes under it. The last three words looked as if somebody at the national had gone back and added them after a bad year." },
+    { t: 'p', text: "He read it once, the way you read a bill, for the total. He did not take out a pen. He folded the form in thirds and put it into chapter eight of the accounting book, against a photocopy. Nobody on the fourth floor of Briscoe would ever open that book. It was getting to be the most dangerous thing up there." },
+    { t: 'p', text: "“Watch check!”" },
+    { t: 'p', text: "Dell Fairbanks had arrived on the wall beside him, bright as a porch light. He said it the way other people say *what’s up.* It was Brick’s drill call, from the lawn at six in the morning, and since a quarter to nine today it had a link under it. Dell had made a hello out of the two, and had no idea what he was holding." },
+    { t: 'p', text: "On the back radiator a junior laughed, one syllable. He knew a little more than Dell did." },
+    { t: 'choice', id: 'e8m3_watchcheck', style: 'dialogue', prompt: "*Dell means hello. The radiator doesn’t.*", options: [
+      { tag: 'Deadpan', text: "“On, sir.”",
+        fx: { stat: { 'wes.rep': 1 }, flag: { wc: 'on' }, log: "Monday chapter. A form, a drill call, and Friday." },
+        blocks: [
+          { t: 'p', text: "“On, sir,” Wes said, and turned his wrist over to show him." },
+          { t: 'p', text: "The wall laughed, and three rows of chairs in front of it. They were laughing with him. That was a different sound from the radiator’s, and the radiator knew it and joined in. Dell beamed like a kid who has been handed the other end of something heavy." },
+          { t: 'p', text: "Tack, two men down, did not laugh. He was looking at the wrist." }
+        ] },
+      { tag: 'Silence', text: "Say nothing.",
+        fx: { stat: { 'wes.temper': 1 }, flag: { wc: 'silent' }, log: "Monday chapter. A form, a drill call, and Friday." },
+        blocks: [
+          { t: 'p', text: "Wes looked at him. That was all he did, and it went on a second longer than a hello does. Dell’s smile stayed where it was and began to wonder about itself." },
+          { t: 'p', text: "“Fairbanks.” That was Tack, two men down, not loud. “Find a different joke.”" },
+          { t: 'p', text: "“It’s not a— what’s it mean?”" },
+          { t: 'p', text: "“It means go sit down.”" },
+          { t: 'p', text: "Dell sat down on the floor, since pledges had no chairs, and looked up at Wes from there, still entirely willing to be told." }
+        ] },
+      { tag: 'Factual question', text: "“What do you think it means, Dell?”",
+        fx: { stat: { 'wes.temper': -1 }, flag: { wc: 'asked' }, log: "Monday chapter. A form, a drill call, and Friday." },
+        blocks: [
+          { t: 'p', text: "“What do you think it means, Dell?”" },
+          { t: 'p', text: "He asked it because he wanted to know. Dell thought about it. You could see him do it." },
+          { t: 'p', text: "“…Being on time?”" },
+          { t: 'p', text: "“It’s a performative,” said Gabe Ostrowski, from Dell’s other side. “He’s *doing* something by saying it.”" },
+          { t: 'p', text: "“What’s he doing?”" },
+          { t: 'p', text: "“That’s what I’m asking.”" },
+          { t: 'p', text: "Nobody on that wall could say what it meant. That included the man it was about." }
+        ] }
+    ] },
+    { t: 'if', cond: "s['wes.temper'] < 1", then: [ { t: 'set', fx: { setStat: { 'wes.temper': 1 } } } ] },
+    { t: 'p', text: "The mallet came down. Colin had the reading glasses on, which he did not need, and was looking over them." },
+    { t: 'p', text: "“The chair does not read anonymous publications. The chair has, however, been read to.” The look went to Rhett, who was examining a cuticle with great innocence. “The house has no business before it that concerns a pledge’s life before he was one.”" },
+    { t: 'p', text: "Mallet. Forty men had been told what not to say in that basement, by a man who had not said what it was." },
+    { t: 'p', text: "“Pledge educator.”" },
+    { t: 'p', text: "Brick stood up for this one. “Friday,” he said, like a man taking the paper off a present. “Trucks at five. Owen County. You are home by eleven fifty-nine.” He turned to the chair and opened both hands. “Chair’s ruling, midnight to six. So it’s *legal.*” He was delighted with himself." },
+    { t: 'p', text: "“The chair notes that the pledge educator has read the ruling.” Colin took the glasses off. “The chair wishes he had read it less closely.”" },
+    { t: 'p', text: "“Kincaid carries my number.” Tack had not come off the wall or raised his voice. “I’ll ride out.”" },
+    { t: 'p', text: "“Sergeant’s auditing,” Brick told the room." },
+    { t: 'p', text: "“I did a pledge period. It was called Basic.” Tack moved the Kentucky cap a quarter inch and put it back. “I’d like to see how yours compares.”" },
+    { t: 'p', text: "The room laughed. Brick laughed loudest." },
+    { t: 'p', text: "Sully did not laugh. He was at the end of the wall with his hood up, in a basement the radiators kept at eighty, and he was the color of the paneling. Both hands were in the pouch of the hoodie. In forty minutes he had not said one funny thing." },
+    { t: 'p', text: "Brick took him by the back of the neck going past, fondly, like a dog he liked. “Sullivan’s got the swine.”" },
+    { t: 'p', text: "“I got the swine,” Sully said." },
+    { t: 'p', text: "On an ordinary night Sully’s laugh came in late. Tonight it did not come. Wes had seen an amber bottle come out of that pouch once. He looked for the shape of it now, and there were only two fists in there, pushed down as far as they would go." },
+    { t: 'p', text: "Brick’s hand came off the neck. He went down the wall with his eyes, all ten of them, and ended on Wes, and stayed there. He had the face of a man reading a label." },
+    { t: 'p', text: "“Kincaid, you got a look. Like you’re waiting on something.” The grin was still on. “I’m gonna find out what.”" },
+    { t: 'p', text: "He had said it once before, in September, in a doorway, and Wes had told him it was just his face. Nobody was being asked for an answer tonight." },
+    { t: 'p', text: "Mallet. Forty chairs." },
+    { t: 'p', text: "On the basement stairs Colin was one step above him, with the record back in its sleeve under his arm. For once there was no chair in his voice." },
+    { t: 'p', text: "“I don’t need the answer,” he said. He did not say to what. “The form needs an answer by the ninth. Those are different creditors.”" },
+    { t: 'p', text: "He went on up. Wes stood on the stair with the book against his ribs. It had a photocopy in it, and a Caulaincourt packet, and now a form, and it weighed what it had weighed in August." }
+  ],
+  next: 'lights_mon'
+});
