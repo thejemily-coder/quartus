@@ -354,3 +354,19 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - Ruth Ann's "first kiss on a back step": if it is with Wes, CUT IT. Their storyline is spring, between his girlfriends. If it is with someone else, the room decides, consistent with Ruth Ann canon.
   - The 3 a.m. off-the-record call with Caroline is fine: private, words only.
 - E8 focus: WES UNDER PRESSURE. Lean into the fraternity storyline (the barn, Brick, Sully) and the temper storyline. Caroline and Dani are his two anchors, pulling in different directions.
+
+## S1 FINALE HOOK (user, during S1E08 production). Canon for E10.
+- With Dani's breakup moved to December, S1 still ends on a BIG CAROLINE MOMENT: the bible's E10 porch (Wed Nov 25, 1 a.m., alone, one off-the-record question each).
+- How far it goes: CLOSEST WITHOUT CROSSING.
+  - Each tells the other one completely true thing.
+  - Hers reveals she is NOT HAPPY, without saying she wants out of Reid (no Reid admission).
+  - His is something about himself no one else knows.
+  - A first between them lands.
+  - A 3 a.m. text afterward says more than it says.
+  - No confession of feelings, no touch.
+  - The bible's locked "You." answer is NOT available while he is with Dani. Wes does nothing wrong with Caroline during Dani.
+- Last beat: BOTH. The porch and the 3 a.m. text are the emotional peak, then a short final sequence ends on a mystery or plot hook that pulls into S2.
+- E10 CONFLICTS TO FIX:
+  - The bible's Wes/Hannah Reyes-basement branch at Thanksgiving is CUT (cheating rule: he is with Dani). The Hannah relapse belongs to winter break, after the breakup.
+  - Any E10 line that presumes the breakup has happened is void.
+- The E8 showrunner's re-plan of E9-E10 (bible §10.G) must honor this.
