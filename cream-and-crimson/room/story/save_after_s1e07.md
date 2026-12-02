@@ -1,0 +1,236 @@
+# Canon save after S1E07 (read from the shared DB, saves/canon)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07
+
+## E7 choices (in order)
+- `e7c1_page` (cold_open) option 2 [A reporter]: “There’s somebody who does this for a living. Or is going to. I can put it in front of her tomorrow night.”  — log: Monday night, the fifth floor. A photocopy, and a pronoun.
+- `e7c2_strickland` (jordan_tue) option 2 [Laugh]: Laugh. One breath of it. “Question nine. You read our forms. That’s a lot of interest in a house you say isn’t worth the dirt.”  — log: Tuesday. A man with a flag pin used your first name.
+- `e7m1_byline` (wells_three) option 1 [Joke]: “Spell it right. The two A’s are Isaiah’s. I get one.”  — log: The study group met for the third time. Your name goes in tomorrow.
+- `e7m2_midterm` (midterm_wed) option 0 [Forces]: Forces. The record cold, the midnight-to-six rule, a house’s mortgage, a law that doesn’t exist yet.  — log: Wednesday. A blue book, in pen.
+- `e7m3_where` (lecture_thu) option 0 [Truth, his half]: “I said they could use it. That was the deal. Mine, not theirs.”  — log: Thursday. Your name was in the paper, and a lecture hall read it.
+- `e7m4_jim` (echo_follow) option 0 [The fact]: “He went, Dad. Today. They put a monitor on him.”  — log: Thursday. A father on a porch, eleven minutes.
+- `e7c4_tanner` (collapse_sat) option 2 [Leave a door]: “I hope you’re okay, man.” And mean it.  — log: Northwestern 29, Indiana 28. Then Tanner, in the hall.
+- `e7m5_rule4` (lot_fight) option 1 [The gap]: Make it a statement. “Statement. Somebody told you there was a book, at a table, and didn’t know what he was telling you.”  — log: Sunday night. The lot. A gap in a rule, the width of a statement.
+- `e7c5_fight` (lot_fight) option 2 [Dani, plainly]: Say the true thing about yourself instead. “I’m not being careful with you. I’m being careful with her. Those aren’t the same and I’m not sorry about either.”  — log: Sunday night. The Briscoe lot. The room has been released.
+- `e7m6_gyro` (gyro_desk) option 0 [Tell her]: All of it you can give. “That was Caroline Whitlock. Zeta knows there’s a book at the desk; a pledge told them last night. She wanted me to give her your name. I didn’t.”  — log: Sunday, 11:35 PM. Dani, a cold gyro, and all of it you could give.
+- `e7c6_drew` (chapter_drew) option 0 [Defend him]: Step off the wall. “Permission to speak. The person present in that blog is me. I read the clipboard and I said it to a reporter, on the record, in October. Drew didn’t walk anything anywhere.”  — log: Monday chapter. A letter from a stranger, and a chair with a clipboard.
+- `e7m7_pulse` (clinic_wed) option 0 [True, small]: “A friend. It’s dumb. It’s about a newspaper.”  — log: Wednesday. A flu shot. Hannah counted.
+- `e7m8_else` (dani_rosie) option 0 [Own it]: “Yeah. For a second. I came back.”  — log: Halloween, the fifth floor. Rosie the Riveter and a hat.
+- `e7m9_draper` (kirkwood) option 2 [The hat]: Say nothing. Tip the hat to her.  — log: Kirkwood. A zombie dance, and a couple from a television show.
+- `e7c7_tack` (backfire) option 1 [A job]: Crouch, catcher’s squat, eye level. Normal voice. “Tack. I can’t find Sullivan. I need you to find Sully for me.”  — log: A truck backfired on Kirkwood.
+- `e7c8_hannah` (dunn_street) option 0 [Exactly]: Do exactly that. Nothing else. Be a pair of hands.  — log: One-forty, the second time. A walk-up off Dunn Street.
+- `e7c9_statement` (dunn_street) option 1 [Half]: Stay. Back her account. Decline the question. “I’d rather not answer that one, sir. I can tell you what I saw.”  — log: One-forty, the second time. A walk-up off Dunn Street.
+
+## Stats (end of E7)
+- brandi.read: 2
+- brick.interest: 5
+- caroline.bond: 10
+- caroline.ledger: 2
+- caroline.tension: 10
+- caroline.trust: 10
+- case.owen: 9
+- cole.thaw: -3
+- colin.bond: 7
+- dani.bond: 10
+- dani.trust: 10
+- drew.bond: 3
+- fatherSon: 8
+- hannah.bond: 10
+- isaiah.bond: 6
+- julie.trust: 2
+- lambda.standing: 6
+- lincoln.bond: 7
+- lot.odds: 7
+- nora.trust: 10
+- otr.played: 4
+- owen.trust: 8
+- ray.respect: 2
+- reid.radar: 3
+- ruthann.bond: 4
+- strickland.grudge: 8
+- sully.bond: 4
+- tack.bond: 9
+- tanner.bond: 1
+- teo.bond: 6
+- wes.asks: 3
+- wes.exposure: 9
+- wes.grades: 7
+- wes.politics: 1
+- wes.rep: 2
+- wes.temper: 1
+- wes.temperFloor: 1
+- wes.want: 10
+- whitney.interest: 5
+
+## Flags
+- askedRuthAnn: True
+- backfire: job
+- bernieSawTanner: 2
+- blogComment: True
+- byline: joke
+- carolineHeardLibrary: True
+- chicago: her
+- citationNeeded: True
+- colin: yard
+- commons: against
+- daniDefined: yes
+- daniHasCopy: True
+- daniKnowsDoorway: True
+- daniKnowsPrint: True
+- daniKnowsZetaKnows: True
+- daniMahler: door
+- daniSaid: True
+- daniSawLot: True
+- daniSmelledCoat: True
+- daniWrittenUp: True
+- debate: forces
+- deskOpen: True
+- deskOwned: True
+- draper: hat
+- drew: defended
+- drewSuspected: True
+- drewTold2007: True
+- dunn: exact
+- e3cole: nod
+- e3door: followed
+- e3kyle: steered
+- e3q: leak
+- e4q: wrong
+- e5desk: owned
+- e5hour: okay
+- e5lineup: covered
+- e5tag: commented
+- e6thursday: covered
+- echoRoom: asked
+- ellen: all
+- else: owned
+- fbOfficial: True
+- fifthRanOwen: True
+- fight: her
+- firstCall: wes
+- firstCorrectionText: True
+- floorHasLink: True
+- fri: on
+- graham: vouch
+- grahamKnowsJim: True
+- gyro: told
+- half: paid
+- hasDesk: True
+- hasSweatshirt: True
+- historyBanter: True
+- hotdog: True
+- houseKnowsSource: True
+- hysteria: stands
+- icu: alone
+- idsAsk: asked
+- isaiah.heart: asked
+- isaiahFri: counted
+- isaiahRestricted: True
+- iupdClosed: True
+- jacRumor: True
+- jacTip: True
+- jackass: history
+- jacket: napoleon
+- jacketCorrection: True
+- jimCall: fact
+- jimKnowsHeart: True
+- jimmySawCoat: True
+- joke: stepped
+- jrdLetter: True
+- julie: all
+- julieNumber: True
+- kasiaAudra: True
+- kaylee: stayed
+- kincaidInvests: True
+- knowsBlog: True
+- knowsRuleOne: True
+- leak: history
+- lincoln: asked
+- line: answered
+- lot: on
+- lotFight: True
+- midterm: forces
+- naveenKnowsSender: True
+- nobel: ten
+- nora: introduced
+- noraFrame19: True
+- noraHasNumber: True
+- noraRingtoneKept: True
+- notebook: closed
+- numbers: told
+- numbersSwapped: True
+- official: yes
+- owen: room
+- owenPromise: True
+- page.road: PRESS
+- page41Shown: True
+- pokerNight: True
+- postRan: True
+- pressGaveBack: True
+- print: home
+- publicOptionRight: True
+- pulse: friend
+- pyle: door
+- questionNine: True
+- rebounds: True
+- reidDoor: side
+- reidNumber: True
+- reidReply: sent
+- reidStage2: True
+- rule4: gap
+- rule8: no
+- ruthAnnSaw410: True
+- ruthAnnWalk: True
+- saidHeDid: True
+- saidStairs: True
+- sawRail: True
+- sean: asked
+- seminar: True
+- sixAM: caroline
+- sliceVow: True
+- statement: palm
+- stayedOver: True
+- stmt: hand
+- stmt2: dani
+- stmtDunn: half
+- strick: laughed
+- stricklandKnowsSource: True
+- stricklandKnowsStudyGroup: True
+- stricklandUsedFirstName: True
+- studyGroup: True
+- sullyBottle: True
+- surveyorCard: True
+- sweatshirt: iupd
+- tack: food
+- tack.food: True
+- tackKnowsThing: True
+- tackSawNora: True
+- tannerDoor: knocked
+- tannerFirst: True
+- tannerWavering: True
+- teo: plan
+- teoContactWes: True
+- teoPledged: True
+- toldCarolineNames: True
+- toldDaniHannah: True
+- toldTeach: True
+- visitedOwen: True
+- voicemail: jim
+- warsaw: dad
+- watchCheck: True
+- wesCorrection: True
+- wesHasCopy: True
+- wesInvoked: True
+- wesTexted: True
+- where: deal
+- whitneyFriend: True
+- whitneyPhoto1984: True
+- whitneyPhoto44: True
+- whitneySaw345: True
+- withheld: called
+- wristJob: True
+- youlie: sumner
+- zetaVisit: True
+
+## Notes
+- Earlier choices are in save_after_s1e01.md through save_after_s1e06.md.

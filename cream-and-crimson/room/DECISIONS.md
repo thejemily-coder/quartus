@@ -340,3 +340,17 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - Sat Oct 31 is the seventh night.
   - All roads now run forward in time.
 - Deferred to the room: episode-wide voice tics (watched / squared / said-to-an-object). Trim them in the next drafts.
+
+## Showrunner notes after S1E07 (for E8)
+- User: "Great episode."
+- DANI'S BREAKUP MOVES TO DECEMBER (S2), finals week, right before winter break, exactly as in the SERIES DIRECTION block (holiday and family plans; she is teary; no contact until January; the big crack that night).
+  - E8-E10 BUILD toward it. Dani keeps seeing it, unsaid, with more each episode.
+  - Thanksgiving and the talk of families and break plans in the S1 finale SET IT UP.
+  - The bible's E8 dock breakup ("nice thing before the real thing", dry-eyed, "Don't you dare okay me") does NOT happen in E8. Its idea migrates to the December scene in the user's version.
+  - The bible's E8 "last time" framing is void. Wes/Dani in E8 is not the last time.
+- BIBLE E8 CONFLICTS WITH CANON (all must be removed or rewritten):
+  - The Whitney-night branch is CUT. It violates the Whitney rules (no earlier than the end of girlfriend #2) and the CHEATING RULE (Wes is with Dani).
+  - The Hannah branch may stay only as non-romantic and non-physical (the Forest steps line is fine). There is no physical intimacy with anyone but Dani while he is with Dani.
+  - Ruth Ann's "first kiss on a back step": if it is with Wes, CUT IT. Their storyline is spring, between his girlfriends. If it is with someone else, the room decides, consistent with Ruth Ann canon.
+  - The 3 a.m. off-the-record call with Caroline is fine: private, words only.
+- E8 focus: WES UNDER PRESSURE. Lean into the fraternity storyline (the barn, Brick, Sully) and the temper storyline. Caroline and Dani are his two anchors, pulling in different directions.
