@@ -380,3 +380,16 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - Thursday/Friday ordering repaired with a new part, fort_hood_pm.
   - Okafor moved to 8:15.
   - Narration that named the Brick bargain cut.
+
+## Showrunner notes after S1E08 (for E9)
+- User: "Good episode."
+- VIOLENCE ON THE PAGE (user, standing for the series): VISCERAL. When Wes's temper breaks through, write it fully physical and graphic, so the reader feels every hit, with concrete consequences (injuries, aftermath, cost).
+  - Not glamorized: the horror of it is the point, and Wes's own disgust and fear afterward are on the page.
+  - The quiet still changes the prose register (the tells, the list-clarity he described on the call), but the violence itself is not softened or cut away from.
+- FIRST TOUCH (user): Season 1 ALLOWS ONE deliberate touch from Caroline, in a crisis.
+  - It is protective, not romantic: the bible's hand on the back of his neck at the Zeta staircase.
+  - Both freeze, and it costs her socially (per §10.G #144: Zeta's witnesses; Bitsy's "Seen" column gets its first entry).
+  - Nothing more until after Dani. The causeway stays words only (no lean, no foreheads), and he is the one who stops it.
+- Canon save after E8:
+  - sat 'steps' (no Denny), brick 'used', barn 'took', inside 'clear', hour 'told' (Dani knows about the 3 a.m. call), cole 'listened', Carmel invite for Thanksgiving.
+  - strickland.grudge 8, wes.exposure 9, tack.bond 10, dani.trust 9.
