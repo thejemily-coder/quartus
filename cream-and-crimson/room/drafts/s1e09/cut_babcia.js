@@ -1,0 +1,32 @@
+PART('cut_babcia', {
+  title: "Hour Thirty-Four",
+  location: "The HPER · the gym floor · a hallway by a trophy case",
+  time: 'Sun Nov 15, 2009 · 6:10 AM',
+  pov: 'kasia',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Hour thirty-four. Kasia Kowalczyk had been on her feet in Docs since eight o’clock Friday night, for a sorority she was not in yet, because a woman in Kokomo who had been initiated in 1961 wanted to know what this was like and could not come and see. The septum ring was flipped down. She had quit flipping it up around hour twenty. Nobody had said one word." },
+    { t: 'p', text: "The Sidekick went off in her back pocket at ten past six. The replacement, with nothing old on it." },
+    { t: 'p', text: "**MA.**" },
+    { t: 'p', text: "Her mother worked nights at the home. She did not call at ten past six on a Sunday about nothing. Kasia knew before she slid it open. She went out into the hallway by the trophy case and let it ring through a whole chorus, because once she answered it would have happened, and for one more chorus it hadn’t." },
+    { t: 'p', text: "Then she answered." },
+    { t: 'p', text: "Her mother said it in Polish first, and then in English, because the English was easier to say it in. In her sleep. At home, in the front room, in the rented bed, with the lamp on. Not the place. She never had to go to the place. Father Tomasz had been on Thursday." },
+    { t: 'p', text: "“She asked was it the weekend of the dancing. I said yes.” Her mother breathed. “She said, *good, then she is standing up.*”" },
+    { t: 'p', text: "Kasia looked at a glass case full of somebody’s trophies from 1974. She said *okay, Ma* four times, and *I know,* and *I will,* and then her mother said come home when it was done and not before, because that was what Babcia said, and hung up first so Kasia would not have to." },
+    { t: 'p', text: "She checked the phone for voicemails. There was nothing on it to play. She checked the way you pat a pocket for keys you know you left on the counter." },
+    { t: 'p', text: "Then she went back onto the floor. There were a hundred and ten minutes left, and she had been asked to stand up." },
+    { t: 'p', text: "The six o’clock line dance. At some point in the night the morale captains had moved it to “Bad Romance,” because the eight-counts fit anything. Babcia would have hated the song. Babcia would have learned it anyway, in the kitchen, with a dish towel. Kasia did it with every count in the right place and her face doing nothing at all." },
+    { t: 'p', text: "Bernie saw. Bernie had a brother she did not talk about, and she got there first, and she did not say one Catholic thing. She put her forehead against Kasia’s temple and kept the count for both of them, under her breath, flat, Dubois County: *five, six, seven, eight.*" },
+    { t: 'p', text: "Ruth Ann came with a paper cup of water and did not offer it. She held it, close, for when Kasia wanted it." },
+    { t: 'p', text: "Whitney Blanton, of all people, came and stood on the outside of the three of them with her back to them, facing the gym, so that the gym could not look." },
+    { t: 'p', text: "Caroline was last. She had the gray, exact look of somebody who had not slept since some day earlier in the week and did not intend to mention it. She had driven Ruth Ann up to LaGrange for a funeral eight days ago. Apparently she was the one who drove." },
+    { t: 'p', text: "She did not say she was sorry. She had never once said it to Kasia, about anything, and it had always worked." },
+    { t: 'p', text: "“When it ends, I’ll drive.”" },
+    { t: 'p', text: "“It’s Kokomo. It’s two hours.”" },
+    { t: 'p', text: "“I know where Kokomo is. I’ve got a full tank and nothing I’d rather do.”" },
+    { t: 'p', text: "The song turned the corner into its last eight-count. “Babcia says smile with the bottom teeth.”" },
+    { t: 'p', text: "“Then don’t smile.”" },
+    { t: 'p', text: "Kasia didn’t. It was the kindest thing anybody said to her that day. She finished the dance, every count, inside four girls and beside a cup of water she never drank, and on the last clap she clapped." }
+  ],
+  next: 'reveal'
+});

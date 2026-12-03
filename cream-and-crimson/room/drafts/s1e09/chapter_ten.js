@@ -1,0 +1,51 @@
+PART('chapter_ten', {
+  title: "Collected",
+  location: "Phi Lambda Nu · the basement chapter room, then the side yard",
+  time: 'Mon Nov 9, 2009 · 9:00 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Drew came down the back wall with a manila folder and collected the forms the way he had dealt them, without looking at anybody. Ten pledges, ten forms. He closed the folder, and then, because he was Drew, opened it again and began to read." },
+    { t: 'if', cond: "f.nine === 'blank'", then: [
+      { t: 'p', text: "His pencil went down the pages at a steady clip, ticking nothing. On the fourth form it stopped." },
+      { t: 'p', text: "He slid that one out of the stack and passed it sideways to Colin, the way you pass a check that has come back." },
+      { t: 'p', text: "Colin looked at the second page for the length of one breath. Then he took the pen out of his blazer, initialed the top corner, and put the form back in the folder with the others." },
+      { t: 'p', text: "“These go in the mail on the twentieth,” he said, to the folder. “A blank is an answer the national writes back about. I now have eleven days of not having been asked.” He capped the pen. “Different creditors, Kincaid. Same Friday.”" },
+      { t: 'p', text: "Nobody else on the wall knew what had just happened. Dell thought it was about dues." }
+    ], else: [
+      { t: 'p', text: "His pencil went down the pages at a steady clip, and on the fourth form it did not stop. He shut the folder and handed it to Colin, who put it under the mallet." },
+      { t: 'p', text: "Nothing happened. That was what a *no* was for." }
+    ] },
+    { t: 'p', text: "The mallet came down. Colin had the reading glasses on." },
+    { t: 'p', text: "“Old business. The chair notes the absence of three wooden letters from the front of this house.” He let the room look at him. “White oak, carved in 1962 by a brother who went on to be a dentist. Present at eleven Sunday night. Absent at seven Monday morning. The chair has a theory and no evidence, a condition this house calls *history.*”" },
+    { t: 'p', text: "“The chair’s theory is across the street,” said Rhett Strand, from the radiator. “The chair’s theory has a *boar* on it. I move that we go and get them. And their composite. And, if possible, their dignity, which I’m told they keep in a drawer.”" },
+    { t: 'p', text: "Colin took the glasses off, which meant a ruling. “Retaliation is permitted. With conditions. Nothing between midnight and six. Nothing with a handle on it.” A beat, for the pledges, who were writing it down. “Nothing you would not do in front of Mrs. Fairbanks.”" },
+    { t: 'p', text: "Dell Fairbanks, on the floor, went pink to the ears." },
+    { t: 'p', text: "Dell’s hand went up. “Point of order. Is a lawn sign a speech act?”" },
+    { t: 'p', text: "Gabe Ostrowski closed his eyes. “*Finally.*”" },
+    { t: 'p', text: "And Sully was funny again." },
+    { t: 'p', text: "A week ago he had sat at the end of this wall in a hood the color of the paneling. Tonight he was loud and loose and pink in the face, perched on the back of a folding chair like a lifeguard. He did Brick’s whistle with two fingers, perfectly, so that three pledges stood up out of reflex and Brick laughed hardest. He seconded things nobody had moved." },
+    { t: 'p', text: "He leaned down to Wes, delighted with the injustice of it. “Your nurse came and *got* me, Carmel. Eight in the morning. I open the door in my shorts and she says *good,* like I passed something. She had a *clipboard.* She signed me in at Student Health like a library book.”" },
+    { t: 'p', text: "“Did it help?”" },
+    { t: 'p', text: "“I’m here, ain’t I?” He grinned with every tooth he had. “Don’t tell Strand. He’ll put it in the newsletter.”" },
+    { t: 'p', text: "Rhett, eight feet away, did not look up from his cuticle. “Strand has already heard, darling. Strand hears everything. Strand is choosing *grace.*”" },
+    { t: 'p', text: "Sully laughed loudest, a beat early, the way you laugh at a joke you have decided in advance will be funny." },
+    { t: 'p', text: "Tack, on the far end of the wall, was not laughing. He was looking at Sully’s eyes. So was Wes. They were bright and quick and had gone very small in the middle, smaller than a basement at eighty degrees had any business making them. Neither of them said so. Across the room Tack’s look went once, flat, to Brick, and came back." },
+    { t: 'p', text: "Mallet. Forty chairs." },
+    { t: 'card', kind: 'time', text: "9:50 PM" },
+    { t: 'p', text: "The surveyor’s stakes were still in the side yard, four of them with orange ribbon on top, marking a line through the azaleas that nobody in the house had agreed to. Herman B had peed on every one, by order of the chair." },
+    { t: 'p', text: "Brick was standing between two of them with his hood up. He did not say anything. He took the LG out and held it open toward Wes." },
+    { t: 'p', text: "One new text. The contact was saved as a single letter: **G**. 6:52 PM." },
+    { t: 'p', text: "***mahler was at briscoe wed. who’d he see.***" },
+    { t: 'p', text: "“You said first,” Brick said. “That’s first. I ain’t answered.”" },
+    { t: 'p', text: "Wes read it twice. Wednesday. A boy in a Greyhounds lanyard on a landing, saying a night in order. *Host: W. KINCAID,* in a clerk’s capitals." },
+    { t: 'p', text: "“Thursday,” he said. “The truck. I need to think.”" },
+    { t: 'p', text: "“He don’t like waiting.”" },
+    { t: 'p', text: "“Then he’ll learn something.”" },
+    { t: 'p', text: "Brick closed the phone and went past toward the Ram. At the corner of the house he stopped without turning around." },
+    { t: 'p', text: "“That was your name in the book, Kincaid. *Host.*” His breath went up white over the hood. “I seen it over there. They got a kid reads binders now.”" },
+    { t: 'p', text: "He meant Tanner. Tanner had come through the Briscoe doors on Wednesday, seen a Mahler and a Kincaid at the desk, and turned around to try a different door. Brick did not know that Tanner had said nothing about it to anybody. Wes did not know it either." },
+    { t: 'p', text: "The Ram started on the second try. Wes stood between two stakes that marked where somebody else had decided the property ended, and did the arithmetic on a name in a ledger, and got the same answer every time." }
+  ],
+  next: 'midnight'
+});

@@ -393,3 +393,13 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Canon save after E8:
   - sat 'steps' (no Denny), brick 'used', barn 'took', inside 'clear', hour 'told' (Dani knows about the 3 a.m. call), cole 'listened', Carmel invite for Thanksgiving.
   - strickland.grudge 8, wes.exposure 9, tack.bond 10, dani.trust 9.
+
+## S1E09 "For the Kids" aired
+- Written on the canon path after E8, with 32 scenes; the canon road is about 30k words.
+- Forks: e9c4_sully and e9c5_den set the staircase tier, and e9c1_nine is an inline fork.
+- Editor changes to canon story beats:
+  - Brick's lot-fight line was cut because it breached privacy.
+  - The Tier A touch now lands mid-count, per the single-crisis-touch note.
+  - "nineteen months".
+- Engine: fbTime now accepts "Yesterday at".
+- Validator: 0 errors on s1e01 through s1e09.

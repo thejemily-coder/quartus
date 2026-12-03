@@ -1050,7 +1050,7 @@ function applyFx(fx, sc){
 }
 const dayOf = t => String(t||'').split('\u00b7')[0].trim();
 function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6), day: dayOf(sceneTimeStr()) }, it)); }
-function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^Today at /i, ''); }
+function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^(Today|Yesterday) at /i, ''); }
 
 /* ---- choices ---- */
 function visibleOptions(b){

@@ -1,0 +1,33 @@
+PART('cut_card', {
+  title: "Emergencies",
+  location: "Read Center · the lobby",
+  time: 'Thu Nov 12, 2009 · 6:40 PM',
+  pov: 'caroline',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The folding table had been in the lobby since Monday. It had a cash box, a laptop, a card machine on a long gray cord, and a committee sophomore in an FTK shirt, who was taking dancer minimums until seven. It was twenty to." },
+    { t: 'p', text: "The roster lay face up beside the cash box. One line was highlighted in pink." },
+    { t: 'p', text: "*TRAVERS, B. — balance due.*" },
+    { t: 'p', text: "Bernie had stood outside the Kroger on Third for two Saturdays with a bucket and a laminated sign. She was short by a sum Caroline would not have noticed in a coat pocket." },
+    { t: 'p', text: "“I’d like to clear a balance. Not mine. It’s to say *anonymous* on the sheet.”" },
+    { t: 'p', text: "The sophomore looked at the pink line and back up. “Oh, that’s so nice. Does she know?”" },
+    { t: 'p', text: "“She does not. That’s the part I’m paying for.”" },
+    { t: 'p', text: "She had carried the card since she was sixteen and had never once looked at it on its way across a counter. She looked at it now. The machine took it, and thought, and dialed something, and thought again." },
+    { t: 'p', text: "It printed a short slip. The sophomore read the slip, and then she was very kind, which was how Caroline knew." },
+    { t: 'p', text: "“It does that. It’s the phone line in here. Yesterday it declined a *dad.*”" },
+    { t: 'p', text: "“I’m sure it’s the line.”" },
+    { t: 'p', text: "Her father had said Tuesday. It was Thursday. Tuesday had been two days ago, and her father was a man who said *Tuesday* the way other men said *soon.*" },
+    { t: 'p', text: "The other card was at the back of the wallet. It had lived in a desk drawer upstairs since August, in the envelope it came in, *for emergencies.* She looked at it as one looks at a fire extinguisher: a thing you are glad to own and had hoped never to read." },
+    { t: 'p', text: "It went through at once. The machine did not think at all." },
+    { t: 'p', text: "That was somehow worse." },
+    { t: 'p', text: "The sophomore drew a line through the pink and wrote in the margin, in ballpoint, *ANON.*" },
+    { t: 'p', text: "“Could I have the receipt?”" },
+    { t: 'p', text: "“For taxes?”" },
+    { t: 'p', text: "“For the file.”" },
+    { t: 'p', text: "Then she had it in her hand, and there was no file. It could not go in the black notebook. Everything in the black notebook had been checked. She opened the steno pad instead, and folded the slip in behind Wednesday, behind ninety-four words about a colonel. It was the only place she owned where a thing could be put down and not looked at again." },
+    { t: 'p', text: "Across the lobby Whitney Blanton was at the mailboxes with her key in her hand. Her box was open, and there was no mail in it. She had seen two cards come out of one wallet, and which of them came back with a slip." },
+    { t: 'p', text: "The legal pad was in her tote. She left it there, and shut the little brass door." },
+    { t: 'p', text: "She did not need to write that one down." }
+  ],
+  next: 'dani_thu'
+});
