@@ -403,3 +403,18 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - "nineteen months".
 - Engine: fbTime now accepts "Yesterday at".
 - Validator: 0 errors on s1e01 through s1e09.
+
+## Showrunner notes after S1E09 (for E10, the S1 finale)
+- User: "Great episode!"
+- SCOPE (user): Thanksgiving break is IN E10. Mon Nov 16 to Fri Nov 27, as in bible §10.G #145-149. S2 opens in December; Dani's Merrillville Saturday (Nov 28) falls between seasons.
+- STRICKLAND: COLD WAR INTO S2.
+  - Wes refuses the Offer in some form and nothing detonates in S1. No hearing, no filed report, no email sent by the end of E10.
+  - Both sides keep their weapons: the unsigned report, Lincoln's card (safe), page 41, Brick's 2007, question nine.
+  - The threat hangs over December.
+- CARMEL THANKSGIVING: WARM, WITH AN UNDERTOW.
+  - The best day Wes has had all fall.
+  - The Kincaids and Dani (and Isaiah) are wonderful.
+  - One family thing surfaces (Jim, Nora or the past) and he carries it.
+- FINAL HOOK: writers' choice, SEALED. Use threads already in play; the bible's sequence (Reid "yeah", the 3 a.m. correction, "Bird—") is the default.
+- LENGTH: finale-sized, ~35-40k words on the canon path.
+- All S1 FINALE HOOK canon stands: porch closest without crossing; "You." locked; no touch (the one crisis touch is spent); no breakup lines; the Reyes basement is cut.
