@@ -190,7 +190,7 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 ## S1E06 "Hysteria" aired (2026-12-01)
 - 33 scenes. Forks: voicemail × icu. About 30.5-31.5k words per path. The validator runs canon-only (standing rule) and reports 0/0 on E1-E6.
 - The friendship stays private:
-  - In public they are "Kincaid"/"Whitlock". She never sets foot on Lambda Nu property.
+  - In public they are "Kincaid"/"Whitlock". She never goes INSIDE Lambda Nu and is never there as a chapter guest. (Clarified by the user after S1E10; see "PRIVACY RULE CLARIFIED".)
   - The coat walk is deniable, and Wes tells Dani within the hour.
   - The Corrections column stays empty "until January".
 - Safety fixes: dani_monday's "year and a half" duration phrase is cut, and a future-narrator line is cut.
@@ -423,10 +423,24 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - Written on the canon path after E9.
   - 31 scenes, about 38k words per path.
   - Forks: e10c1 (the Offer: owen / no / card) and e10c7_true (the porch truth).
-- PRIVACY EXCEPTION (room call, flagged to the user): Caroline sits on the Lambda Nu porch steps once, at 1 a.m. on Nov 25.
+- PORCH STAGING (flagged to the user, then confirmed as in-rule; see below): Caroline sits on the Lambda Nu porch steps once, at 1 a.m. on Nov 25.
   - The street is empty for break, and she says why it is allowed: "There is nobody left on this street to keep a column."
   - This is the only time in S1. Otherwise the privacy canon is unchanged: not a known pair until after Dani's breakup and January recruitment.
 - Editor fixes: timelines (gauze, Augmentin, Dani's Thursday), Zeta described as brick, "Library" kept off screen, the season-end screen.
 - Validator: 0 errors on s1e01-s1e10.
 - Open for S2: all options of e10c8_ask share the tag "Ask it", so key on the option index or ask10.
 - S2 must raise the meter caps at the season boundary (METER REVIEW).
+
+## PRIVACY RULE CLARIFIED (user, after S1E10 aired)
+- Earlier entries said she "never sets foot on Lambda Nu property". That overstated the rule.
+- The user's rule: Caroline may cross Jordan from Zeta and talk to Wes OUTSIDE, on the Lambda Nu porch or steps, as she did in E3 (and Oct 4). Conditions:
+  - Reid is the purported reason she is on that block at all.
+  - She is talking to a friend or study buddy outside.
+  - She never goes inside the Lambda Nu house.
+  - She is never there as a chapter guest or regular.
+- Under those conditions she is comfortable with it. The finale porch is therefore in-rule, not an exception.
+- Unchanged:
+  - In public they are "Kincaid"/"Whitlock".
+  - They are not a known pair and not a constant presence.
+  - The fully public, constant best friendship waits until after Dani's breakup AND Caroline's January recruitment.
+  - Her caution about being "in the column" (Bitsy's Seen) is hers to weigh scene by scene.
