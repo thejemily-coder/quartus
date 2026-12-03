@@ -418,3 +418,15 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - FINAL HOOK: writers' choice, SEALED. Use threads already in play; the bible's sequence (Reid "yeah", the 3 a.m. correction, "Bird—") is the default.
 - LENGTH: finale-sized, ~35-40k words on the canon path.
 - All S1 FINALE HOOK canon stands: porch closest without crossing; "You." locked; no touch (the one crisis touch is spent); no breakup lines; the Reyes basement is cut.
+
+## S1E10 "The Bucket" aired (Season 1 finale)
+- Written on the canon path after E9.
+  - 31 scenes, about 38k words per path.
+  - Forks: e10c1 (the Offer: owen / no / card) and e10c7_true (the porch truth).
+- PRIVACY EXCEPTION (room call, flagged to the user): Caroline sits on the Lambda Nu porch steps once, at 1 a.m. on Nov 25.
+  - The street is empty for break, and she says why it is allowed: "There is nobody left on this street to keep a column."
+  - This is the only time in S1. Otherwise the privacy canon is unchanged: not a known pair until after Dani's breakup and January recruitment.
+- Editor fixes: timelines (gauze, Augmentin, Dani's Thursday), Zeta described as brick, "Library" kept off screen, the season-end screen.
+- Validator: 0 errors on s1e01-s1e10.
+- Open for S2: all options of e10c8_ask share the tag "Ask it", so key on the option index or ask10.
+- S2 must raise the meter caps at the season boundary (METER REVIEW).

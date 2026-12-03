@@ -1541,14 +1541,14 @@ function renderEnd(ep, summary){
   const nentry = nid && MANIFEST.find(e=>e.id===nid);
   const code = exportCode();
   $('#end').innerHTML = `<div class="endwrap">
-    <div class="end-h in"><div class="k">${esc(epLabel(ep))} · ${esc(ep.title||'')}</div><h2>End of Episode</h2><div class="s">${esc(longDate(ep.airDate))}</div><div class="rule"></div></div>
+    <div class="end-h in"><div class="k">${esc(epLabel(ep))} · ${esc(ep.title||'')}</div><h2>${ep.seasonFinale ? 'End of Season ' + esc(String(ep.season||'')) : 'End of Episode'}</h2><div class="s">${esc(longDate(ep.airDate))}</div><div class="rule"></div></div>
     ${summary ? `<p class="summary">${fmt(summary)}</p>` : ''}
     <h3 class="sec-h">What you chose</h3>
     ${rows.length ? `<ol class="clist">${rows.map(h=>`<li><div>${h.tag ? `<span class="tg">${esc(h.tag)}</span>` : ''}<span class="lg">${prose(h.log || h.text)}</span>${h.log ? `<span class="tx">${quoted(h.text)}</span>` : ''}</div></li>`).join('')}</ol>` : '<p class="empty">No choices this episode.</p>'}
     <h3 class="sec-h">Save code</h3>
     <div class="coderow"><textarea class="code" readonly id="endCode" aria-label="Save code">${esc(code)}</textarea><button class="btn small" id="endCopy">Copy code</button></div>
     <p style="margin:10px 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:italic 15px/1.4 var(--serif);color:var(--mute)"><span class="sync" data-sync><i></i><span></span></span> Keep the code somewhere safe; it restores this exact story.</p>
-    <div class="room">${nentry && !nentry.hidden ? `Next: ${esc(epLabel(nentry))} “${esc(nentry.title||nid)}”.` : 'Next episode is in the writers’ room — tell Claude you’re ready for the next one.'}</div>
+    <div class="room">${nentry && !nentry.hidden ? `Next: ${esc(epLabel(nentry))} “${esc(nentry.title||nid)}”.` : (ep.seasonFinale ? 'Season ' + esc(String((ep.season||0)+1)) + ' is in the writers’ room — tell Claude you’re ready for the next one.' : 'Next episode is in the writers’ room — tell Claude you’re ready for the next one.')}</div>
     <div class="endact">${nid ? `<button class="btn primary" id="endNext">Play next episode</button>` : ''}<button class="btn" id="endTitle">Title screen</button></div></div>`;
   setSync(syncState);
   $('#endCopy').onclick = ()=> copyText($('#endCode').value, $('#endCopy'));

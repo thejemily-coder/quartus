@@ -12,5 +12,6 @@ CC.manifest([
   { id: 's1e06', season: 1, number: 6, title: 'Hysteria', airDate: '2009-10-10', file: 's1e06.js' },
   { id: 's1e07', season: 1, number: 7, title: 'Thriller', airDate: '2009-10-19', file: 's1e07.js' },
   { id: 's1e08', season: 1, number: 8, title: 'Watch Check', airDate: '2009-11-02', file: 's1e08.js' },
-  { id: 's1e09', season: 1, number: 9, title: 'For the Kids', airDate: '2009-11-09', file: 's1e09.js' }
+  { id: 's1e09', season: 1, number: 9, title: 'For the Kids', airDate: '2009-11-09', file: 's1e09.js' },
+  { id: 's1e10', season: 1, number: 10, title: 'The Bucket', airDate: '2009-11-16', file: 's1e10.js' }
 ]);
