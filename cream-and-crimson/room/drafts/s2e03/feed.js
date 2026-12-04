@@ -11,7 +11,7 @@ PART('feed', {
       { from: 'nora', text: "she was good.", time: 'Tue 7:02 AM' }
     ] },
     { t: 'p', text: "Nothing else. Lower case, a period, past tense. Seven in the morning, which was the bus, or the kitchen with the radio on and their mother at the stove with her back to the table." },
-    { t: 'p', text: "Three days ago, in a parking lot on Seventeenth Street, his sister had looked at him over the roof of the Odyssey and said, *Don’t mess that up.* And he had said, *I’m not going to.* He had meant it. Then he had gone and not messed it up, all the way through Sunday, and it had not mattered at all." },
+    { t: 'p', text: "On Saturday, in a parking lot, by the bumper of their father’s Audi, his sister had stood with her hands in her parka looking at Dani, not at him, and said, *Don’t mess that up.* And he had said, *I’m not going to.* He had meant it. Then he had gone and not messed it up, all the way through Sunday, and it had not mattered at all." },
     { t: 'choice', id: 'e3m5_nora', style: 'phone', prompt: "*Three words from a sixteen-year-old who told him not to.*", options: [
       { tag: 'Tell her', text: "“She was. I didn’t mess it up. It ended anyway.”",
         fx: { flag: { noraReply: 'told' } },
@@ -19,7 +19,7 @@ PART('feed', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'wes', text: "she was. i didn't mess it up. it ended anyway.", time: '6:52 PM' }
           ] },
-          { t: 'p', text: "Study hall was over in Carmel; she would have the phone in her hand. A minute went by." },
+          { t: 'p', text: "A minute went by." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "huh.", time: '6:53 PM' },
             { from: 'nora', text: "ok. i believe you. that's worse.", time: '6:54 PM' }
@@ -47,7 +47,7 @@ PART('feed', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "you don't have to say anything. i'm leaving the board alone.", time: '6:56 PM' }
           ] },
-          { t: 'p', text: "The whiteboard on the fridge in Carmel. Saturday’s line on it, in their mother’s marker: *19 — DANI.* Nobody in that kitchen was going to erase it. That was what she was telling him. It would be there when he came home, and he could do it himself, or not." }
+          { t: 'p', text: "The board in the front hall in Carmel, over the table. Saturday on it, in their mother’s marker: *19 — DANI.* Nobody in that house was going to erase it. That was what she was telling him. It would be there when he came home, and he could do it himself, or not." }
         ] }
     ] },
     { t: 'p', text: "Next was Facebook. Kyle’s *NOOOOOOO* was still on top of his Wall, as read. Under it, in his inbox, his oldest sister." },
@@ -56,7 +56,7 @@ PART('feed', {
     ] },
     { t: 'p', text: "Maggie wrote messages the way she wrote orders on a ward, with no greeting and nothing wasted. *So that’s her calling.* He could hear the exact voice. Their mother had dictated it standing up, in her coat, on the way out to first period, and Maggie had typed it in a hallway in Indianapolis between two patients, and not changed a word." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'dad', missed: true, items: [] },
-    { t: 'p', text: "*Dad. Missed. Mon 7:40 PM.* At twenty to eight last night he had been on a cot in the bunker at the house, with a bottle on a crate. His father did not call to talk. His father had called anyway." },
+    { t: 'p', text: "*Dad. Missed. Mon 7:40 PM.* At twenty to eight last night he had been sitting down at the house, with a bottle. His father did not call to talk. His father had called anyway." },
     { t: 'p', text: "He did not call back. He put his thumb on the name and took it off again. Tomorrow. After the final. There would be time on the nineteenth to say a number of things at a table." },
     { t: 'p', text: "Third in his feed, still, was the album." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
