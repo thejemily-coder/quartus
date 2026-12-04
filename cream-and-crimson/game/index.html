@@ -1050,7 +1050,7 @@ function applyFx(fx, sc){
 }
 const dayOf = t => String(t||'').split('\u00b7')[0].trim();
 function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6), day: dayOf(sceneTimeStr()) }, it)); }
-function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^(Today|Yesterday) at /i, ''); }
+function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^(Today|Yesterday) at /i, ''); }
 
 /* ---- choices ---- */
 function visibleOptions(b){
@@ -1093,7 +1093,7 @@ function pick(b, sc, idx, pre){
   persist();
 }
 function chosenHTML(b, opt, text, live){
-  return `<div class="chosen"><span class="c">${b.style === 'phone' ? '<span class="sent">Sent</span>' : ''}${opt.tag ? `<span class="tg">${esc(opt.tag)}</span>` : ''}${b.style === 'phone' ? lite(text) : prose(text)}</span>${live ? '<button class="undo" data-undo>Undo last choice</button>' : ''}</div>`;
+  return `<div class="chosen"><span class="c">${b.style === 'phone' && !opt.noSend ? '<span class="sent">Sent</span>' : ''}${opt.tag ? `<span class="tg">${esc(opt.tag)}</span>` : ''}${b.style === 'phone' ? lite(text) : prose(text)}</span>${live ? '<button class="undo" data-undo>Undo last choice</button>' : ''}</div>`;
 }
 function wireUndo(){
   document.querySelectorAll('[data-undo]').forEach(u => { if(!u.onclick) u.onclick = e => { e.stopPropagation(); undo(); }; });
@@ -1301,7 +1301,7 @@ function phoneDrafts(b, opts, onPick){
   const device = deviceFor(th.owner, b);
   if(!phoneOpen || phoneOpen.device !== device){
     closePhone(true); openPhone(device, th.owner);
-    const m = chatScreen(th, clockOf(sceneTimeStr())); fillThread(m, th, th.items.length);
+    const m = chatScreen(th, clockOf(b.time) || clockOf(sceneTimeStr())); fillThread(m, th, th.items.length);
   }
   const scr = phoneOpen.scr;
   const msgs = scr.querySelector('.msgs');
@@ -1317,13 +1317,13 @@ function phoneDrafts(b, opts, onPick){
   const send = async idx => {
     if(picked) return; picked = true; phoneKey = null;
     const opt = b.options[idx];
-    const it = { from: th.owner, text: interp(opt.sms || opt.text), time: clockOf(sceneTimeStr()) };
+    const it = { from: th.owner, text: interp(opt.sms || opt.text), time: clockOf(opt.time) || clockOf(b.time) || clockOf(sceneTimeStr()) };
     const sk = `choice:${state.current.ep}:${b.id}`;
     const snap = clone(state); snap.undo = null;
-    th.items.push(it); state.phone.seen[sk] = 1;
+    if(!opt.noSend) th.items.push(it); state.phone.seen[sk] = 1;
     box.remove();
     const po = phoneOpen, tok = runTok;
-    if(msgs) await appendBubble(msgs, it, th, undefined, 0);
+    if(msgs && !opt.noSend) await appendBubble(msgs, it, th, undefined, 0);
     if(bar && po && po.scr.contains(msgs)) po.scr.appendChild(bar);
     await sleep(reduced() ? 300 : 1100);
     if(tok !== runTok) return;

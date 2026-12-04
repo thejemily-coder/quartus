@@ -54,7 +54,10 @@ CC.registerEpisode({
   cond: 'expr' (optional, hide if false), lockedHint: 'shown disabled if cond false' (optional),
   fx: Effects, goto: '<sceneId>' | blocks: [...] (inline response then continue to `then`),
   then: '<sceneId>',
-  hint: 'Caroline will remember that.' (optional subtle toast) }
+  hint: 'Caroline will remember that.' (optional subtle toast),
+  // phone-style choices only:
+  sms: 'text actually sent' (optional; defaults to text), noSend: true (optional; a silent option, nothing is posted to the thread),
+  time: '11:48 PM' (optional; stamp for the sent text; the choice block may also carry `time`; default is the scene time) }
 ```
 Hidden-consequence choices simply have no `hint`.
 

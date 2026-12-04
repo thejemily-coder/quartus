@@ -6,7 +6,7 @@ PART('marina', {
   heat: 0,
   blocks: [
     { t: 'set', fx: { cast: { denny: { name: 'Denny Kincaid', role: 'Uncle · a marina on Lake Monroe', bio: 'Jim’s younger brother. Fixes outboards and winterizes pontoons twenty minutes south of campus. Drinks his coffee out of a Thermos. Has never worn a watch.' } } } },
-    { t: 'p', text: "The road ended in gravel, and the gravel ended in the lake. It was gray and flat and as big as weather, and it was not doing anything. Along the near side of the lot the pontoons stood up on their trailers in a long row, each one sealed in white shrink-wrap and taped at the seams, like a row of teeth." },
+    { t: 'p', text: "The road ended in gravel, and the gravel ended in the lake. It was gray and flat and went on past where the road would have taken it, and it was not doing anything. Along the near side of the lot the pontoons stood up on their trailers in a long row, each one sealed in white shrink-wrap and taped at the seams, like a row of teeth." },
     { t: 'p', text: "Lincoln was out of the car before it had stopped rocking. He went to the first pontoon and photographed it. Then he went to the second." },
     { t: 'p', text: "Ruth Ann stayed where she was. She reached over without asking and turned the heater up one notch, and turned the vent so that it blew on the windshield and not on her, so that she could see out of it." },
     { t: 'p', text: "“I will be here,” she said." },

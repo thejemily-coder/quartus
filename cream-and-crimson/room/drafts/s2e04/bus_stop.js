@@ -38,7 +38,7 @@ PART('bus_stop', {
     { t: 'p', text: "A half-second. A truck downshifted on Tenth." },
     { t: 'p', text: "“You asked that once and stopped,” she said. “I noticed.”" },
     { t: 'p', text: "He did not know what to do with that, so he did nothing with it, which seemed to be correct." },
-    { t: 'p', text: "“I have one box,” she said. “It is books. It is heavier than it looks, and I cannot carry it down three flights on Saturday with a coat on and a case in the other hand. I have tried it in my mind. I fall at the second landing.” “It can go in your trunk tomorrow at three. I am at the nursing building until four.”" },
+    { t: 'p', text: "“I have one box,” she said. “It is books. It is heavier than it looks, and I cannot carry it down three flights on Saturday with a coat on and a case in the other hand. I have tried it in my mind. I fall at the second landing. It can go in your trunk tomorrow at three. I am at the nursing building until four.”" },
     { t: 'p', text: "She did not look at him for a moment. She looked at a heart somebody had keyed into the plexiglass years ago." },
     { t: 'p', text: "“My roommate will be loading her car at three,” Ruth Ann said. “She will show you which box.”" },
     { t: 'p', text: "That was all she said about three o’clock. She did not explain it, and he did not ask her to." },

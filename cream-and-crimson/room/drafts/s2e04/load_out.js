@@ -36,7 +36,7 @@ PART('load_out', {
       { t: 'p', text: "“You could sit up front.”" },
       { t: 'p', text: "“The front is for Ms. Yoder. Your mother has assigned the seating. I received it from her by telephone. She was very clear.”" }
     ] },
-    { t: 'p', text: "Wes looked at him in the mirror. Lincoln looked back, over a carton with Chinese printing on four sides, perfectly content, like a man in an exit row." },
+    { t: 'p', text: "Wes looked at him in the mirror. Lincoln looked back, over the carton with the four printed sides, perfectly content, like a man in an exit row." },
     { t: 'card', kind: 'location', text: "The Read curb" },
     { t: 'p', text: "Ruth Ann Yoder was on the top step of Read with one small case and a paper sack, which she held by its rolled top, as a person holds a sack with something in it that can bruise. Her coat was buttoned to the throat. Her hair was pinned, all of it." },
     { t: 'p', text: "She watched the Accord come along the curb and stop. She came down one step at a time and opened the back door first, and looked in." },

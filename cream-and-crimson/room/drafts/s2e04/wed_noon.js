@@ -6,7 +6,7 @@ PART('wed_noon', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He sat down on the Kelley steps with his coat under him. Lincoln had gone ahead, to see a man about a box." },
-    { t: 'p', text: "The phone had it at the top of the list, in red. *Dad. Missed. Mon 7:40 PM.* He had owed the call for a day and a half. He had told himself after the final, and it was after the final. He pressed the name before he could amortize that too." },
+    { t: 'p', text: "The phone had it at the top of the list, in red. *Dad. Missed. Mon 7:40 PM.* He had owed the call for a day and a half. He had told himself after the final, and it was after the final. He pressed the name." },
     { t: 'p', text: "It rang once, and most of the way through a second time." },
     { t: 'p', text: "“Wes.” Behind his father there was a hallway, with a cart going down it, and a woman’s voice on a ceiling speaker asking for somebody by number. He was between cases. He would have his glasses pushed up in his hair. “I tried you Monday.”" },
     { t: 'p', text: "“I know. I’m sorry.”" },
@@ -36,14 +36,14 @@ PART('wed_noon', {
     { t: 'p', text: "“Your sister says you didn’t do anything wrong.”" },
     { t: 'p', text: "“I didn’t.”" },
     { t: 'p', text: "“That’s the harder kind. I’m sorry, son.”" },
-    { t: 'p', text: "It was the third time this week that someone had told him so, and each of them had got there alone. He looked down the steps. A girl was dragging a suitcase across the bricks toward Tenth, and it tipped over at every seam." },
+    { t: 'p', text: "He looked down the steps. A girl was dragging a suitcase across the bricks toward Tenth, and it tipped over at every seam." },
     { t: 'p', text: "“Thanks, Dad.”" },
     { t: 'p', text: "“Saturday.” That was his father putting his glasses back on. “The envelope’s on the hall table. Your mother hasn’t touched it; she dusts around it. I haven’t said a word. You’ll say it at the table, and I’ll say I knew.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“And your mother wants the boy from Wenzhou. The halls close and he has an aunt in Chicago he can’t get to until after Christmas. She says ‘bring him,’ and she isn’t asking you, so I’m not either.”" },
     { t: 'p', text: "“How does Mom know about his aunt?”" },
     { t: 'p', text: "“I have been married to her a long time and I couldn’t tell you. They’re paging me. Drive the limit.”" },
-    { t: 'p', text: "He was gone. Wes sat with the phone on his knee. Nobody had asked him why. A name had not been needed, and so it had not been said. He found that he had been holding his shoulders up for it." },
+    { t: 'p', text: "He was gone. Wes sat with the phone on his knee." },
     { t: 'card', kind: 'location', text: "Briscoe · the fourth-floor lounge · 12:10 PM" },
     { t: 'p', text: "He came in by the north door and up the stairs." },
     { t: 'p', text: "Lincoln had the big table. On it was a carton with Chinese printing on four sides, and two shaped blocks of white foam, and the rice cooker, which he was lowering into the first block with both hands, like a man bathing a baby. He had kept the carton since August. He had kept the twist tie off the cord. Before the pot went in he lifted it, looked underneath, and set it back." },
@@ -69,7 +69,7 @@ PART('wed_noon', {
     { t: 'p', text: "He folded the flaps in order, and the carton shut as it had shut at the factory. Wes left him to the tape." },
     { t: 'p', text: "In 4N-12 he opened the laptop, and there was one red thing. It was an invitation." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
-      { kind: 'news', from: 'kyle_brandt', text: "invited you to the event Carmel NYE @ Brandt’s. Thursday, December 31 at 9:00pm. 61 attending.", time: 'Today at 11:22am' }
+      { kind: 'news', from: 'kyle_brandt', text: "invited you to the event Carmel NYE @ Brandt’s. Thursday, December 31 at 9:00pm. 61 attending.", time: 'Today at 10:22am' }
     ] },
     { t: 'p', text: "Sixty-one. He ran down the names. It was the Carmel High class of 2009, with the grown-ups taken out." },
     { t: 'p', text: "Under the invitation Kyle’s post was still on his Wall, from yesterday morning, with its seven *O*’s. *Call me.* There were three choices on the event, in a row. He clicked the middle one. *Maybe Attending.*" },

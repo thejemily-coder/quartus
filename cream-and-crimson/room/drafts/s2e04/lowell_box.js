@@ -23,7 +23,8 @@ PART('lowell_box', {
     { t: 'p', text: "Immy Daugherty had come up at his elbow with the thermos in one hand and her blue book rolled in the other like a newspaper she meant to hit something with. Same cardigan; the elbow had not been mended, and he had not expected it to be. Her hair looked as though she had cut it again since Monday, with confidence. She was patting her coat pockets for a pencil. The pencil was behind her ear. She was twenty, a sophomore, from Madison, on the river, and she was looking at him as if he owed her money." },
     { t: 'p', text: "“Nobody fights me in front of Lowell,” she said. “I’ve been annoyed about it for two weeks.”" },
     { t: 'p', text: "“You won.”" },
-    { t: 'p', text: "“Narrowly. I hate narrowly.” “Who’d you find?”" },
+    { t: 'p', text: "“Narrowly. I hate narrowly.”" },
+    { t: 'p', text: "She found the pencil behind her ear and looked at it as if it had been hiding. “Who’d you find?”" },
     { t: 'p', text: "“Ney. Kovno. Last man over the bridge.”" },
     { t: 'p', text: "Her eyes went wide and then narrow, the way a person’s do when you have taken the piece they were going to take. “Walking backwards. With a musket. Oh, that’s *legend.*”" },
     { t: 'p', text: "“Most accounts.”" },
@@ -37,7 +38,7 @@ PART('lowell_box', {
     { t: 'p', text: "“It *half* worked before. It’s the same coat on a different guy.” She was grinning at him over the thermos." },
     { t: 'p', text: "It went on. She was quick and she was having a wonderful time, and so, he noticed, was he. Somewhere in the last ten minutes he had stopped carrying anything. There was nothing in this hallway but the hallway: a bridge in 1812, a girl with a pencil behind her ear, and the next sentence. It was the first hour since Monday that had had nothing in it but the hour." },
     { t: 'p', text: "His phone went in his coat pocket. Then it went again." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'FOUR NORTH', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Briscoe 4', items: [
       { from: 'juice', text: "AVATAR MIDNIGHT. 6 tix. $ on my desk by 9 or ur seat goes to tanner", time: 'Thu 5:04 PM' },
       { from: 'lincoln', text: "I have read that the glasses are returned. I intend to keep mine.", time: 'Thu 5:05 PM' },
       { from: 'teo', text: "kincaid. u in", time: 'Thu 5:07 PM' },
@@ -58,7 +59,7 @@ PART('lowell_box', {
           { t: 'p', text: "“You’d kill for a dollar book.”" },
           { t: 'p', text: "“I’d kill for a *map.* Come on. You can be wrong at me on the way.”" },
           { t: 'p', text: "She went down a step, still facing him, and waited to see if he would follow. He followed. On the landing he got the phone out and thumbed one line with the hand that was not holding the rail." },
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'FOUR NORTH', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Briscoe 4', items: [
             { from: 'wes', text: "give tanner my seat. owe you.", time: 'Thu 5:21 PM' },
             { from: 'isaiah', text: "noted", time: 'Thu 5:21 PM' }
           ] },
@@ -69,10 +70,10 @@ PART('lowell_box', {
         blocks: [
           { t: 'p', text: "“January,” Wes said. “You owe me the snow. I’ve got six guys and a movie.”" },
           { t: 'p', text: "She considered that, at the top of the stairs, with her head on one side. There was no rancor in it anywhere. She looked like someone who had been offered a fair price and was annoyed only that she could not argue it down." },
-          { t: 'p', text: "“Six guys and a tree,” she said. “All right. January, then. I’m across the table. Bring a witness.”" },
+          { t: 'p', text: "“Six guys and a movie. How you live,” she said. “All right. January, then. I’m across the table. Bring a witness.”" },
           { t: 'p', text: "She went down the stairs still facing him for three steps, the thermos up in salute, and then turned round at the landing like a person remembering stairs had a direction, and was gone. He heard her on the flight below, arguing with somebody about horses." },
           { t: 'p', text: "He got the phone out." },
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'FOUR NORTH', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Briscoe 4', items: [
             { from: 'wes', text: "in. $ by 9.", time: 'Thu 5:22 PM' },
             { from: 'juice', text: "FINALLY. isaiah said u were in 15 min ago. isaiah is not ur lawyer", time: 'Thu 5:22 PM' },
             { from: 'isaiah', text: "i am a little bit his lawyer", time: 'Thu 5:23 PM' }

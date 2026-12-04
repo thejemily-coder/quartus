@@ -13,7 +13,7 @@ PART('bunker_card', {
     { t: 'p', text: "Wes put the legal pad on the shelf where it lived. Then he saw the card." },
     { t: 'p', text: "It was on the milk crate by the cot, propped against the base of the lamp. A square envelope, cream, the heavy kind they sell in boxes of twelve at a drugstore in December. A Pikeville, Kentucky postmark, a flag stamp. *Mr. Lyle Tackett,* and the house’s address, in blue ballpoint, in a woman’s hand, careful, every letter made all the way to the end, the way people write who were taught it once, properly, and never let it slide." },
     { t: 'p', text: "It had not been opened. The flap was still down flat." },
-    { t: 'p', text: "It had not been left there, either. A thing left on a crate lies down. This one had been stood up, squared to the lamp, facing the cot, where a man lying on that cot would have to look at it every time he opened his eyes. Next to it, on the bare wood, was an old ring the size of a can, dried pale. Something had stood there before, beside something else, for long enough to leave a mark." },
+    { t: 'p', text: "It had not been left there, either. A thing left on a crate lies down. This one had been stood up, squared to the lamp, facing the cot, where a man lying on that cot would have to look at it every time he opened his eyes. Next to it, on the bare wood, was an old ring the size of a can, dried pale." },
     { t: 'p', text: "Tack paired two gray socks and folded them into each other." },
     { t: 'p', text: "“You seen your reason this week?”" },
     { t: 'p', text: "He did not look up to say it. He said it to the socks." },

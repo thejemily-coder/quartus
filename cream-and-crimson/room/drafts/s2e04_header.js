@@ -7,8 +7,8 @@ HEADER({
   airDate: '2009-12-16',
   // phones: s2e03's map, plus immy, gwen, levi and denny (no phone block is owned by any of them in E4).
   // Every phone block in E4 is owned by wes. Threads: CORRECTIONS DESK (the Friday 11:47 PM correction and the reply),
-  // hannah (her existing thread: the 5:40 PM text and the 8:52 PM answer), mom (Saturday 8:52 AM), FOUR NORTH (new:
-  // the floor's group text, Thursday 5:04 PM), fb (Kyle Brandt's NYE event). No Dani thread. Gwen is not in his phone.
+  // hannah (her existing thread: the 5:40 PM text and the 8:52 PM answer), mom (Saturday 8:52 AM), Briscoe 4 (the floor's
+  // existing group text since S1E5, Thursday 5:04 PM), fb (Kyle Brandt's NYE event). No Dani thread. Gwen is not in his phone.
   // Immy's number goes into his phone on the IMMY road as *IMMY (FOOTNOTES)*, but she sends nothing in E4 (her first
   // text is E5's), so no Immy thread is opened here.
   era: { phone: 'iphone3gs', social: 'fb2009',
@@ -90,7 +90,6 @@ HEADER({
                  bio: 'Fifties, corduroy, reading glasses on a high bald forehead. Teaches sitting on the table, stopped taking attendance in 1998, and asks one question: forces or people. Set the final as one line: *Find a man who was still standing in the snow. Say why.* Read Wes’s last page standing up. “A hundred and ninety-seven years ago today, Mr. Kincaid. I wondered who would notice.” “I didn’t until just now.” “That still counts. Barely.”' },
 
     // ---- phone thread / from ids used in S2E04 that are not cast ids ----
-    'FOUR NORTH':       { name: 'FOUR NORTH' },
     'CORRECTIONS DESK': { name: 'CORRECTIONS DESK' },
     kyle_brandt:        { name: 'Kyle Brandt' },
     mom:                { name: 'Mom' },

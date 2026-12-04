@@ -17,7 +17,6 @@ PART('cut_audit', {
     { t: 'p', text: "*Guest: C. WHITLOCK. Host: W. KINCAID, 4N. In 1:53.*" },
     { t: 'p', text: "Her eyes went along it to the out column. *Out 4:40.* No strike on that one." },
     { t: 'p', text: "She did the subtraction with her lips moving. One fifty-three to two fifty-three. To three fifty-three. Seven minutes to four, and forty after. Two hours. Forty-seven minutes." },
-    { t: 'p', text: "She knew what Monday was. She had done Monday. At four o’clock, on a loading dock, in mittens." },
     { t: 'p', text: "She reached for the cup and took a piece of ice and put it in her mouth. She did not chew it. She held it on her tongue until it was smaller." },
     { t: 'p', text: "The radiator under the window ticked." },
     { t: 'p', text: "“Took her long enough,” she told the binder." },

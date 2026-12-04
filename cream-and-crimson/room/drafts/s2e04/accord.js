@@ -12,7 +12,7 @@ PART('accord', {
     { t: 'p', text: "“She’ll like it.”" },
     { t: 'p', text: "“She will be polite about it. That is different. I will know which.” She rolled the sack shut again." },
     { t: 'if', cond: "f.denny === 'invited' || f.denny === 'visited'", then: [
-      { t: 'p', text: "They were past the turn for Ellettsville before she said anything about the lake. She said it to the windshield, the way she would have read off a chart." },
+      { t: 'p', text: "They were past the last of the Bloomington exits before she said anything about the lake. She said it to the windshield, the way she would have read off a chart." },
       { t: 'p', text: "“You asked that man something. He did not answer right away. Then he looked at the water.”" },
       { t: 'p', text: "“Yeah.”" },
       { t: 'if', cond: "f.denny === 'invited'", then: [
@@ -38,7 +38,7 @@ PART('accord', {
     { t: 'p', text: "“Ms. Yoder. A buggy. Does it have a horn?”" },
     { t: 'p', text: "“It has a horse.”" },
     { t: 'p', text: "There was half a second in the car. On the dashboard Sully’s horse went on facing the road, one leg up." },
-    { t: 'p', text: "“The horse has opinions.”" },
+    { t: 'p', text: "“The horse has opinions,” she said." },
     { t: 'p', text: "Wes laughed." },
     { t: 'p', text: "It was not one he had chosen. It came up from somewhere under the seat belt and went out of him with his head back against the rest, loud, the real one, with nothing held back in it. His hands went with it. The Accord drifted a foot to the right in its lane, onto the rumble strip, and buzzed, and he brought it back. It surprised all three of them. It surprised him most." },
     { t: 'p', text: "Ruth Ann did not turn her head. She looked straight out through the windshield at State Road 37, with her apple in her lap, and noted it, the way she noted everything." },
@@ -57,19 +57,19 @@ PART('accord', {
     ], else: [
       { t: 'p', text: "It was a short one. The tenderloin came out on a plate the size of a hubcap with the bun on top of it like a hat on a man too big for it. Lincoln photographed it and then ate all of it, and explained, between bites, that in Wenzhou a pig was respected and here a pig was hammered flat and then respected, and that he did not yet know which was the higher honor. Ruth Ann had soup and paid for it out of a pencil pouch and would not discuss it." }
     ] },
-    { t: 'p', text: "North of Martinsville the road went flat and straight, and the car got quiet. Lincoln was asleep in the back, or doing a good job of it, with his cap over his eyes and both arms round the rice cooker, holding it the way you would hold a child somebody had handed you on a bus. Ruth Ann had her hands folded on the paper sack. The heater ran. The horse faced north." },
+    { t: 'p', text: "North of Martinsville the road went flat and straight, and the car got quiet. Lincoln was asleep in the back, or doing a good job of it, with his cap over his eyes and both arms round the rice cooker. Ruth Ann had her hands folded on the paper sack. The heater ran. The horse faced north." },
     { t: 'p', text: "It was the kind of mile you could say something into. He had known since Thursday at the bus shelter that there would be one, somewhere on this road, and he had not decided what he would do with it." },
     { t: 'choice', id: 'e4m5_opening', style: 'dialogue', prompt: "*A quiet mile. Lincoln is asleep, or very nearly.*", options: [
       { tag: 'Sideways', text: "“You were up early Tuesday.”",
         fx: { flag: { opening: 'early' }, log: "Saturday. A quiet mile. She told you nothing." },
         blocks: [
-          { t: 'p', text: "“You were up early Tuesday,” he said. He said it to the road. It was the smallest door he could find in himself, and he left it open about an inch." }
+          { t: 'p', text: "“You were up early Tuesday,” he said. He said it to the road." }
         ] },
       { tag: 'Ask', text: "“Is she all right?”",
         fx: { flag: { opening: 'allright' }, log: "Saturday. A quiet mile. She told you nothing." },
         blocks: [
           { t: 'p', text: "“Is she all right?”" },
-          { t: 'p', text: "He did not say who. There was nobody else it could have been, and they both knew it, and the not saying was the only courtesy he had on him." },
+          { t: 'p', text: "He did not say who. There was nobody else it could have been, and they both knew it." },
           { t: 'p', text: "“That is hers to say,” Ruth Ann said. “You may ask her.”" }
         ] },
       { tag: 'Look', text: "Say nothing. Look at her once.",
@@ -91,7 +91,8 @@ PART('accord', {
     { t: 'p', text: "“My father will want to shake your father’s hand,” she said. “He will do it for a long time. It is not a contest. He is thanking him for a thing he has no other way to say. Tell your father, so that he does not let go first.”" },
     { t: 'p', text: "“I’ll tell him.”" },
     { t: 'p', text: "“He will think it is a contest anyway. They always do. Tell him.”" },
-    { t: 'p', text: "Indianapolis came up out of the flat and went round them on 465, a city taking no notice. Then Meridian, and the Christmas lights on the strip malls going on in the middle of the afternoon because they were on timers and did not know any better. Then 116th Street, and the Monon crossing it, a trail with a man on it running in shorts in December, which Lincoln woke up for, precisely, and photographed." },
+    { t: 'p', text: "They were going to be early. His mother had said not before four, and she had meant it. South of Indianapolis he pulled off and filled a tank that did not need filling, and then sat in a supermarket lot with the engine running while Lincoln went in for batteries. Lincoln came out forty minutes later with batteries, a poinsettia, and a great deal to say about the size of the store. Ruth Ann held the poinsettia on her knees the rest of the way." },
+    { t: 'p', text: "Indianapolis came up out of the flat and went round them on 465, a city taking no notice. Then Meridian, and the Christmas lights on the strip malls going on in the middle of the afternoon because they were on timers and did not know any better. Then 116th Street, and the Monon crossing it, a trail with a man on it running in shorts in December, which Lincoln sat up for, precisely, and photographed." },
     { t: 'p', text: "Then the turn, and the street he could have driven asleep, and at the end of it the cul-de-sac." },
     { t: 'p', text: "There was a truck already at the curb in front of his mother’s house. It had lettering on its door that he could not read yet, and a man standing beside it with his hat already in his hand." },
     { t: 'p', text: "The clock on the dash said 3:55. Ruth Ann looked at it, and at the truck, and buttoned the top button of her coat, which was already buttoned." }

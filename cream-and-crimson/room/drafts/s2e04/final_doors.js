@@ -59,7 +59,7 @@ PART('final_doors', {
           { t: 'p', text: "“Ha. Care’s carrying me. Ask her.”" },
           { t: 'p', text: "“I am,” she said, “at cost.”" },
           { t: 'p', text: "At Wes’s elbow, Lincoln’s ears moved. It was the whole of his reaction and he got it back under control at once." },
-          { t: 'p', text: "Reid did not know why it was funny. He laughed anyway, generously, with his head back. He laughed at her jokes on credit, and had never once asked to see the books." }
+          { t: 'p', text: "Reid did not know why it was funny. He laughed anyway, generously, with his head back." }
         ] },
       { tag: 'His way', text: "Say nothing. Let him clap your shoulder.",
         fx: { flag: { doors: 'quiet' }, log: "Wednesday. Three hundred seats. Two coffees." },

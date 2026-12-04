@@ -9,7 +9,7 @@ PART('cut_north', {
     { t: 'p', text: "The fields were black on both sides. The blower was on everything, and the radio was off." },
     { t: 'p', text: "Somewhere past Rensselaer the BlackBerry lit on the passenger seat, beside the notebook. It had found a new tower. It set its own clock back an hour, without being asked, and went dark." },
     { t: 'p', text: "The clock in the dashboard did not. She looked at it. She looked at the road. She did not change it." },
-    { t: 'p', text: "A sign came up, green, for an exit. She had heard the number of it once, on a staircase, in a list of other things. She kept left." },
+    { t: 'p', text: "A sign came up, green, for an exit. She kept left." },
     { t: 'p', text: "There was a sentence. She had had most of it by Lafayette. She said it to the windshield, aloud, at dictation speed, to hear how it ran. Twenty miles on she said it again, and the second time she changed one word." },
     { t: 'p', text: "The notebook rode on the seat beside her, with a card in it folded in thirds." },
     { t: 'card', kind: 'location', text: "Green Bay Road" },
