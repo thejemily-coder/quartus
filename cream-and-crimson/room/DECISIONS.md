@@ -604,4 +604,4 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 
 ### NORA'S CLASS YEAR (locked)
 - Nora is sixteen in fall 2009 and a junior at Carmel High (Class of 2011). She starts college in fall 2011, so she is a college FRESHMAN during Wes and Caroline's JUNIOR year (2011–12). Teddy is eleven in 2009.
-- Which college she goes to is not yet decided.
+- **She goes to IU Bloomington (user).** She's on campus for Wes and Caroline's junior and senior years (2011–13). Run-ins with Wes's girlfriends, the "Caroline at least will be around" line, and her read on Wes and Caroline all happen up close and often, not only on visits. The room decides her dorm, major, Greek or not, her own romantic life, and how much she leans on her brother versus keeping her distance.
