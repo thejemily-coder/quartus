@@ -570,3 +570,8 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
   - Room's choice what it is, consistent with canon (the privacy rule as clarified; the porchSat 'told' road, where Wes pointed Caroline out to Dani on Saturday, is available as fuel).
 - **Romance: Wes/Dani, the Sunday before finals, the LONGEST AND MOST TENDER scene of its kind so far.** Slow, raw, loving. Only she knows, so it reads as goodbye only on a replay.
 - **The Kincaids at IU vs. Kentucky: a REAL SET PIECE.** A full game-day sequence with Jim, Nora and Teddy, and Dani fully part of his family for an afternoon.
+
+## Notes for E3-E7 (user, during S2E02 production)
+- **"Not yet" (E3):** Wes's response is a PLAYER CHOICE among a few responses (e.g. silence, one quiet word, a dry line that gets them both through it). Each is fully written. None of them is a confession; ERA PACING and the crack-night rules stand.
+- **December hookups (E4):** WARM AND FUN. Kind, adult nights with new women who are good company, not medicine. One is fixed on the canon path; the second is a player choice against a night with the floor (as the bible has it).
+- **Christmas gifts, Wes and Caroline (over break):** ONE SMALL GIFT EACH. Inexpensive and specific, something only the other would understand. It says more than it should, and neither of them comments on it. The room places it inside the phone-plus-one-meeting rule (mailed or handed over at the one in-person meeting).
