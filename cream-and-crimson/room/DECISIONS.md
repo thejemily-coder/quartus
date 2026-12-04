@@ -716,3 +716,26 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
   - She genuinely likes Wes but isn't hurt at all.
   - She is happy to be both their friend instead of whatever dating would have become.
 - **Later seasons:** Ruth Ann gets her **own slow-burn romance arc**, on top of other storylines. Wes stays ever protective of her.
+
+### SPRING 2010 TIMELINE: GIRLFRIEND #2 AND THE FORMALS (user). Canon; refines the formal rules above.
+
+**Anchor.** Girlfriend #2's arc is timed to the weeks after Caroline's initiation. The room builds the S3 and S4 calendar from real 2010 dates:
+- initiation, late February to early March;
+- spring break, March 13-21;
+- formals, late March through April;
+- Little 500, April 24.
+
+**Spring break DELAYS the breakup.** Wes and girlfriend #2 get a week of fun at the beach with no Caroline, and she is clearly his girlfriend there.
+- **Breakup 1:** late March.
+- **Make-up, then breakup 2:** early April.
+
+**Formal order. Wes goes to all three.**
+1. **Girlfriend #2's formal comes FIRST.** He is her date; they are still together.
+2. **Lambda Nu's formal is in the middle.** His date is girlfriend #2 (if they're in the make-up window), Ruth Ann, or Whitney, depending on the Ruth Ann timing and the per-formal rules above.
+3. **Caroline's formal comes LAST.** He is Whitney's date. This is the start of Whitney's arc, and they hook up.
+
+The Ruth Ann sequencing rule still holds: nothing with Whitney during the talking stretch, which must fall entirely before or entirely after Whitney.
+
+**Girlfriend #3 may be DOWNGRADED** to a hookup or an extended fling. It depends on how much time is left before the **S4 Wes-Caroline admission, during or at the end of spring finals week** (early May 2010).
+- If she stays a girlfriend, the GIRLFRIEND #3 canon applies: notably different, short-lived, ended by the friendship.
+- Either way, she stays notably different from every girl before her.
