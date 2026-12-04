@@ -54,7 +54,7 @@ PART('feed', {
     { t: 'phone', app: 'fb', owner: 'wes', items: [
       { kind: 'message', from: 'maggie', text: "Mom saw. She’s not going to call till you do. She said to tell you that she’s not going to call till you do. So that’s her calling. Dad tried you last night.", time: 'Today at 8:15am' }
     ] },
-    { t: 'p', text: "Maggie wrote messages the way she wrote orders on a ward, with no greeting and nothing wasted. *So that’s her calling.* He could hear the exact voice. Their mother had dictated it standing up, in her coat, on the way out to first period, and Maggie had typed it in a hallway in Indianapolis between two patients, and not changed a word." },
+    { t: 'p', text: "Maggie wrote messages like a checklist, with no greeting and nothing wasted. *So that’s her calling.* He could hear the exact voice. Their mother had dictated it standing up, in her coat, on the way out to first period, and Maggie had typed it in a hallway in Indianapolis between two lectures, and not changed a word." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'dad', missed: true, items: [] },
     { t: 'p', text: "*Dad. Missed. Mon 7:40 PM.* At twenty to eight last night he had been sitting down at the house, with a bottle. His father did not call to talk. His father had called anyway." },
     { t: 'p', text: "He did not call back. He put his thumb on the name and took it off again. Tomorrow. After the final. There would be time on the nineteenth to say a number of things at a table." },
