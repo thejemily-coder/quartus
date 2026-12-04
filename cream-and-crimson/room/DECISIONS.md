@@ -806,3 +806,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Wes meets girlfriend #2 around then: late January, at a Lambda Nu exchange or mixer, while she is a new pledge just after Bid Day.
   - The Immy talking phase and hookup(s) run from the return to campus through mid-January. They're done before he meets girlfriend #2.
   - Girlfriend #2 and Wes are newly dating by Feb 14.
+
+### WES LIVES IN THE LAMBDA NU HOUSE, SOPHOMORE AND JUNIOR YEARS (user)
+- Wes lives in at Lambda Nu for sophomore and junior years.
+- Caroline's presence there grows steadily all through freshman spring. Once he lives in, she is there constantly, which feeds the girlfriend frictions and the "fraternity treats Caroline like his girlfriend" canon.
+- **ROOM NOTE (sealed; never tell the user):** this must survive whatever the sealed house/land-deal track does. If the chapter's physical house changes, "the Lambda Nu house" means wherever the chapter lives. Reconcile in the S3+ bibles without surfacing the sealed outcome.
+- Senior year housing: the room decides.
