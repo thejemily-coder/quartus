@@ -1,0 +1,106 @@
+# Canon save after S2E02 (read from the shared DB, saves/canon, version 9892)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07, s1e08, s1e09, s1e10, s2e01, s2e02
+
+## S2E02 choices (in order)
+- `e2m1_line` (cold_open) option 0 [Straight]: “You asked. You’re going. That’s the opposite of the form.”  — log: None
+- `e2c1_colin` (colin_room) option 0 [Open it a crack]: “There was a juvenile matter. It’s sealed. I answered the way I was told the law lets me. I can’t say more, and it isn’t only mine.”  — log: Monday. A legal pad. A word in Latin.
+- `e2c2_chapter` (chapter_fourteen) option 0 [Stand up]: “Yield me the floor.”  — log: Monday night. Thirty men. You stood up.
+- `e2m2_table` (tilt) option 0 [As told]: Stay in the chair.  — log: None
+- `e2c3_draft` (wells_nine) option 0 [Whose it is]: “It’s Owen’s. He said ask him in January. So it’s January.”  — log: Tuesday. Bonds. A word in Old French. An offer.
+- `e2c4_counsel` (dani_wed) option 0 [You first]: “Yes. You first. Before my mom.”  — log: Wednesday. Rain. Three questions on a pink slip.
+- `e2m3_ice` (ice_walk) option 1 [Plain]: “Can I walk you home?”  — log: None
+- `e2c5_oslo` (oslo_tanner) option 1 [Answer him]: “I think it’s true and he’s also good. Both.”  — log: None
+- `e2c6_tanner` (oslo_tanner) option 0 [Heard]: “I heard it. All of it. Now stop carrying things for people, Tanner. Me included.”  — log: Thursday. He said half. You let him put it down.
+- `e2c7_brick` (saturnalia) option 0 [On him]: “It’s on him. You tried to wave him off.”  — log: None
+- `e2c8_truth` (saturnalia) option 1 [The futon]: “The best thing I did this semester was carry half a futon up five flights of stairs.”  — log: Friday. A red cap. Half a futon.
+- `e2m4_roster` (kincaids_am) option 2 [Hang back]: Let Dani ask. Stay back with Nora.  — log: Saturday. Fee Lane. Kentucky, by height.
+- `e2c9_nora` (after_game) option 0 [Promise]: “I’m not going to.”  — log: Saturday. Ninety to seventy-three. A green sticker.
+- `e2c10_letter` (after_game) option 0 [Tell him]: “Dad. Before you get in. There’s a letter at the house.”  — log: Saturday. A parking lot. Three sentences.
+- `e2m5_january` (burner) option 0 [Hold the date]: “January. I’ll be standing there. I said so.”  — log: None
+- `e2m6_fourth` (dani_sun) option 0 [Ask]: “Did you ever finish counting? The fourth one.”  — log: None
+- `e2c11_three` (dani_sun) option 0 [Say it]: “I love you.”  — log: Sunday. All day. Three words.
+- (event) {"ended": true, "ep": "s2e02", "summary": "Seven days. One word in Old French. Thirty men. Minute fourteen. Seventy-four to sixty-four. One button. Three questions on a pink slip. Four blocks of ice. Half. A red cap. A wreath. One whole song. Ninety to seventy-three. A green sticker. All day. MON."}
+
+
+## Stats (end of S2E02; S2 caps: romance 20, others 15, wes.want -8..+8)
+- brandi.read: 2
+- brick.interest: 7
+- caroline.bond: 10
+- caroline.jealous: 4 (was 3)
+- caroline.ledger: 2
+- caroline.paid: 1
+- caroline.seen: 1
+- caroline.tension: 10
+- caroline.trust: 11 (was 10)
+- case.owen: 10
+- cole.thaw: 5
+- colin.bond: 9 (was 8)
+- dani.bond: 11 (was 10)
+- dani.trust: 13 (was 11)
+- drew.bond: 3
+- fatherSon: 10 (was 9)
+- hannah.bond: 11
+- hannah.line: 10
+- isaiah.bond: 8 (was 7)
+- julie.trust: 2
+- lambda.standing: 8 (was 6)
+- lincoln.bond: 7
+- lot.odds: 6
+- nora.trust: 9
+- otr.played: 6
+- owen.trust: 6
+- ray.respect: 2
+- reid.radar: 6
+- ruthann.bond: 7 (was 6)
+- strickland.grudge: 13 (was 11)
+- sully.bond: 11 (was 10)
+- tack.bond: 11 (was 10)
+- tanner.bond: 3 (was 1)
+- teo.bond: 6
+- wes.asks: 14 (was 13)
+- wes.belief: 0
+- wes.exposure: 12 (was 10)
+- wes.grades: 6
+- wes.politics: 1
+- wes.rep: 3
+- wes.temper: 2
+- wes.temperFloor: 2
+- wes.want: 6 (was 5)
+- whitney.interest: 6
+
+## Flags new or changed in S2E02
+- abeyance: true (NEW)
+- brickBlown: true (NEW)
+- brickOwn: "him" (NEW)
+- burnerSeen: true (NEW)
+- button: true (NEW)
+- chapter: "said" (NEW)
+- colinAsk: "sealed" (NEW)
+- colinToldJanuary: true (NEW)
+- counsel: "first" (NEW)
+- daniCrowned: true (NEW)
+- draft2: "owen" (NEW)
+- draftOffered: true (NEW)
+- fourth2: "asked" (NEW)
+- greenSticker: true (NEW)
+- heardGoose: true (NEW)
+- iceOffer: "plain" (NEW)
+- isaiahCleared: true (NEW)
+- jimKnowsLetter: true (NEW)
+- lastTime: true (NEW)
+- leakKnown: "half" (NEW)
+- letterJim: "told" (NEW)
+- line: "straight" (was "answered")
+- monFour: true (NEW)
+- noraMess: "wont" (NEW)
+- oslo: "answered" (NEW)
+- roster: "back" (NEW)
+- ruthIce: true (NEW)
+- saturnalia: true (NEW)
+- strickSeen1: true (NEW)
+- sullyDown: true (NEW)
+- sunday: "said" (NEW)
+- table: "chair" (NEW)
+- tanner: "heard" (NEW)
+- truth: "futon" (NEW)
