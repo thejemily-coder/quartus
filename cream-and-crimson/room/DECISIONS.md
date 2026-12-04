@@ -654,3 +654,11 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
   - They have a lot of fun, both in bed and arguing about history, but it never quite becomes a relationship. In the earlier window it just doesn't develop. In the later one she is all too aware of Caroline Whitlock.
   - Later rooms: Immy's talking phase doesn't change the "FOURTH girl" line's count (Dani, Hannah, girlfriend #2, Ruth Ann). Immy never got that far, and Wes's line can say so if needed.
   - Break texting must not crowd the Caroline calls or Chicago. Keep it light: a few texts per episode at most.
+
+### SPRING 2010 DIRECTION (user, Q&A during S2E04 production)
+- **Spring break (mid-March 2010): Lambda Nu beach trip** (Panama City Beach or similar).
+  - If Wes is dating girlfriend #2 then, she and some of her pledge sisters go to the same spot and everyone parties together.
+  - If they aren't together yet, or have already broken up, Wes parties hard with Lambda Nu and hooks up with other girls there. The cheating rule still holds.
+- **Little 500 (April 2010): Wes is a spectator.** Little 5 weekend is a social set piece: the race in the background, the drama off the track.
+- **Girlfriend #2 leans warm, small-town Indiana:** easygoing, kind, uncomplicated, easy to love, so the breakups hurt. The room still invents her name, house, hometown and voice. Girlfriend #3 must be built to differ from her (per GIRLFRIEND #3).
+- **Screen time beyond Wes and Caroline in spring:** the writers' room decides what best serves the stories it's telling (friends' arcs, Caroline's sorority world, the house war and mystery, families).
