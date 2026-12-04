@@ -540,3 +540,8 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - Girlfriend #2's two-breakup arc may run into S4. Confirmed.
 - Later girlfriends (#3 onward) tend to last SHORTER. Caroline is no longer inhibited by pledgeship, and the codependent "friendship" keeps growing, so each new relationship runs into it faster.
 - This still sits inside the CHEATING RULE and ERA PACING (no kiss until sophomore year; no cheating until the secret era).
+
+## CHEATING RULE: the kiss era (user clarification)
+- Wes and Caroline's kissing (sophomore year, per ERA PACING) can, and likely does, happen while Wes is in one of his separate relationships. They are not caught. That relationship still ends over how close they are, not over the kissing.
+- This is consistent with the CHEATING RULE: Caroline is the exception, so kissing her is how Wes first crosses the line. From then on, the rule's later clause applies: he may cheat with others when he's hurting over Reid.
+- Freshman-year girlfriends (#2, #3) come before the kiss era, so nothing physical with Caroline happens during them.
