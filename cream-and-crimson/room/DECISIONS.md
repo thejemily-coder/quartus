@@ -780,3 +780,19 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Lincoln at the Kincaids': both.**
   - Ellen adopts him; by Christmas he's effectively a Kincaid (stocking, whiteboard line, the room's details).
   - He still sees what the family doesn't say, and says one true thing.
+
+### BACK HALF OF S2 + S3 DIRECTION (user, Q&A during S2E05 production)
+- **Christmas gifts (S2):** Wes and Caroline exchange gifts that are SMALL, PERFECT, PRIVATE, and saved for their lone in-person meet-up during break.
+  - The room uses the bible's existing break meeting for this. If none fits, it places exactly one, consistent with the sealed plan.
+  - Never mentioned to anyone else. Buying or choosing a gift can be seeded earlier, unexplained.
+- **The S3 hookup before girlfriend #2 is IMMY:** their break texting turns into the "talking" phase plus a hookup or two before girlfriend #2.
+  - It never becomes a relationship. It just doesn't develop, per IMMY AFTERWARD.
+  - The Valentine's Day and girlfriend-#2 timing must leave it fully over before girlfriend #2 starts (CHEATING RULE).
+- **Valentine's Day 2010 (Sunday, Feb 14; early in Caroline's pledgeship) is a REAL SET PIECE.**
+  - Reid does something perfect and public for Caroline.
+  - Wes gets something small and private from her (a Desk item or the like).
+- **Caroline's pledgeship: Wes is her SECRET LIFELINE.** Late calls, a library table, covering for her, all without her house noticing. This sits within WHEN THE FRIENDSHIP GOES PUBLIC and the monitored-pledge constraints.
+- **Caroline's Bid Day (S3 opener): both beats.**
+  - Wes watches from the Lambda Nu porch as she runs home in the new letters, Reid's arms first, and keeps his face still.
+  - She texts the desk first anyway, before she calls her mother.
+- **Dani in S3:** focused on herself (money, school, mock trial). She doesn't date anyone until sophomore year, though she likely has a later-spring hookup off-screen. She still stays angry at Wes, turning to pity, through girlfriends #2 and #3, and the sparing runs until she ends it.
