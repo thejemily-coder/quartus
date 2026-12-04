@@ -1,0 +1,31 @@
+PART('cut_street', {
+  title: "The Length of a Breath",
+  location: "Zeta Chi · the dining room, the side door, the lot",
+  time: 'Tue Dec 15, 2009 · 1:31 AM',
+  pov: 'caroline',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Zeta’s dining room had one lamp lit, at the far end of the long table. Reid was asleep under it with his cheek on a marketing binder and a highlighter uncapped in his hand. It had drawn a yellow line down the page and off the edge." },
+    { t: 'p', text: "She had been there since nine. He had asked her to quiz him, and then he had asked her to stay." },
+    { t: 'p', text: "She took the highlighter out of his fingers and capped it. She lifted his coat off the next chair and laid it over his shoulders. He came up about an inch." },
+    { t: 'p', text: "“Stay, Care.”" },
+    { t: 'p', text: "“You have a nine o’clock. Sleep.”" },
+    { t: 'p', text: "She bent and put a kiss on his hair, the way one initials a page. He was asleep before it landed. Her hand was on his shoulder, pleasantly placed. She looked at it there, and removed it." },
+    { t: 'p', text: "The side door let her out under the eave. She had her keys in her glove before the latch caught. The Saab stood where she had left it at nine, under the lot’s one sodium light. She put her hand on the door handle." },
+    { t: 'p', text: "Across Jordan there was a boy on the limestone steps. His head was down. A bulldog lay across his boots. It was past one in the morning, in December, in finals week, and he had no hat on." },
+    { t: 'p', text: "She knew the shoulders. On Friday she had seen them through a window, under a ridiculous cone." },
+    { t: 'p', text: "A man stood in the doorway behind him in his socks. He bent and took a bottle off the step. He said something short. Then he took the dog as well, and the door closed." },
+    { t: 'p', text: "She stood there for the length of one breath. In: the cold went to her back teeth. Out: a cloud that hung in the sodium light and went nowhere." },
+    { t: 'p', text: "She went over what she had. Last Tuesday he had sat in a heated room on the fourth floor of Wells and been all right about a word, in front of two people and a basketball game. He was not being all right now. That was the whole of it. It was a pair of shoulders across a street. One did not print from that, and one did not guess from it either." },
+    { t: 'p', text: "A sentence offered itself, in the desk’s voice. *An item has not been filed.* She distrusted it at once. It was too tidy, and the desk was closed." },
+    { t: 'p', text: "He stood up. He swayed, and got it back, and went down the walk with both hands in his pockets. At the sidewalk he turned north." },
+    { t: 'p', text: "She had a rule for this street, and she kept it to the square. She might cross it and stand outside. She might not be a regular. She had a rule for January. She had been in the column once, and once was the allowance." },
+    { t: 'p', text: "The handle was cold through the glove. He had reached the end of the block." },
+    { t: 'p', text: "She opened the car door." },
+    { t: 'p', text: "The engine turned twice and caught. The headlights came on, one white and one yellow. The Saab backed out from under the light and went north on Jordan at the speed of a person walking." },
+    { t: 'p', text: "In an upstairs window of the house behind her, lit, there was a face. Jimmy Calloway had a flash card in his hand. He watched the car as far as the bend. He looked down at the dining-room window, where a boy was asleep under a coat. Then he looked at his flash card. On the back steps below him, under the eave, a pledge on lot hours with a clipboard on his knee wrote something down." },
+    { t: 'p', text: "Caroline did not see either of them." },
+    { t: 'set', fx: { flag: { jimmySaw: true } } }
+  ],
+  next: 'fee_lane'
+});

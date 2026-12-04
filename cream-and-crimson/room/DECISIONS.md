@@ -614,3 +614,12 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
   - This overrides bible E3 Act III's "he says Dani was right about one thing and does not say which". Keep "no confession, and no acknowledgment of one": he reports, he doesn't admit, and she doesn't ask whether it's true.
   - Caroline hears it, says nothing clever, and says nothing about herself (as in the bible). The almost-kiss and "Not yet" come AFTER she has heard it. That's what makes them land, and it's what he turns over all Christmas break.
   - In Caroline's 4:55 AM cutaway, Ruth Ann's "Are you?" lands on top of what she heard. Still no interior statement that gives away leads §10.
+
+### CHRISTMAS BREAK: THE KINCAIDS READ WES AND HANNAH (user, for E4–E8)
+- **Wes doesn't tell his parents why Dani ended it.** At most he gives them the plain fact ("She ended it"). He never mentions Caroline's name, and never says "she thinks I'm in love with" anyone.
+- **The family reads Hannah instead.** Whenever Wes and Hannah spend time together in Carmel over break, especially a lot of it, soon after the breakup, the Kincaids draw their own conclusions:
+  - One or both parents wonder whether HANNAH was the reason Dani ended it, and whether Wes and Hannah are back together.
+  - Nora most likely wonders the same, and is the one most likely to say it out loud.
+  - Each reads it in their own register: Ellen's careful questions, Jim's hypotheticals that see through things, Nora's bluntness.
+- **They're wrong, and that's the irony.** The player knows the real name, and Wes can't correct them without saying it. The room decides how often this comes up, who asks, and what Wes answers. Default: he denies the reunion truthfully and lets the "was it Hannah" question go unanswered, or deflects it.
+- **Fit with the plan:** use this wherever the season plan already puts Wes and Hannah together in Carmel. It doesn't add Hannah scenes beyond the plan, and it doesn't touch the CHEATING RULE or Hannah's own arc.
