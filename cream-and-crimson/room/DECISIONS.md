@@ -535,3 +535,8 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 
 ## SEASON 1 PLAYFEEL (user)
 - The user likes how the game plays as it is (length, choices, phone and Facebook screens, recaps). Keep the format.
+
+## GIRLFRIEND #2 TIMING + LATER GIRLFRIENDS (user)
+- Girlfriend #2's two-breakup arc may run into S4. Confirmed.
+- Later girlfriends (#3 onward) tend to last SHORTER. Caroline is no longer inhibited by pledgeship, and the codependent "friendship" keeps growing, so each new relationship runs into it faster.
+- This still sits inside the CHEATING RULE and ERA PACING (no kiss until sophomore year; no cheating until the secret era).
