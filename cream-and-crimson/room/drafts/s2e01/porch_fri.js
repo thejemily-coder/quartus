@@ -21,7 +21,7 @@ PART('porch_fri', {
     { t: 'p', text: "Reid Halloran was at the door of the first bus. He was in a tuxedo that fit him the way clothes fit people who have never once bought anything off a rack, and he was handing people up. Then his hand was at the small of a back in a camel coat. She had carried the coat all the way over and put it on at the curb. The coat went up the steps and did not turn around. Wes saw the back of her head, and then the bus door." },
     { t: 'if', cond: "f.secondNo === 'sent'", then: [
       { t: 'p', text: "Reid looked over at the porch. Usually he gave the porch the big wave, both arms, a man greeting a rival team. He didn’t tonight. He lifted two fingers off the bus rail, level, and held them there a second. It was a sober little gesture, a nod between two men who had done some piece of business." },
-      { t: 'p', text: "He had it with him. Wes could tell by the two fingers. Somewhere on Reid Halloran, between the studs and the cummerbund, there was a sentence with Wes’s no in it, folded small to be handed over at a bar, and the boy carrying it thought it was about a bet." }
+      { t: 'p', text: "He had it with him. Wes could tell by the two fingers. Somewhere on Reid Halloran, between the studs and the cummerbund, there was a sentence with Wes’s no in it, and the boy carrying it thought it was about a bet." }
     ] },
     { t: 'if', cond: "f.secondNo === 'mailman'", then: [
       { t: 'p', text: "Reid saw the porch and gave it the big wave, both arms over his head, like a man bringing in a plane. Then he cupped his hands and shouted across four lanes of Jordan Avenue." },
@@ -48,7 +48,7 @@ PART('porch_fri', {
     { t: 'p', text: "“Nothing you’ll see.”" },
     { t: 'p', text: "Herman B stood up in his wrong-colored scarf and barked once at the place where the buses had been. Then he lay back down, as if he had said what needed saying." },
     { t: 'p', text: "Wes’s phone went in his coat pocket." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'dani', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
       { from: 'dani', text: 'desk til 11. theres a girl down here w a FERRET. come sign for it. for security.', time: '5:56 PM' }
     ] },
     { t: 'p', text: "He read it twice, the second time for the capitals. Then he went down the steps two at a time, past the dog, and up Jordan toward Briscoe, toward a desk with a cup of ice on it and a girl behind it who had never once in her life let anybody sign for anything without reading it first." }

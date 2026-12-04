@@ -15,12 +15,12 @@ PART('porch_sat', {
     { t: 'p', text: "Forty heads faced front. It was like watching a field of something turn in the wind." },
     { t: 'p', text: "“They are not permitted to see us,” said Lincoln, writing. “We are a solar eclipse.”" },
     { t: 'p', text: "Herman B lay across the top of the steps with his chin over the edge. Behind the screen door Tack sat in the front hall with a geology text open on one knee, and turned a page about once per column." },
-    { t: 'p', text: "Across the street the white house was shut. Every curtain was drawn, upstairs and down; forty men were sleeping off a ballroom in Indianapolis. The Tahoe was back in the lot, parked straight. Nobody was on that porch. Wes looked. That was all there was to look at." },
+    { t: 'p', text: "Across the street the big brick house was shut. Every curtain was drawn, upstairs and down; forty men were sleeping off a ballroom in Indianapolis. The Tahoe was back in the lot, parked straight. Nobody was on that porch. Wes looked. That was all there was to look at." },
     { t: 'card', kind: 'time', text: "12:40 PM" },
     { t: 'p', text: "Dani came up the walk from the bus stop in the Bears fleece, with her brother’s Carhartt over it and a Big Gulp in one fist. It was all ice. Her other hand was already out for his gloves." },
     { t: 'p', text: "“I’m using those.”" },
     { t: 'p', text: "“For now.”" },
-    { t: 'p', text: "“I’m on at four. I come to see the rich girls get graded.” She had ridden the campus bus around the long way to do it. She stepped over the dog, said “Sir” to him, and sat down on the top step on the right, because that was the side with nobody on it. A week and a half ago, at one in the morning, that side had been sat on for twenty minutes. It was a pine board. It had been painted gray at least twice. She set the Big Gulp on it." },
+    { t: 'p', text: "“I’m on at four. I come to see the rich girls get graded.” She had ridden the campus bus around the long way to do it. She stepped over the dog, said “Sir” to him, and sat down on the top step on the right, because that was the side with nobody on it. Two weeks ago, at one in the morning, that side had been sat on for twenty minutes. It was a pine board. It had been painted gray at least twice. She set the Big Gulp on it." },
     { t: 'p', text: "“Ms. Castellano,” said Lincoln. “For the archive.”" },
     { t: 'p', text: "“You want my good side, Lincoln, it’s all of ’em.” She gave him the left one. Then she watched the street for a while with her elbows on her knees. She had worked a desk since August and she knew a line when she saw one." },
     { t: 'p', text: "“Dani,” said Gabe. “Is it a draft if you volunteer?”" },
@@ -59,7 +59,7 @@ PART('porch_sat', {
           { t: 'p', text: "“’Course she did.” Dani kept her eyes on the coat a second longer than he had. It was most of a block off now, small, still level. “That’s a hard way to walk. I’d have looked. I’d have *waved.* I’d have got kicked out by the second house.”" },
           { t: 'p', text: "“The first.”" },
           { t: 'p', text: "“Second. I’d want the sandwiches.”" },
-          { t: 'p', text: "She was easy. He had told her before she had to wonder, and it had cost nothing. It had been about the right size for what it was." }
+          { t: 'p', text: "She was easy. He had told her before she had to wonder, and it had cost nothing." }
         ] },
       { tag: 'Keep it', text: "Say nothing. Watch the column go.",
         fx: { stat: { 'dani.trust': -1 }, flag: { porchSat: 'quiet' }, log: "Saturday. A porch. One coat that wasn’t black." },
@@ -67,7 +67,7 @@ PART('porch_sat', {
           { t: 'p', text: "He said nothing. The column went on up the block." },
           { t: 'p', text: "She waited the length of four girls passing. Nothing came." },
           { t: 'p', text: "“Okay,” she said, to the street. It was his word, and she said it his way. Then she drank what had melted." },
-          { t: 'p', text: "It was a small thing. He told her things; it was what he did, by the hour, about staircases and trophy rooms and twenty minutes on these steps. She had had far bigger ones off him than a coat, and filed them. She filed this. Gabe asked the porch at large whether a rule you kept perfectly was still a rule or had become a preference, and Lincoln said it had become a habit, and Dani said it had become her *nerves*, Gabe, and the street went on." }
+          { t: 'p', text: "He told her things; it was what he did, by the hour, about staircases and trophy rooms and twenty minutes on these steps. She had had far bigger ones off him than a coat, and filed them. She filed this. Gabe asked the porch at large whether a rule you kept perfectly was still a rule or had become a preference, and Lincoln said it had become a habit, and Dani said it had become her *nerves*, Gabe, and the street went on." }
         ] },
       { tag: 'Hold her', text: "“Come here.” Arm round her; pull her in against the cold.",
         fx: { flag: { porchSat: 'held' }, log: "Saturday. A porch. One coat that wasn’t black." },
@@ -94,7 +94,7 @@ PART('porch_sat', {
     { t: 'p', text: "He heard her go down the hall. He heard her find the kitchen, and Drew Lindquist say that it was a family recipe, and Dani ask whose family, because it wasn’t one that ate." },
     { t: 'p', text: "The lunch hour took the street away. For most of an hour there was nobody on either sidewalk, and Jordan was only an avenue with houses on it. Gabe went in. Lincoln went in after him to photograph the chili. The argument in the kitchen had got as far as cumin, and Dani was winning it." },
     { t: 'p', text: "It was half past two when the columns came back. They had been sorted again somewhere, and they came from the Third Street end this time, so that the second pass went down the far sidewalk, under Zeta’s shut curtains." },
-    { t: 'p', text: "The camel coat was in it. It was smaller across four lanes. It had a tote on its shoulder now, which it had not had an hour and a half ago. Its eyes were on the sidewalk." },
+    { t: 'p', text: "The camel coat was in it. It was smaller across four lanes. It had a tote on its shoulder now. Its eyes were on the sidewalk." },
     { t: 'p', text: "He was alone on the step. There was nobody to tell and nobody to hold, and nothing whatever to decide. So he looked. He looked for the whole block, to where the column bent out of sight at the corner, and not once did the coat turn its head." },
     { t: 'p', text: "Then he stopped. Nobody made him. He picked the dog’s bowl up off the boards and took it in through the screen door, past Tack, who did not look up, and down the hall past the noise about cumin. He stood at the kitchen sink and ran the water." }
   ],

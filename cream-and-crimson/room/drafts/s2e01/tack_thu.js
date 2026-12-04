@@ -31,7 +31,7 @@ PART('tack_thu', {
       { t: 'p', text: "“Man gives you a deadline, you answer it or you tell him it ain’t one. You don’t just stand there.”" },
       { t: 'p', text: "He held the towel out. Wes took it." },
       { t: 'p', text: "“You stood in a trophy room and said no,” Tack said. “I know you can do it. So what was this morning?”" },
-      { t: 'p', text: "Wes looked at the towel. He had had eleven hours since the steps to find the answer, in two lectures and a lab and the walk to this kitchen, and he had not found it." },
+      { t: 'p', text: "Wes looked at the towel. He had had all day since the steps to find the answer, in two lectures and a lab and the walk to this kitchen, and he had not found it." },
       { t: 'p', text: "“I don’t know,” he said. “I don’t have it.”" },
       { t: 'p', text: "“Well,” said Tack. “Find it by tomorrow.” He picked the pot up again." }
     ] },

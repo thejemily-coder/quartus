@@ -1,11 +1,11 @@
 PART('shore', {
   title: "The Situation",
   location: "Briscoe Quad · the 4 North lounge",
-  time: 'Thu Dec 3, 2009 · 9:55 PM',
+  time: 'Thu Dec 3, 2009 · 10:04 PM',
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "At five to ten on Thursday the lounge television was on MTV. That had taken a vote. The lounge had never before agreed on a channel that was not a game, and it had agreed on this one because Naveen had read the floor a press release in a newscaster voice, and because it was dead week in four days and nobody could face a book." },
+    { t: 'p', text: "At four minutes past ten on Thursday the lounge television was on MTV. That had taken a vote. The lounge had never before agreed on a channel that was not a game, and it had agreed on this one because Naveen had read the floor a press release in a newscaster voice, and because it was dead week in four days and nobody could face a book." },
     { t: 'p', text: "The show was about a house at a beach in New Jersey. Eight strangers were being moved into it. One of them did not appear to own a shirt that stayed down." },
     { t: 'p', text: "The couch had Juice, Teo and Naveen on it, in that order. Juice had his glasses off, which he did for parties. He had been transfixed since the first shot of the telephone, which was shaped like a duck." },
     { t: 'p', text: "“This is it,” Juice said. “This is the American college movie. They moved it to a beach and removed the college.”" },

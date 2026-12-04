@@ -1,12 +1,12 @@
 PART('clinic', {
   title: "Reservations",
-  location: "IU Health Center · the lobby, the vending alcove",
+  location: "The H1N1 clinic · the lobby, the vending alcove",
   time: 'Wed Dec 2, 2009 · 1:10 PM',
   pov: 'wes',
   heat: 0,
   blocks: [
     { t: 'set', fx: { cast: { priya: { name: 'Priya', role: 'Second-year nursing student · the H1N1 clinic', bio: '“I’m the adult. Barely.” Runs two folding tables and a line of forty. Laughs like somebody opening a window.' } } } },
-    { t: 'p', text: "The Health Center lobby had been cut in half for the day with stanchions and blue tape. At the far end stood two folding tables under a laser-printed sign, *H1N1 — RESERVATIONS ONLY,* and a line of students holding printouts. Each one stood a little apart from the next, as if the thing were already catching. There was a pump of hand sanitizer on every flat surface." },
+    { t: 'p', text: "The lobby had been cut in half for the day with stanchions and blue tape. At the far end stood two folding tables under a laser-printed sign, *H1N1 — RESERVATIONS ONLY,* and a line of students holding printouts. Each one stood a little apart from the next, as if the thing were already catching. There was a pump of hand sanitizer on every flat surface." },
     { t: 'p', text: "At the first table, with a clipboard and a yellow highlighter, sat Ruth Ann Yoder, in the cream cardigan, with her hair pinned up. She was checking names against a list with one finger. The finger moved for every letter." },
     { t: 'p', text: "At the second table, with a stack of forms and a box of pens, sat Hannah Reyes. She had the ponytail and the Garmin, and her hands were chapped red at the knuckles from a semester of washing them to a standard. She looked up once when he came in, at him and then at who was with him, and went back to the forms. It was triage, and it took her a second and a half." },
     { t: 'p', text: "Running both tables was a second-year in navy scrubs, with a lanyard so full of pins that it clicked when she turned." },
@@ -33,7 +33,7 @@ PART('clinic', {
         fx: { stat: { 'ruthann.bond': 1 }, flag: { clinicLine: 'quiet' }, log: "Wednesday. A list. A sentence nobody asked for." },
         blocks: [
           { t: 'p', text: "“She told you twice,” Wes said. “It’s the same list both times.”" },
-          { t: 'p', text: "He said it to the junior’s shoulder, at the volume you use in a library. He did not look at the table." }
+          { t: 'p', text: "He said it to the junior’s shoulder, at the volume you use in church. He did not look at the table." }
         ] },
       { tag: 'Sir', text: "“Sir. Friday morning. She said when. I’d write it down.”",
         fx: { stat: { 'ruthann.bond': 1 }, flag: { clinicLine: 'sir' }, log: "Wednesday. A list. A sentence nobody asked for." },
@@ -60,9 +60,9 @@ PART('clinic', {
     { t: 'p', text: "“That’s for security.”" },
     { t: 'p', text: "She did not know what that meant. She entered it anyway, in the margin, in pencil." },
     { t: 'p', text: "Priya had come back with the gloves in time for the end of it, and she laughed. It was a big easy laugh, and that whole end of the lobby got lighter." },
-    { t: 'p', text: "“*I had it, but I noticed.* Yoder. That is the most romantic thing I have ever heard you say to a clipboard.”" },
-    { t: 'p', text: "Ruth Ann’s ears went red. It happened at the laugh. Wes was already being waved along, and she had not looked his way once. She looked at Priya’s lanyard, pin by pin. Then she looked down at the list." },
-    { t: 'p', text: "“The clipboard and I are not courting,” she said, a half-second late." },
+    { t: 'p', text: "“*I had it, but I noticed.* Yoder. I’m putting that on a mug.”" },
+    { t: 'p', text: "Wes was already being waved along, and she had not looked his way once. She looked at Priya’s lanyard, pin by pin. Then she looked down at the list." },
+    { t: 'p', text: "“It is a clipboard,” she said, a half-second late." },
     { t: 'p', text: "Priya laughed again, and went off down the line calling for IDs." },
     { t: 'p', text: "His shot was at a screened station, from a staff nurse he did not know. She took the left arm because he said left. It was ten seconds. The Band-Aid had a cartoon pig on it, pink, with a thermometer in its mouth." },
     { t: 'p', text: "“Somebody ordered those as a joke,” the nurse said. “Now we have four thousand.”" },
@@ -82,7 +82,7 @@ PART('clinic', {
     { t: 'p', text: "“Loud.”" },
     { t: 'p', text: "“Good.” The machine dropped a bag of pretzels into the tray. She did not bend for it yet." },
     { t: 'p', text: "“Marcus and I are done. Don’t make a face. It was a clean break. He’s a clean-break person.”" },
-    { t: 'p', text: "She gave him the rest like a chart, with the times in it. It was the Sunday of break. It was on the phone. It took eleven minutes, and she had stood in her parents’ garage for it, beside the refrigerator with the Capri Suns." },
+    { t: 'p', text: "She gave him the rest like a chart, with the times in it. It was the Sunday of break. It was on the phone. It took four minutes, and she had stood in her parents’ garage for it, beside the refrigerator with the Capri Suns." },
     { t: 'p', text: "“He took four days to text me after court. I counted the four days. Then I noticed I wasn’t mad, and that was the answer.”" },
     { t: 'choice', id: 'e1c7_hannah', style: 'dialogue', prompt: "*She told you not to make a face.*", options: [
       { tag: 'Ask', text: "“Are you okay?”",

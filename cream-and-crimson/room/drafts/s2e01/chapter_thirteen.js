@@ -68,7 +68,6 @@ PART('chapter_thirteen', {
     { t: 'p', text: "“The chair doesn’t recognize spiritual delegates. Sit down.”" },
     { t: 'p', text: "Gabe Ostrowski took the negative from his folding chair without getting up, which was a rhetorical choice. “If a thing you won’t say is a lie,” he said, “then the Fifth Amendment is perjury. And then the whole Bill of Rights is a fraud, and Madison was a liar, and we should all go home.”" },
     { t: 'p', text: "It went on like that for a while, the way it did on Mondays, loud and happy and only half about the thing. Somebody said *omission.* Somebody said *spin.* Drew said that in finance it was called *disclosure policy* and it had a whole department. Brick sat on the back stairs with his whistle in his fist and said nothing, which on Brick looked like a medical event." },
-    { t: 'p', text: "Wes had an opinion. He found that it had been waiting in there since October, fully formed, and that he did not like how quickly it came to the front." },
     { t: 'p', text: "Colin had been watching the pledge wall the way a teacher watches the back row. He lifted the mallet and pointed it." },
     { t: 'choice', id: 'e1m2_resolved', style: 'dialogue', prompt: "*“The chair recognizes the pledge from Carmel, who has opinions and hides them.”*", options: [
       { tag: 'Negative', text: "“Negative. A thing you won’t say is a door you haven’t opened. A lie is a door you painted shut.”",

@@ -53,19 +53,19 @@ PART('wells_eight', {
     { t: 'p', text: "Lincoln looked up. He looked at her, and then at Wes, and then at the supplement, in case the item was in it. Nobody helped him." },
     { t: 'choice', id: 'e1c4_unanswered', style: 'dialogue', prompt: "*Friday, 3:00 a.m. Eleven readings. She is asking in front of a witness, which means she is not really asking.*", options: [
       { tag: 'Say why', text: "“It didn’t need one.”",
-        fx: { stat: { 'caroline.trust': 1 }, flag: { unanswered: 'why' }, log: "Tuesday. Nine o’clock, amended. An item, and six words." },
+        fx: { stat: { 'caroline.trust': 1 }, flag: { unanswered: 'why' }, log: "Tuesday. Nine o’clock, amended. An item, and an answer." },
         blocks: [
           { t: 'p', text: "“It didn’t need one,” Wes said." },
           { t: 'p', text: "Her pencil stopped. It did not lift. It stood where it was, on the *4* of 13-4, for about as long as it takes to read a sentence twice." },
           { t: 'p', text: "“No.”" },
-          { t: 'p', text: "She said it to the paper. It was not a concession, and it was not for him. She was agreeing with a document, as she would have agreed that a column footed. It had not needed one. The pencil went on." },
+          { t: 'p', text: "She did not look up. It was not a concession, and it was not for him. She was agreeing with a document, as she would have agreed that a column footed. It had not needed one. The pencil went on." },
           { t: 'p', text: "“Thirteen-four. A warranty. Mr. Zhou, you’re the manufacturer.”" },
           { t: 'p', text: "“I am always the manufacturer. It is the family business.” Lincoln had not picked his pen back up. “There was an item?”" },
           { t: 'p', text: "“There was. It’s been reconciled.”" },
-          { t: 'p', text: "That was the whole of it. He had read the thing on a car trunk in a driveway, and on a top bunk, and at a stoplight on State Road 37 with Isaiah asleep against the glass. It had been closed in a library in under ten words, with all its edges on, by a person who had not looked up. He understood that he had been thanked. He picked up his own pencil." }
+          { t: 'p', text: "That was the whole of it. It had been closed in under ten words, with all its edges on, by a person who had not looked up. He picked up his own pencil." }
         ] },
       { tag: 'Apologize', text: "“That’s mine. I should have. I’m sorry.”",
-        fx: { flag: { unanswered: 'sorry' }, log: "Tuesday. Nine o’clock, amended. An item, and six words." },
+        fx: { flag: { unanswered: 'sorry' }, log: "Tuesday. Nine o’clock, amended. An item, and an answer." },
         blocks: [
           { t: 'p', text: "“That’s mine,” Wes said. “I should have. I’m sorry.”" },
           { t: 'p', text: "“Don’t.”" },
@@ -78,7 +78,7 @@ PART('wells_eight', {
           { t: 'p', text: "He had carried an apology up three flights for a thing that had never been a debt. She had declined delivery. It was, he thought, about the kindest way there was of being told you had the wrong form." }
         ] },
       { tag: 'Make her say it', text: "“Which item?”",
-        fx: { flag: { unanswered: 'first' }, log: "Tuesday. Nine o’clock, amended. An item, and six words." },
+        fx: { flag: { unanswered: 'first' }, log: "Tuesday. Nine o’clock, amended. An item, and an answer." },
         blocks: [
           { t: 'p', text: "“Which item?” Wes said." },
           { t: 'p', text: "There was a half second in which she could have. He saw her look at it, the whole sentence, the hour on it and the state it had been sent from. He saw her leave it where it was." },

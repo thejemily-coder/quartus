@@ -11,7 +11,7 @@ PART('dani_back', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Owen.”" },
     { t: 'p', text: "“It’s not January.”" },
-    { t: 'p', text: "“It’s not January.”" },
+    { t: 'p', text: "“It’s not January,” Wes agreed." },
     { t: 'p', text: "Owen nodded, as if a form had been stamped, and went on down to class like a person." },
     { t: 'p', text: "The Center Desk was lit. Somewhere behind it, down a hall he couldn’t see, a floor buffer was going, with the sound of a small plane that never got any closer. Dani had the opening shift. She was in the Bears fleece, with his Kelley lanyard round her neck and a cup of ice at her elbow, and beside the cup lay the binder, shut, with a lock on it. Three pink package slips were fanned out on the laminate. The desk pen lay across them." },
     { t: 'p', text: "She did not say hello. She had last seen him on Saturday at exit 253, with a foil pan belted into his passenger seat. She looked him over now from the boots up, quickly, like a girl checking a rental car back in." },
@@ -71,7 +71,7 @@ PART('dani_back', {
         fx: { flag: { plans: 'all' }, log: "Monday. Three signatures. Two Saturdays." },
         blocks: [
           { t: 'p', text: "“Yes. Both. Put me down for the baccalà.”" },
-          { t: 'p', text: "“*Put me down.*” She said it to the lobby. “Listen to him. Like it’s a tee time.”" },
+          { t: 'p', text: "“*Put me down.*” She looked round the empty lobby for a witness. “Listen to him. Like it’s a tee time.”" },
           { t: 'p', text: "She turned one of the pink slips over and wrote **26** on the back, large, and signed under it. Then she spun it round and held out the pen." },
           { t: 'p', text: "“For security.”" },
           { t: 'p', text: "He signed under her name. She took the slip back and read it, and she was pleased all the way to her ears, and furious that he was standing there to see it." },
@@ -89,19 +89,19 @@ PART('dani_back', {
     { t: 'p', text: "The Razr lay shut by the peppermint jar. She rationed it like gasoline, and she was not about to spend a text on a person who was standing in front of her." },
     { t: 'p', text: "“I put the album up. Before my shift, off that thing.” She pointed her chin at the lobby computer, a beige tower under a sign about printing. “Took nineteen minutes. Look at your phone.”" },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
-      { kind: 'photo', from: 'dani', album: 'he eats.', text: "added 14 photos to the album “he eats.”", time: 'Today at 7:41am',
+      { kind: 'photo', from: 'dani', album: 'he eats', text: "14 photos.", time: 'Today at 7:41am',
         likes: ['Gina Castellano', 'isaiah', 'teo'],
         comments: [
           { from: 'nora', text: "who taught him", time: '7:58am' }
         ] }
     ] },
     { t: 'p', text: "He was tagged in one. It was the basement. He had five cards in both hands, up near his chin, and behind his elbow a small girl with no front teeth was reading them with frank interest." },
-    { t: 'p', text: "Under it, eighteen minutes old, from a high-school library in Carmel that was supposed to block the site: his sister." },
-    { t: 'choice', id: 'e1m1_album', style: 'phone', prompt: "*Your sister is on the internet.*", options: [
+    { t: 'p', text: "Under it, eighteen minutes old, from a high-school computer lab in Carmel that was supposed to block the site: his sister." },
+    { t: 'choice', id: 'e1m1_album', style: 'action', prompt: "*Your sister is on the internet.*", options: [
       { tag: 'Joke', text: "“nobody. clearly.”",
         fx: { flag: { album: 'joke' } },
         blocks: [
-          { t: 'p', text: "He typed it with his thumb. *nobody. clearly.* It had a like on it from Nora before he had the phone back in his pocket." },
+          { t: 'p', text: "He typed it with his thumb. *nobody. clearly.* Nora had answered it before he had the phone back in his pocket. *lol.*" },
           { t: 'p', text: "Dani had read it upside down across the desk. She read everything upside down. It came with the job." },
           { t: 'p', text: "“She’s funny. She’s funnier than you.”" },
           { t: 'p', text: "“She knows.”" }
@@ -112,12 +112,12 @@ PART('dani_back', {
           { t: 'p', text: "He typed it with his thumb. *a seven year old. she cheats.*" },
           { t: 'p', text: "Dani had read it upside down across the desk. She was off her stool and at the lobby computer before he could put the phone away, typing with two fingers, very hard." },
           { t: 'p', text: "**Dani Castellano:** *SOPHIA DOES NOT CHEAT she INTERPRETS*" },
-          { t: 'p', text: "It had eleven likes by lunch. One of them was Hannah Reyes." }
+          { t: 'p', text: "By lunch eleven people had liked the album. One of them was Hannah Reyes." }
         ] },
-      { tag: 'Quiet', text: "Like it and say nothing.",
+      { tag: 'Quiet', text: "Like the album and say nothing.",
         fx: { flag: { album: 'like' } },
         blocks: [
-          { t: 'p', text: "He pressed the thumb under his sister’s three words and put the phone away." },
+          { t: 'p', text: "He liked the album, left his sister’s three words standing on their own, and put the phone away." },
           { t: 'p', text: "Dani had seen it upside down across the desk." },
           { t: 'p', text: "“Coward,” she said, fondly." }
         ] }

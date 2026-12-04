@@ -311,11 +311,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes’s brother was eleven. He had made it after a game on the thirteenth in which Isaiah had not played a minute. At ten to six this morning Reggie Booker had carried it down his own front walk in his IndyGo jacket, flat, on both hands. He had looked at the open trunk. Then he had looked at Wes, and Wes had shut the trunk."
+     "text": "Wes’s brother Teddy was eleven. He had made it after a game on the thirteenth in which Isaiah had not played a minute. At ten to six this morning Reggie Booker had carried it down his own front walk in his IndyGo jacket, flat, on both hands. He had looked at the open trunk. Then he had looked at Wes, and Wes had shut the trunk."
     },
     {
      "t": "p",
-     "text": "The radio was on low. A man in Indianapolis was doing the weekend’s news from Florida, and it was the third day of it, and he had it down to nouns. A golfer. Twenty-five past two on Friday morning, outside his own house. A hydrant, and then a tree. A neighbor’s call to 911, which the station had played once this hour already and now played again. The golfer had a tournament of his own this week, in California, and the host did not think he would be playing in it."
+     "text": "The radio was on low. A man on an Indianapolis sports call-in was on the fourth day of the news from Florida, and he had it down to nouns. A golfer. Twenty-five past two on Friday morning, outside his own house. A hydrant, and then a tree. A neighbor’s call to 911, which the station had played once this hour already and now played again. The golfer had a tournament of his own this week, in California, and the host did not think he would be playing in it."
     },
     {
      "t": "p",
@@ -458,7 +458,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It’s not January.”"
+     "text": "“It’s not January,” Wes agreed."
     },
     {
      "t": "p",
@@ -698,7 +698,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“*Put me down.*” She said it to the lobby. “Listen to him. Like it’s a tee time.”"
+         "text": "“*Put me down.*” She looked round the empty lobby for a witness. “Listen to him. Like it’s a tee time.”"
         },
         {
          "t": "p",
@@ -764,8 +764,8 @@ CC.registerEpisode({
       {
        "kind": "photo",
        "from": "dani",
-       "album": "he eats.",
-       "text": "added 14 photos to the album “he eats.”",
+       "album": "he eats",
+       "text": "14 photos.",
        "time": "Today at 7:41am",
        "likes": [
         "Gina Castellano",
@@ -788,12 +788,12 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Under it, eighteen minutes old, from a high-school library in Carmel that was supposed to block the site: his sister."
+     "text": "Under it, eighteen minutes old, from a high-school computer lab in Carmel that was supposed to block the site: his sister."
     },
     {
      "t": "choice",
      "id": "e1m1_album",
-     "style": "phone",
+     "style": "action",
      "prompt": "*Your sister is on the internet.*",
      "options": [
       {
@@ -807,7 +807,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "He typed it with his thumb. *nobody. clearly.* It had a like on it from Nora before he had the phone back in his pocket."
+         "text": "He typed it with his thumb. *nobody. clearly.* Nora had answered it before he had the phone back in his pocket. *lol.*"
         },
         {
          "t": "p",
@@ -846,13 +846,13 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "It had eleven likes by lunch. One of them was Hannah Reyes."
+         "text": "By lunch eleven people had liked the album. One of them was Hannah Reyes."
         }
        ]
       },
       {
        "tag": "Quiet",
-       "text": "Like it and say nothing.",
+       "text": "Like the album and say nothing.",
        "fx": {
         "flag": {
          "album": "like"
@@ -861,7 +861,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "He pressed the thumb under his sister’s three words and put the phone away."
+         "text": "He liked the album, left his sister’s three words standing on their own, and put the phone away."
         },
         {
          "t": "p",
@@ -1169,10 +1169,6 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "It went on like that for a while, the way it did on Mondays, loud and happy and only half about the thing. Somebody said *omission.* Somebody said *spin.* Drew said that in finance it was called *disclosure policy* and it had a whole department. Brick sat on the back stairs with his whistle in his fist and said nothing, which on Brick looked like a medical event."
-    },
-    {
-     "t": "p",
-     "text": "Wes had an opinion. He found that it had been waiting in there since October, fully formed, and that he did not like how quickly it came to the front."
     },
     {
      "t": "p",
@@ -1586,7 +1582,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "Wes stood in the doorway while his roommate rested his heart on ESPN and he laughed with everybody else, and some part of him stayed down two flights of stairs with a cap on a knee."
+         "text": "Wes stood in the doorway while his roommate rested his heart on ESPN2 and he laughed with everybody else, and some part of him stayed down two flights of stairs with a cap on a knee."
         },
         {
          "t": "p",
@@ -1888,7 +1884,7 @@ CC.registerEpisode({
         "flag": {
          "unanswered": "why"
         },
-        "log": "Tuesday. Nine o’clock, amended. An item, and six words."
+        "log": "Tuesday. Nine o’clock, amended. An item, and an answer."
        },
        "blocks": [
         {
@@ -1905,7 +1901,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "She said it to the paper. It was not a concession, and it was not for him. She was agreeing with a document, as she would have agreed that a column footed. It had not needed one. The pencil went on."
+         "text": "She did not look up. It was not a concession, and it was not for him. She was agreeing with a document, as she would have agreed that a column footed. It had not needed one. The pencil went on."
         },
         {
          "t": "p",
@@ -1921,7 +1917,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "That was the whole of it. He had read the thing on a car trunk in a driveway, and on a top bunk, and at a stoplight on State Road 37 with Isaiah asleep against the glass. It had been closed in a library in under ten words, with all its edges on, by a person who had not looked up. He understood that he had been thanked. He picked up his own pencil."
+         "text": "That was the whole of it. It had been closed in under ten words, with all its edges on, by a person who had not looked up. He picked up his own pencil."
         }
        ]
       },
@@ -1932,7 +1928,7 @@ CC.registerEpisode({
         "flag": {
          "unanswered": "sorry"
         },
-        "log": "Tuesday. Nine o’clock, amended. An item, and six words."
+        "log": "Tuesday. Nine o’clock, amended. An item, and an answer."
        },
        "blocks": [
         {
@@ -1980,7 +1976,7 @@ CC.registerEpisode({
         "flag": {
          "unanswered": "first"
         },
-        "log": "Tuesday. Nine o’clock, amended. An item, and six words."
+        "log": "Tuesday. Nine o’clock, amended. An item, and an answer."
        },
        "blocks": [
         {
@@ -2211,7 +2207,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The other half of the room was Tanner’s, and it was a different country. The bed was made to a standard. A pocket Constitution sat on the pillow where another boy would have left a phone. Tanner was not there. His quarter-zip was over the back of his chair, the Southern Tide one with the fish on it, and when Wes moved it to sit down, it was still warm from a body. Somebody had squared a wastebasket to a bed frame ten minutes ago, and heard the stairwell door, and gone."
+     "text": "The other half of the room was Tanner’s, and it was a different country. The bed was made to a standard. A pocket Constitution sat on the pillow where another boy would have left a phone. Tanner was not there. His quarter-zip was over the back of his chair, the Southern Tide one with the fish on it, and when Wes moved it to sit down, it was still warm from a body. Somebody had set a wastebasket straight against a bed frame ten minutes ago, and heard the stairwell door, and gone."
     },
     {
      "t": "p",
@@ -2381,7 +2377,7 @@ CC.registerEpisode({
   },
   "clinic": {
    "title": "Reservations",
-   "location": "IU Health Center · the lobby, the vending alcove",
+   "location": "The H1N1 clinic · the lobby, the vending alcove",
    "time": "Wed Dec 2, 2009 · 1:10 PM",
    "pov": "wes",
    "heat": 0,
@@ -2400,7 +2396,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Health Center lobby had been cut in half for the day with stanchions and blue tape. At the far end stood two folding tables under a laser-printed sign, *H1N1 — RESERVATIONS ONLY,* and a line of students holding printouts. Each one stood a little apart from the next, as if the thing were already catching. There was a pump of hand sanitizer on every flat surface."
+     "text": "The lobby had been cut in half for the day with stanchions and blue tape. At the far end stood two folding tables under a laser-printed sign, *H1N1 — RESERVATIONS ONLY,* and a line of students holding printouts. Each one stood a little apart from the next, as if the thing were already catching. There was a pump of hand sanitizer on every flat surface."
     },
     {
      "t": "p",
@@ -2507,7 +2503,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "He said it to the junior’s shoulder, at the volume you use in a library. He did not look at the table."
+         "text": "He said it to the junior’s shoulder, at the volume you use in church. He did not look at the table."
         }
        ]
       },
@@ -2609,15 +2605,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“*I had it, but I noticed.* Yoder. That is the most romantic thing I have ever heard you say to a clipboard.”"
+     "text": "“*I had it, but I noticed.* Yoder. I’m putting that on a mug.”"
     },
     {
      "t": "p",
-     "text": "Ruth Ann’s ears went red. It happened at the laugh. Wes was already being waved along, and she had not looked his way once. She looked at Priya’s lanyard, pin by pin. Then she looked down at the list."
+     "text": "Wes was already being waved along, and she had not looked his way once. She looked at Priya’s lanyard, pin by pin. Then she looked down at the list."
     },
     {
      "t": "p",
-     "text": "“The clipboard and I are not courting,” she said, a half-second late."
+     "text": "“It is a clipboard,” she said, a half-second late."
     },
     {
      "t": "p",
@@ -2693,7 +2689,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She gave him the rest like a chart, with the times in it. It was the Sunday of break. It was on the phone. It took eleven minutes, and she had stood in her parents’ garage for it, beside the refrigerator with the Capri Suns."
+     "text": "She gave him the rest like a chart, with the times in it. It was the Sunday of break. It was on the phone. It took four minutes, and she had stood in her parents’ garage for it, beside the refrigerator with the Capri Suns."
     },
     {
      "t": "p",
@@ -3250,7 +3246,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "She pointed at Lowell without taking her eyes off Wes. *That.* Wes wrote *changed sleighs* in the margin. He had gone to the library and come back with a man, and the man had not held. It was still the best ten minutes he had had in a classroom since August."
+         "text": "She pointed at Lowell without taking her eyes off Wes. *That.* Wes wrote *changed sleighs* in the margin. He had gone to the stacks and come back with a man, and the man had not held. It was still the best ten minutes he had had in a classroom since August."
         }
        ]
       }
@@ -3584,7 +3580,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Nothing was different. It was the same girl and the same bed. But she had opened his mother’s dishwasher, and he had held five cards wrong in her father’s basement. She looked up at him now like someone who knew where he was kept and had been there and counted the chairs. He had not known you could feel that in a person’s hips. She moved under him as if he were a house she had the run of."
+     "text": "Nothing was different. It was the same girl and the same bed. But she had opened his mother’s dishwasher, and he had held five cards wrong in her father’s basement. She looked up at him now like someone who knew where he was kept and had been there and counted the chairs. She moved under him as if he were a house she had the run of."
     },
     {
      "t": "p",
@@ -3791,13 +3787,13 @@ CC.registerEpisode({
   "mailman": {
    "title": "Through Friday",
    "location": "The SRSC · a side court, then the front steps",
-   "time": "Thu Dec 3, 2009 · 5:15 AM",
+   "time": "Thu Dec 3, 2009 · 6:00 AM",
    "pov": "wes",
    "heat": 0,
    "blocks": [
     {
      "t": "p",
-     "text": "At a quarter past five the SRSC belonged to the people who had to be there. There were swimmers, and a man with a mop, and four ROTC cadets on the track in step. On a side court there was one walk-on under doctor’s orders, with a ball."
+     "text": "At six the SRSC belonged to the people who had to be there. There were swimmers, and a man with a mop, and four ROTC cadets on the track in step. On a side court there was one walk-on under doctor’s orders, with a ball."
     },
     {
      "t": "p",
@@ -3838,11 +3834,11 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "time",
-     "text": "6:35 AM"
+     "text": "7:05 AM"
     },
     {
      "t": "p",
-     "text": "At twenty-five to seven the lamps along the front walk were still on, and the sky behind them had only started to go gray. It was cold. His breath showed. Isaiah had gone ahead to stand at the door of the dining hall until it opened, which he considered a form of rest."
+     "text": "At five past seven the lamps along the front walk were still on, and the sky behind them had only started to go gray. It was cold. His breath showed. Isaiah had gone ahead to stand at the door of the dining hall until it opened, which he considered a form of rest."
     },
     {
      "t": "p",
@@ -4217,10 +4213,6 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Wes picked up the ball bag. Through the glass behind him a floor machine had started on the lobby."
-    },
-    {
-     "t": "p",
-     "text": "Halloran had been given one sentence to bring to a set of steps. He had brought it. He did not know what was good, or until when, or what for, and he had not asked. He was thinking about a cummerbund."
     }
    ],
    "next": "cut_dean"
@@ -4564,7 +4556,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "Wes looked at the towel. He had had eleven hours since the steps to find the answer, in two lectures and a lab and the walk to this kitchen, and he had not found it."
+       "text": "Wes looked at the towel. He had had all day since the steps to find the answer, in two lectures and a lab and the walk to this kitchen, and he had not found it."
       },
       {
        "t": "p",
@@ -4598,13 +4590,13 @@ CC.registerEpisode({
   "shore": {
    "title": "The Situation",
    "location": "Briscoe Quad · the 4 North lounge",
-   "time": "Thu Dec 3, 2009 · 9:55 PM",
+   "time": "Thu Dec 3, 2009 · 10:04 PM",
    "pov": "wes",
    "heat": 0,
    "blocks": [
     {
      "t": "p",
-     "text": "At five to ten on Thursday the lounge television was on MTV. That had taken a vote. The lounge had never before agreed on a channel that was not a game, and it had agreed on this one because Naveen had read the floor a press release in a newscaster voice, and because it was dead week in four days and nobody could face a book."
+     "text": "At four minutes past ten on Thursday the lounge television was on MTV. That had taken a vote. The lounge had never before agreed on a channel that was not a game, and it had agreed on this one because Naveen had read the floor a press release in a newscaster voice, and because it was dead week in four days and nobody could face a book."
     },
     {
      "t": "p",
@@ -5279,7 +5271,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "He had it with him. Wes could tell by the two fingers. Somewhere on Reid Halloran, between the studs and the cummerbund, there was a sentence with Wes’s no in it, folded small to be handed over at a bar, and the boy carrying it thought it was about a bet."
+       "text": "He had it with him. Wes could tell by the two fingers. Somewhere on Reid Halloran, between the studs and the cummerbund, there was a sentence with Wes’s no in it, and the boy carrying it thought it was about a bet."
       }
      ]
     },
@@ -5379,7 +5371,7 @@ CC.registerEpisode({
      "t": "phone",
      "app": "sms",
      "owner": "wes",
-     "thread": "dani",
+     "thread": "Dani (5)",
      "items": [
       {
        "from": "dani",
@@ -5436,7 +5428,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "She had been engaged to this fraternity’s manners her whole life, and she knew what that second was. She did not know what it was about."
+       "text": "She had been raised on this fraternity’s manners, and she knew what that second was. She did not know what it was about."
       }
      ],
      "else": [
@@ -5488,7 +5480,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He was gone a quarter of an hour. She clocked the time because she clocked everything, and entered it under *unexplained.* A girl beside her, in a dress the same wine color as her own, said something about the ham. She answered it."
+     "text": "He was gone a quarter of an hour. She clocked the time because she clocked everything, and entered it under *unaccounted for.* A girl beside her, in a dress the same wine color as her own, said something about the ham. She answered it."
     },
     {
      "t": "card",
@@ -5580,7 +5572,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Their counselor was a junior named Meg. She had given up her own letters until January and wore a plain navy fleece to prove it. She had a clipboard, a lanyard, and a voice that had run a swim team. She read the rules off a laminated card. No phones in the houses. No gifts. No promises asked, and none given. Then she looked up, because she had the last one by heart."
+     "text": "Their Rho Gamma was a junior named Meg. She had given up her own letters until January and wore a plain navy fleece to prove it. She had a clipboard, a lanyard, and a voice that had run a swim team. She read the rules off a laminated card. No phones in the houses. No gifts. No promises asked, and none given. Then she looked up, because she had the last one by heart."
     },
     {
      "t": "p",
@@ -5624,7 +5616,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then it began, and after the second house it was all one house."
+     "text": "The groups went out by number, and fourteen was not early. After that there was waiting between every house: a column on a sidewalk in the cold, outside a door still full of somebody else’s forty. Then it began, and after the second house it was all one house."
     },
     {
      "t": "p",
@@ -5672,7 +5664,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Group 14 went up the east side of it in a column, with Meg at the front, walking backward to count. Caroline had not been on this sidewalk in daylight since October. Ahead on the right there was a brick house with Christmas lights along the porch roof, which were up all year and were finally correct. A dog lay at the top of the steps. There were people on the porch with him."
+     "text": "Group 14 went up the east side of it in a column, with Meg at the front, walking backward to count. Caroline had not been on this sidewalk in daylight since October. Ahead on the right there was a limestone house with Christmas lights along the porch roof, which were up all year and were finally correct. A dog lay at the top of the steps. There were people on the porch with him."
     },
     {
      "t": "p",
@@ -5782,7 +5774,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Across the street the white house was shut. Every curtain was drawn, upstairs and down; forty men were sleeping off a ballroom in Indianapolis. The Tahoe was back in the lot, parked straight. Nobody was on that porch. Wes looked. That was all there was to look at."
+     "text": "Across the street the big brick house was shut. Every curtain was drawn, upstairs and down; forty men were sleeping off a ballroom in Indianapolis. The Tahoe was back in the lot, parked straight. Nobody was on that porch. Wes looked. That was all there was to look at."
     },
     {
      "t": "card",
@@ -5803,7 +5795,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I’m on at four. I come to see the rich girls get graded.” She had ridden the campus bus around the long way to do it. She stepped over the dog, said “Sir” to him, and sat down on the top step on the right, because that was the side with nobody on it. A week and a half ago, at one in the morning, that side had been sat on for twenty minutes. It was a pine board. It had been painted gray at least twice. She set the Big Gulp on it."
+     "text": "“I’m on at four. I come to see the rich girls get graded.” She had ridden the campus bus around the long way to do it. She stepped over the dog, said “Sir” to him, and sat down on the top step on the right, because that was the side with nobody on it. Two weeks ago, at one in the morning, that side had been sat on for twenty minutes. It was a pine board. It had been painted gray at least twice. She set the Big Gulp on it."
     },
     {
      "t": "p",
@@ -5963,7 +5955,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "She was easy. He had told her before she had to wonder, and it had cost nothing. It had been about the right size for what it was."
+         "text": "She was easy. He had told her before she had to wonder, and it had cost nothing."
         }
        ]
       },
@@ -5994,7 +5986,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "It was a small thing. He told her things; it was what he did, by the hour, about staircases and trophy rooms and twenty minutes on these steps. She had had far bigger ones off him than a coat, and filed them. She filed this. Gabe asked the porch at large whether a rule you kept perfectly was still a rule or had become a preference, and Lincoln said it had become a habit, and Dani said it had become her *nerves*, Gabe, and the street went on."
+         "text": "He told her things; it was what he did, by the hour, about staircases and trophy rooms and twenty minutes on these steps. She had had far bigger ones off him than a coat, and filed them. She filed this. Gabe asked the porch at large whether a rule you kept perfectly was still a rule or had become a preference, and Lincoln said it had become a habit, and Dani said it had become her *nerves*, Gabe, and the street went on."
         }
        ]
       },
@@ -6094,7 +6086,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The camel coat was in it. It was smaller across four lanes. It had a tote on its shoulder now, which it had not had an hour and a half ago. Its eyes were on the sidewalk."
+     "text": "The camel coat was in it. It was smaller across four lanes. It had a tote on its shoulder now. Its eyes were on the sidewalk."
     },
     {
      "t": "p",
@@ -6128,7 +6120,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Kasia Kowalczyk was next. Audra’s eyes arrived at her. They took in the good coat and the ironed dress and the place under her nose where nothing was, and they passed through her to Bernie Travers, like light through a window."
+     "text": "Kasia Kowalczyk was next. Audra’s eyes arrived at her. They took in the good coat and the ironed dress and the place where the ring had been, and they passed through her to Bernie Travers, like light through a window."
     },
     {
      "t": "p",
@@ -6152,7 +6144,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A legacy on these stairs found her mother. It was what the stairs were for. Caroline did not. For the length of one step her eyes went to a different frame. It hung lower on the wall and it was newer, in color, the kind with a photographer’s logo in the corner. One step. Then her eyes came away, and she was asking the girl in front about the banister."
+     "text": "A legacy on these stairs found her mother. It was what the stairs were for. Caroline did not. For the length of one step her eyes went to a different frame. It hung lower on the wall. One step. Then her eyes came away, and she was asking the girl in front about the banister."
     },
     {
      "t": "p",
@@ -6196,7 +6188,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She went down to it. She said no word about any of it to anyone. January was five weeks off, and there was nothing in her that needed to hurry."
+     "text": "She went down to it. She showed the pad to no one. January was five weeks off, and there was nothing in her that needed to hurry."
     },
     {
      "t": "set",
@@ -6277,7 +6269,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“A girl asked me was a cello like a big violin,” Bernie said. “I said it’s like a violin that eats.”"
+     "text": "“A girl asked me was Ferdinand near anything,” Bernie said. “I said it’s near God.”"
     },
     {
      "t": "p",
@@ -6293,11 +6285,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Nursing,” Kasia said. “I said nursing nineteen times. One girl goes, ‘Oh, so you *want* to work.’” She let a beat go by. “Yeah, no. I do. Sorry.”"
+     "text": "“Printmaking,” Kasia said. “I said printmaking nineteen times. One girl goes, ‘Oh, fun! Like *stamps?*’” She let a beat go by. “Yeah, no. Like stamps. Sorry.”"
     },
     {
      "t": "p",
-     "text": "Nobody said *Kappa Rho* for a while. Then Bernie did, to the ceiling."
+     "text": "Nobody said *Kappa Rho* for a while. Then Bernie did, flat on her back."
     },
     {
      "t": "p",
@@ -6310,6 +6302,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Kasia turned the ring. “She looked at me like I was the coat check.”"
+    },
+    {
+     "t": "p",
+     "text": "“Babcia wore this coat up those steps in 1961,” Kasia said. “I didn’t say it. She told me not to.”"
     },
     {
      "t": "p",
@@ -6393,7 +6389,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "There was a silence, and that was heard in it. Bernie turned her head on the carpet. Kasia had stopped turning the ring."
+     "text": "For a second nobody said anything. Bernie turned her head on the carpet. Kasia had stopped turning the ring."
     },
     {
      "t": "p",
@@ -6709,7 +6705,7 @@ CC.registerEpisode({
        "text": "Take the pen. Write it on your own hand.",
        "fx": {
         "flag": {
-         "sat": "matched"
+         "satHand": "matched"
         },
         "log": "Sunday. Twelve and oh. SAT. on the back of her hand."
        },
@@ -6733,7 +6729,7 @@ CC.registerEpisode({
        "text": "“It’s two weeks out. It’ll wash off.”",
        "fx": {
         "flag": {
-         "sat": "dry"
+         "satHand": "dry"
         },
         "log": "Sunday. Twelve and oh. SAT. on the back of her hand."
        },
@@ -6757,7 +6753,7 @@ CC.registerEpisode({
        "text": "Kiss the hand. Above the ink, not on it.",
        "fx": {
         "flag": {
-         "sat": "kissed"
+         "satHand": "kissed"
         },
         "log": "Sunday. Twelve and oh. SAT. on the back of her hand."
        },
@@ -6792,7 +6788,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Plus *one,*” she said, “on Wednesdays.”"
+     "text": "“Plus *me,*” she said, “on Wednesdays.”"
     },
     {
      "t": "p",

@@ -1,11 +1,11 @@
 PART('mailman', {
   title: "Through Friday",
   location: "The SRSC · a side court, then the front steps",
-  time: 'Thu Dec 3, 2009 · 5:15 AM',
+  time: 'Thu Dec 3, 2009 · 6:00 AM',
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "At a quarter past five the SRSC belonged to the people who had to be there. There were swimmers, and a man with a mop, and four ROTC cadets on the track in step. On a side court there was one walk-on under doctor’s orders, with a ball." },
+    { t: 'p', text: "At six the SRSC belonged to the people who had to be there. There were swimmers, and a man with a mop, and four ROTC cadets on the track in step. On a side court there was one walk-on under doctor’s orders, with a ball." },
     { t: 'p', text: "Wes rebounded. It had been his job since September. This month the job was different. Isaiah was in a gray sweatsuit with the hood strings tied, and he was shooting anyway, from the line, flat-footed, with his heels on the floor the whole way through." },
     { t: 'p', text: "“Resting it,” he said, when the ball came back. He had asked the trainer whether a free throw was exercise. He had asked it in such a way that the trainer had said he supposed not." },
     { t: 'p', text: "A bass line came through the cinder block from the weight room, and over it, faintly, the Black Eyed Peas. They wanted somebody to meet them halfway. They had wanted it since September. On the far side of the wall a person was bench-pressing to it, and dropped the bar at the end of every chorus." },
@@ -15,8 +15,8 @@ PART('mailman', {
     { t: 'p', text: "“In what?”" },
     { t: 'p', text: "“Scripture.” Up, and in. “Shorter.”" },
     { t: 'p', text: "He shot fifty and made forty-four. He did not say forty-four. He stood at the line afterward with the ball on his hip and said, “Six,” and then he said where each of the six had gone: front rim, front rim, left, long, front rim, left. He read them off like a deacon with the sick list." },
-    { t: 'card', kind: 'time', text: "6:35 AM" },
-    { t: 'p', text: "At twenty-five to seven the lamps along the front walk were still on, and the sky behind them had only started to go gray. It was cold. His breath showed. Isaiah had gone ahead to stand at the door of the dining hall until it opened, which he considered a form of rest." },
+    { t: 'card', kind: 'time', text: "7:05 AM" },
+    { t: 'p', text: "At five past seven the lamps along the front walk were still on, and the sky behind them had only started to go gray. It was cold. His breath showed. Isaiah had gone ahead to stand at the door of the dining hall until it opened, which he considered a form of rest." },
     { t: 'p', text: "Wes was on the third step with the ball bag, doing up his coat, when somebody came up the walk at a jog." },
     { t: 'p', text: "It was an easy jog and it was well dressed. There was a hunter-green quarter-zip with a small gold boar on the chest, and gloves, and shoes that had been bought for this. Reid Halloran was pink in the face. He slowed when he saw who was on the steps. Then he came straight over, cheerful and a little embarrassed, like a man caught being virtuous." },
     { t: 'p', text: "“Kincaid. Up with the walk-ons. I respect it.” He got a hand on the rail and blew. “I’m only out here because there’s a cummerbund tomorrow, and it’s from sophomore year.”" },
@@ -101,8 +101,7 @@ PART('mailman', {
     { t: 'p', text: "Reid went the way he had come, at the same jog. Under the second lamp he turned around and ran backward. He could do that without looking, as he could do most things." },
     { t: 'p', text: "“Buses are at five-thirty tomorrow, if you guys want to boo!” He had both arms up. “It’s traditional!”" },
     { t: 'p', text: "He turned and went on, toward Jordan and a house with columns. The lamps along the walk went out, all of them at once, on their timer. He ran on under them in the gray, pink and unhurried, and did not seem to notice they had gone." },
-    { t: 'p', text: "Wes picked up the ball bag. Through the glass behind him a floor machine had started on the lobby." },
-    { t: 'p', text: "Halloran had been given one sentence to bring to a set of steps. He had brought it. He did not know what was good, or until when, or what for, and he had not asked. He was thinking about a cummerbund." }
+    { t: 'p', text: "Wes picked up the ball bag. Through the glass behind him a floor machine had started on the lobby." }
   ],
   next: 'cut_dean'
 });

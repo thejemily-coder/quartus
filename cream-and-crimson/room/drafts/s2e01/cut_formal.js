@@ -13,7 +13,7 @@ PART('cut_formal', {
       { t: 'p', text: "“Oh, hey,” Reid said, across a tray of champagne. He was loosened and cheerful. “G. Your thing. Kincaid said to tell you—” He got it right, like a phone number. “‘It was no in November and it’s no in December.’” He laughed. “I don’t know what the bet is, but I think you lost it.”" },
       { t: 'p', text: "She watched Garrett Strickland. He did not look at the message. He looked at the messenger, for one second longer than he had ever looked at Reid Halloran, and it was real attention, the kind he gave a balance sheet. Then the smile arrived." },
       { t: 'p', text: "“Then I owe him a drink.”" },
-      { t: 'p', text: "She had been engaged to this fraternity’s manners her whole life, and she knew what that second was. She did not know what it was about." }
+      { t: 'p', text: "She had been raised on this fraternity’s manners, and she knew what that second was. She did not know what it was about." }
     ], else: [
       { t: 'if', cond: "f.secondNo === 'mailman'", then: [
         { t: 'p', text: "At the bar Reid told it as a story against himself, to Garrett Strickland, across a tray of champagne." },
@@ -28,7 +28,7 @@ PART('cut_formal', {
       ] }
     ] },
     { t: 'p', text: "At 11:45 the bandleader started introducing his horn section, one name at a time, over the opening bars of “My Girl.” Garrett touched his treasurer’s elbow and said a word. Then he walked out of his own formal, through the ballroom doors toward the lobby, alone and unhurried, with a hand going to his inside pocket as he went." },
-    { t: 'p', text: "He was gone a quarter of an hour. She clocked the time because she clocked everything, and entered it under *unexplained.* A girl beside her, in a dress the same wine color as her own, said something about the ham. She answered it." },
+    { t: 'p', text: "He was gone a quarter of an hour. She clocked the time because she clocked everything, and entered it under *unaccounted for.* A girl beside her, in a dress the same wine color as her own, said something about the ham. She answered it." },
     { t: 'card', kind: 'time', text: "12:50 AM" },
     { t: 'p', text: "At ten to one the lobby was coats. A first-year in a rented tuxedo went by under an armful of them. Beside the concierge desk there was a glass door, and through it a small room with two computers and one chair, pushed back and not pushed in." },
     { t: 'p', text: "Garrett was at the valet stand with a mint. He held the elevator for them." },

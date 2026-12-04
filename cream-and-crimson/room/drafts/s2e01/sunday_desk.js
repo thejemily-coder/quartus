@@ -79,21 +79,21 @@ PART('sunday_desk', {
     { t: 'p', text: "“*Ten.*” She took the hand back and looked at it herself. She liked it there." },
     { t: 'choice', id: 'e1m5_sat', style: 'action', prompt: "*SAT. 19. On her hand, in ink, where everybody who signs for a package this week will read it.*", options: [
       { tag: 'Match', text: "Take the pen. Write it on your own hand.",
-        fx: { flag: { sat: 'matched' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
+        fx: { flag: { satHand: 'matched' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
         blocks: [
           { t: 'p', text: "He took the pen out of her fingers. He printed it on the back of his left hand, below the watch. *SAT.* His capitals were an accountant’s." },
           { t: 'p', text: "“Look at that. He’s notarized.”" },
           { t: 'p', text: "She reached over and pressed the back of her hand to the back of his, ink to ink, and held them there a second to check that they agreed. They did. Hers had come off on him a little, backward." }
         ] },
       { tag: 'Dry', text: "“It’s two weeks out. It’ll wash off.”",
-        fx: { flag: { sat: 'dry' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
+        fx: { flag: { satHand: 'dry' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
         blocks: [
           { t: 'p', text: "“It’s two weeks out. It’ll wash off.”" },
           { t: 'p', text: "“Then I’ll write it again. I got a pen. I got a whole *cup* of pens, Carmel, I work at a desk.”" },
           { t: 'p', text: "She wrote it again right then, over the first one, darker, pressing. She held it up to him a second time, in case he had anything further." }
         ] },
       { tag: 'Kiss', text: "Kiss the hand. Above the ink, not on it.",
-        fx: { flag: { sat: 'kissed' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
+        fx: { flag: { satHand: 'kissed' }, log: "Sunday. Twelve and oh. SAT. on the back of her hand." },
         blocks: [
           { t: 'p', text: "He took the hand back out of the air and kissed it, on the knuckles, above the ink and not on it." },
           { t: 'p', text: "She was on shift, at the desk, and she’d had a rule about that since September. She let him, exactly once. She kept her eyes on the lobby camera the whole time, like a girl holding still for a shot." },
@@ -103,7 +103,7 @@ PART('sunday_desk', {
     { t: 'p', text: "A floor buffer started up somewhere behind the mailboxes. It was the same one, or its brother." },
     { t: 'p', text: "“Go to bed,” Dani said. She had the highlighter again. “You got the tilt-table kid to drive Tuesday, and Wells Tuesday night, and me Wednesday. That’s a full dance card.”" },
     { t: 'p', text: "“Kincaid, W. Plus two.”" },
-    { t: 'p', text: "“Plus *one,*” she said, “on Wednesdays.”" },
+    { t: 'p', text: "“Plus *me,*” she said, “on Wednesdays.”" },
     { t: 'p', text: "She slid a pink slip across the laminate, and the pen after it. He did not ask about a package. He signed. It was for security." },
     { t: 'p', text: "She read the signature, as she always did, in case he had turned into somebody else since Monday. She put the slip in the peppermint jar and went back to cutting eight things." },
     { t: 'p', text: "“Night, Carmel.”" },

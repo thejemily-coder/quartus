@@ -87,7 +87,7 @@ PART('lowell_last', {
           { t: 'p', text: "“He does *not,*” she said. She did not look at Pruitt. “Nobody who does accounting knows about the duel. All right. They cursed him at Smorgoni and defended him by Vilna. Which one’s the truth?”" },
           { t: 'p', text: "“Both. That’s why I like him. He put down the one that made his own side look bad.”" },
           { t: 'p', text: "“That’s not an opinion, Mr. Kincaid, it’s a citation,” said Lowell. “I’ll allow it.” It was September’s joke, turned round, and he looked pleased to have kept it that long. “I note, however, that a man who writes it down twelve years on, and has to defend it with a pistol, is also a passenger. He has only changed sleighs.”" },
-          { t: 'p', text: "She pointed at Lowell without taking her eyes off Wes. *That.* Wes wrote *changed sleighs* in the margin. He had gone to the library and come back with a man, and the man had not held. It was still the best ten minutes he had had in a classroom since August." }
+          { t: 'p', text: "She pointed at Lowell without taking her eyes off Wes. *That.* Wes wrote *changed sleighs* in the margin. He had gone to the stacks and come back with a man, and the man had not held. It was still the best ten minutes he had had in a classroom since August." }
         ] }
     ] },
     { t: 'p', text: "Lowell gave it to the room at five to five, with his coat already on." },
