@@ -662,3 +662,57 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - **Little 500 (April 2010): Wes is a spectator.** Little 5 weekend is a social set piece: the race in the background, the drama off the track.
 - **Girlfriend #2 leans warm, small-town Indiana:** easygoing, kind, uncomplicated, easy to love, so the breakups hurt. The room still invents her name, house, hometown and voice. Girlfriend #3 must be built to differ from her (per GIRLFRIEND #3).
 - **Screen time beyond Wes and Caroline in spring:** the writers' room decides what best serves the stories it's telling (friends' arcs, Caroline's sorority world, the house war and mystery, families).
+
+### MAJORS, SUMMER 2010, FORMALS, RUTH ANN, WHITNEY (user, Q&A rounds during S2E04 production)
+
+**Majors**
+- **Wes double-majors:** he adds a straight **History BA** alongside Kelley. Teaching stays a want he doesn't say for a while.
+  - He drops Kelley in **junior year**, so he carries the family route's cost for two more years. The room times the history add and the family fallout.
+- **Caroline's journalism stays secret for YEARS.** Only Wes knows. (This does not touch her sealed secret, leads §10.)
+
+**Summer 2010 (S5)**
+- **Wes is a camp counselor** in Carmel (a day camp or rec program): the teaching instinct showing in plain sight.
+- **Caroline lives a double life in Lake Forest:** the approved summer on top (club, charity, a Kelley-friendly plan, Reid's family nearby) and a secret writing gig underneath.
+- **How they stay in touch (they've admitted their feelings by now):**
+  - Late-night phone calls (the Corrections Desk, on and off the record).
+  - Steady texts and Desk items.
+  - **One in-person visit:** charged, nothing happens. The room picks the place.
+- **No lengthy deliberate silences, ever.** Neither can stay away.
+  - Silent stretches start in sophomore and junior year, when they constantly fight about Reid, Wes's girls and other things.
+  - Even then they're short and end quickly in fierce make-ups.
+
+**Formals (spring 2010).** Every formal happens and is depicted. The room decides which are big set pieces. The rules apply PER FORMAL, so if Wes and girlfriend #2 break up between formals, the single-Wes rules govern the later ones.
+- **If Wes is with girlfriend #2:**
+  - She is his date to Lambda Nu's formal, and he is hers to her formal.
+  - He does NOT go to Caroline's formal.
+- **If Wes is single:**
+  - **Lambda Nu's formal: Ruth Ann is his date.** It's a very fun set piece with the brothers that includes her. They kiss that night, which makes them more than friends.
+  - **Caroline's formal: Whitney takes him** as her first experiment in seeing what he does to Caroline.
+    - Wes wants to go to be around Caroline. He doesn't know what Whitney is up to.
+    - **They hook up.**
+  - **Alternative if the Ruth Ann thread would be too rushed:** Whitney and Wes are each other's dates to BOTH formals, which irritates Caroline more.
+- **Ruth Ann doesn't rush** (canon: she's "the roommate left behind" while Caroline pledges), so she has no sorority formal of her own.
+
+**Whitney sequencing**
+- **Nothing with Whitney while Wes and Ruth Ann are talking.** The Whitney formal and hookup can happen freely if the Ruth Ann stretch falls entirely before it or entirely after it.
+- **The formal is more or less the START of Whitney's long, slow arc.** It comes after girlfriend #2 is over and after Wes and Caroline are very publicly friends.
+  - The "Wes believes Caroline won't leave Reid" condition doesn't exist yet, because they haven't admitted their feelings.
+  - It's a fun hookup, not a medicinal one. This amends the Whitney start conditions for this event.
+- **Whitney sits on the hookup** at first, because she isn't sure it upsets Caroline enough to mention.
+  - She deploys it in the **anti-relationship phase** to sharpen its sting.
+  - In her own voice and manner, she casually mentions that she and Wes have spent several nights together since freshman year: it's been a long time coming, they just couldn't stay away from each other. (This is the user's description, not a verbatim line.)
+  - This is separate from the early-S6 thrown-in-her-face hookup that sparks the first kiss; the room reconciles which earlier nights she plays when.
+
+**Ruth Ann (supersedes earlier "maybe one kiss" wording)**
+- **The arc:** more than friends for a stretch.
+  - It peaks at the formal kiss, then one or two more moments, each more intense.
+  - It goes as far as **heavy, short of sex**, before she stops it to stay friends.
+- **Caroline's jealousy of Ruth Ann** builds slowly, because the two of them seem innocent and friendly. It stays mostly contained, especially from Ruth Ann's side.
+- **The ending:**
+  - After stopping it with Wes, Ruth Ann tells Caroline that she and Wes are going to be just friends.
+  - In the privacy of their dorm room, Caroline briefly can't hide her relief.
+  - Ruth Ann smiles to herself, knowing she made the right call, and becomes **one of the first Wes + Caroline boosters**.
+- **How she takes it:**
+  - She genuinely likes Wes but isn't hurt at all.
+  - She is happy to be both their friend instead of whatever dating would have become.
+- **Later seasons:** Ruth Ann gets her **own slow-burn romance arc**, on top of other storylines. Wes stays ever protective of her.
