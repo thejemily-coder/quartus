@@ -593,3 +593,10 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - He might do it under one of their established mechanisms (off the record, or a "statement"), but he would tell her anyway. Default: the room may frame it with a mechanism if that fits the scene, but the telling isn't conditional on one, and it happens on every road.
 - Why: Caroline hears the breakup reason before the almost-kiss and the "not yet". So the almost-kiss and "not yet" land on top of what Dani said, which makes them more poignant, and it leaves Wes something to turn over all through Christmas break (E5–E7): what Caroline knew when she said "not yet", and what she meant by it.
 - Caroline's reaction is shown from the outside (it's Wes's POV). Whatever she feels about it stays unsaid. Her E3 cutaway, if there is one, may let the player see a little more, within the sealed-material rules.
+
+### NORA, TEDDY AND THE GIRLFRIENDS (user, S3 onward)
+- **Girlfriend #2:** Nora and Teddy both like her. How much, and how it shows, comes out of all three characters (Nora's, Teddy's and hers); the room calibrates it.
+- **After girlfriend #2,** during the unplanned run-ins with later girlfriends, neither of them really bothers. They're polite enough, but they don't invest. Nora may tell Wes outright that she's not going to bother learning the new one's name.
+- **Caroline gets the girlfriend treatment:** after girlfriend #2, Nora and Teddy treat Caroline more like Wes's girlfriend than they treat his actual girlfriend. They save her a seat, include her by default, have inside jokes with her, and ask after her.
+- **Friction:** this becomes one more point of friction in Wes's later relationships, adding to the closeness problem those relationships already end over (see CHEATING RULE and GIRLFRIEND #3).
+- **Nora defends it if anyone raises it.** Sample register: "What? Caroline at least will be around next time I visit." She's unapologetic, with sibling bluntness, and plays it as practicality. Whether she suspects more falls under the FAMILIES rule: she's one of the candidates for "knows or suspects something," and the room decides.
