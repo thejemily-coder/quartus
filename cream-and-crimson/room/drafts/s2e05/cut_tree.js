@@ -1,0 +1,40 @@
+PART('cut_tree', {
+  title: "Twine",
+  location: "The club, Lake Forest · then a parish tree lot, Winnetka",
+  time: 'Tue Dec 22, 2009 · 12:30 PM Central',
+  pov: 'caroline',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "They had the window table, which was her mother’s by long use. There were three of them: her mother, Kitty Halloran, and Caroline between, facing the eighteenth green. The green was brown. A man was walking across it with a flag under his arm." },
+    { t: 'p', text: "The talk was of flowers." },
+    { t: 'p', text: "“June is peonies,” Kitty said. She had her hand on Caroline’s wrist, lightly, as one keeps a place in a book. “One wouldn’t want ranunculus. Ranunculus is April, and April always looks like haste.”" },
+    { t: 'p', text: "“It does,” said her mother. She touched her ring. “And one can’t get them to stand.”" },
+    { t: 'p', text: "Nobody had said what the flowers were for. Nobody had said which June. Kitty’s wine was the color of the tablecloth, and it was her second, and her eyes over it were very kind and missed nothing on the table." },
+    { t: 'p', text: "“Peonies open,” Caroline said. “That’s the argument for them. One orders them shut and they do it in the room.”" },
+    { t: 'p', text: "It was the right thing. Kitty patted the wrist. Her mother looked at her as at a hem that was hanging properly." },
+    { t: 'p', text: "A waiter came and filled the water glasses in order of age, which at that club was a courtesy and was understood as one." },
+    { t: 'p', text: "“He’s at the lot at two,” Kitty said. “He’ll want you there. He likes to be watched being useful. They all do; Tom still does.” She lowered her voice to say the next thing, although it was the same kind of thing. “I light a candle for the pair of you, you know. Just the one. You don’t need two.”" },
+    { t: 'p', text: "“Thank you, Mrs. Halloran.”" },
+    { t: 'p', text: "Caroline ate four bites of the sole. She counted them." },
+    { t: 'p', text: "The BlackBerry was face down by her bread plate. It lit twice along its edge. She brought it under the cloth." },
+    { t: 'phone', app: 'sms', owner: 'caroline', thread: 'maeve', items: [
+      { from: 'maeve', text: "CARE. the 25th. the green VELVET. mom says fine but is velvet TRYING", time: '1:04 PM' },
+      { from: 'maeve', text: "be HONEST", time: '1:04 PM' },
+      { from: 'caroline', text: "Velvet is not trying. Velvet is arriving. Wear it.", time: '1:05 PM' }
+    ] },
+    { t: 'p', text: "It was the kindest thing she did all day. She did it with one thumb, and went on agreeing about June." },
+    { t: 'card', kind: 'location', text: "Winnetka" },
+    { t: 'p', text: "The lot was his parish’s. His father paid for the lights and the fence, and Halloran sons had worked the saw there since they could lift it. Reid had on a Zeta quarter-zip and work gloves, and sap to the elbow. He was good at it. He took a fresh inch off a trunk for an old man in a car coat, carried the tree to the man’s Oldsmobile, and roped it down. The man held out a five." },
+    { t: 'p', text: "“No, sir. You’d be doing me a favor. Tell Mrs. Dolan it’s a Fraser, she’ll be impressed.”" },
+    { t: 'p', text: "Then there was a balsam for his own roof, and he gave her the end of the twine." },
+    { t: 'p', text: "“Just hold that. Not hard. You’re perfect.” He went round. “Told Kincaid beers, by the way. At your final. Took it like a champ. Good dude.”" },
+    { t: 'p', text: "“Mm.”" },
+    { t: 'p', text: "He looked at her over the roof of the car." },
+    { t: 'p', text: "“You okay?”" },
+    { t: 'p', text: "“Tired.”" },
+    { t: 'p', text: "“You’re always tired, Care.”" },
+    { t: 'p', text: "He had never added a second sentence before. He said it with love. He came back round and kissed her temple, and his nose was cold. She held the twine exactly as tight as she had been asked to." },
+    { t: 'p', text: "In the car there was the heater, and a station playing carols. He sang the wrong words to one of them on purpose. He kept on until she smiled, and she did smile. It was a real one. He had come by it fairly, and she paid." }
+  ],
+  next: 'marsh'
+});

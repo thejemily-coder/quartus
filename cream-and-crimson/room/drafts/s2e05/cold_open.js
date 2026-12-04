@@ -1,0 +1,31 @@
+PART('cold_open', {
+  title: "Stride",
+  location: "The Monon Trail · Carmel · northbound",
+  time: 'Sun Dec 20, 2009 · 6:10 AM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'set', fx: { setStat: { 'wes.temper': 2 } } },
+    { t: 'p', text: "It was dark the way only a Sunday is dark at six, with no moon worth the name and nobody’s kitchen light on yet. The Monon ran straight north between the backs of people’s fences, a gray strip with a yellow line down it that nobody needed at this hour. He had it to himself. His breath went out ahead of him, and he ran through it." },
+    { t: 'p', text: "He was out here because the house was too warm to sleep in. His mother set the furnace for nine people at Christmas and did not adjust it for the six who were actually there. The vents breathed all night like a large animal. Across the hall a rice cooker sat on Connor’s dresser in its carton, guarded by a boy from Wenzhou who said goodnight to it. Downstairs on the hall table, where it had lain for nine days, there was a long envelope with a green sticker. At a quarter to six he had given up and found his shoes." },
+    { t: 'p', text: "His phone was in the zip pocket against his hip. On it was a text from Illinois that had come at four minutes past midnight. He had read it enough times to know where the lines broke on the screen, and he had answered it in four words, and already it was not an event. It was the second one. Two did not make anything. He was not counting." },
+    { t: 'p', text: "He had come out of the cul-de-sac onto the trail and gone north. His watch said he was holding a pace he could hold all morning, and he was letting it say so." },
+    { t: 'p', text: "Then there was a second set of footfalls behind him, on the left." },
+    { t: 'p', text: "He knew them before he could have said how. They were light and even and a fraction quicker than his, and they came up the way they always had, as if the trail were an argument she was winning politely. He did not turn his head. He did not have to." },
+    { t: 'p', text: "Hannah Reyes drew level and stayed there." },
+    { t: 'p', text: "Garmin on her left wrist, its face lit green. The ponytail, high, that did not come out for anything. A Carmel cross-country hoodie, gray gone to no color at all, the cuffs chewed ragged at the thumbs. Her breath came out of her in short, even puffs, like a chimney on a schedule." },
+    { t: 'p', text: "She did not say hello. She looked at him for two strides, sideways, the way she looked at a wrist when she was counting off a pulse, and then back at the trail." },
+    { t: 'p', text: "“Your stride’s short. You’re tired.”" },
+    { t: 'p', text: "He did not answer. With her it had never needed to be one." },
+    { t: 'p', text: "They ran." },
+    { t: 'p', text: "A mile went by without another word in it. Fences, the backs of garages. A row of trail lamps made to look old, each one throwing a circle of yellow that they came into and went out of, two shadows swinging round underneath and shortening and going out ahead. Somewhere in the second circle he lengthened his stride. She let him. She let him think he had thought of it." },
+    { t: 'p', text: "A footbridge, boards that knocked under their shoes, frost furred white along the rail. Her hand went out and skimmed it without touching it." },
+    { t: 'p', text: "Two watches in one mile. His, which he checked. Hers, which she did not need to. He knew which of them was keeping the time." },
+    { t: 'p', text: "116th Street came up as a bar of streetlight and a crossing signal blinking for nobody. She tapped the Garmin twice without looking at it. A lap. Then she peeled off right, east along 116th, toward wherever she had left the Camry, and her footfalls went down the sidewalk, light and even, and went." },
+    { t: 'p', text: "She did not wave." },
+    { t: 'p', text: "He crossed against the blinking hand and kept on north, alone, into the dark beyond the light." },
+    { t: 'p', text: "A quarter mile on he noticed what his legs were doing. They were running at her pace. Light, even, a fraction quicker than his own. He tried to come off it and could not find where his own had gone. He ran the next mile like that, at the pace of someone who was not there." },
+    { t: 'card', kind: 'act', text: "HOME" }
+  ],
+  next: 'pancakes'
+});

@@ -1,0 +1,90 @@
+PART('call_wed', {
+  title: "Resting Its Eyes",
+  location: "Wes’s bedroom, Carmel · her floor, Lake Forest (heard)",
+  time: 'Wed Dec 23, 2009 · 11:02 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "It rang at eleven. That was ten o’clock in Illinois, and an hour early. He had his shoes off and the door shut, and he answered on the second ring from habit." },
+    { t: 'p', text: "“The desk has a fitting at eight and a mother at seven,” she said. “It is verifying ahead of schedule.”" },
+    { t: 'p', text: "Her voice was already down where it went late. There was no stairwell round it tonight. It was a closer room, with something soft on the floor of it." },
+    { t: 'p', text: "“You sound horizontal.”" },
+    { t: 'p', text: "“I was pinned for four hours this afternoon. I was a pincushion with a posture. I am now on the floor with my feet on the radiator. That is a location. It is not a confidence.”" },
+    { t: 'p', text: "“Received.”" },
+    { t: 'p', text: "“Report.”" },
+    { t: 'p', text: "He gave her the day in objects. It was how they did a house by now." },
+    { t: 'p', text: "“There was a note in the mail. Blue ink. Your roommate wrote to my mother.”" },
+    { t: 'p', text: "“Of course she did. She has a list. Your mother was on it before you were.”" },
+    { t: 'p', text: "“My mother read it out loud at the counter. Then she asked if we could keep her.”" },
+    { t: 'p', text: "“Your mother may not. I saw her first.”" },
+    { t: 'p', text: "“It’s on the refrigerator.”" },
+    { t: 'p', text: "“Then it’s been filed. What else?”" },
+    { t: 'p', text: "“The stocking’s up. The one with his name in felt. He looked at it for a while. He says it now says something else.”" },
+    { t: 'p', text: "“What does it say?”" },
+    { t: 'p', text: "“He won’t tell us. He says it’s also a good name. My mother asked if it was rude and he said it was ambitious.”" },
+    { t: 'p', text: "She laughed. It was one breath, let out along a floor." },
+    { t: 'p', text: "“I told you. Close is how one gets a different name. And the collection?”" },
+    { t: 'p', text: "“Acquired. It’s a film canister. On a string. He hung it at the bottom.”" },
+    { t: 'p', text: "“Why the bottom?”" },
+    { t: 'p', text: "“That’s where the new year goes.”" },
+    { t: 'p', text: "“Naturally. One reads down.” A radiator ticked on her end, twice. “Mine is briefer. There was a navy dress. It did not fit.”" },
+    { t: 'p', text: "“It didn’t?”" },
+    { t: 'p', text: "“It fit. It will be reported as not fitting. Don’t ask.”" },
+    { t: 'p', text: "He did not ask." },
+    { t: 'p', text: "“And I have used a telephone with a cord. One can’t walk about. It is like talking to someone from inside a coat.”" },
+    { t: 'p', text: "Neither of them mentioned Tuesday. It was in the room as a chair is in a room. They went round it without touching it, and it stayed where it was." },
+    { t: 'p', text: "Once she came near it, lightly." },
+    { t: 'p', text: "“Did you run today?”" },
+    { t: 'p', text: "“Five miles.”" },
+    { t: 'p', text: "“With a pacer.”" },
+    { t: 'p', text: "“…Yes.”" },
+    { t: 'p', text: "“Entered.”" },
+    { t: 'p', text: "He waited for the rest. It came after a moment, at the pace of a person reading a line into a record." },
+    { t: 'p', text: "“The desk would like its sources rested and fed. It is not a comment. It is a staffing concern.”" },
+    { t: 'p', text: "He laughed. He could not have said why that was the funniest thing he had heard since Sunday, and it was. She laughed too. It was a breath of one, and it had the floor in it." },
+    { t: 'p', text: "After that her sentences began to come further apart." },
+    { t: 'p', text: "He knew her pauses. There was one for counting and one for ruling, and there was one, the longest, when she was listening to him and did not care if he could tell. These were none of those. They had nothing going on in them." },
+    { t: 'p', text: "“The desk is resting its eyes,” she said." },
+    { t: 'p', text: "“The desk is asleep.”" },
+    { t: 'p', text: "“The desk does not sleep. It *closes.* There is a…” He waited. “…procedure.”" },
+    { t: 'p', text: "The radiator ticked. A long gap went by with nobody in it." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "“…Nothing. Verify something.”" },
+    { t: 'p', text: "He turned on his side with the phone under his ear, and he told her the tree. He kept his voice down, as he would have for a person reading in the same room." },
+    { t: 'p', text: "“Eighty-four’s at the top, by the angel. It’s a glass bell. The clapper’s gone. Eighty-five is a sled with the year burned into it. Eighty-six is a mouse in half a walnut shell. He’s got a blanket.”" },
+    { t: 'p', text: "“Mm.”" },
+    { t: 'p', text: "“Eighty-seven is popsicle sticks. Nobody will say whose. Eighty-eight is a brass horn that doesn’t—”" },
+    { t: 'p', text: "Her breathing had changed." },
+    { t: 'p', text: "He stopped talking." },
+    { t: 'p', text: "It was an open line. There were two hundred miles of it. At the far end a radiator ticked in a house he had never seen, and a girl breathed in and out with her mouth a little open. There was no desk anywhere in it." },
+    { t: 'p', text: "No rule covered this. He went through the ones they had, and the standard, and none of them had thought of it." },
+    { t: 'choice', id: 'e5m9_asleep', style: 'action', prompt: "*An open line. Nobody awake on the other end of it.*", options: [
+      { tag: 'Hers', text: "Hang up at once. It isn’t his to listen to.",
+        fx: { flag: { asleep: 'hung' } },
+        blocks: [
+          { t: 'p', text: "He took the phone from his ear and ended it. He did it quickly, as you shut a door you have opened on someone by mistake. Nobody had handed him that. He was not going to stand there holding it." }
+        ] },
+      { tag: 'One minute', text: "Give it one minute by the watch. Then hang up.",
+        fx: { flag: { asleep: 'minute' } },
+        blocks: [
+          { t: 'p', text: "He turned his wrist to the crack of light under the door and gave it one minute by the watch. He did not round. It was the longest minute he had clocked on it, and that watch had clocked some. In. Out. At sixty he hung up, as he had told himself he would." }
+        ] },
+      { tag: 'Say it', text: "Say goodnight to nobody, and hang up.",
+        fx: { flag: { asleep: 'said' } },
+        blocks: [
+          { t: 'p', text: "“Goodnight, Whitlock.”" },
+          { t: 'p', text: "The line did not answer. He found that he had said it anyway. Then he hung up." }
+        ] }
+    ] },
+    { t: 'if', cond: "f.asleep === 'minute'", then: [
+      { t: 'beat', text: "*53:40*" }
+    ], else: [
+      { t: 'beat', text: "*52:40*" }
+    ] },
+    { t: 'p', text: "It was the shortest of the week. He put the phone face down on his chest. If he knew her at all, the desk would hold in the morning that it had closed in the ordinary way." },
+    { t: 'p', text: "Downstairs somebody had left the tree lights on. There was a color along the bottom of his door that was not the hall light." },
+    { t: 'p', text: "He had not thought about a basement on a reservoir in an hour. He noticed that. It was not a comfortable thing to notice, and he went to sleep with it." }
+  ],
+  next: 'cut_log'
+});
