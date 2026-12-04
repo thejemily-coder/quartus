@@ -802,3 +802,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - The timing follows: girlfriend #2 has started by Feb 14.
   - Immy's talking phase and hookup(s) therefore fall in January and early February and are fully over first (CHEATING RULE).
 - **Whatever Wes and Caroline share on Valentine's Day** is either completely private, or, if girlfriend #2 or anyone else knows of it, it raises NO red flags yet. It reads as friendly and fits the "safe study partner with a boyfriend" picture, before the jealousy turn.
+- **Correction (user):** the Immy thing is over a FEW WEEKS INTO JANUARY.
+  - Wes meets girlfriend #2 around then: late January, at a Lambda Nu exchange or mixer, while she is a new pledge just after Bid Day.
+  - The Immy talking phase and hookup(s) run from the return to campus through mid-January. They're done before he meets girlfriend #2.
+  - Girlfriend #2 and Wes are newly dating by Feb 14.
