@@ -1,0 +1,122 @@
+PART('chapter_thirteen', {
+  title: "Resolved",
+  location: "Phi Lambda Nu · Colin’s room, the basement chapter room, the back steps",
+  time: 'Mon Nov 30, 2009 · 8:30 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Colin’s room was on the second floor at the front, over the porch. It had the house’s best radiator and the house’s worst window, and the two had been fighting since Truman. Colin had wedged a copy of *The Making of the English Working Class* under the sash to settle it. Four hundred pages of English weavers were keeping out the draft." },
+    { t: 'p', text: "He was at the desk in the tweed, over the house T-shirt, with the reading glasses he did not need pushed up into his hair. His laptop sat open on a stack of blue books, playing Wilco low, “Jesus, Etc.,” for nobody in particular. On the lamp, propped against the base like a place card, was the business card of a lawyer in Indianapolis who had confirmed, the Wednesday before break, that he represented nobody called JRD." },
+    { t: 'p', text: "The desk blotter was a calendar, the kind a bank gives away. Colin had been crossing off days on it in pencil. October twenty-sixth was circled. From the circle a line of small ticks ran forward through November, square by square, and stopped at today. Past today the squares were clean all the way to the twenty-fifth of December, which had nothing written in it at all. It didn’t need anything." },
+    { t: 'p', text: "“The chair has five minutes,” Colin said. “It has eleven, actually, but it’s keeping six for itself. Sit anywhere that isn’t a book.”" },
+    { t: 'p', text: "There was nowhere that wasn’t a book. Wes moved a Hobsbawm off the radiator cover and sat on that." },
+    { t: 'p', text: "He had decided on the drive, somewhere around the Martinsville light, going down the list from Thursday a last time. Most of it had other people’s names on it, and he left it where it was. One item belonged to this house. It had been offered to the house and refused on the house’s behalf, by a pledge, in eleven minutes. He had told a boy on a landing about that before he told the man whose porch it was. He had carried that for eleven days and he was tired of it." },
+    { t: 'p', text: "“The Thursday before break,” Wes said, “Strickland had me across the street. In the trophy room.”" },
+    { t: 'p', text: "Colin did not move. He was good at not moving. It was what he did instead of pounding on things. Then he took the glasses down out of his hair and folded them and put them on the blotter, on top of the ticks." },
+    { t: 'p', text: "“I’m aware there is a trophy room,” he said. “I have never been asked into it. Go on.”" },
+    { t: 'choice', id: 'e1c2_june', style: 'dialogue', prompt: "*In November a man offered your house six more months, and you answered for thirty-one men and a dog in eleven minutes.*", options: [
+      { tag: 'Owned', text: "“He offered June on the note. The price was paper that isn’t mine. I said no. I should have told you before I said it, not after.”",
+        fx: { stat: { 'colin.bond': 1 }, flag: { june: 'owned', colinKnowsJune: true }, log: "Monday night. A desk blotter. So it’s Christmas." },
+        blocks: [
+          { t: 'p', text: "“He offered June on the note,” Wes said. “The price was paper that isn’t mine. I said no. I should have told you before I said it, not after.”" },
+          { t: 'p', text: "Colin put the glasses on, though he had nothing to read. Then he took them off again and held them by one arm, and looked at Wes over the top of where they would have been." },
+          { t: 'p', text: "“Before,” he said. “You’d have walked across Jordan, mid-meeting, and said, *Excuse me, Garrett, I have to step out and consult my president about your extortion.*”" },
+          { t: 'p', text: "“I could have asked for a day.”" },
+          { t: 'p', text: "“You could. And he’d have used the day better than you.” Colin turned the glasses over. “You’re apologizing for the order of operations. Noted. Accepted. For the record, I’ve run this house for two years on the principle that it’s easier to be forgiven than to convene a quorum. I can hardly start fining pledges for it.”" }
+        ] },
+      { tag: 'Terms', text: "“June was on the table. So were two other things I can’t give you, because they aren’t mine. I said no to all of it.”",
+        fx: { stat: { 'colin.bond': 1 }, flag: { june: 'terms', colinKnowsJune: true, colinKnowsList: true }, log: "Monday night. A desk blotter. So it’s Christmas." },
+        blocks: [
+          { t: 'p', text: "“June was on the table,” Wes said. “So were two other things I can’t give you, because they aren’t mine. I said no to all of it.”" },
+          { t: 'p', text: "“Two other things.”" },
+          { t: 'p', text: "“Yes.”" },
+          { t: 'p', text: "“And you can’t.”" },
+          { t: 'p', text: "“No.”" },
+          { t: 'p', text: "Colin looked at him for a while. The song on the laptop got to the part about the tall buildings and went on past it." },
+          { t: 'p', text: "“I am the president of this house,” he said slowly, “and I have just been told by a pledge that there’s a list, and I’m not on it.” He considered that from several sides. “I’m going to take that as a compliment to somebody. I’d like to know who, eventually. Not tonight. The chair can tell when it’s being protected, and it finds it doesn’t mind as much as it ought to.”" }
+        ] },
+      { tag: 'Bare', text: "“For a day there was a way to get to June. There isn’t now. That’s on me.”",
+        fx: { flag: { june: 'bare', colinKnowsJune: true }, log: "Monday night. A desk blotter. So it’s Christmas." },
+        blocks: [
+          { t: 'p', text: "“For a day there was a way to get to June,” Wes said. “There isn’t now. That’s on me.”" },
+          { t: 'p', text: "Colin waited for the rest of it. It did not come. He waited a little past where a polite man would have stopped, so that Wes could hear himself not saying it." },
+          { t: 'p', text: "“That’s a headline, Kincaid,” he said. “I teach people to distrust those. Headlines are what a story looks like once someone’s decided what you’re allowed to know.” He picked up the pencil. “But I suppose it’s your headline, and you came up the stairs to give it to me, which is more than the *Herald-Times* does.”" }
+        ] }
+    ] },
+    { t: 'p', text: "Colin looked at the blotter a long time. He looked at the circle and at the ticks and at the clean squares after them, as if they were a paragraph he was grading." },
+    { t: 'p', text: "“The June thing was his to give,” he said, “and you turned it down for all of us. I’d have turned it down too. So it’s Christmas.”" },
+    { t: 'if', cond: "f.june === 'bare'", then: [
+      { t: 'p', text: "He meant it. He meant it, Wes thought, about one degree less than he would have if he’d been told the whole of it, and Colin knew there was a whole and let the degree stand." }
+    ] },
+    { t: 'p', text: "He found today’s square and made a tick in it, because it was Monday and he did one every day." },
+    { t: 'p', text: "“Twenty-five days. The chair notes that a lender’s sixty days and the birth of Christ fall on the same morning, and declines to draw a conclusion.”" },
+    { t: 'p', text: "His left hand had gone to the top drawer of the desk. It lay there flat on the brass pull, the way a hand rests on a dog. “Every institution worth belonging to is one bad semester from bankruptcy,” he said. “It’s what makes it worth belonging to.” Then the hand came away, and he reached over and turned Wilco off." },
+    { t: 'p', text: "“Chapter,” he said. “Bring the Hobsbawm. I’m lending it to you whether you like it or not.”" },
+    { t: 'card', kind: 'time', text: "9:00 PM" },
+    { t: 'p', text: "Chapter Thirteen, in six lines." },
+    { t: 'p', text: "Minutes, approved as read. Nobody had listened to them. Nobody ever did, so they were always approved." },
+    { t: 'p', text: "Drew Lindquist, from the back wall, on the heating bill for November: “Two thousand nine hundred and fourteen dollars and six cents. The radiators would like it known that they knock because they’re cold. So am I. Close a window.”" },
+    { t: 'p', text: "Rhett Strand, from the radiator, moved that the house observe Saturnalia “as it has every December since 1963,” on Friday the eleventh, “with the full rites, the pledges as masters, the actives in aprons, and a Lord of Misrule elected by acclamation and not by any process the chair would recognize.” Seconded by everybody. Dell Fairbanks seconded it twice, to be safe." },
+    { t: 'p', text: "Colin, with the croquet mallet: across the street the Boar’s Head Ball loaded its buses on Friday at five-thirty. “We will watch, as is traditional, and we will not comment, as is not.”" },
+    { t: 'p', text: "Dog duty through finals: Teo mornings, Dell nights. Herman B, under the card table, lifted his head at the word *dog* and set it down again to show he had no objections he wanted minuted." },
+    { t: 'p', text: "Sully was in his chair tonight, at the end of the pledge wall, in the Sox hat. He was too bright. He had been too bright since he came in. He did Brick’s whistle with two fingers in his mouth when Strand said *Saturnalia*, and again when Drew said *six cents*, and both times it was perfect, and both times the room laughed. Tack, on the far end of the wall with his arms folded, looked at him the first time and then looked away. The second time he looked and kept looking." },
+    { t: 'p', text: "Lambda Nu closed every chapter with a debate. It was in the bylaws, below the dues and above the dog. Strand kept the tally on the paneling with a grease pencil, back to 2006, in columns nobody had ever audited. Tonight he wrote the resolution at the top of a clean column in capitals." },
+    { t: 'beat', text: "RESOLVED: A THING YOU WON’T SAY IS A LIE." },
+    { t: 'p', text: "Dell took the affirmative, standing, with the conviction of a man who had recently lost an argument at home. “My girlfriend thinks so.”" },
+    { t: 'p', text: "“Is your girlfriend in the room?” said Colin." },
+    { t: 'p', text: "“She’s in the room *spiritually.*”" },
+    { t: 'p', text: "“The chair doesn’t recognize spiritual delegates. Sit down.”" },
+    { t: 'p', text: "Gabe Ostrowski took the negative from his folding chair without getting up, which was a rhetorical choice. “If a thing you won’t say is a lie,” he said, “then the Fifth Amendment is perjury. And then the whole Bill of Rights is a fraud, and Madison was a liar, and we should all go home.”" },
+    { t: 'p', text: "It went on like that for a while, the way it did on Mondays, loud and happy and only half about the thing. Somebody said *omission.* Somebody said *spin.* Drew said that in finance it was called *disclosure policy* and it had a whole department. Brick sat on the back stairs with his whistle in his fist and said nothing, which on Brick looked like a medical event." },
+    { t: 'p', text: "Wes had an opinion. He found that it had been waiting in there since October, fully formed, and that he did not like how quickly it came to the front." },
+    { t: 'p', text: "Colin had been watching the pledge wall the way a teacher watches the back row. He lifted the mallet and pointed it." },
+    { t: 'choice', id: 'e1m2_resolved', style: 'dialogue', prompt: "*“The chair recognizes the pledge from Carmel, who has opinions and hides them.”*", options: [
+      { tag: 'Negative', text: "“Negative. A thing you won’t say is a door you haven’t opened. A lie is a door you painted shut.”",
+        fx: { flag: { resolved: 'neg' }, log: "Monday night. Resolved. A door." },
+        blocks: [
+          { t: 'p', text: "“Negative,” Wes said. “A thing you won’t say is a door you haven’t opened. A lie is a door you painted shut.”" },
+          { t: 'p', text: "There was a small pleased noise from the radiators, the sound of a house that likes a good line. Strand turned to the paneling and wrote *DOOR (Kincaid)* under the negative in grease pencil, and underlined *Kincaid*, which was a liberty." },
+          { t: 'p', text: "Tack, on the back wall, did not look at him. On Tack that was its own remark. It meant he had heard it and was going to keep it somewhere." }
+        ] },
+      { tag: 'Affirmative', text: "“Affirmative. If you’re keeping it because of what it would change, you already know it’s doing a lie’s work.”",
+        fx: { flag: { resolved: 'aff' }, log: "Monday night. Resolved. A lie’s work." },
+        blocks: [
+          { t: 'p', text: "“Affirmative,” Wes said. “If you’re keeping it because of what it would change, you already know it’s doing a lie’s work.”" },
+          { t: 'p', text: "Nobody said anything for half a second longer than the room had meant to leave. On the back stairs Brick looked down at the whistle in his hand and studied it as if it had come with instructions." },
+          { t: 'p', text: "“The pledge,” Colin said at last, “has argued against interest.” He put the mallet down. “The chair is moved. The chair would like it noted that it is rarely moved on a Monday.”" }
+        ] },
+      { tag: 'Whose', text: "“It depends whose it is.”",
+        fx: { flag: { resolved: 'whose' }, log: "Monday night. Resolved. It depends whose." },
+        blocks: [
+          { t: 'p', text: "“It depends whose it is,” Wes said." },
+          { t: 'p', text: "“That’s not a side,” said Gabe. “That’s a shrug in a tie.”" },
+          { t: 'p', text: "“It is the only side,” Colin said. “Sit down, Ostrowski. The chair has been waiting three years for somebody to say it, and it was a pledge, and I would like a moment.”" }
+        ] }
+    ] },
+    { t: 'p', text: "They voted by standing, because Lambda Nu did not own enough of anything to vote by ballot. Strand counted with the grease pencil. The resolution failed, fourteen to thirteen, which was how it was going to fail whatever anybody said; it had been that kind of room since the heating bill." },
+    { t: 'p', text: "“Let the minutes show,” said Strand, capping the pencil, “that the chair’s dog abstains.”" },
+    { t: 'p', text: "Herman B, who was asleep, did not contest it. Mallet. Forty chairs folding." },
+    { t: 'card', kind: 'time', text: "10:10 PM" },
+    { t: 'p', text: "The back steps went down to the gravel lot, where the house kept its trash cans and its kegs and its secrets, in that order of size. It was cold. Breath went up off all three of them." },
+    { t: 'p', text: "Brick was on the empty keg with his hood down, the way he had sat there before break to tell a story about a bench. He had the LG in his fist, closed. Tack was against the rail with a bag of sunflower seeds, working one in his back teeth, looking at nothing in the lot in particular." },
+    { t: 'p', text: "“Shut the door,” Brick said. Wes shut it. The noise of the house went down to a radiator and a dryer." },
+    { t: 'p', text: "“He went quiet,” Brick said, to Wes, low. “Since the Friday before break. Friday he asks me do the forms go today, and tell my retriever December’s long, and I don’t answer, and then nothing. Saturday nothing. Monday nothing. Then the Tuesday y’all were leaving, this.”" },
+    { t: 'p', text: "He opened the phone with his thumb and turned it around, the way you show a man a picture of your kid." },
+    { t: 'p', text: "There was a G at the top. Under it, from Tuesday the twenty-fourth at 3:12 in the afternoon: *your nationals. do they read what they get?*" },
+    { t: 'p', text: "Under that was Brick’s answer. The time on it was an hour later, which meant he had looked at the question for an hour. *nobody’s read a question nine since they wrote it. waste of a stamp.*" },
+    { t: 'p', text: "Wes read it twice. The second time he stopped at *nine.* There was a box on a page in October with his mother breathing on the line beside it. He had put the box in a drawer of his own a month ago, and the drawer had stayed shut. He did not read the screen a third time. Brick shut the phone." },
+    { t: 'p', text: "“Is that true?” Wes said. “Nobody reads it?”" },
+    { t: 'p', text: "“I got no idea, Kincaid.” Brick put the phone in the pocket of his hoodie and kept his hand on it there. “I never seen anybody in Ohio in my life. It’s what I’d want to hear, if I was him and lazy.”" },
+    { t: 'p', text: "Tack spat a hull over the rail into the dark. “You’re steering him.”" },
+    { t: 'p', text: "“I’m a guy he’s got a file on,” Brick said. “I’m steering what I can reach.” He looked at the gravel. “He asks me a question, I can give him a no or I can give him a direction. A no, he goes and finds out himself. A direction, he might take it. Two years I been taking his. Figured he could take one of mine.”" },
+    { t: 'p', text: "Nobody said anything. The dryer in the basement changed its mind about something and went on." },
+    { t: 'p', text: "Tack worked the next seed out of the bag and looked at it in his palm before he put it in his mouth. “Then you better be right about Ohio.”" },
+    { t: 'p', text: "“Yeah,” Brick said. “I know.” He got off the keg and stood there a second as if he had forgotten what came next, and then he went in, and the door let out a gust of radiator and somebody yelling about the Fifth Amendment, and shut." },
+    { t: 'set', fx: { flag: { brickSteer: true } } },
+    { t: 'p', text: "Wes stayed. Tack stayed. Neither of them took the conversation any further than Brick had, which was the house’s whole system with a thing like that. You held it, and you didn’t open it to see if it was still in there." },
+    { t: 'p', text: "Across the lot, past the trash cans, through the gap between the garages, there was a slice of Jordan Avenue and a corner of red brick on the far side of it. A light was on up there. Tack did not look at it. Wes did, and then made himself not." },
+    { t: 'p', text: "Tack folded the top of the seed bag down twice and put it in his shirt pocket." },
+    { t: 'p', text: "“West Point’s tomorrow at eight,” he said. “The President. I’ll be in the back. Door’ll be shut.” He went past Wes to the door, and stopped with his hand on it. “It ain’t locked.”" }
+  ],
+  next: 'west_point'
+});
