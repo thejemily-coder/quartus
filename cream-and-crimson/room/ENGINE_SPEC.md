@@ -72,7 +72,7 @@ Hidden-consequence choices simply have no `hint`.
 Evaluated with `stat`, `flag` (aliases `s`, `f`) in scope, plus helpers `has(flagName)`, `chose(choiceId, optionIndexOrText)`. e.g. `s['caroline.bond'] >= 3 && !f.fought`.
 
 ## Hidden stats (initial set, room may add)
-`wes.temper` (heat/volatility, 0–10), `wes.politics` (-10 progressive … +10 conservative), `wes.rep` (campus rep), `wes.grades`,
+`wes.temper` (heat/volatility, 0–10 in S1, 0–15 from S2), `wes.politics` (-10 progressive … +10 conservative), `wes.rep` (campus rep), `wes.grades`,
 `caroline.bond`, `caroline.tension` (attraction/charge), `caroline.trust`, `<char>.bond` for any ensemble member.
 
 ## Save state
@@ -88,3 +88,8 @@ Evaluated with `stat`, `flag` (aliases `s`, `f`) in scope, plus helpers `has(fla
 `phone`: `razr` | `iphone3gs` | `blackberry` (Caroline) | `iphone4` (2010) | `iphone4s` (2011, iMessage) | `iphone5` (2012). 
 `social`: `fb2009` | `fb2010` | `fb2011timeline` | `instagram2010+`.
 Episodes set `era`; engine swaps phone frame/skin accordingly.
+
+## Meter caps by season (DECISIONS)
+- S1: 0–10 (wes.want −5…+5).
+- S2+: romance meters (`caroline.*`, `dani.*`, `hannah.*`) cap at 20; all other meters cap at 15; `wes.want` −8…+8; `wes.temperFloor` 0–5 and `wes.politics` −10…+10 unchanged. Values carry over unchanged; thresholds per season2_bible.md §5.
+- The engine does not clamp; writers keep within caps. validate_ep.js warns when a canon run ends an episode over its cap.

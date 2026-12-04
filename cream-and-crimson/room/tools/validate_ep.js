@@ -273,6 +273,16 @@ for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
 }
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
+/* ---------- meter caps (DECISIONS: S1 0-10; S2+ romance caroline./dani./hannah. 20, others 15; wes.want +/-8 in S2) ---------- */
+const SEASON = EP.season ?? 1, capHits = new Set();
+function capFor(k) {
+  if (k === 'wes.asks' || k === 'otr.played') return null; // counts, not meters
+  if (k === 'wes.politics') return [-10, 10];
+  if (k === 'wes.temperFloor') return [0, 5];
+  if (k === 'wes.want') return SEASON >= 2 ? [-8, 8] : [-5, 5];
+  if (/^(caroline|dani|hannah)\./.test(k)) return SEASON >= 2 ? [-Infinity, 20] : [-Infinity, 10];
+  return SEASON >= 2 ? [-Infinity, 15] : [-Infinity, 10];
+}
 const allSceneHits = new Set();
 function runPath(label, forced, forcedPrior) {
   const runs = [], recaps = []; let hidden = 0, priorErr = null;
@@ -281,6 +291,7 @@ function runPath(label, forced, forcedPrior) {
     if (p.err) { priorErr = p.err; break; }
     const recap = (EP.previously || []).filter(x => typeof x === 'string' || evalCond(p.st, x.cond)).length; recaps.push(recap);
     const r = simulate(forced, rng, p.st);
+    for (const [k, v] of Object.entries(p.st.stats || {})) { const m = capFor(k); if (m && (v > m[1] || v < m[0])) capHits.add(`${k}=${v} (range ${m[0]}..${m[1]})`); }
     if (r.forcedHidden) { hidden++; continue; }
     runs.push(r);
   }
@@ -300,6 +311,7 @@ function runPath(label, forced, forcedPrior) {
 const fmtCombo = c => Object.entries(c).map(([k, v]) => `${k}=${v}`).join(' x ') || '(no forks)';
 if (!CANON_ONLY || !PRIOR.length) for (const c of combos) runPath(fmtCombo(c) + (PRIOR.length ? ' [random earlier saves]' : ''), c, null);
 if (canon) for (const c of combos) runPath(fmtCombo(c) + ' [canon save]', c, canon);
+for (const c of [...capHits].slice(0, 20)) W(`stat over its season cap after this episode: ${c}`);
 for (const id of ids) if (!allSceneHits.has(id)) W(`scene ${id} never visited in simulation`);
 let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text && b.t !== 'choice') allWords += words(b.text); (b.items || []).forEach(it => allWords += words(it.text)); if (b.t === 'if') { count(b.then); count(b.else); } if (b.t === 'choice') { allWords += words(b.prompt); (b.options || []).forEach(o => { allWords += words(o.text); count(o.blocks); }); } } })([].concat(...ids.map(i => S[i].blocks)));
 
