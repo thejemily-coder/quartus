@@ -555,3 +555,18 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - **Caroline and girlfriend #2:** early on Caroline is GENUINELY WARM. She actually likes her and is kind to her, which makes the later jealousy sharper and sadder, and makes her secret relief after breakup 1 land.
 - **How they meet:** at a LAMBDA NU EXCHANGE or date-party mixer with her house, while she's a pledge (S3).
 - **S2 seeding:** mostly background, but she is NAMED in a cutaway or two. She appears only inside EXISTING POV characters' cutaways, most likely the ones also going through rush (Caroline, Bernie, Kasia; Whitney too). She gets NO POV and NO cutaway of her own. (User clarification.) Wes does NOT meet her in S2: no exchange, no conversation, at most a passing moment where neither registers the other. Nothing hints at a future with Wes.
+
+## S2E01 "Back" aired (2026-12-04)
+- 22 scenes; forks e1c5_sully × e1c9_secondno; ~28k words per path; validator 0/0; no cap warnings. Published as artifact Version 12.
+- Canon path: plans all; album truth; june owned; resolved neg; speech asked; unanswered sorry; sullyWalk waited; clinicLine quiet; hannahNews asked; immy fights; count asked; secondNo SENT; shore abs; porchSat TOLD (Wes pointed out Whitlock to Dani); satHand kissed. Save: room/story/save_after_s2e01.md.
+
+## Showrunner notes after S2E01 (for E2, dead week). User. Overrides season2_bible.md where they differ.
+- User: "Good episode."
+- **Dani's tells: FELT, NEVER SAID.** Wes is happy and doesn't see it. The player can catch one or two small tells he misses. Nothing is framed as a last time, and no narration knows more than Wes does.
+- **Caroline: WARM AS USUAL, AND GETTING WARMER, with ONE SMALL CHARGED BEAT.** This overrides the bible's "nothing charged before Dec 15". The beat is deniable, has no touch beyond the existing rules, is private (or semi-private and deniable), and keeps the cheating rule.
+- **THE IGNITION (user):** something happens in E2 that is not necessarily obvious to the player and is NOT noticed by Wes. It is enough to turn the observations Dani has been collecting since E7 into the fear that makes her end it in E3. She has fully fallen for him and is afraid of losing him to Caroline later, after she's in even deeper.
+  - It must be something Dani sees, hears or learns (her POV or her vantage). Wes does nothing wrong. Caroline does nothing wrong on purpose.
+  - The player may or may not register it; Wes does not.
+  - Room's choice what it is, consistent with canon (the privacy rule as clarified; the porchSat 'told' road, where Wes pointed Caroline out to Dani on Saturday, is available as fuel).
+- **Romance: Wes/Dani, the Sunday before finals, the LONGEST AND MOST TENDER scene of its kind so far.** Slow, raw, loving. Only she knows, so it reads as goodbye only on a replay.
+- **The Kincaids at IU vs. Kentucky: a REAL SET PIECE.** A full game-day sequence with Jim, Nora and Teddy, and Dani fully part of his family for an afternoon.
