@@ -812,3 +812,13 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - Caroline's presence there grows steadily all through freshman spring. Once he lives in, she is there constantly, which feeds the girlfriend frictions and the "fraternity treats Caroline like his girlfriend" canon.
 - **ROOM NOTE (sealed; never tell the user):** this must survive whatever the sealed house/land-deal track does. If the chapter's physical house changes, "the Lambda Nu house" means wherever the chapter lives. Reconcile in the S3+ bibles without surfacing the sealed outcome.
 - Senior year housing: the room decides.
+
+## S2E05 aired (canon save v10591 snapshot db26)
+- 24 scenes. Canon forks: letterOpened kitchen; camryWed in. Key choices: e5c3_list Counsel (replyLean feeney); e5c4_close "Same time tomorrow?"; e5c5_statement True ("I don't really know him"); e5c6_nothing Look at her (thinksOrKnows her); e5c7_pushback "She has a boyfriend."; e5c8_line "Okay." (hannah.line 10); e5c9_reyes Her form (toldCarolineHannah desk); e5m8_ellen "We're not back together, Mom."; e5c11_nora The fact; e5m9_asleep One minute.
+- Stats: caroline bond 12 / tension 15 / trust 14 / jealous 8; hannah.bond 12; hannah.line 10; lincoln.bond 10; ray.respect 3; wes.asks 18.
+
+## Showrunner notes after S2E05 (for E6 "Christmas" and the break)
+- Lincoln's gift from Wes: the room decides.
+- Dani over Christmas: Wes wants to reach out but honors her rule (no contact). If she texts him, he answers. Whether she texts is the room's call.
+- Immy over break: light banter texts now and then, keeping it warm until January.
+- Wes's politics (2009): center-right, Indiana suburban, like his upbringing.
