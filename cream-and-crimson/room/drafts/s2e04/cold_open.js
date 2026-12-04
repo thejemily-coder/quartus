@@ -1,0 +1,32 @@
+PART('cold_open', {
+  title: "Down",
+  location: "Briscoe Quad · the north stairs",
+  time: 'Wed Dec 16, 2009 · 7:30 AM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'set', fx: { setStat: { 'wes.temper': 2 } } },
+    { t: 'p', text: "Briscoe had one elevator and one staircase that went where he was going. Since ten to five yesterday he had the use of the staircase." },
+    { t: 'p', text: "He came through the wire-glass door at a jog. He had a calculator in his coat pocket and two pencils in his fist, points up, like a man carrying a very small bouquet. Under his arm was Lincoln’s Supplement, nine pages on a polished brass fastener. It was a loan, at terms. The terms had come due this morning at eight." },
+    { t: 'p', text: "The first stair of the flight up was at his left knee. It had yellow paint on the nosing and a penny against the riser. He went past it and down, and he did not look at the penny. He knew that he had not looked. It took about as much effort as looking would have." },
+    { t: 'p', text: "The Supplement had come open under his arm at page one. In the margin, in blue ink, in a slanting hand that was not Lincoln’s, somebody had written *No. Look again.* He shut it against his ribs and took the stairs two at a time. On three he went across the clean square of linoleum without breaking stride, as the whole floor did." },
+    { t: 'p', text: "Between three and two somebody was coming up." },
+    { t: 'p', text: "It was Kristen, the RA from five, in an IU Dance Marathon sweatshirt and glasses he had never seen her in, with a shoe box under one arm. It was checkout week. People left for home and their left shoes stayed. She had a pencil through the knot of her hair and the look of a woman who had been counting things since six." },
+    { t: 'p', text: "She stopped on the landing. He stopped two steps above it, because the stairs were narrow and she was standing in them." },
+    { t: 'p', text: "She looked at him the way a customs officer looks at a passport. His face. His hands, with the pencils in them. His face." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Kristen.”" },
+    { t: 'p', text: "“You stepped back. Tuesday. The elevator.”" },
+    { t: 'p', text: "He had not known there was anyone to see it. There had been a hall, and a basket, and four inches of closing door. But five was a floor with an RA who counted shoes, and one of its residents had gone up in that elevator and come out of it at the top." },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "“Keep doing that.”" },
+    { t: 'p', text: "She shifted the shoe box to the other arm and came up past him, on the rail side, and did not touch his sleeve going by. He listened to her take the flight. She did not say how anyone was. He did not ask. Asking was a text." },
+    { t: 'p', text: "It was the first thing anyone from five had said to him since Monday at four o’clock. He took it for the whole of what five had to say. He had been stamped and let through." },
+    { t: 'p', text: "On one the stairs gave him two doors. The left one went to the lobby. The lobby had glass in it, and a TV, and a long laminate counter with a hatch, and he did not need the lobby. The right one was steel and let out on the north side by the bike racks, where a single green Schwinn had been locked since September and was by now mostly a lock." },
+    { t: 'p', text: "He had the building worked out. Stairs, not the elevator. The north door, not the front. It was a matter of geometry, and he had always been good at geometry. He had worked it out as a matter of doors. It had not occurred to him to work it out as a matter of hours." },
+    { t: 'p', text: "He put his shoulder to the steel." },
+    { t: 'p', text: "Outside it was not light yet, only gray, and every person on the walk to Kelley had a breath in front of them, like a caption. He had his own. He counted his pencils. There were still two." },
+    { t: 'card', kind: 'act', text: "THE NINETEENTH" }
+  ],
+  next: 'final_doors'
+});

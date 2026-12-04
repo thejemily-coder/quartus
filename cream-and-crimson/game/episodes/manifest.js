@@ -16,5 +16,6 @@ CC.manifest([
   { id: 's1e10', season: 1, number: 10, title: 'The Bucket', airDate: '2009-11-16', file: 's1e10.js' },
   { id: 's2e01', season: 2, number: 1, title: 'Back', airDate: '2009-11-30', file: 's2e01.js' },
   { id: 's2e02', season: 2, number: 2, title: 'Dead Week', airDate: '2009-12-07', file: 's2e02.js' },
-  { id: 's2e03', season: 2, number: 3, title: 'Finals', airDate: '2009-12-14', file: 's2e03.js' }
+  { id: 's2e03', season: 2, number: 3, title: 'Finals', airDate: '2009-12-14', file: 's2e03.js' },
+  { id: 's2e04', season: 2, number: 4, title: 'The Nineteenth', airDate: '2009-12-16', file: 's2e04.js' }
 ]);

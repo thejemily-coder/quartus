@@ -88,7 +88,7 @@ Also all season: the 5:15 rebounds; Teddy's Sunday call; a watch and the questio
 | 1 | **Back** | Nov 30 - Dec 6 | Bloomington: Briscoe, Lambda Nu, Wells, and nineteen front doors |
 | 2 | **Dead Week** | Dec 7 - 13 | Bloomington: the house, the floor, Assembly Hall |
 | 3 | **Finals** | Dec 14 - 15 | Bloomington, in close to real time |
-| 4 | **Last Day** | Dec 16 - 19 | Bloomington, then the road to Carmel |
+| 4 | **The Nineteenth** | Dec 16 - 19 | Bloomington, then the road to Carmel |
 | 5 | **Home** | Dec 20 - 23 | Carmel. Cutaways: Lake Forest, Merrillville, Noblesville |
 | 6 | **Christmas** | Dec 24 - 28 | Carmel; Lake Forest and Winnetka; one night in Bloomington |
 | 7 | **New Year's** | Dec 29 - Jan 2 | Carmel; the North Shore; and one day on the road |
@@ -114,7 +114,7 @@ Mostly Wes, as always. Caroline is the main cutaway, and from Episode 5 her fami
 1. **Back** — The last ordinary week.
 2. **Dead Week** — A meeting, a party, a ball game.
 3. **Finals** — The shortest episode in time.
-4. **Last Day** — Four days in one building, then north.
+4. **The Nineteenth** — Four days in one building, then north.
 5. **Home** — A whiteboard, a hall table, a grocery store.
 6. **Christmas** — Three houses.
 7. **New Year's** — The turn of the year.

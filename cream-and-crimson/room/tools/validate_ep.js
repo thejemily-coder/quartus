@@ -28,7 +28,8 @@ const DEFAULT_MAJORS = {
   s1e10: 'e10c1_tack,e10c2_owen,e10c3_nikon,e10c4_offer,e10c5_connor,e10c6_tell,e10c7_true,e10c8_ask,e10c9_jim,e10c10_nora,e10c11_watch',
   s2e01: 'e1c1_plans,e1c2_june,e1c3_speech,e1c4_unanswered,e1c5_sully,e1c6_clinic,e1c7_hannah,e1c8_immy,e1c9_secondno,e1c10_porch',
   s2e02: 'e2c1_colin,e2c2_chapter,e2c3_draft,e2c4_counsel,e2c5_oslo,e2c6_tanner,e2c7_brick,e2c8_truth,e2c9_nora,e2c10_letter,e2c11_three',
-  s2e03: 'e3c1_name,e3c2_okay,e3c3_sit,e3c4_tack,e3c5_crack,e3c6_tell,e3c7_yet,e3c8_elevator,e3c9_reply'
+  s2e03: 'e3c1_name,e3c2_okay,e3c3_sit,e3c4_tack,e3c5_crack,e3c6_tell,e3c7_yet,e3c8_elevator,e3c9_reply',
+  s2e04: 'e4c1_doors,e4c2_wholeft,e4c3_card,e4c4_immy,e4c5_show,e4c5_tree,e4c6_paper,e4c7_which,e4c8_reply,e4c9_denny,e4c10_invite,e4c11_board'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
@@ -314,6 +315,8 @@ function runPath(label, forced, forcedPrior) {
 const fmtCombo = c => Object.entries(c).map(([k, v]) => `${k}=${v}`).join(' x ') || '(no forks)';
 if (!CANON_ONLY || !PRIOR.length) for (const c of combos) runPath(fmtCombo(c) + (PRIOR.length ? ' [random earlier saves]' : ''), c, null);
 if (canon) for (const c of combos) runPath(fmtCombo(c) + ' [canon save]', c, canon);
+// flag collisions: a flag this episode sets that an earlier episode already set on the canon save (silently overwrites it)
+if (canon) { const p = priorState(canon); if (p.st) for (const f of [...flagsSet].sort()) if (Object.prototype.hasOwnProperty.call(p.st.flags, f)) W(`FLAG COLLISION: "${f}" is set in this episode but already set on the canon save (= ${JSON.stringify(p.st.flags[f])}); rename it`); }
 for (const c of [...capHits].slice(0, 20)) W(`stat over its season cap after this episode: ${c}`);
 for (const id of ids) if (!allSceneHits.has(id)) W(`scene ${id} never visited in simulation`);
 let allWords = 0; (function count(arr) { for (const b of arr || []) { if (b.text && b.t !== 'choice') allWords += words(b.text); (b.items || []).forEach(it => allWords += words(it.text)); if (b.t === 'if') { count(b.then); count(b.else); } if (b.t === 'choice') { allWords += words(b.prompt); (b.options || []).forEach(o => { allWords += words(o.text); count(o.blocks); }); } } })([].concat(...ids.map(i => S[i].blocks)));
