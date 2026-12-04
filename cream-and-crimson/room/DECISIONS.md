@@ -796,3 +796,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Wes watches from the Lambda Nu porch as she runs home in the new letters, Reid's arms first, and keeps his face still.
   - She texts the desk first anyway, before she calls her mother.
 - **Dani in S3:** focused on herself (money, school, mock trial). She doesn't date anyone until sophomore year, though she likely has a later-spring hookup off-screen. She still stays angry at Wes, turning to pity, through girlfriends #2 and #3, and the sparing runs until she ends it.
+
+### VALENTINE'S DAY 2010, REFINED (user)
+- **Wes and girlfriend #2 likely do something for Valentine's Day too.** They're newer, so it is less extravagant, and it is NOT in the same place as Reid and Caroline.
+  - The timing follows: girlfriend #2 has started by Feb 14.
+  - Immy's talking phase and hookup(s) therefore fall in January and early February and are fully over first (CHEATING RULE).
+- **Whatever Wes and Caroline share on Valentine's Day** is either completely private, or, if girlfriend #2 or anyone else knows of it, it raises NO red flags yet. It reads as friendly and fits the "safe study partner with a boyfriend" picture, before the jealousy turn.
