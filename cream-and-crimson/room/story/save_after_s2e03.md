@@ -1,0 +1,96 @@
+# Canon save after S2E03 (read from the shared DB, saves/canon, version 10501)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07, s1e08, s1e09, s1e10, s2e01, s2e02, s2e03
+
+## S2E03 choices (in order)
+- `e3c1_name` (dock) option 0 [True]: “I meant it. Yesterday. I’m with you.”  — log: Monday. Four o’clock. A dock. A name, once.
+- `e3c2_okay` (dock) option 1 [One sentence]: “Can I say one thing?”  — log: Monday. Nothing until January. You heard it.
+- `e3c2_one` (dock) option 0 [For her]: “You were never the thing before anything.”  — log: None
+- `e3m1_where` (after_dock) option 1 [Jordan]: Go to the house.  — log: None
+- `e3c3_sit` (house) option 0 [The bunker]: Tack.  — log: Monday night. A bottle on a bar. You sat down.
+- `e3m2_fish` (house) option 2 [Let it go]: Let him have it. He means well.  — log: None
+- `e3c4_tack` (house) option 2 [Half]: “She says there’s somebody else. There isn’t. I didn’t do anything.”  — log: None
+- `e3m3_five` (fee_lane) option 2 [His way]: “She broke up with me.”  — log: None
+- `e3m4_sign` (fee_lane) option 0 [Warn her]: “You don’t have to put your name in that.”  — log: None
+- `e3c5_crack` (stairs) option 0 [Let it]: Let it.  — log: Tuesday. Two in the morning. A staircase. She stayed.
+- `e3c6_tell` (stairs) option 2 [Sourced]: “She said a lot. The main thing is she thinks I’m in love with you. I’m telling you because you’d want it straight.”  — log: You told her what was said. You did not say whether.
+- `e3c7_yet` (stairs) option 0 [His way]: “Okay.”  — log: Two words. You said one.
+- `e3c8_elevator` (elevator) option 0 [Kept]: Step back. Let it close.  — log: Tuesday. The doors opened on four. You stepped back.
+- `e3m5_nora` (feed) option 0 [Tell her]: “She was. I didn’t mess it up. It ended anyway.”  — log: None
+- `e3m6_reid` (feed) option 0 [Take it]: “Thanks, man.”  — log: None
+- `e3c9_reply` (correction) option 1 [Noted]: “Noted.”  — log: Two minutes to midnight. One sentence. The desk stands by it.
+- (event) {"ended": true, "ep": "s2e03", "summary": "Thirty-two hours. A man walking backwards over a bridge. A dock. Seven things given back, and an eighth. One name, once. A bottle on a bar. A third. One yellow headlight. 1:53. Her words. Four inches. Two words. A kettle. Four hundred people. The doors on four. Three chairs. One sentence. Lot hours."}
+
+## Stats (end of S2E03; S2 caps: romance 20, others 15, wes.want -8..+8)
+- brandi.read: 2
+- brick.interest: 7
+- caroline.bond: 11 (was 10)
+- caroline.jealous: 4
+- caroline.ledger: 2
+- caroline.paid: 2 (was 1)
+- caroline.seen: 1
+- caroline.tension: 13 (was 10)
+- caroline.trust: 12 (was 11)
+- case.owen: 10
+- cole.thaw: 5
+- colin.bond: 9
+- dani.bond: 11
+- dani.trust: 15 (was 13)
+- drew.bond: 3
+- fatherSon: 10
+- hannah.bond: 11
+- hannah.line: 10
+- isaiah.bond: 9 (was 8)
+- julie.trust: 2
+- lambda.standing: 8
+- lincoln.bond: 8 (was 7)
+- lot.odds: 6
+- nora.trust: 9
+- otr.played: 6
+- owen.trust: 6
+- ray.respect: 2
+- reid.radar: 6
+- ruthann.bond: 7
+- strickland.grudge: 13
+- sully.bond: 11
+- tack.bond: 11
+- tanner.bond: 4 (was 3)
+- teo.bond: 7 (was 6)
+- wes.asks: 14
+- wes.belief: 3 (was 0)
+- wes.exposure: 12
+- wes.grades: 6
+- wes.politics: 1
+- wes.rep: 3
+- wes.temper: 2
+- wes.temperFloor: 2
+- wes.want: 6
+- whitney.interest: 6
+
+## Flags new or changed in S2E03
+- clip141: true (NEW)
+- corrReply: "noted" (NEW)
+- correction12_15: true (NEW)
+- crack: "let" (NEW)
+- daniCanStayTold: true (NEW)
+- daniLaughTold: true (NEW)
+- daniName: "withyou" (NEW)
+- daniOkay: "one" (NEW)
+- daniOne: "never" (NEW)
+- embargo: true (NEW)
+- fish: "let" (NEW)
+- five: "his" (NEW)
+- jimmyCovered: true (NEW)
+- jimmySaw: true (NEW)
+- monWhere: "house" (NEW)
+- noContact: "kept" (NEW)
+- noraReply: "told" (NEW)
+- notYet: true (NEW)
+- reidText: "thanks" (NEW)
+- ruthKnows1215: true (NEW)
+- sign: "warned" (NEW)
+- signedIn: true (NEW)
+- sitWith: "tack" (NEW)
+- tackName: "half" (NEW)
+- tellForm: "sourced" (NEW)
+- yet: "okay" (NEW)

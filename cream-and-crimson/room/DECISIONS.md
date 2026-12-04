@@ -631,3 +631,26 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - **Once in Bloomington, in the S2 FINALE.** The last on-page Hannah night moves from Carmel (bible E8, Mon Jan 4) to the first days back on campus in January. It's still quiet, explicit and dramatized. AFTERWARD she sets THE CARMEL RULE: "Carmel only." Her reasoning: if they do it in Bloomington too, it starts becoming a thing. This replaces the bible's Jan 4 "Bloomington rule" scene. The E8 room places the night and adjusts the logistics: where Hannah lives, whose room, the sign-in book.
 - **The Carmel rule in later seasons:** broken in later seasons, but not often. They NEVER get back together.
 - **Only if both are single, permanently.** Hannah doesn't cheat, and she won't be the girl Wes cheated on someone with. Whenever either of them is seeing someone, nothing happens, on any road, in every season. This fits the CHEATING RULE: Wes's one crossing is with Caroline, never Hannah.
+
+### Showrunner notes after S2E03 (for E4, "The Nineteenth")
+- **S2E03 "Finals" aired.** Canon save after it: `room/story/save_after_s2e03.md`. On this save: daniName withyou; daniOkay one ("You were never the thing before anything"); monWhere house; sitWith tack; tackName half; five "his way" ("She broke up with me."); sign warned; crack let; tellForm sourced; yet OKAY; noContact KEPT; noraReply told; reidText thanks; corrReply NOTED. Stats: caroline 11/13/12, dani.trust 15, wes.belief 3.
+- **DANI AT THE DESK, AND THE SPARING (user):**
+  - The FIRST morning-after (Gwen, Thursday 6:50 AM): Dani SEES it, because he didn't think about it. He walks past the desk the way the bible stages it.
+  - The SECOND time (after Immy, on the canon road): HE SPARES HER. He knows her shift and comes in another way or waits it out. Nobody remarks on it, and she never sees him.
+  - He KEEPS SPARING HER INTO S3, until Dani tells him, kindly, that he can stop doing that. She admits she isn't fine. But his sparing her acknowledges that they both still care, and that's a dangerous place for either of them to be. (S3 room: place this conversation. It belongs to DANI AFTER THE BREAKUP.)
+- **THE READ LOT, REVISED (user; replaces §7 E4's `readLot` "say it / swallow it / coffees" content where it conflicts).** The register is DRY, not sour.
+  - Caroline reads him ("Wednesday." / the Thursday) and says it out loud, dryly: she admits first that she has no standing, then says she is jealous anyway.
+  - It's close to an admission, but it stays narrowly on this side of the line, because it could technically be physical and not a real want for him.
+  - To lighten it, she adds something dry, to the effect that she finds she doesn't care for it.
+  - Wes, smiling a little because it's the most she has ever admitted about them, asks (in words that fit what she actually said) which she means: him being with someone, her having no standing, or her being jealous.
+  - She answers that none of those are mutually exclusive, and does not elaborate. His smile broadens into a smirk.
+  - She says smug is not a good look on him. He laughs, and they move on.
+  - The room may still offer the player a choice in the lot (e.g. how Wes asks the question, or an earlier beat). The exchange above is the canon spine on every road. Nobody says anything bitter. The "Wednesday morning / your hand in my hair" accusation is cut.
+  - **THAT NIGHT, the correction** (or the next night, if the lot runs late), in the established CORRECTIONS DESK voice, sent from the road or from Lake Forest. To the effect of: *"CORRECTION: The desk previously stated that smug was not a good look on a source. Smug was in fact a very good look on the source. The desk finds it does not care for that either. We do not regret the error."* Use that near verbatim, in the desk's usual format. Wes's reply is a player choice.
+- **WES'S HEAD IN E4 (user):** BOTH, TANGLED. Grief over Dani and hope from "Not yet" are mixed together, and that keeps him out of the bad way he was in. Both share the absence of one particular person, so he looks for company. The company is warm and fun. He isn't sad in the nights and isn't using anyone; he just wants a good time with somebody. (Consistent with the December hookups notes. The medicinal register stays locked out.)
+- **IMMY AFTERWARD (user; amends §7 E4's "says no to a second night"):** if the Immy night happens (canon expectation), she can still decline a second night THIS week. But they TEXT OVER BREAK, arguing history and flirting, and may go into a "talking" phase with a hookup or two:
+  - (a) in the window before girlfriend #2 (early S3; she's in Lowell's spring seminar), and/or
+  - (b) after girlfriend #2.
+  - They have a lot of fun, both in bed and arguing about history, but it never quite becomes a relationship. In the earlier window it just doesn't develop. In the later one she is all too aware of Caroline Whitlock.
+  - Later rooms: Immy's talking phase doesn't change the "FOURTH girl" line's count (Dani, Hannah, girlfriend #2, Ruth Ann). Immy never got that far, and Wes's line can say so if needed.
+  - Break texting must not crowd the Caroline calls or Chicago. Keep it light: a few texts per episode at most.
