@@ -549,3 +549,9 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 ## GIRLFRIEND #3 (S4) (user)
 - She must be NOTABLY DIFFERENT from every girl so far: Hannah, Dani, girlfriend #2, Whitney, Ruth Ann and Caroline. That means different in type, world, temperament, background, and what she wants from Wes. The room invents her and should say in the S4 bible how she differs from each of them.
 - Per the later-girlfriends note, she is shorter-lived, and the friendship ends it ("another breakup caused by Caroline"). Freshman year, so nothing physical with Caroline during it.
+
+## GIRLFRIEND #2 + RUTH ANN DETAILS (user, Q&A round)
+- **Ruth Ann's "talking" stretch** falls BETWEEN girlfriend #2 (after her second breakup) and girlfriend #3, in S4. Wes's line: "You know you're the FOURTH girl…" (Dani, Hannah, girlfriend #2, Ruth Ann). It comes before the admission.
+- **Caroline and girlfriend #2:** early on Caroline is GENUINELY WARM. She actually likes her and is kind to her, which makes the later jealousy sharper and sadder, and makes her secret relief after breakup 1 land.
+- **How they meet:** at a LAMBDA NU EXCHANGE or date-party mixer with her house, while she's a pledge (S3).
+- **S2 seeding:** mostly background, but she is NAMED in a cutaway or two (e.g. Caroline's or Kasia's/Bernie's recruitment world, or her own brief cutaway). Wes does NOT meet her in S2: no exchange, no conversation, at most a passing moment where neither registers the other. Nothing hints at a future with Wes.
