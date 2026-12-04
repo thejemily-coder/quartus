@@ -444,3 +444,46 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
   - They are not a known pair and not a constant presence.
   - The fully public, constant best friendship waits until after Dani's breakup AND Caroline's January recruitment.
   - Her caution about being "in the column" (Bitsy's Seen) is hers to weigh scene by scene.
+
+## S1E10 played. SEASON 2 PLAN (user Q&A after the S1 finale)
+- User: "Great finale!"
+- The canon save after S1E10 is in room/story/save_after_s1e10.md.
+
+### Shape
+- Season 2 covers DECEMBER 2009 plus WINTER BREAK and ends on the RETURN TO CAMPUS (about Jan 8-10, 2010), as everyone drives back and Caroline's recruitment begins. Season 3 opens on spring semester and her rush.
+- 8 EPISODES: about 4 in Bloomington in December and 4 over winter break.
+- LENGTH: standard ~27-30k words per episode; E8 finale-sized (~35-40k).
+- METER CAPS RAISED at the season boundary: romance meters go to 20 (caroline.bond/tension/trust, dani.*, hannah.*); all other meters go to 15.
+  - Values carry unchanged, and 10/10 reads the same as 10/20.
+  - The S2 showrunner sets the new thresholds.
+
+### The breakup and the crack
+- DANI ENDS IT IN FINALS WEEK (about Dec 14-17).
+  - They are still on campus together afterward, so the no-contact rule aches.
+  - She is teary, there is no fight, and they part on a good note. There is no contact until January.
+  - Her reason: she ends it before he can hurt her, because he is in love with Caroline Whitlock.
+  - She SAYS CAROLINE'S NAME OUT LOUD ONCE, plainly and kindly, as the reason. He cannot deny it convincingly.
+  - He is hurt, not angry, and drinks at the house.
+- THE CRACK, the night of the breakup:
+  - Caroline finds him and gives comfort. It is the first sustained, intimate, unmistakable touch (holding him, sitting against him, his head down), and she does NOT move away from it.
+  - No confession and nothing sexual.
+  - They have an ALMOST-KISS, which CAROLINE stops with "not yet". She does not elaborate.
+  - The next night, ONE Corrections Desk message says more than it says: a one-line "correction" that nods to "not yet" without explaining it. Wes reads it as a door left open. The writers draft it.
+- The cheating rule is unaffected: Wes is single now, and the kiss era is still sophomore year.
+
+### Wes's girls in S2
+- DECEMBER HOOKUPS before break: one or two, not Whitney. Probably new girls, real enough to matter, with nothing that lasts. One of the two may be someone already met, EXCEPT these, who are off-limits here: Whitney, Ruth Ann, Kasia, Hannah, and Caroline's girls.
+- HANNAH OVER BREAK: multiple hookups that go nowhere. Easy, good and sad; friends first; no one hurt. Explicit and dramatized. Beats from the user, adjusted to their voices (not verbatim):
+  - She asks about Dani first.
+  - Wes answers honestly: Dani broke up with him before he could hurt her, because she thinks he is in love with Caroline Whitlock.
+  - "Thinks or knows?" He says nothing. "Knows," she says quietly. "She was right."
+  - Hannah sees it on him too. She is upfront that even if they keep doing what they are about to do, she won't let it go anywhere. Honestly, she adds that she doesn't know for sure whether she'd want it to, but she doesn't want to end up hurt because he's in love with somebody else.
+  - Wes pushes back on the "in love" framing. Hannah laughs: "You realize you're admitting most of it just to deny the magnitude, right?"
+
+### Other threads
+- WES/CAROLINE OVER BREAK: texts and late calls, plus ONE in-person meeting the story earns (e.g. New Year's in Chicago or a halfway point). No kiss.
+- CAROLINE/REID: short and costly. Brief scenes; the performance costs her more each time; nothing against her will. Her family world in Lake Forest gets the bigger share of her cutaways.
+- STRICKLAND: escalates in S2 but doesn't end. One weapon gets used in December (e.g. the national email or the report), with real consequences for Wes or the house. The full showdown waits for spring.
+- RUTH ANN: BUILD in S2 (her protectiveness and her estimation of him; what she notices). The peak (kidding turning into something, and her stopping it) comes in S3-S4, before the admission, never overlapping girlfriend #2 or #3.
+- THE KINCAIDS: a real thread over break. What surfaced at Thanksgiving develops; Christmas is warm, but the family has its own episode-level story (Jim, Nora, Ellen) alongside Hannah and Caroline.
+- All earlier canon stands: the privacy rule as clarified, the public best friendship only after BOTH the breakup AND January recruitment, the ERA PACING, Whitney's timing, and the sealed material.
