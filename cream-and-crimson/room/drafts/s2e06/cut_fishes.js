@@ -1,0 +1,32 @@
+PART('cut_fishes', {
+  title: "Seven",
+  location: "The Castellano bi-level, off Broadway, Merrillville",
+  time: 'Thu Dec 24, 2009 · 6:10 PM Central',
+  pov: 'dani',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "“Three,” said Nonna, from the doorway of the back bedroom, as the baccalà went down. She counted every fish on the twenty-fourth out loud, because one year in the seventies somebody had served six and called it seven, and she had not let it go." },
+    { t: 'p', text: "Ray was at the stove in the cartoon apron, shaking smelt in a paper sack of flour like a maraca. Fresh ones, not the box. Denise had her feet up on a second chair; she had cleaned teeth till noon, because people with insurance wanted it used before January. Sophia was under the table with the cat that was not theirs, explaining Christmas to it. Out the front window the Mary still had her Santa hat on." },
+    { t: 'p', text: "Dani had the end by the napkin holder, where the family’s mail went. The bursar’s letter stood in it now between the gas bill and a card from the parish, folded on her creases. Her father had put it there himself, and not said anything, which in that house was a speech." },
+    { t: 'p', text: "In front of her: the spring worksheet, every line she could fill filled in ink, and on top of it a mock-trial packet, a forged check and a witness who could not have seen what she said she saw. Highlighter in her teeth. Her Razr lay open on the packet. There was a thread in it she did not open. She shut the phone with her thumb." },
+    { t: 'p', text: "“Four.” Calamari." },
+    { t: 'p', text: "She went to the family Dell in the hall, the beige one her father would not replace because it worked. It dialed up, screaming. She typed while the page was still thinking:" },
+    { t: 'p', text: "***merry christmas, kid. tell your mom the pie plate’s coming back in january, clean, i’m not an animal. shoot something ugly for me. this one’s for you and her. tell your brother nothing. i mean it nice. — d***" },
+    { t: 'p', text: "To: **Nora Kincaid.** She did not take a word out. Send. She shut the browser before it could tell her it went." },
+    { t: 'set', fx: { flag: { daniXmas: 'nora' } } },
+    { t: 'p', text: "“Five,” said Nonna. “Who’s got the clams.”" },
+    { t: 'p', text: "Ray, not turning from the stove: “You good?”" },
+    { t: 'p', text: "“I’m good, Pop.”" },
+    { t: 'p', text: "He lifted the last smelt out of the oil. There was a plate set off to one side by itself." },
+    { t: 'p', text: "“You want the doctor’s kid’s fish?”" },
+    { t: 'p', text: "“He’s not *getting* a fish.”" },
+    { t: 'p', text: "“I made eight. In case.”" },
+    { t: 'p', text: "She looked at the eighth for a second. He had done the lemon on it." },
+    { t: 'p', text: "“Give it to the cat.”" },
+    { t: 'p', text: "“It ain’t our cat.”" },
+    { t: 'p', text: "“It’s Christmas.”" },
+    { t: 'p', text: "Under the table Sophia said *thank you* on the cat’s behalf. Dani uncapped the highlighter with her teeth. Page nine: the blinds were down. She boxed it, hard, and wrote in the margin, *gotcha.*" },
+    { t: 'p', text: "“Six,” said Nonna." }
+  ],
+  next: 'mass'
+});

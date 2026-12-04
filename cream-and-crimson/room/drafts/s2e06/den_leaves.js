@@ -1,0 +1,60 @@
+PART('den_leaves', {
+  title: "Watch Check",
+  location: "The Kincaid house · the kitchen, the driveway",
+  time: 'Sat Dec 26, 2009 · 6:50 AM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'if', cond: "f.xmasNight === 'said' || f.xmasNight === 'unsaid'", then: [
+      { t: 'card', kind: 'time', text: "4:35 AM" },
+      { t: 'p', text: "He let himself into a dark kitchen with his shoes in his hand, and there was a man at the table. No light on. A Thermos. Denny had been up at four every day of his life, and he saw no reason a pull-out in Carmel should change it." },
+      { t: 'p', text: "He looked at the shoes. He looked at the reindeer." },
+      { t: 'p', text: "“I ain’t your mother,” he said. He poured a second cup, into the one that said *Evinrude*, and pushed it across the table." },
+      { t: 'p', text: "They drank it in the dark. The clock over the stove did all the talking for some time." },
+      { t: 'p', text: "“She nice?”" },
+      { t: 'p', text: "“Yeah.”" },
+      { t: 'p', text: "“You nice?”" },
+      { t: 'p', text: "Wes held the cup. “Working on it.”" },
+      { t: 'p', text: "“Well. That’s the job.”" },
+      { t: 'p', text: "Nothing else was said, then or afterward, to anyone." },
+      { t: 'card', kind: 'time', text: "6:50 AM" }
+    ] },
+    { t: 'p', text: "Gray light. The lawn was wet and there was no snow on it. Denny stood in the side yard in the barn coat, with four pair of wool socks making a square in one pocket. His father was in a bathrobe and boots with the cordless drill. Wes held the stepladder for him, in the flowerbed, by both rails." },
+    { t: 'p', text: "The fifteenth went up on the cedar post of the fence, outside the window over the kitchen sink, where a man rinsing a glass on a Saturday would be looking straight at it. His father set two screws. He had brought the level out with him, off the end of the bottom row, and he laid it along the tin roof and waited for the bubble as he waited for anything." },
+    { t: 'p', text: "It hung true." },
+    { t: 'p', text: "“He’d of put it crooked to see if you’d say,” Denny said. He had his hands in his pockets." },
+    { t: 'p', text: "“He would.”" },
+    { t: 'p', text: "“You’d of said.”" },
+    { t: 'p', text: "“I’d have said.”" },
+    { t: 'p', text: "They looked at it. Neither of them had shaved, and it had come in gray on both, in the same places." },
+    { t: 'p', text: "“There’s four more by the furnace,” his father said." },
+    { t: 'p', text: "“One at a time, Jimmy.”" },
+    { t: 'p', text: "It was the second time in two days. It was starting to be a schedule." },
+    { t: 'p', text: "His mother came out in a coat over her nightgown, carrying a foil package the size of a hymnal with a Tupperware on top of it." },
+    { t: 'p', text: "“It’s ham. Don’t argue. The container comes back.”" },
+    { t: 'p', text: "“When?”" },
+    { t: 'p', text: "“When you bring it.”" },
+    { t: 'p', text: "She went in before he had to answer that. He stood holding the ham in both hands, as he had held a birdhouse on her step on Thursday." },
+    { t: 'p', text: "His father came down off the ladder with the drill and shifted it to his left hand. He held out the right. Denny looked at it. He got the ham under one arm and took it. It was the same hand twice, but for a scar across one thumb, and neither of them squeezed. It lasted about as long as it takes to check a cast." },
+    { t: 'p', text: "“Den.”" },
+    { t: 'p', text: "“Jimmy.”" },
+    { t: 'p', text: "The S-10 started on the second try. Bob Seger came on with the ignition, and Denny reached over and turned him down. Window down, elbow out. Teddy was on the porch in reindeer flannel and bare feet." },
+    { t: 'p', text: "“The Colts are tomorrow! I gave you the schedule!”" },
+    { t: 'p', text: "“I got it, bud. It’s in my hat.”" },
+    { t: 'p', text: "Wes had come round to the truck window. Denny looked at him across his own elbow, with the engine going." },
+    { t: 'p', text: "“Watch check.”" },
+    { t: 'p', text: "Wes’s wrist came up before he had thought about it. “On.”" },
+    { t: 'p', text: "Denny nodded. He looked out through the windshield, down the side of the house, at a tin roof on a fence post." },
+    { t: 'p', text: "“That’s what he calls it? Your friend?”" },
+    { t: 'p', text: "“That’s what he calls it.”" },
+    { t: 'if', cond: "f.jim1979 === 'held'", then: [
+      { t: 'p', text: "“…Tell him I’m still thinking about it.” He rubbed the wheel with the heel of his hand. “Nobody thought of nothing, in my day. You just went out the back door or you didn’t.”" }
+    ], else: [
+      { t: 'p', text: "“…Tell him I’d like to meet a man who thought of that.” He rubbed the wheel with the heel of his hand. “Nobody thought of nothing, in my day. You just went out the back door or you didn’t.”" }
+    ] },
+    { t: 'p', text: "He put it in gear." },
+    { t: 'p', text: "“Tell your dad the outline’s good. Tell him to hang something in it.”" },
+    { t: 'p', text: "The truck went down the cul-de-sac nose first, the way it had been parked to. His father had already gone in. Through the window over the sink, past the kitchen, Wes could see him in the hall, at the board. He was using his thumb. Then he took down a marker." }
+  ],
+  next: 'cut_fitting'
+});

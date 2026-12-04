@@ -1,0 +1,32 @@
+PART('cut_steak', {
+  title: "Salad",
+  location: "A steakhouse on the courthouse square · Noblesville",
+  time: 'Mon Dec 28, 2009 · 12:30 PM',
+  pov: 'ensemble',
+  heat: 0,
+  blocks: [
+    { t: 'card', kind: 'time', text: "MONDAY, 12:30 PM" },
+    { t: 'p', text: "This was earlier the same day. There was a wreath on the door. A week ago a young man had looked at it from a Tahoe, for as long as it takes a person to have an idea." },
+    { t: 'p', text: "Inside there was dark wood, and a relish tray, and a waitress who knew two of the three by their drink." },
+    { t: 'p', text: "The state senator was silver and big-handed. He shook with his right hand and put his left on your elbow. He ordered for the table." },
+    { t: 'p', text: "His son sat beside him in a blazer. He had his father’s haircut, and a nose that had healed very slightly off true. He said “sir” to the guest and nothing else for ten minutes. He had ordered what the guest ordered." },
+    { t: 'p', text: "The guest was Douglas Mahler, and he was warm. He was warm about the season. He was warm about the senator’s bill on a county road, and about Carmel." },
+    { t: 'p', text: "“There’s a Carmel boy in the house across the street from ours,” the young man said. “At school. A Kincaid, I believe.”" },
+    { t: 'p', text: "Douglas Mahler was warm about the Kincaids." },
+    { t: 'p', text: "“A fine family. Jim’s the best hands in the county. He did my own mother’s hip. Ellen taught two of mine. Five kids, and every one of them raised right.” He smiled at the relish tray. “We sat two pews from them at the vigil. Fine people. I’ve nothing but good to say.”" },
+    { t: 'p', text: "He had nothing but good to say, and he said it for some time. He did not touch his salad. The fork lay on the napkin where it had been set down. While he talked he turned his water glass a quarter turn. He did it four times." },
+    { t: 'p', text: "“And Wes?” the young man said, pleasantly. “The catcher? I’d heard he had some sort of rough patch, junior year.”" },
+    { t: 'p', text: "“Boys,” said Douglas Mahler." },
+    { t: 'p', text: "He smiled. He reached for the bread. His hand was not quite steady on the knife." },
+    { t: 'p', text: "The young man watched the salad. He had been raised by a man who counts votes. He knew what a man looks like who has been asked for one he cannot give." },
+    { t: 'p', text: "He did not ask again." },
+    { t: 'p', text: "“Well,” he said, “I’ve only heard good things.”" },
+    { t: 'p', text: "The senator talked about a bridge." },
+    { t: 'p', text: "The senator took the check. Douglas Mahler stood in the doorway getting into his coat, one arm and then the other. He thanked them twice." },
+    { t: 'p', text: "On the table there was a full bowl of iceberg, with the dressing gone to water." },
+    { t: 'set', fx: { setStat: { 'wes.exposure': 13 }, flag: { lunch: true } } },
+    { t: 'p', text: "He had found the man who knew. He had learned what the man was afraid of." },
+    { t: 'beat', text: "Next: “New Year’s.”" },
+    { t: 'end', summary: "Five days. A cent in change. Sixty to thirty-nine. A folding chair. The fifteenth birdhouse. A pew two ahead. A garage at eleven at night. An orange out of a first stocking. Three words, unsent. A small white box. A yard of string. Statement: jewelry. One-forty. A photograph of a throat. Four forkfuls. Fifteen to ten. Two minutes and one rebound. A card from Pikeville. A dark porch. A salad." }
+  ]
+});

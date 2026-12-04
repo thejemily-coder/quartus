@@ -30,7 +30,8 @@ const DEFAULT_MAJORS = {
   s2e02: 'e2c1_colin,e2c2_chapter,e2c3_draft,e2c4_counsel,e2c5_oslo,e2c6_tanner,e2c7_brick,e2c8_truth,e2c9_nora,e2c10_letter,e2c11_three',
   s2e03: 'e3c1_name,e3c2_okay,e3c3_sit,e3c4_tack,e3c5_crack,e3c6_tell,e3c7_yet,e3c8_elevator,e3c9_reply',
   s2e04: 'e4c1_doors,e4c2_wholeft,e4c3_card,e4c4_immy,e4c5_show,e4c5_tree,e4c6_paper,e4c7_which,e4c8_reply,e4c9_denny,e4c10_invite,e4c11_board',
-  s2e05: 'e5c1_envelope,e5c2_table,e5c2_bench,e5c3_list,e5c4_close,e5c5_statement,e5c6_nothing,e5c7_pushback,e5c8_line,e5c9_reyes,e5c10_camry,e5c11_nora'
+  s2e05: 'e5c1_envelope,e5c2_table,e5c2_bench,e5c3_list,e5c4_close,e5c5_statement,e5c6_nothing,e5c7_pushback,e5c8_line,e5c9_reyes,e5c10_camry,e5c11_nora',
+  s2e06: 'e6c1_vote,e6c2_orange,e6c3_pew,e6c4_peace,e6c5_1979,e6c6_jewelry,e6c7_night,e6c8_door,e6c8_head,e6c9_card'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
