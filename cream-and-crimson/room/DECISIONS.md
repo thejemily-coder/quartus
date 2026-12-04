@@ -739,3 +739,17 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 **Girlfriend #3 may be DOWNGRADED** to a hookup or an extended fling. It depends on how much time is left before the **S4 Wes-Caroline admission, during or at the end of spring finals week** (early May 2010).
 - If she stays a girlfriend, the GIRLFRIEND #3 canon applies: notably different, short-lived, ended by the friendship.
 - Either way, she stays notably different from every girl before her.
+
+### GIRLFRIEND #3: IF SPRING 2010 RUNS OUT OF TIME (user). Supersedes the "downgrade" option above.
+- **She stays girlfriend #3.** Only the TIMING changes, as follows.
+  - **S4 (spring 2010):** a hookup or fling with her. Not dating yet.
+  - **S5 (summer 2010):** they stay in touch, "talking," and may hook up a couple more times.
+    - They deliberately do NOT date, because Wes is also sleeping with Hannah that summer (S5 canon), and he doesn't cheat.
+    - The room makes her reachable over the summer (an Indiana hometown, Indy, or a visit) and keeps the Hannah-summer canon intact.
+  - **Early sophomore year (S6):** they start dating. **Caroline is still the reason it ends.**
+- **Girlfriend #4 follows quickly** after girlfriend #3.
+- **Unchanged rules:**
+  - The GIRLFRIEND #3 canon: notably different from every girl before her, and short-lived once they're dating.
+  - The CHEATING RULE.
+  - WHITNEY -> THE FIRST KISS, early S6 at the latest. The kiss era may overlap girlfriend #3's dating stretch; they aren't caught, and it still ends over the closeness.
+- **For the room:** if spring 2010 does have time, girlfriend #3 can still date Wes in S4, per the earlier canon.
