@@ -545,3 +545,7 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - Wes and Caroline's kissing (sophomore year, per ERA PACING) can, and likely does, happen while Wes is in one of his separate relationships. They are not caught. That relationship still ends over how close they are, not over the kissing.
 - This is consistent with the CHEATING RULE: Caroline is the exception, so kissing her is how Wes first crosses the line. From then on, the rule's later clause applies: he may cheat with others when he's hurting over Reid.
 - Freshman-year girlfriends (#2, #3) come before the kiss era, so nothing physical with Caroline happens during them.
+
+## GIRLFRIEND #3 (S4) (user)
+- She must be NOTABLY DIFFERENT from every girl so far: Hannah, Dani, girlfriend #2, Whitney, Ruth Ann and Caroline. That means different in type, world, temperament, background, and what she wants from Wes. The room invents her and should say in the S4 bible how she differs from each of them.
+- Per the later-girlfriends note, she is shorter-lived, and the friendship ends it ("another breakup caused by Caroline"). Freshman year, so nothing physical with Caroline during it.
