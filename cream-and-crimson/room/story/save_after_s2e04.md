@@ -1,0 +1,97 @@
+# Canon save after S2E04 (read from the shared DB, saves/canon, version 10527)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07, s1e08, s1e09, s1e10, s2e01, s2e02, s2e03, s2e04
+
+## S2E04 choices (in order)
+- `e4c1_doors` (final_doors) option 0 [Take it]: “Thanks, man. I mean it.”  — log: Wednesday. Three hundred seats. Two coffees.
+- `e4m1_dad` (wed_noon) option 0 [Plain]: “She ended it. Monday. She was kind about it.”  — log: None
+- `e4m2_lincoln` (wed_noon) option 0 [Her say-so]: “My mom says you’re coming. She doesn’t take no.”  — log: None
+- `e4c2_wholeft` (porch_gwen) option 2 [Both]: “Two people. Sort of. One left. One didn’t, exactly.”  — log: Wednesday. A porch. Somebody who was leaving.
+- `e4m3_two` (gwen) option 1 [Truth]: “One left. I don’t have a word for the other one.”  — log: None
+- `e4m4_ride` (bus_stop) option 0 [Plain]: “I’m driving to Carmel Saturday morning. There’s a seat. It’s yours if you want it.”  — log: None
+- `e4c3_card` (bunker_card) option 0 [Ask]: “Who’s in Pikeville?”  — log: Thursday. A postmark. A lamp.
+- `e4c4_immy` (lowell_box) option 0 [Stay in it]: “Which edition.” (Go. Keep arguing.)  — log: Thursday. A hallway. Still arguing.
+- `e4c5_show` (immy) option 2 [Charm]: “Tonight? You.”  — log: Thursday. A better edition. A number.
+- `e4c6_paper` (read_lot) option 0 [Upright]: The standard. “…HE IS, IN FACT, UPRIGHT.”  — log: Friday. A card. Block capitals.
+- `e4c7_which` (read_lot) option 1 [The desk]: “Query from a source. The statement contained three items…”  — log: Friday. A parking lot. No standing.
+- `e4c8_reply` (correction_two) option 1 [Smug]: “The source has no comment. The source is aware of what his face is doing.”  — log: Friday. Thirteen minutes to midnight. The desk does not regret the error.
+- `e4c9_denny` (sr46) option 0 [Ask the car]: “I need twenty minutes the wrong way. There’s somebody at the lake. You can say no.”  — log: Saturday. A red light. He asked the car.
+- `e4c10_invite` (marina) option 0 [Ask him]: “Come to Christmas Eve. Four o’clock. I’m asking.”  — log: Saturday. Twenty minutes the wrong way. A man with no watch.
+- `e4m5_opening` (accord) option 0 [Sideways]: “You were up early Tuesday.”  — log: Saturday. A quiet mile. She told you nothing.
+- `e4c11_board` (cul_de_sac) option 0 [His to do]: Wipe the name off himself. Leave the number.  — log: Saturday. A whiteboard. The nineteenth.
+- `e4m6_hannah` (cul_de_sac) option 0 [Plain]: home. about to.  — log: None
+- `e4m7_table` (table) option 0 [Plain]: “A man from my fraternity’s national office called our president. It’s the envelope.”  — log: None
+- (event) {"ended": true, "ep": "s2e04", "summary": "Four days. Three hundred seats. Two coffees. “Then who left?” Eggs at six. A page that did not need turning. A postmark. A file in a box. A better edition. A door he did not use. A card in block capitals. No standing. Three things, not mutually exclusive. A subtraction. An error, not regretted. Toward. Twenty minutes the wrong way. A horse with opinions. Nothing, told. Four letters in green. An envelope, still sealed."}
+
+## Stats (end of S2E04; S2 caps: romance 20, others 15, wes.want -8..+8)
+- brandi.read: 2
+- brick.interest: 7
+- caroline.bond: 11
+- caroline.jealous: 7 (was 4)
+- caroline.ledger: 2
+- caroline.paid: 2
+- caroline.seen: 1
+- caroline.tension: 15 (was 13)
+- caroline.trust: 13 (was 12)
+- case.owen: 10
+- cole.thaw: 5
+- colin.bond: 9
+- dani.bond: 11
+- dani.trust: 15
+- drew.bond: 3
+- fatherSon: 10
+- hannah.bond: 11
+- hannah.line: 10
+- isaiah.bond: 9
+- julie.trust: 2
+- lambda.standing: 8
+- lincoln.bond: 9 (was 8)
+- lot.odds: 6
+- nora.trust: 9
+- otr.played: 6
+- owen.trust: 6
+- ray.respect: 2
+- reid.radar: 6
+- ruthann.bond: 8 (was 7)
+- strickland.grudge: 13
+- sully.bond: 11
+- tack.bond: 11
+- tanner.bond: 4
+- teo.bond: 7
+- wes.asks: 17 (was 14)
+- wes.belief: 4 (was 3)
+- wes.exposure: 12
+- wes.grades: 7 (was 6)
+- wes.politics: 1
+- wes.rep: 3
+- wes.temper: 2
+- wes.temperFloor: 2
+- wes.want: 6
+- whitney.interest: 6
+
+## Flags new or changed in S2E04
+- board: "wes" (NEW)
+- cardAsk: "asked" (NEW)
+- corrReply2: "smug" (NEW)
+- correction12_18: true (NEW)
+- dadCall: true (NEW)
+- daniReadLine: true (NEW)
+- daniSawThu: true (NEW)
+- denny: "invited" (NEW)
+- doors: "took" (NEW)
+- gwen: true (NEW)
+- hannahText: "home" (NEW)
+- immy: "yes" (NEW)
+- immyNumber: true (NEW)
+- immyShow: "you" (NEW)
+- lincolnCarmel: "ellen" (NEW)
+- noraSawHannah: true (NEW)
+- opening: "early" (NEW)
+- pad1218: true (NEW)
+- paper: "upright" (NEW)
+- readLot: "desk" (NEW)
+- ruthRide: true (NEW)
+- spared: true (NEW)
+- tableTold: "plain" (NEW)
+- two: "noword" (NEW)
+- wholeft: "two" (NEW)

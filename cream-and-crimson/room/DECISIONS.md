@@ -762,3 +762,21 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - The "several nights together since freshman year... a long time coming, they just couldn't stay away from each other" sting belongs to the junior-year anti-relationship.
   - She can still hold back some nights for it, including any she didn't use in the S6 move.
 - The earlier "late honest anti-relationship as his last before Caroline" stands; it is junior year.
+
+## S2E04 "The Nineteenth" aired (2026-12-04)
+- 25 scenes; forks e4c4_immy × e4c9_denny; about 28-29k words per path; validator 0/0. Published as artifact Version 15.
+- Engine: `noSend` on phone options; phone-choice timestamps follow `opt.time`/`b.time`; `fbTime` regex fix (documented in ENGINE_SPEC).
+- Gwen's porch line "graduates Friday" was changed to "sits her last final Friday" (IU's winter commencement was Sat Dec 19, 2009).
+- **Canon save:** `room/story/save_after_s2e04.md`.
+  - Choices: doors took; wholeft two; card asked; immy YES (immyShow you, immyNumber); paper upright; readLot desk; corrReply2 SMUG; denny INVITED; lincolnCarmel ellen; board wes; tableTold plain; spared.
+  - Stats: caroline 11/15/13, jealous 7; wes.belief 4; ruthann.bond 8; lincoln.bond 9.
+
+### Showrunner notes after S2E04 (for E5)
+- **Who in the family first says something about Hannah:** the room decides. Per DECISIONS: they wonder whether Hannah was the reason and whether they're back together, and Nora likely says it at some point.
+- **How Caroline feels about Hannah specifically:** the room calibrates it. It stays consistent with the dry, on-the-record jealousy of E4.
+- **Phone over break: ALMOST EVERY NIGHT.**
+  - Wes and Caroline talk late nearly every night, plus Corrections Desk texts, so the distance barely registers. This governs E5-E8.
+  - The bible's "Sunday call" becomes one of many. Calls the page doesn't show can be referenced as routine.
+- **Lincoln at the Kincaids': both.**
+  - Ellen adopts him; by Christmas he's effectively a Kincaid (stocking, whiteboard line, the room's details).
+  - He still sees what the family doesn't say, and says one true thing.
