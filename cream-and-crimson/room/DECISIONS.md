@@ -503,3 +503,10 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
     - The writers use the true count on the path at that point.
   - Ruth Ann responds in character.
 - This supersedes the earlier RUTH ANN AND WES entry where they differ. That entry ended it before anything grew; it now grows into a short "talking" stretch with kisses before she stops it.
+
+## SEASON 2 NON-STANDARD SCALES (user ruling, after the S2 bible)
+User rule: a non-0-N scale is stretched only if the canon save has it maxed or nearly maxed; otherwise it stays as is.
+Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politics 1 (-10..+10).
+- **wes.want is near the cap, so it is STRETCHED to -8..+8 for S2.** Value carries over unchanged (4). Re-band any want thresholds proportionally (x1.6, rounded). This overrides season2_bible.md §5 where they differ.
+- wes.temperFloor stays 0-5; wes.politics stays -10..+10.
+- wes.temper goes to 15, per the bible.
