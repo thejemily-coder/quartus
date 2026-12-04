@@ -510,3 +510,28 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - **wes.want is near the cap, so it is STRETCHED to -8..+8 for S2.** Value carries over unchanged (4). Re-band any want thresholds proportionally (x1.6, rounded). This overrides season2_bible.md §5 where they differ.
 - wes.temperFloor stays 0-5; wes.politics stays -10..+10.
 - wes.temper goes to 15, per the bible.
+
+## GIRLFRIEND #2 (user, during S2E01 production). Canon; supersedes "The new girlfriend (spring 2010)": the room no longer invents her from scratch, only her specifics (name, house, hometown, voice).
+- **Who she is:** a Greek girl, a PLEDGE when Wes meets her in spring 2010. She is not in a top-tier house and is not ambitious about Greek status. She is not from a family like Reid's or Caroline's and plays no role she doesn't want. Sweet, cute, fun: the quintessential sorority girl dating a fraternity boy.
+- **Seeding:** seed her on campus and during sorority recruitment before they meet. In S2 that means a glimpse in the recruitment crowds (the December round and/or the January rounds in the S2 finale) and maybe once on campus. She is not identified as anyone's future, there is no Wes interaction beyond a passing moment, and nothing is named.
+- **Why it works early:** Caroline's own pledgeship keeps her from being a regular in Wes's company, so the girlfriend sees Caroline as a study partner and friendly acquaintance, and safe (she has Reid).
+- **The relationship is REAL and serious.** Wes genuinely likes her a lot, and she genuinely cares for him. "Love" is possible if they get there.
+- **The turn:** in the weeks after pledgeship ends, Caroline goes from study partner to being around Wes all the time socially. They are clearly and obviously close, and the girlfriend watches his fraternity treat Caroline like his girlfriend. Her jealousy grows: little comments that get sharper week by week ("Does Reid know about that?", "Why is Caroline here?", "Why does she know that?").
+- **Breakup 1:** she snaps and gives an ultimatum. Wes refuses. She dumps him, sobbing.
+  - Caroline is secretly relieved. Wes clocks it instantly and calls her on it. She denies it briefly, then admits it.
+  - CAREFUL: this is NOT an admission of mutual feelings. Keep it to the relief itself.
+  - He's annoyed, but laughs, and they keep hanging out just as often, with just as much fun.
+- **The make-up:** after an ugly couple of days they start talking again.
+  - Wes is honest: Caroline is like his best friend, AND he really cares about her (loves her, if they've gotten there).
+  - He says he doesn't know exactly what she's afraid of, but neither he nor Caroline is the kind of person who would do anything like that. (Dramatic irony; do not wink at it.)
+  - They get back together, but the jealousy remains.
+- **Breakup 2:** within a couple of weeks the Caroline friendship blows it up again. (Room's reading: the friendship and Caroline's presence cause it; Caroline does not scheme to end it, unless the user says otherwise.)
+- **After breakup 2:** a relapse with Dani, with her "I told you so", risked under DANI AFTER THE BREAKUP (rare, honest, costly to her). If Dani still holds firm because she can't risk her feelings yet, it's Hannah instead, and the "I told you so" can still come from Dani.
+- **Timing:** this fits WES'S GIRLS BY SEASON (S3: a hookup, then girlfriend #2, ending a couple of weeks after Caroline is a full sister; S4 carries it only as far as needed). The two-breakup shape may stretch it into early S4; the room decides. She counts in Wes's "third/fourth girl" line to Ruth Ann.
+- CHEATING RULE stands: nothing with anyone else while they're together, including during the make-up stretch.
+
+## HOLIDAY TEXTURE (user)
+- Each family gets its own specific traditions, songs and Christmas details (the Kincaids, the Whitlocks, Dani's family). The room invents them.
+
+## SEASON 1 PLAYFEEL (user)
+- The user likes how the game plays as it is (length, choices, phone and Facebook screens, recaps). Keep the format.
