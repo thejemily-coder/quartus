@@ -12,13 +12,10 @@ PART('feed', {
     ] },
     { t: 'p', text: "Nothing else. Lower case, a period, past tense. Seven in the morning, which was the bus, or the kitchen with the radio on and their mother at the stove with her back to the table." },
     { t: 'p', text: "On Saturday, in a parking lot, by the bumper of their father’s Audi, his sister had stood with her hands in her parka looking at Dani, not at him, and said, *Don’t mess that up.* And he had said, *I’m not going to.* He had meant it. Then he had gone and not messed it up, all the way through Sunday, and it had not mattered at all." },
-    { t: 'choice', id: 'e3m5_nora', style: 'phone', prompt: "*Three words from a sixteen-year-old who told him not to.*", options: [
-      { tag: 'Tell her', text: "“She was. I didn’t mess it up. It ended anyway.”",
+    { t: 'choice', id: 'e3m5_nora', style: 'phone', app: 'sms', owner: 'wes', thread: 'nora', prompt: "*Three words from a sixteen-year-old who told him not to.*", options: [
+      { tag: 'Tell her', text: "“She was. I didn’t mess it up. It ended anyway.”", sms: "she was. i didn't mess it up. it ended anyway.",
         fx: { flag: { noraReply: 'told' } },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-            { from: 'wes', text: "she was. i didn't mess it up. it ended anyway.", time: '6:52 PM' }
-          ] },
           { t: 'p', text: "A minute went by." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "huh.", time: '6:53 PM' },
@@ -26,12 +23,9 @@ PART('feed', {
           ] },
           { t: 'p', text: "It was. She was sixteen and she had found that out before he had, and she had told him so in seven words, and not one of them was careful." }
         ] },
-      { tag: 'Correct the tense', text: "“She is.”",
+      { tag: 'Correct the tense', text: "“She is.”", sms: "she is.",
         fx: { flag: { noraReply: 'is' } },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-            { from: 'wes', text: "she is.", time: '6:52 PM' }
-          ] },
           { t: 'p', text: "He looked at the two words after they went. They were the only thing in the day so far that he was sure of." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "…yeah. sorry. is.", time: '6:54 PM' },
@@ -71,21 +65,19 @@ PART('feed', {
       { from: 'reid', text: "and whatever that thing with G was, i'm out of it. not my circus", time: 'Tue 2:15 PM' }
     ] },
     { t: 'p', text: "He read them twice. There was nothing under them. Reid Halloran had heard a thing about a boy he barely knew, and had found the number, and said so, and then a minute later had thought of one more decent thing and sent that too, like a man who goes back up the walk to say *and drive safe.* He meant every word. That was the whole trouble with it." },
-    { t: 'choice', id: 'e3m6_reid', style: 'phone', prompt: "*He means every word.*", options: [
-      { tag: 'Take it', text: "“Thanks, man.”",
+    { t: 'choice', id: 'e3m6_reid', style: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', prompt: "*He means every word.*", options: [
+      { tag: 'Take it', text: "“Thanks, man.”", sms: "thanks, man.",
         fx: { flag: { reidText: 'thanks' } },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
-            { from: 'wes', text: "thanks, man.", time: '7:01 PM' },
             { from: 'reid', text: "anytime. seriously", time: '7:02 PM' }
           ] },
           { t: 'p', text: "It came back inside a minute. Reid Halloran answered texts the way he held doors." }
         ] },
-      { tag: 'Deflect', text: "“Appreciate it. I’m all right.”",
+      { tag: 'Deflect', text: "“Appreciate it. I’m all right.”", sms: "appreciate it. i'm all right.",
         fx: { flag: { reidText: 'fine' } },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
-            { from: 'wes', text: "appreciate it. i'm all right.", time: '7:01 PM' },
             { from: 'reid', text: "you're not but ok. offer stands", time: '7:02 PM' }
           ] },
           { t: 'p', text: "He was right. He was cheerful about being right, and he did not push it, and that was worse than if he had." }

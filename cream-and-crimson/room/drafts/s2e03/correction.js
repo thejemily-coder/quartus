@@ -27,22 +27,16 @@ PART('correction', {
     { t: 'p', text: "He read it the way he had read the last line of a blue book, once for what it said and once for the date. *Filed.* *Stands by.* The second word of two. He did not work out which that was. He knew which that was." },
     { t: 'p', text: "He read it eleven times. He knew the number because he had been at it before, with another one of hers, on the trunk of a car in November. That one had come from Illinois, at three in the morning, and he had answered it none." },
     { t: 'set', fx: { stat: { 'wes.belief': 1 }, flag: { correction12_15: true } } },
-    { t: 'choice', id: 'e3c9_reply', style: 'phone', prompt: "*The desk has filed. He has answered these three ways before.*", options: [
-      { tag: 'Received', text: "“Received.”",
+    { t: 'choice', id: 'e3c9_reply', style: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', prompt: "*The desk has filed. He has answered these three ways before.*", options: [
+      { tag: 'Received', text: "“Received.”", sms: "Received.",
         fx: { flag: { corrReply: 'received' }, log: "Two minutes to midnight. One sentence. The desk stands by it." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-            { from: 'wes', text: "Received.", time: 'Wed 12:02 AM' }
-          ] },
           { t: 'p', text: "It was the word he had sent last Tuesday, about a word in Old French. He had sent it then on his back in a bunk. Tonight it weighed something else, and it took him four minutes to type eight letters and a period." },
           { t: 'p', text: "It went. Nothing came back. Nothing was supposed to." }
         ] },
-      { tag: 'Noted', text: "“Noted.”",
+      { tag: 'Noted', text: "“Noted.”", sms: "Noted.",
         fx: { flag: { corrReply: 'noted' }, log: "Two minutes to midnight. One sentence. The desk stands by it." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-            { from: 'wes', text: "Noted.", time: 'Wed 12:02 AM' }
-          ] },
           { t: 'if', cond: "f.yet === 'dry'", then: [
             { t: 'p', text: "It was the same word twice in one day, to the same desk. He had been told the first time that it was not a filing. He could nearly hear a shoulder shake." }
           ], else: [
