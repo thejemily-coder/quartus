@@ -487,3 +487,19 @@ User is showrunner AND player. Show the user only SEASON SHAPE (premise, big arc
 - RUTH ANN: BUILD in S2 (her protectiveness and her estimation of him; what she notices). The peak (kidding turning into something, and her stopping it) comes in S3-S4, before the admission, never overlapping girlfriend #2 or #3.
 - THE KINCAIDS: a real thread over break. What surfaced at Thanksgiving develops; Christmas is warm, but the family has its own episode-level story (Jim, Nora, Ellen) alongside Hannah and Caroline.
 - All earlier canon stands: the privacy rule as clarified, the public best friendship only after BOTH the breakup AND January recruitment, the ERA PACING, Whitney's timing, and the sealed material.
+
+### RUTH ANN AND WES, refined (user, during S2 planning)
+- KEEP SEEDING their growing friendship through S2. The build is her protectiveness, her estimation of him, and what she notices.
+- In S3-S4 they are actually "TALKING", in the pre-dating sense, for A COUPLE OF WEEKS.
+  - Likely with a couple of kisses, or a few.
+  - Then she stops it because of Caroline, and they STAY FRIENDS.
+  - It never overlaps a girlfriend of his, and it happens before the mutual admission.
+- Canon beat (adjust to voices, not verbatim): Wes laughs, but obviously not in a funny way.
+  - The line: "You know you're the third girl to tell me she can't be with me because of Caroline Whitlock, who's been with the same guy this entire time."
+  - The count depends on timing:
+    - At least third (Dani, Hannah).
+    - Fourth if after girlfriend #2.
+    - Fifth if after girlfriend #3.
+    - The writers use the true count on the path at that point.
+  - Ruth Ann responds in character.
+- This supersedes the earlier RUTH ANN AND WES entry where they differ. That entry ended it before anything grew; it now grows into a short "talking" stretch with kisses before she stops it.
