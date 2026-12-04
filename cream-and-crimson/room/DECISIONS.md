@@ -753,3 +753,12 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - The CHEATING RULE.
   - WHITNEY -> THE FIRST KISS, early S6 at the latest. The kiss era may overlap girlfriend #3's dating stretch; they aren't caught, and it still ends over the closeness.
 - **For the room:** if spring 2010 does have time, girlfriend #3 can still date Wes in S4, per the earlier canon.
+
+### WHITNEY: THE SMALL MOVE vs. THE ANTI-RELATIONSHIP (user clarification). Amends the Whitney entries above.
+- **The early-S6 move that sparks the first kiss is Whitney's SMALLER move.**
+  - If the timing doesn't allow a new hookup, it can be her mentioning, or letting Caroline find out about, an EARLIER hookup (for example, the Caroline's-formal night).
+  - It still pushes Caroline into the heated fight with Wes that ends in their first kiss.
+- **The anti-relationship is JUNIOR YEAR, not sophomore year.** It is part of what finally gets Caroline and Reid to break up.
+  - The "several nights together since freshman year... a long time coming, they just couldn't stay away from each other" sting belongs to the junior-year anti-relationship.
+  - She can still hold back some nights for it, including any she didn't use in the S6 move.
+- The earlier "late honest anti-relationship as his last before Caroline" stands; it is junior year.

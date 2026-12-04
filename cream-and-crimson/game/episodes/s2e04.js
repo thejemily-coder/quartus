@@ -997,7 +997,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Mr. Kincaid. Gwen Mallory.” Colin did it formally, as he did everything. “Gwen and I met in freshman-year calculus, where she carried me. Gwen graduates Friday and leaves us for Denver, which has water problems she finds interesting. Be kind to her. She has been kinder to this house than it deserves.”"
+     "text": "“Mr. Kincaid. Gwen Mallory.” Colin did it formally, as he did everything. “Gwen and I met in freshman-year calculus, where she carried me. Gwen sits her last final Friday and leaves us for Denver, which has water problems she finds interesting. Be kind to her. She has been kinder to this house than it deserves.”"
     },
     {
      "t": "p",
