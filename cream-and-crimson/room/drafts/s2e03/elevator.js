@@ -6,9 +6,9 @@ PART('elevator', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He had taken the stairs all day. He had gone down them to the review at ten and come up them at noon. Each time he came out of the stairwell on four he had looked left first, at the elevator lobby, the way you check a street." },
-    { t: 'p', text: "At ten to five he had a laundry bag under one arm and a cardboard box on the other. The box held his mother’s Tupperware, six of them, washed, with *ISAIAH (protein)* on the tape, going down to the trunk of the Accord for Saturday. He stood in front of the stairwell door and found that he did not have a hand to open it with." },
+    { t: 'p', text: "At ten to five he had a laundry bag under one arm and a cardboard box on the other. The box held his mother’s other Tupperware, washed, with *ISAIAH (protein)* on the tape, going down to the trunk of the Accord for Saturday. He stood in front of the stairwell door and found that he did not have a hand to open it with." },
     { t: 'p', text: "He went and pressed the elevator button with his elbow." },
-    { t: 'p', text: "The car was on its way down already. He stood looking at the fire-code placard and thinking about consolidations, as he had been told to." },
+    { t: 'p', text: "The car was on its way down already. He stood looking at the fire-code placard and thinking about consolidations, as he had been doing since morning." },
     { t: 'p', text: "The doors opened on four." },
     { t: 'p', text: "She was in it." },
     { t: 'p', text: "She had a laundry basket on her hip, with the Bears fleece folded on top. The hoops were in. Her eyes were swollen, and she had made them up over it, liner and all, which in four months he had not once seen her bother with. Jess’s quarters were in her fist. She had been looking up at the floor numbers. Now she was looking at him." },
@@ -30,7 +30,7 @@ PART('elevator', {
           { t: 'card', kind: 'time', text: "6:15 PM · the dining hall" },
           { t: 'p', text: "He had a tray in front of him because they made you take a tray. There was a glass of water on it." },
           { t: 'p', text: "Teo Villarreal set his own down across the table. It had on it one of everything the line was serving, and two rolls on a side plate. He looked at Wes’s tray. He looked at it the way he looked at a bad call." },
-          { t: 'p', text: "“Nobody sent me,” Teo said. “I want that understood. I come over here by myself.”" },
+          { t: 'p', text: "“I come over here by myself,” Teo said. “I want that understood.”" },
           { t: 'p', text: "“Okay.”" },
           { t: 'p', text: "“I was on five when she came up. I’m not telling you what she said, ’cause she didn’t say nothing. She just stood in the hall with a basket.” He shook out his napkin. “And I’m not telling her what you look like.”" },
           { t: 'p', text: "“What do I look like?”" },
@@ -63,9 +63,9 @@ PART('elevator', {
           { t: 'p', text: "He did not look over once. Wes knew, because he looked for it. It was not a show. In four months he had not seen Teo put on a show about anything. He was a man who had set his tray down in a place where he could stand to eat." },
           { t: 'p', text: "So it had gone up one floor already. It had gone up in a basket." },
           { t: 'p', text: "Wes drank the water. He took the tray to the belt with nothing on it." },
-          { t: 'p', text: "At eight o’clock his phone went, once, on the desk in 4N-12." },
+          { t: 'p', text: "At half past six, back in 4N-12, his phone went, once, on the desk." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Teo', items: [
-            { from: 'teo', text: "she asked you for one thing. one. im not mad im just not sitting with you tonight", time: 'Tue 8:00 PM' }
+            { from: 'teo', text: "she asked you for one thing. one. im not mad im just not sitting with you tonight", time: 'Tue 6:30 PM' }
           ] },
           { t: 'p', text: "It was the only one. Teo did not text. He called, or he came and stood in your door. Wes read it through. There was no question in it, and nothing to send back that would not have been one more syllable than he had been asked for." },
           { t: 'p', text: "He put the phone face down on the accounting book." }

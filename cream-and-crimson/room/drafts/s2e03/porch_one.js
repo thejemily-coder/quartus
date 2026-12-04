@@ -1,7 +1,7 @@
 PART('porch_one', {
   title: "A Third",
   location: "Phi Lambda Nu · the front steps · North Jordan Avenue",
-  time: 'Tue Dec 15, 2009 · 12:50 AM',
+  time: 'Tue Dec 15, 2009 · 1:30 AM',
   pov: 'wes',
   heat: 0,
   blocks: [
@@ -20,7 +20,7 @@ PART('porch_one', {
     { t: 'p', text: "He had heard that laugh perhaps six times since August. He could have told you where, each one, and how fast her hand came up after it. He found that he could hear it now. Not remember it; hear it, the actual sound, going out over this street on Friday night while he sat twenty yards away with a plate in front of him and heard nothing." },
     { t: 'p', text: "He had thought that might be something like a comfort. It was not. It was a splinter, down where he could not see it to get it out, and every time he moved, there it was." },
     { t: 'p', text: "He did not move. The dog breathed on his boots." },
-    { t: 'p', text: "A car came up Jordan from Third with its windows cracked an inch and the radio on. Before it was level with the house he knew the guitar. He knew it before the voice came in, the way you know somebody by the back of their head." },
+    { t: 'p', text: "A car came up Jordan from Third with its windows up and the radio loud enough to carry. Before it was level with the house he knew the guitar. He knew it before the voice came in, the way you know somebody by the back of their head." },
     { t: 'p', text: "He had heard it first through a foot of brick, on a set of fire stairs, his first night here, at a party he had not wanted to come to. He had gone out for air, and somebody had already been sitting on the next flight up, barefoot, with her shoes lined up beside her." },
     { t: 'p', text: "For the length of the house the song was on the street with him. Then the car was past, going north, and at the corner it turned and took the song with it." },
     { t: 'p', text: "The door opened behind him. Tack came out in his socks and stood at the top of the steps and looked at the bottle." },

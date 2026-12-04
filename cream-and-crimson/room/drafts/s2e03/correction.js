@@ -1,13 +1,13 @@
 PART('correction', {
   title: "The Second",
   location: "Briscoe Quad · the north stairs, above the fourth-floor landing",
-  time: 'Tue Dec 15, 2009 · 11:50 PM',
+  time: 'Tue Dec 15, 2009 · 11:58 PM',
   pov: 'wes',
   heat: 0,
   blocks: [
     { t: 'p', text: "He was on the step. He had not decided to be. He had gone down the hall to fill a glass at the fountain, and the glass was beside him on the concrete, full." },
     { t: 'p', text: "It was the first stair above the landing. It had yellow paint on the nosing and a penny against the riser, and nothing else. He had looked at a quarter to five this morning, and he looked again now. On the block by his shoulder the two pens said what they said. *Sully was here. Prove it.*" },
-    { t: 'p', text: "He had got through Tuesday. It had had a heart in it the size of a thumbnail, in two pieces, in front of four hundred people. It had had an elevator, and a sister’s three words, and three chairs. He had done all of it on his feet. Now it was nearly over, and he was sitting down." },
+    { t: 'p', text: "He had got through Tuesday on his feet. Now it was nearly over, and he was sitting down." },
     { t: 'p', text: "Isaiah was asleep. Accounting was in eight hours. The building had gone quiet in the way of the night before, with a light under every third door and nobody in the halls." },
     { t: 'p', text: "One floor up there was a fire door. He did not look at it. On this floor there was another, with a placard, red on white. He knew what that one said now, down to the telephone number." },
     { t: 'p', text: "The watch was on. He had not taken it off since she told him not to. He noticed that he was not sure which *she* he meant. He stopped noticing." },
@@ -24,7 +24,7 @@ PART('correction', {
     ] },
     { t: 'p', text: "It was one sentence. It had no sign-off. Last Tuesday’s had ended by saying that the desk was closed. This one ended on a period." },
     { t: 'p', text: "He waited for a second one. The screen dimmed, and he touched it, and it dimmed again. He did that three times. There was not one." },
-    { t: 'p', text: "He read it the way he had read the last line of a blue book, once for what it said and once for the date. *Filed.* *Stands by.* The second word of two. He did not work out which that was. He knew which that was." },
+    { t: 'p', text: "He read it the way he had read the last line of a blue book, once for what it said and once for the date." },
     { t: 'p', text: "He read it eleven times. He knew the number because he had been at it before, with another one of hers, on the trunk of a car in November. That one had come from Illinois, at three in the morning, and he had answered it none." },
     { t: 'set', fx: { stat: { 'wes.belief': 1 }, flag: { correction12_15: true } } },
     { t: 'choice', id: 'e3c9_reply', style: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', prompt: "*The desk has filed. He has answered these three ways before.*", options: [
@@ -48,7 +48,7 @@ PART('correction', {
         fx: { flag: { corrReply: 'none' }, log: "Two minutes to midnight. One sentence. The desk stands by it." },
         blocks: [
           { t: 'p', text: "In November he had not answered one. In December he had said he was sorry for that, across a table, and she had said, “Don’t.”" },
-          { t: 'p', text: "So this time not answering was not an omission. It was the other half of a sentence. He put the phone in his pocket with the screen still lit." }
+          { t: 'p', text: "He put the phone in his pocket with the screen still lit." }
         ] }
     ] },
     { t: 'card', kind: 'time', text: "12:10 AM" },

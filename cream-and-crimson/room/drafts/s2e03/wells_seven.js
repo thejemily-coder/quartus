@@ -1,7 +1,7 @@
 PART('wells_seven', {
   title: "The Middle Chair",
   location: "Herman B Wells · the fourth-floor room with the door propped",
-  time: 'Tue Dec 15, 2009 · 7:05 PM',
+  time: 'Tue Dec 15, 2009 · 7:25 PM',
   pov: 'wes',
   heat: 0,
   blocks: [
@@ -25,7 +25,7 @@ PART('wells_seven', {
     { t: 'p', text: "At 14-9 Wes said the entry aloud, more or less: you take the bonds off, you take the discount off, the rest is a loss." },
     { t: 'p', text: "Lincoln turned to the empty chair. He addressed it formally, as he would have with her in it." },
     { t: 'p', text: "“Ms. Whitlock would say the paraphrase is where the lying starts.”" },
-    { t: 'p', text: "Then he wrote the journal entry out in full, every account, debits to the left. He did not know of any reason not to say her name to a chair. He did not know that a girl would read a fire door aloud, to the telephone number, sooner than paraphrase it." },
+    { t: 'p', text: "Then he wrote the journal entry out in full, every account, debits to the left. He did not know of any reason not to say her name to a chair." },
     { t: 'p', text: "Wes laughed. It was once, and short, and it was the second time that day." },
     { t: 'p', text: "Lincoln’s pen stopped." },
     { t: 'p', text: "“LAUGH?”" },

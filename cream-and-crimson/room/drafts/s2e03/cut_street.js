@@ -1,7 +1,7 @@
 PART('cut_street', {
   title: "The Length of a Breath",
   location: "Zeta Chi · the dining room, the side door, the lot",
-  time: 'Tue Dec 15, 2009 · 1:31 AM',
+  time: 'Tue Dec 15, 2009 · 1:38 AM',
   pov: 'caroline',
   heat: 0,
   blocks: [

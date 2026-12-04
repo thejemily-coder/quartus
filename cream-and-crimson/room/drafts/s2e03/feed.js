@@ -5,8 +5,8 @@ PART('feed', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Isaiah was at study table at Assembly Hall until nine. The room had the radiator in it, and the desk lamp, and a Tupperware with the lid on. Wes sat down in front of the phone, which had been face down on the accounting book since ten o’clock that morning, and turned it over at last." },
-    { t: 'p', text: "Nineteen now. He went through them in the order they had come, oldest first, because that was how the thing was built, and because it was a way of not choosing." },
+    { t: 'p', text: "Isaiah was at study table at Assembly Hall until nine. The room had the radiator in it, and the desk lamp, and a Tupperware with the lid on. Wes sat down in front of the phone, which had been lying face down on the accounting book, and turned it over at last." },
+    { t: 'p', text: "Nineteen now. He went through them from the top, because that was how the thing was built, and because it was a way of not choosing." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
       { from: 'nora', text: "she was good.", time: 'Tue 7:02 AM' }
     ] },
@@ -58,8 +58,8 @@ PART('feed', {
         likes: ['teo', 'isaiah', 'sully', 'lincoln', 'nora', 'Gina Castellano', 'hannah', 'o8', 'o9', 'o10', 'o11', 'o12', 'o13', 'o14', 'o15', 'o16', 'o17', 'o18', 'o19', 'o20', 'o21', 'o22', 'o23', 'o24', 'o25', 'o26', 'o27', 'o28', 'o29', 'o30', 'o31', 'o32', 'o33', 'o34', 'o35', 'o36', 'o37', 'o38', 'o39', 'o40', 'o41', 'o42', 'o43'] }
     ] },
     { t: 'p', text: "Dani on the bar in the wreath of Kroger bay leaves, with her mouth open and one finger in the air, giving a house its review. Forty-three likes now. Two more than on Sunday. He read the names because he could not not read them. Teo. Isaiah. Sully. Lincoln Zhou. Nora Kincaid. Gina Castellano. Hannah Reyes." },
-    { t: 'p', text: "Hannah’s was still there, from before. Hannah had sent nothing today. No text, nothing on his Wall, not a word under the album. He knew her. It was not an absence. It was a decision to leave him alone until he was home." },
-    { t: 'p', text: "Then the number with the 847 at the front, which he had saved in October under a name, and which still came up as a number, because the phone would not let it be anything else." },
+    { t: 'p', text: "Hannah’s was still there, from before. Hannah had sent nothing today. No text, nothing on his Wall, not a word under the album. He knew her." },
+    { t: 'p', text: "Then the number with the 847 at the front, which he had never put a name to, and which still came up as a number." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
       { from: 'reid', text: "heard about you and desk girl. brutal, man. beers on me when we're back. anything you need", time: 'Tue 2:14 PM' },
       { from: 'reid', text: "and whatever that thing with G was, i'm out of it. not my circus", time: 'Tue 2:15 PM' }
@@ -94,7 +94,7 @@ PART('feed', {
     { t: 'p', text: "Colin had signed it, as if there were some other Colin Ambrose it could have been. *No questions will be put.* That was a president’s way of putting one." },
     { t: 'p', text: "Under that was Tack’s thread, which he had already read, at five to two this morning in a lobby, with his thumb. His own *1.* Under it, Tack’s *ok.* That was all of it. Nobody had asked anybody anything. It was the best conversation in the phone." },
     { t: 'p', text: "Last, at the bottom of the list, was CORRECTIONS DESK. No new item. The last thing in it was his own *Received.* from a week ago Tuesday, about a word in Old French." },
-    { t: 'p', text: "He looked at it for a while. Nothing told him not to open it. He did not open it. Two words had been said to him at about four this morning, and he found that he did not want to put anything of his on top of them." },
+    { t: 'p', text: "He looked at it for a while. Nothing told him not to open it. He did not open it." },
     { t: 'p', text: "He put the phone down, face up this time." },
     { t: 'p', text: "On the desk, beside the lamp, the lanyard lay where he had dropped it at five in the morning, the Kelley strap coiled on itself. He picked it up. Over the desk there was a hook, a brass one from the Ace on Kirkwood, that he had put in the wall in August for his keys and his ID. The lanyard had lived on it until October. Then it had lived on a bedpost one floor up." },
     { t: 'p', text: "He hung it on the hook. It swung once and settled." },

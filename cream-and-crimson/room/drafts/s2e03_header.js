@@ -35,8 +35,8 @@ HEADER({
     'Sunday. All day. She wore your watch on her own arm. You said three words. Her hand lay over your mouth, after. “I know you do, Carmel. I know *exactly* how much.” At ten-thirty she did the buckle up on your hole, first try, without looking down.',
     'On the fourth-floor landing: “Tomorrow. Four o’clock. The dock. I got something for Saturday I ain’t doing in a bed.” At the desk she did not slide the pink pad over. “That’s the *good* pink. I’m saving it.” Later, on the back of her hand, above the ghost of *SAT. 19*: *MON. 4.*'
   ],
-  // No new character gets a dossier. Named on the page for the first time, deliberately without one: Pruitt (the
-  // overnight clerk at the Center desk), Kristen (Dani's RA; a Facebook comment and a hallway), and Hutch (a name on
+  // No new character gets a dossier. Named on the page for the first time, deliberately without one: Trevor (the
+  // overnight clerk at the Center desk; S1E5's Trevor, seen for the first time), Kristen (Dani's RA; a Facebook comment and a hallway), and Hutch (a name on
   // masking tape; E7's) [SEALED-adjacent]. Nobody is unlocked in scene (no fx.cast in E3).
   castIntro: [],
   cast: {
@@ -111,6 +111,8 @@ HEADER({
     'Dane Loomis':      { name: 'Dane Loomis' },
     'Pledge class':     { name: 'Pledge class' },
     'Hannah Reyes':     { name: 'Hannah Reyes' },
+    hannah:             { name: 'Hannah Reyes' },
+    maggie:             { name: 'Maggie Kincaid' },
     '(317) 555-0109':   { name: '(317) 555-0109' },
     '(317) 555-0172':   { name: '(317) 555-0172' },
     'Briscoe 4':        { name: 'Briscoe 4' },

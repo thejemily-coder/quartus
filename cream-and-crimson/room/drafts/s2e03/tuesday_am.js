@@ -14,7 +14,7 @@ PART('tuesday_am', {
     { t: 'p', text: "He sat up, which was a mistake, and waited on the edge of the bunk until the room agreed to stay where it was. Then he drank half the Gatorade without stopping. It tasted like a gym. It was the best thing he had ever had in his mouth." },
     { t: 'p', text: "The rest of the desk was the rest of yesterday. His mother’s Tupperware, washed, with her masking tape across the lid. On the lid, in a crouch, the two-inch catcher with the paint gone off its mask. A red felt cap, folded in half. A Kelley lanyard, coiled. He had emptied his pockets at five in the morning the way he did every night, and his pockets had given him back a small museum." },
     { t: 'p', text: "He did not touch any of it. He picked up the phone." },
-    { t: 'p', text: "Eleven notifications. The one on top was Facebook, so he opened Facebook, because he was a person who opened the thing on top." },
+    { t: 'p', text: "Eleven things waiting: a red badge on the Facebook icon, texts, a voicemail he did not play. He opened Facebook first, because he was a person who opened the red thing." },
     { t: 'p', text: "It came up on his own profile. His face, from August, squinting. His name. And under his name, in the little box where since the fifteenth of October it had said *In a Relationship with Dani Castellano,* there was nothing." },
     { t: 'p', text: "It was not a blank. A blank would have been something. The line had been taken out and the box had closed up over the place where it had been, the way water does over a stone." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [

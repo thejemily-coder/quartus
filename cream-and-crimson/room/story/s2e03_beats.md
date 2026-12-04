@@ -82,7 +82,7 @@ Romance meters (`caroline.bond/tension/trust`, `dani.bond/trust`, `hannah.bond/l
 | `wes.belief` | 0 | **+2** "Not yet"; **+1** on `yet:'yet'`; **+1** the correction | **+3 / +4** |
 | `wes.temper` | 2 | 3 for the length of one line on `fish:'sharp'`, reset by Tack's "Watch check" | 2 |
 | `tack.bond` | 11 | +1 on `tackName:'told'` | 11-12 |
-| `teo.bond` | 6 | +1 on `sat:'teo'`; +1 at the Switzerland stinger on `noContact:'kept'` | 6-8 |
+| `teo.bond` | 6 | +1 on `sitWith:'teo'`; +1 at the Switzerland stinger on `noContact:'kept'` | 6-8 |
 | `lincoln.bond` | 7 | +1 (`wells_seven`, fixed) | 8 |
 | `isaiah.bond` | 8 | +1 (`floor_tue`, fixed) | 9 |
 | `tanner.bond` | 3 | +1 (`floor_tue`, on `tanner:'heard'`) | 4 |
@@ -283,8 +283,8 @@ None moves a stat. **No option is "It's not true."** The nearest is the one he c
 | Option | Tag | fx | Result |
 |---|---|---|---|
 | **Text Whitlock.** | **LOCKED** | `cond:'false'`; `lockedHint`: *Not tonight. Not as the second call. Not with this on him.* | — |
-| Go to the house. | Jordan | flag `where:'house'` | He puts the phone in the pocket with the cap and the lanyard, and walks |
-| Go up to four first. Isaiah. | Four | flag `where:'four'` | 4N-12 is dark; a note on the whiteboard in Isaiah's block capitals: *FILM 5-7. THEN CHEM. EAT.* Sully's door is shut with a strip of light under it. He stands in his own room for the length of time it takes to set a Tupperware on a desk, and then he cannot be in the building, because she is in it, one floor up, with the door shut. He walks |
+| Go to the house. | Jordan | flag `monWhere:'house'` | He puts the phone in the pocket with the cap and the lanyard, and walks |
+| Go up to four first. Isaiah. | Four | flag `monWhere:'four'` | 4N-12 is dark; a note on the whiteboard in Isaiah's block capitals: *FILM 5-7. THEN CHEM. EAT.* Sully's door is shut with a strip of light under it. He stands in his own room for the length of time it takes to set a Tupperware on a desk, and then he cannot be in the building, because she is in it, one floor up, with the door shut. He walks |
 **Audit hooks.** The lock text is the bible's, verbatim. He does not text, call, or open the thread. No stat.
 
 #### `house` — "Sitting Down"
@@ -299,16 +299,16 @@ None moves a stat. **No option is "It's not true."** The nearest is the one he c
 6. **The bunker.** The cot, the space heater, the alternator on its shelf with **Dani's wreath of bay leaves hung over it** (Sully left it there Friday; it smells like a pot roast and nobody has moved it). The plastic catcher is in Wes's coat pocket with the cap and the lanyard; he finds it with his hand and sets it on the crate. He drinks sitting down, on an overturned five-gallon bucket, the glass on his knee. Tack does not drink; he has a pop. **The prose's version of T = 2:** *There was nothing in his hands. He kept looking for it. The quiet didn't come. He had thought it would, and that it would at least be something to do.* Tack watches him wait for it. "It ain't that kind," Tack says. "That kind you can hit. This kind you just got."
 7. He says what happened in as few words as he can. Tack takes his cap off, turns it over, puts it back on. "She do it mean?" "No." "No. She wouldn't." A while. "Then you can't even be sore. That's the expensive kind."
 8. **Strand** comes down for a legal pad, sees the scene, and, meaning well, as the man who wrote her into the minutes: **"Plenty of fish, Kincaid."** **Choice `e3m2_fish`.**
-9. **Teo** (on every road he arrives; on `sat:'teo'` he is already there): the bunker door, his coat still on, the mustache with frost in it. **"Nobody sent me. I can count. One of you's on five with the door shut and one of you ain't in the building."** He has a foil square of something from the Briscoe dining hall. He puts it on the crate next to the catcher. "That's a grilled cheese. I'm not asking you to eat it. I'm putting it in the room." He does not say her name and does not say what he saw on five (Jess in the hall with a laundry duffel she had only just carried back; Kristen outside a door, counting shoes).
+9. **Teo** (on every road he arrives; on `sitWith:'teo'` he is already there): the bunker door, his coat still on, the mustache with frost in it. **"Nobody sent me. I can count. One of you's on five with the door shut and one of you ain't in the building."** He has a foil square of something from the Briscoe dining hall. He puts it on the crate next to the catcher. "That's a grilled cheese. I'm not asking you to eat it. I'm putting it in the room." He does not say her name and does not say what he saw on five (Jess in the hall with a laundry duffel she had only just carried back; Kristen outside a door, counting shoes).
 10. **Choice `e3c4_tack`.** Late. Teo has gone back ("I got chem at eight and I got a floor"). Tack, to the space heater: "She give you a reason, or she give you a speech?" "A reason." "You gonna say it?"
 11. By midnight the bottle is a quarter down. Tack: "That's a third by one o'clock at that rate, and a third's where I take it off you. I ain't your mother. I'm the guy counting." He goes up for the dog's water. Wes takes the bottle and the catcher and goes up after him and out the front door, because the bunker has a wreath in it. `goto porch_one`.
 
 **Choice `e3c3_sit` (major; small, human).** Prompt: *He does not want anyone. He does not want to be alone with it.*
 | Option | Tag | fx | Result |
 |---|---|---|---|
-| Tack. | The bunker | flag `sat:'tack'` | "Door's shut. It ain't locked." Tack goes down ahead of him and turns the heater on with his boot |
-| Wait. Teo will come. | The floor | flag `sat:'teo'`; `teo.bond` +1 | He sits on the bar stool with the glass untouched for forty minutes, and Teo comes through the front door at seven exactly, as if summoned, and takes one look and says, "Not up here. Where's the big guy live." They go down together |
-| Nobody. | Alone | flag `sat:'nobody'` | He takes the bottle to the back steps where Brick showed him a phone in November. Twenty minutes. Then Tack's boots on the boards behind him: "I said sitting down. I didn't say by yourself. Bunker. Bring that." |
+| Tack. | The bunker | flag `sitWith:'tack'` | "Door's shut. It ain't locked." Tack goes down ahead of him and turns the heater on with his boot |
+| Wait. Teo will come. | The floor | flag `sitWith:'teo'`; `teo.bond` +1 | He sits on the bar stool with the glass untouched for forty minutes, and Teo comes through the front door at seven exactly, as if summoned, and takes one look and says, "Not up here. Where's the big guy live." They go down together |
+| Nobody. | Alone | flag `sitWith:'nobody'` | He takes the bottle to the back steps where Brick showed him a phone in November. Twenty minutes. Then Tack's boots on the boards behind him: "I said sitting down. I didn't say by yourself. Bunker. Bring that." |
 `log`: "Monday night. A bottle on a bar. You sat down."
 
 **Choice `e3m2_fish` (minor).** Prompt: *"Plenty of fish, Kincaid."*
@@ -367,7 +367,7 @@ None moves a stat. **No option is "It's not true."** The nearest is the one he c
 4. **Choice `e3m3_five`** (five words).
 5. She does not say she is sorry; she does not say that. **She does not say anything clever.** She does not say anything. Her hands stay at ten and two. It is the first time he has ever seen her without a sentence, and it frightens him more than the dock did. At the Tenth Street light, red, with no cross traffic, she sits through the whole of it with her eyes straight ahead, and when it goes green she says only, "Which door."
 6. Briscoe's lot. She parks under the light, in a marked space, not at the far end. He notices that she has not hidden the car. At the door he pats his pockets for his card and finds a lanyard that is not the one with his card on it, a red felt cap, a plastic catcher. No card. (It is on his desk, under a Tupperware.)
-7. **The desk.** The overnight clerk, †**Pruitt**, a graduate student with a thermos and a crossword, who knows Wes by sight: "Can't buzz you without a card after midnight, man. Okafor. She can sign you in as a guest and you host yourself, it's stupid, it's the rule." The binder comes out from under the counter, unlocked with the brass key's twin. The clerk writes every entry now. Caroline looks at the book. She has read page 41. She has a handwritten copy of it. She knows exactly what kind of book this is, and whose initials go down its margin on Friday afternoons.
+7. **The desk.** The overnight clerk, **Trevor** (S1E5's overnight clerk; was †Pruitt, renamed in edit), a graduate student with a thermos and a crossword, who knows Wes by sight: "Can't buzz you without a card after midnight, man. Okafor. She can sign you in as a guest and you host yourself, it's stupid, it's the rule." The binder comes out from under the counter, unlocked with the brass key's twin. The clerk writes every entry now. Caroline looks at the book. She has read page 41. She has a handwritten copy of it. She knows exactly what kind of book this is, and whose initials go down its margin on Friday afternoons.
 8. **Choice `e3m4_sign`.** Then, on every road: "Name?" **"Whitlock. Caroline. W-H-I-T-L-O-C-K."** She watches him print it. *Guest: C. WHITLOCK. Host: W. KINCAID, 4N.* He writes *In 1:50* off the lobby clock. She looks at her wrist. **"It's 1:53."** "Clock says—" "Your clock is three minutes slow. It has been since October. It's 1:53." Pruitt crosses out and corrects. She reads the line once, upside down, and nods, as one does at a proof. `fx`: flag `signedIn`; `caroline.paid` +1 (→ 2). Wes, at her shoulder, gets one text off with his thumb: *1* to Tack.
 9. The elevator is right there. She walks past it to the north stair door and holds it. "Four?" "Four. You don't have to—" "I know what I have to." **She climbs four flights of Briscoe's stairs without being asked, in heeled boots, one hand on the rail,** ahead of him, and does not stop at the third-floor landing, where there is a square of linoleum cleaner than the rest. **[SEALED: #2, inverted. Not glossed. He notices only that she takes stairs like someone who does not usually.]** `goto stairs`.
 
@@ -430,8 +430,8 @@ No stat (the scene's trust is earned on the stairs).
 27. They sit. This is the bible's "until the heating pipes knock," and it is written: the bulb; her breathing coming down, slowly, on a count he can hear her keeping; his own hand, which has closed on a fold of camel coat near her knee and which he does not remember closing. She lets it. Neither says anything for a long time, and the prose should make the reader sit in it rather than tell them it was long.
 28. At some point she says, to the stairwell, the only sentence in the scene that is not a reply: **"You'll be all right. Not this week."** It is about him.
 29. The pipes knock, twice, a floor down: the boiler's five o'clock coming early. She looks at her wrist. "It's 4:36. I have to be a person at eight." She stands, and for a moment he is holding nothing, and then she holds out a hand, impersonally, the way one offers it across a ditch, and pulls him to his feet. She lets go the instant he is up. She puts her gloves on, a finger at a time.
-30. The lobby. Pruitt and the thermos. **"Out, 4:40."** She watches him write it. She reads the whole line, in and out, once. She does not ask to have anything struck. *Guest: C. WHITLOCK. Host: W. KINCAID, 4N. In 1:53. Out 4:40.*
-31. At the fire door to the lot, with Pruitt behind glass: **"Kincaid." "Whitlock."** She pushes the bar. Cold comes in. Then, because the vestibule is empty, quietly, the second time ever: **"Wes. Drink some water."** The door closes on its arm. One yellow headlight crosses the lobby ceiling and is gone.
+30. The lobby. Trevor and the thermos. **"Out, 4:40."** She watches him write it. She reads the whole line, in and out, once. She does not ask to have anything struck. *Guest: C. WHITLOCK. Host: W. KINCAID, 4N. In 1:53. Out 4:40.*
+31. At the fire door to the lot, with Trevor behind glass: **"Kincaid." "Whitlock."** She pushes the bar. Cold comes in. Then, because the vestibule is empty, quietly, the second time ever: **"Wes. Drink some water."** The door closes on its arm. One yellow headlight crosses the lobby ceiling and is gone.
 32. He goes up four flights. On the step there is nothing at all (she leaves nothing behind: no glove, no pin; a dropped pin is Ruth Ann's image and stays hers), and he stands and looks at it anyway. He drinks two glasses of water at the hall fountain out of his hand. 4N-12: Isaiah on his side, breathing; the Tupperware on the desk. `goto cut_kettle`.
 
 **Choice `e3c5_crack` (major; hidden ◆).** Prompt: *Her hand is in his hair. It is coming apart and she can see it.*
@@ -446,9 +446,9 @@ All three: `caroline.trust` +1 at beat 9 (bible: he is not all right in front of
 **Choice `e3c6_tell` (major; one locked).** Prompt: *She should hear it from him, in the order it was said, before anything else happens on this staircase.*
 | Option | Tag | fx | Result |
 |---|---|---|---|
-| "Statement. She ended it because of you. She thinks I'm in love with you." | Statement | flag `tell:'statement'` | The desk's own form, used on the desk. He hears himself reach for it and knows why: a statement is a thing you report. Her hand is still |
-| "It was you. The reason. She thinks I'm in love with you." | Plain | flag `tell:'plain'` | No form. It lies there on the step between them like something set down |
-| "She said a lot. The main thing is she thinks I'm in love with you. I'm telling you because you'd want it straight." | Sourced | flag `tell:'sourced'` | He gives it the way she'd want copy filed: the lede first, attribution in the sentence. Something crosses her mouth that on another night would have been approval |
+| "Statement. She ended it because of you. She thinks I'm in love with you." | Statement | flag `tellForm:'statement'` | The desk's own form, used on the desk. He hears himself reach for it and knows why: a statement is a thing you report. Her hand is still |
+| "It was you. The reason. She thinks I'm in love with you." | Plain | flag `tellForm:'plain'` | No form. It lies there on the step between them like something set down |
+| "She said a lot. The main thing is she thinks I'm in love with you. I'm telling you because you'd want it straight." | Sourced | flag `tellForm:'sourced'` | He gives it the way she'd want copy filed: the lede first, attribution in the sentence. Something crosses her mouth that on another night would have been approval |
 | **"And she's right."** | **LOCKED** | `cond:'false'`; `lockedHint`: *Not four hours after. Not as something a breakup said for him. Not while she could still hear another girl's voice in it.* | — |
 No stat. Every live option contains the mandated sentence verbatim and nothing after it. Continue at beat 12.
 `log`: "You told her what was said. You did not say whether."
@@ -639,15 +639,15 @@ No stat (the belief is in the reading, not the reply). `log`: "Two minutes to mi
 | `daniCanStayTold` | true | dock | E5 (Ray finds the letter); E8 (she is behind the desk, and it is hers) |
 | `daniLaughTold` **[SEALED name; no player-facing string]** | true | dock | `heardGoose` is now spent in her mouth. **Wes knows. Caroline does not.** E4 (the lot: he has it and may not use it); E7 (Chicago: her laugh, the real one, and what he now knows about who has heard it); S3 |
 | `embargo` | true | stairs | **E4, the Read lot** (she does not ask what the withheld item was; if a draft has her ask, cut it); S3-S4 (the day she learns she was heard, and from whom, is a later room's) |
-| `where` | `'house'` / `'four'` | after_dock | Texture |
-| `sat` | `'tack'` / `'teo'` / `'nobody'` | house | E4 (who knocks on 4N-12 Wednesday morning); E6 (the bunker) |
+| `monWhere` (renamed from `where`: S1E7 owns `where`) | `'house'` / `'four'` | after_dock | Texture |
+| `sitWith` (renamed from `sat`: S1E8 owns `sat:'steps'`) | `'tack'` / `'teo'` / `'nobody'` | house | E4 (who knocks on 4N-12 Wednesday morning); E6 (the bunker) |
 | `fish` | `'dry'` / `'sharp'` / `'let'` | house | E4 (Strand on the porch with Gwen; one line) |
 | `tackName` ◆ | `'told'` / `'kept'` / `'half'` | house | E4 (the card in the bunker: whether Tack says "the Whitlock girl" or "your reason"); **E6** (the card); S3 |
 | `jimmySaw`, `jimmyCovered` | true | cut_street, cut_eggs | E4 (Jimmy at the lecture-hall doors, behind Reid, looking at the floor); bible §6.3 |
 | `five`, `sign` | texture | fee_lane | E4 (the lot: on `sign:'hers'`, "You didn't tell me what to do. At a desk. I noticed.") |
 | `signedIn` | true | fee_lane | **E4, the audit** (Fri Dec 18, 5 PM: Dani reads *C. WHITLOCK. In 1:53. Out 4:40.* and does the subtraction; `daniReadLine`) |
 | `crack` ◆ | `'let'` / `'sorry'` / `'held'` | stairs | E4 (the paper correction: "…reported on Dec. 15 as 'not all right'") |
-| `tell` | `'statement'` / `'plain'` / `'sourced'` | stairs | E5 (the repair call: on `statement`, she uses the form back at him about Hannah); E7 |
+| `tellForm` (renamed from `tell`: S1E10 owns `tell:'problem'`) | `'statement'` / `'plain'` / `'sourced'` | stairs | E5 (the repair call: on `statement`, she uses the form back at him about Hannah); E7 |
 | `notYet` | true | stairs | The season. Never asked about. Never glossed |
 | `yet` ★ | `'okay'` / `'yet'` / `'dry'` / `'silent'` | stairs | `correction` (in-episode); **E4, the lot** (one line of hers by road); E5-E7 via `wes.belief` |
 | `ruthKnows1215` | true | cut_kettle | **E4, the Accord** ("I am telling you nothing"); E7 (the letter says nothing about it, in ink) |
@@ -786,7 +786,7 @@ The house (bible 3.5k) is `after_dock` + `house` + `porch_one` = 4.1k. The Tuesd
 **The house and the street**
 - [ ] "Text Whitlock." is displayed and locked with the bible's hint. He does not contact her.
 - [ ] He drinks at the house, sitting down; "Watch check." / "On."; the stereo off mid-bar.
-- [ ] She is never inside Lambda Nu. Reid is the reason she is on Jordan. "Kincaid." / "Whitlock." before any third person (Pruitt).
+- [ ] She is never inside Lambda Nu. Reid is the reason she is on Jordan. "Kincaid." / "Whitlock." before any third person (Trevor).
 - [ ] Caroline/Reid is under 150 words, first floor, nothing against her will, nothing sexual.
 
 **The stairs**
