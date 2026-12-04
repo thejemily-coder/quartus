@@ -601,3 +601,7 @@ Canon save after S1E10: wes.temperFloor 2 (0-5), wes.want 4 (-5..+5), wes.politi
 - **Friction:** this becomes one more point of friction in Wes's later relationships, adding to the closeness problem those relationships already end over (see CHEATING RULE and GIRLFRIEND #3).
 - **Nora defends it if anyone raises it.** Sample register: "What? Caroline at least will be around next time I visit." She's unapologetic, with sibling bluntness, and plays it as practicality. Whether she suspects more falls under the FAMILIES rule: she's one of the candidates for "knows or suspects something," and the room decides.
 - **Staging the line (user):** Nora says "Caroline at least will be around next time I visit" on purpose, within Caroline's earshot. Wes notices that Caroline is pleased. It's a small tell, seen from the outside: he clocks it, and neither of them comments.
+
+### NORA'S CLASS YEAR (locked)
+- Nora is sixteen in fall 2009 and a junior at Carmel High (Class of 2011). She starts college in fall 2011, so she is a college FRESHMAN during Wes and Caroline's JUNIOR year (2011–12). Teddy is eleven in 2009.
+- Which college she goes to is not yet decided.
