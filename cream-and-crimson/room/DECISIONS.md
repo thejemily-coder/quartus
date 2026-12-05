@@ -898,3 +898,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   3. **Writers and showrunner read the ledger every episode**, plus the last two digests. Older digests are searched (grep) only when a scene touches an older thread.
   4. **A series-consistency lens in the audit** checks the new episode against the ledger and searches older digests for any character or object it reuses.
   5. **At each season's end,** the season's digests are compressed into a season summary, and cast_bible.md is refreshed.
+- **Refinement (user): the season-end condensing is a FRESH READ, not a summary of summaries.**
+  - Agents re-read every episode of the season in order, as written and as played on the canon path: the assembled game/episodes/*.js resolved against the canon save, not just the digests.
+  - They check that the digests and the ledger haven't left out anything important (character beats, lines worth calling back, objects, promises, who-knows-what, small facts), then write the season summary and correct the ledger and cast_bible.md.
+  - It costs more but happens once per season. Run it at every season's end, starting with S2 after the finale.
+  - For S2 this pass also builds SERIES_CANON.md for the first time. Season 1 gets the same fresh read in that first build, so the ledger starts from the episodes themselves.
