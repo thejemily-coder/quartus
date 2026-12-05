@@ -1140,3 +1140,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - KELSEY CALLS WES "BUD" as a runner, from the flip-cup table ("Oh, bud.") on; affectionate and teasing; it sticks. ("Kincaid" is Caroline's; "Carmel" is Dani's.)
 - KELSEY'S PHYSICAL PACE (user, supersedes the bible's E2 heat): FIRST NIGHT (Fri, after the kiss on the walk): they make out a little, late, hands wandering (clothes on). AFTER THE SECOND DATE/NIGHT (Sun, Teter): shirts come off; it stays ABOVE THE WAIST. LATER (E3 onward): things can go below the waist, but NO SEX UNTIL SHE IS SURE (the early-Feb first time stands).
 - Wes's head around the first kiss and the 12:31 call: WRITERS DECIDE, within the S3 ROUND 11 interior rule (with Kelsey physically he genuinely believes it).
+
+## PROCESS (user): REDUCE FABLE USAGE (from S3E03 on)
+- User: "Don't change anything for this one [S3E02], but going forward Fable usage will need to be reduced (not eliminated) in the process, because it is going to reach the Fable limit before the weekly reset."
+- From S3E03: Fable writes the SHOWRUNNER BEAT SHEET and ONE TIER-1 writer group only: the Wes/Caroline scenes (calls, desk texts, any in-person Caroline beat). All other groups, including Kelsey, Dani and Hannah scenes, use the session's default model with the TIER-1 note. Digests, audits and the ledger stay on sonnet. Writer-group sizes may grow (3-5 scenes) to keep agent count down. Revisit if quality drops in the non-Fable scenes or once the weekly reset gives headroom.
