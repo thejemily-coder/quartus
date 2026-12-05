@@ -1053,3 +1053,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - In S4, as the Wes-and-Caroline rumors grow, she hears them and FIERCELY DEFENDS Wes, and Caroline too though she barely knows her. That's because of the person she has seen Wes be, and because Reid and Caroline are understood, however incorrectly, to be headed toward marriage.
   - The room names her and decides whether she's in Kelsey's house.
 - **WES'S RETURN TO PLEDGING: warm and a little absurd.** The traditions of a brainy, broke house: history trivia, ridiculous tasks. The brothers are glad he's back. It fits the lighter season.
+### S3 PLANNING: ROUND 12 (user)
+- **Kelsey meets the Kincaids at SUNDAY DINNER IN CARMEL.** Wes brings her home for the day. Ellen is gracious, Jim is quiet and then won over, Teddy is instantly a fan, and Nora watches before being won over (round 8).
+- **Kelsey first says "I love you" IN FRANKLIN.** It's at her family's house, after watching him with her brothers; she tells him on the porch afterward. He says it back and means it.
+- **Lincoln's S3:** the room decides.
+- **Hannah's EMT moment** (if used among her few real scenes): the room decides whether it involves someone Wes knows.
