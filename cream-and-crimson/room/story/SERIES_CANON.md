@@ -496,3 +496,5 @@ Rule: the page wins over digests; digests win over bibles; DECISIONS wins over a
   - Kelsey's house initiates Mar 5; Kappa Rho initiates Mar 6.
   - The finale ends on Wes's 19th birthday, Tue Mar 9.
   - These are [PENDING PLAYER] until aired.
+- [FWD] Caroline calls Wes "Kincaid" most of the time, and no girlfriend uses it casually. A LATER girlfriend who keeps calling him "Kincaid" is the first relationship Caroline DELIBERATELY blows up (DECISIONS S3 ROUND 13).
+- [FWD, S3E08] Driveway call on the porch night: Wes takes it and tells Kelsey at breakfast, and she reads it in the rosiest light. S4 may re-read it.

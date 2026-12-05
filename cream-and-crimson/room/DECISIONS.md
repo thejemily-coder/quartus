@@ -1074,3 +1074,13 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - It TORMENTS him, all the more because his love and affection for Kelsey are genuine, and because he could lie to her so easily about something so big.
   - This is the first time Wes, whose whole thing is honesty, knowingly tells a big lie to someone he loves. It marks where the S3 self-belief ("Kelsey means I'm past it") breaks in S4: he now knows he isn't past it, and he chooses to say otherwise. The narration plays his torment sincerely. It is a key interior beat for S4 and a measure for later seasons (see Hannah's "consequences for honesty impede honesty").
 - **Dani's "love you" timing (user, confirming the bible):** keep it as planned. Kelsey first says it Sat Feb 20 on the porch. Her first public, cutesy "love you" post comes later (about Mar 1), and Dani sees it Tue Mar 2. User's reasoning: the public, cutesy use doesn't immediately follow the emotionally heavy first time saying it. Writers should keep that gap: the first time is private and heavy, and the wall post comes later and light.
+### S3 PLANNING: ROUND 13 (user)
+- **THE DRIVEWAY CALL (Sat Feb 20, the night of the porch "I love you"): KEEP IT.**
+  - The call comes later that night, as calls do. Wes takes it in the Arnetts' driveway and tells Kelsey at breakfast.
+  - In the afterglow of "I love you" it gets the ROSIEST possible read from Kelsey. Wes is clearly not hiding anything, or he'd have silenced it and turned the phone over. He's a good guy talking down a borderline-neurotic friend.
+  - S4 may re-read it later, once the calls sharpen.
+- **Kelsey's name for Wes:** the room decides, but NOT "Kincaid". That is what Caroline calls him most of the time.
+- **LONG-RANGE (user): the "Kincaid" girl.** A LATER girlfriend (not Kelsey) keeps calling him "Kincaid". It annoys Caroline, and that relationship is the FIRST of Wes's relationships that CAROLINE DELIBERATELY BLOWS UP.
+  - Before her, Caroline never schemes; Kelsey's end is the friendship itself, per GIRLFRIEND #2.
+  - The room places her (girlfriend #3 or #4, or later) against the sealed plan and ERA PACING, and decides how Caroline does it.
+- **Lindsay in S4, when her house turns on Wes:** it costs her NOTHING OUTWARD. The house rallies around Kelsey and doesn't blame Lindsay. Her cost is private guilt, which feeds her anger at Wes.
