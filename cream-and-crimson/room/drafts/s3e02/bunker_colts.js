@@ -1,6 +1,6 @@
 // S3E02 bunker_colts — "Twenty to Three". S3 caps: romance 30, others 20, wes.want -12..+12.
 // No meter moves except calls.count +1 (5 -> 6; uncapped count). No Caroline meter (ruling 6).
-// Choices: e2m6_teddy (phone call, minor; option index 1 = "four's a record", read by monday_call), e2c9_second ★ (phone, by text: "loser picks").
+// Choices: e2m6_teddy (minor, spoken on the Home call: style 'dialogue', since the engine has no call-choice UI and a style:'phone' app:'call' choice renders as a text-message draft screen; option index 1 = "four's a record", read by monday_call), e2c9_second ★ (phone, by text: "loser picks").
 // Flags: teddyColts, secondDate. Real world: Colts 20, Ravens 3, a quarter past eight; no player, coach, announcer or network named.
 // Sully on Vernors. Tack is not called his Big. Saturday's call: years read backward; the skipped year is one clause, unremarked.
 PART('bunker_colts', {
@@ -75,14 +75,14 @@ PART('bunker_colts', {
     { t: 'p', text: "“Well. That’s a football team.”" },
     { t: 'p', text: "Colts 20, Ravens 3. The clock went to nothing." },
     { t: 'p', text: "Overhead, through the floor, thirty men in ties found out at the same moment. The whole house went at once: a roar that came down through the boards and shook dust off the ductwork, and chairs going back. Herman B, upstairs, barked at all of it. Sully stood up off his bucket with his can in the air and his tie over his shoulder. Teo, seated, logged the score." },
-    { t: 'phone', app: 'call', owner: 'wes', thread: 'HOME', items: [
-      { from: 'HOME', text: "HOME · incoming call", time: '11:22 PM' }
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'Home', items: [
+      { from: 'Home', text: "HOME · incoming call", time: '11:22 PM' }
     ] },
     { t: 'p', text: "He took it on the bottom step by the green door." },
     { t: 'p', text: "“Hey, bud.”" },
     { t: 'p', text: "He heard himself say it. The word went out of his mouth and came back with somebody else on it: a girl at the end of a long table with a cup upside down under one finger, tipping her head. *Oh, bud.* It had been his first. It was his brother’s. It was, apparently, also hers now, and he did not mind sharing it, and he noticed that he did not mind." },
     { t: 'p', text: "“TWENTY TO THREE,” Teddy said. He had been allowed up. He was using the voice of a person who had been allowed up and intended to get his money’s worth out of it. “Dad said ‘Hm’ *four times.* That’s the most he’s ever said it. Mom counted. I counted. We got the same number.”" },
-    { t: 'choice', id: 'e2m6_teddy', style: 'phone', app: 'call', owner: 'wes', thread: 'HOME', prompt: "*Teddy, allowed up. Twenty to three.*", options: [
+    { t: 'choice', id: 'e2m6_teddy', style: 'dialogue', prompt: "*Teddy, allowed up. Twenty to three.*", options: [
       { tag: 'Ask', text: "“Who’ve they got next?”", noSend: true,
         fx: { flag: { teddyColts: 'next' } },
         blocks: [
