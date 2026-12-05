@@ -1133,3 +1133,10 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **LITTLE 500 (user):** the partying starts the weekend before the race, runs all week, and culminates on Little 500 weekend (Apr 24, 2010). Wes is mostly with Lambda Nu, Caroline and Ruth Ann all week regardless. If he and Ruth Ann are in their talking phase, she's with them as a date-not-date rather than as a friend having fun. The room places it by calendar.
 - **RUTH ANN'S SOCIAL WORLD (user):** she stays in Caroline's circle but drifts into Wes's too, especially as most of her friends join sororities. So she's at Lambda Nu hangouts and parties either way. Wes's reputation becomes its own protection for her, without him needing to do anything.
 - **S4 LENGTH (user):** S4 may need 12 EPISODES anyway. At S4 planning the room sizes it, up to 12, so every beat gets room. This is in addition to moving girlfriend #3 to a hookup.
+
+## S3E01 AIRED; S3E02 ROUND (user)
+- User: "Great episode. Got a chuckle out of the refrain that it's 'good to have a friend back.'" Keep that refrain available as a light runner (Wes's sincere read of the desk reopening), never overplayed.
+- METERS (user): all current meters are fine for S3. `wes.want` stays −12…+12 through S3 (it may sit near the rail); WIDEN IT AT SEASON 4 PLANNING (recommendation ±20). The S3 room should not award past 12; awards that would exceed are simply clamped.
+- KELSEY CALLS WES "BUD" as a runner, from the flip-cup table ("Oh, bud.") on; affectionate and teasing; it sticks. ("Kincaid" is Caroline's; "Carmel" is Dani's.)
+- KELSEY'S PHYSICAL PACE (user, supersedes the bible's E2 heat): FIRST NIGHT (Fri, after the kiss on the walk): they make out a little, late, hands wandering (clothes on). AFTER THE SECOND DATE/NIGHT (Sun, Teter): shirts come off; it stays ABOVE THE WAIST. LATER (E3 onward): things can go below the waist, but NO SEX UNTIL SHE IS SURE (the early-Feb first time stands).
+- Wes's head around the first kiss and the 12:31 call: WRITERS DECIDE, within the S3 ROUND 11 interior rule (with Kelsey physically he genuinely believes it).
