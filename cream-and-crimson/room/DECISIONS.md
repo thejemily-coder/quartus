@@ -967,3 +967,15 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - If needed, Wes can hook up with Immy once or twice in the early, pre-exclusive stretch with Kelsey (before they are a couple; the CHEATING RULE still forbids anything once they're exclusive).
   - Their LONGER FLING WAITS for a later single window. The room places it against the Ruth Ann, Whitney and girlfriend #3 sequencing.
   - This supersedes "the Immy thing is over a few weeks into January."
+### S3 PLANNING: ROUND 6 (user)
+- **DANI AND THE BACK WAY. This is the existing canon "DANI AT THE DESK, AND THE SPARING" (S2E03 notes), refined; it is not a new beat.**
+  - Since Gwen, the first morning-after, when Dani saw him walk past, Wes has been coming in the BACK WAY after every night he stays with somebody (starting with Immy). He does it because it seemed to hurt her and looked like he was rubbing it in.
+  - After he has done it a few times in S3, she tells him, kindly: she hears things from the floor anyway, so he should just come in the FRONT. Sneaking around her is an active recognition that they both still care, and that's a dangerous place to keep things. It could be worse than her seeing him walk in.
+  - The S3 room places this conversation. Wes does not tell Dani about Kelsey before it.
+- **KELSEY TIMELINE, FINAL (supersedes earlier Kelsey timing):**
+  - Meet and first kiss: the weekend of Jan 15-17, 2010, at the exchange (she beats him at the game).
+  - EXCLUSIVE in LATE JANUARY (about ten days in).
+  - First time together in EARLY FEBRUARY, well before Valentine's. Afterward she admits, with a mischievous smile, that she'd told herself she was going to wait until Valentine's Day, but decided he was worth it, and she'd better be right about him. Then a playful slap to his chest. (The user's intent, not verbatim.)
+  - Valentine's Day is their first holiday as an established couple. The Valentine's rules stand.
+  - Any Immy hookups (once or twice) can only fall in the pre-exclusive window, Jan 15 to late January, and only if the room needs them.
+- **IMMY'S LONGER FLING: SUMMER 2010 OR SOPHOMORE YEAR,** not freshman spring. The room fits it against the S5 Hannah summer (Hannah and Wes sleep together regularly that summer, so an Immy fling can't overlap it unless the room reconciles it honestly), girlfriend #3's summer "talking", and the CHEATING RULE. Sophomore year is the likelier home.
