@@ -972,3 +972,45 @@ Every friendship carries the clock: **will the house cut one of us in January?**
 8. **Tack's corrected timeline** (one tour 2005-06, IU from fall 2006): confirm.
 9. **Ruth Ann's revised wound** (Samuel, Hib meningitis, Feb 2005): confirm.
 10. Unverified dates: fraternity bid day; walk-on tryouts; the Comedy Attic open-mic night; the Welcome Week Zeta party date.
+
+---
+
+## CURRENT STATE AFTER S2 (from SERIES_CANON.md)
+
+**Appended after the S2 finale (state at Fri Jan 8, 2010). The bible above is the original S1 plan and is left as written; where it and this section disagree, this section and `room/story/SERIES_CANON.md` win (and DECISIONS.md wins over both). Details, quotes, errata and sealed material live in SERIES_CANON.md. Writers only.**
+
+**Wes Kincaid.** 18 (19 on Mar 9, 2010). Briscoe 4N-12 with Isaiah. Lambda Nu pledge **in abeyance** after an anonymous email to the national about Question 9; he answered it himself in four sentences (mailed certified Jan 5), after asking Nora ("You."). Consultant meeting Mon Jan 25; per DECISIONS he is initiated in S3. Single: Dani ended it Dec 14 because he is in love with Caroline; S2 partners Gwen (Dec 16), Immy (Dec 17), Hannah (four nights, the last Jan 8 in Forest). Has said "I love you" once, to Dani. Did not say "Teach" to Jim ("Finish Kelley. Then see."). The temper struck once in two seasons (one punch, Strickland's nose, Nov 14) and stayed quiet in S2. Watch on its own hole. Politics center-right suburban. Ahead: Kelsey (girlfriend #2), the History BA, the admission at or before spring finals.
+
+**Caroline Whitlock.** 18 (19 on Feb 3, 2010). In Kappa Rho recruitment under Mrs. Carrow's "very quiet January"; strict contact until Bid Day Mon Jan 11. Lavaliered to Reid at Christmas; told him "Not tonight" for the first time on Jan 5. With Wes: no kiss, no confession; "Not yet" (Dec 15); jealous on the record; one Chicago day (Jan 2); a laminated five-rule card; the Corrections Desk closed "not dead" until Bid Day, ending with "The desk regrets the schedule" and his "Yet." Calls him "Kincaid." Replaced her own yellow headlamp. Sealed material per leads §10 and SERIES_CANON §5. Ahead: Bid Day (desk texted first), a monitored pledgeship with Wes as her secret nightly lifeline, warmth toward Kelsey, then the public friendship after initiation.
+
+**Reid Halloran.** Stage 2, radar 7. Gave the lavalier; met "Not tonight" with grace without knowing it was a door; deleted a "yeah" to Strickland's offer to tell him about Kincaid. Likes Wes ("come by the house sat"). Ahead: Valentine's done perfectly and publicly; may joke "you sly dog."
+
+**Dani Castellano.** Ended it on the dock Dec 14, teary and kind, naming Caroline once; kept no contact until Jan 8; has never said "I love you." Staying four years on aid. Back at the Briscoe desk with her terms: "Hi, Carmel," the desk, Tuesdays 4-8, not her room, not the dock. Took Wes's minute ("You were right... I meant what I said... I still mean it... It wouldn't have been fair to you") and copied it in red into her drawer. Ahead: becomes a full member of Wes's ensemble, kept occasional at first; the front-door talk; "I'm going to need a minute, Carmel" when she hears about Kelsey; the three-layer anger at girlfriends only; the two breakup coffees.
+
+**Hannah Reyes.** Forest Quad B 714 (roommate Tess); nursing and EMT; conduct review Jan 11 for her 911 call; EMT class Jan 12. Single since Nov 29 (Marcus). Four honest nights with Wes over break; set the **Carmel rule** ("Carmel only... when it's nobody's turn... off, forever, no appeal") and daily morning numbers. Ahead: a good friend who stays a little further back than Dani; still sleeps with him infrequently when both are single; never punishes his honesty about Caroline (drinking tickets for calling an ambulance); two or three in-person S3 scenes; regular summer in Carmel (S5); never back together.
+
+**Kelsey (girlfriend #2, not yet met).** The unnamed yellow-scarf girl who thanks every door (First Invite; slipped on the Lambda Nu walk Jan 8). Franklin, IN; baby of a big family; Elementary Education; all-conference volleyball; funny, sharp, faith worn lightly. Meets Wes Jan 15-17 at the Lambda Nu exchange and beats him at a game. The "Abby Rinehart" name in the S2E02 digest is void.
+
+**Ruth Ann Yoder.** Caroline's roommate; knows what Dec 15 was and tells no one. "The amount" went from nine to four; has used 11 of the 60-minute phone card Wes mailed her; he salted her steps on Jan 8. Ahead: her S4 "talking" stretch with Wes, which she stops because of Caroline, then a Wes-and-Caroline booster.
+
+**Bernie Travers.** Refused Caroline's money; paying back $40 a month; in recruitment, watching who vouches for whom.
+
+**Whitney Blanton.** In recruitment; a patient ledger of Caroline's absences ("Collared," "Just friends."); nothing with Wes. Ahead: Caroline's formal in April (Whitney's date; they hook up); her S6 small move that sparks the first kiss; the junior-year anti-relationship.
+
+**Kasia Kowalczyk.** Babcia died Nov 15; in recruitment with the ring out; secretly with Audra.
+
+**Isaiah Booker.** Vasovagal, cleared with restrictions; two minutes and one rebound vs Bryant, laminated by Reggie. Still the 5:15 rebounding partner.
+
+**Lincoln Zhou.** Not a brother (denied by two votes). Spent Christmas as a Kincaid (LINC stocking); rode to Chicago; has read Caroline's card ("Closed is not dead"). Owes Jim $600 at $40 a month. Two rice cookers.
+
+**Sully Sullivan.** Collapsed in December, dry since Dec 28 (eleven days on Jan 8); owes Juice $90; Juice won't sell to him.
+
+**Teo, Juice, Naveen, Tanner.** Teo is a Lambda Nu pledge and keeps the logs. Juice (Zeta) tore Sully's page. Naveen holds his story and knows the tip's sender. Tanner half-confessed (he was Strickland's eyes until Nov 4) and is back on Wes's Halo team.
+
+**The Kincaids.** Jim told 1979 (he struck his own father; nobody held his watch) and asked Wes what he would do with an A. Ellen moved one comma and still half-suspects Hannah. Nora answered "You," wants to be asked again in summer, and knows it was never Hannah; she sent Caroline frame 19 as a tax, and it was paid. Connor "load-tested." Teddy knows nothing. Denny was the tenth chair at Christmas; Easter is open.
+
+**Lambda Nu.** Colin took Purvis's call ("He was asking." "It's usually both."). Tack (Wes's watch-holder, "Abeyance don't cover porches") will meet Denny. Brick tells Colin about 2007 "Monday." Drew counted the vote (26-4). Strand skipped the K.
+
+**Zeta.** Strickland: broken nose, unsigned report, grudge 13, thinks he has been paid; the spring showdown waits. Cole: took Wes's hand at Mass; owed a standing-up ask before Owen goes to the Dean. Owen: yes, in his own words, Cole first. Jimmy covered for Caroline Dec 15. Hutch keeps a clipboard of Wes's Tuesdays.
+
+**Families of the North Shore.** Meredith: "a very quiet January." Graham: insolvent, carried by Big Tom to "June" [sealed]. Nonny: "Did you *mail* something?" Mrs. Carrow presides over recruitment [her history sealed].
