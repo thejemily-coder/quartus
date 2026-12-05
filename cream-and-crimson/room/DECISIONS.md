@@ -1058,3 +1058,10 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Kelsey first says "I love you" IN FRANKLIN.** It's at her family's house, after watching him with her brothers; she tells him on the porch afterward. He says it back and means it.
 - **Lincoln's S3:** the room decides.
 - **Hannah's EMT moment** (if used among her few real scenes): the room decides whether it involves someone Wes knows.
+### S3 BIBLE Q&A (user, answering the showrunner's questions after the first draft)
+- **Immy:** keep BOTH declinable nights, Wed Jan 13 (before Kelsey exists) and Tue Jan 19.
+- **Kelsey's one fight (Feb 10-11; her mistake, a night apart, and she repairs it; not about Caroline):** KEEP IT.
+- **The History table:** keep Kelsey in the sixth chair, with her accidental "You'd be a good teacher."
+- **Daylight before initiation:** the few deniable public contacts are the right amount, because Caroline WANTS to take advantage of the fact that she CAN be seen with Wes now. She keeps it limited until the scrutiny is fully gone, and her schedule doesn't allow much more yet anyway. Write that motive into her behavior: she is choosing those moments, not stumbling into them.
+- **Basket week (Mar 1-6):** the calls stop except for the one pay-phone call on Mar 4, as planned.
+- **Kelsey's money:** keep the Pell grant, the house scholarship and the one quiet class-difference scene in Carmel. To keep her distinct from the others, she is NOT defensive about it, and she is honestly touched whenever Wes spends money on her.
