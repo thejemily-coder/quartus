@@ -1029,3 +1029,12 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Their physical relationship:** BOTH, BUILDING. Playful and joyful early (laughing in bed, goofy, unselfconscious), deepening into tender and intense as it gets serious. It is distinct from Hannah's sadness and from the charge with Caroline. Graphic per the content rules, both 18+.
 - **Kelsey's hometown: FRANKLIN, Indiana.** Johnson County, south of Indianapolis: the courthouse square, Franklin College. Real details, verified for 2010.
 - **Caroline's side while Wes and Kelsey get together: ONE SMALL TELL.** Cutaways stay exterior (what she does, never what she feels). One or two of them may let a single unguarded moment show, such as a pause or a look, with NO interior narration. Within the sealed-material rules.
+
+### KELSEY: THE MAKE-UP TALK AND BREAKUP 2 (user; S4, refines GIRLFRIEND #2's make-up and breakup 2)
+- **In the make-up talk between breakups, Wes tells Kelsey the whole truth about Dani.** Dani broke up with him over Caroline. He should have told Kelsey that from the start, but he was afraid to, because he didn't want the same thing to happen again. Then he says again that Caroline is his best friend and only that. Nothing has happened, and neither of them would do anything like that. (Dramatic irony; no wink.) This closes the one honesty gap he left in S3.
+- **That buys him a fair bit of rope** once they're back together. Kelsey genuinely tries to be okay with the friendship, but it still bothers her.
+- **Breakup 2 needs SOMETHING BIG,** short of cheating or any admission of feelings. It forces one of two outcomes; the room picks which:
+  - (a) the ULTIMATUM again, and this time Wes CHOOSES CAROLINE (the friendship), out loud; or
+  - (b) Kelsey ends it right then and there, FURIOUSLY.
+  - The room invents the event. It must be big enough to break a girl who has been genuinely trying.
+- **AFTERMATH: Kelsey's sorority strongly dislikes Wes and Lambda Nu.** It shows up a few times afterward, some sad and some comic: frozen exchanges, philanthropy-event side-eye, a co-rec volleyball rematch, a Little 500 snub, a composite photo turned around, and so on. It's a runner into later seasons, fading slowly.
