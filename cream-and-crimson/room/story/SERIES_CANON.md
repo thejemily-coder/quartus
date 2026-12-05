@@ -480,3 +480,4 @@ Rule: the page wins over digests; digests win over bibles; DECISIONS wins over a
 
 ### §9 addendum (DECISIONS "KELSEY: THE MAKE-UP TALK AND BREAKUP 2", logged after the first build)
 - [FWD, S4] In the make-up talk, Wes tells Kelsey the whole truth about Dani (Dani ended it over Caroline; he was afraid to say so), and calls Caroline his best friend and only that. Kelsey gives him real rope, and it still bothers her. Breakup 2 is SOMETHING BIG, short of cheating or any admission. The room picks one of two outcomes: Kelsey's ultimatum again, and Wes chooses Caroline; or Kelsey ends it on the spot, furiously. Afterward Kelsey's sorority strongly dislikes Wes and Lambda Nu, a sad and comic runner that fades slowly.
+- [FWD, S4+] Sorority-dislike runner, example (user): a brother takes Wes and Caroline's drinks as "compensation" because a girl from Kelsey's house walked out on him over which fraternity it was, "because of you two."
