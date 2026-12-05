@@ -903,3 +903,20 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - They check that the digests and the ledger haven't left out anything important (character beats, lines worth calling back, objects, promises, who-knows-what, small facts), then write the season summary and correct the ledger and cast_bible.md.
   - It costs more but happens once per season. Run it at every season's end, starting with S2 after the finale.
   - For S2 this pass also builds SERIES_CANON.md for the first time. Season 1 gets the same fresh read in that first build, so the ledger starts from the episodes themselves.
+
+## S2E08 aired (season 2 finale)
+- User feedback: "Very good episode, Hannah, Dani, and Caroline moments were all great."
+
+## Showrunner note after S2E08 (S3+ direction): HANNAH AND DANI AS FRIENDS (user)
+- **Dani becomes a FULL part of Wes's ensemble.** Over time she is as close a friend to him as anybody outside Caroline and probably a few of his fraternity brothers.
+  - At first both of them keep it OCCASIONAL, not frequent, to make sure nothing happens. It grows from there.
+- **Hannah is also a good friend, but she stays a little further back.**
+  - When they are both single they still sleep together now and then.
+  - When either is seeing someone, they don't cut each other off. She just doesn't push the friendship, for two reasons:
+    1. She isn't his girlfriend, but she still doesn't love watching him with other girls.
+    2. If she were dating him, she wouldn't want his ex constantly around him, and she extends the same courtesy.
+- **Unlike Dani, Hannah does NOT get mad at Wes about his thing with Caroline while he dates other girls.**
+  - She'll give an opinion if he really wants one.
+  - Mostly she cares that he's honest with her. Consequences for honesty tend to get in the way of honesty, the way drinking tickets for calling an ambulance stop people calling. (That's an EMT's logic, and it should sound like her, in her voice.)
+  - She is the one person he can tell the truth about Caroline without paying for it.
+- This pairs with the earlier Dani notes (the anger only at girlfriends, the coffees, Hannah as the model arrangement). Dani and Hannah are two different kinds of friend and should be written as a contrast.
