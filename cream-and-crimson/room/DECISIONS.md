@@ -864,3 +864,16 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - At some point Dani presumably learns about Wes and Hannah over breaks. The room decides how and when; Hannah already asked about Dani before anything happened.
   - Dani doesn't like thinking about it. But she says it's the right way to do it: full transparency, nobody pretending it's something it isn't. That's the right way until he's not in love with somebody else.
   - It's the counter-example that proves the rule. Honest, bounded arrangements get a wince and her approval. Girlfriends he can't fully give himself to get the indictment.
+
+## Showrunner answers during the S2E08 run (user): S3/S4 shape, the major, girlfriend #2, format
+- **SEASON SHAPE, CONFIRMED.** S3 and S4 are both spring-semester 2010 seasons.
+  - S3 ends around the time Caroline becomes a full sister (initiation).
+  - S4 is the friendship no longer hidden. Its growing eyebrow-raising aspects ruin Wes's relationships. It culminates in their MUTUAL ADMISSION before they go home for summer break.
+  - Summer is S5, as already logged.
+- **THE MAJOR, REFINED.**
+  - Wes doubles up: Kelley plus a History BA, for a while.
+  - The History add is decided by the time he picks classes for next year (spring 2010 registration for fall 2010), so it lands in S3-S4.
+  - Junior year he lets go of Kelley and starts looking at Education alongside History.
+  - Teaching stays a want he mostly doesn't say aloud until then (the "Teach" garage beat in E8 is the first time it's spoken).
+- **GIRLFRIEND #2: SEVERAL ROUNDS WITH THE USER during S3 planning, before she is written.** She will be one of the most prominent characters in S3 and S4 after Wes and Caroline. The room prepares options and questions; the user shapes her. Do NOT finalize her name, house, hometown or personality without those rounds.
+- **FORMAT FOR S3: MORE CHOICES.** Raise the number of decision points per episode, including more minor and inline choices, while keeping the 8-12 majors band or modestly above it. Length stays about the same.

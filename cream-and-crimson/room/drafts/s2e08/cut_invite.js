@@ -1,0 +1,33 @@
+PART('cut_invite', {
+  title: "Group Fourteen",
+  location: "North Jordan Avenue, Bloomington · the sidewalk, in the snow, between two houses",
+  time: 'Thu Jan 7, 2010 · 6:40 PM',
+  pov: 'bernie',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "It had snowed all day. The walks on North Jordan had been shoveled in the afternoon and had snowed over since, and the whole street was girls in black coats walking on them in the wrong shoes." },
+    { t: 'p', text: "Bernie Travers counted the houses the way she counted everything, by what they had cost. This one had a new slate roof, which in Dubois County was a truck. The one before it had heated steps, and she had priced them on the way up, in round numbers, the way her father priced a dining set by turning one chair over." },
+    { t: 'p', text: "Under her coat, which was her own, she had on the navy dress again. Caroline had said it didn’t fit her. Bernie had decided to believe that, since the alternative cost more." },
+    { t: 'p', text: "At the curb Kasia stood under a streetlight with her head tipped back, taking the ring out of her nose with wet fingers. She dropped it in a contact-lens case and screwed the lid down." },
+    { t: 'p', text: "“Don’t look at me. I’m crossing a border.”" },
+    { t: 'p', text: "“Nobody’s looking at you.”" },
+    { t: 'p', text: "Meg came down the line with a clipboard and a flashlight, putting the beam on name tags like a conductor. “Fourteen. Fourteen. Fix your hem.” At the foot of every set of steps on the block sat a plastic bin, the kind you buy for sweaters." },
+    { t: 'p', text: "Ahead of them, at the top of the walk, a girl from Greenwood with a yellow scarf showing at the collar of her black coat went in under the porch light. That was Abby Rinehart, who had thanked every door she had been through since December, out loud. A girl in pearls held this one for her, and she thanked the wood." },
+    { t: 'p', text: "“She thanked the *door,*” Kasia said." },
+    { t: 'p', text: "“That’s rather sweet,” said Caroline Whitlock, without turning her head." },
+    { t: 'p', text: "Bernie had said in December that it was deranged and that she liked the girl. Both were still true." },
+    { t: 'p', text: "Caroline was in front of her, in black like everybody; the camel coat had not come back from break. This one was open at the neck, for the first time all winter, and you could tell it was on instruction, the way you could tell a hem pinned by somebody who did it for money. On a chain, outside the dress, lay two gold letters." },
+    { t: 'p', text: "Bernie looked at them a second too long." },
+    { t: 'p', text: "“Outside the dress,” Caroline said, to the porch ahead. “Where they can see who has vouched.”" },
+    { t: 'p', text: "It sounded like a quotation. Bernie did not ask whose." },
+    { t: 'p', text: "Two places back, Whitney Blanton was looking at the back of Caroline’s neck, where the chain went in under her hair, the way a person reads a price." },
+    { t: 'p', text: "Across Jordan a big porch stood dark, a snow shovel leaning on its rail, the one house on the block nobody had come back to yet." },
+    { t: 'p', text: "Bernie saw Caroline not look at it." },
+    { t: 'p', text: "Not when a car’s brights lit the front of the place like a stage. It was very well done. Bernie had grown up among people who did not look at things: the plant gate in October, the envelope from the bank face down on the hutch. She knew the kind of not looking that was easy, and the kind that cost. She did not price it. Some things you didn’t." },
+    { t: 'p', text: "“Phones,” said Meg, and held out the bin." },
+    { t: 'p', text: "Bernie’s flip went in, and Kasia’s. Caroline’s BlackBerry went in face down." },
+    { t: 'p', text: "The door opened on light and heat and singing, and the girl in pearls said, “Hi! Come in, you must be *frozen.*”" },
+    { t: 'p', text: "Bernie did not thank the door. She thought about it." }
+  ],
+  next: 'title_game'
+});

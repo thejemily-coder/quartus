@@ -1,0 +1,31 @@
+PART('buffalo', {
+  title: "Thirty to Seven",
+  location: "The Kincaid den, Carmel",
+  time: 'Sun Jan 3, 2010 · 3:20 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "In Buffalo it was snowing on the television, and the snow came sideways off a lake and crusted the tops of the numbers painted on the field. The den’s set was the big standard-definition box his father would not replace while it still turned on, and in weather it went soft at the edges, as if it could not decide between the game and something behind it." },
+    { t: 'p', text: "Teddy was on the carpet two feet from it in the foam finger. He had put it on at kickoff and would not take it off, not for lunch, not for the bathroom, which had been discussed." },
+    { t: 'p', text: "By the second half the starters were on the bench under long hooded capes, steam coming up off the heaters at their feet, sitting the way men sit at a bus stop. The score got worse by field goals. A man would run out onto the snow, kick a ball through it, and run off again, and the number at the bottom of the screen went up by three." },
+    { t: 'p', text: "“They’re *resting,*” Teddy told the set, and the room behind him. “You can’t lose if you’re resting. It doesn’t count.”" },
+    { t: 'p', text: "Six days ago, in this room, a building had booed its own bench, and their father had said to the screen that you don’t rest a thing that’s working. Now there was nothing left to protect, and the men in the capes looked warm." },
+    { t: 'p', text: "Their father watched a backup throw a pass into the snow, where it died. His hands were laced across his stomach, and he did not unlace them." },
+    { t: 'p', text: "“It’s the right call,” he said to the screen, “and nobody will ever forgive it.”" },
+    { t: 'p', text: "Somebody on the field fell down in a way that was not dangerous. He meant the bench. You could see him mean it. He was looking at the capes." },
+    { t: 'p', text: "Their mother was in the doorway with a dish towel, the way she stood for every game, not watching it. She had heard something else in it, and so had Wes; he felt the two of them hear it at the same time from opposite ends of the room. She folded the towel in half. Then in thirds." },
+    { t: 'p', text: "“Mr. Feeney is back in his office tomorrow.”" },
+    { t: 'p', text: "“I know.”" },
+    { t: 'p', text: "“I’m only saying when.”" },
+    { t: 'p', text: "Behind her, out of sight of the couch, the fourth stair creaked once, which was the stair you sat on in this house if you wanted to hear the den and not be in it. Nora did not come down." },
+    { t: 'p', text: "In the kitchen the wall phone rang. Nobody called the landline. Teddy was up and gone, finger first, and came back to the doorway with the receiver against his chest and the cord stretched behind him in a long beige line." },
+    { t: 'p', text: "“It says eight-one-two. It’s for the den.”" },
+    { t: 'p', text: "Their father took it from him like a chart and walked it back into the kitchen on its cord. “Den.” Nothing for a while. Then: “No. It’s coming sideways. You can see it on the numbers.”" },
+    { t: 'p', text: "That was all that came round the corner: a man with his free hand flat on the counter, talking about snow in Buffalo to his brother, who kept the schedule in his hat. Teddy sat back down and watched the clock on the cable box. He had had the last call at eleven words. He was going to have this one." },
+    { t: 'p', text: "The game ended while their father was still on the phone. Thirty to seven. Fourteen and two. The men in the capes walked off into a tunnel, steaming, as if they had somewhere better to be." },
+    { t: 'p', text: "When he came back to the doorway he looked at the final score without sitting down." },
+    { t: 'p', text: "“Eleven minutes,” said Teddy. “That’s a record.”" },
+    { t: 'p', text: "“It was snowing a good deal,” their father said, and went to wash a pan." }
+  ],
+  next: 'kitchen_table'
+});

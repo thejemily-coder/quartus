@@ -802,4 +802,42 @@ Standard is pilot length, **27-30k words on the path** (DECISIONS). The finale i
 
 **S2.153** Word target met at about 30,400 on the canon read (34,500 drafted). Major choices: eleven (`e7c1`–`e7c11`); minors: eight (`e7m1`–`e7m8`).
 
+### S2.E8 notes (added by the S2E08 beat sheet, `s2e08_beats.md`; where these differ from §7 E8, §5 or §6, these govern)
+
+**S2.154 (title and seal).** Public title "First Snow"; subtitle "Closed. Not dead." The sealed working title of §2 row E8 appears nowhere a player can read, and is not used as a flag name: the §7 flag for the 11:59 reply is renamed **`lastWord`** (received / hold / yet).
+
+**S2.155 (Hannah moves; the Carmel rule).** Per DECISIONS, the fourth and last dramatized night is **Fri Jan 8, 1:35 PM, her room in Forest Quad** (`forest`, heat 4), not Mon Jan 4 in Carmel. Monday keeps a short run on the Monon in which she proposes it. Afterward she sets **the Carmel rule** (`carmelRule`): Carmel only, and only when both are single. It replaces §7's "Bloomington rule." `hannahCount` 3 → **4**, final. `fridayHead` (said / after / deflect) moves `hannah.line` +1 / 0 / −1; the question is asked before, and there is no choice inside the scene. He signs Forest's guest book (`forestSigned`).
+
+**S2.156 (the minute; user's set beat).** `desk_minute`, Fri Jan 8, 6:40 PM, TIER-1, **no choice.** On arrival the desk has a day clerk and his mailbox a pink slip in Dani's hand (*SIGN FOR IT. AFTER 6.*). §7's `daniJan:'joke'` lines open the scene verbatim, then: "It's January. I said I'd tell you. I'm telling you." He signs for a minute and says three things in a package room. **Fixed lines, quoted by S3 and never paraphrased:** "You were right." / "I meant what I said to you that Sunday. I still mean it." / "It wouldn't have been fair to you to find out." / "You were right to protect yourself." / "I hate it. It sucks. But you were right." Her answer is a date (**Tue Jan 12, her 4-8 shift**; `daniTuesday`) and terms (the desk, "Hi, Carmel," slips; not her room, not the dock). `dani.trust` 15 → **16**. No name, nothing of Dec 15, no sparing, no touch; she is not angry. `cut_drawer` (280 words, outside only): she writes three of his lines on the back of the slip and files it (`daniKept`, player-only).
+
+**S2.157 (the reply and the email).** `nine2` ∈ own / counsel / withdraw, all written. On own, Ellen's one edit is a comma (`commaMoved`; "a person who is not me, " for "a person, who is not me,"), and Nora is read the four sentences before they are mailed. The envelope goes Tuesday Jan 5 on every road. The §6.2 email is read aloud for the first time on Fri Jan 8 on the Lambda Nu porch, off the back of Colin's hand (`emailRead`). On own: `insurerNotified`, `consultRoom` (Wes is wanted on Jan 25). The page does not rule between roads. `wes.exposure` does not move in E8.
+
+**S2.158 (Nora).** `noraAnswer:'said'`; `e8c1_ask` (`noraAsk`: can / want / hand). "Ask me again in the summer" is a dated promise for S5. No count of years, no "nobody asked."
+
+**S2.159 (Jim).** `jimTeach` (said / held / route): "teach" is sayable in the garage for the first time. `fatherSon` 12 → 13 on said.
+
+**S2.160 (the desk closes).** One added call (Mon Jan 4, 12:00 AM) and the last call (Wed Jan 6, from the road; `lastCall`: dry / okay / asked; on asked he hears the name "Mrs. Carrow" once, `carrowAsked`). Last words: "Whitlock." "Kincaid." She does not say "Wes" in E8. The 11:59 notice is §7's, verbatim; **it is answered by one ring** (an LG flip has no read receipts; §7's "marked read" is struck). `wes.belief` +1 on `lastWord:'yet'` only. No option in E8 moves `caroline.bond`, `tension`, `trust`, `jealous`, `paid` or `ledger`.
+
+**S2.161 (the bulb; filing).** `bulbIn`: she fits the white lamp herself on Jan 6 and reports it as a truck that did not flash. Card rule 3 yields two late choices: `filed` (Thu; text / card / none) and `lastFiled` (Fri; text / card / kept), the season's last choice. The Kappa Rho close gains one surface, a basket of telephones.
+
+**S2.162 (the lines).** Friday night: no word, no look, no call (the option "Say her name." is displayed and locked). A gloved hand on the back of her own neck for two seconds. **Kasia walks directly behind her** (§7's "two places behind" is corrected). Whitney's head turns one degree. Wes's last line of the season is "On."
+
+**S2.163 (girlfriend #2).** †Abby Rinehart is named once, by Bernie, in `cut_invite` (Thu Jan 7, First Invite), and seen once, unnamed, on Friday (a yellow scarf; "Thank you!"). Wes registers nothing. No house is given.
+
+**S2.164 (Owen).** `e8c7_owen` (`owenAsk`: plain / out / cost); `owen11:'yes'`; `owenTerms`: **Owen speaks for himself to the Dean, and Cole is asked first, by Wes, standing up.** `case.owen` set 12; `owen.trust` +1 (+2 on cost); `wes.asks` reaches 21.
+
+**S2.165 (the floor and the street).** Sully: "Eleven days" on Jan 8 (day one Dec 29); the horse is returned (`horseBack`); `sully.bond` 13. `juicePage`: Juice tears out Sully's page only. Tanner on the couch (`tannerCouch`). `brickMonday`: Brick tells Colin on Mon Jan 11 with Wes standing there. Strickland's second and last sighting is wordless (`strickSeen2`; `wes.temper` 3). `coleShovel`. `tack.bond` 13. Reid: `notTonight` (cutaway, ≤ 350 words), `reid.radar` **7**; `reidKeg`.
+
+**S2.166 (Ruth Ann).** Her reply is handed over on Tenth Street (`ruthReply`); he takes the street side and salts four steps unasked (`saltedSteps`); the number is said: nine in September, **four** now (`ruthNumber`). `ruthann.bond` stays at its stop (9).
+
+**S2.167 (a package).** Ellen mails Lincoln's stocking to Briscoe on Tue Jan 5 (`lincolnBox`); it is the thing signed for on Friday.
+
+**S2.168 (facts).** Verified: Colts at Buffalo Jan 3 (30-7, snow); Ohio State 79, Indiana 54 on Jan 6; light snow across southern and central Indiana on Thu Jan 7 (no figure on the page); the title game Jan 7 (37-21; a quarterback hurt on the first series; nobody named; no kickoff time); IU recruitment (First Invite Jan 7-8, Bid Day Mon Jan 11). Unverified and therefore off the page: any Megabus stop or time; the classes-start date is "Monday."
+
+**S2.169 [SEALED].** §10 budget spent exactly: #11 first layer (`postcardSigned`: one stamp, two lions, one word, "Bird."; no address); #13 recurs (a driveway); #3 recurs (one frame, unread); Mrs. Carrow in the flesh, no first name. #17 unused. `juneKnown` not advanced. No new plant.
+
+**S2.170 (§5.6 season outputs).** `era.gauge2` = 14 + 15 + 8 + 3 = **40** on the expected line (39 without `lastWord:'yet'`): the FAST band; ERA PACING still governs. `season2.lane` = **SAID** on own, HANDLED on counsel / withdraw. `single.shape`: `gwen`, `immy:'yes'`, `hannahCount` 4, `hannah.line` 13, `carmelRule`, `noContact:'kept'`, `daniMinute`. `wes.want` is pinned at 8: **the S3 room should widen or rebase it.**
+
+**S2.171 (counts).** Ten major choices on a path (`e8c1`–`e8c10`), one fork, six minors (`e8m1`–`e8m6`), three displayed-and-locked options. Canon read about 39,000 words, about 1,000 over §10's band by the user's leave, for the minute. Proposed next public title: "Bid Day" (the S3 room confirms).
+
 *End of the Season 2 bible. SEALED.*
