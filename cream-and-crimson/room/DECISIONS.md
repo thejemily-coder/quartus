@@ -987,3 +987,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - If the talk comes before that point, he tells Dani when it's reached.
   - Either way, Dani hears it from him, plainly, at the same moment it becomes real enough to tell Caroline (the Statement) and Hannah.
 - This supersedes "Wes does not tell Dani about Kelsey" in round 5. He tells her, at the right time.
+- **DANI'S REACTION WHEN SHE HEARS ABOUT KELSEY (user):**
+  - She is pissed off IMMEDIATELY once she understands it's a relationship, not just sleeping together.
+  - She does NOT tell him off yet. She waits until she's sure it isn't just jealousy. That is her integrity, and it sets up the three-layer anger and the Jan 8 quotes, delivered later and deliberately.
+  - In the moment she might narrow her eyes and say something like (not verbatim): "I'm going to need a minute, Carmel. Don't say anything else right now. I'll come find you."
+  - Then she DOES come find him, on her own schedule, once she has sorted the jealousy from the judgment. That conversation is the indictment.
+  - It is an echo of his "minute" on Jan 8, now hers to take.
