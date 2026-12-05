@@ -26,7 +26,7 @@ PART('late_minute', {
     { t: 'p', text: "“The desk reads anything with a staple in it. It left at five to twelve by a rule it did not write and has decided to like.”" },
     { t: 'p', text: "“The source had tables.”" },
     { t: 'p', text: "“The desk assumed furniture. With you it generally is.”" },
-    { t: 'p', text: "He was walking. He could hear his own boots on the salt, and the blower, and under the blower a girl in a parked car behind a dormitory, who had noted a minute and was not asking about it. It lay there on the line between them. It was sixty seconds long and had a time stamp at each end." },
+    { t: 'p', text: "He was walking. He could hear his own boots on the salt, and the blower, and under the blower a girl in a parked car behind a dormitory." },
     { t: 'choice', id: 'e2c5_minute', style: 'dialogue', prompt: "*12:30, missed. She has noted it and has not asked.*", options: [
       { tag: 'Desk', text: "Say why.",
         fx: { flag: { minuteWhy: 'said' } },
@@ -52,7 +52,8 @@ PART('late_minute', {
           { t: 'p', text: "“The source is learning the form. The desk finds that alarming and will get over it.”" },
           { t: 'p', text: "He laughed, out loud, on an empty street, and a porch light across the way took no notice. She let a beat go by so that he could." },
           { t: 'p', text: "“It’s a good form.”" },
-          { t: 'p', text: "“It is an excellent form. It was not designed to be used on its author.”" }
+          { t: 'p', text: "“It is an excellent form. It was not designed to be used on its author.”" },
+          { t: 'p', text: "The laugh got out of her then, short, bitten off, and the car kept it." }
         ] }
     ] },
     { t: 'p', text: "He was on Fee Lane by then, going up it under the bare trees." },
@@ -61,7 +62,7 @@ PART('late_minute', {
     { t: 'p', text: "“Did you correct it?”" },
     { t: 'p', text: "“I drank from it. It seemed the faster correction. The desk was then introduced to four people named Matt, in succession, and has retained one. And there is a dance, Kincaid, that is done entirely with the elbows. I was shown it. I was not asked to do it, and I’d like the committee thanked.”" },
     { t: 'p', text: "“Which Matt?”" },
-    { t: 'p', text: "“The one who asked what I was reading. The answer was a handbook, and he took it well.” The blower. “At five to twelve the desk looked at its watch, put down the cup with the K on it, and went down the steps by itself, on time. It has never left a party at the right time before. It found the sidewalk very well lit, and nobody on it.”" },
+    { t: 'p', text: "“The one who asked what I was reading. The answer was a handbook, and he took it well. At five to twelve the desk looked at its watch, put down the cup with the K on it, and went down the steps by itself, on time. It has never left a party at the right time before. It found the sidewalk very well lit, and nobody on it.”" },
     { t: 'p', text: "He was laughing when he came along the dock side of Briscoe. He had come that way from habit. The steel door was there with its one bulb." },
     { t: 'p', text: "He went past it. He had been nowhere overnight, and he was by himself. He walked round to the front and in under the big lamp, like a man who lived there." },
     { t: 'p', text: "The clerk at the desk was a boy he did not know, with a chemistry text and a bag of pretzels. He did not look up. The binder was shut. Wes went through the lobby and the fire door and up the north stairs to the step with the penny, and sat down on it." },
@@ -147,7 +148,7 @@ PART('late_minute', {
     { t: 'p', text: "The clasp clicked shut, and the line went." },
     { t: 'beat', text: "*21:48*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "It was the longest one since she had come back, and most of it had been the surnames of strangers. He sat a moment with the photograph still open under his thumb. Forty names. He had been asked to be a hard marker, at a quarter to one in the morning, by the hardest one he knew. He found he had liked the work." },
+    { t: 'p', text: "It was the longest one since she had come back, and most of it had been the surnames of strangers. He sat a moment with the photograph still open under his thumb. Forty names. He found he had liked the work." },
     { t: 'p', text: "He looked at the other thing then." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD)', items: [
       { from: 'kelsey', text: "this is kelsey from scoreboard :)", time: 'Sat 12:44 AM' },

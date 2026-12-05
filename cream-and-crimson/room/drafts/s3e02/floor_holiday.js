@@ -64,7 +64,7 @@ PART('floor_holiday', {
           { t: 'p', text: "“Tabled is not dead,” Lincoln said." },
           { t: 'p', text: "“No.”" },
           { t: 'p', text: "“I have read that somewhere.”" },
-          { t: 'p', text: "He had. It was on a laminated card, and the card was in the inside pocket of a coat down the hall, and the word on it was a different one. Neither of them brought that up. Lincoln squared the two sheets and laid them on the table, on top of the pizza box, face up, where a tabled thing went." }
+          { t: 'p', text: "Wes had. It was on a laminated card, and the card was in the inside pocket of a coat down the hall, and the word on it was a different one. He did not say so. Lincoln squared the two sheets and laid them on the table, on top of the pizza box, face up, where a tabled thing went." }
         ] }
     ] },
     { t: 'p', text: "In the orange chair Juice had got one eye open. It took him a while to find Wes with it." },

@@ -94,5 +94,6 @@ Episodes set `era`; engine swaps phone frame/skin accordingly.
 
 ## Meter caps by season (DECISIONS)
 - S1: 0–10 (wes.want −5…+5).
-- S2+: romance meters (`caroline.*`, `dani.*`, `hannah.*`) cap at 20; all other meters cap at 15; `wes.want` −8…+8; `wes.temperFloor` 0–5 and `wes.politics` −10…+10 unchanged. Values carry over unchanged; thresholds per season2_bible.md §5.
+- S2: romance meters (`caroline.*`, `dani.*`, `hannah.*`) cap at 20; all other meters cap at 15; `wes.want` −8…+8; `wes.temperFloor` 0–5 and `wes.politics` −10…+10 unchanged. Values carry over unchanged; thresholds per season2_bible.md §5.
+- S3: romance meters (`caroline.bond/tension/trust`, `dani.bond/trust`, `hannah.bond/line`, `kelsey.bond/trust`) cap at 30; all other 0–N meters cap at 20; `wes.want` −12…+12 (widen at S4 planning); `wes.belief` −5…+5. Per season3_bible.md §5.
 - The engine does not clamp; writers keep within caps. validate_ep.js warns when a canon run ends an episode over its cap.

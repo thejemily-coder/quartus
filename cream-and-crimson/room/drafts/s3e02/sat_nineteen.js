@@ -78,7 +78,7 @@ PART('sat_nineteen', {
           ] }
         ] }
     ] },
-    { t: 'p', text: "He had not saved the number. He looked at it for a moment, seven digits and an area code from the North Shore, and did not save it now either. Reid had kept his name on a door list until close, on the off chance a guy from across the street might want a beer, and this morning he had heard about seven straight losses at flip cup and thought it was the best news of the week. It was a hard thing to dislike a man who kept a door for you. Wes had been trying since August, on and off, and it had never once taken." },
+    { t: 'p', text: "He had not saved the number. He looked at it for a moment, seven digits and an area code from the North Shore, and did not save it now either. It was a hard thing to dislike a man who kept a door for you." },
     { t: 'p', text: "The shovel was on its nail on Jordan Avenue. He had until half past four, and he already knew he would be early." }
   ],
   next: 'dusk_porch'

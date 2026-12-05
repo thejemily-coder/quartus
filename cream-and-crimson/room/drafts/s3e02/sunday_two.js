@@ -21,7 +21,7 @@ PART('sunday_two', {
     { t: 'p', text: "“That is Miss Travers, learning the hand motions against her will. The examination is at four, in a dining room, in pencil. Forty questions and a song. The song is not graded. The desk asked.”" },
     { t: 'p', text: "“Who’d you ask?”" },
     { t: 'p', text: "“The girl who wrote it. She took it badly.”" },
-    { t: 'p', text: "He laughed, and it went up four floors of an empty stairwell on a Sunday. She waited for it to come back down." },
+    { t: 'p', text: "He laughed, and it went up four floors of an empty stairwell on a Sunday. On her end the goose laugh got out, short, and was put away again." },
     { t: 'p', text: "“What’s on it? Besides presidents.”" },
     { t: 'p', text: "“Six founders, with their home towns. The colors, with the reason for the colors, which is not a reason. A flower. And a diagram of a place setting.”" },
     { t: 'p', text: "“The fish fork.”" },

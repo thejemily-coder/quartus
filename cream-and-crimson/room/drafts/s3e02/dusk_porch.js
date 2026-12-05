@@ -17,7 +17,8 @@ PART('dusk_porch', {
     { t: 'p', text: "Colin was on the top step in the one good suit, the charcoal, with his hands in its pockets and his breath going up. He looked down at the walk, the length of it, and then at Wes at the foot of it with the shovel." },
     { t: 'p', text: "“Walk’s good,” he said. “Thank you. That’s all we need from you today, and I dislike the sentence.”" },
     { t: 'p', text: "“It’s a fair sentence.”" },
-    { t: 'p', text: "“It’s an accurate one. Those aren’t the same, and I’m aware of it.” “Accurate will do for January.”" },
+    { t: 'p', text: "“It’s an accurate one. Those aren’t the same, and I’m aware of it.”" },
+    { t: 'p', text: "“Accurate will do for January.”" },
     { t: 'p', text: "He went in. Through the storm door, for a second, there was the smell of the hall, wax and radiator and something else under them, sweet, warm, like a church on a weekday." },
     { t: 'p', text: "Tack came last. He came up the walk from the bunker side in a dark suit that fit him across the shoulders like it had been issued, with a tie knotted hard and small, and the UK cap in his hand for once instead of on his head." },
     { t: 'p', text: "He stopped at the rail. He looked at the walk, and at the square, and at Wes." },
@@ -107,7 +108,7 @@ PART('dusk_porch', {
     { t: 'p', text: "“I can’t tell you anything, Carmel. I want that understood before you ask.” Sully put two fingers on the pin. “I can tell you I didn’t fall over.”" },
     { t: 'choice', id: 'e2c8_brothers', style: 'dialogue', prompt: "*Sully and Teo, with pins on their shirts. Nineteen days.*", options: [
       { tag: 'Loyalty', text: "“Brother.”",
-        fx: { flag: { saidBrother: 'word' } },
+        fx: { flag: { saidBrother: 'word' }, log: "“Brother.” To each of them, by name." },
         blocks: [
           { t: 'if', cond: "(s['sully.bond'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'sully.bond': 1 } } } ] },
           { t: 'if', cond: "(s['teo.bond'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'teo.bond': 1 } } } ] },
@@ -116,15 +117,15 @@ PART('dusk_porch', {
           { t: 'p', text: "“You say it better than they did,” he said. “They had to read it.” Then, quickly, before anybody could make anything of that: “You’re next. I counted the chairs. There’s one they didn’t put away.”" }
         ] },
       { tag: 'Joke', text: "A joke.",
-        fx: { flag: { saidBrother: 'joke' } },
+        fx: { flag: { saidBrother: 'joke' }, log: "A pin or a punch card. Sully laughed." },
         blocks: [
-          { t: 'p', text: "“So do I salute,” Wes said, “or is it more of a curtsy.”" },
+          { t: 'p', text: "“So what do I get,” Wes said, “a pin or a punch card?”" },
           { t: 'p', text: "“It’s dues,” Teo said. “It’s mostly dues.”" },
           { t: 'p', text: "Sully laughed. It was a real one, from the bottom, the first one Wes had heard out of him since December, and it went on longer than the joke deserved and turned into a cough and came back as a laugh again. He leaned on Teo to finish it." },
           { t: 'p', text: "“He’s gonna be unbearable,” Sully said, wiping his eyes, “when it’s him.”" }
         ] },
       { tag: 'Loyalty', text: "Nothing. A hand.",
-        fx: { flag: { saidBrother: 'hand' } },
+        fx: { flag: { saidBrother: 'hand' }, log: "A hand. “Nineteen.”" },
         blocks: [
           { t: 'if', cond: "(s['sully.bond'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'sully.bond': 1 } } } ] },
           { t: 'if', cond: "(s['teo.bond'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'teo.bond': 1 } } } ] },

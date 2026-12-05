@@ -1338,13 +1338,14 @@ async function doCall(b, key, tok, owner){
   const device = deviceFor(owner, b);
   const caller = b.thread || (b.items && b.items[0] && b.items[0].from) || 'unknown';
   const lines = (b.items||[]).map(it => ({ from: it.from || caller, text: interp(it.text) }));
-  if(!state.phone.seen[key]){ state.phone.seen[key] = 1; state.phone.calls.push({ owner, thread: caller, lines, time: clockOf(sceneTimeStr()) || '', missed: !!b.missed, device }); }
+  const callClock = clockOf(b.time) || clockOf(b.items && b.items[0] && b.items[0].time) || clockOf(sceneTimeStr()) || '';
+  if(!state.phone.seen[key]){ state.phone.seen[key] = 1; state.phone.calls.push({ owner, thread: caller, lines, time: callClock, missed: !!b.missed, device }); }
   persist();
   phoneLog(b);
   closePhone(true); openPhone(device, owner);
   const scr = phoneOpen.scr; const fam = phoneOpen.fam;
   const nm = nameOf(caller);
-  scr.innerHTML = `${statusBar(fam, clockOf(sceneTimeStr()), true)}<div class="call"><div class="top"><div class="cn">${esc(nm)}</div><div class="cs">${b.missed ? 'Missed call' : (fam === 'ios' ? 'mobile' : 'Incoming call')}</div></div><div class="av">${esc(initials(nm))}</div><div class="lines"></div><div class="bot"></div></div>`;
+  scr.innerHTML = `${statusBar(fam, callClock, true)}<div class="call"><div class="top"><div class="cn">${esc(nm)}</div><div class="cs">${b.missed ? 'Missed call' : (fam === 'ios' ? 'mobile' : 'Incoming call')}</div></div><div class="av">${esc(initials(nm))}</div><div class="lines"></div><div class="bot"></div></div>`;
   const bot = scr.querySelector('.bot'), lns = scr.querySelector('.lines'), cs = scr.querySelector('.cs');
   if(b.missed){
     await new Promise(r=>{ bot.innerHTML = `<button class="cbtn red" style="flex:1">OK</button>`; bot.firstChild.onclick = r; phoneKey = e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); r(); } }; phoneControls([{label:'Put the phone away', primary:true, fn:r}]); });

@@ -88,7 +88,7 @@ PART('dani_monday', {
     { t: 'p', text: "“He ain’t told nobody. He took a shirt to the cleaners. My dad don’t own a thing that goes to the cleaners. Gina found the ticket in the truck.” She put the two fingers down. “I don’t know what it’s for. I ain’t askin’. He’s tellin’ nobody, so I’m tellin’ nobody. And you’re nobody, so.”" },
     { t: 'p', text: "“Thanks.”" },
     { t: 'p', text: "“Don’t mention it. I mean that. Don’t.”" },
-    { t: 'p', text: "He would not. It was a year since Gary Works, almost to the week. She had not said that, and she had not needed to. He stood on the lobby side with one glove on and held it for her, which was all the job there was." },
+    { t: 'p', text: "He would not. It was a year since Gary Works, almost to the week. He stood on the lobby side with one glove on and held it for her." },
     { t: 'p', text: "She squared the packet." },
     { t: 'p', text: "“So what’d yous do. Long weekend.”" },
     { t: 'choice', id: 'e2c11_dani', style: 'dialogue', prompt: "*She is asking like a regular person.*", options: [
@@ -105,7 +105,7 @@ PART('dani_monday', {
           { t: 'p', text: "“It’s a *cup,* Carmel.”" },
           { t: 'p', text: "She did not ask who he had lost to. She had never asked for a name at this desk, and she did not start. She wiped under one eye with a knuckle and pulled the packet back under the lamp." },
           { t: 'p', text: "“Somebody’s havin’ a good semester,” she said, to Mr. Pike." },
-          { t: 'p', text: "It was not a question. He listened for an edge on it, and there was none. She was glad, and she was busy. That was the order they came in." }
+          { t: 'p', text: "It was not a question. She was glad, and she was busy. That was the order they came in." }
         ] },
       { tag: 'Dani', text: "Say nothing of it.",
         fx: { flag: { daniExchange: 'nothing' }, log: "Told Dani it was a quiet one." },

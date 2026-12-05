@@ -5,7 +5,7 @@
 PART('lambda_walk', {
   title: "The Square",
   location: "The Lambda Nu walk · North Jordan Avenue",
-  time: 'Fri Jan 15, 2010 · 11:52 PM',
+  time: 'Fri Jan 15, 2010 · 11:58 PM',
   pov: 'wes',
   heat: 2,
   blocks: [
@@ -37,12 +37,12 @@ PART('lambda_walk', {
         blocks: [
           { t: 'p', text: "“Careful.”" },
           { t: 'p', text: "She looked up at him quickly." },
-          { t: 'p', text: "“…Somebody said that to me. Right here.” She studied him for a second, as she had studied the Lambda Nu line. “It wasn’t you. You’d have been taller.” She looked down at what she was standing on. “I’ve fallen here before.”" }
+          { t: 'p', text: "“…Somebody said that to me. Right here.” She studied him for a second, as she had studied the Lambda Nu line, and gave it up. She looked down at what she was standing on. “I’ve fallen here before.”" }
         ] }
     ] },
     { t: 'p', text: "“When?”" },
     { t: 'p', text: "“Last week. Friday. We were all in a line and I went down on a knee, and some guy on the porch said ‘Careful.’”" },
-    { t: 'p', text: "She looked at the porch. Drew was holding a cup up to the light to see whether it counted. She looked at Wes. He watched her get right up to the edge of working something out, and decide not to. It meant nothing to him. On ice, half that house said “Careful.” It was most of what they said to each other from December to March." },
+    { t: 'p', text: "She looked at the porch. Drew was holding a cup up to the light to see whether it counted. She looked at Wes." },
     { t: 'p', text: "“This is a really bad sidewalk, bud.”" },
     { t: 'p', text: "“It’s one square.”" },
     { t: 'p', text: "“It’s *my* square, apparently.”" },

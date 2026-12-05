@@ -49,7 +49,7 @@ PART('monday_call', {
     { t: 'p', text: "“She bowed. It was the best thing anybody did all evening.” The ventilator cycled. “Next Sunday is the staircase. Every composite, every face, by year. The desk is to dust what it is to memorize. It is the only efficient thing that house has ever done.”" },
     { t: 'p', text: "He laughed. It got away from him and went up the well, and on five a door opened to see what it was, and shut again. She let the beat go by." },
     { t: 'p', text: "“And the source. Four days. One item; the desk is still rationing.”" },
-    { t: 'p', text: "Four days. He had them. There had been a staircase, and a square of sidewalk, and a side door with a light over it. There had been a Sunday that ran long. He turned them over. He found that he did not have a word for what they came to, and the desk was a place where you brought the word." },
+    { t: 'p', text: "Four days. He had them. There had been a staircase, and a square of sidewalk, and a side door with a light over it. There had been a Sunday that ran long." },
     { t: 'choice', id: 'e2c13_weekend', style: 'dialogue', prompt: "*Four days. One item.*", options: [
       { tag: 'Desk', text: "The porch at dusk.",
         fx: { flag: { monRecord: 'porch' }, log: "Monday. Twelve minutes and a duster." },
@@ -121,7 +121,7 @@ PART('monday_call', {
       { text: "“Statement.”", cond: "false",
         lockedHint: "There is nothing to state. A kiss and a Sunday are not a status. When it is one, the desk will have it first." }
     ] },
-    { t: 'p', text: "She did not ask for a second item. He did not offer one. Everything he had given her was so. It generally was, with her, and it had never once been work." },
+    { t: 'p', text: "She did not ask for a second item. He did not offer one." },
     { t: 'if', cond: "f.minuteWhy === 'said'", then: [
       { t: 'p', text: "“The desk has had no further scores reported,” she said. “It assumes there were none or that they were worse.”" },
       { t: 'p', text: "“No comment.”" },

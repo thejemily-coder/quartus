@@ -11,10 +11,10 @@ PART('bunker_colts', {
   heat: 0,
   blocks: [
     { t: 'p', text: "The bunker had a door of its own. It was round the side of the house, three concrete steps down, painted green a long time ago. Wes knocked, because it was a door. From inside Tack said “It’s open, Catcher, it’s a basement,” and he went in." },
-    { t: 'p', text: "It was the room it had been in December. The cot was made so tight a coin would have come off it with interest, the Army blanket folded at its foot. The television sat on a milk crate, a set older than the pledges, with rabbit ears. On the hot plate there was a pot of chili that had been going, by the smell of it, since noon." },
+    { t: 'p', text: "It was the room it had been in December. The cot was made so tight a coin would have come off it with interest, the Army blanket folded at its foot. The television sat on a milk crate, a set older than the pledges, with rabbit ears and a gray converter box taped on top. On the hot plate there was a pot of chili that had been going, by the smell of it, since noon." },
     { t: 'p', text: "Tack had his jacket off and his tie off and his sleeves rolled to the elbow, and he was on the one chair with a bowl in his lap. He had done his part upstairs. He had left the eating to Colin." },
     { t: 'p', text: "“Bowls are on the shelf,” he said. “Spoon’s in the drawer. There’s one spoon. Wash it after.”" },
-    { t: 'p', text: "Wes got a bowl and the spoon and sat on an upturned bucket by the cot, because the cot was not for sitting on, and they watched the Colts kick off to Baltimore at a quarter past eight." },
+    { t: 'p', text: "Wes got a bowl and the spoon and sat on an upturned bucket by the cot, because the cot was not for sitting on, and they watched the kickoff at a quarter past eight." },
     { t: 'p', text: "Overhead, through the floor, thirty men in ties were sitting down to dinner. Now and then the room laughed at something, a long way off, like weather in another county." },
     { t: 'card', kind: 'time', text: "8:31 PM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD)', items: [
@@ -80,7 +80,7 @@ PART('bunker_colts', {
     ] },
     { t: 'p', text: "He took it on the bottom step by the green door." },
     { t: 'p', text: "“Hey, bud.”" },
-    { t: 'p', text: "He heard himself say it. The word went out of his mouth and came back with somebody else on it: a girl at the end of a long table with a cup upside down under one finger, tipping her head. *Oh, bud.* It had been his first. It was his brother’s. It was, apparently, also hers now, and he did not mind sharing it, and he noticed that he did not mind." },
+    { t: 'p', text: "He heard himself say it. The word went out of his mouth and came back with somebody else on it: a girl at the end of a long table with a cup upside down under one finger, tipping her head. *Oh, bud.*" },
     { t: 'p', text: "“TWENTY TO THREE,” Teddy said. He had been allowed up. He was using the voice of a person who had been allowed up and intended to get his money’s worth out of it. “Dad said ‘Hm’ *four times.* That’s the most he’s ever said it. Mom counted. I counted. We got the same number.”" },
     { t: 'choice', id: 'e2m6_teddy', style: 'dialogue', prompt: "*Teddy, allowed up. Twenty to three.*", options: [
       { tag: 'Ask', text: "“Who’ve they got next?”", noSend: true,
@@ -109,8 +109,8 @@ PART('bunker_colts', {
           { t: 'p', text: "Teddy thought about it. “Okay,” he said, and went, or at least said goodnight." }
         ] }
     ] },
-    { t: 'p', text: "When he came back in, Sully was asleep on his bucket with his back against the wall and the can still in his hand, upright, not a drop spilled, and Teo was taking the can out of his hand with great care, like a man defusing a bomb. Tack was washing the spoon." },
-    { t: 'p', text: "It was warm in there. It was warm in the whole house, it seemed to him, even through the floor, even with the furnace the way it was. They had initiated a class over his head tonight, and he had eaten their chicken in a basement and watched a football game with a man who said one syllable at a time, and nobody had been sorry for him once all evening. He had not been sorry for himself either. He looked for it, honestly, and there was nothing there to find." },
+    { t: 'p', text: "When he came back in, Sully was asleep on his bucket with his back against the wall and the can still in his hand, upright, not a drop spilled, and Teo was taking the can out of his hand with great care, the way you lift a cat off a keyboard. Tack was washing the spoon." },
+    { t: 'p', text: "It was warm in there. It was warm in the whole house, it seemed to him, even through the floor, even with the furnace the way it was. They had initiated a class over his head tonight, and he had eaten their chicken in a basement and watched a football game with a man who said one syllable at a time, and nobody had been sorry for him once all evening." },
     { t: 'p', text: "At half past eleven he went out by the bunker door. Tack said, without turning round, “Watch check.”" },
     { t: 'p', text: "“On.”" },
     { t: 'card', kind: 'time', text: "11:38 PM" },

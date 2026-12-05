@@ -58,7 +58,7 @@ PART('cold_open', {
           { t: 'p', text: "Dell put it on him in the end, kneeling, talking to him in a low and reasonable voice about sky blue. Herman B allowed it, as he allowed most things." }
         ] }
     ] },
-    { t: 'p', text: "Sully came in the side door with a sleeve of red cups as long as his arm, held across his body like a rifle. He had turned eighteen at 5:15 that morning, in lower case, and Wes had sent the number back." },
+    { t: 'p', text: "Sully came in the side door with a sleeve of red cups as long as his arm, held across his body like a rifle. Sully’s number that morning had been eighteen. It had come at 5:15, lower-case, with a period, and Wes had sent it back the same way." },
     { t: 'p', text: "He set the sleeve on the long table. He took one cup off the top and put it aside at the end, by itself, and took a can of Vernors out of his coat pocket and stood it inside the cup, and left them there together like a reserved sign." },
     { t: 'p', text: "Nobody said anything about that either. Teo did not log it. Wes saw him decide not to." },
     { t: 'card', kind: 'time', text: "4:50 PM" },
@@ -73,7 +73,7 @@ PART('cold_open', {
     { t: 'p', text: "“Good or bad.”" },
     { t: 'p', text: "“It’s usually both.”" },
     { t: 'set', fx: { flag: { q9Silence: true } } },
-    { t: 'p', text: "He put the card in the folder on his knee, beside a small gray telephone that was not his, and held the folder shut with his hand." },
+    { t: 'p', text: "Colin put the card in the folder on his knee, beside the house’s gray cordless, which he had carried out with him, and held the folder shut with his hand." },
     { t: 'p', text: "Brick came round the side of the house from the lot with a cardboard box in both arms. It was full of white candles, standing up in it on end like a box of chalk, for the last night of a week that Wes did not know the hours of. He went up the steps between them. He nodded at Wes, one inch, going by. He did not stop, and the storm door banged once behind him." },
     { t: 'p', text: "Colin looked at the walk instead, end to end, the way a man looks at a thing he can do something about. “Come in,” he said. “There’s a tablecloth situation.”" },
     { t: 'card', kind: 'time', text: "6:10 PM" },
