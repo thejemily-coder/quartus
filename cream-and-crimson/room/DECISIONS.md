@@ -1008,3 +1008,15 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Ruth Ann on Kelsey:** the room decides, within the Ruth Ann build.
 - **Caroline's pledgeship difficulty:** the room decides, against the sealed plan.
 - **HANNAH IN S3: A FEW REAL SCENES.** Two or three across the season, in person (she's at IU, in Forest): the Kelsey telling, maybe an EMT moment, and a check-in where she gives her honest, non-punishing read. Otherwise texts. The Carmel rule holds: nothing physical in Bloomington, and nothing at all while Wes is with Kelsey (CHEATING RULE).
+### S3 PLANNING: ROUND 9 (user)
+- **THE NIGHTLY CALLS CONTINUE while Wes dates Kelsey.**
+  - The timing shifts around Reid and Kelsey. It isn't always the same hour.
+  - KELSEY KNOWS ABOUT THE CALLS BUT NOT THAT THEY'RE EVERY NIGHT. From meeting Caroline, her read is, rather accurately, that Caroline is high-strung and stressed under the polish. With the study group, it's completely believable to her that Caroline would be calling about schoolwork in the middle of the night. She trusts Wes, and since Caroline is lavaliered to Reid, she sees nothing to worry about.
+  - THE TURN:
+    - As the public friendship grows after initiation, Wes and Kelsey are spending more and more nights together as they get closer and pledgeship eases.
+    - So Kelsey notices more of the calls exactly as her suspicion and unease are growing. The calls are one of the things that SHARPEN.
+    - Sample register (not verbatim): "Wait, how often does she call you exactly?"; "Nobody can be stressed out at midnight every single night, that's psychotic, she'd have a breakdown and end up in a mental hospital."; "Does Reid know how often you two talk?"
+  - Wes isn't lying. Kelsey knows the calls exist; she just doesn't know how many. The honesty gap is in the frequency, and it lands later.
+- **ABEYANCE RESOLVES IN S3: WES IS INITIATED.** He's back on track as a pledge and becomes a full brother BEFORE Kelsey, Bernie, Caroline, Whitney and the rest become sisters. The room reconciles the Jan 25 consultant meeting, the insurer, the nine2 letter and the sealed house track with this outcome without surfacing anything sealed.
+- **VALENTINE'S DAY, WES AND KELSEY:** something GOOFY AND EARNEST. A homemade, slightly ridiculous date that is very them. The room invents it.
+- **CO-REC VOLLEYBALL:** Kelsey drafts Wes onto a co-rec intramural team. He's mediocre, and she trash-talks him lovingly. It's a runner for the season.
