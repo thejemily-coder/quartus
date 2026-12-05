@@ -950,3 +950,20 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **S3 has 10 EPISODES** (like S1), running from Bid Day, Mon Jan 11, 2010, to about Caroline's initiation (late Feb or early March). Room for more ensemble and more of Kelsey's beginning. With the S3 format rule (more choices per episode) on top.
 - **Sully's recovery in S3:** the room decides what's truest to him.
 - **The History major:** Wes tells BOTH PARENTS AT THE TABLE, in a planned, nervous announcement at a family dinner. It happens by the time he registers for fall 2010 classes. If registration falls in April, this is S4; the room places it.
+### S3 PLANNING: ROUND 5 (user)
+- **Pledgeship calls: NIGHTLY, IN SECRET.** Shorter, from a stairwell or a car. He is her secret lifeline.
+- **S3 TONE: LIGHTER AND WARMER than S2.** New love, fun, spring coming, more laughs, with real stakes underneath.
+- **S3 finale hook:** the room decides, around Caroline's initiation.
+- **HOW CAROLINE LEARNS ABOUT KELSEY (user):**
+  - After the second or third time he and Kelsey have spent time together, each time with some physicality, Wes tells her in the STATEMENT FORM. To the effect of: "Statement. The source has been seeing someone. The source has at this time made no determination as to the status of the source and the third party, but can provide corrections as frequently or infrequently as the desk prefers."
+  - That's the user's intent, not verbatim; write it in the desk's register. Her reply is the room's call.
+- **HANNAH:** Wes tells her too, as part of their honesty arrangement. He feels a little weird doing it, since they aren't anything. Per the Hannah note, she wants the honesty and doesn't punish it.
+- **DANI:** Wes does NOT tell her, at least not before the period when Dani makes her planned remark about him coming in the BACK WAY, so she doesn't have to see him after his hookups.
+  - She works the Briscoe desk. That "back way" line is a user-planned Dani beat. It is not on the page yet; the room places it in S3 as Dani's own idea, said in her voice, half joke and half real.
+- **KELSEY: AS EARLY AS POSSIBLE (user; amends the "late January" timing).**
+  - Wes and Kelsey MEET AND KISS the first possible weekend after Bid Day: the weekend of Fri Jan 15 - Sun Jan 17, 2010, at the Lambda Nu exchange with her house's new pledges (she beats him at the game). That gives the relationship the longest runway.
+  - They are dating by Valentine's Day and sleep together around Feb 14, as already logged.
+- **IMMY, AMENDED:**
+  - If needed, Wes can hook up with Immy once or twice in the early, pre-exclusive stretch with Kelsey (before they are a couple; the CHEATING RULE still forbids anything once they're exclusive).
+  - Their LONGER FLING WAITS for a later single window. The room places it against the Ruth Ann, Whitney and girlfriend #3 sequencing.
+  - This supersedes "the Immy thing is over a few weeks into January."
