@@ -1084,3 +1084,15 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Before her, Caroline never schemes; Kelsey's end is the friendship itself, per GIRLFRIEND #2.
   - The room places her (girlfriend #3 or #4, or later) against the sealed plan and ERA PACING, and decides how Caroline does it.
 - **Lindsay in S4, when her house turns on Wes:** it costs her NOTHING OUTWARD. The house rallies around Kelsey and doesn't blame Lindsay. Her cost is private guilt, which feeds her anger at Wes.
+### S4 DIRECTION: THE TWO KELSEY BREAKUPS, DEFINED (user; supersedes the "(a) ultimatum / (b) furious" options in "KELSEY: THE MAKE-UP TALK AND BREAKUP 2")
+- **BREAKUP 1 (late March): PUBLIC PROOF sets it off.**
+  - A photo, a Formspring post, a brother's toast or similar makes it look to everyone like Wes and Caroline are together. Kelsey is humiliated in front of her house.
+  - Afterward she gives him the ULTIMATUM, and he refuses. She leaves sobbing. (Then Caroline's secret relief, which Wes clocks and calls out, per GIRLFRIEND #2.)
+- **BREAKUP 2 (early April): THE COMBINATION.**
+  1. Caroline has a real crisis (a really bad night: family, Reid, the house or similar; the room picks it against the sealed plan) on a night that matters to Kelsey, and Wes CHOOSES CAROLINE'S CRISIS. That upsets Kelsey enormously, and she's in tears over it.
+  2. Lindsay talks her down that night, enough that Kelsey goes to Wes's dorm the NEXT MORNING to talk to him.
+  3. CAROLINE IS THERE, fully clothed. She stayed with him after the really bad night that was the emergency. Nothing happened.
+  4. Kelsey, usually loud and emotional, tells him QUIETLY that they're done, for good, and leaves, ignoring his protests.
+  - Lindsay's role is the sting: she talked Kelsey into going. That feeds her private guilt and her anger at Wes (S4 ADDITIONS; S3 ROUND 13).
+- **GIRLFRIEND #3: shape her in ROUNDS with the user, like Kelsey,** when S4 planning starts. Don't finalize her before then.
+- **THE S4 ADMISSION (finals week, early May 2010):** at S4 planning the room PITCHES SEVERAL OPTIONS (who speaks first, where, what's said) for the user to pick from or combine. Don't lock it before then.
