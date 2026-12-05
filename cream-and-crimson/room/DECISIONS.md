@@ -993,3 +993,14 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - In the moment she might narrow her eyes and say something like (not verbatim): "I'm going to need a minute, Carmel. Don't say anything else right now. I'll come find you."
   - Then she DOES come find him, on her own schedule, once she has sorted the jealousy from the judgment. That conversation is the indictment.
   - It is an echo of his "minute" on Jan 8, now hers to take.
+### S3 PLANNING: ROUND 7 (user)
+- **Kelsey meets Caroline:** the room decides where and how. Choose the meeting that best sets up the later jealousy; Caroline is genuinely warm.
+- **WES TELLS KELSEY ABOUT HANNAH EARLY,** when they become exclusive, plainly: "You should know about Hannah."
+  - He's clear that he and Hannah aren't anything but exes, and that it had already stopped. There's nothing to worry about; he just didn't want Kelsey blindsided.
+  - Kelsey handles it well, and her trust in him goes up.
+- **DANI:** he tells Kelsey about Dani too, as the girl he dated last semester; it didn't work out.
+  - This comes less immediately than Hannah. Honesty is his instinct, but he has to think through how to phrase it, because he does NOT want to start things off carrying the same worry Dani had (Caroline). So he doesn't volunteer WHY it ended.
+  - The trust he built by telling her about Hannah keeps Kelsey from being suspicious about Dani.
+  - Dramatic irony: the one thing he edits is the thing that ends them. Don't wink at it.
+- **Super Bowl XLIV** (Sun Feb 7, 2010; the Colts lose to the Saints): the room decides where Wes watches it.
+- **MEET THE PARENTS, BOTH WAYS, BOTH IN S3.** Wes meets Kelsey's family, and she meets the Kincaids, before the S3 finale, so the S4 breakups cost both families. This stays consistent with her brothers treating him like family by early March.
