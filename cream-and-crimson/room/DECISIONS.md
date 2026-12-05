@@ -860,3 +860,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Dani eventually learns that Caroline and Wes are sleeping together while Caroline is still with Reid. The user suggests Caroline is "likely engaged at that point?" and leaves it as a question; THE ROOM DECIDES the timing against the sealed plan and does not confirm it to the user.
   - Dani is furious ON WES'S BEHALF. She doesn't doubt that Caroline's feelings for Wes are real. She believes that, whatever Caroline means, Caroline is stringing him along and will happily keep doing it after she has married Reid, and that Caroline is never going to do anything but hurt him.
   - This is Dani's point of view, not the narrator's verdict. The room reconciles it with leads §10 and the sealed track and keeps their resolution sealed.
+- **Worked example (user): Dani on Hannah.**
+  - At some point Dani presumably learns about Wes and Hannah over breaks. The room decides how and when; Hannah already asked about Dani before anything happened.
+  - Dani doesn't like thinking about it. But she says it's the right way to do it: full transparency, nobody pretending it's something it isn't. That's the right way until he's not in love with somebody else.
+  - It's the counter-example that proves the rule. Honest, bounded arrangements get a wince and her approval. Girlfriends he can't fully give himself to get the indictment.
