@@ -483,3 +483,16 @@ Rule: the page wins over digests; digests win over bibles; DECISIONS wins over a
 - [FWD, S4+] Sorority-dislike runner, example (user): a brother takes Wes and Caroline's drinks as "compensation" because a girl from Kelsey's house walked out on him over which fraternity it was, "because of you two."
 - [FWD, S4] Lindsay Arnett (IU senior) defends Wes and Caroline to Kelsey while Kelsey spirals. After breakup 2 she feels awful and is nearly as angry at and disgusted with Wes as Kelsey is.
 - [FWD, S4] In the make-up talk Wes tells Kelsey that if he had wanted Caroline he would have been with her, not Kelsey, and that he loves Kelsey. Only the love is true. He knows it's a lie as he says it, and it torments him. It's his first knowing big lie to someone he loves, and where the S3 "I'm past it" belief breaks.
+
+### S3 bible facts (added at S3 start; see season3_bible.md, sealed)
+- **Kelsey Mae Arnett†** (Franklin, IN; Alpha Delta Tau†, "A-D-Tau"/"the Taus", Third Street, sky blue and yellow, the sunflower). Elementary ed; volleyball; Pell grant and a house scholarship. She is not defensive about money and is touched when Wes spends on her. Parents Rick† and Pam†. Birth order: Travis† (wife Amber†; children Brody† and Kenzie†), Cody†, Lindsay†, Tyler†, Kelsey. Roommate and pledge sister Bree Novak† (Fort Wayne; setter; a Civic).
+- **Lindsay Arnett†:** IU senior, an A-D-Tau living out of the house. She vets Wes in her off-campus kitchen on Fri Jan 29, 2010.
+- **Planned S3 dates (bible):**
+  - Kelsey meets Wes Fri Jan 15 (flip cup).
+  - Wes meets the Arnetts on Super Bowl Sunday, Feb 7, in Franklin.
+  - Tack is revealed as Wes's Big Thu Feb 18 (bunker); Wes is initiated Fri Feb 19.
+  - "I love you": Sat Feb 20, on the Arnetts' porch; she says it first.
+  - The Kincaid Sunday dinner and the History announcement are Sun Feb 28, with Kelsey at the table.
+  - Kelsey's house initiates Mar 5; Kappa Rho initiates Mar 6.
+  - The finale ends on Wes's 19th birthday, Tue Mar 9.
+  - These are [PENDING PLAYER] until aired.

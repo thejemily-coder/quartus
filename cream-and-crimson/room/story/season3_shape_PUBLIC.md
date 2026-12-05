@@ -72,7 +72,7 @@ You will not be told more than Wes is. Sometimes you will be shown a little more
 | Mon Feb 15 | The record snow |
 | Fri Feb 19 | A date one house has circled |
 | Sun Feb 21 | A championship, of a kind |
-| Sat-Sun Feb 27-28 | A weekend in Carmel; the Olympic hockey final |
+| Sun Feb 28 | A Sunday in Carmel; the Olympic hockey final |
 | Mon Mar 1 | The last week before two circled dates |
 | Fri-Sat Mar 5-6 | The two circled dates; the last home game |
 | Tue Mar 9 | A birthday |
