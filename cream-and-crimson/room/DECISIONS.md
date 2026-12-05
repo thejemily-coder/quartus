@@ -1104,3 +1104,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Wes KNOWS that isn't true: he saw and heard plainly from Caroline that she was relieved.
   - Play it as Reid being kind, confident and oblivious, in the established "wonderful about it" register.
   - Wes holds two things he can't say: Caroline's relief, and what Caroline told Reid. (Reconcile with the sealed Reid track; nothing sealed surfaces.)
+- **BREAKUP 2 BECOMES A GREEK ROW ISSUE (user; late S4, carrying into the sophomore seasons for a while).**
+  - The second breakup, again over Wes and Caroline, becomes a major social issue.
+  - REID'S FRATERNITY (Zeta Chi) and CAROLINE'S SORORITY basically OSTRACIZE Kelsey's sorority (Alpha Delta Tau) and push other houses to do the same, for "lying" about two of their prominent members (Caroline, and Reid by extension).
+  - Not every house joins, but it's a major matter for IFC and Panhellenic: exchanges dropped, philanthropy events boycotted or split, council meetings, pairings for Greek Week and similar.
+  - Layer it with the existing runner: A-D-Tau already hates Wes and Lambda Nu. Now the powerful houses close ranks around Caroline against A-D-Tau. Kelsey, who told the truth about what she saw, is punished for it publicly.
+  - Wes is in the worst seat. He knows nothing physical happened and knows he couldn't honestly say nothing is there; his own house is caught between.
+  - Lindsay, a senior in that house, watches her sister's house pay for her vouching. That's private guilt, per S3 ROUND 13.
+  - The room decides how Caroline handles being the cause: whether she stops it, can't, or lets it run (against the sealed plan), and how the ostracism fades.
