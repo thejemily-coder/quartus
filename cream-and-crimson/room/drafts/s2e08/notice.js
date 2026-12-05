@@ -12,7 +12,7 @@ PART('notice', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Notice: The desk closes at midnight and reopens on Bid Day, by order of people who have never read it. Corrections will accumulate. The desk regrets the schedule.", time: 'Wed 11:59 PM' }
     ] },
-    { t: 'p', text: "The desk had never regretted anything. It had said so since September, at the foot of nearly everything it ran, in the same five words. *We do not regret the error.* He had the form by heart, and this was not the form." },
+    { t: 'p', text: "The desk had stopped regretting things in December. Since then it had said so at the foot of nearly everything it ran, in the same six words. *We do not regret the error.* He had the form by heart, and this was not the form." },
     { t: 'p', text: "He read the last sentence twice. That was once more than he read things." },
     { t: 'p', text: "The second hand was past the six." },
     { t: 'choice', id: 'e8c5_last', style: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', time: 'Wed 11:59 PM', prompt: "*One minute. One reply.*", options: [

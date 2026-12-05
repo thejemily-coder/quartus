@@ -9,7 +9,7 @@ PART('buffalo', {
     { t: 'p', text: "Teddy was on the carpet two feet from it in the foam finger. He had put it on at kickoff and would not take it off, not for lunch, not for the bathroom, which had been discussed." },
     { t: 'p', text: "By the second half the starters were on the bench under long hooded capes, steam coming up off the heaters at their feet, sitting the way men sit at a bus stop. The score got worse by field goals. A man would run out onto the snow, kick a ball through it, and run off again, and the number at the bottom of the screen went up by three." },
     { t: 'p', text: "“They’re *resting,*” Teddy told the set, and the room behind him. “You can’t lose if you’re resting. It doesn’t count.”" },
-    { t: 'p', text: "Six days ago, in this room, a building had booed its own bench, and their father had said to the screen that you don’t rest a thing that’s working. Now there was nothing left to protect, and the men in the capes looked warm." },
+    { t: 'p', text: "A week ago, in this room, a building had booed its own bench, and their father had said to the screen that you don’t rest a thing that’s working. Now there was nothing left to protect, and the men in the capes looked warm." },
     { t: 'p', text: "Their father watched a backup throw a pass into the snow, where it died. His hands were laced across his stomach, and he did not unlace them." },
     { t: 'p', text: "“It’s the right call,” he said to the screen, “and nobody will ever forgive it.”" },
     { t: 'p', text: "Somebody on the field fell down in a way that was not dangerous. He meant the bench. You could see him mean it. He was looking at the capes." },

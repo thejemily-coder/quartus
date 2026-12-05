@@ -47,7 +47,7 @@ PART('road_south', {
     { t: 'p', text: "“There is a Michael in this song,” Lincoln said. “Something happens to him in the snow. I did not choose it for this reason. I want this on the record.”" },
     { t: 'p', text: "“Which record?”" },
     { t: 'p', text: "“A general one.”" },
-    { t: 'p', text: "The hills came in close. The road went down through cuts in the limestone, pale faces layered like something sliced with a saw, and the snow lay along every ledge in a thin white line, one over another, all the way up." },
+    { t: 'p', text: "The hills came in close. The road went down through cuts of gray stone, pale faces layered like something sliced with a saw, and the snow lay along every ledge in a thin white line, one over another, all the way up." },
     { t: 'p', text: "Wes drove the limit. The needle sat on it. *4. DRIVE THE LIMIT. A WITNESS IS ON FILE.* The witness was in the passenger seat with two rice cookers on his knees, singing the part of the round he had learned, a half-beat behind." },
     { t: 'p', text: "At the top of the last hill Bloomington came up out of the white, low and gray over the trees, the way it had come up in August, when he did not know anyone in it. He knew some people in it now. One of them had lost a stapler." }
   ],

@@ -14,7 +14,7 @@ PART('title_game', {
     { t: 'p', text: "“That arm’s asleep,” he said. “He’s not coming back.”" },
     { t: 'p', text: "“They said he’s getting looked at.”" },
     { t: 'p', text: "“He’s being looked at by people who want him back. I’m telling you what the arm wants.”" },
-    { t: 'p', text: "He sat back. The arm did what it wanted. A freshman went in, who in May had been in high school, and ninety thousand people watched him find out how big the place was." },
+    { t: 'p', text: "He sat back. The arm did what it wanted. A freshman went in, who had hardly thrown a pass that mattered all year, and ninety thousand people watched him find out how big the place was." },
     { t: 'p', text: "“That poor kid,” said their mother, from the doorway. She did not watch games. She watched whoever had to stand in them." },
     { t: 'p', text: "Wes was at the end of the couch. The phone was on the arm of it, face up, where it had lain since the twentieth, wherever he set it down." },
     { t: 'p', text: "His mother had a stack of pie plates against her hip, glass ones, back from the basement with Christmas. She counted them a second time with one finger." },

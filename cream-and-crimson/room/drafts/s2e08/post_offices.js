@@ -40,7 +40,7 @@ PART('post_offices', {
     { t: 'card', kind: 'location', text: "LAKE FOREST · 9:20 AM, CENTRAL" },
     { t: 'p', text: "It was the same minute. It was the fifth of the month." },
     { t: 'p', text: "The queue was two. A man in a loden coat was sending a parcel to Florida and telling the clerk about Florida. Behind him stood a girl in a camel coat with her gloves on and nothing in her hands. She stood exactly on the line painted on the floor. Along one wall the brass boxes ran in rows, each with its small window, and a radiator knocked under them like someone wanting to be let in." },
-    { t: 'p', text: "“Eighty,” the man said. “My daughter says *eighty* to me on the telephone like it’s something she did.”" },
+    { t: 'p', text: "“Cold,” the man said. “My daughter says *cold* to me on the telephone from Naples like it’s something she did.”" },
     { t: 'p', text: "“Yes, sir.”" },
     { t: 'p', text: "“I’m sending her a sweater. Out of spite.”" },
     { t: 'p', text: "The girl in the camel coat did not smile at that. It was the kind of thing she smiled at. She was looking at the clerk’s hands, and the sheet of stamps under them, and she went on looking there while a sweater was weighed and insured and sent south." },
@@ -55,10 +55,10 @@ PART('post_offices', {
     { t: 'p', text: "It had been blank every month." },
 
     { t: 'card', kind: 'location', text: "CARMEL" },
-    { t: 'p', text: "“Print your return address on the front of that. Not the back. The back’s theirs.”" },
+    { t: 'p', text: "“Your name and address on the back of that, where it says. The front’s theirs.”" },
     { t: 'p', text: "The pen was on a chain. The chain had been cut for a shorter counter, and he had to bring the card to the pen. He printed his street, and the town, and the five numbers after it. He used the capitals he used for everything. They were his father’s, from a pegboard." },
-    { t: 'p', text: "“Sign.”" },
-    { t: 'p', text: "She put the thimble on the line. He signed where she pointed." },
+    { t: 'p', text: "“Now the label. Name, address, there.”" },
+    { t: 'p', text: "She put the thimble on the line. He filled it in where she pointed." },
 
     { t: 'card', kind: 'location', text: "LAKE FOREST" },
     { t: 'p', text: "She uncapped a pen. It was her own, black, from the pocket of the coat. She did it slowly, like someone who had stood at this counter many times and never done that." },

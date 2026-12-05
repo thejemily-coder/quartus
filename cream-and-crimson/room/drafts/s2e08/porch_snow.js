@@ -35,7 +35,7 @@ PART('porch_snow', {
     { t: 'p', text: "Wes did not see any of it. He was looking at the fourth line." },
     { t: 'p', text: "It had come out from under the streetlight two houses up. There was one camel coat in it, among the black." },
     { t: 'p', text: "She was at her full height. It was the height she put on for doors. He had seen it last on Saturday, going away from him into a train station. She walked as the others did, eyes front, hands down. But the others were watching their feet, and she was not." },
-    { t: 'p', text: "Her coat was open at the throat. It was snowing into it. Nobody leaves a coat open in the snow unless she has been told to." },
+    { t: 'p', text: "Her coat was open at the throat. It was snowing into it." },
     { t: 'p', text: "The line reached the edge of the porch light. At her throat there was a small gold answer to something he had put in writing on a Tuesday. The light found it, and it shone like a thing made for that." },
     { t: 'p', text: "Directly behind her came Kasia. The ring was out of her nose, and the hole showed. She was walking like someone crossing a border on borrowed papers. Her collar had turned under on one side, and she did not know it." },
     { t: 'p', text: "Caroline did not turn her head. Her left hand went back. It found the collar, and squared it, once, the way she had been taught to square her own. Then it came forward again. Kasia’s chin went up a quarter of an inch and stayed there." },
@@ -71,7 +71,7 @@ PART('porch_snow', {
           { t: 'beat', text: "*1/8. 8:41 PM. JORDAN AVE. A HAND. TWO SECONDS. SEEN.*" },
           { t: 'p', text: "He blew on it once for the ink. It went into the coat, behind the laminated one. On Monday it could be handed over. A paper correction had been accepted once before, in a parking lot." }
         ] },
-      { tag: 'His', text: "Keep it.",
+      { tag: 'Kept', text: "Keep it.",
         fx: { flag: { lastFiled: 'kept' }, log: "Jordan Avenue. The lines in the snow. She did not look. A hand." },
         blocks: [
           { t: 'p', text: "He left the phone where it was." },

@@ -63,7 +63,7 @@ PART('reply_withdraw', {
     { t: 'p', text: "Wes said nothing." },
     { t: 'p', text: "“That ain’t noble,” Tack said. “That’s just leaving.”" },
     { t: 'p', text: "It was not said hard. It was said the way Tack said everything that mattered, flat and a little slow, like a man reading the weight off a scale. Then nothing. A long breath on the line, in and out. The heater ticked." },
-    { t: 'p', text: "“Watch check.”" },
+    { t: 'p', text: "“You got the watch on?”" },
     { t: 'p', text: "Wes looked down. The Hamilton was on his wrist on its own worn hole, going, in the dark of a parked car in his parents’ driveway." },
     { t: 'p', text: "“On.”" },
     { t: 'p', text: "“Then you ain’t that upset.” Something that was nearly a laugh, down in the well. “Mail your letter. I’ll see you Friday with a shovel.”" },

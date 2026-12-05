@@ -841,3 +841,5 @@ Standard is pilot length, **27-30k words on the path** (DECISIONS). The finale i
 **S2.171 (counts).** Ten major choices on a path (`e8c1`–`e8c10`), one fork, six minors (`e8m1`–`e8m6`), three displayed-and-locked options. Canon read about 39,000 words, about 1,000 over §10's band by the user's leave, for the minute. Proposed next public title: "Bid Day" (the S3 room confirms).
 
 *End of the Season 2 bible. SEALED.*
+
+**S2.163a (post-fix, per DECISIONS "GIRLFRIEND #2: SEVERAL ROUNDS WITH THE USER").** The shipped S2E08 names nobody. The Thursday cutaway shows a yellow-scarf girl Bernie notices thanking doors, with no name and no hometown. The Friday porch shows the same scarf. "Abby Rinehart" and "Greenwood" are a room placeholder only and are NOT canon. The S3 planning rounds with the user decide who girlfriend #2 is, and whether the yellow-scarf girl is her at all.

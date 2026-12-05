@@ -29,7 +29,7 @@ HEADER({
   // s2e03/s2e05/s2e07.js. Wes's knowledge only: no cutaways, no June, no drawer, no postcard, no binder line. "Not yet" is
   // named only as "two words".
   previously: [
-    'Tuesday, before six, you put it in writing to a desk that had no standing: “The source is nevertheless jealous too.” At eight minutes past midnight a correction came back: “The condition is now reported in two states. We do not regret the error.”',
+    'Tuesday, before six, you put it in writing to a desk that had no standing: “The source is nevertheless jealous too.” At six minutes past midnight a correction came back: “The condition is now reported in two states. We do not regret the error.”',
     'A basement on Morse Reservoir with the lights on. Hannah stopped and asked where you had gone just now. You said: “…Illinois.” “Okay. Thank you.” And at midnight on New Year’s Eve, in a basement the size of a gym, you kissed her.',
     'New Year’s Eve, a garage, and Sully Sullivan three days dry. You told him: “Call me tomorrow.” On Kyle Brandt’s deck Cole Mahler said: “I’m where he got ‘juvenile.’ One word, in October.” You asked him why tell you. “Because you took my hand in a church in front of my mother.”',
     'At 12:01, two words from Batesville: *it’s january.* You wrote back: “It is. I’m asking on the 8th. In person.” Then an hour on the telephone with somebody on a back stair in next year. She counted down from four and stopped at two. You said: “Happy New Year, Caroline.” She said your name.',
@@ -41,7 +41,7 @@ HEADER({
   ],
   // castIntro: nobody new gets a dossier at the top (beat sheet §0). Dale Purvis (a voice on a speakerphone since S2E02)
   // is refreshed in-scene in `jordan_dusk` (fx.cast `purvis`; the entry below matches it). Owen refreshes in-scene in `landing`. Mrs. Carrow
-  // gets no dossier; Abby Rinehart is not a cast entry.
+  // gets no dossier; the yellow-scarf girl is not a cast entry.
   castIntro: [],
   cast: {
     // ---- in-scene refresh (S2E02's speakerphone voice; repeated here so the id resolves) ----

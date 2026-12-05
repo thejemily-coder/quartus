@@ -65,7 +65,7 @@ PART('landing', {
     { t: 'p', text: "“Then you know where he lives.”" },
     { t: 'p', text: "It was a Batesville sentence, which meant it was two sentences, and the speaker would not be helping you with the second. Owen took the strap of the duffel and did not lift it." },
     { t: 'p', text: "“You ask him. Not her. You.”" },
-    { t: 'p', text: "He did not say whom he meant. There was a copy of a thing in a black notebook in another building, and both of them knew whose hand had written it, and in December Owen had been handed the decision back across a table like a coat somebody had been holding for him. He had never asked for the coat to be carried." },
+    { t: 'p', text: "He did not say whom he meant. Both of them knew whose hand was in the black notebook in another building, and that in December Owen had been handed the decision back across a table like a coat somebody had been holding for him." },
     { t: 'p', text: "“Me,” Wes said. “Before anybody says anything to anybody.”" },
     { t: 'p', text: "“Yeah. Before. And you don’t tell him what to say back. If he says no, I go in and I’m the only one. I can be the only one. I just don’t want to be the only one because nobody bothered.”" },
     { t: 'p', text: "Wes wanted very badly to promise something on Cole Mahler’s behalf, the way you want to finish a sentence for a man who is taking too long with it. He kept his mouth shut on it. A promise for Cole would have been the same thing as his *no* for Owen in November: a decision about a man, made on a staircase, by somebody else." },

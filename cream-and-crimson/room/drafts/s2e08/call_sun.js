@@ -71,7 +71,7 @@ PART('call_sun', {
       { t: 'p', text: "“There isn’t another one.”" },
       { t: 'p', text: "“No. I know there isn’t.”" },
       { t: 'p', text: "There was a yellow legal pad on the kitchen table, under this floor, with a pen laid across it. The top sheet was clean. His mother would have it back in the drawer before breakfast. He did not hand that up. A legal pad was an object, and the desk took objects, but this one had a house round it." },
-      { t: 'p', text: "She did not ask what the lawyer was keeping out of the two lines. She did not ask for whom. She had been told the length of a letter, and she let the length be all of it." },
+      { t: 'p', text: "She did not ask what the lawyer was keeping out of the two lines. She did not ask for whom." },
       { t: 'p', text: "“Two lines,” she said. “The desk cannot fault the count. It has run longer corrections about a hyphen.”" }
     ] },
     { t: 'if', cond: "f.nine2 === 'withdraw'", then: [
@@ -87,7 +87,7 @@ PART('call_sun', {
       { t: 'p', text: "“He said I don’t get to leave to be polite.”" },
       { t: 'p', text: "“I like him rather more. Don’t enter that. He’ll hear of it and become difficult.”" },
       { t: 'p', text: "The paragraph was in an envelope on the desk over his head, with a name on it in his own capitals. He had told it tonight to his mother, and to two men, one of whom had called it *just leaving* down a landline. Now he had told it to a back stair. The stair had not called it anything. It had stated a policy." },
-      { t: 'p', text: "She did not ask why a boy gave back a pin before anybody asked him for it. She did not ask what he was keeping off the house, or whom. He had told her what he wrote and where it was going, and she let the address be all of it." },
+      { t: 'p', text: "She did not ask why a boy gave back a pin before anybody asked him for it. She did not ask what he was keeping off the house, or whom. He had told her what he wrote and where it was going." },
       { t: 'p', text: "“One paragraph,” she said. “It is the right length for a resignation. I would only have queried the verb.”" }
     ] },
     { t: 'p', text: "She went on from there to arrangements. It was how the two of them said the rest of anything." },

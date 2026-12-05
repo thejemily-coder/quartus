@@ -21,9 +21,9 @@ PART('cut_saab', {
     { t: 'p', text: "“Things don’t,” Nonny said. “People do.”" },
     { t: 'set', fx: { flag: { bulbIn: true } } },
 
-    { t: 'card', kind: 'time', text: "8:00 AM" },
+    { t: 'card', kind: 'time', text: "12:00 PM" },
     { t: 'p', text: "Meredith loaded the car herself." },
-    { t: 'p', text: "There were three garment bags, each with a tag wired to the hanger, and each tag in her hand: ***THURS/FRI.*** ***SAT.*** ***SUN.*** She laid them flat across the back seat in that order, with the last one on top, since a person unpacks from the top. She was dressed for a day that started at ten. It was eight." },
+    { t: 'p', text: "There were three garment bags, each with a tag wired to the hanger, and each tag in her hand: ***THURS/FRI.*** ***SAT.*** ***SUN.*** She laid them flat across the back seat in that order, with the last one on top, since a person unpacks from the top. She had been dressed since eight, for a day that started at ten. It was noon." },
     { t: 'p', text: "“The lavalier at First Invite. Let them see who has vouched.” She smoothed the top bag from the shoulder down. “Not at Preference. Preference is for pearls.”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "The one suitcase went in the trunk. Meredith put her hand on the lid and did not shut it yet." },
