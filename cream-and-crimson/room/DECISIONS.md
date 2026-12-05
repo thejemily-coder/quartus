@@ -848,3 +848,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 ## Showrunner note after S2E07 (S3+ direction): DANI KEEPS THE MINUTE (user)
 - However Dani reacts on Jan 8, the Dani minute is a LIVE CALLBACK for her later anger. When she turns angry at Wes for dating girlfriend #2 in S3 (the bible's "not yet angry; that is S3, when girlfriend #2 arrives and she watches him do to someone else what she refused"), she throws his own words back at him: "you were right", "it wouldn't have been fair to you", "I meant what I said, I still mean it". She is likely to do it again with later girlfriends.
 - Writers should quote what he actually said in the finale, so the S2E08 Dani scene must give him lines quotable enough to be used against him later. The finale itself does not foreshadow this.
+- **Refinement (user): her anger has three layers, and all three are true at once.**
+  1. She is upset to see him with someone else. It's plain hurt, and she wouldn't admit it's jealousy.
+  2. She is annoyed that it isn't Caroline, the girl she broke up with him over. If she stepped aside, it should at least have been for that.
+  3. What she is actually mad about: he is going to hurt the new girl over the exact thing he admitted Dani was right about. The thing for Caroline has clearly only intensified since January. His own Jan 8 words ("it wouldn't have been fair to you", "it could have been something worse", "you were right") are the indictment. She is angry on the new girl's behalf as much as her own.
+- The writers stage these layers so the third is the one she finally says out loud, or the one that lands, while the first two leak around it. She's likely to do this again with later girlfriends, each time with less patience.
