@@ -979,3 +979,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Valentine's Day is their first holiday as an established couple. The Valentine's rules stand.
   - Any Immy hookups (once or twice) can only fall in the pre-exclusive window, Jan 15 to late January, and only if the room needs them.
 - **IMMY'S LONGER FLING: SUMMER 2010 OR SOPHOMORE YEAR,** not freshman spring. The room fits it against the S5 Hannah summer (Hannah and Wes sleep together regularly that summer, so an Immy fling can't overlap it unless the room reconciles it honestly), girlfriend #3's summer "talking", and the CHEATING RULE. Sophomore year is the likelier home.
+### S3 PLANNING: ROUND 6 ADDENDUM (user): DANI AND KELSEY, TIMING
+- **The front-door talk must fall in the HOOKUPS PERIOD, early S3** (from the return to campus into the first week or two of Kelsey). Otherwise Dani would have no reason to say it. So the room places it in the first two or three episodes.
+- **Wes stops hooking up with anyone else after his second or third time with Kelsey,** even though they aren't technically exclusive yet. It already feels like he'd be keeping something from her. Between the first meeting and that point he MIGHT still hook up with others (Immy once or twice).
+- **When Dani hears about Kelsey:**
+  - If Kelsey has reached that second-or-third-time point by the front-door talk, Wes tells Dani about her THEN, in that conversation.
+  - If the talk comes before that point, he tells Dani when it's reached.
+  - Either way, Dani hears it from him, plainly, at the same moment it becomes real enough to tell Caroline (the Statement) and Hannah.
+- This supersedes "Wes does not tell Dani about Kelsey" in round 5. He tells her, at the right time.
