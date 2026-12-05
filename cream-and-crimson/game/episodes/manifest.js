@@ -21,5 +21,6 @@ CC.manifest([
   { id: 's2e05', season: 2, number: 5, title: 'Home', airDate: '2009-12-20', file: 's2e05.js' },
   { id: 's2e06', season: 2, number: 6, title: 'Christmas', airDate: '2009-12-24', file: 's2e06.js' },
   { id: 's2e07', season: 2, number: 7, title: 'New Year\u2019s', airDate: '2009-12-29', file: 's2e07.js' },
-  { id: 's2e08', season: 2, number: 8, title: 'First Snow', airDate: '2010-01-03', file: 's2e08.js' }
+  { id: 's2e08', season: 2, number: 8, title: 'First Snow', airDate: '2010-01-03', file: 's2e08.js' },
+  { id: 's3e01', season: 3, number: 1, title: 'Bid Day', airDate: '2010-01-11', file: 's3e01.js' }
 ]);

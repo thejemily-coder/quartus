@@ -1,0 +1,36 @@
+// S3E01 lounge_seven — no choice, no stat, no flag. No casualty figure, no network or anchor, no text code, no music.
+PART('lounge_seven', {
+  title: "Port-au-Prince",
+  location: "Briscoe Quad · the lounge off the lobby",
+  time: 'Tue Jan 12, 2010 · 6:58 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The set on four had lost its cable over break. So the floor had come down. They were in the lounge off the lobby in a way they never were on a Tuesday, eight or nine of them, and not one was sitting the way that couch was built for. Most of them were standing. The ones sitting were on the front four inches of things." },
+    { t: 'p', text: "Nobody looked round when he came in. He stopped inside the door with the box under his arm." },
+    { t: 'p', text: "On the screen there was a map. It was an island, with a line down it, and on the left-hand piece a red dot with rings going out from it and a name beside the dot. Over the map a man was talking on a telephone. The line was bad. He was somewhere in the city and he was describing dust. He said it had come up over everything at once, and that he could hear people and could not see them. He said it was getting dark. Then the line went, and a voice in a studio said they had lost him and would try to get him back." },
+    { t: 'p', text: "There was one photograph. They kept returning to it. It showed a street, gray, with gray people in it, and it had been taken by somebody who was moving. No one in the lounge could have said what was in it. They looked every time." },
+    { t: 'p', text: "The crawl ran along the bottom. *MAGNITUDE 7.0.* It had happened a little before five, their time. It was two hours old." },
+    { t: 'p', text: "Lincoln stood square to the set with his arms folded over his necktie. Naveen was on the arm of the couch with the MacBook shut on his knees, and both hands flat on the lid. Wes had lived next door to him since August and had never seen it shut. Juice was in the far doorway, the one to the vending machines, with a dollar in his hand that he had forgotten about." },
+    { t: 'p', text: "Sully had his coat on over a shirt and tie. He was due across the street and he had not gone." },
+    { t: 'p', text: "“Jesus,” he said." },
+    { t: 'p', text: "He said it low, with his cap off, and he was not swearing. He was talking to somebody." },
+    { t: 'p', text: "Nobody joked. There were boys in that room who had joked through a fire alarm in December. Nobody tried one." },
+    { t: 'p', text: "“Where is that?” Tanner said." },
+    { t: 'p', text: "He asked it plainly, and nobody gave him a look for it. Half the room had wanted to know." },
+    { t: 'p', text: "“Port-au-Prince,” Lincoln said. He did not turn from the screen. “It is the capital of Haiti. Haiti is the western third of that island. The eastern part is another country. It is seven hundred and ten miles from Miami, to the southeast. A plane does it in under two hours.”" },
+    { t: 'p', text: "“That’s close,” Tanner said." },
+    { t: 'p', text: "“Yes. It is close.”" },
+    { t: 'p', text: "The studio voice said that the telephones were down across most of the city. It said they did not have numbers of any kind yet, and would not guess." },
+    { t: 'p', text: "Wes looked at the other door." },
+    { t: 'p', text: "Dani had come as far as the lobby doorway. She had the desk phone’s receiver held against her shoulder, with her hand over the mouthpiece. Behind her the beige cord ran back across the lobby to the counter, at the height of her hip, pulled out of every coil it had. It would not come another inch. She stood at the end of it and watched the map." },
+    { t: 'p', text: "Then she looked at him. He was looking at her already." },
+    { t: 'p', text: "Neither of them did anything with their faces. She saw that he had seen it. He saw that she had. That was all it was. Somebody said something in her ear. She took her hand off the mouthpiece and said, “Yeah, I’m here,” and backed toward the desk a step at a time, reeling herself in, with her eyes on the set until the door frame took it away." },
+    { t: 'p', text: "The photograph came round again." },
+    { t: 'p', text: "Lincoln unfolded his arms." },
+    { t: 'p', text: "“There will be a number to send money to by morning. There is always a number. I will find it and write it large.”" },
+    { t: 'p', text: "He went past Wes and out into the lobby to find a marker. He did not see the box with his name on it. Wes did not hold it out. He stood where he was and kept it level, so that it would not rattle, and watched a map." },
+    { t: 'set', fx: { log: "Port-au-Prince." } }
+  ],
+  next: 'wells_three'
+});

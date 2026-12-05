@@ -1,0 +1,80 @@
+// S3E01 reid_jordan — S3 caps: romance 30, others 20, wes.want -12..+12.
+// No stat anywhere: reid.radar holds at 7, caroline.jealous holds at 9. Flag: reidExchange. Wes stays on the Lambda Nu walk.
+PART('reid_jordan', {
+  title: "Those Girls Are a Blast",
+  location: "North Jordan Avenue · the Lambda Nu walk",
+  time: 'Thu Jan 14, 2010 · 3:40 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "On Saturday at dusk the house was going to do something that a man in abeyance was not supposed to know the hour of. He knew the hour. He had been asked to have the walk ready for it." },
+    { t: 'p', text: "So at twenty to four on Thursday he was out on it with a five-gallon bucket of rock salt and a coffee can, working down from the porch steps toward the street. Drew had not inventoried the coffee can. It was the one thing Wes had touched all week without initialing a sheet." },
+    { t: 'p', text: "Across Jordan the Zeta portico had nobody on it. Three houses up, the Tudor had its curtains drawn at every window, with the cream linings to the street. They had been drawn since Monday afternoon. Twenty-six girls had gone in there, and nothing had come out since but a song." },
+    { t: 'p', text: "A door banged across the way." },
+    { t: 'p', text: "Reid Halloran came down the Zeta steps and straight over the street without looking either way. He was in a quarter-zip and no coat. He had both hands up at his shoulders with the palms out, like a man walking up on a horse." },
+    { t: 'p', text: "“Kincaid! Don’t throw it. I come in peace.”" },
+    { t: 'p', text: "“It’s not that kind of salt.”" },
+    { t: 'p', text: "“It’s exactly that kind of salt. My nana does it over her shoulder.” He came up the walk and put his hands under his arms. He was pink with the cold, and he was glad to see Wes. It was all over him, the way it is on a dog. Nobody had ever taught him to hold any of it back for later. “Dude. Monday. Did you see her?”" },
+    { t: 'p', text: "“I saw some of it.”" },
+    { t: 'p', text: "“She *ran.*” He said it like a man reporting a comet. “Care doesn’t run. I’ve known her since we were five, I’ve never seen her run for a bus. She walks to fires. And she comes down the middle of that street like—” He ran two fingers across his palm, flat out. “I almost dropped her. I’m serious. I wasn’t set. Nobody ever told me she had a first step.”" },
+    { t: 'p', text: "“You looked set.”" },
+    { t: 'p', text: "“I looked set? Good. Put that around.”" },
+    { t: 'p', text: "He bent and took a handful of salt out of the bucket without asking. He threw it on the patch by the bottom step that Wes had been coming to. He threw it well, low and even." },
+    { t: 'p', text: "“And they pinned her on the stairs. Did you hear this? It’s her mom’s pin. The actual pin. Her mom called my mom, and my mom called me in line at the Union, crying, about jewelry.” He shook his head, happy. “She was so good in there, man. All week. She’s going to run that house by junior year, and I’m going to be the guy holding the coat.” He thought about that. “I’m already the guy holding the coat. I’m great at it.”" },
+    { t: 'p', text: "He was. Wes had seen him do it, in December, in a doorway, with a tray of coffee in his other hand." },
+    { t: 'p', text: "This was a man being proud of his girlfriend on a public walk, and he wanted nothing for it. He had not come over to find anything out. He had come over because the news was good and here was somebody who had not heard him tell it yet. Wes stood there with the coffee can and found that he liked him. He had liked him in the fall, too, and it had been inconvenient then. That was the uncomfortable part, and it was not very uncomfortable. It was about the size of a pebble in a boot. A person could do a whole walk on it." },
+    { t: 'p', text: "“She earned it,” Wes said." },
+    { t: 'p', text: "“*Right?*” Reid pointed at him with both hands. He had been waiting for somebody to say it back. Then he looked down at the bucket, and at the can, and up the walk toward the porch, and he got to his real business." },
+    { t: 'p', text: "“Exchange tomorrow? A-D-Tau. Those girls are a blast.”" },
+    { t: 'p', text: "“Is that who it is?”" },
+    { t: 'p', text: "“Dude. It’s your house.” He was delighted. “Sky blue. Forty-some pledges, and they’ve been in a sorority since Monday, so they’re loud. You guys put the long table in the front room, and somebody always puts a tie on the dog.”" },
+    { t: 'p', text: "Behind the storm door Herman B lifted his head, like a party who had been named." },
+    { t: 'p', text: "“You know our calendar.”" },
+    { t: 'p', text: "“I know everybody’s calendar. That’s the whole job. I’m a guy with a calendar and a door.” He gave Wes the look a foreman gives a new hire. “You carrying tables?”" },
+    { t: 'p', text: "“I’m carrying tables.”" },
+    { t: 'p', text: "“Classic. Come by after. Ours goes late.”" },
+    { t: 'choice', id: 'e1c12_after', style: 'dialogue', prompt: "*Come by after. He means it. He means most things.*", options: [
+      { tag: 'Street', text: "“Yeah. Maybe.”",
+        fx: { flag: { reidExchange: 'yes' }, log: "Reid, on Jordan." },
+        blocks: [
+          { t: 'p', text: "“Yeah. Maybe.”" },
+          { t: 'p', text: "“That’s a yes. I’ll tell the door.”" },
+          { t: 'p', text: "“You don’t have to tell the door.”" },
+          { t: 'p', text: "“Kincaid. I love telling the door. It’s the best part of the job.” He had his phone out already. He was thumbing something into it, with his tongue at the corner of his mouth." },
+          { t: 'p', text: "He meant it. Tomorrow night there would be a pledge on a portico with a list, and on the list, in somebody’s capitals, a name from across the street. Wes had been on lists over there before. None of them had been for getting in." }
+        ] },
+      { tag: 'Street', text: "“I’m a pledge.”",
+        fx: { flag: { reidExchange: 'pledge' }, log: "Reid, on Jordan." },
+        blocks: [
+          { t: 'p', text: "“I’m a pledge.”" },
+          { t: 'p', text: "“You’re a pledge in abeyance, bro. I told you. That’s basically alumni.”" },
+          { t: 'p', text: "He had told him. It had come by text on a Friday, lower-case, and he had been waiting six days to say it out loud to somebody’s face. It was better out loud." },
+          { t: 'p', text: "“Tell Columbus.”" },
+          { t: 'p', text: "“I would. Who do I call?”" },
+          { t: 'p', text: "He had his phone half out of his pocket. He would have done it, too. He would have gotten a man in Ohio on the line and been liked by him inside a minute, and it would have done no good. Wes laughed. He couldn’t help it. Reid put the phone back, satisfied, like a man who has been paid in the right currency." }
+        ] },
+      { tag: 'Street', text: "“Ask me when I’m not.”",
+        fx: { flag: { reidExchange: 'later' }, log: "Reid, on Jordan." },
+        blocks: [
+          { t: 'p', text: "“Ask me when I’m not.”" },
+          { t: 'p', text: "“When you’re not what?”" },
+          { t: 'p', text: "Wes lifted the coffee can an inch. It took in the walk, the bucket, the storm door, and the eight feet of porch he was allowed." },
+          { t: 'p', text: "Reid laughed. He pointed at him." },
+          { t: 'p', text: "“Deal. Soon as they let you out of the penalty box. First beer’s mine.”" },
+          { t: 'p', text: "“You’ll remember that?”" },
+          { t: 'p', text: "“Kincaid. I’ve never forgotten a beer I owed anybody. Ask around.” He would, too. It would be in the calendar, under no date, and it would keep there in perfectly good condition until it was called." }
+        ] }
+    ] },
+    { t: 'p', text: "Reid started across. He got as far as the crown of the road, and turned around there, and walked backward." },
+    { t: 'p', text: "“Hey. She said you guys still do the library thing. With the roommate.”" },
+    { t: 'p', text: "“We do.”" },
+    { t: 'p', text: "“That’s cool. She needs somebody making her do the reading.”" },
+    { t: 'p', text: "In five months Wes had not once seen her come to a table without the reading done, and twice she had done his. The item was wrong in one particular and kind in all the others. He let it run as written." },
+    { t: 'p', text: "“I do what I can.”" },
+    { t: 'p', text: "“I know you do, big man.”" },
+    { t: 'p', text: "He jogged the rest of the way without looking. He took the Zeta steps two at a time, and the door banged." },
+    { t: 'p', text: "Wes salted the last six feet. He did it at the proper rate, a can to the yard. When he got to the street he looked back up the walk, and it was done, the whole length, as far as the steps. Behind the storm door Herman B had fogged one oval of the glass and was starting another. Up the street the curtains were still drawn." },
+    { t: 'p', text: "He picked up the bucket by its wire handle. He had tables to carry tomorrow, and somebody was going to have to find the dog a tie." }
+  ],
+  next: 'saab_dreams'
+});

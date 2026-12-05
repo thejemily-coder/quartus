@@ -1,0 +1,113 @@
+PART('saab_dreams', {
+  title: "Eleven and a Paddle",
+  location: "Briscoe Quad, the north stairwell · a parked Saab (heard)",
+  time: 'Thu Jan 14, 2010 · 11:26 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Sully’s number that morning had been seventeen. It had come at 5:15, lower-case, with a period, and he had sent it back the same way." },
+    { t: 'p', text: "Tonight the Michigan game had come and gone on the lounge set. It was in Ann Arbor, and it finished 69-45 the wrong way. Nobody had stayed for the second half. Naveen had stayed for four minutes of it, on principle, and then the principle had gone to bed." },
+    { t: 'p', text: "At 11:26 Wes was on the step with the penny when it rang, and he let it ring once, as you let a pitch go by to see it." },
+    { t: 'p', text: "It was the car again. The blower was on high. Under the blower there was a radio, which she had not turned off: a station out of somewhere, coming in and going out, and on it Fleetwood Mac, in the middle of “Dreams.” He knew it in two bars. It lived in that car on a cassette. Tonight it had come to her over the air instead, and she had left it on." },
+    { t: 'p', text: "“The desk has eleven minutes and a paddle.”" },
+    { t: 'p', text: "The radio went on for a moment by itself." },
+    { t: 'p', text: "“It has eleven because Thursday’s clipboard is held by a girl with a boyfriend at Purdue, and she telephones him at a quarter past and is not seen again. The desk did not arrange that. The desk merely read the duty roster.”" },
+    { t: 'p', text: "“And the car?”" },
+    { t: 'p', text: "“Is parked. I shan’t say where. There is a hydrant in the matter and I’d like it kept off the record.”" },
+    { t: 'p', text: "“Rule four on the card. A witness is on file.”" },
+    { t: 'p', text: "“Rule four concerns the limit. I am doing nought miles an hour, Kincaid. I have never been more within it.”" },
+    { t: 'p', text: "“The paddle is finished. It is the best paddle in a class of twenty-six and I take no pleasure in it.” The blower. “That’s a lie. Enter that it was a lie.”" },
+    { t: 'p', text: "“Entered. How much pleasure?”" },
+    { t: 'p', text: "“An unbecoming amount. I set it on the rack with the others and stood back, Kincaid, and I thought: *well.* The others have glitter. One has a photograph glued to it. Mine has two coats and a straight edge and the letters are level, and I checked them with a ruler I had brought from home for the purpose.”" },
+    { t: 'p', text: "He laughed. He had his back against the cinder block, and it came up through him and went out into four floors of stairs." },
+    { t: 'p', text: "“You brought a ruler to college.”" },
+    { t: 'p', text: "“I brought a ruler to a sorority. They are not the same errand.” She let him finish. She always did, and she never came in on top of it. “Indiana lost a basketball game, I’m told.”" },
+    { t: 'p', text: "“By twenty-four.”" },
+    { t: 'p', text: "“Was anyone rested?”" },
+    { t: 'p', text: "“Everybody. They just did it on the floor.”" },
+    { t: 'p', text: "“Then the boy has had a hard evening. The desk sends its regards and no analysis.”" },
+    { t: 'p', text: "“He’ll have a theory by breakfast.”" },
+    { t: 'p', text: "“He will. I should like it forwarded.”" },
+    { t: 'p', text: "Somebody two flights down came in from outside, stamped twice and went through a fire door. Wes brought his voice down." },
+    { t: 'p', text: "“You had pledge meeting.”" },
+    { t: 'p', text: "“I had pledge meeting.” She gave it as she had given him Monday, by the clock, like a train. “Seven-ten, roll. I am pleased to report twenty-six of twenty-six; one of us answered for another, who was in the lavatory, and it was let go. Seven-fourteen, dues, by check, to a girl with a cash box and a mother in banking. Seven-twenty, a song. It has hand motions. The desk will go to its grave without describing them.”" },
+    { t: 'p', text: "That was three. The schedule had a pace to it, and the pace had room in it for a fourth, and he waited for the fourth. The blower ran. The radio came in and went out and came in." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Whitlock.”" },
+    { t: 'p', text: "“Nothing. The desk was checking the line.”" },
+    { t: 'p', text: "“It’s a good line.”" },
+    { t: 'p', text: "“It is. I have had worse from better companies.”" },
+    { t: 'p', text: "He let it be nothing. A line was a thing that could be checked, and she checked everything." },
+    { t: 'p', text: "“Your day,” she said. “One item. The desk is rationing.”" },
+    { t: 'choice', id: 'e1c13_record', style: 'dialogue', prompt: "*One item. She has nine minutes and a radio.*", options: [
+      { tag: 'Desk', text: "The form.",
+        fx: { flag: { thuRecord: 'form' }, log: "Thursday. Eleven minutes." },
+        blocks: [
+          { t: 'p', text: "“Lowell handed me a form this morning. He’d already signed it. *Declaration of Additional Major.* History.”" },
+          { t: 'p', text: "The radio had the car to itself for a second." },
+          { t: 'p', text: "“And where is it now?”" },
+          { t: 'if', cond: "f.declForm === 'pocket'", then: [
+            { t: 'p', text: "“In my coat. I folded it once.”" }
+          ], else: [
+            { t: 'if', cond: "f.declForm === 'march'", then: [
+              { t: 'p', text: "“In his drawer. With MARCH on it in pencil. I told him to ask me then.”" }
+            ], else: [
+              { t: 'p', text: "“On the corner of his desk. I handed it back. He squared it up and said it lives there.”" }
+            ] }
+          ] },
+          { t: 'p', text: "“A second major.”" },
+          { t: 'p', text: "“Additional.”" },
+          { t: 'p', text: "“The desk knew a man was reading footnotes for pleasure. It did not know anyone had caught him.”" },
+          { t: 'p', text: "He laughed. It was accurate. He had been caught at it, on a seventh floor, by a man with a radiator." },
+          { t: 'p', text: "Then she said the next thing in the other voice. It was the one without a headline on it." },
+          { t: 'p', text: "“Pocket, drawer or desk edge, it’s a good piece of paper, Kincaid. People don’t hand those out.”" },
+          { t: 'p', text: "“No.”" },
+          { t: 'p', text: "“No. They do not. I’d know. I have been handed a great many pieces of paper this week, and that is the only one I’d have kept.”" }
+        ] },
+      { tag: 'Desk', text: "“Your boyfriend invited me to a party.”",
+        fx: { flag: { thuRecord: 'reid' }, log: "Thursday. Eleven minutes." },
+        blocks: [
+          { t: 'p', text: "“Your boyfriend invited me to a party.”" },
+          { t: 'p', text: "She laughed. It was the real one, short and startled, with the edge of the goose in it. It was the one she did not have in public. It was out before she could do anything about it, in a parked car, with nobody to see." },
+          { t: 'p', text: "“He would. He collects people. It’s his best quality and he has several.”" },
+          { t: 'p', text: "“He came across the street to do it. I was salting a walk.”" },
+          { t: 'p', text: "“Of course you were. And he’d have had no coat on.”" },
+          { t: 'p', text: "“A quarter-zip.”" },
+          { t: 'p', text: "“Entered without surprise.”" },
+          { t: 'p', text: "“He said you ran.”" },
+          { t: 'p', text: "“…He said that.”" },
+          { t: 'p', text: "“For a bus.”" },
+          { t: 'p', text: "“The desk declines to confirm the bus.”" },
+          { t: 'p', text: "He was laughing, and he kept it low. It was a statement and not a question, and it had been about a street, not a house. Rule four had not so much as looked up. He had had a decent thing to report about a decent man, and he had reported it, and it had made her laugh. He put that under the same heading as everything else this week." }
+        ] },
+      { tag: 'Desk', text: "“You first. You’ve got eleven minutes.”",
+        fx: { flag: { thuRecord: 'hers' }, log: "Thursday. Eleven minutes." },
+        blocks: [
+          { t: 'p', text: "“You first. You’ve got eleven minutes.”" },
+          { t: 'p', text: "“That is not an item, that is a courtesy.”" },
+          { t: 'p', text: "“It’s what I’ve got.”" },
+          { t: 'p', text: "“…Very well. The paddle was presented at five. One kneels. I had not been told one knelt; I’d have worn a different skirt. Bitsy took it in both hands and looked at it and cried. I mean wept, Kincaid, at a board. She said it was the nicest thing anyone had ever made her. I sanded it for three days. It is not nice. It is merely correct.”" },
+          { t: 'p', text: "He laughed." },
+          { t: 'p', text: "“She’s kind. I said so on Monday and it has held up. It is a great inconvenience to be given a kind one.” The radio came in. “And there is a house mother, named Dot. She has a ring of keys like a jailer in an opera. On Monday she took me to a linen closet and counted the towels in front of me, aloud, to forty-four. Then she said, ‘There. Now you know.’”" },
+          { t: 'p', text: "“Know what?”" },
+          { t: 'p', text: "“How many towels. I believe it was meant as a welcome.”" },
+          { t: 'p', text: "That one took him a while. She waited it out. He could hear, under the blower, that she did not mind waiting." },
+          { t: 'p', text: "“There. Now you owe the desk an item and it will collect.”" }
+        ] }
+    ] },
+    { t: 'p', text: "After that neither of them said anything for a while." },
+    { t: 'p', text: "The station had come in clean. The song got to the part of it that everybody knows, that a whole car will sing whether it wants to or not. It went through that part in a Saab with one person in it, and down a telephone, and up a stairwell with one person in that. She did not hum. He did not say what was playing. Somewhere on her end a bus went by and took a bar and a half with it." },
+    { t: 'p', text: "He looked at the penny. It was heads up, and had been since September. Nobody on four floors had ever picked it up." },
+    { t: 'p', text: "“That’s eleven,” she said." },
+    { t: 'p', text: "“It’s ten and a half.”" },
+    { t: 'p', text: "“The desk rounds up. It always has. Good night, Kincaid.”" },
+    { t: 'p', text: "“Good night, Whitlock.”" },
+    { t: 'beat', text: "*10:31*" },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "He went back up. The hall on four was dark except for the exit sign and a line of light under Lincoln’s door." },
+    { t: 'p', text: "Four nights, and four calls. Fourteen minutes, six, four, eleven; he had not meant to keep the figures, and he had them. None of it had been about anything. A table of contents. A can of paint. A paddle with level letters." },
+    { t: 'p', text: "She was Reid Halloran’s, in public and in the letters, with a lamb on her collar, and on Monday she had run across a street to where she was supposed to be. He had watched her do it. That was the fact, and he was going to live in it. And at some hour every night a telephone rang and it was his friend, sounding like herself. He had gone five days in January without that. It was a good thing to have a friend back." },
+    { t: 'p', text: "He set the alarm for five. He put the phone on the desk beside the bed, face up." }
+  ],
+  next: 'tag_meeting'
+});

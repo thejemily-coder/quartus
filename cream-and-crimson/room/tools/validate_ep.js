@@ -33,7 +33,8 @@ const DEFAULT_MAJORS = {
   s2e05: 'e5c1_envelope,e5c2_table,e5c2_bench,e5c3_list,e5c4_close,e5c5_statement,e5c6_nothing,e5c7_pushback,e5c8_line,e5c9_reyes,e5c10_camry,e5c11_nora',
   s2e06: 'e6c1_vote,e6c2_orange,e6c3_pew,e6c4_peace,e6c5_1979,e6c6_jewelry,e6c7_night,e6c8_door,e6c8_head,e6c9_card',
   s2e07: 'e7c2_ink,e7c1_asks,e7c3_justnow,e7c4_sully,e7c5_nye,e7c6_twelve,e7c6_lids,e7c7_central,e7c8_envelope,e7c9_throat,e7c10_curb,e7c11_clasp',
-  s2e08: 'e8c1_ask,e8c2_nine,e8c3_teach,e8c4_five,e8c5_last,e8c6_file,e8c7_owen,e8c8_head,e8c9_purvis,e8c10_last'
+  s2e08: 'e8c1_ask,e8c2_nine,e8c3_teach,e8c4_five,e8c5_last,e8c6_file,e8c7_owen,e8c8_head,e8c9_purvis,e8c10_last',
+  s3e01: 'e1c1_hands,e1c2_three,e1c3_smolensk,e1c4_stood,e1c5_report,e1c6_entered,e1c7_daylight,e1c8_regular,e1c9_mine,e1c10_wednesday,e1c11_form,e1c12_after,e1c13_record'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
@@ -281,13 +282,18 @@ for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
 }
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
-/* ---------- meter caps (DECISIONS: S1 0-10; S2+ romance caroline./dani./hannah. 20, others 15; wes.want +/-8 in S2) ---------- */
+/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12) ---------- */
 const SEASON = EP.season ?? 1, capHits = new Set();
 function capFor(k) {
   if (k === 'wes.asks' || k === 'otr.played') return null; // counts, not meters
+  // S3 (season3_bible.md §5.1): more uncapped counts; romance 30 (incl. kelsey.bond/trust), others 20, wes.want +/-12
+  if (SEASON >= 3 && ['caroline.paid', 'kelsey.ledger', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
   if (k === 'wes.politics') return [-10, 10];
   if (k === 'wes.temperFloor') return [0, 5];
-  if (k === 'wes.want') return SEASON >= 2 ? [-8, 8] : [-5, 5];
+  if (k === 'wes.belief') return [-5, 5];
+  if (k === 'wes.want') return SEASON >= 3 ? [-12, 12] : SEASON >= 2 ? [-8, 8] : [-5, 5];
+  if (SEASON >= 3 && /^(caroline\.(bond|tension|trust)|dani\.(bond|trust)|hannah\.(bond|line)|kelsey\.(bond|trust))$/.test(k)) return [-Infinity, 30];
+  if (SEASON >= 3) return [-Infinity, 20];
   if (/^(caroline|dani|hannah)\./.test(k)) return SEASON >= 2 ? [-Infinity, 20] : [-Infinity, 10];
   return SEASON >= 2 ? [-Infinity, 15] : [-Infinity, 10];
 }
