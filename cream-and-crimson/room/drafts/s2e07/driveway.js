@@ -1,0 +1,73 @@
+PART('driveway', {
+  title: "Load-Tested",
+  location: "The Kincaid driveway · under a white F-150",
+  time: 'Tue Dec 29, 2009 · 4:30 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The F-150 was parked across the top of the drive with its back wheels up on ramps, and two boots stuck out from under the bumper, toes up, size fourteen. A trouble light on an orange cord ran from the garage outlet under the truck and lit the slush around the boots yellow. The Purdue flag was off its bracket for the winter. The bracket was still there, bolted to the bed rail, empty, like a man holding a door for nobody." },
+    { t: 'set', fx: { cast: { connor: { name: 'Connor Kincaid', role: 'Brother · Purdue',
+        bio: 'The second of the five Kincaids. Six-four, a Purdue senior in mechanical engineering. Apologizes to storm doors, mailboxes and dropped buckets. Spends Christmas week under his own truck. Asks “You good?” twice, because the first one never counts. Knows one thing about a staircase in November, and the name of the boy whose girlfriend stopped it.' } } } },
+    { t: 'p', text: "The light was going. At half past four in the last week of December the sky over the cul-de-sac was the color of a nickel, and the porch lights up and down the street had begun coming on by themselves." },
+    { t: 'p', text: "“Nine-sixteenths,” said the truck." },
+    { t: 'p', text: "The toolbox was open on the concrete. Wes crouched and found it in the tray, where it would be, because Connor put his sockets back in order the way their father hung his wrenches, and he reached it down under the bumper. A hand the size of a skillet came out of the dark and took it without looking." },
+    { t: 'p', text: "“Rear shock,” Connor said. “Left. It’s been knocking since Lafayette. It sounds like somebody wants in.”" },
+    { t: 'p', text: "Wes sat down on the bumper of the Accord, which was parked behind, and put his forearms on his knees. A ratchet went, a long run of small clicks, and stopped." },
+    { t: 'p', text: "“You good?”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "The ratchet went again. Wes waited. He knew the arrangement; he had known it for a year and a half. The first one was a greeting. It did not count." },
+    { t: 'p', text: "“You good?”" },
+    { t: 'choice', id: 'e7m2_good', prompt: "*He asks it twice. The second time he means it.*", options: [
+      { tag: 'Honest', text: "“Getting there.”",
+        fx: { flag: { connorGood: 'there' } },
+        blocks: [
+          { t: 'p', text: "“Same as Sunday.”" },
+          { t: 'p', text: "“Further than Sunday.”" },
+          { t: 'p', text: "“Okay.” The ratchet. “I’ll take further.”" }
+        ] },
+      { tag: 'Truth', text: "“I said a thing this morning I can’t take back. In a good way. I think.”",
+        fx: { flag: { connorGood: 'said' } },
+        blocks: [
+          { t: 'p', text: "The ratchet stopped." },
+          { t: 'p', text: "“To the girl?”" },
+          { t: 'p', text: "“To *a* girl.”" },
+          { t: 'p', text: "A pause, under the truck, while an engineer did some arithmetic. “…There’s more than one.”" },
+          { t: 'p', text: "“There’s one.”" },
+          { t: 'p', text: "The creeper rolled. Connor came out from under the bumper as far as his shoulders, on his back, with grease on his chin and the trouble light under his jaw like a kid telling a ghost story, and looked up at his brother for about as long as it takes to read a gauge. Then he rolled back under." }
+        ] },
+      { tag: 'Sunday', text: "“Ask me Sunday.”",
+        fx: { flag: { connorGood: 'sunday' } },
+        blocks: [
+          { t: 'p', text: "A short silence under the truck. Connor did not ask what happened on Sunday. On the board in the front hall, in purple, Sunday already had something written on it, and he could read a board as well as anybody." },
+          { t: 'p', text: "“Okay,” he said. “Sunday.” He sounded like a man writing it on the back of his hand." }
+        ] }
+    ] },
+    { t: 'p', text: "The bolt came loose with a crack like a knuckle. Something heavy shifted under the truck and was caught. The socket came back out from under the bumper, and Wes took it." },
+    { t: 'p', text: "“Dad tell you about seventy-nine?”" },
+    { t: 'p', text: "Wes looked at the boots. They had not moved. “Did he tell you?”" },
+    { t: 'p', text: "“Last spring.” The ratchet, three clicks, and stopped. “After.”" },
+    { t: 'p', text: "He did not say after what. Nobody in the family ever did. It was the stair everybody in the house knew to step over in the dark, and Connor stepped over it now, as easily as he had at a sink in a stadium in November, and went on to a different sentence." },
+    { t: 'p', text: "“I’ve never hit anybody,” Connor said. “Not once. Not in my life. Not in grade school.” The trouble light hummed. “I don’t know if I don’t have it or I’m just tall.”" },
+    { t: 'p', text: "Wes thought about his father’s right hand on the bench on Christmas Eve, turning a glass a quarter turn by the base. Then he thought about his brother, who had been six-four since he was fifteen and had spent every year of it making himself smaller in doorways." },
+    { t: 'p', text: "“You apologize to mailboxes,” he said." },
+    { t: 'p', text: "“It was a nice mailbox.”" },
+    { t: 'p', text: "“Nobody’d ever apologized to it. It didn’t know what to do.”" },
+    { t: 'p', text: "Under the truck, Connor laughed, low, the whole length of him. Then he stopped laughing. When he spoke again it was in the voice he used on a problem set at two in the morning, careful, all the units in." },
+    { t: 'p', text: "“The one who stopped you. On the staircase.”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "“Halloran’s girlfriend.”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "A long ratchet. It went on longer than any bolt needed. Two houses down somebody’s garage door went up, and a minivan backed out, and its headlights swept the drive and found Wes on the bumper and the boots and the empty flag bracket, and went on." },
+    { t: 'p', text: "“…I’m an engineer,” Connor said. “I don’t lean on things I haven’t load-tested.”" },
+    { t: 'p', text: "“I’m not leaning.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“Con.”" },
+    { t: 'p', text: "“I said okay.”" },
+    { t: 'p', text: "He had. Connor said a thing once, at the right load, and then put no more weight on it, because more weight was how things broke. It was in the record now, down under a truck with the shock bolts." },
+    { t: 'p', text: "The new shock went in. Wes heard it seat. The light went on humming, and the cul-de-sac went the rest of the way to blue, and their mother turned the kitchen light on behind them and stood a moment at the window over the sink, and did not come to the door." },
+    { t: 'p', text: "The hand came out from under the bumper, palm up, open, without a face behind it." },
+    { t: 'p', text: "“Nine-sixteenths.”" },
+    { t: 'p', text: "Wes put it in his brother’s palm, and the hand closed on it and went back under the truck, into the dark, and the ratchet started up again." }
+  ],
+  next: 'desk_late'
+});

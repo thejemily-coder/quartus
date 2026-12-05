@@ -1,0 +1,31 @@
+PART('after_illinois', {
+  title: "Okay",
+  location: "The Reyes basement, Morse Reservoir",
+  time: 'Wed Dec 30, 2009 · 9:15 PM',
+  pov: 'wes',
+  heat: 5,
+  blocks: [
+    { t: 'p', text: "“…Illinois.”" },
+    { t: 'p', text: "Her fingers stayed on his throat. She read what was under them, and his face, and the word, and none of it surprised her." },
+    { t: 'p', text: "“Okay,” she said. It was his way, flat, a whole sentence with the door shut behind it. “Thank you.” She put the hand back flat on his chest and leaned on it. “Come back, though. I’m right here and I am *very* good at this.”" },
+    { t: 'p', text: "She moved on him once, slow, all the way, to make the point. He came back." },
+    { t: 'p', text: "“Eyes. Open. On me.”" },
+    { t: 'p', text: "He kept them open. She rode him slow and deep and did not let him look at the tile or the lights. She put his thumb on her clit and held it there with her own and moved against it, and her breath went short. “Say my name.”" },
+    { t: 'p', text: "“Hannah.”" },
+    { t: 'p', text: "“Like you know who it is.”" },
+    { t: 'p', text: "“Hannah.”" },
+    { t: 'p', text: "He knew who it was. He said it to her face and meant the name and nobody else’s, and she heard that. She came with her eyes open on his, tightening down on him in long hard pulls, and a sound came out of her, low, from the chest, and she let it, because there was nobody in the house to keep it from." },
+    { t: 'p', text: "“That’s me,” she said, against his forehead. “Now you.”" },
+    { t: 'p', text: "She moved for him, quicker, watching what each stroke did to his face and giving him more of it. He came with his eyes open, because he had been told, pushing up into her and holding, and it went through him from the knees up." },
+    { t: 'p', text: "He knotted the condom and buried it. When he turned round she had his shirt on, the blue flannel, two buttons done, the wrong two, and she was cross-legged on the bare springs with a box of Cinnamon Toast Crunch off the shelf over the dryer, eating out of the box. She held it out. He sat on the carpet with his back to the sectional, and they passed it." },
+    { t: 'p', text: "“I asked so you’d know I can see it,” she said. “That’s all. I’m not collecting.” She ate a piece, and said the rest to the box, without heat. “I’m the place you can say Illinois out loud.”" },
+    { t: 'p', text: "“That’s not all you are.”" },
+    { t: 'p', text: "“No. I’m a *delight.* But it’s what *this* is. And I’m good with what this is right up until the day I’m not, and that day I’ll tell you. I’m an adult. I checked the box.”" },
+    { t: 'p', text: "She took his left wrist without asking and put two fingers under the strap. Her lips moved." },
+    { t: 'p', text: "“Sixty-six. You’re fine. You’re still not happy. I’d chart it.” She turned the wrist to the light and read the Hamilton upside down. “Five after eleven. You’ve got a phone call at midnight.”" },
+    { t: 'p', text: "“How—”" },
+    { t: 'p', text: "“You check that thing at eleven every night I’ve seen you this break. Go. Take the container. Monon, six. I’m bringing the cooler tomorrow, don’t make it weird.”" },
+    { t: 'p', text: "She kept the shirt. At the side door she turned his collar down and pushed him out by two fingers. In the drive he put the buñuelos on the passenger seat, and, after a second, belted them in." }
+  ],
+  next: 'radio'
+});

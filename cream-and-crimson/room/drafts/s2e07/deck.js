@@ -1,0 +1,72 @@
+PART('deck', {
+  title: "One Word, in October",
+  location: "The Brandts’ deck · Carmel",
+  time: 'Thu Dec 31, 2009 · 10:57 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Cole Mahler slid the door shut behind him and stayed where he was, with his back to the glass and his hands in his jacket. The music went back down to a pulse in the boards." },
+    { t: 'p', text: "The deck was twenty feet long. The cooler was in the middle of it, on the boards, where two people had put it down on three. Wes was at the far end by the rail. Nobody moved toward anybody." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "He had said it first. In September, on Jordan, he had said it like a door shutting. At the sign of peace he had not said anything at all. Tonight it was only a name, and a little hoarse, as if he had been saving it on the stairs." },
+    { t: 'p', text: "“Mahler.”" },
+    { t: 'p', text: "“You didn’t text back.”" },
+    { t: 'p', text: "“No.”" },
+    { t: 'p', text: "“Fine. It wasn’t a question.”" },
+    { t: 'p', text: "Cole looked past him, out over the rail, at the yard going down in the dark and the backs of the lit houses. Two yards over somebody set off something small and illegal early, a green light that went up as far as a garage roof and thought better of it. Cole watched it down. Then he said it to the yard." },
+    { t: 'p', text: "“Garrett had lunch with my dad on Monday. With *his* dad. I had to shake his hand in our front hall.”" },
+    { t: 'p', text: "Wes did not say anything. His left hand was on the cold rail, flat. He kept it there." },
+    { t: 'p', text: "“They picked him up at the house. Garrett and the senator, in the senator’s car. Garrett had on a tie my mom said was nice. I was in the hall because my mom said be in the hall.” He moved his shoulders inside the jacket, once. “He asked about your family. Over the steak. Like it was weather. How’s Jim, how’s the practice, how’s that big family over on the cul-de-sac. And my dad said nothing. He said your mom’s the best teacher at the high school. He said your dad’s the best hands in the county. He did my grandma’s hip. He said Merry Christmas to all of them. That’s nothing. That’s forty minutes of my dad saying nothing in a nice voice.”" },
+    { t: 'p', text: "“My dad doesn’t say nothing unless he’s scared.”" },
+    { t: 'p', text: "Wes looked at him. Cole was still looking at the yard. He had his father’s haircut, square at the neck, and his father’s way of standing with his weight on his heels, as if a room were about to tell him a number." },
+    { t: 'p', text: "There was one question Wes could ask that was his to ask. He asked it." },
+    { t: 'p', text: "“Where?”" },
+    { t: 'p', text: "“The square. Noblesville. Steak place on the corner with the awning.”" },
+    { t: 'p', text: "Noblesville. Twelve minutes of county road from a side door on Morse. A courthouse on a square with a clock in it, that he had driven round in the dark more than once without thinking about who ate lunch there. Strickland’s town; somebody had said so in the fall, and he had never had a reason to hold it in his hand." },
+    { t: 'p', text: "Cole took one hand out of his pocket and put it back, as if he had meant to do something with it and decided against it in the air." },
+    { t: 'p', text: "“That’s not why I came. I could’ve texted that.” He looked down at the cooler between them, and then at the boards, and then, for the first time, at Wes. “I’m where he got ‘juvenile.’ One word, in October, drunk. That’s all he ever had off me, and I haven’t told him anything since. I want that on…”" },
+    { t: 'p', text: "He stopped. Wes knew the shape of the end of that sentence. He had been living inside it since the fall." },
+    { t: 'p', text: "“I just want you to know that.”" },
+    { t: 'p', text: "One word. A form had gone to a drawer in Ohio with every other form in the class, and then somebody had told the drawer which one, and Wes had spent three weeks drawing a map of who could have known enough to do it. He had put a whole file on that map. It came down now, on a deck in Carmel, to a boy in a navy jacket and one word he had said with a beer in him in October, in a room across Jordan, to a man who had been very glad to hear it." },
+    { t: 'p', text: "It was smaller than the map. It weighed more." },
+    { t: 'p', text: "The Hamilton was on its own hole. His left hand was still flat on the rail. The frost on the wood had gone soft under it." },
+    { t: 'choice', id: 'e7m4_deck', style: 'dialogue', prompt: "*“I just want you to know that.”*", options: [
+      { tag: 'Received', text: "“I know it now.”",
+        fx: { flag: { coleDeck: 'know' }, log: "Kyle’s deck. Mahler said what he came to say. He was told it was heard." },
+        blocks: [
+          { t: 'p', text: "“I know it now.”" },
+          { t: 'p', text: "Cole nodded, once, at the cooler. It was the nod of a man signing for a package he has been told is heavy." },
+          { t: 'p', text: "“Okay,” he said. “Okay.”" }
+        ] },
+      { tag: 'Ask', text: "“Why tell me?”",
+        fx: { flag: { coleDeck: 'why' }, log: "Kyle’s deck. Mahler said what he came to say. He was asked why." },
+        blocks: [
+          { t: 'p', text: "“Why tell me?”" },
+          { t: 'p', text: "Cole looked at him as if the question were in a language he had taken two years of and could only nearly read." },
+          { t: 'p', text: "“Because you took my hand in a church in front of my mother.” He looked away. “I don’t know. Don’t make it a thing.”" },
+          { t: 'p', text: "Wes did not make it a thing." }
+        ] },
+      { tag: 'Nod', text: "Nod.",
+        fx: { flag: { coleDeck: 'nod' }, log: "Kyle’s deck. Mahler said what he came to say. He got a nod." },
+        blocks: [
+          { t: 'p', text: "Wes nodded. Once, down and up, the way you answer a sign from the dugout." },
+          { t: 'p', text: "Cole saw it. He had grown up reading the same signs from the same dugouts, and he took it for exactly what it was, and let his breath out through his nose." }
+        ] }
+    ] },
+    { t: 'p', text: "Cole turned toward the slider. He had his hand on the handle and his shoulder already half into the warmth, and he said the rest over that shoulder, like a tip left on a table on the way out." },
+    { t: 'p', text: "“It’s not that Tanner kid anymore, if you thought it was. Hutch keeps a clipboard. Your Tuesdays are on it. I’ve seen the page.”" },
+    { t: 'p', text: "Wes did not know a Hutch. He knew a fourth floor." },
+    { t: 'p', text: "“Which Tuesdays.”" },
+    { t: 'p', text: "“The library ones. Fourth floor.”" },
+    { t: 'p', text: "There was a line in his accounting book, under a strip of blue tape, in his own hand from the second week of December: *4. Who is on Wells 4.* It had an answer now. The answer had a clipboard." },
+    { t: 'p', text: "Cole slid the door open. Heat and “Tik Tok” came out round him, again." },
+    { t: 'p', text: "“Happy New Year,” he said, to the door frame. “Whatever.”" },
+    { t: 'set', fx: { stat: { 'cole.thaw': 1 }, flag: { coleWarned: true, hutchKnown: true } } },
+    { t: 'p', text: "The slider shut. Through the glass Wes watched the navy jacket cross the dark kitchen toward the front of the house: toward the hall, and the bowl of keys, where a person could go down the stairs or out the door." },
+    { t: 'p', text: "He stayed where he was, at the rail, with a cooler for company." },
+    { t: 'p', text: "He had been told two things on a deck. A lunch on a square, and a page on a clipboard. One of them was about his father’s name in another man’s mouth, and one was about a table by the stairs on Tuesday nights, and Lincoln, and who else had sat at it. He turned them over. They did not get lighter." },
+    { t: 'p', text: "The phone was in his coat with the ringer up. It was twenty past eleven here, and twenty past ten in Illinois." },
+    { t: 'p', text: "Up there somewhere, behind a lid of cloud that had been on the county since dark, there was a moon the television downstairs had been calling blue all night. He could not see it. He looked anyway, for a while, as though it might file something." }
+  ],
+  next: 'ball'
+});

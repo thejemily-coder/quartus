@@ -1,0 +1,30 @@
+PART('after_here', {
+  title: "The One Thing",
+  location: "The Reyes basement, Morse Reservoir",
+  time: 'Wed Dec 30, 2009 · 9:15 PM',
+  pov: 'wes',
+  heat: 3,
+  blocks: [
+    { t: 'p', text: "He looked at her. He made himself." },
+    { t: 'p', text: "“Here.”" },
+    { t: 'p', text: "Her two fingers were still on his throat. She left them there one more second, reading, and he felt them read it. Then she took them away." },
+    { t: 'p', text: "“No you weren’t,” Hannah said. “Don’t. That’s the one thing.”" },
+    { t: 'p', text: "She got off him. She did it cleanly, a knee and a foot and up, no drama in it, like getting off a bike at a light. She was not angry. She was exact." },
+    { t: 'p', text: "His shirt was the nearest thing on the floor. She picked it up and put it on, the blue flannel, and did up two buttons without looking which two, and went and sat on the far cushion, at the corner where the sectional turned, with her knees up inside the shirt and her arms round them." },
+    { t: 'p', text: "“I said don’t lie to me in my own basement. I said it Saturday.” She said it to him, level, the way she would read a number back to somebody who had given it wrong. “You get one. That was it. And I’m telling you so you know there isn’t a second.”" },
+    { t: 'p', text: "He sat up. He dealt with the condom, and buried it, and got his boxers on, and that was all the dignity there was in the room." },
+    { t: 'p', text: "“I’m sorry.”" },
+    { t: 'p', text: "“I know you are.” She did not soften it and she did not sharpen it. “That’s not the same as being here.”" },
+    { t: 'p', text: "The man on the disc ran out. The boom box clicked. Neither of them got up for it." },
+    { t: 'p', text: "After a while she leaned down over the arm and came up with a box of Cinnamon Toast Crunch off the shelf over the dryer. She ate a handful out of the box. Then she held it out across the gap between the two ends of the sectional, at the full length of her arm, and he reached and took it, and ate some, and passed it back." },
+    { t: 'p', text: "“We’re fine,” she said. “I’m not hurt. I’m *early.*” She shook the box. “That’s the whole point of saying stuff out loud, Wes, you get to be early. I’m not ending anything. I’m ending tonight.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“Say it at the door tomorrow. Whatever it is. Or stay on your side of the cooler.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“Okay.” She put the lid flap of the box in, carefully, like it mattered. “Get dressed. Take the container.”" },
+    { t: 'p', text: "He got dressed in his T-shirt and his jeans and his coat. She did not give the shirt back, and he did not ask for it." },
+    { t: 'p', text: "At 10:20 she walked him up the loud stairs in the flannel and the wool socks and handed him the Tupperware off the counter, both hands, as it had been handed to her. On the mat she turned his collar down where it had folded under his coat. Then she pushed him out by two fingers." },
+    { t: 'p', text: "In the drive he put the buñuelos on the passenger seat and sat there with the engine running. The snowman leaned at him from the lawn with its arms open. The light over the side door stayed on until he had the car turned round, and then it went off." }
+  ],
+  next: 'radio'
+});

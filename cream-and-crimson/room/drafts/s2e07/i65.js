@@ -1,0 +1,51 @@
+PART('i65', {
+  title: "Windmills",
+  location: "I-65 north · the Accord",
+  time: 'Sat Jan 2, 2010 · 6:30 AM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "At half past six the cul-de-sac still had the night on it. The Accord took the cold the way it took everything, with one complaint and then compliance, and when the lights came on they came on as they always did, both white, one a little dimmer than the other, across the Hendersons’ garage door." },
+    { t: 'p', text: "Lincoln had the passenger seat, the D90 in his lap with the cap on, and a route from MapQuest on his knee: four pages, stapled at the corner, the turns gone over in yellow highlighter. There were three turns. Two of them were in Chicago. Behind him, in the middle of the back seat, the rice cooker sat upright in its carton with the lap belt cinched across it. He had tested the belt twice in the driveway, and once more at the stop sign." },
+    { t: 'if', cond: "f.noraChicago === 'truth'", then: [
+      { t: 'p', text: "Under the driver’s seat, flat and face down, there was a manila envelope with two letters on it in grease pencil. He could not feel it through the seat. He knew where it was every mile." }
+    ], else: [
+      { t: 'p', text: "On the board in the hall, after *BACK LATE,* there was a small purple question mark. Nobody had taken it off with a thumb. He had looked, on his way out, with his keys in his hand." }
+    ] },
+    { t: 'p', text: "The disc was Lincoln’s. He had burned it on Friday night on the family Dell and written on it in brown marker, *L.Z. ROAD 01.* “It is the first. There will be others. I am building a catalogue.” It played low. The road was dark, and there was almost nobody on it but trucks, and the trucks had their running lights on like ships." },
+    { t: 'p', text: "Lincoln was quiet through Zionsville. That was unusual enough that Wes looked over once. Lincoln was looking straight ahead through the windshield with the camera held in both hands, as if it were a hymnal." },
+    { t: 'p', text: "Before Lebanon he spoke." },
+    { t: 'p', text: "“You are wearing the good coat.”" },
+    { t: 'p', text: "“It’s cold.”" },
+    { t: 'p', text: "“To Chinatown.”" },
+    { t: 'p', text: "“It’s cold in Chinatown.”" },
+    { t: 'p', text: "“Yes.” Lincoln turned the camera over and looked at the bottom of it. “At the library I am the chaperone of record. Tuesdays. Fourth floor. I sit at the end of the table and I do the problem sets and I keep the minutes, and nobody has to say anything about anything, because I am there.”" },
+    { t: 'p', text: "The Lebanon exits went by, lit and empty." },
+    { t: 'p', text: "“Today the record has no chaperone,” said Lincoln. “I am not asking. I recommend only that the record be careful. Because I like the record.”" },
+    { t: 'p', text: "Wes drove for a while." },
+    { t: 'p', text: "“Noted.”" },
+    { t: 'p', text: "“That is her word.”" },
+    { t: 'p', text: "“It’s a word.”" },
+    { t: 'p', text: "“It is *her* word,” said Lincoln. “I have the minutes.”" },
+    { t: 'p', text: "He took the cap off the lens and put it in his coat pocket, and that seemed to close the item." },
+    { t: 'p', text: "They crossed the Wabash at Lafayette in the last of the dark. North of it the sky in the east went from black to the gray of a dishwater, and then to the gray of a sidewalk, and the land came up out of it on both sides, flat, brown with stubble, ruled off into sections by fence lines and nothing else. It was the flattest country he knew." },
+    { t: 'p', text: "Then the windmills." },
+    { t: 'p', text: "They came up out of the fields on both sides of the road at once, white, very tall, very far apart and very many, more than he could count from a moving car, and he tried. Each one had three blades, and every blade on every one of them was turning the same slow way, together, as if somebody somewhere were keeping time. At the top of each tower there was a red light. As the dawn came up the red lights thinned out into it, not all at once, here and there across the fields, like a town going to bed in the wrong order." },
+    { t: 'p', text: "Lincoln said something in his own language, one word, low." },
+    { t: 'p', text: "Then he rolled the window down. At seventy the cold came into the car like a third passenger with an opinion. Lincoln got the D90 up and leaned his shoulder into the door frame and started shooting, and kept shooting, left side and then, leaning across Wes with an apology at every frame, the right side, and then the left again. The shutter went like a typist. Wes held the wheel and his breath and the limit, and said nothing, and the windmills went on turning past them on both sides, minute after minute, as if there were no end to them." },
+    { t: 'p', text: "Then the camera made a different noise, a short flat one, and Lincoln took it down and looked at the back of it." },
+    { t: 'p', text: "“Card full.”" },
+    { t: 'p', text: "He rolled the window up. He sat with the dead camera in his lap and both hands round it, watching the towers go by without it." },
+    { t: 'p', text: "“In Wenzhou,” he said, “we would have built these first. And the farm after.”" },
+    { t: 'p', text: "The disc came round to a new track. A man began to sing, very calmly, and somewhere behind him a drum kit started falling down a flight of stairs, and kept falling, and he went on singing over the top of it as if nothing were happening at all." },
+    { t: 'p', text: "“‘Via Chicago,’” said Lincoln. “I did not choose it for the title. I chose it for the drums. The drums are having a very bad day and the singer does not mention it. I find this very American.”" },
+    { t: 'p', text: "A little past the last tower they crossed into Jasper County. The phone in the cupholder lit up and changed its mind about the hour without being asked. The clock on the dash went on saying what it had said in Carmel." },
+    { t: 'p', text: "He did not fix it. He did not look at the Hamilton either. He got it back, the hour; it was his now, and he had been told to spend it." },
+    { t: 'p', text: "After that it was Central time and long flat miles, a water tower, a grain elevator, and then the country began to fill in: a refinery standing up in its own steam, a gray lake of rooftops, the toll road, gulls over a landfill." },
+    { t: 'p', text: "And then the skyline came up out of the flat, all at once and far off, gray on gray, like a bar graph somebody had left out in the weather." },
+    { t: 'p', text: "The disc came round to the next track as if it had been waiting for the skyline. Lincoln’s hand went out toward the player, and stopped there. He listened to the first bars with his whole face. Then he sat back." },
+    { t: 'p', text: "“This is too obvious,” he said." },
+    { t: 'p', text: "He left it on." }
+  ],
+  next: 'aunt'
+});
