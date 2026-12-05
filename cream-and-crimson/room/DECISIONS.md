@@ -1039,3 +1039,17 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - The room invents the event. It must be big enough to break a girl who has been genuinely trying.
 - **AFTERMATH: Kelsey's sorority strongly dislikes Wes and Lambda Nu.** It shows up a few times afterward, some sad and some comic: frozen exchanges, philanthropy-event side-eye, a co-rec volleyball rematch, a Little 500 snub, a composite photo turned around, and so on. It's a runner into later seasons, fading slowly.
 - **Example of the sorority-dislike runner (user; S4 or later, after breakup 2):** Wes and Caroline are at the Lambda Nu house, not clearly a couple but cozier than friends should be. A brother walks in and takes one of their drinks: "I'm entitled to compensation. I was bringing a [nickname for Kelsey's house] back to my room, but she left when she saw which fraternity, because of you two." (User's intent, not verbatim; it's the comic register.) Note that the brother blames BOTH of them, a small public read on how they look together.
+### S3 PLANNING: ROUND 11 (user)
+- **WES'S INTERIOR ABOUT CAROLINE WHILE FALLING FOR KELSEY (user; governs his narration and wes.belief all of S3-S4):**
+  - He treats ALL of it as what he has to do to get over Caroline, since she's with Reid (whom he both hates and likes).
+  - He reads the continued and intensifying closeness with Caroline as friendship. When it is clearly more than that, he reads it as a consolation for the fact that he isn't over her YET, but will be.
+  - When he realizes he loves Kelsey, he thinks that means he's past it, or past it enough that the rest will recede.
+  - In the moments with Kelsey physically, flush with genuine desire and sometimes with alcohol too, he GENUINELY BELIEVES he's over Caroline.
+  - But it always comes back. In his rare moments of honesty with himself, he tells himself it's just part of getting past it, which he will, and that he'll be the guy Kelsey deserves.
+  - Write it sincerely, not as self-deception the narrator sneers at. The player sees what he can't.
+- **WES'S BIG BROTHER: TACK.** Earned and gruff: the bunker, the watch check, "Bring him by."
+- **KELSEY'S SISTER: an IU SENIOR, on campus.**
+  - She vets Wes in person and likes him instantly.
+  - In S4, as the Wes-and-Caroline rumors grow, she hears them and FIERCELY DEFENDS Wes, and Caroline too though she barely knows her. That's because of the person she has seen Wes be, and because Reid and Caroline are understood, however incorrectly, to be headed toward marriage.
+  - The room names her and decides whether she's in Kelsey's house.
+- **WES'S RETURN TO PLEDGING: warm and a little absurd.** The traditions of a brainy, broke house: history trivia, ridiculous tasks. The brothers are glad he's back. It fits the lighter season.
