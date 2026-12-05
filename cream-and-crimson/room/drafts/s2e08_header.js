@@ -5,6 +5,7 @@ HEADER({
   // row is a working title in the public shape and was not updated when the end card shipped (reported to the room).
   // The sealed working title (bible §2, row E8) is one word; it appears nowhere here. number: 8 (engine: "S2 · E8").
   title: 'First Snow', subtitle: 'Closed. Not dead.',
+  seasonFinale: true,   // Season 2 finale: the engine's end screen reads "End of Season 2" and points to the S3 room (as s1e10).
   airDate: '2010-01-03',
   // phones: s2e07's map, plus purvis (blackberry; heard only, through the Lambda Nu cordless; no phone block). Every
   // phone block in E8 is owned by wes: CORRECTIONS DESK (Wed 11:59 PM notice and e8c5_last; Thu rule-3 filing; Fri
@@ -55,7 +56,7 @@ HEADER({
     nora:      { name: 'Nora Kincaid', role: 'Sister · 16 · Carmel',
                  bio: 'Deadpan, scorched, and never without a camera; shoots Tri-X in the darkroom their father plumbed. Wrote *JAN 3 — ASK* on the board in purple. Counts on her fingers on the third stair and keeps two theories. Was told the truth on that stair, with no name in it, and went to the darkroom for twenty minutes. Came back with a manila envelope, sealed and taped, two letters on it in grease pencil an inch high. “Don’t look. Tell her I said it’s a tax.” “I’ll find out. I usually do.”' },
     ellen:     { name: 'Ellen Kincaid', role: 'Mother · Carmel',
-                 bio: 'Runs move-in day off a clipboard and teaches *Hamlet.* Writes the house on the hall whiteboard in green, “the law.” Hung a ninth stocking this year, her husband’s gray boot sock. Keeps Ruth Ann Yoder’s letter on the refrigerator, and Mr. Feeney’s card under the Indiana magnet. Walked a container of ham out to Hannah Reyes’s Camry herself: “I’m not sending anything. I’m *handing* something.” Took Lincoln in for the break because she said so.' },
+                 bio: 'Runs move-in day off a clipboard and teaches *Hamlet.* Writes the house on the hall whiteboard in green, “the law.” Hung a ninth stocking this year, her husband’s gray boot sock. Keeps Ruth Ann Yoder’s letter on the refrigerator. Walked a container of ham out to Hannah Reyes’s Camry herself: “I’m not sending anything. I’m *handing* something.” Took Lincoln in for the break because she said so.' },
     jim:       { name: 'Jim Kincaid', role: 'Father · Carmel',
                  bio: 'An orthopedic surgeon who brought his own hex key and laminates his jumper-cable instructions. On Christmas Eve in the garage told his son 1979: Sample Street, three blows, a chart that said *fall.* “It worked. That’s the worst thing I know about it.” Asked whether anyone held his: “…No. I’d like to hear about whoever’s holding yours.” Was told why the history seminar: “That’s a better reason than I had for orthopedics. Don’t tell your mother.”' },
     denny:     { name: 'Denny Kincaid', role: 'Uncle · a marina on Lake Monroe',
@@ -83,7 +84,7 @@ HEADER({
     maeve:     { name: 'Maeve Halloran', role: 'Reid’s sister · 16 · Winnetka',
                  bio: 'The youngest Halloran. Texts in capitals, mostly about dresses. Posts to Mobile Uploads from four inches away: *CARE GOT LAVALIERED!!!!!! ♥ ZX ♥ finally.*' },
     immy:      { name: 'Immy Daugherty', role: 'Sophomore · Lowell’s seminar',
-                 bio: 'Imogen. Twenty, from Madison, down on the river. A thermos, a cardigan gone at one elbow, hair she cuts herself. Lent Wes her Caulaincourt with a Madison bus transfer for a bookmark: “That’s how lending works, Kelley. January.” Texts in lower case. Was told, at p. 311, that he should have sent the Guard, and took it as a fight. In his phone as IMMY (FOOTNOTES).' },
+                 bio: 'Imogen. Twenty, from Madison, down on the river. A thermos, a cardigan gone at one elbow, hair she cuts herself. Lent Wes her Caulaincourt with a Madison bus transfer for a bookmark: “That’s how lending works, Kelley. January.” Texts in lower case. Was told, at p. 311, that he should have sent the Guard. In his phone as IMMY (FOOTNOTES).' },
     ruthann:   { name: 'Ruth Ann Yoder', role: 'Freshman · Read Center · Caroline’s roommate',
                  bio: 'From LaGrange County. Nursing. Cannot tell a lie and can tell when she hears one. Her letter to your mother, in blue ballpoint, is on the Kincaid refrigerator under an Indiana magnet. Wrote two pages to the Kincaid house over the break, in blue ink: “The amount is smaller. I counted over the break. I will tell you the number in January, if you want it.” You answered by hand, the same night.' },
     dani:      { name: 'Dani Castellano', role: 'Freshman · Briscoe 5 · Center Desk · home in Merrillville',

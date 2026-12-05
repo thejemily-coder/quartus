@@ -5,6 +5,7 @@ CC.registerEpisode({
  "number": 8,
  "title": "First Snow",
  "subtitle": "Closed. Not dead.",
+ "seasonFinale": true,
  "airDate": "2010-01-03",
  "era": {
   "phone": "iphone3gs",
@@ -96,7 +97,7 @@ CC.registerEpisode({
   "ellen": {
    "name": "Ellen Kincaid",
    "role": "Mother · Carmel",
-   "bio": "Runs move-in day off a clipboard and teaches *Hamlet.* Writes the house on the hall whiteboard in green, “the law.” Hung a ninth stocking this year, her husband’s gray boot sock. Keeps Ruth Ann Yoder’s letter on the refrigerator, and Mr. Feeney’s card under the Indiana magnet. Walked a container of ham out to Hannah Reyes’s Camry herself: “I’m not sending anything. I’m *handing* something.” Took Lincoln in for the break because she said so."
+   "bio": "Runs move-in day off a clipboard and teaches *Hamlet.* Writes the house on the hall whiteboard in green, “the law.” Hung a ninth stocking this year, her husband’s gray boot sock. Keeps Ruth Ann Yoder’s letter on the refrigerator. Walked a container of ham out to Hannah Reyes’s Camry herself: “I’m not sending anything. I’m *handing* something.” Took Lincoln in for the break because she said so."
   },
   "jim": {
    "name": "Jim Kincaid",
@@ -166,7 +167,7 @@ CC.registerEpisode({
   "immy": {
    "name": "Immy Daugherty",
    "role": "Sophomore · Lowell’s seminar",
-   "bio": "Imogen. Twenty, from Madison, down on the river. A thermos, a cardigan gone at one elbow, hair she cuts herself. Lent Wes her Caulaincourt with a Madison bus transfer for a bookmark: “That’s how lending works, Kelley. January.” Texts in lower case. Was told, at p. 311, that he should have sent the Guard, and took it as a fight. In his phone as IMMY (FOOTNOTES)."
+   "bio": "Imogen. Twenty, from Madison, down on the river. A thermos, a cardigan gone at one elbow, hair she cuts herself. Lent Wes her Caulaincourt with a Madison bus transfer for a bookmark: “That’s how lending works, Kelley. January.” Texts in lower case. Was told, at p. 311, that he should have sent the Guard. In his phone as IMMY (FOOTNOTES)."
   },
   "ruthann": {
    "name": "Ruth Ann Yoder",
