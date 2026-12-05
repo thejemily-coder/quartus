@@ -21,7 +21,7 @@ PART('first_call', {
     { t: 'p', text: "“I can hear that one. It has been dying since August and it hums about it. Some people do.”" },
     { t: 'p', text: "He found he had missed being insulted in complete sentences. It had been five days." },
     { t: 'p', text: "She was speaking low, and fast. He had had her on a back stair in Winnetka and in a cup holder at seventy, and neither had sounded like this. It was the voice of a person who had measured how far a voice goes down a stairwell, and had found it was farther than she liked." },
-    { t: 'p', text: "“Bid Day,” she said. “For the record, and in order. Eight-fifteen, envelopes, in a ballroom. Nine-forty, buses. Ten o’clock, running, which I am told I did well.”" },
+    { t: 'p', text: "“Bid Day,” she said. “For the record, and in order. Eight-fifteen, envelopes, in a hall. Nine-forty, buses. Ten o’clock, running, which I am told I did well.”" },
     { t: 'p', text: "“Who told you?”" },
     { t: 'p', text: "“A committee. It was unanimous. Ten thirty-five, a pin.”" },
     { t: 'p', text: "“What’s on it?”" },
@@ -84,7 +84,7 @@ PART('first_call', {
     { t: 'p', text: "“Then file the remainder. Items accumulate. I’m told it is laminated.”" },
     { t: 'p', text: "Then she spoke again. It was unprompted, and it came at the same low speed as the schedule, with nothing before it to say it was coming." },
     { t: 'p', text: "“One item for the record. The desk filed before it telephoned Lake Forest. I’d like that entered.”" },
-    { t: 'p', text: "He had had 10:52 since 10:52. It was on four messages in his coat. What he had not had until tonight was 11:32. She had read him both off a schedule ten minutes ago, forty minutes apart, in order, and had gone on to the chicken salad. Now she had come back for it. She wanted it written down by somebody else." },
+    { t: 'p', text: "He had had 10:52 since 10:52. It was on four messages in his coat. What he had not had until tonight was 11:32. She had read him both off a schedule ten minutes ago, forty minutes apart, in order, and had gone on to the chicken salad. Now she had come back for it." },
     { t: 'choice', id: 'e1c6_entered', style: 'dialogue', prompt: "*Before Lake Forest. She’d like that entered.*", options: [
       { tag: 'Desk', text: "“Entered.”",
         fx: { flag: { enteredHow: 'plain' }, log: "First call. Fourteen minutes. Entered." },

@@ -10,17 +10,17 @@ PART('floor_drive', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He put the phone in his pocket with her capitals still on it and walked forty feet, and was counted." },
-    { t: 'p', text: "The lounge had eleven people in it and the energy of thirty. Somebody had dragged the couch round to face the whiteboard instead of the television, so that the room looked like a congregation that had changed religions. Lincoln stood at the board in his necktie with the sleeves rolled to the elbow and the marker uncapped, and the cap in his teeth, and he turned when the door opened the way a man turns on a trading floor when a phone rings that might be the one." },
+    { t: 'p', text: "The lounge had eleven people in it and the energy of thirty. Somebody had dragged the couch round to face the whiteboard instead of the television, so that the room looked like a congregation that had changed religions. Lincoln stood at the board in his necktie with the sleeves rolled to the elbow and the marker uncapped, and the cap in his teeth, and he turned when the door opened as if it might be the one." },
     { t: 'p', text: "“Kincaid. Twenty-three is Kincaid if he gave.”" },
     { t: 'if', cond: "f.haitiText === 'gave'", then: [
       { t: 'p', text: "“I gave at noon. You made the stroke. You thanked the board.”" },
-      { t: 'p', text: "Lincoln took the cap out of his teeth. He found the fifteenth stroke, the long one, with the end of the marker, and nodded at it as at an old acquaintance. “Then you are twenty-three in spirit,” he said, “and may hold the marker.”" }
+      { t: 'p', text: "Lincoln took the cap out of his teeth. He found the fifteenth stroke, the long one, with the end of the marker, and nodded at it as at an old acquaintance. “Then you are fifteen,” he said, “and twenty-three is still open. You may hold the marker.”" }
     ], else: [
       { t: 'p', text: "“Not on the phone,” Wes said. “It’s my dad’s bill.”" },
       { t: 'p', text: "Lincoln took the cap out of his teeth and considered this for exactly as long as it took to say. “Then you are not twenty-three,” he said, “and may hold the marker. The marker is not a donation. The marker is a job.”" }
     ] },
     { t: 'p', text: "He held out the marker. Wes took it. It was black, chisel tip, warm from Lincoln’s hand, and for the rest of the night it was the most important object on the fourth floor." },
-    { t: 'p', text: "Lincoln did not need it. Lincoln had the room. He worked it from the front with his hands, like a man calling bids. Somebody would hold up a phone with the confirmation on it and Lincoln would point at them with two fingers and say “Show me the YES,” and walk over and read it, and say “Confirmed. Room?” and the room number would be called out, and Lincoln would turn to Wes and say “Stroke,” and Wes would make one. By nine he had found that there was a right way to make a stroke and that Lincoln had opinions about it." },
+    { t: 'p', text: "Lincoln did not need it. Lincoln had the room. He worked it from the front with his hands. Somebody would hold up a phone with the confirmation on it and Lincoln would point at them with two fingers and say “Show me the YES,” and walk over and read it, and say “Confirmed. Room?” and the room number would be called out, and Lincoln would turn to Wes and say “Stroke,” and Wes would make one. By nine he had found that there was a right way to make a stroke and that Lincoln had opinions about it." },
     { t: 'p', text: "“Vertical, Kincaid. That one is leaning. It looks like it wants to leave.”" },
     { t: 'p', text: "“It’s a line.”" },
     { t: 'p', text: "“It is a ten-dollar line. Respect it.”" },
@@ -69,9 +69,9 @@ PART('floor_drive', {
     { t: 'p', text: "In the corner by the radiator Juice’s can went up, too. He held it up for exactly as long as everyone else held theirs. Then he put it down by the shoebox and did the next dollar." },
     { t: 'p', text: "Sully drank and stepped down off the ottoman fast, too fast, and sat on the couch with his elbows on his knees, and looked at the board for a while as though it were very interesting. Wes made the next stroke. Somebody started telling a story about a dog." },
     { t: 'p', text: "At twenty to ten Naveen stopped deleting." },
-    { t: 'p', text: "He did not announce it either. He turned the MacBook round on his knees so that the couch could see the screen, which for Naveen was a press conference. It was the floor’s group, the wall nobody had written on since the eighth. He had been holding a story since the fall, one source and a door, and he had told anybody who asked that he did not publish on one. Tonight he had two." },
+    { t: 'p', text: "He did not announce it either. He turned the MacBook round on his knees so that the couch could see the screen, which for Naveen was a press conference. It was the floor’s group, the wall nobody had written on since break. He had been holding a story since the fall, one source and a door, and he had told anybody who asked that he did not publish on one. Tonight he had two." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
-      { kind: 'post', from: 'naveen', to: '4N: A HOLDING COMPANY', text: "4 North: 31 texts, 1 shoe box. Two sources.", time: 'Wed at 9:41pm' }
+      { kind: 'post', from: 'naveen', to: '4N: A HOLDING COMPANY', text: "4 North: 31 texts, 1 shoe box. Two sources.", time: 'Today at 9:41pm' }
     ] },
     { t: 'p', text: "“Who’s the two sources?” Tanner said." },
     { t: 'p', text: "“The board,” Naveen said, “and Lincoln.”" },
@@ -90,7 +90,7 @@ PART('floor_drive', {
     { t: 'if', cond: "f.shoeBox === 'gave'", then: [
       { t: 'p', text: "Forty-one of Juice’s, folded lengthwise. One ten with a name on the lid above it. Two singles from five, in Kristen’s handwriting on a Post-it: *5 NORTH (IN SOLIDARITY).*" }
     ], else: [
-      { t: 'p', text: "Forty-one of Juice’s, folded lengthwise. Twelve more in odd bills, from people who would rather give a ten in their hand than on a bill that went to their mothers, and two singles from five with a Post-it in Kristen’s handwriting: *5 NORTH (IN SOLIDARITY).*" }
+      { t: 'p', text: "Forty-one of Juice’s, folded lengthwise. Ten more in odd bills, from people who would rather give a ten in their hand than on a bill that went to their mothers, and two singles from five with a Post-it in Kristen’s handwriting: *5 NORTH (IN SOLIDARITY).*" }
     ] },
     { t: 'p', text: "Lincoln wrote it on the board, under the column, in smaller capitals: **+ $53 CASH (SHOE BOX).** He had a plan for it involving a bank and a cashier’s check, and it was a good plan." },
     { t: 'p', text: "Wes took a picture of the board with his phone. It came out a little crooked, with the glare of the overhead light in one corner, and every stroke straight." },

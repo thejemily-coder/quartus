@@ -6,7 +6,7 @@ PART('lowell_form', {
   heat: 0,
   blocks: [
     { t: 'if', cond: "f.immyS3", then: [
-      { t: 'p', text: "He had had three hours of sleep in his own bunk on top of five in somebody else’s. He had had a shower, and eggs. He had a clean shirt on under the good coat, and in the coat a guest-pass stub that he had not thrown away. He felt like a man who has been out of town overnight and has come back to find all his things where he left them." }
+      { t: 'p', text: "He had had two hours of sleep in his own bunk on top of five in somebody else’s. He had had a shower, and eggs. He had a clean shirt on under the good coat, and in the coat a guest-pass stub that he had not thrown away. All his things were where he had left them." }
     ], else: [
       { t: 'p', text: "The photograph of the whiteboard had been printed. His mother had told him so at 8:05, by text, with a period. It was on the board in the kitchen in Carmel by now, forty-one strokes in Lincoln’s hand and a column headed 4 NORTH. He had slept nine hours in his own bunk. He felt like a man with nothing in his pockets that needed explaining." }
     ] },
@@ -38,14 +38,14 @@ PART('lowell_form', {
           { t: 'p', text: "“I didn’t say yes,” Wes said." },
           { t: 'p', text: "“You put it in a pocket. That’s the yes that counts in January.” Lowell had the blue pencil again and was looking for his place on somebody’s first page. “The other kind comes in April with a signature on it. I’m in no hurry. I’ve been in no hurry since 1981.”" },
           { t: 'p', text: "“It’s only folded.”" },
-          { t: 'p', text: "“Once. I saw. A man who means to lose a thing folds it four times.”" }
+          { t: 'p', text: "“Once. I counted. If you meant to lose it, it would be four.”" }
         ] },
       { tag: 'Want', text: "Hand it back.",
         fx: { flag: { declForm: 'back' }, log: "A form from Lowell." },
         blocks: [
           { t: 'p', text: "He read it through once more, to the bottom. Then he held it out across the desk, the right way up for the other man." },
           { t: 'p', text: "“Not yet,” Wes said." },
-          { t: 'p', text: "Lowell took it. He did not look let down, and he did not look surprised. He looked like a man who has been handed back a library book in good condition. He laid the form on the corner of the desk and squared it to the edge again, with two fingers." },
+          { t: 'p', text: "Lowell took it. He did not look let down, and he did not look surprised. He took it as he took back a paper he had already graded. He laid the form on the corner of the desk and squared it to the edge again, with two fingers." },
           { t: 'p', text: "“It lives there. It’s not going anywhere and neither am I, more’s the pity.” He picked up the blue pencil. “You said ‘yet,’ Mr. Kincaid. I didn’t put it in your mouth.”" },
           { t: 'p', text: "“No, sir.”" },
           { t: 'p', text: "“It’s a good word. People build on it.”" }
@@ -63,7 +63,7 @@ PART('lowell_form', {
     ] },
     { t: 'p', text: "“Monday,” Lowell said, to the page in front of him. “You march on Moscow or you don’t; I forget which I told you. Read it either way. Shut the door to about there.”" },
     { t: 'p', text: "He shut it to about there." },
-    { t: 'p', text: "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap; the bus transfer was in the book, at 412, where it belonged." },
+    { t: 'p', text: "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap. Wherever the book was this morning, the bus transfer was in it, at 412, where it belonged." },
     { t: 'p', text: "He went out the front. The steps had been shoveled to the stone, and they were full of people going up. He went down past them. At the bottom step, where a navy coat had turned round on Tuesday, he found that he was walking with one hand flat on the outside of his coat pocket. He took the hand away and went on down the walk." }
   ],
   next: 'reid_jordan'

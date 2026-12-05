@@ -22,7 +22,7 @@ PART('couch_rings', {
     { t: 'p', text: "Wes did not say anything. Something came up out of November and stood in front of him. The Briscoe lobby at seven in the morning, a binder open on the counter, three small torn collars of paper on three steel rings, and a pair of tweezers. A boy coming out of the stairwell with a laundry basket on his hip and his chin on a box of Tide, who saw two people and an open book and took the long way round the couches, eyes front." },
     { t: 'p', text: "And then a fire in a trophy room, and a pleasant voice listing what it knew: *three little paper rings that the desk girl swept up and dated, bless her.*" },
     { t: 'p', text: "So that was the how." },
-    { t: 'p', text: "He got that much. He did not get the rest, the thing in Tanner’s voice, which was not guilt exactly. It was how people talk about a last visit. As if there had been a friend there once, and Tanner had gone on being useful to him in the wrong direction until there was nothing left, and the end of it had been a box of Tide." },
+    { t: 'p', text: "He got that much. The rest was in Tanner’s voice, and it was Tanner’s." },
     { t: 'p', text: "He let Tanner have it. It did not seem to be his to take apart." },
     { t: 'p', text: "“So if anybody’s still counting envelopes,” Tanner said. “That’s the count.”" },
     { t: 'p', text: "“Nobody’s counting.”" },

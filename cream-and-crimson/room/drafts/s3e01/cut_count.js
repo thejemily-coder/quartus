@@ -1,7 +1,7 @@
 // S3E01 cut_count — Ruth Ann's column. Camera only, no interior, under 250 words. No stat, no flag.
 PART('cut_count', {
   title: "Blue Ink",
-  location: "Read Center, Tenth Street · a double room",
+  location: "Read Center, Eagleson Avenue · a double room",
   time: 'Mon Jan 11, 2010 · 11:39 PM',
   pov: 'ensemble',
   heat: 0,

@@ -23,7 +23,7 @@ PART('collins_cousins', {
     { t: 'p', text: "“It’s his own words.”" },
     { t: 'p', text: "“It’s his own *review.* He’s not remembering August, Kincaid. He’s grading it. Find me the page where he says it in August to somebody who could’ve stopped the wagons.”" },
     { t: 'p', text: "“Vitebsk. He said the campaign was over.”" },
-    { t: 'p', text: "“And then he had dinner and marched. That’s not a plan. That’s a mood.”" },
+    { t: 'p', text: "“And then he had dinner and marched. That’s not a plan. That’s dinner.”" },
     { t: 'p', text: "He was standing on the rag rug with his hands coming up. He could feel them. “He’s not lying on 412. He’s late. A man can be right late. That doesn’t make it — ”" },
     { t: 'p', text: "She got down off the bed to make the point. She made it with one finger, on his breastbone, and when it was made the finger stayed there and the rest of her hand came down flat beside it." },
     { t: 'p', text: "“Hold that thought,” Immy said. “No, actually, keep talking, I like it when you’re wrong out loud.”" },

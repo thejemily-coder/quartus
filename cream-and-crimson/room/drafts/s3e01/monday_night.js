@@ -1,7 +1,7 @@
 // S3E01 monday_night — "Watching or looking". S3 caps: romance 30, others 20, wes.want -12..+12.
 // No backWay increment (not dramatized as the back way). isaiah.bond +1 on 'looking' only (10 -> 11, clamp 20). fatherSon 0.
 // Isaiah never names her. The photograph is one sentence. No comment thread read aloud.
-// Deviation: Isaiah is on the BOTTOM bunk (canon: Wes has the top; s2e08 and earlier).
+// Isaiah is on the bottom bunk, Wes on the top, as in s2e01-s2e08.
 PART('monday_night', {
   title: "Watching or Looking",
   location: "Briscoe Quad · 4 North, room 4N-12",

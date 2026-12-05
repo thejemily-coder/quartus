@@ -1,6 +1,7 @@
 // S3E01 cold_open — "Fourteen". S3 caps: romance 30, others 20, wes.want -12..+12.
 // No choice block. wes.temper reset to floor (2). sully.bond +1 once (13 -> 14, clamp 20). Flag bidDay.
 // No thermometer number. One line on Saturday's Illinois loss, no player named.
+// Seeds backWay at its canon baseline of 1 (Dec 18; season3_bible §5) when the save carries none.
 PART('cold_open', {
   title: "Fourteen",
   location: "The SRSC · an auxiliary court, then Fee Lane",
@@ -9,7 +10,8 @@ PART('cold_open', {
   heat: 0,
   blocks: [
     { t: 'set', fx: { setStat: { 'wes.temper': 2 }, flag: { bidDay: true }, log: "Fourteen from Sully. Seventeen to Hannah." } },
-    { t: 'p', text: "The doors at the SRSC stuck in the cold. They had stuck since December. You put your shoulder into the left one and it came away from the frame with a sound like a cooler lid, and the heat inside hit you in the face along with the smell of rubber floor and other people’s mornings." },
+    { t: 'if', cond: "!(s['backWay'] > 0)", then: [ { t: 'set', fx: { stat: { backWay: 1 } } } ] },
+    { t: 'p', text: "The doors at the SRSC stuck in the cold. They had stuck since December. Wes put his shoulder into the left one and it came away from the frame with a sound like a cooler lid, and the heat inside hit him in the face along with the smell of rubber floor and other people’s mornings." },
     { t: 'p', text: "It was ten after five. The lot behind them was dark, with old snow pushed up at the edges in a gray wall the plows had made on Thursday and nobody had come back for. The sky over Fee Lane had not started anything yet. It was the kind of cold that got into the hinges of things." },
     { t: 'p', text: "Isaiah had the court at the far end, the one with the dead light. He liked it because nobody else did. He dropped his bag on the baseline and unzipped it and took out, in order, a ball, a second ball, a towel, a water bottle with his name on it in white tape, and a sheet of paper in a plastic sleeve. He looked at the paper for one second and put it back, flat, between the towels." },
     { t: 'p', text: "It was the box score. Reggie had laminated it at a store. It went everywhere the bag went." },
@@ -17,7 +19,7 @@ PART('cold_open', {
     { t: 'p', text: "Wes went under the basket." },
     { t: 'p', text: "That was the arrangement. Isaiah shot, and Wes rebounded, and fed it back out to wherever Isaiah was going to be, which was never where he had been. Nobody had ever said it out loud. Wes had caught for nine years. He knew what the job was. The job was to be where the ball came down and give it back better than you got it." },
     { t: 'p', text: "The first one went in. So did the next six. The ball came through the net with that sound it made at five in the morning in an empty gym, like a sheet being shaken out, and Wes took it on the first bounce and turned and put it in Isaiah’s hands at the elbow, and Isaiah was already rising." },
-    { t: 'p', text: "“Saturday,” Isaiah said, on the eighth one, “we had ’em at the half.”" },
+    { t: 'p', text: "“Saturday,” Isaiah said, on the seventh one, “we had ’em at the half.”" },
     { t: 'p', text: "“I saw.”" },
     { t: 'p', text: "“Then you saw the rest.” It went in. He held his follow-through a second longer than he needed to, at nobody. “Sixty-six, sixty. My father called it a learning experience. My father has never once in his life called anything a learning experience. He’s been reading.”" },
     { t: 'p', text: "That was all on Saturday. Isaiah had decided that before he walked in, and Wes could tell, and let him have it." },
@@ -54,13 +56,13 @@ PART('cold_open', {
     { t: 'p', text: "They came out by the stuck door into the dark, and it was still dark, and colder for the hour inside." },
     { t: 'p', text: "They walked back up Fee Lane with their hoods up and their hands in the pouches." },
     { t: 'p', text: "There were buses on Fee." },
-    { t: 'p', text: "There were six of them, nosed in along the curb past the stadium lot, white charters with the engines going and nobody aboard. Their running lights were on. Their windows were black. Each had a sheet of paper taped inside the windshield, on the passenger side, with something written on it in marker too far off to read." },
+    { t: 'p', text: "There were six of them, nosed in along the curb past the stadium lot, white charters with frost on the windshields and nobody aboard. Their running lights were on. Their windows were black. Each had a sheet of paper taped inside the windshield, on the passenger side, with something written on it in marker too far off to read." },
     { t: 'p', text: "Wes did not know what they were for. A team, he thought. A church." },
     { t: 'p', text: "They passed the first one. The paper in the windshield said **3** in marker, very large, and under it in smaller capitals a list of Greek letters, a whole row of them, and a time." },
     { t: 'p', text: "Then he knew." },
     { t: 'p', text: "Isaiah did not look at the buses. He looked at Wes, sideways, for about as long as it took to see what he needed to, and then at the sidewalk again." },
     { t: 'p', text: "“Rebound,” he said." },
-    { t: 'p', text: "They went on up Fee Lane to Briscoe with the buses idling behind them in the dark, warming up for something. Wes put his hand in the pocket of the sweatshirt, where the phone was, and left it there, and did not take it out." }
+    { t: 'p', text: "They went on up Fee Lane to Briscoe with the buses waiting behind them in the dark for something. Wes put his hand in the pocket of the sweatshirt, where the phone was, and left it there, and did not take it out." }
   ],
   next: 'jordan_ten'
 });

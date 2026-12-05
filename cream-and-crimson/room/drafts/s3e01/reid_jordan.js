@@ -11,7 +11,7 @@ PART('reid_jordan', {
     { t: 'p', text: "So at twenty to four on Thursday he was out on it with a five-gallon bucket of rock salt and a coffee can, working down from the porch steps toward the street. Drew had not inventoried the coffee can. It was the one thing Wes had touched all week without initialing a sheet." },
     { t: 'p', text: "Across Jordan the Zeta portico had nobody on it. Three houses up, the Tudor had its curtains drawn at every window, with the cream linings to the street. They had been drawn since Monday afternoon. Twenty-six girls had gone in there, and nothing had come out since but a song." },
     { t: 'p', text: "A door banged across the way." },
-    { t: 'p', text: "Reid Halloran came down the Zeta steps and straight over the street without looking either way. He was in a quarter-zip and no coat. He had both hands up at his shoulders with the palms out, like a man walking up on a horse." },
+    { t: 'p', text: "Reid Halloran came down the Zeta steps and straight over the street without looking either way. He was in a quarter-zip and no coat. He had both hands up at his shoulders with the palms out." },
     { t: 'p', text: "“Kincaid! Don’t throw it. I come in peace.”" },
     { t: 'p', text: "“It’s not that kind of salt.”" },
     { t: 'p', text: "“It’s exactly that kind of salt. My nana does it over her shoulder.” He came up the walk and put his hands under his arms. He was pink with the cold, and he was glad to see Wes. It was all over him, the way it is on a dog. Nobody had ever taught him to hold any of it back for later. “Dude. Monday. Did you see her?”" },
@@ -51,7 +51,7 @@ PART('reid_jordan', {
           { t: 'p', text: "He had told him. It had come by text on a Friday, lower-case, and he had been waiting six days to say it out loud to somebody’s face. It was better out loud." },
           { t: 'p', text: "“Tell Columbus.”" },
           { t: 'p', text: "“I would. Who do I call?”" },
-          { t: 'p', text: "He had his phone half out of his pocket. He would have done it, too. He would have gotten a man in Ohio on the line and been liked by him inside a minute, and it would have done no good. Wes laughed. He couldn’t help it. Reid put the phone back, satisfied, like a man who has been paid in the right currency." }
+          { t: 'p', text: "He had his phone half out of his pocket. He would have done it, too. He would have gotten a man in Ohio on the line and been liked by him inside a minute, and it would have done no good. Wes laughed. He couldn’t help it. Reid put the phone back, satisfied." }
         ] },
       { tag: 'Street', text: "“Ask me when I’m not.”",
         fx: { flag: { reidExchange: 'later' }, log: "Reid, on Jordan." },

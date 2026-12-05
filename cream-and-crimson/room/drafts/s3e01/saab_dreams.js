@@ -6,7 +6,7 @@ PART('saab_dreams', {
   heat: 0,
   blocks: [
     { t: 'p', text: "Sully’s number that morning had been seventeen. It had come at 5:15, lower-case, with a period, and he had sent it back the same way." },
-    { t: 'p', text: "Tonight the Michigan game had come and gone on the lounge set. It was in Ann Arbor, and it finished 69-45 the wrong way. Nobody had stayed for the second half. Naveen had stayed for four minutes of it, on principle, and then the principle had gone to bed." },
+    { t: 'p', text: "Tonight the Michigan game had come and gone on the set in the lobby lounge. It was in Ann Arbor, and it finished 69-45 the wrong way. Nobody had stayed for the second half. Naveen had stayed for four minutes of it, on principle, and then the principle had gone to bed." },
     { t: 'p', text: "At 11:26 Wes was on the step with the penny when it rang, and he let it ring once, as you let a pitch go by to see it." },
     { t: 'p', text: "It was the car again. The blower was on high. Under the blower there was a radio, which she had not turned off: a station out of somewhere, coming in and going out, and on it Fleetwood Mac, in the middle of “Dreams.” He knew it in two bars. It lived in that car on a cassette. Tonight it had come to her over the air instead, and she had left it on." },
     { t: 'p', text: "“The desk has eleven minutes and a paddle.”" },
@@ -30,7 +30,7 @@ PART('saab_dreams', {
     { t: 'p', text: "“He will. I should like it forwarded.”" },
     { t: 'p', text: "Somebody two flights down came in from outside, stamped twice and went through a fire door. Wes brought his voice down." },
     { t: 'p', text: "“You had pledge meeting.”" },
-    { t: 'p', text: "“I had pledge meeting.” She gave it as she had given him Monday, by the clock, like a train. “Seven-ten, roll. I am pleased to report twenty-six of twenty-six; one of us answered for another, who was in the lavatory, and it was let go. Seven-fourteen, dues, by check, to a girl with a cash box and a mother in banking. Seven-twenty, a song. It has hand motions. The desk will go to its grave without describing them.”" },
+    { t: 'p', text: "“I had pledge meeting.” She gave it as she had given him Monday, by the clock, like a train. “Seven-ten, roll. I am pleased to report twenty-six of twenty-six; one of us answered for another, who was in the ladies’ room, and it was let go. Seven-fourteen, dues, by check, to a girl with a cash box and a mother in banking. Seven-twenty, a song. It has hand motions. The desk will go to its grave without describing them.”" },
     { t: 'p', text: "That was three. The schedule had a pace to it, and the pace had room in it for a fourth, and he waited for the fourth. The blower ran. The radio came in and went out and came in." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
@@ -39,7 +39,7 @@ PART('saab_dreams', {
     { t: 'p', text: "“It is. I have had worse from better companies.”" },
     { t: 'p', text: "He let it be nothing. A line was a thing that could be checked, and she checked everything." },
     { t: 'p', text: "“Your day,” she said. “One item. The desk is rationing.”" },
-    { t: 'choice', id: 'e1c13_record', style: 'dialogue', prompt: "*One item. She has nine minutes and a radio.*", options: [
+    { t: 'choice', id: 'e1c13_record', style: 'dialogue', prompt: "*One item. She has eleven minutes and a radio.*", options: [
       { tag: 'Desk', text: "The form.",
         fx: { flag: { thuRecord: 'form' }, log: "Thursday. Eleven minutes." },
         blocks: [
@@ -78,7 +78,7 @@ PART('saab_dreams', {
           { t: 'p', text: "“…He said that.”" },
           { t: 'p', text: "“For a bus.”" },
           { t: 'p', text: "“The desk declines to confirm the bus.”" },
-          { t: 'p', text: "He was laughing, and he kept it low. It was a statement and not a question, and it had been about a street, not a house. Rule four had not so much as looked up. He had had a decent thing to report about a decent man, and he had reported it, and it had made her laugh. He put that under the same heading as everything else this week." }
+          { t: 'p', text: "He was laughing, and he kept it low. It was a statement and not a question, and it had been about a street, not a house. Rule four had not so much as looked up. He had had a decent thing to report about a decent man, and he had reported it, and it had made her laugh." }
         ] },
       { tag: 'Desk', text: "“You first. You’ve got eleven minutes.”",
         fx: { flag: { thuRecord: 'hers' }, log: "Thursday. Eleven minutes." },
@@ -105,7 +105,7 @@ PART('saab_dreams', {
     { t: 'beat', text: "*10:31*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "He went back up. The hall on four was dark except for the exit sign and a line of light under Lincoln’s door." },
-    { t: 'p', text: "Four nights, and four calls. Fourteen minutes, six, four, eleven; he had not meant to keep the figures, and he had them. None of it had been about anything. A table of contents. A can of paint. A paddle with level letters." },
+    { t: 'p', text: "Four nights, and four calls. Fourteen minutes, six, four, eleven; he had not meant to keep the figures, and he had them." },
     { t: 'p', text: "She was Reid Halloran’s, in public and in the letters, with a lamb on her collar, and on Monday she had run across a street to where she was supposed to be. He had watched her do it. That was the fact, and he was going to live in it. And at some hour every night a telephone rang and it was his friend, sounding like herself. He had gone five days in January without that. It was a good thing to have a friend back." },
     { t: 'p', text: "He set the alarm for five. He put the phone on the desk beside the bed, face up." }
   ],

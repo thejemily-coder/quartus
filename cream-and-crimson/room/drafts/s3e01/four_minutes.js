@@ -34,7 +34,7 @@ PART('four_minutes', {
     { t: 'p', text: "It was 6:59. He had been told about a can of paint and an election, and he had told about a whiteboard. She had not asked what he was doing with his evening, and he could not have told her. At 6:59 he had the whole of it, and nothing in it." },
     { t: 'p', text: "He went and brushed his teeth." },
     { t: 'card', kind: 'time', text: "8:20 PM" },
-    { t: 'p', text: "He was at his desk with chapter fifteen when the phone lit up next to it." },
+    { t: 'p', text: "He was at his desk with chapter two when the phone lit up next to it." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'IMMY (FOOTNOTES)', items: [
       { from: 'immy', text: "KINCAID. PAGE 412 IS A LIE AND I CAN PROVE IT. COLLINS. I BOUGHT THE VAMPIRE WEEKEND YESTERDAY. BRING NOTHING.", time: 'Wed 8:20 PM' }
     ] },

@@ -266,7 +266,7 @@ p.pp strong{font-weight:600;color:var(--cream)}
 .batt::after{content:"";position:absolute;right:-4px;top:2px;width:2px;height:4px;background:currentColor;border-radius:0 1px 1px 0}
 .batt b{position:absolute;inset:1px;right:30%;background:currentColor;border-radius:.5px}
 .nav{flex:none;position:relative;display:flex;align-items:center;justify-content:center;height:44px;padding:0 6px;background:linear-gradient(#b3c0d1 0%,#8a9db6 50%,#7389a7 51%,#6e85a3 100%);border-bottom:1px solid #2d3642;font:700 19px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.45)}
-.nav .nt{max-width:58%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav .nt{max-width:calc(100% - 184px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nav .bk,.nav .ed{position:absolute;top:7px;height:30px;padding:0 10px 0 16px;font:700 12px/30px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.4);background:linear-gradient(#8ea1ba,#5f7899 50%,#4f6a8f 51%,#4a678c);border:1px solid #3b4d68;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
 .nav .bk{left:6px;clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 50%);border-radius:0 5px 5px 0}
 .nav .ed{right:6px;padding:0 10px;border-radius:5px}
@@ -1050,7 +1050,7 @@ function applyFx(fx, sc){
 }
 const dayOf = t => String(t||'').split('\u00b7')[0].trim();
 function pushFb(it){ state.phone.fb.push(Object.assign({ id: 'fb' + Date.now().toString(36) + Math.random().toString(36).slice(2,6), day: dayOf(sceneTimeStr()) }, it)); }
-function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\b/.test(t)) return t; return d.replace(/,\s*\d{4}$/, '') + ' at ' + t.replace(/^(Today|Yesterday) at /i, ''); }
+function fbTime(it){ const t = it.time || ''; const d = it.day; if(!d || d === dayOf(sceneTimeStr()) || /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\b/.test(t)) return t; const tt = t.replace(/^(Today|Yesterday)( at )?/i, ''); return d.replace(/,\s*\d{4}$/, '') + (tt ? ' at ' + tt : ''); }
 
 /* ---- choices ---- */
 function visibleOptions(b){

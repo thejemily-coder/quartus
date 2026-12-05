@@ -37,7 +37,7 @@ PART('wax_dawn', {
           { t: 'p', text: "“I know.”" },
           { t: 'p', text: "“It’s nothing bad, Carmel. I swear to God. It’s just a lot of standing.”" },
           { t: 'p', text: "“And reading,” Teo said." },
-          { t: 'p', text: "“So much reading.” Sully shut his eyes against the memory of it, swaying a little, delighted. “I have read more this week than in high school. I have read things *out loud.* My mother would sit down on the floor.”" }
+          { t: 'p', text: "“So much reading.” Sully shut his eyes against the memory of it, swaying a little, delighted. “I have read more this week than in high school. My mother would sit down on the floor.”" }
         ] },
       { tag: 'Joke', text: "“You smell like church.”",
         fx: { flag: { waxAsked: 'church' }, log: "Told Sully he smelled like church." },
@@ -63,7 +63,7 @@ PART('wax_dawn', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "yesterday was 250. explain.", time: 'Wed 7:40 AM' }
     ] },
-    { t: 'p', text: "Two hundred and fifty had been the page he was on in the Kelley book at 5:16 on Tuesday morning, under a lamp, before the gym. That was all it had been. He did not think the rule allowed him to say so. The rule was any number but six, and a number explained was a number spent." },
+    { t: 'p', text: "Two hundred and fifty had been the number on the door of his eight o’clock, read off the brass at two minutes to eight on Tuesday, before a man inside began reading his slides. That was all it had been. He did not think the rule allowed him to say so. The rule was any number but six, and a number explained was a number spent." },
     { t: 'choice', id: 'e1m10_number', style: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', time: '7:42 AM', prompt: "*Wednesday’s number.*", options: [
       { tag: 'Number', text: "“1812”", sms: "1812",
         fx: { flag: { numSent: '1812' }, log: "Sent Hannah 1812." },
@@ -85,9 +85,9 @@ PART('wax_dawn', {
         fx: { flag: { numSent: '90999' }, log: "Sent Hannah 90999." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "i sent mine last night. good number.", time: 'Wed 7:44 AM' }
+            { from: 'hannah', text: "i sent mine at midnight. good number.", time: 'Wed 7:44 AM' }
           ] },
-          { t: 'p', text: "It was the first number he had sent her that meant something, and she had known what it meant before he did. That was about right." }
+          { t: 'p', text: "He had read it off the crawl on the lobby set at six, coming in from the gym. It was the first number he had sent her that meant something, and she had known what it meant before he did. That was about right." }
         ] },
       { tag: 'Number', text: "“6”", cond: 'false', lockedHint: "Not six." }
     ] },
@@ -98,7 +98,7 @@ PART('wax_dawn', {
     { t: 'p', text: "Under that, on the left, ruled off with a yardstick, a single column headed **4 NORTH.** It had three strokes in it. Somebody had already tried to draw a smiley face beside the third and it had been wiped away with a thumb, leaving a gray crescent of moon." },
     { t: 'p', text: "Lincoln was not there. His marker was, on the ledge, capped, laid exactly parallel to the frame. He had found the number at twenty to seven, Naveen said from the couch, on three websites, and confirmed it on a fourth, and then gone to his eight o’clock in a necktie as if nothing were different, which for Lincoln was the same thing as saying that everything was." },
     { t: 'card', kind: 'time', text: "12:05 PM" },
-    { t: 'p', text: "By noon it said fourteen: two gates of five, tied off with a slash, and four standing. Lincoln was back, in front of it, eating rice out of the lid of the smaller of his two cookers with a plastic spoon and looking at the column the way a man on a trading floor looks at a ticker he has money on." },
+    { t: 'p', text: "By noon it said fourteen: two gates of five, tied off with a slash, and four standing. Lincoln was back, in front of it, eating rice out of the lid of the smaller of his two cookers with a plastic spoon and looking at the column as if it might still change." },
     { t: 'p', text: "He did not say anything when Wes came in. He did not ask. The board asked, and it asked everybody the same, in the same size." },
     { t: 'p', text: "Wes had the phone in his hand. It was on the Kincaid plan. It had always been on the Kincaid plan; the bill came to the cul-de-sac in an envelope with a window, and his father paid it on the fifteenth with a check." },
     { t: 'choice', id: 'e1m11_haiti', style: 'phone', app: 'sms', owner: 'wes', thread: '90999', time: '12:06 PM', prompt: "*Ten dollars. The fifteenth of the month.*", options: [
