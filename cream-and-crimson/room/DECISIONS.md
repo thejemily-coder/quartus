@@ -883,3 +883,18 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **After the SECOND breakup with girlfriend #2:** she shows up again. This time she has made his coffee disgusting on purpose. Nothing sickening; think eight packets of Splenda and half almond milk, or the room's equivalent. He spits out his first sip and gets a laugh from her that is half mean, half genuine. In her words, not verbatim: "You still deserve it, even more for doing it again, but I'm here anyway. If there's a third go-round, I'm dumping the coffee onto you."
 - **How this fits:** it sits ALONGSIDE her anger, not instead of it. The three-layer indictment (quoting his Jan 8 words) is how she reacts to him DATING the girlfriend. The coffees are how she shows up when it ENDS. She is angry and loyal at once. "Carmel" stays her name for him.
 - **Timing:** match the two-breakup shape already logged for girlfriend #2. A third breakup with girlfriend #2 is not planned, so the threat stays a threat; the room may pay it off with a later girlfriend if it ever fits.
+
+## PROCESS (user): SERIES-WIDE CONSISTENCY REVIEW
+- As the series grows, the room reviews ALL previous episodes and notes in some form, not word for word, for consistency of character and story. Today writers read DECISIONS, the bibles and mostly the last one or two episode digests. The digests total about 180k words and grow about 10k per episode, and cast_bible.md has not been updated since S1 planning.
+- Plan:
+  1. **SERIES_CANON.md** (room/story/): a compact rolling ledger with a hard cap of about 20k words. It has:
+     - per-character current state (facts established, voice tics, what they know and don't, relationship to Wes and Caroline);
+     - a dated timeline;
+     - open threads and promises;
+     - runners and callbacks;
+     - "never contradict" facts.
+     It is built once from all the digests after the S2 finale, before S3 planning.
+  2. **Each episode's digest step also UPDATES the ledger** (append and revise, keep it under the cap).
+  3. **Writers and showrunner read the ledger every episode**, plus the last two digests. Older digests are searched (grep) only when a scene touches an older thread.
+  4. **A series-consistency lens in the audit** checks the new episode against the ledger and searches older digests for any character or object it reuses.
+  5. **At each season's end,** the season's digests are compressed into a season summary, and cast_bible.md is refreshed.
