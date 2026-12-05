@@ -945,3 +945,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   3. She'll be a GREAT TEACHER: he sees her with kids and sees the life he wants.
   4. HER FAMILY: a loud table where he's adopted on sight.
 - **Her jealousy:** the room decides how it shows, within the established shape (Caroline warm to her at first; little comments that sharpen week by week after initiation; the ultimatum; breakup 1 late March; make-up; breakup 2 early April). Build it from her traits: funny, emotionally sharp, competitive, faith worn lightly.
+### S3 PLANNING: ROUND 4 (user)
+- **Kelsey's house:** a friendly, sporty middle house, known for winning intramurals and big philanthropy events. Nobody's snob, everybody's favorite exchange. It's fictional; the room names it, and it must not be Caroline's house.
+- **S3 has 10 EPISODES** (like S1), running from Bid Day, Mon Jan 11, 2010, to about Caroline's initiation (late Feb or early March). Room for more ensemble and more of Kelsey's beginning. With the S3 format rule (more choices per episode) on top.
+- **Sully's recovery in S3:** the room decides what's truest to him.
+- **The History major:** Wes tells BOTH PARENTS AT THE TABLE, in a planned, nervous announcement at a family dinner. It happens by the time he registers for fall 2010 classes. If registration falls in April, this is S4; the room places it.
