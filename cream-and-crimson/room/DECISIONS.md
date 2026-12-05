@@ -822,3 +822,12 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - Dani over Christmas: Wes wants to reach out but honors her rule (no contact). If she texts him, he answers. Whether she texts is the room's call.
 - Immy over break: light banter texts now and then, keeping it warm until January.
 - Wes's politics (2009): center-right, Indiana suburban, like his upbringing.
+
+## S2E06 aired (canon save v10609, snapshot db27)
+- Canon: xmasNight GO/SAID ("I'm in a mood about somebody's jewelry. And I wanted to come over. Both."); e6c1_vote Both; orange "I called 911."; pew Shield; peace Take his hand; e6c5_1979 "Did anyone hold yours?"; Dani: said nothing (kept her rule); Immy p. 240 text; call25 "My father told me a year."; jewelry "Does it fit?"; Maeve's post: shut the window; card read aloud; porch_call "Near it".
+- Stats: caroline bond 13 / tension 15 / trust 14 / jealous 8; wes.belief 2; hannah.bond 13; hannah.line 11; fatherSon 12; tack.bond 12; lincoln.bond 11; cole.thaw 6; wes.want 7; wes.exposure 13.
+
+## Showrunner note after S2E06 (for E7): THE SOURCE IS JEALOUS TOO (user, verbatim intent)
+- SET BEAT, no choice: E7's OPENING (Tue Dec 29). Having sat on it since Maeve's post on Saturday, Wes texts the CORRECTIONS DESK, in his own voice, something to the effect of: "Statement. The source has seen a photograph of the withdrawn jewelry. The source realizes he has no standing either. The source is nevertheless jealous too. The source does not care for it either."
+- Purpose: a deliberate echo of the Read lot exchange before break (S2E04: her "no standing… I am jealous anyway. I find I don't care for it."), with Wes now more or less matching her admission. It is jealousy on the record, not a confession of love; ERA PACING still holds (no kiss, no "I love you", no relationship talk).
+- Her reply (form, timing, what it costs or moves) is the room's call, true to Caroline and to where they are. The room should let the text change the weather of E7 (the calls, New Year's, Chicago) in whatever way is truest; the stat budget still applies (caroline.tension has one point left in S2).
