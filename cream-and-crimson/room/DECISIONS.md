@@ -1096,3 +1096,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Lindsay's role is the sting: she talked Kelsey into going. That feeds her private guilt and her anger at Wes (S4 ADDITIONS; S3 ROUND 13).
 - **GIRLFRIEND #3: shape her in ROUNDS with the user, like Kelsey,** when S4 planning starts. Don't finalize her before then.
 - **THE S4 ADMISSION (finals week, early May 2010):** at S4 planning the room PITCHES SEVERAL OPTIONS (who speaks first, where, what's said) for the user to pick from or combine. Don't lock it before then.
+- **REID AND BREAKUP 1 (user; S4).**
+  - The public proof behind breakup 1 gets back to Reid. He believes Caroline, or whoever reaches him first, that it was innocent and out of context.
+  - He is (falsely) rewarded for that belief when Wes and Kelsey quickly get back together.
+  - During Wes and Kelsey's second stint, Reid JOKES WITH WES about it, in his voice, not verbatim: something clichéd and cloying about girls being emotional or overreacting, but that's why it pays to be careful about how things look. He bets Wes learned his lesson, with a clap on the shoulder and a laugh.
+  - Then he adds that Caroline felt just awful about Kelsey getting the wrong idea about them, and that she'd be more careful about that sort of thing.
+  - Wes KNOWS that isn't true: he saw and heard plainly from Caroline that she was relieved.
+  - Play it as Reid being kind, confident and oblivious, in the established "wonderful about it" register.
+  - Wes holds two things he can't say: Caroline's relief, and what Caroline told Reid. (Reconcile with the sealed Reid track; nothing sealed surfaces.)
