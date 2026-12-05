@@ -920,3 +920,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Mostly she cares that he's honest with her. Consequences for honesty tend to get in the way of honesty, the way drinking tickets for calling an ambulance stop people calling. (That's an EMT's logic, and it should sound like her, in her voice.)
   - She is the one person he can tell the truth about Caroline without paying for it.
 - This pairs with the earlier Dani notes (the anger only at girlfriends, the coffees, Hannah as the model arrangement). Dani and Hannah are two different kinds of friend and should be written as a contrast.
+
+## S3 PLANNING (user Q&A, after the S2 finale)
+### GIRLFRIEND #2: ROUND 1 (user). Canon; adds to GIRLFRIEND #2 and SPRING 2010 DIRECTION.
+- **Hometown:** a small Indy-area town (Franklin or Martinsville type). Close to Carmel on the map, nothing like it in money.
+- **Path:** ELEMENTARY EDUCATION, said out loud, happily and without apology. That is the thing Wes secretly wants. It's a quiet ache on his side that she never knows about (until the room decides otherwise).
+- **Family:** big, loud and close. Siblings and cousins, Sunday dinners, a mom who adopts Wes on sight. A warm contrast with Carmel's quiet. (Fits FAMILIES AND GIRLFRIENDS: he meets them, and she meets the Kincaids.)
+- **Her edge (all of these):** funny and goofy, she laughs at herself, does voices, and makes Wes laugh in a way that isn't the desk's dry wit; a competitive athlete, a former high-school star who plays intramurals to win and trash-talks; EMOTIONALLY SHARP, uncomplicated but not naive, she reads people well, which is exactly why the Caroline thing gets to her; FAITH WORN LIGHTLY.
+- **Faith and the physical pace (user):** a more progressive, mainline-Protestant view. She doesn't think she has to wait for marriage, but sex is important and should be treated that way. So they kiss and touch early, often and with increasing intensity, and SEX WAITS A LITTLE LONGER, until she's sure they're actually something. She sets that pace herself and says so plainly. Writers render the build fully and explicitly per the content rules (both 18+), with the wait as character, not prudishness.
