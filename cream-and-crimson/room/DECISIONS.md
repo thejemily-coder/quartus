@@ -933,4 +933,15 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Sport: VOLLEYBALL.** An all-conference high-school player in a state where girls' volleyball is huge. She still dives for everything and plays intramurals to win.
 - **The meet:** at the late-January Lambda Nu exchange, while she's a new pledge, SHE BEATS HIM AT A GAME (beer pong or flip cup). She trash-talks, he loses badly, and he's charmed.
 - **First time together: AROUND VALENTINE'S DAY.** Valentine's is when she decides they're real; per her "when I'm sure" rule, the room places it on or near Feb 14. (The Valentine's rules stand: their plans are less extravagant than Reid's and not in the same place; whatever passes between Wes and Caroline that day stays private or raises no flags.)
-- The yellow-scarf girl from the S2 finale (seen at First Invite and on the Lambda Nu walk) is now KELSEY in canon. The room may keep or drop the "thanked every door" tell.
+- **The yellow-scarf girl from the S2 finale IS KELSEY (user confirmed).** She was seen at First Invite thanking every door, and slipping on the Lambda Nu walk while Wes was on the porch. Wes never registered her. The game never points it out; the player who remembers catches it. The "thanks every door" tell is hers.
+### KELSEY: ROUND 3 (user)
+- **Baby of the family.**
+  - Her ONLY SISTER likes Wes instantly.
+  - Her BROTHERS size him up, end up loving him, and are treating him like family BY EARLY MARCH.
+  - That makes the breakups all the more brutal: he loses a family, not just a girl.
+- **What Wes loves about her (ALL FOUR):**
+  1. She's EASY: no codes, no desk, no subtext, a rest he didn't know he needed.
+  2. She MAKES HIM LAUGH: goofy, physical, unselfconscious fun, and he's never been this unguarded.
+  3. She'll be a GREAT TEACHER: he sees her with kids and sees the life he wants.
+  4. HER FAMILY: a loud table where he's adopted on sight.
+- **Her jealousy:** the room decides how it shows, within the established shape (Caroline warm to her at first; little comments that sharpen week by week after initiation; the ultimatum; breakup 1 late March; make-up; breakup 2 early April). Build it from her traits: funny, emotionally sharp, competitive, faith worn lightly.
