@@ -1020,3 +1020,12 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **ABEYANCE RESOLVES IN S3: WES IS INITIATED.** He's back on track as a pledge and becomes a full brother BEFORE Kelsey, Bernie, Caroline, Whitney and the rest become sisters. The room reconciles the Jan 25 consultant meeting, the insurer, the nine2 letter and the sealed house track with this outcome without surfacing anything sealed.
 - **VALENTINE'S DAY, WES AND KELSEY:** something GOOFY AND EARNEST. A homemade, slightly ridiculous date that is very them. The room invents it.
 - **CO-REC VOLLEYBALL:** Kelsey drafts Wes onto a co-rec intramural team. He's mediocre, and she trash-talks him lovingly. It's a runner for the season.
+### S3 PLANNING: ROUND 10 (user)
+- **"I LOVE YOU": KELSEY SAYS IT FIRST, and Wes says it back and means it.**
+  - The room places it, likely late February or around spring break.
+  - It makes the breakups exactly as devastating as planned.
+  - It also makes DANI ANGRY AT HIM AGAIN the first time she overhears them, or sees something cutesy on Facebook with "i love you" in it. This feeds her three-layer anger: he said it to her first, on Dec 13.
+- **SERIES RULE (user): after the second breakup with Kelsey, Wes NEVER says "I love you" to a girl who isn't Caroline again.** That includes Ruth Ann, Whitney, girlfriend #3, #4 and anyone else. The room tracks it in SERIES_CANON.
+- **Their physical relationship:** BOTH, BUILDING. Playful and joyful early (laughing in bed, goofy, unselfconscious), deepening into tender and intense as it gets serious. It is distinct from Hannah's sadness and from the charge with Caroline. Graphic per the content rules, both 18+.
+- **Kelsey's hometown: FRANKLIN, Indiana.** Johnson County, south of Indianapolis: the courthouse square, Franklin College. Real details, verified for 2010.
+- **Caroline's side while Wes and Kelsey get together: ONE SMALL TELL.** Cutaways stay exterior (what she does, never what she feels). One or two of them may let a single unguarded moment show, such as a pause or a look, with NO interior narration. Within the sealed-material rules.
