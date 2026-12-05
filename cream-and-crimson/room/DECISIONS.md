@@ -1004,3 +1004,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Dramatic irony: the one thing he edits is the thing that ends them. Don't wink at it.
 - **Super Bowl XLIV** (Sun Feb 7, 2010; the Colts lose to the Saints): the room decides where Wes watches it.
 - **MEET THE PARENTS, BOTH WAYS, BOTH IN S3.** Wes meets Kelsey's family, and she meets the Kincaids, before the S3 finale, so the S4 breakups cost both families. This stays consistent with her brothers treating him like family by early March.
+- **Nora and Teddy on Kelsey:** Teddy is instantly a fan. Nora is cautious at first, then Kelsey's realness WINS HER OVER. (After Kelsey, the established rule still holds: neither of them invests in later girlfriends, and Caroline gets the girlfriend treatment.)
+- **Ruth Ann on Kelsey:** the room decides, within the Ruth Ann build.
+- **Caroline's pledgeship difficulty:** the room decides, against the sealed plan.
+- **HANNAH IN S3: A FEW REAL SCENES.** Two or three across the season, in person (she's at IU, in Forest): the Kelsey telling, maybe an EMT moment, and a check-in where she gives her honest, non-punishing read. Otherwise texts. The Carmel rule holds: nothing physical in Bloomington, and nothing at all while Wes is with Kelsey (CHEATING RULE).
