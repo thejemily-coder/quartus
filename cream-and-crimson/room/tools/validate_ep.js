@@ -32,7 +32,8 @@ const DEFAULT_MAJORS = {
   s2e04: 'e4c1_doors,e4c2_wholeft,e4c3_card,e4c4_immy,e4c5_show,e4c5_tree,e4c6_paper,e4c7_which,e4c8_reply,e4c9_denny,e4c10_invite,e4c11_board',
   s2e05: 'e5c1_envelope,e5c2_table,e5c2_bench,e5c3_list,e5c4_close,e5c5_statement,e5c6_nothing,e5c7_pushback,e5c8_line,e5c9_reyes,e5c10_camry,e5c11_nora',
   s2e06: 'e6c1_vote,e6c2_orange,e6c3_pew,e6c4_peace,e6c5_1979,e6c6_jewelry,e6c7_night,e6c8_door,e6c8_head,e6c9_card',
-  s2e07: 'e7c2_ink,e7c1_asks,e7c3_justnow,e7c4_sully,e7c5_nye,e7c6_twelve,e7c6_lids,e7c7_central,e7c8_envelope,e7c9_throat,e7c10_curb,e7c11_clasp'
+  s2e07: 'e7c2_ink,e7c1_asks,e7c3_justnow,e7c4_sully,e7c5_nye,e7c6_twelve,e7c6_lids,e7c7_central,e7c8_envelope,e7c9_throat,e7c10_curb,e7c11_clasp',
+  s2e08: 'e8c1_ask,e8c2_nine,e8c3_teach,e8c4_five,e8c5_last,e8c6_file,e8c7_owen,e8c8_head,e8c9_purvis,e8c10_last'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };

@@ -143,7 +143,7 @@ PART('briscoe_back', {
     ] },
     { t: 'p', text: "At 12:25 the phone went in his coat, on the right. The left side had a slip in it." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'OWEN RENNER', items: [
-      { from: 'Owen Renner', text: "third floor. now ok?", time: 'Fri 12:25 PM' }
+      { from: 'owen', text: "third floor. now ok?", time: 'Fri 12:25 PM' }
     ] },
     { t: 'p', text: "He went down one flight." }
   ],

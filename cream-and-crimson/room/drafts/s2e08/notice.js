@@ -37,7 +37,7 @@ PART('notice', {
     { t: 'p', text: "The screen put 11:59 beside it." },
     { t: 'p', text: "The phone rang." },
     { t: 'p', text: "It rang once. It stopped before he had it off the desk." },
-    { t: 'p', text: "*Missed call (1) — CORRECTIONS DESK — 11:59 PM.*" },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', missed: true, items: [] },
     { t: 'p', text: "He looked at that. Then he looked at the card, at the second line, in the capitals she had learned for an afternoon. *DO NOT CALL IT. IT CALLS.* It had called. He did not call it back." },
     { t: 'p', text: "The Hamilton went over the twelve. There was nothing. At 12:01 there was nothing, and the furnace came on under the floor." },
     { t: 'p', text: "He turned off the lamp. The door was open a hand’s width on the hall, and the hall light was on for Teddy. It came across the desk in a bar. The card could still be read by it." },
