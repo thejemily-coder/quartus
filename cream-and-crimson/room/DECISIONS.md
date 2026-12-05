@@ -853,3 +853,10 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   2. She is annoyed that it isn't Caroline, the girl she broke up with him over. If she stepped aside, it should at least have been for that.
   3. What she is actually mad about: he is going to hurt the new girl over the exact thing he admitted Dani was right about. The thing for Caroline has clearly only intensified since January. His own Jan 8 words ("it wouldn't have been fair to you", "it could have been something worse", "you were right") are the indictment. She is angry on the new girl's behalf as much as her own.
 - The writers stage these layers so the third is the one she finally says out loud, or the one that lands, while the first two leak around it. She's likely to do this again with later girlfriends, each time with less patience.
+- **Scope (user): ONLY GIRLFRIENDS trigger the anger.**
+  - Hookups and flings bother Dani personally, just as the reverse would bother him. She accepts that as the cost of breaking up with him and isn't mad about them. Beyond his general wellbeing, they aren't her business. She can wince, but she doesn't indict.
+  - The three-layer anger (and quoting the Jan 8 minute back at him) is reserved for girlfriends, because a girlfriend is a person he can hurt the way Dani was right to protect herself from.
+- **Much later (user; the room keeps it on the long-range board):**
+  - Dani eventually learns that Caroline and Wes are sleeping together while Caroline is still with Reid. The user suggests Caroline is "likely engaged at that point?" and leaves it as a question; THE ROOM DECIDES the timing against the sealed plan and does not confirm it to the user.
+  - Dani is furious ON WES'S BEHALF. She doesn't doubt that Caroline's feelings for Wes are real. She believes that, whatever Caroline means, Caroline is stringing him along and will happily keep doing it after she has married Reid, and that Caroline is never going to do anything but hurt him.
+  - This is Dani's point of view, not the narrator's verdict. The room reconciles it with leads §10 and the sealed track and keeps their resolution sealed.
