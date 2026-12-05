@@ -1112,3 +1112,13 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Wes is in the worst seat. He knows nothing physical happened and knows he couldn't honestly say nothing is there; his own house is caught between.
   - Lindsay, a senior in that house, watches her sister's house pay for her vouching. That's private guilt, per S3 ROUND 13.
   - The room decides how Caroline handles being the cause: whether she stops it, can't, or lets it run (against the sealed plan), and how the ostracism fades.
+  - **CAROLINE'S MOVE (user):** she privately asks both Reid and the higher-ups in her house to drop it.
+    - She frames it as a Streisand effect: letting Kelsey, who's "clearly unwell," tire herself out would make the whole thing vanish quicker. (Note the cost of that framing: to save Kelsey's house she has to call Kelsey unwell.)
+    - Her pleas read as gracious and make her look even better to both. They tell her it's not about her anymore; it's about the honor of their houses, and they have to do this.
+    - She tells Wes privately that she tried, she really did. Wes doesn't blame her in the slightest; he just feels awful.
+  - **DANI:** she hears only snippets of the Greek-house drama, compared with getting every detail of his Kelsey breakups. Still, she is FURIOUS with Wes again for letting "those rich kids" tar and feather Kelsey over something he knows is true.
+  - **WES'S PUBLIC LINE (user):** in the end he cares about Caroline more, so he can never say publicly that Kelsey was right. His defense: Kelsey told the truth about what she saw; she just didn't understand it. To the other Greeks this reads as Wes being more gracious than Kelsey deserves.
+  - **LAMBDA NU (user):**
+    - Inside his own house, the brothers start wondering and quietly making assumptions about Wes and Caroline. Those assumptions only grow in sophomore year.
+    - They NEVER repeat them outside the house. They like Caroline personally a great deal, since she acts more and more like herself there with Wes, and they're romantically attached to the idea of sticking it to Zeta in such an enormous way.
+    - This feeds the "fraternity treats Caroline like his girlfriend" canon and the house's role in the secret era.
