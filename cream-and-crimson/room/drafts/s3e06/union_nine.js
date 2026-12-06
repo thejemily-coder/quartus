@@ -1,0 +1,65 @@
+// S3E06 union_nine — TIER-1 (Group A, the desk). Kelsey's Wednesday table begins; Caroline sits nine minutes and is OUT OF THE BUILDING before the bit.
+// WHEN THE FRIENDSHIP GOES PUBLIC: deniable in every particular (her route, her cover, her limit), chosen by her, no narration in her head.
+// "Kincaid." "Whitlock." is all of it between them: no touch, no private word, no look held, no "Wes". A yard and six people.
+// She says "I", never "the desk"; warm to Kelsey, never a word or pause against her; nothing from the dateline call is repeated at the table.
+// One retro sentence for call #30 (ten to one; the ruling; she asked the date), agreeing with wildermuth_four's sentence. No direct speech from it.
+// Ruth Ann: no contractions. Watch face-in on sitting, face-out at the door (he sees it; the narration does not say what he makes of it).
+// fx: unionLunch true; caroline.bond +1 clamped at the S3 stop of 18 (no change on this save). Log. Exit: union_bit, two minutes later.
+PART('union_nine', {
+  title: "Nine Minutes",
+  location: "Indiana Memorial Union, the Commons",
+  time: 'Wed Feb 10, 2010 · 12:02 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "She got down off the chair when she had them. By then the table was already a fact: two tables, really, shoved together under the windows, with a view of the snow and a grocery bag of day-old donuts in the middle where a centerpiece would go." },
+    { t: 'p', text: "“Owen, this is everybody. Everybody, Owen. He’s nice, don’t ruin it.” Kelsey pointed with a donut. “Bree, sets. Teo, cooks. Ruth Ann, you met her serve last night if you were near it. Lincoln’s in charge.”" },
+    { t: 'p', text: "“I am not in charge. I am the secretary.” Lincoln had a napkin flat on the table and a pen uncapped over it. “The founder is in charge. I have drawn up a charter. *The Wednesday Table. Quorum: four. The founder has two votes; this was a condition of the founder.*”" },
+    { t: 'p', text: "“It was,” Kelsey said." },
+    { t: 'p', text: "“I move it be ratified.”" },
+    { t: 'p', text: "“I second,” said Ruth Ann, who had soup. “I do not know what I have seconded.”" },
+    { t: 'p', text: "“That is how it is done,” Lincoln said, and wrote *Ratified.*" },
+    { t: 'p', text: "Wes took the chair beside Kelsey, at the window end, and she put half a cruller on his tray without looking, the way her mother did it. He had been reinstated for one day. Caroline had had the ruling since ten to one that morning, by telephone, and had asked only what the date was, and had said that the desk would be examined on something else that night and regretted the conflict." },
+    { t: 'card', kind: 'time', text: "12:05 PM" },
+    { t: 'p', text: "There were two ways through the Commons from the line. The short one went past the salad bar. The long one ran the length of the windows and past the end of this table." },
+    { t: 'p', text: "Three women came down the long one with trays. Cream sweaters, all three, with the letters small over the heart. Bernie Travers was at the back, saying something he could not hear and then could." },
+    { t: 'p', text: "“We never eat here.”" },
+    { t: 'p', text: "“We do on Wednesdays,” Caroline said, to the aisle ahead of her." },
+    { t: 'p', text: "Ruth Ann could see both aisles from where she sat. She looked at the long one. Then she looked at her soup." },
+    { t: 'p', text: "Kelsey saw them a second later, and went up on her knees on the chair." },
+    { t: 'p', text: "“*Caroline!* Sit! We have a chair, we have like four chairs!”" },
+    { t: 'p', text: "Caroline stopped with her tray level. She looked once round the room: the doors, the line, a table of letters by the pillar, a table of somebody’s brothers in letters by the tray return. Then she shifted the tray to one hand and turned her watch on her wrist, so that the face lay against the inside of it." },
+    { t: 'p', text: "“That’s kind,” she said. “Thank you. For a few minutes.”" },
+    { t: 'p', text: "She sat at the far end, between Bernie and Kasia. The lamb pin; a salad; a glass of water. She was a girl Kelsey knew from a study group on the fourth floor of the library, sitting down where she had been asked to. He was a yard and six people from her." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Whitlock.”" },
+    { t: 'p', text: "It went down the length of two tables, level, the way a name gets said off a roll. That was all of it. She picked up her fork, and he took the cruller, and they did not speak to each other again." },
+    { t: 'p', text: "“Ambassador,” Lincoln said." },
+    { t: 'p', text: "“Mr. Zhou. I’m told there’s a charter.”" },
+    { t: 'p', text: "“It is on a napkin. It is binding.” He wrote. “*Guests: three. Whitlock, C.; Travers, B.; Kowalczyk, K.*”" },
+    { t: 'p', text: "“We’re *guests,*” Bernie said. “Huh.” She began to eat as if somebody might take it back." },
+    { t: 'p', text: "Kasia saluted Teo with her fork, for no reason. Teo had never seen her before in his life. He saluted back, and made a note." },
+    { t: 'p', text: "Caroline turned to Kelsey, and was simply warm." },
+    { t: 'p', text: "“Ruth Ann gave me last night’s fourth game point by point. She does not embellish. I was impressed anyway.”" },
+    { t: 'p', text: "“She served it *out,*” Kelsey said." },
+    { t: 'p', text: "“I served,” said Ruth Ann. “Out is where it ended.”" },
+    { t: 'p', text: "Caroline’s mouth did the thing it did instead of smiling. “I’d have liked to see it. I was being graded on a song.”" },
+    { t: 'p', text: "“You get *graded?* We just have to be loud.” Kelsey passed the donut bag down the table, hand to hand, toward her. “Take one. They’re from yesterday, they’re basically toast. Okay, so, Sunday. We lost. We don’t talk about it. My mom fed him four times.”" },
+    { t: 'p', text: "“I’m glad somebody is.”" },
+    { t: 'p', text: "It was light, and it was said to the table, and the table laughed. Bree said he ate like a guy defusing something. Owen, who had been at this table for six minutes and had a jelly donut in each hand, said that was true, actually. Kelsey leaned her whole shoulder into Wes’s and stayed there." },
+    { t: 'p', text: "Caroline took a plain one from the bag and thanked Kasia for handing it on. She ate a third of it and very little of the salad." },
+    { t: 'p', text: "She asked Kelsey whether the sunflower had come out. Kelsey said the sunflower had come out a *hubcap,* again, and that she was going to tell the house it was abstract. Caroline said, “I’d say it was a wheel and that you meant it,” and Kelsey pointed at her down the table and said, “*That’s* what I’m saying. Oh my gosh. That’s exactly what I’m saying.”" },
+    { t: 'p', text: "At nine minutes by the clock over the tray return, Caroline was the first to stand." },
+    { t: 'p', text: "“I have study hours, and a card that wants signing by one o’clock.” Bernie, still chewing, held up the card. It had a column of times on it in three inks. “Kelsey. Thank you for the chair.”" },
+    { t: 'p', text: "“Come *back!* It’s every Wednesday!”" },
+    { t: 'p', text: "“I’d like that.”" },
+    { t: 'p', text: "She collected her tray. Kasia collected the rest of the plain donut off it, and Bernie came last with the card held in her teeth. Caroline did not look down the table as she went. She went by the short way, past the salad bar." },
+    { t: 'p', text: "At the doors she moved the tray to one hand again and turned the watch face-out. Wes saw her do it." },
+    { t: 'p', text: "Then the doors had shut behind three cream sweaters, and through the glass they were on the stairs, and then they were out of the building." },
+    { t: 'set', fx: { flag: { unionLunch: true }, log: "Wed Feb 10. She sat nine minutes." } },
+    { t: 'if', cond: "(s['caroline.bond'] || 0) < 18", then: [ { t: 'set', fx: { stat: { 'caroline.bond': 1 } } } ] },
+    { t: 'p', text: "“I *love* her,” Kelsey said. “She says ‘I’d like that’ like she’s signing something.”" },
+    { t: 'p', text: "“The guests sat nine minutes,” Lincoln said, writing. “I am entering nine.”" }
+  ],
+  next: 'union_bit'
+});
