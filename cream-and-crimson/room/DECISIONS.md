@@ -1301,3 +1301,6 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **A CALL ON THE B&B DAY:** there is a Caroline call that day, either earlier or a brief one that night (writers pick). Jealousy stays exterior (cutaway rule; tells E3 done, E7 left).
 - **THE B&B NIGHT: BIBLE AS WRITTEN.** Playful, loud, unselfconscious, maximally graphic; the "worth it" line and the slap.
 - **TELLING CAROLINE:** he REPORTS, desk-style, that he was in Brown County with "the third party" (location only, no detail). That prompts Caroline to notice he sounds like he had a good night, and the FIRST-TIME CALL EXCHANGE already set up plays from there (the correspondent has no desire to ever hear such reports from the desk; her surprised laugh; the only answer both true and pleasing to the desk). This refines "He doesn't bring it up": he brings up WHERE, not WHAT.
+
+## PROCESS (user): FABLE LIMIT FALLBACK
+- When the Fable usage limit is hit (likely during S3E05 or S3E06), PROCEED WITHOUT ASKING: everything Fable would do (showrunner beat sheet, Wes/Caroline scenes, the current romantic interest's scenes) is done by Opus 5.5 (the default model) until the weekly reset. Then the standing Fable allocation resumes.
