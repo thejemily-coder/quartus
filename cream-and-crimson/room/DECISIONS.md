@@ -1207,3 +1207,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - REPUTATION: beyond the people closest to him, Wes is regarded as ONE OF THE MORE NOTORIOUS WOMANIZERS ON GREEK ROW, alongside the reputation of his FISTS AND TEMPER, which CAROLINE PROVOKES AND DRAWS OUT OFTEN in sophomore and junior years.
 - Together these make him A FIGURE OF SIGNIFICANT INTEREST ON CAMPUS: some girls are WARNED AWAY from him; some CAN'T RESIST.
 - (Meters: this is where wes.temper's undescribed 11-20 band and wes.rep start to matter; draw those bands at S6 planning.)
+- HOW TO PLAY THE DARK STRETCH (user; sophomore year on, after the S6 first kiss): Wes LIES, CHEATS and DISREGARDS FEELINGS in ways that DISGUST, UPSET and ANGER the girls and MAKE THEM FEEL USED. But he is NEVER TRULY PREDATORY (no coercion, no targeting the vulnerable, no deception about consent; the girls are adults who choose, and are wronged by his callousness, not preyed on).
+  - He stays a MIXED FIGURE to the reader: SYMPATHY and DISAPPOINTMENT/DISGUST at once.
+  - The happy and intimate moments with Caroline LIGHT UP THE DARKNESS.
+  - His pain and grief at not being with her, and hers for him, ADD WEIGHT AND DEPTH to his callousness (they explain it; they never excuse it on the page).
+  - Consistent with the CHEATING RULE: he cheats on girlfriends only after he has crossed the line with Caroline (the secret era).
