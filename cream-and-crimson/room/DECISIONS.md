@@ -1131,6 +1131,14 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
     - It's INITIALLY AWKWARD for both: being told to be close is not the same as being close.
     - Their closeness QUICKLY TURNS INTO JOKES about it. They riff on the mandate ("for appearances," "on orders from the house," the desk register) where people can see them, and the joking itself becomes the cover.
     - The irony stays unspoken: the campaign built on denying that anything is there gives them more open time together than ever.
+  - **LAMBDA NU'S "FRIENDSHIP" RUNNER (user; from breakup 2 through sophomore and junior years).**
+    - The brothers joke OFTEN about Wes and Caroline's "friendship," riffing on public and semi-public moments between them. In their voice, not verbatim: "as friends do," "friendly touch," "nothing to see, folks, just two friends," "get a room. A FRIENDLY room, I mean, obviously."
+    - **AUDIENCE DISCIPLINE DECAYS.** At first they joke only in front of brothers, pledges, Caroline and longstanding girlfriends or friends of the house. They get SLOPPIER through sophomore and junior year. Each lapse in front of an outsider is a small risk the room can cash in (a stray line overheard, a Bitsy item, a Zeta ear).
+    - **CAROLINE'S ARC WITH IT.**
+      - Early: she tries to hide any embarrassment and sometimes goes pink.
+      - Nearer the "worst kept secret" era, and very much during it: she starts DOING IT BACK at them, or does it on her own in front of them ("as friends do"), especially after things have quite obviously stopped being something friends do.
+      - Her joining the joke is a barometer of how far she's come. Track it across seasons.
+    - **THE BROTHERS KNOW SHE KEEPS SPENDING THE NIGHT AT THE HOUSE.** It's part of what they joke about inside the walls, and the house still never repeats it outside (the existing rule; only the jokes get sloppy, not the facts).
 
 ### S4 DIRECTION: AFTER BREAKUP 2, AND S4 PACING (user; supersedes "After breakup 2: a relapse with Dani... if Dani holds firm, it's Hannah")
 - **DANI: HAPPENS REGARDLESS.** Sometime while Wes is single in S4 (AFTER breakup 2; the stretch between breakups 1 and 2 doesn't count, since he's planning to get Kelsey back), Dani is furious at him and yelling about one aspect of what he did (the Greek fight, Kelsey, the lie). They sleep together anyway. She says "I told you so", and that thinking less of him because of what he did MADE IT EASIER. Rare, honest, costly to her (DANI AFTER THE BREAKUP).
