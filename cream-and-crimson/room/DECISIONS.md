@@ -1219,3 +1219,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - EXCLUSIVE NIGHT (Tue Jan 26): "everything but" INCLUDES ORAL, both ways; everything short of sex; her line stays exactly where she drew it. First time stays early Feb, somewhere planned.
 - DANI MEETS KELSEY (the Briscoe desk sign-in, while Dani is inside her minute): Dani is WARM AND KIND to Kelsey. It isn't Kelsey's fault, and Dani makes sure she feels welcome. Wes is the one who gets nothing. (Supersedes the bible's "The desk girl looked at me like I owed her money." Kelsey's read of Dani is warm.)
 - WES TELLS KELSEY ABOUT DANI THIS EPISODE (E4), prompted by the sign-in, the same week as Hannah: "last semester's girl, didn't work out," WITHOUT THE REASON (the edit). The omission is the name of Caroline; no outright lie (bible §5.5 SHRUG rule).
+
+## MUTUAL JEALOUSY, S3-S4 (user)
+- Wes's and Caroline's MUTUAL JEALOUSY (his over Reid, hers over Kelsey) GROWS SLOWLY over S3 and S4.
+- The SMALL CRACKS make each of them PLEASED when they are told about, or notice, the other's jealousy. Right now it is MORE OF A CUTE THING BETWEEN THEM (a desk item, a dry line, a look one of them catches and enjoys).
+- Their actual FIGHTS with each other over jealousy WAIT UNTIL POST-KELSEY GIRLS (many of those fights are semi-public). No jealousy fight between Wes and Caroline in S3; in S4 only what the defined beats require (breakup 1's aftermath, the drunk call) and nothing that reads as a fight about jealousy.
+- Meters: caroline.jealous rises slowly per the bible; any "pleased" moment is a small warmth beat, not a tension spike.
