@@ -1,0 +1,46 @@
+// S3E03 seminar_makeup — standard. No choice, no flags, no stat. Lowell's make-up Monday on Tuesday Jan 19.
+// Lowell does not say "teach". Immy does not touch Wes in the building. The Morrow is in Wes's bag (immyBook), her transfer at 412.
+// No historian quoted beyond a clause. Retreat read from the ledgers, Smolensk first and backward (matches tuesday_stair's report).
+PART('seminar_makeup', {
+  title: "Smolensk, Reversed",
+  location: "Ballantine Hall · the seminar room",
+  time: 'Tue Jan 19, 2010 · 2:30 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Lowell was in the doorway with the sign-in sheet on a clipboard, the way a man stands at the door of a bus he has chartered himself and paid for." },
+    { t: 'p', text: "“Monday was a holiday,” he said, to each of them as they passed, “and I do not give those back. This is Monday.”" },
+    { t: 'p', text: "Nine of the eleven had come. The two who had not were, in Lowell’s view, at Monday, wherever Monday had gone, and he drew a neat line through each of their names to show it. Pruitt came in under the Colts hat. Ms. Ferris had a new bag of something. The girl who had laid her pen down flat a week ago had the same chair and the pen already out." },
+    { t: 'p', text: "Immy was across the table, in the green sweater and the ruin of its sleeve, with the steel thermos standing at her elbow like counsel. She looked at his bag, where the Morrow was, and seemed satisfied that it was in the room, and with nothing else." },
+    { t: 'p', text: "The year was still on the board. Under it Lowell wrote, with the flourish, *NOVEMBER,* and capped the marker." },
+    { t: 'p', text: "“Last week I promised that two of you would argue each other’s side. I have thought better of it. You would both be good at it, and I would learn nothing. I am reversing the army instead. Everybody reads the retreat forward, in the snow, with the Cossacks. It is a very good story and it is told by the people who lived. Today we start at Smolensk, in November, where the stores were, and go backward to find out who ate them.”" },
+    { t: 'p', text: "He dealt two stacks of photocopies down the table like a game he had invented. Immy got the ledgers: flour, biscuit, rice, brandy, issued and received and written off, in a clerk’s hand, with a typed translation clipped to every third page. Wes got the letters: a soldier’s, a surgeon’s, a captain’s to his mother, the ones that had come out in somebody’s pocket." },
+    { t: 'p', text: "“Ms. Daugherty, what arrived. Mr. Kincaid, who it arrived to. The rest of you will catch them lying. Go.”" },
+    { t: 'p', text: "She went, the way she did everything, as if somebody had bet her she couldn’t. On paper the magazines at Smolensk were still there in November, counted in, a winter’s worth for a much smaller army, which was now the only kind it had. She read the totals out. They were very large. She let the room think they were good news." },
+    { t: 'p', text: "“Fine,” Wes said. “Now read who signed for them.”" },
+    { t: 'p', text: "She looked at the column. She looked at him. “The Guard,” she said. “The Guard, the Guard, the Guard, a general’s household, the Guard.”" },
+    { t: 'p', text: "“And the line came in two days behind and found the doors broken.” He read the captain’s date, and the place, and one clause, where the man said he had been promised bread at Smolensk the whole road from Moscow and had been given a door. “He’s not complaining about the cold. He’s complaining about a clerk.”" },
+    { t: 'p', text: "“Then he’s a historian,” Immy said. “Everyone else is doing weather.”" },
+    { t: 'p', text: "Pruitt laughed, which he had never done in that room." },
+    { t: 'p', text: "It went on like that, and it was good. They were not on opposite sides of anything this time; they were on the same side of a very large hole, each with one end of the tape measure. The sums kept being wrong in ways only the people explained, and the people kept lying in ways only the sums caught. She caught his surgeon inflating a ration by a third for his wife’s benefit. He caught her ledger counting a barrel of brandy twice, once as issued and once as lost, which she said was the most honest thing a quartermaster had ever done, and then proved it." },
+    { t: 'p', text: "By the end they had walked the stores backward to the burning city and found that the army had starved, in large part, on top of its own food. Immy put it in a sentence, with the pencil." },
+    { t: 'p', text: "“You count the bread first. Then you find who didn’t get any.”" },
+    { t: 'p', text: "He wrote it down. He was aware that he had written it down, and that she had seen him do it, and that she had liked that more than the point." },
+    { t: 'p', text: "Three people noticed. Ms. Ferris noticed with her mouth slightly open. The girl with the pen wrote it in her margin with an arrow. Lowell noticed and did nothing at all, which was how he did it. For forty minutes they had been good at each other in public, which was new." },
+    { t: 'p', text: "Lowell took the rest for the Berezina. At four-fifteen he handed back last week’s précis, folded lengthwise." },
+    { t: 'p', text: "Wes’s had a tick at the top in blue pencil, which was all Lowell gave anyone. In the margin of the second page, against a sentence about August, there was a line in the same pencil, small, no flourish." },
+    { t: 'p', text: "*See me about the other form when it is not folded.*" },
+    { t: 'p', text: "He read it twice. Lowell was already talking about the bridges and did not look at him, and had said nothing aloud. Wes put the précis in the bag beside the Morrow and found that his hand had gone, on its own, to the outside of his coat, where the form was. He took it away." },
+    { t: 'card', kind: 'time', text: "4:20 PM" },
+    { t: 'p', text: "Chairs went in. Immy capped the thermos and swung her bag over her head, across her, like a bandolier." },
+    { t: 'p', text: "“You have had my Caulaincourt since December,” she said across the table, in front of the girl with the pen. “And you have been on page four-twelve since the eleventh. The bookmark is load-bearing. The reader is not.”" },
+    { t: 'p', text: "“I’m past Smolensk.”" },
+    { t: 'p', text: "“You are *at* Smolensk. Everybody is at Smolensk.” She came round the end of the table and stopped a yard off, which in that building was where she always stopped. “It is due on the twenty-fifth, and I am the library.”" },
+    { t: 'p', text: "“The library said it would take it late.”" },
+    { t: 'p', text: "“The library said nothing of the kind. The library is a woman from Madison, Indiana, with one copy and no fines.”" },
+    { t: 'p', text: "He picked up the bag. Her eyes went to his coat, the left side, where the pocket was, and stayed about as long as it takes to read two words, and came back up. She said nothing about the coat." },
+    { t: 'p', text: "He took the stairs. Halfway down he heard her boots go the other way, toward the far stair, two at a time, as if somebody were keeping score." },
+    { t: 'set', fx: { log: "A make-up Monday on a Tuesday." } }
+  ],
+  next: 'teter_clipboard'
+});

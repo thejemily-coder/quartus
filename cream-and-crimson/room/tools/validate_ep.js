@@ -35,7 +35,8 @@ const DEFAULT_MAJORS = {
   s2e07: 'e7c2_ink,e7c1_asks,e7c3_justnow,e7c4_sully,e7c5_nye,e7c6_twelve,e7c6_lids,e7c7_central,e7c8_envelope,e7c9_throat,e7c10_curb,e7c11_clasp',
   s2e08: 'e8c1_ask,e8c2_nine,e8c3_teach,e8c4_five,e8c5_last,e8c6_file,e8c7_owen,e8c8_head,e8c9_purvis,e8c10_last',
   s3e01: 'e1c1_hands,e1c2_three,e1c3_smolensk,e1c4_stood,e1c5_report,e1c6_entered,e1c7_daylight,e1c8_regular,e1c9_mine,e1c10_wednesday,e1c11_form,e1c12_after,e1c13_record',
-  s3e02: 'e2c1_eighth,e2c2_gonnabe,e2c3_catch,e2c4_after,e2c5_minute,e2c6_quiz,e2c7_dusk,e2c8_brothers,e2c9_second,e2c10_pace,e2c11_dani,e2c12_different,e2c13_weekend'
+  s3e02: 'e2c1_eighth,e2c2_gonnabe,e2c3_catch,e2c4_after,e2c5_minute,e2c6_quiz,e2c7_dusk,e2c8_brothers,e2c9_second,e2c10_pace,e2c11_dani,e2c12_different,e2c13_weekend',
+  s3e03: 'e3c1_server,e3c2_smolensk,e3c3_immy,e3c4_twice,e3c5_rules,e3c6_dawn,e3c7_backway,e3c8_telldani,e3c9_herminute,e3c10_filing,e3c11_after,e3c12_slydog,e3c13_file,e3c14_saturday'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };

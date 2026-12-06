@@ -1179,3 +1179,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - KELSEY'S PACE, THIRD NIGHT (Wed Jan 20, after the first volleyball match): YES, HANDS BELOW THE WAIST. She states her rules plainly that night (this much, not that yet). Explicit short of sex. First time stays early Feb, somewhere planned.
 - HANNAH: YES, MONDAYS ONLY. When he tells her about Kelsey in person (Sat), she switches his daily number to Mondays: "You've got somebody to count for now." A courtesy to Kelsey, not a punishment.
 - TEACHING AND KELSEY: Wes tells Kelsey the real answer to "What are you gonna be?" (he wants to teach) THIS SEASON, in a sincere moment (room picks where: Franklin, the porch, or similar). It bonds them, and it will hurt more later. (She already knows about the History form: e2c2 "There's a form in my coat.")
+
+## S4 ENDING AND S5 (SUMMER 2010) SETUP (user)
+- S4 ENDS ON THE ADMISSION: cut to black right after it (finals week, early May 2010). S5 opens on the fallout.
+- SUMMER 2010:
+  - WES WORKS FOR HIS DAD (Jim's job sites; father-son material, money, the Kelley/Education pressure).
+  - CAROLINE: LAKE FOREST / CHICAGO (home, plus an internship downtown; Reid around; Wes about three hours away).
+  - HANNAH: HOME IN CARMEL (her summer rule applies; EMT work at home).
+  - DANI: HOME IN CHICAGO (family, the restaurant). Note: Dani and Caroline are both in the Chicago area that summer; the room may use or avoid it.
