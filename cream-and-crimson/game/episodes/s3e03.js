@@ -4482,7 +4482,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“She knows there was somebody. Not who.”"
+     "text": "“Not yet. It’s been a week.”"
     },
     {
      "t": "p",

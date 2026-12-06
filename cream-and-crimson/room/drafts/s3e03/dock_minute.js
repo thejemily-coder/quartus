@@ -127,7 +127,7 @@ PART('dock_minute', {
     { t: 'p', text: "Her eyes narrowed. It was not much. It was the look she gave a witness who had said a thing on page three that he had not said on page one." },
     { t: 'p', text: "Then it was gone, and she asked one question, and it was not the name." },
     { t: 'p', text: "“She know about me?”" },
-    { t: 'p', text: "“She knows there was somebody. Not who.”" },
+    { t: 'p', text: "“Not yet. It’s been a week.”" },
     { t: 'p', text: "“Mm.”" },
     { t: 'p', text: "She picked up the box. She thumbed the lid open on its hinge. The tooth was in there on a fold of tissue, small and white and ridged along the bottom like the edge of a stamp, with the two quarters taped to the inside of the lid above it. She looked at it for a while. Then she shut the lid, and it made the small flat click that tin makes, and she held the box in her lap with both hands round it." },
     { t: 'p', text: "She looked out across the lot. There was nothing out there. A hedge, the dumpsters, the backs of two buildings, a parking lot salted gray and a sky over it the same color. She looked at it as if it were a long way off and she was waiting for something to come up the road." },
