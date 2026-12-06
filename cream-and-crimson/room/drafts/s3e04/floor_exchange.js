@@ -1,0 +1,92 @@
+// S3E04 floor_exchange — "Strong audience". Group F (Opus). Kelsey from group B's voice ("bud", "rookie", third-person play-by-play, thanks objects).
+// e4m7_strong: lincScore ('read'|'spared'). Fixed: wes.want +1, clamp 12 (fractions across a rice cooker). No other meter moves.
+// Nobody says Dani's name, "desk girl" or anything about last semester in Kelsey's hearing; Kristen's line is to Wes and opaque.
+// Isaiah does NOT out the teaching want; "Teach." is neither said nor displayed; he does not say "We'll discuss it."
+// No drinking on the floor. Nothing in 4N-12 shows the laminated card or the correction. The tablet has no name, price or spec.
+// Continuity: Dani's first peppermint is eaten on the stairs and the wrapper goes in Kelsey's mitten (signout_walk keeps it).
+PART('floor_exchange', {
+  title: "Strong Audience",
+  location: "Briscoe Quad · 4 North: the lounge, 4N-12, Lincoln and Naveen’s room",
+  time: 'Thu Jan 28, 2010 · 8:00 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "The elevator was slow, as advertised, so they took the stairs. Kelsey unwrapped the peppermint on the first landing, because it had been given to her for the stairs, and put the wrapper in her mitten. By the fourth floor she had thanked two fire doors." },
+    { t: 'p', text: "Lincoln’s agenda was taped to the lounge door at eye level, his eye level, which put it at about Kelsey’s chin. She bent and read it aloud in a newscaster’s voice." },
+    { t: 'p', text: "“**ITEM ONE: RICE.** Jasmine, and a second kind, to be named when judged. Ooh. A *mystery* rice. **ITEM TWO: HALO. ITEM THREE: OTHER.**” She straightened. “What’s other?”" },
+    { t: 'p', text: "“Other is what happens,” Lincoln said. “I cannot minute it in advance. I have tried.”" },
+    { t: 'p', text: "Teo was in the lounge doorway with the clipboard. He had ruled a fresh sheet. He wrote *ARNETT, K. / NOVAK, B. / BRIGGS, S.* down the left side and *HELD 1/28 8:02* beside each, and showed it to nobody, and stood aside." },
+    { t: 'p', text: "The cookers were on the long table under the whiteboard, on an extension cord that ran all the way back down the hall to Lincoln and Naveen’s room, because Lincoln trusted no outlet he had not personally interviewed. Both lids were rattling." },
+    { t: 'p', text: "Kelsey ate a bowl of each standing up, and when she was done she put a hand flat on the lid of the nearer cooker." },
+    { t: 'p', text: "“Thank you,” she told it. Then, so it would not feel left out, she leaned over and patted the other one. “And you.”" },
+    { t: 'p', text: "Lincoln wrote something down." },
+    { t: 'p', text: "“The second one,” she said. “I like the second one. Is that bad? Tell me if that’s bad.”" },
+    { t: 'p', text: "“It is Uncle Ben’s,” said Lincoln. “From Kroger. It was a control.”" },
+    { t: 'p', text: "“I picked the *control?*”" },
+    { t: 'p', text: "“Everyone picks the control.” He did not seem hurt. He seemed confirmed. “It is a very American result. I have it nine times out of nine.”" },
+    { t: 'card', kind: 'time', text: "8:40 PM" },
+    { t: 'p', text: "Tanner had the controllers out before Halo had finished loading, and when Kelsey sat down he put one in her hands at once." },
+    { t: 'p', text: "“Mine. She’s on mine.”" },
+    { t: 'p', text: "She had never held one. She held it as if it might go off, with both thumbs on the wrong sticks. The round started, and she walked straight into a wall and stayed there, pushing." },
+    { t: 'p', text: "“Arnett has walked into a wall,” she announced. “Arnett is committed to the wall.” Somebody shot her. The screen went red and tipped over sideways. “Arnett is looking at the sky. Arnett has questions.”" },
+    { t: 'p', text: "Sully laughed so hard he had to put his rice down, and began keeping a count of her deaths on the back of his hand. Tanner lost with her all night and did not mind. Tanner had been a quiet sort of person on this floor since October, playing alone with his door shut. He was hoarse by nine from coaching her, and every time she came back to life he cheered as though it were the first time." },
+    { t: 'p', text: "“Left stick is feet! Right stick is *eyes!*”" },
+    { t: 'p', text: "“My eyes are on the ceiling, Tanner! Arnett can’t find her *feet!*”" },
+    { t: 'p', text: "Behind the couch Juice and Naveen had resumed the tablet, which they had broken off on Wednesday when the President came on. It was a big phone that could not call anybody. It was going to change everything, Naveen said, and it was going to be terrible, and he wanted one." },
+    { t: 'p', text: "At forty Sully stopped counting. He capped the pen and showed Kelsey the back of his hand like a scorecard." },
+    { t: 'p', text: "“Forty. I’m not going higher. Out of respect.”" },
+    { t: 'p', text: "“Respect for *who?*”" },
+    { t: 'p', text: "“For the program, Arnett.”" },
+    { t: 'p', text: "Kristen came down from five a little after nine with a bowl and no apology; the whole building had heard there was rice. While she filled it she looked Kelsey over from the hair down to the socks, without hurry, the way she read the notice board by the mailboxes, every flyer, including the ones for things that had already happened. Kelsey was dying again and did not notice." },
+    { t: 'p', text: "She stopped by Wes in the door, with the bowl against her chest." },
+    { t: 'p', text: "“Front’s open, I see.”" },
+    { t: 'p', text: "“I know,” he said." },
+    { t: 'p', text: "She went on up. It was the third time she had said it to him, and it had meant something different every time." },
+    { t: 'card', kind: 'time', text: "9:25 PM" },
+    { t: 'p', text: "Isaiah came in from practice with his bag still on and his hair wet, and filled a bowl from both cookers without asking which was which. Kelsey had been killed and was waiting to come back. She looked up at him and he looked at her, two people who had played games in front of crowds." },
+    { t: 'p', text: "“You’re the roommate.”" },
+    { t: 'p', text: "“I’m the roommate. You’re the outside hitter.” He pointed his spoon at Wes. “He says you’re five-nine. I said that’s a lie, that’s what a five-seven girl says. I was wrong.”" },
+    { t: 'p', text: "“I’m five-nine and a half on a good day. What are you in school for?”" },
+    { t: 'p', text: "“Secondary ed. Math.” He ate some rice. “You?”" },
+    { t: 'p', text: "“Elementary ed.”" },
+    { t: 'p', text: "Isaiah put the bowl down. “Elementary? Okay. *Okay.*”" },
+    { t: 'p', text: "She gave the controller to Bree without looking at it, and Bree was killed at once, and nobody minded. Kelsey came round the couch to the table. “Third grade, if I can get it. That’s where fractions start. That’s where you lose them or you don’t.”" },
+    { t: 'p', text: "“That’s where I got lost,” Isaiah said. “Third grade. I was gone. Got found in seventh. A man with a overhead projector.”" },
+    { t: 'p', text: "“Mrs. Dunlap. Room nine.”" },
+    { t: 'p', text: "“A *overhead projector,*” Isaiah said again, as a man names a saint." },
+    { t: 'p', text: "They were off. Kelsey took the paddle out of the cooker and drew a line across the rice with the edge of it, and then another. You did not start with pizza, she said; pizza was a lie, nobody in history had cut a pizza even, and the kids knew it. You started with a line on the floor in tape. Isaiah said a number line was how he got found; the man had walked a quarter down it in dimes. Kelsey said *dimes,* oh, she was stealing that, and he said she could have it, he had stolen it himself. They talked about the kid who got the answer and could not tell you why, and the kid who could tell you why and got it wrong. They agreed about the second kid. They had both been him." },
+    { t: 'p', text: "It went on for ten minutes across the rice cooker, like two people in the same trade at a counter after a shift. Bree died four more times." },
+    { t: 'p', text: "Wes had a controller in his hands and had stopped playing. On the screen his man stood in a corridor, looking at nothing, and was shot, and came back, and stood there again." },
+    { t: 'p', text: "He listened the way he used to listen to pitchers talk to each other, from behind the plate, with the mask down." },
+    { t: 'p', text: "Isaiah looked at him once, over her head. It was one look, and it went on a beat longer than it needed to. Then he picked up his bowl and said nothing about discussing it, and asked Kelsey what she did about the kid who cried when he got it wrong, and she told him." },
+    { t: 'if', cond: "(s['wes.want'] || 0) < 12", then: [ { t: 'set', fx: { stat: { 'wes.want': 1 } } } ] },
+    { t: 'card', kind: 'time', text: "10:30 PM" },
+    { t: 'p', text: "Item three turned out to be Lincoln. He stood at the end of the table with the index card he had been writing on since eight, ruled into four boxes: **ARRIVAL**, **RICE**, **CONDUCT UNDER FIRE**, **GRATITUDE**. He cleared his throat." },
+    { t: 'p', text: "“The chair has scored the guest,” he said." },
+    { t: 'p', text: "Kelsey sat up straight on the couch, delighted and alarmed, a girl called to the front of an assembly." },
+    { t: 'choice', id: 'e4m7_strong', style: 'dialogue', prompt: "*Lincoln has a scorecard. He would very much like to read it.*", options: [
+      { tag: 'Easy', text: "Let Lincoln read it aloud.",
+        fx: { flag: { lincScore: 'read' } },
+        blocks: [
+          { t: 'p', text: "Wes said nothing, which Lincoln correctly took for a second." },
+          { t: 'p', text: "“Arrival. By the front. On time. Bearing popcorn that was not hers. Good.” He moved his thumb down. “Rice. Two bowls, and a verdict for the control, which is the national verdict and is not held against her. Conduct under fire. Forty deaths by the official count, which was suspended. No complaint lodged. The guest looked at the sky with dignity.”" },
+          { t: 'p', text: "“Arnett had *questions,*” Kelsey said." },
+          { t: 'p', text: "“It is noted.” He came to the last box. “Gratitude. She thanked the cooker. Both of them.” He lowered the card. “**Strong audience.**”" },
+          { t: 'p', text: "Kelsey stood and took a bow from the waist, with one arm out, to the cookers and then to Lincoln and then, separately, to Tanner. Sully whistled through his fingers. Teo wrote something in the margin." }
+        ] },
+      { tag: 'Protect', text: "“Lincoln. Don’t.”",
+        fx: { flag: { lincScore: 'spared' } },
+        blocks: [
+          { t: 'p', text: "“Lincoln,” Wes said. “Don’t.”" },
+          { t: 'p', text: "Lincoln considered the request on its merits, which took about a second. Then he folded the card once with his thumbnail, crossed the lounge and gave it to her with both hands, like a diploma." },
+          { t: 'p', text: "“A certificate,” he said. “It is to be read in private. It contains the phrase I use.”" },
+          { t: 'p', text: "Kelsey opened it an inch and read it with her chin tucked in, and shut it, and went entirely pink. “*Strong audience,*” she said, very quietly, to the card. “Again.” It went inside her coat with the zip done up over it. “That’s going in the shoebox. On *top.*”" }
+        ] }
+    ] },
+    { t: 'p', text: "At a quarter to eleven the guests got their coats. On her way out Kelsey stopped at the coffee can, read Lincoln’s rule taped to it, **SHOW ME THE BILL**, smoothed two ones, showed Lincoln both sides, and fed them through the slot." },
+    { t: 'p', text: "Then she made her own stroke on the board, short and upright and slightly too hard, the way she served." },
+    { t: 'p', text: "“Thank you for having us!” she told the lounge, and the lounge said she should come back, all of it at once." },
+    { t: 'p', text: "Teo, at the door, wrote *RETURNED 10:46* three times down the right-hand side of his sheet, and drew a line under it, and that was the exchange." }
+  ],
+  next: 'signout_walk'
+});
