@@ -1187,3 +1187,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - CAROLINE: LAKE FOREST / CHICAGO (home, plus an internship downtown; Reid around; Wes about three hours away).
   - HANNAH: HOME IN CARMEL (her summer rule applies; EMT work at home).
   - DANI: HOME IN CHICAGO (family, the restaurant). Note: Dani and Caroline are both in the Chicago area that summer; the room may use or avoid it.
+- ADMISSION TIMING REFINED (user): the mutual admission happens on THEIR LAST NIGHT IN BLOOMINGTON, AFTER FINALS ARE DONE, BEFORE LEAVING for the summer (IU spring 2010 finals end Fri May 7; the room verifies the date). S4 cuts to black right after it. This refines "finals week" in the earlier S4 entries.
