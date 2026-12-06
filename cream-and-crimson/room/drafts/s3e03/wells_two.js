@@ -37,7 +37,7 @@ PART('wells_two', {
     { t: 'p', text: "One of them she gave him before he had got to the second letter. It was the line his thumb had stopped on, on a stair, on a Friday. She had dropped it twice that night. Tonight she had it as a person has a parking ticket. She set it on the table between them and took her hand away from it." },
     { t: 'p', text: "“That’s the column,” he said." },
     { t: 'p', text: "“The desk is aware it is the column.” She took the page back and squared it. “Thank you.”" },
-    { t: 'p', text: "They were a yard apart, under a bad ballast, with a chaperone doing depreciation out loud. It was the best room either of them had been in all week. Each of them knew that privately, and neither knew it of the other." },
+    { t: 'p', text: "They were a yard apart, under a bad ballast, with a chaperone doing depreciation out loud." },
     { t: 'p', text: "She looked at his forehead once. It had gone the yellow of a legal pad by then, with the seam of the ball still in it." },
     { t: 'p', text: "“The desk gave an instruction.”" },
     { t: 'p', text: "“The source failed.”" },
@@ -51,7 +51,7 @@ PART('wells_two', {
     { t: 'p', text: "He took her pen. It was warm. He found the box for the twenty-first and wrote **W.K.** in it, and for some reason took care over the periods." },
     { t: 'p', text: "It was the first time his initials had gone on anything of hers. Hers were on a slip in his wallet, behind his student ID, and had been since September." },
     { t: 'p', text: "She took the card back. She looked at it one second longer than it takes to read two letters. Then it went into the handbook, and the handbook shut." },
-    { t: 'set', fx: { stat: { 'lincoln.bond': 1 } } },
+    { t: 'if', cond: "(s['lincoln.bond'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'lincoln.bond': 1 } } } ] },
     { t: 'p', text: "At ten to ten Lincoln capped his pencil, which nobody had known could be done, and stood." },
     { t: 'p', text: "“I am going for coffee. There is a machine on the ground floor and a better one in the Union. I am going to the better one.” He put his coat on. “I walk slowly. I would like that understood.”" },
     { t: 'p', text: "He went. The elevator took him. The light hummed over two people and three chairs." },
@@ -70,7 +70,7 @@ PART('wells_two', {
       { t: 'p', text: "“When?”" },
       { t: 'p', text: "“At five past twelve.” She capped the pen, and uncapped it. “Vilna, Kincaid. You had got them as far as a hill.”" },
       { t: 'p', text: "He had. He got them over it. He could not have said afterward what he told her, only that it had dates in it and she had checked them against the book." },
-      { t: 'p', text: "Lincoln came back at five past ten with three coffees in a cardboard tray. He stopped a yard short of the table. He read it, as he read a balance sheet, for the thing that had moved. Then he set the tray down, and gave out the cups, and lowered himself into the middle chair with great care, like a man taking a seat on a train that has already started." }
+      { t: 'p', text: "Lincoln came back at five past ten with three coffees in a cardboard tray. He stopped a yard short of the table. He read it, as he read a balance sheet, for the thing that had moved. Then he set the tray down, and gave out the cups, and lowered himself into the middle chair with great care." }
     ], else: [
       { t: 'if', cond: "f.stmtKelsey === 'text'", then: [
         { t: 'p', text: "He had it in his coat. It was typed, in a box with a blinking line after the last word, and it was not sent. The coat was on the back of his chair. He was aware of the pocket as he would have been of a dog under the table." },

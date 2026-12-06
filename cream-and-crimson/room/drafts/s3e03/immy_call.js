@@ -16,7 +16,7 @@ PART('immy_call', {
     { t: 'p', text: "“You’ve never rung me. Is someone dead?”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“Then you’re not coming.”" },
-    { t: 'p', text: "She had it before he had started. He could hear her room round her: the radiator, a page turning over, the boom box low, something with guitars that he did not know. She did not let the silence go on long enough for him to have to fill it. She was brisk, and she was brisk on purpose, the way a person walks fast past a dog." },
+    { t: 'p', text: "She had it before he had started. He could hear her room round her: the radiator, a page turning over, the boom box low, something with guitars that he did not know. She did not let the silence go on long enough for him to have to fill it. She was brisk, the way a person walks fast past a dog." },
     { t: 'p', text: "“Fine. Say it anyway. You rang. You might as well get the use of it.”" },
     { t: 'p', text: "He said it straight, because she was the last person in Bloomington who would forgive him a curve. He wasn’t coming tonight. He didn’t think he was going to come again, not like that. And it wasn’t about her." },
     { t: 'p', text: "“It never is,” Immy said. “Go on.”" },

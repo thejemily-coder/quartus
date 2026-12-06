@@ -1188,3 +1188,14 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - HANNAH: HOME IN CARMEL (her summer rule applies; EMT work at home).
   - DANI: HOME IN CHICAGO (family, the restaurant). Note: Dani and Caroline are both in the Chicago area that summer; the room may use or avoid it.
 - ADMISSION TIMING REFINED (user): the mutual admission happens on THEIR LAST NIGHT IN BLOOMINGTON, AFTER FINALS ARE DONE, BEFORE LEAVING for the summer (IU spring 2010 finals end Fri May 7; the room verifies the date). S4 cuts to black right after it. This refines "finals week" in the earlier S4 entries.
+
+## S5 PREMIERE AND THE SUMMER SHAPE (user)
+- S5 PREMIERE (about the first week of summer 2010): Wes is ELATED AND HOPEFUL after the admission.
+- THE LONG TALK (by the end of the premiere): Wes and Caroline talk at length about the practical realities.
+  - She is NOT breaking up with Reid right now, and she MIGHT NOT EVER.
+  - But she is also NOT telling him it won't happen. She WANTS it to. She wants to be with Wes.
+  - She can give him NO TIMETABLE, so she understands if he doesn't wait around for her.
+- WES'S RESPONSE: it hurts him quite a bit, but it is NOT the end of the hope and NOT a dent in his desire to be with her. He says honestly that he is NOT going to just stand around pining while she's with Reid across the street, but that the fact that he wants to be with her ISN'T CHANGING.
+- HER RESPONSE: teary-eyed and smiling near the end. She wants to see him as much as they both can over the summer, knowing it won't necessarily be much, but whatever they can. They PLAN SEVERAL SUMMER VISITS/TRIPS (Carmel ↔ Lake Forest/Chicago, about three hours; room picks the itinerary against his work for Jim and her internship).
+- ACROSS THE SUMMER VISITS: their NON-SEXUAL INTIMACY ESCALATES visit by visit, both HYPER-FRIENDLY and CHARGED (romantic and sexual tension), but stays SHORT OF A FIRST KISS UNTIL SEASON 6. (Consistent with ERA PACING: the first kiss is sophomore year.)
+- Implication for the room: "not standing around pining" means Wes's summer life (the Hannah summer rule, other girls per WES'S GIRLS BY SEASON) continues alongside the visits; nothing physical with Caroline beyond the line above.

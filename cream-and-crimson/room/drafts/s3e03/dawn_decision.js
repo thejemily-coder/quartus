@@ -23,20 +23,20 @@ PART('dawn_decision', {
     { t: 'p', text: "“I don’t know what you’re talking about. I’ve had this for years.”" },
     { t: 'choice', id: 'e3c6_dawn', style: 'dialogue', prompt: "*6:25, a doorway, and a thing he knows that she does not.*", options: [
       { tag: 'Truth', text: "Tell her now: “I’m not seeing anybody else.”",
-        fx: { flag: { stopTold: 'said' }, log: "The fourth morning." },
+        fx: { flag: { stopTold: 'said' }, log: "A morning in a doorway." },
         blocks: [
           { t: 'p', text: "“I’m not seeing anybody else. I wasn’t sure you’d want to know. I wanted you to know.”" },
           { t: 'p', text: "She went very still. He had not seen her do it before, and it changed her whole face. She stood in the door with her arms inside his sleeves and looked at him. This time she was not checking. She seemed to have been handed something, and to be finding out what it weighed." },
           { t: 'p', text: "“Okay,” she said. Then, faster: “I wasn’t going to ask till, like, next week. I had it on a list.”" },
           { t: 'p', text: "“What number was it?”" },
           { t: 'p', text: "“Three. One and two were dumb.” She did not say it back to him as a question. She did not ask who else there had been. She pushed one sleeve up again. “We’ll do the rest of that sentence Tuesday. I want to be awake for it.”" },
-          { t: 'p', text: "Then she kissed him, on the bruise, carefully, like a stamp." },
+          { t: 'p', text: "Then she kissed him on the bruise, carefully, as if checking it was still there." },
           { t: 'if', cond: "(s['kelsey.trust'] || 0) < 7", then: [
             { t: 'set', fx: { stat: { 'kelsey.trust': 1 } } }
           ] }
         ] },
       { tag: 'Hold', text: "Hold it for a better hour than this one.",
-        fx: { flag: { stopTold: 'held' }, log: "The fourth morning." },
+        fx: { flag: { stopTold: 'held' }, log: "A morning in a doorway." },
         blocks: [
           { t: 'p', text: "It was twenty-five past six in a dormitory hallway, and somebody two doors down was running a hair dryer. He had the sentence. It could have a better hour than this one." },
           { t: 'p', text: "She watched him not say it. She did not know what it was, only that there was one. She came up on her toes and kissed him on the bruise." },
@@ -73,6 +73,7 @@ PART('dawn_decision', {
         blocks: [
           { t: 'p', text: "He put the phone back. He answered it at twelve. By then there was a photograph. It was the sock, hung by its toe from the nail beside her light switch." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD)', items: [
+            { from: 'kelsey', text: '[Picture message]', time: 'Thu 9:14 AM' },
             { from: 'kelsey', text: "hostage", time: 'Thu 9:15 AM' },
             { from: 'wes', text: "what are the terms", time: 'Thu 12:00 PM' },
             { from: 'kelsey', text: "one SERVE. overhand. wednesday", time: 'Thu 12:01 PM' }

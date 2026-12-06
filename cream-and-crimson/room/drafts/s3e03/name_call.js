@@ -15,7 +15,7 @@ PART('name_call', {
     { t: 'p', text: "Ten past. It was not an hour she had used. He answered on the first ring, and she did not say his name, and did not wait for hers." },
     { t: 'p', text: "“Statement. A name is how one starts a file. The desk declined two in December. It finds that this is a different sort of file.”" },
     { t: 'p', text: "There was a house round her voice. It was a narrow stair, with carpet on it, and a long way below her somebody was stacking plates." },
-    { t: 'p', text: "She was asking. Twenty-four hours ago, very nearly to the minute, she had said in so many words that she was not, and she knew he had that entered. She had decided to be seen changing her mind. She was doing it once, and by the form." },
+    { t: 'p', text: "She was asking. Twenty-four hours ago, very nearly to the minute, she had said in so many words that she was not, and she knew he had that entered." },
     { t: 'choice', id: 'e3c13_file', style: 'dialogue', prompt: "*Last night the desk was not asking a name. Tonight it has filed for one.*", options: [
       { tag: 'Plain', text: "Give it.",
         fx: { flag: { deskAskedName: true, nameGiven: 'once' }, log: "The desk asked a name." },
@@ -36,8 +36,7 @@ PART('name_call', {
     { t: 'p', text: "“From.”" },
     { t: 'p', text: "“Franklin.”" },
     { t: 'p', text: "Nothing. Then there was a sound, cloth and a board, that was a person sitting down on a stair." },
-    { t: 'p', text: "“…Sky blue. A scarf.”" },
-    { t: 'p', text: "The scarf was yellow. The sky blue was the house. She had them in the order she had seen them, and he let the order stand." },
+    { t: 'p', text: "“…Sky blue. A yellow scarf.”" },
     { t: 'p', text: "“Yeah.”" },
     { t: 'p', text: "“Alpha Delta Tau. A pledge.”" },
     { t: 'p', text: "“Yes.” He had the rail in his hand again. “You know her?”" },
@@ -50,7 +49,7 @@ PART('name_call', {
     { t: 'p', text: "“She thanks the ball,” he said. “In volleyball.”" },
     { t: 'p', text: "“Then she is consistent. The desk rates that above nearly anything.”" },
     { t: 'if', cond: "f.teamReport === 'roster'", then: [
-      { t: 'p', text: "“Johnson County,” she said, after a moment. “Then the setter is accounted for. The desk was given a roster on Wednesday with seven surnames and a hole in it. It did not ask about the hole.”" },
+      { t: 'p', text: "“Johnson County,” she said, after a moment. “Then the outside hitter is accounted for. The desk was given a roster on Wednesday with seven surnames and a hole in it. It did not ask about the hole.”" },
       { t: 'p', text: "“No.”" },
       { t: 'p', text: "“The desk reads a file, Kincaid. It does not go through the pockets.”" }
     ] },

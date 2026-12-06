@@ -69,7 +69,7 @@ PART('read_steps', {
         fx: { flag: { ruthShoes: 'shoes' } },
         blocks: [
           { t: 'p', text: "“Do you own shoes for it?”" },
-          { t: 'p', text: "“I own a pair. They are three hours north, in LaGrange County, under my bed, and they are not for courts. They are for grass.” She thought about it. “I will ask Bernie. She has feet.”" },
+          { t: 'p', text: "“I own a pair. They are four hours north, in LaGrange County, under my bed, and they are not for courts. They are for grass.” She thought about it. “I will ask Bernie. She has feet.”" },
           { t: 'p', text: "“Most people do.”" },
           { t: 'p', text: "“Most people do not lend them,” Ruth Ann said. It took him until she had turned for the door to see that she had made a joke, and by then it was too late to laugh at it where she could hear." }
         ] },
@@ -86,7 +86,7 @@ PART('read_steps', {
     { t: 'p', text: "“Wednesday,” she said. “Nine-forty.” It was not a question. It was a person writing a thing down where she could find it." },
     { t: 'p', text: "“Nine-forty.”" },
     { t: 'p', text: "“Good evening, Wesley.”" },
-    { t: 'p', text: "The door shut behind her on its closer, slowly, the whole way. He stood on the steps a minute longer with the marker in his pocket. He had come to fill a line on a clipboard, and it was filled, and he had the odd sense, walking away down the walk toward Briscoe and the desk, that he had been accepted onto something, and that it was not the team." },
+    { t: 'p', text: "The door shut behind her on its closer, slowly, the whole way. He stood on the steps a minute longer with the marker in his pocket. He had come to fill a line on a clipboard, and it was filled. He walked back down toward Briscoe and the desk." },
     { t: 'set', fx: { log: "A sixth. She did warn him." } }
   ],
   next: 'dani_tuesday2'

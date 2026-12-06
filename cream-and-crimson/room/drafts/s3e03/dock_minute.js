@@ -61,7 +61,7 @@ PART('dock_minute', {
         blocks: [
           { t: 'p', text: "“I didn’t want to rub it in.”" },
           { t: 'p', text: "“Rub what in.” She turned her head. “Say what.”" },
-          { t: 'p', text: "He opened his mouth for it, and there was a word in it that he had been calling *somewhere* for four mornings, and it would not come out as anything better than that. He shut his mouth again." },
+          { t: 'p', text: "He opened his mouth for it, and there was a word in it that he had been calling *somewhere* all those mornings, and it would not come out as anything better than that. He shut his mouth again." },
           { t: 'p', text: "“Mm-hm,” Dani said." }
         ] },
       { tag: 'Honest', text: "“It seemed kinder.”",
@@ -79,12 +79,12 @@ PART('dock_minute', {
         ] }
     ] },
     { t: 'p', text: "She turned a little on the concrete so she was facing him more than the lot. She set the binder down on the other side of her, out of the way, and folded her hands in her lap where it had been, which was what she did at the desk when somebody needed a policy explained to them and was going to need it explained all the way through." },
-    { t: 'p', text: "“Here’s what the back door does. It don’t hide you. I got a camera on it.” She tipped her head at the cage light. Under it, in the corner of the overhang, there was a small gray box with a lens that he had walked under four times and never once seen. “I got a little TV under the counter. It’s black and white, it’s about this big, it’s mostly a dumpster. And then every so often it’s you.”" },
+    { t: 'p', text: "“Here’s what the back door does. It don’t hide you. I got a camera on it.” She tipped her head at the cage light. Under it, in the corner of the overhang, there was a small gray box with a lens that he had walked under every one of those mornings and never once seen. “I got a little TV under the counter. It’s black and white, it’s about this big, it’s mostly a dumpster. And then every so often it’s you.”" },
     { t: 'p', text: "He looked up at the camera. It looked back at nothing." },
     { t: 'p', text: "“It just tells me every mornin’ that you got somethin’ you think I can’t stand to look at. And then I got to sit at that desk and wonder what size it is.” She said it without heat. She said it the way she had told him the seven fishes, with each one set down where it went. “I’d rather look. I been lookin’ at things since I was nine.”" },
     { t: 'p', text: "There was a crack in the concrete between them, running out to the edge. She put one finger on it and followed it to the drop." },
     { t: 'p', text: "“And you sneakin’ round me, that’s you sayin’ every mornin’ we both still care. Out loud. On camera. That’s a dangerous thing to keep sayin’, Carmel, and it’s worse than me seein’ you walk in with your hair wet. I can do your hair wet. I can’t do the other thing every day before my coffee.”" },
-    { t: 'p', text: "She looked at him straight, then, and it was all in it: the whole of her, nothing held back, and nothing thrown either. It was her whole trick, the one she had told him about over a binder: nicer than he had got ready for. It was the voice that had told a girl with a vacuum it was policy, and also her." },
+    { t: 'p', text: "She looked at him straight, then, with nothing held back and nothing thrown either." },
     { t: 'p', text: "“You come in the front. You say ‘mornin’, Dani.’ I say ‘mornin’, Carmel.’ That’s the whole job. I ain’t your girlfriend and I ain’t your mama and I ain’t a wall you got to sneak round. I’m the desk.”" },
     { t: 'p', text: "He had thought the dock was a courtesy. He had thought it carefully, more than once, on the drive in the dark with yesterday’s clothes on, and it had seemed to him the decent thing to do with a hard fact: keep it out of the way of the person it might land on. She was not telling him he had been wrong to think so. She was telling him how her building worked, from the inside, where she sat. He had only ever seen it from the drive." },
     { t: 'p', text: "“Okay,” he said. And then, to try it out: “Morning, Dani.”" },
@@ -102,7 +102,7 @@ PART('dock_minute', {
           { t: 'p', text: "“I’ve been seeing someone.”" },
           { t: 'p', text: "She nodded, once, the way she nodded at a box when the name on it matched the slip." },
           { t: 'p', text: "“Since Friday.”" },
-          { t: 'p', text: "Once more. Received." },
+          { t: 'p', text: "She nodded again." },
           { t: 'p', text: "“I was at hers last night.”" },
           { t: 'p', text: "Once more. She did not write any of it down. She did not have to. There was not a word of it she would lose." }
         ] },
@@ -117,7 +117,7 @@ PART('dock_minute', {
           ] },
           { t: 'p', text: "It was a fair question and it had the count in it. He had nowhere to go but the plain thing, so he went there, a beat late." },
           { t: 'p', text: "“I’ve been seeing someone. Since Friday. I was at hers last night.”" },
-          { t: 'p', text: "She nodded at each one as it came, the way she nodded at a box when the name on it matched the slip. Received, and received, and received." }
+          { t: 'p', text: "She nodded at each one as it came, the way she nodded at a box when the name on it matched the slip." }
         ] },
       { tag: 'Sorry', text: "“I’m sorry.”", cond: 'false',
         lockedHint: "She has not asked him for that, and he was told once what it is for." }
@@ -133,7 +133,7 @@ PART('dock_minute', {
     { t: 'p', text: "She looked out across the lot. There was nothing out there. A hedge, the dumpsters, the backs of two buildings, a parking lot salted gray and a sky over it the same color. She looked at it as if it were a long way off and she was waiting for something to come up the road." },
     { t: 'p', text: "Her jaw worked, once. He saw something come up in her, from a long way down, and he saw her see it coming. She looked at it. She weighed it the way she weighed everything, in her hand, before she said whether it was what the slip said it was. Then she set it down again, wherever she kept the things she had not decided about yet, and did not say it here." },
     { t: 'p', text: "“I’m gonna need a minute, Carmel. Don’t say nothin’ else right now. I’ll come find you.”" },
-    { t: 'p', text: "It was not loud. It was nearly gentle. It was exactly as long as it needed to be and not one word longer, and there was nowhere in it to stand and argue, and he did not want to. He knew what a minute was. He had asked for one at her desk two weeks ago, and she had given it to him whole, without making him earn it. It was hers to ask for now. He found that he wanted, very much, to give it to her the right way." },
+    { t: 'p', text: "He knew what a minute was. He had asked for one at her desk two weeks ago, and she had given it to him whole, without making him earn it. It was hers to ask for now. He found that he wanted, very much, to give it to her the right way." },
     { t: 'choice', id: 'e3c9_herminute', style: 'action', prompt: "*She is looking at the lot. She has asked for a minute.*", options: [
       { tag: 'Quiet', text: "Say nothing. Go round to the front.",
         fx: { flag: { daniNeedsMinute: true, herMinute: 'kept' }, log: "Told Dani on the dock. She needs a minute." },

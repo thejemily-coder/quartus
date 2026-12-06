@@ -1317,7 +1317,8 @@ function phoneDrafts(b, opts, onPick){
   const send = async idx => {
     if(picked) return; picked = true; phoneKey = null;
     const opt = b.options[idx];
-    const it = { from: th.owner, text: interp(opt.sms || opt.text), time: clockOf(opt.time) || clockOf(b.time) || clockOf(sceneTimeStr()) };
+    const dayClock = t => { const c = clockOf(t); if(!c) return ''; const d = String(t).trim().match(/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.?\s/i); return d ? d[1] + ' ' + c : c; };
+    const it = { from: th.owner, text: interp(opt.sms || opt.text), time: dayClock(opt.time) || dayClock(b.time) || clockOf(sceneTimeStr()) };
     const sk = `choice:${state.current.ep}:${b.id}`;
     const snap = clone(state); snap.undo = null;
     if(!opt.noSend) th.items.push(it); state.phone.seen[sk] = 1;

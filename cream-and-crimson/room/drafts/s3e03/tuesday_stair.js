@@ -1,5 +1,5 @@
 // S3E03 tuesday_stair — TIER-1 (W/C). Call #9 (five minutes, by her count). calls.count 8 -> 9. Flags: wellsMoved, immyLast.
-// Ends on fork A (e3c2_smolensk): neutral option text, no tags, no hint. immyS3 +1 on GO only.
+// Ends on fork A (e3c2_smolensk): neutral option text, no tags, no hint. immyS3 1 -> 2 on GO only (it is a FLAG, set 0/1 in S3E01; bible §5.5: 0, 1 or 2). Assembler fix: was stat +1.
 PART('tuesday_stair', {
   title: "The Desk Has Moved a Tuesday",
   location: "Briscoe Quad, the north stairs · the Kappa Rho house, a back stair (heard)",
@@ -54,7 +54,7 @@ PART('tuesday_stair', {
         fx: { flag: { immyLast: 'phoned' }, log: "Session Two moves to Thursday." },
         goto: 'immy_call' },
       { text: "Go, and bring the Morrow.", noSend: true,
-        fx: { stat: { immyS3: 1 }, flag: { immyLast: 'went' }, log: "Session Two moves to Thursday." },
+        fx: { flag: { immyS3: 2, immyLast: 'went' }, log: "Session Two moves to Thursday." },
         goto: 'collins_last' }
     ] }
   ]

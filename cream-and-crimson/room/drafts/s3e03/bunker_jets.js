@@ -21,7 +21,7 @@ PART('bunker_jets', {
     { t: 'p', text: "The bunker had not been built for nine people and a television the size of a door. Somebody’s father in Merrillville had retired the set from a rec room at Christmas, and it had come south in the back of a pickup, and six pledges had carried it down the inside stair that morning under Tack’s direction, which had consisted mainly of the word “Legs.” It lay across two sawhorses facing the cot. The cot was still not for sitting on." },
     { t: 'p', text: "Wes had come in by the green door, round the side, three steps down. Tack had looked at him over the top of a bag of chips." },
     { t: 'p', text: "“Abeyance don’t cover the AFC,” Tack had said. “Shut the door.”" },
-    { t: 'p', text: "Tack was standing by the stereo, a black box on a shelf, with his arms folded and his back to the wall beside it, like a man guarding a bridge." },
+    { t: 'p', text: "Tack was standing by the stereo, a black box on a shelf, with his arms folded and his back to the wall beside it." },
     { t: 'p', text: "“House rule for the afternoon,” he said, to the room. “I hear that New York thing once, the stereo goes in the yard.”" },
     { t: 'p', text: "“Which New York thing?” said Teo, with the clipboard." },
     { t: 'p', text: "“You know which.”" },
@@ -34,20 +34,20 @@ PART('bunker_jets', {
     { t: 'card', kind: 'time', text: "Halftime" },
     { t: 'p', text: "Seventeen to thirteen, the wrong way. The visitors had come into the building and done what nobody in the basement had allowed for, which was to play as though they had been told they were supposed to lose and had taken it personally. The basement was a funeral with chips." },
     { t: 'p', text: "Tack took a fistful of sunflower seeds out of his shirt pocket. He had the look he got before saying something about the world in general." },
-    { t: 'p', text: "“A Republican just took Kennedy’s seat in Massachusetts,” he said. “Nothin’s safe. Watch the second half.”" },
+    { t: 'p', text: "“A Republican took Kennedy’s seat in Massachusetts on Tuesday,” he said. “Nothin’s safe. Watch the second half.”" },
     { t: 'p', text: "Colin looked up from the seminar papers. “That is not how elections relate to football.”" },
     { t: 'p', text: "“It’s how *this* week does.”" },
     { t: 'p', text: "Colin considered that, and went back to the papers, and made one red mark, as if conceding a point to somebody in the margin." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Home', items: [
-      { from: 'Home', text: "HOME · incoming call", time: '4:41 PM' }
+      { from: 'Home', text: "HOME · incoming call", time: '5:02 PM' }
     ] },
     { t: 'p', text: "It was Teddy. It was always Teddy, on Sundays; that had been settled between them like a treaty. He was on the kitchen phone, the one on the wall, and he had stretched the cord as far as the cord would go, which Wes could tell from the sound: the hollow of the pantry, a box of something falling over." },
     { t: 'p', text: "“You have to stay on,” Teddy said. “For the third quarter. For luck. Like the Hall.”" },
     { t: 'p', text: "Wes had not told him about the Hall. Somebody had. Teddy found things out the way water finds the low part of a floor." },
     { t: 'p', text: "“That was basketball.”" },
     { t: 'p', text: "“It was *overtime* and you were *there.* That’s how luck works. You stay on.”" },
-    { t: 'p', text: "So he stayed on. He sat on his bucket with the phone against his ear and the other ear on the basement, and the third quarter came out of the tunnel, and Teddy, seventy miles north in a pantry, narrated it to him a half second ahead of the television, because the Kincaids had the better cable." },
-    { t: 'p', text: "Teddy screamed at each first down. He screamed at a penalty in their favor. There was a drive that began at their own end and went the length of the field in no hurry, short, short, long, short, the whole basement leaning forward an inch a play until Sully was standing without knowing it and Lincoln had his hands flat on his knees like a man at a séance." },
+    { t: 'p', text: "So he stayed on. He sat on his bucket with the phone against his ear and the other ear on the basement, and the third quarter came out of the tunnel, and Teddy, sixty miles north in a pantry, narrated it to him a half second ahead of the television, because the Kincaids had the better cable." },
+    { t: 'p', text: "Teddy screamed at each first down. He screamed at a penalty in their favor. There was a drive that began at their own end and went the length of the field in no hurry, short, short, long, short, the whole basement leaning forward an inch a play until Sully was standing without knowing it and Lincoln had his hands flat on his knees." },
     { t: 'p', text: "Wes said, to the room, not to the phone, “Kelsey’s dad’s going to lose his mind.”" },
     { t: 'p', text: "On the other end there was a silence. It was very short. It was the silence of an eleven-year-old who never missed anything, missing nothing." },
     { t: 'p', text: "“Who’s Kelsey.”" },
@@ -101,7 +101,7 @@ PART('bunker_jets', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
       { from: 'nora', text: "who's kelsey. teddy says you said kelsey.", time: 'Sun 6:30 PM' }
     ] },
-    { t: 'p', text: "Eleven minutes. That was how long a word took to cross a kitchen in Carmel, go up the stairs, and come out the other end in Nora’s thumbs. He was surprised it had taken that long. Somebody had probably made Teddy eat something first." },
+    { t: 'p', text: "An hour and twenty minutes. That was how long a word took to cross a kitchen in Carmel, go up the stairs, and come out the other end in Nora’s thumbs. He was surprised it had taken that long. Somebody had probably made Teddy eat something first." },
     { t: 'choice', id: 'e3m12_nora', style: 'phone', app: 'sms', owner: 'wes', thread: 'nora', time: '6:31 PM', prompt: "*Nora has a name and no context. She would like the context.*", options: [
       { tag: 'Dry', text: "“a person.”", sms: "a person.",
         fx: { flag: { noraWhoK: 'person' } },
@@ -123,14 +123,14 @@ PART('bunker_jets', {
       { tag: 'Joke', text: "“ask teddy, he's got it on his arm”", sms: "ask teddy, he's got it on his arm",
         fx: { flag: { noraWhoK: 'arm' } },
         blocks: [
-          { t: 'p', text: "A picture came through a minute later, slowly, from the top down, the way pictures did. It was the inside of a boy’s forearm, held out under the kitchen light. On it, in blue ballpoint, in Teddy’s box-score capitals: **30-17.** And under that, smaller, with a question mark, as a man records a play he has not yet ruled on: **KELSY?**" },
+          { t: 'p', text: "A picture came through a minute later, after the little gray bar had finished crawling across, the way pictures did. It was the inside of a boy’s forearm, held out under the kitchen light. On it, in blue ballpoint, in Teddy’s box-score capitals: **30-17.** And under that, smaller, with a question mark, as a man records a play he has not yet ruled on: **KELSY?**" },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "he spelled it wrong. i'm not fixing it", time: 'Sun 6:34 PM' }
           ] }
         ] }
     ] },
-    { t: 'p', text: "He went out the front: through the front room past a basketball game nobody was listening to, past Colin at the sink, past the dog on the hearth, who lifted his head, and out the front door onto the porch. Nobody said anything about it at all." },
-    { t: 'p', text: "He walked home at half past six by the front of everything. Along Jordan, past the fronts of the houses, lit. Into Briscoe through the front doors, under the big lamp, with a sign at the far end of a corridor that he did not need to read. The Colts were going to Miami. Somewhere in Carmel a boy had it on his arm." },
+    { t: 'p', text: "He went out the front: through the front room past a basketball game nobody was listening to, past Colin at the sink, past the dog on the hearth, who lifted his head, and out the front door onto the porch." },
+    { t: 'p', text: "He walked home along Jordan at half past six with the Colts going in the windows. The Colts were going to Miami. Somewhere in Carmel a boy had it on his arm." },
     { t: 'set', fx: { log: "Colts 30, Jets 17. Teddy heard a name." } }
   ],
   next: 'sunday_staircase'

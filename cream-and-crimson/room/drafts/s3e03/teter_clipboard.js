@@ -33,7 +33,7 @@ PART('teter_clipboard', {
     { t: 'p', text: "“Hi.”" },
     { t: 'p', text: "Kelsey put the point of the marker on the fourth line, the empty one, and left it there." },
     { t: 'p', text: "“So here’s my problem. I need one more girl or we forfeit before we start. Everybody in A-D-Tau’s on a house team already, I asked forty people, I asked the *cook.*” She looked up. “You know any girls, rookie?”" },
-    { t: 'p', text: "She put no weight on it at all. It was a question about a roster, from a captain, and her face was wide open. Behind the chemistry book Bree had stopped turning pages." },
+    { t: 'p', text: "She put no weight on it at all. It was a question about a roster, from a captain. Behind the chemistry book Bree had stopped turning pages." },
     { t: 'p', text: "He knew girls. He knew two she should not meet this week, and he knew it that fast. That left one. She lived at Read and kept a tally in blue ink, and had never to his knowledge run for anything, and he could not have said why hers was the name that came." },
     { t: 'choice', id: 'e3c1_server', style: 'dialogue', prompt: "*One empty line, in purple. She is waiting with the cap off.*", options: [
       { tag: 'Honest', text: "“I might know somebody. I’ll ask her myself.”",

@@ -29,9 +29,9 @@ PART('forest_lobby', {
     { t: 'p', text: "“Sully’s right, it’s the best bruise I’ve ever seen.” She held up two fingers, close together, a pen light with no light in it, and moved them slowly across his eyes, left to right, and back. She did not touch him. “Follow. Okay. Check. You’re fine. You’re an idiot, but you’re tracking.”" },
     { t: 'p', text: "Then she held up one finger, for wait, and took a bottle of water out of her fleece and drank the whole thing in one go with her eyes shut. She made him wait on purpose." },
     { t: 'if', cond: "f.numWed === '2'", then: [
-      { t: 'p', text: "She had dated him for three years and left him, and now she was his friend, and she was good at all three. Most mornings she got a number from him and nothing else, and she had the right to read it. This week she had read forty, and then two, which was out of nothing she could find, and then one, and then eleven." }
+      { t: 'p', text: "She had dated him and left him, and now she was his friend, and she was good at all three. Most mornings she got a number from him and nothing else, and she had the right to read it. This week she had read forty, and then two, which was out of nothing she could find, and then one, and then eleven." }
     ], else: [
-      { t: 'p', text: "She had dated him for three years and left him, and now she was his friend, and she was good at all three. Most mornings she got a number from him and nothing else, and she had the right to read it. This week she had read forty, and then twelve, and then one, and then eleven." }
+      { t: 'p', text: "She had dated him and left him, and now she was his friend, and she was good at all three. Most mornings she got a number from him and nothing else, and she had the right to read it. This week she had read forty, and then twelve, and then one, and then eleven." }
     ] },
     { t: 'p', text: "She screwed the cap back on the empty bottle. “I had a theory by Thursday,” she said. “I’m not going to tell you what it was. Go.”" },
     { t: 'choice', id: 'e3c14_saturday', style: 'dialogue', prompt: "*She is sweaty and honest, as promised. It is his turn.*", options: [
@@ -48,7 +48,7 @@ PART('forest_lobby', {
         blocks: [
           { t: 'p', text: "“This is weird,” he said." },
           { t: 'p', text: "“It’s *you.* Weird’s the floor. Go.”" },
-          { t: 'p', text: "“There’s a — ” He stopped. “I’ve been, since last — ” He stopped again. She waited, the way she had waited for him to finish sentences in a Camry for three years, without helping." },
+          { t: 'p', text: "“There’s a — ” He stopped. “I’ve been, since last — ” He stopped again. She waited, the way she had waited for him to finish sentences in a Camry, without helping." },
           { t: 'p', text: "“I’m seeing somebody,” he said. “Since last Friday.”" },
           { t: 'p', text: "“There,” Hannah said. “Third try. That’s about average for you. Write that down.”" }
         ] }
@@ -60,7 +60,7 @@ PART('forest_lobby', {
     { t: 'p', text: "“Is she nice?”" },
     { t: 'p', text: "He started to say her name and Hannah put up a hand." },
     { t: 'p', text: "“No. Pronoun for now. I’ll be nicer about her as a pronoun. Names make me fair, and fair’s exhausting.” The hand came down. “Is she *nice,* Wes.”" },
-    { t: 'p', text: "There was a great deal he could have said, most of it a scoreboard, and a court, and a girl in a gray sweatshirt in a doorway at twenty-five past six. What came out was the best thing anybody had said about her all week, and he had not been the one to say it." },
+    { t: 'p', text: "There was a great deal he could have said, most of it a scoreboard, and a court, and a girl in a gray sweatshirt in a doorway at twenty-five past six. What came out was small, and true, and not his." },
     { t: 'p', text: "“She thanks doors.”" },
     { t: 'p', text: "“She what.”" },
     { t: 'p', text: "He explained it badly. At recruitment, in January, all down the street, nineteen houses, and every time somebody held a door for her on the way out she said thank you to the door. Not the girl. The door. Separately. He did not know how to say how he knew it, so he said somebody had counted, and Hannah did not ask who." },
@@ -87,7 +87,7 @@ PART('forest_lobby', {
     { t: 'p', text: "“And then you.”" },
     { t: 'p', text: "He watched her do the arithmetic. She found where she had come in it, and who had come second, and she nodded, once, as if a set of vitals had come back in the range she expected, and she was neither pleased nor sorry, only informed." },
     { t: 'p', text: "“Okay. Thank you.”" },
-    { t: 'p', text: "It was what she had said the last time, in the dark, after the same word. She meant the same thing by it now that she had then. It was not for the order. It was for being told at all." },
+    { t: 'p', text: "It was what she had said the last time, in the dark, after the same word. She meant the same thing by it now that she had then." },
     { t: 'p', text: "Then she sat back, lightly, and did the next part herself, before he had to find a way into it." },
     { t: 'p', text: "“So that’s Carmel off. Forever, no appeal. I wrote it, I know what it says.” She said it the way you read a label back to a pharmacist. “It was a good rule. It did what it was for.”" },
     { t: 'p', text: "He opened his mouth and she shook her head, and he shut it. She had already said it better, seven floors up, with a clementine." },
@@ -100,7 +100,6 @@ PART('forest_lobby', {
     { t: 'p', text: "“Of course she does.” She opened them, and he could see that she had decided it somewhere around the bottom of the water bottle and had only been waiting for a place to set it down. “Then send me Mondays. Just Mondays. You’ve got somebody to count for now.”" },
     { t: 'p', text: "“That’s not what the number — ”" },
     { t: 'p', text: "“I know what the number is. I made it up. I know exactly what it is.” She said it kindly, and with no give in it anywhere. “It’s still hers to get first. Mornings are hers. Mondays are mine. I’ll be mad if you skip one.”" },
-    { t: 'p', text: "She was not stepping back from him. She was stepping back for somebody, a girl she had never met and had declined to know the name of, so that the girl would never find an ex’s number in his phone at a quarter past five every day, like a standing order. It was a courtesy, extended in advance, the way she would have wanted it extended to her." },
     { t: 'p', text: "“Mondays,” he said." },
     { t: 'p', text: "“Mondays. Not six. I’ll still know if it’s six.”" },
     { t: 'set', fx: { flag: { hannahNumbers: 'mondays' } } },
@@ -111,7 +110,7 @@ PART('forest_lobby', {
     { t: 'p', text: "“Does she know about the numbers?”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“Tell her. Not today.” She considered him from the bottom step, steaming faintly, with her hair drying in points. “Before it’s weird.”" },
-    { t: 'p', text: "She came back two steps and punched him on the arm, hard, which was the only time she touched him all morning, and then she went up the stairs two at a time, seven flights, because the elevator was for people with luggage." },
+    { t: 'p', text: "She came back two steps and rapped her knuckles twice on the stair rail, hard, which was as near as she came to him all morning, and then she went up the stairs two at a time, seven flights, because the elevator was for people with luggage." },
     { t: 'p', text: "He sat on the bench a while with his arm aching in a friendly way. The boy in the Pacers hat looked at him over the chemistry, and then looked at the binder, where there was nothing with his name on it, and went back to the chemistry." }
   ],
   next: 'bunker_jets'

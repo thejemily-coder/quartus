@@ -70,9 +70,7 @@ PART('cold_open', {
         blocks: [
           { t: 'p', text: "He did not ask. He lay back down and took the bar off the hooks and did his eight, and racked it, and lay there with his hands on his chest and his eyes on the ceiling tiles, and waited." },
           { t: 'p', text: "Isaiah let him. The radio got through the tenth song and started on the eleventh. The man in the knee socks wiped down the leg press and moved on to the next machine. The clock over the door went round a full minute, four minutes fast the whole way." },
-          { t: 'p', text: "“Good,” Isaiah said, at the end of it. He said it to the bar. “Keep doing that with people.”" },
-          { t: 'p', text: "Wes turned his head on the bench. “Doing what?”" },
-          { t: 'p', text: "“That. What you just did.” Isaiah picked up his bottle. “Not the question. The minute.”" }
+          { t: 'p', text: "“Good,” Isaiah said, at the end of it. He said it to the bar." }
         ] }
     ] },
     { t: 'p', text: "They went out at a quarter to six past the pool, which smelled the way pools smell at that hour, like a hospital that had been told a joke. Wes carried both bags. That was not discussed either." },

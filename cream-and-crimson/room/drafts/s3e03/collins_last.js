@@ -1,5 +1,5 @@
 // S3E03 collins_last — GO road only (immyLast:'went'). Heat 4; the explicit passage is under 900 words. Never medicinal.
-// immyS3 was already +1 in tuesday_stair (not touched here). backWay +1 here (Wed, before dawn, the dock): 3 -> 4; dawn_decision makes it 5.
+// immyS3 was already set to 2 in tuesday_stair (not touched here). backWay +1 here (Wed, before dawn, the dock): 3 -> 4; dawn_decision makes it 5.
 // e3c3_immy (GO): immySaid 'think' | 'argue' | 'quiet'. Immy's line verbatim on every option. No Kelsey name or house; no desk.
 // Timing: he walks home at about 4:20 AM so that wednesday_early's GO line ("asleep forty minutes" at 5:15, in 4N-12) holds.
 PART('collins_last', {
@@ -39,7 +39,7 @@ PART('collins_last', {
     { t: 'p', text: "“You’re different.”" },
     { t: 'p', text: "“Different how.”" },
     { t: 'p', text: "“You keep almost smiling at my ceiling. It isn’t a very good ceiling. I’ve checked.” She waited. She was good at waiting; it was how she won things. “Go on. I can feel it in your chest. It’s like having my ear on a wall with a party behind it.”" },
-    { t: 'p', text: "He told her the size of it and not the name. There was somebody. It was new, about four days new. It had rules, which had been stated, and which he liked." },
+    { t: 'p', text: "He told her the size of it and not the name. There was somebody. It was new, about four days new. It had a pace, which she set, and which he liked." },
     { t: 'p', text: "Immy listened to all of it with her chin where it was. She did not move her head. When he had finished she was quiet for long enough that he could hear somebody down the hall running a tap." },
     { t: 'p', text: "“Are you happy?” she said. “Don’t do the face. It’s a yes or a no, Kincaid. It’s binary. Even you can do binary.”" },
     { t: 'choice', id: 'e3c3_immy', style: 'dialogue', prompt: "*Her chin on his sternum. She can feel the answer before he gives it.*", options: [
@@ -62,7 +62,7 @@ PART('collins_last', {
           { t: 'p', text: "“Well,” Immy said. “That’s an answer with a mouth on it.” She let a breath out through her nose, not quite a laugh. “You’re happy. It’s worse for the argument. Go be happy at somebody.”" }
         ] }
     ] },
-    { t: 'p', text: "She meant it. It cost her something small, about the price of a paperback, and she was not going to let him pay for any of it. She arranged her face so that he couldn’t, and it was a kindness, done quickly." },
+    { t: 'p', text: "She meant it. It cost her something small, about the price of a paperback, and she was not going to let him pay for any of it." },
     { t: 'p', text: "“This was the second one of the term and the last one, then,” she said. “I’d have liked to know it was the last one while it was happening. I’d have paid more attention to your ears.”" },
     { t: 'p', text: "“My ears.”" },
     { t: 'p', text: "“They’re good ears. Nobody ever says. I’m saying.” She reached up and took hold of one, gently, between finger and thumb, as if to fix it in the record, and let it go. “There. Noted. Now go to sleep, you’re on my hair.”" },

@@ -56,7 +56,7 @@ PART('wildermuth_first', {
     { t: 'p', text: "After that he watched her, as far as the game allowed. Everybody on four courts did, sooner or later." },
     { t: 'p', text: "She never stopped talking. She called every ball before it was over the net. She said short, and deep, and line, and *yours Bree,* and *mine mine mine,* and she was right every time. When Sully put one into the track she said, “Great height!” When Teo let one drop a foot in front of him and stood looking at it she said, “That’s on me, I didn’t call it,” and she had called it twice. She did not blame anybody for anything, all night. He was listening for it. He had played for coaches who were kind, and every one of them had quit somewhere around the fifth error." },
     { t: 'p', text: "And she could hit. Bree put the ball up on the left side, a yard off the net, and Kelsey came in from outside the court in three steps and went up. For a second she was not on the floor at all. Then the ball was on the far side, down, between two people in gray who had not moved. She landed and said, “Thank you, Bree!” and clapped twice and went back to her place. The court beside theirs had stopped to watch. She did not notice. She was telling Lincoln he had beautiful platform." },
-    { t: 'p', text: "She was the best athlete on four courts, and she spent the whole of it on other people. He had not seen that done before. He had mostly seen the other thing." },
+    { t: 'p', text: "She was the best athlete on four courts, and she spent the whole of it on other people." },
     { t: 'p', text: "They took the first game. Teo said it was twenty-five to nineteen, and Kelsey said it was whatever Teo said, and let him have the clipboard back for one minute as a treat." },
     { t: 'p', text: "Between games she got all seven of them into a ring with their hands piled in the middle, and found that she had not prepared anything to say." },
     { t: 'p', text: "“Okay. ‘Notorious’ on three. No. ‘Dig’ on three. No, that sounds like we garden. Just, on three. One, two—”" },
@@ -95,7 +95,8 @@ PART('wildermuth_first', {
     { t: 'p', text: "“*Scoreboard,*” she said, to the wrist." },
     { t: 'p', text: "He was at the drinking fountain when Ruth Ann came to it. She waited her turn a yard off. It was a measured yard." },
     { t: 'p', text: "“Eleven,” he said." },
-    { t: 'p', text: "“At home the net was between the wash-line poles, and my mother’s beans were behind the one corner. I was told what would happen if a ball went into the beans.” She drank and straightened up. “So I learned the other corner.” “Your captain thanks the ball.”" },
+    { t: 'p', text: "“At home the net was between the wash-line poles, and my mother’s beans were behind the one corner. I was told what would happen if a ball went into the beans.” She drank and straightened up. “So I learned the other corner.”" },
+    { t: 'p', text: "“Your captain thanks the ball,” she said." },
     { t: 'p', text: "“She thanks most things.”" },
     { t: 'p', text: "“Yes. She thanked me for the shoes, and they are not hers either.”" },
     { t: 'p', text: "Ruth Ann looked across the gym. Kelsey was down at the far bench, stuffing blue shirts back into the laundry bag and telling Shayna something with both arms. Ruth Ann looked at her for the length of one breath." },
@@ -103,7 +104,7 @@ PART('wildermuth_first', {
     { t: 'p', text: "She did not say what else she found. She dried her mouth with the back of her wrist and looked down at her feet. “These are Bernadette’s. I told her ten o’clock.” She went back along the wall the way she had come, walking, past nine courts." },
     { t: 'p', text: "Kelsey came up with the laundry bag over one shoulder and her coat over the other. Her hair had come out of its band on one side. There was a red place on each forearm, and purple on her wrist. She stopped in front of him closer than a captain needed to, and no closer than that." },
     { t: 'p', text: "“Walk me?”" },
-    { t: 'p', text: "It was not a question about walking. He took the bag off her shoulder." },
+    { t: 'p', text: "He took the bag off her shoulder." },
     { t: 'if', cond: "(s['kelsey.bond'] || 0) < 8", then: [
       { t: 'set', fx: { stat: { 'kelsey.bond': 1 } } }
     ] }

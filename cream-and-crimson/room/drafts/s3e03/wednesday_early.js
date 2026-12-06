@@ -14,9 +14,9 @@ PART('wednesday_early', {
       { from: 'sully', text: "twenty-three.", time: 'Wed 5:15 AM' },
       { from: 'wes', text: "twenty-three.", time: 'Wed 5:15 AM' }
     ] },
-    { t: 'p', text: "Sully’s came in on the minute, as it had for twenty-three mornings, and he sent it back before his feet were on the floor. Across the room Isaiah had a pillow over his head and one long arm out, feeling for a clock that was not ringing yet." },
+    { t: 'p', text: "Sully’s came in on the minute, as it did every morning, and he sent it back before his feet were on the floor. Across the room Isaiah had a pillow over his head and one long arm out, feeling for a clock that was not ringing yet." },
     { t: 'p', text: "Then the other one. Yesterday’s had been forty. He looked at the ceiling to find out what today’s was." },
-    { t: 'choice', id: 'e3m6_number', style: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', time: '5:16 AM', prompt: "*Today’s number.*", options: [
+    { t: 'choice', id: 'e3m6_number', style: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', time: 'Wed 5:16 AM', prompt: "*Today’s number.*", options: [
       { tag: 'Plain', text: "“12”", sms: "12",
         fx: { flag: { numWed: '12' } },
         blocks: [
@@ -52,11 +52,11 @@ PART('wednesday_early', {
       { tag: 'Desk', text: "Give the roster.",
         fx: { flag: { teamReport: 'roster' }, log: "Nine minutes, in a parked car." },
         blocks: [
-          { t: 'p', text: "“By position,” he said. “Novak and Briggs, outside. Villarreal, middle. Sullivan, who has never played. Zhou, who says he has and won’t say where. Yoder, serving; you have her shoes. Kincaid, wherever he’s put. And a setter from Johnson County, who does the putting.”" },
-          { t: 'p', text: "“Seven, and a setter. Then you are the weakness. Stand where you can do the least harm.”" },
+          { t: 'p', text: "“By position,” he said. “Novak, setting. Briggs and Villarreal, middle. Sullivan, who has never played. Zhou, who says he has and won’t say where. Yoder, serving; you have her shoes. Kincaid, wherever he’s put. And an outside hitter from Johnson County, who does the yelling.”" },
+          { t: 'p', text: "“Seven, and a hitter. Then you are the weakness. Stand where you can do the least harm.”" },
           { t: 'p', text: "“I’ve got Sullivan.”" },
           { t: 'p', text: "“Mr. Sullivan will be enjoying himself, and nobody serves at a man who is enjoying himself. They will serve at the one who is trying.”" },
-          { t: 'p', text: "She did not ask the setter’s name. A roster was surnames. He had given her seven, and she had counted them." }
+          { t: 'p', text: "She did not ask the hitter’s name. A roster was surnames. He had given her seven, and she had counted them." }
         ] },
       { tag: 'Deflect', text: "“The source declines to field a lineup.”",
         fx: { flag: { teamReport: 'declined' }, log: "Nine minutes, in a parked car." },
@@ -78,7 +78,7 @@ PART('wednesday_early', {
     { t: 'p', text: "“Time.”" },
     { t: 'p', text: "“Clean. Nothing over one and a half.”" },
     { t: 'p', text: "“Good.”" },
-    { t: 'p', text: "She asked nothing about a walk. He offered nothing. It was the last call on which that was true." },
+    { t: 'p', text: "She asked nothing about a walk. He offered nothing." },
     { t: 'p', text: "The heater went off. He heard the key come out." },
     { t: 'p', text: "“That is nine. Do not be struck in the face, Kincaid.”" },
     { t: 'p', text: "“The source will try.”" },
@@ -86,7 +86,7 @@ PART('wednesday_early', {
     { t: 'p', text: "The clasp clicked, and the line went." },
     { t: 'beat', text: "*8:47*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "He strapped the watch back on. It was a good thing to have a friend back, and a better one to have a friend who had gone to the trouble of forecasting his injuries. He went up to find the other sock." }
+    { t: 'p', text: "He strapped the watch back on. It was a good thing to have a friend back. He went up to find the other sock." }
   ],
   next: 'wildermuth_first'
 });

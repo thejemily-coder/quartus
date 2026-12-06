@@ -10,7 +10,7 @@ PART('dani_tuesday2', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He came in the front. It was Tuesday, and Tuesday had a desk in it, and the desk was the one thing he had been given. Not the fifth floor. Not the dock. A counter with a flap in it, four to eight, and her on the far side of it. He crossed the lobby like a resident with business there, with a purple marker in his coat pocket that was not his." },
-    { t: 'p', text: "The first week of a term had come in by truck. There were boxes on the floor behind the counter, stacked to the height of the stool, every one of them a textbook somebody had ordered at three in the morning for less than the bookstore wanted. Dani was doing the slips two-handed. The right hand wrote a name and a room on the pink pad. The left hand tore it off, slapped it on the box and reached for the next before the right had finished the room number. She did not look up for that. She looked up for him." },
+    { t: 'p', text: "The second week of a term had come in by truck. There were boxes on the floor behind the counter, stacked to the height of the stool, every one of them a textbook somebody had ordered at three in the morning for less than the bookstore wanted. Dani was doing the slips two-handed. The right hand wrote a name and a room on the pink pad. The left hand tore it off, slapped it on the box and reached for the next before the right had finished the room number. She did not look up for that. She looked up for him." },
     { t: 'p', text: "“Carmel.”" },
     { t: 'p', text: "“Dani.”" },
     { t: 'p', text: "The terms held. They had held for a week and a half, and he still came across the lobby half braced for them not to, and every Tuesday they held, and he had to find somewhere to put the bracing." },
@@ -56,7 +56,7 @@ PART('dani_tuesday2', {
     { t: 'p', text: "“I’m all right.”" },
     { t: 'p', text: "“Mm.”" },
     { t: 'p', text: "It was not agreement. It was her filing it. She had a drawer for things people said that she did not believe yet, and she did not open it in front of them. She let it be Tuesday. She let him have it." },
-    { t: 'p', text: "A boy wanted a box. A girl wanted to know if the laundry room took quarters or the card. It took the card, and the card did not work, and Dani knew which machine did not want it and which one would take it if you swiped slow. It was ten to seven. The lobby was full of the first week of a term, people in pajama pants carrying textbooks still in the plastic. He stood at his end of the counter. She worked." },
+    { t: 'p', text: "A boy wanted a box. A girl wanted to know if the laundry room took quarters or the card. It took the card, and the card did not work, and Dani knew which machine did not want it and which one would take it if you swiped slow. It was ten to seven. The lobby was full of the second week of a term, people in pajama pants carrying textbooks still in the plastic. He stood at his end of the counter. She worked." },
     { t: 'p', text: "At five to seven she squared the fan of slips to the edge of the counter and looked at the slow clock and then at him." },
     { t: 'p', text: "“I got a hundred and twelve of these and a witness to be. Go do your accountin’.”" },
     { t: 'p', text: "“I’m going.”" },
@@ -64,7 +64,7 @@ PART('dani_tuesday2', {
     { t: 'p', text: "“I won’t.”" },
     { t: 'p', text: "“I know you won’t. You ain’t been early since August.”" },
     { t: 'p', text: "He went up the front stairs. On the landing between two and three he stopped, with the marker in his pocket and the words still in order behind his teeth, and let them go back where he kept them." },
-    { t: 'p', text: "It was not a thing to set down on a counter between a vacuum and its cord, with a boy behind him holding his ID up and a girl waiting to find out about quarters. She was owed better than to hear it in the gaps of a shift, between slips, at her own desk, where she could not get up and leave it if she wanted to. He would find her a better place than that. That was a good reason, and it was the true one." },
+    { t: 'p', text: "It was not a thing to set down on a counter between a vacuum and its cord, with a boy behind him holding his ID up and a girl waiting to find out about quarters. She was owed better than to hear it in the gaps of a shift, between slips, at her own desk, where she could not get up and leave it if she wanted to. He would find her a better place than that." },
     { t: 'set', fx: { log: "Tuesday at the desk. Not told." } }
   ],
   next: 'tuesday_stair'

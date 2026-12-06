@@ -25,7 +25,7 @@ PART('sunday_staircase', {
     { t: 'p', text: "“Was it really candles?”" },
     { t: 'p', text: "“One apiece, in a saucer. The examiners sat above, on the upper flight, where the light did not reach, and called down. A year, a row, a place in the row. It is very like being asked the time by a ceiling. Miss Travers dripped wax on a carpet that has been in that house since the Coolidge administration, and nobody could tell where.”" },
     { t: 'p', text: "“How’d Kowalczyk do?”" },
-    { t: 'p', text: "“Thirty-six, and bowed. She is the only one of us who has grasped what the evening was for.” The radiator on her side knocked twice. “Corrections, Kincaid. The week’s. The desk has been remiss in asking.”" },
+    { t: 'p', text: "“Thirty-six, and bowed. She is the only one of us who has grasped what the evening was for.” The radiator on her side knocked twice. “Corrections, Kincaid. The week’s. I have been remiss in asking.”" },
     { t: 'p', text: "He had one. It was already in." },
     { t: 'p', text: "“The team won. Two games to none. The source was struck once. It was in the report.”" },
     { t: 'p', text: "“The desk has it from the shoes. Eleven serves. It is told the server did not smile.”" },
@@ -49,7 +49,7 @@ PART('sunday_staircase', {
     { t: 'beat', text: "*6:58*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 }, log: "Forty for forty." } },
     { t: 'p', text: "He sat a minute. The penny was by his heel, heads up. The bulb hummed in its cage, and on the cinderblock it still said what it had always said about Sully." },
-    { t: 'p', text: "It had been a week in which he had told the truth to everyone who was owed it, in order, and he was tired the way one is after carrying tables." },
+    { t: 'p', text: "He sat a minute longer than he needed to." },
     { t: 'p', text: "He went up. The drive was over. Somebody had spiked the laundry bag outside 4N-12 and left it there." }
   ],
   next: 'tag_slip'

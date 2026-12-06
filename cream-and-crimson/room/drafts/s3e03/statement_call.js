@@ -71,7 +71,7 @@ PART('statement_call', {
         { t: 'p', text: "Then she stopped. She left him a silence. It was the one she had left at the table, the same size, with the same door in it." },
         { t: 'p', text: "“The source had a filing.”" },
         { t: 'p', text: "He found that he had stood up. He did not remember doing it. He had a hand on the rail, which was cold and had been painted a great many times, and the sentence was where he had left it at four o’clock, entire." },
-        { t: 'p', text: "It was her form. She had built it on a porch in October, to get round a rule of her own, and he had read the rule more carefully than she had. A statement asked for nothing. It put a fact on the table and took its hand away. He had not been able to think of a kinder way to tell anybody anything, and he had been thinking since four." },
+        { t: 'p', text: "It was her form. She had built it on a porch in October, to get round a rule of her own, and he had read the rule more carefully than she had." },
         { t: 'p', text: "“Statement. The source has been seeing someone. The source has at this time made no determination as to the status of the source and the third party, but can provide corrections as frequently or infrequently as the desk prefers.”" },
         { t: 'p', text: "The line stayed open. He could hear the radiator on her end, and a long way off, in some other part of that building, a door. He counted. He did not mean to; he counted everything. He got to nine." },
         { t: 'p', text: "“Received.”" },
@@ -82,11 +82,11 @@ PART('statement_call', {
     { t: 'p', text: "“The desk will take corrections at whatever frequency the source judges newsworthy. The desk observes that it has at present eleven minutes, a paddle to sand, and no standing. It is not asking a name.”" },
     { t: 'if', cond: "f.minuteWhy === 'said'", then: [
       { t: 'p', text: "“The desk had a walk entered on the fifteenth as a courtesy. It notes that the courtesy has recurred.”" },
-      { t: 'p', text: "It was dry. It was the nearest thing to a joke anywhere on that stair. She had gone and found it and handed it across, so that he would have something to hold." },
+      { t: 'p', text: "It was dry. It was the nearest thing to a joke anywhere on that stair." },
       { t: 'p', text: "“It has,” he said." },
       { t: 'p', text: "“Then it is no longer a courtesy. It is a custom. Entered as one.”" }
     ] },
-    { t: 'p', text: "*No standing.* He had read those words in her hand once, in December, on a card. Tonight they came third in a list, after the minutes and the paddle. He took them as a list. It was the desk’s inventory, a friend’s, read out fairly: what she had, and what she did not claim." },
+    { t: 'p', text: "*No standing.* He had read those words in her hand once, in December, on a card. Tonight they came third in a list, after the minutes and the paddle." },
     { t: 'if', cond: "f.stmtKelsey === 'wells'", then: [
       { t: 'p', text: "“The desk would observe,” she said, “that the source filed with a witness due back at any moment. It has not decided what that was.”" },
       { t: 'p', text: "“It was ten to ten. It was when I had it.”" },
@@ -104,8 +104,7 @@ PART('statement_call', {
         blocks: [
           { t: 'p', text: "“The source wanted the desk to hear it from the source.”" },
           { t: 'p', text: "A breath. Only the one." },
-          { t: 'p', text: "“The desk has heard it from the source. That is noted separately.”" },
-          { t: 'p', text: "It was the only warm thing she said all night, and she said it faster than anything else." }
+          { t: 'p', text: "“The desk has heard it from the source. That is noted separately.”" }
         ] },
       { tag: 'Correction', text: "“Correction. The desk is second. A front desk had it first, this morning.”",
         fx: { flag: { stmtAfter: 'second' }, log: "Statement filed. Received." },
@@ -157,7 +156,7 @@ PART('statement_call', {
     { t: 'p', text: "“The source will have the score. It will be all of them.”" },
     { t: 'p', text: "“Don’t be kind to them.”" },
     { t: 'p', text: "“The desk had that advice on Sunday last and has not mislaid it.” A coat moved. “Eleven minutes, Kincaid.”" },
-    { t: 'p', text: "He turned his wrist over. It was eleven minutes. The desk rounded up; it always had. Tonight there was nothing left over to round. She had made it be eleven minutes." },
+    { t: 'p', text: "He turned his wrist over. It was eleven minutes. The desk rounded up; it always had. Tonight there was nothing left over to round." },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "“Good night, Whitlock.”" },
     { t: 'p', text: "There was no clasp. The line closed on her side, gently, the way a person sets down a receiver in a building where people are asleep." },
@@ -166,7 +165,6 @@ PART('statement_call', {
     { t: 'if', cond: "s['caroline.trust'] < 18", then: [ { t: 'set', fx: { stat: { 'caroline.trust': 1 } } } ] },
     { t: 'if', cond: "s['caroline.tension'] < 18", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
     { t: 'p', text: "He sat down on the step. The bulb hummed in its cage. Below him the building had gone quiet a floor at a time, as it did after midnight, and the penny was where it always was. He had carried one sentence about since four in the afternoon, through a lobby and a library and down a west stair behind a man with a cardboard tray. He did not have it any more. His hands felt like hands that had put down a table." },
-    { t: 'p', text: "He had told her the truth in her own grammar and she had taken it without a mark. He thought that was what it was to be past something." },
     { t: 'p', text: "He went up to four. The hall was dark, and under Lincoln’s door there was a line of light, and no sound of a pencil. Isaiah was asleep on his back with a playbook open on his chest. Wes got his boots off without waking him." },
     { t: 'p', text: "He set the alarm for five, and put the phone on the desk, face up, as he always did." }
   ],

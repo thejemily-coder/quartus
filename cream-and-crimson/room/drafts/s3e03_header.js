@@ -36,7 +36,7 @@ HEADER({
   // non-canon "I don't know" road, not on the canon 'form' road) and "until you stopped counting" (canon is eight-nothing).
   // Wes's knowledge only: no cutaway, nothing from E3, no sealed noun.
   previously: [
-    'The A-D-Tau exchange. A freshman in a sky-blue scarf beat you at flip cup seven straight, set her cup upside down and laid one finger on it: “Scoreboard.” You said: “Best of fifteen.” “Oh, *bud.*” You played the eighth and lost that too. “Eight-nothing. But a *close* eight-nothing.” Her name was Kelsey.',
+    'The A-D-Tau exchange. A freshman in A-D-Tau sky blue and a yellow scarf beat you at flip cup seven straight, set her cup upside down and laid one finger on it: “Scoreboard.” You said: “Best of fifteen.” “Oh, *bud.*” You played the eighth and lost that too. “Eight-nothing. But a *close* eight-nothing.” Her name was Kelsey.',
     'An hour under the stairs, by the one radiator that works. She asked what you were gonna be, and you told her there was a form in your coat. “Then keep the form in your coat till you do.” She is going to be Miss Arnett, room nine, “and I’m gonna be *so* good at it.” She typed herself into your phone: KELSEY (SCOREBOARD).',
     'On the walk to the bus her boot went on the bad square, four from the curb, and you had her elbow before her knee got there. “That’s one. Eight-one.” Then she kissed you, and forty girls hammered on the bus windows.',
     'At the side door at Teter: “Okay. That’s the first one. That’s all of tonight.” You asked: “Sunday?” “Then yes. I’ll bring the Sunday. You bring you.”',

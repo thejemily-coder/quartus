@@ -47,7 +47,7 @@ PART('front_door', {
     { t: 'p', text: "He watched the first half from the arm of the couch: back and forth, never far either way, a road game in a loud building. At the half he went down the hall to change his shirt and find his coat, and the second half came to him through the wall, a long groan, a longer cheer. It would finish sixty-seven to sixty-one, their first win on the road in a long while, and he would have the result the way you have things on a floor: one shout through the wall with a door slamming in it." },
     { t: 'card', kind: 'time', text: "8:35 PM" },
     { t: 'p', text: "Coat on. Lincoln had gone ahead at eight with his thermos to hold the table. The walk to Wells was twenty minutes at the pace he had been walking all week." },
-    { t: 'p', text: "He had had a sentence since about four o’clock. It had come to him at the mailboxes while Kristen went up the stairs, and he had carried it since like a stone in a pocket that you keep touching to see if it is there. It was in her grammar. It had the word *Statement* at the front of it. It was true in every part." },
+    { t: 'p', text: "He had had a sentence since about four o’clock. It had come to him at the mailboxes while Kristen went up the stairs, and he had carried it since. It was in her grammar. It had the word *Statement* at the front of it. It was true in every part." },
     { t: 'p', text: "She would telephone after curfew. He had his thumb on the phone in his coat and the sentence in his mouth, and three ways of getting it from one to the other." },
     { t: 'choice', id: 'e3c10_filing', style: 'action', prompt: "*The sentence is ready. The question is how it travels.*", options: [
       { text: "By telephone, when she calls.",
@@ -66,7 +66,7 @@ PART('front_door', {
         fx: { flag: { stmtKelsey: 'wells' }, log: "In by the front. Twice." },
         blocks: [
           { t: 'p', text: "He took his hand off the phone. He would be across a table from her inside half an hour, and he had told people things to their faces all week. He could tell one more." },
-          { t: 'p', text: "He went down the front stairs with it in his mouth like a coin under the tongue, and out by the front doors." }
+          { t: 'p', text: "He went down the front stairs with it, and out by the front doors." }
         ] }
     ] }
   ],
