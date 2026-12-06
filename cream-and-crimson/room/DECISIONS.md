@@ -1255,3 +1255,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - After Wes is reinstated/initiated, WES TRIES TO GET OWEN TO RUSH LAMBDA NU "for a better experience." Timing: writers decide (spring informal rush or fall 2010).
 - Whether it SUCCEEDS is left to the writers, decided by: Owen's own character (what Pit Night did to him, his terms, his pride), whether JULIE lets him, and whether he did in fact drop Zeta.
 - Wes VOUCHES for the house and for Owen. If JULIE asks him straight, he tells her HONESTLY: they do drink, but they don't do anything like what happened to Owen. No overselling; the honesty is the pitch (matches her WHO ASKED column).
+
+## IMMY KEPT OPEN (user note, during S3E04 air)
+- Do NOT close the Immy door. She stays a live thread for later seasons.
+- THE SHAPE: an ON-AND-OFF FLING whenever both are single (Immy has her own romantic life, separate from Wes, at some point). It centers on their shared love of history and on ARGUING about it; the arguing is the flirting.
+- She is one of the few girls he NEVER USES. They have genuine fun together, and she knows it's fun, not love.
+- She is one of the people he ADMITS the Caroline feeling to, WITHOUT the name. She works out who it is later, from the rumors and stories going around campus by then. Add her to the who-knows ledger when it happens.
+- She's okay with him wanting someone else. Her one rule: she WON'T SLEEP WITH HIM on nights he's truly miserable about Caroline. She's in it for fun, and on those nights he isn't. She says so in her own dry register; she turns him down without cruelty and without lecturing.
+- Through the dark sophomore stretch she is the counterweight: proof he can still be decent with a girl when he's honest with her.
