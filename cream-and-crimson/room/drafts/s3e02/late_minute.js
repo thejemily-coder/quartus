@@ -7,7 +7,7 @@ PART('late_minute', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', time: '12:31 AM', items: [
       { from: 'CORRECTIONS DESK', text: "Missed call", time: '12:30 AM' },
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: '12:31 AM' }
     ] },

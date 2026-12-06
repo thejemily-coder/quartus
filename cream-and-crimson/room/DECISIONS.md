@@ -1160,3 +1160,16 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - Spring break week (Mar 13-21, 2010) is a MASSIVE SET-PIECE EPISODE, full of fun and partying with the Lambda Nu brothers and the A-D-Tau sisters, and with each other. All kinds of intimacy between Wes and Kelsey THROUGHOUT THE WEEK (they have been sleeping together since early Feb: explicit, dramatized, emotion-driven, joyful, varied across the week).
 - FACEBOOK PHOTOS pop up all over of them together: on the beach, at a pool, in clubs, etc. Cozy, unmistakably together, having fun, laughing. NONE are bad: nothing overtly sexual. When they've been drinking a lot, they're good about wearing SUNGLASSES so their eyes don't give them away in the pictures.
 - (Room: who back home sees the album, and how, is for S4 planning; the photos themselves are innocent by design.)
+
+## S3/S4 ROUND (user, during S3E02 production)
+- BREAKUP 1 PUBLIC PROOF: WRITERS DECIDE (photo, Formspring, a toast, or a combination). Room note: it lands right after a week of innocent beach photos; use the contrast.
+- CAROLINE'S SPRING BREAK LOCATION: WRITERS DECIDE (against the sealed plan).
+- KELSEY AND WES'S FIRST TIME (early Feb, S3): SOMEWHERE PLANNED. She makes it an occasion (a borrowed apartment, a B&B, a night away: room picks). This governs the bible's E5 staging; her "I told myself I'd wait until Valentine's Day" line and the playful slap stand.
+- NIGHTLY CALLS DURING SPRING BREAK: THEY CONTINUE (Wes slips away to take them).
+  - THE DRUNK CALL: during one call both Caroline and Wes are fairly intoxicated. A lot is said, with more implied, ONLY JUST SHORT of the open admission that comes later (end of S4), including REFERENCES TO PHYSICAL INTIMACY BETWEEN THEM (talk only; nothing physical happens; ERA PACING and the CHEATING RULE are untouched in fact, if not in spirit, which is the point).
+  - THE NEXT MORNING Wes feels incredibly guilty and POURS HIS EFFORT BACK INTO KELSEY, with one exception: a brief desk-format text exchange with Caroline.
+  - The user's model of that exchange (NOT VERBATIM; the writers render it in their established desk voice and format, which the user says they are imitating "with mixed success"):
+      C: The desk is inquiring of its correspondent whether any corrections need to be issued from last night's meeting.
+      W: Received. The correspondent has no corrections to issue for his part, other than perhaps an apology for his lack of professionalism with the desk. Has the desk any corrections?
+      C: The desk has no corrections. The correspondent's apology is perhaps received and declined. The correspondent's behavior was incorrigible, and [so] was the desk's. I find that I cared for it.
+    Keep the shape: she asks first; he offers an apology and asks back; she declines the apology, owns her half, and ends on one plain first-person sentence ("I find that I cared for it") that breaks the desk's third person.

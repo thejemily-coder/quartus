@@ -2057,6 +2057,7 @@ CC.registerEpisode({
      "app": "call",
      "owner": "wes",
      "thread": "CORRECTIONS DESK",
+     "time": "12:31 AM",
      "items": [
       {
        "from": "CORRECTIONS DESK",
