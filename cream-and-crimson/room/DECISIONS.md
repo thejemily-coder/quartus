@@ -1173,3 +1173,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
       W: Received. The correspondent has no corrections to issue for his part, other than perhaps an apology for his lack of professionalism with the desk. Has the desk any corrections?
       C: The desk has no corrections. The correspondent's apology is perhaps received and declined. The correspondent's behavior was incorrigible, and [so] was the desk's. I find that I cared for it.
     Keep the shape: she asks first; he offers an apology and asks back; she declines the apology, owns her half, and ends on one plain first-person sentence ("I find that I cared for it") that breaks the desk's third person.
+
+## S3E02 AIRED; S3E03 ROUND (user)
+- User: "Great episode."
+- KELSEY'S PACE, THIRD NIGHT (Wed Jan 20, after the first volleyball match): YES, HANDS BELOW THE WAIST. She states her rules plainly that night (this much, not that yet). Explicit short of sex. First time stays early Feb, somewhere planned.
+- HANNAH: YES, MONDAYS ONLY. When he tells her about Kelsey in person (Sat), she switches his daily number to Mondays: "You've got somebody to count for now." A courtesy to Kelsey, not a punishment.
+- TEACHING AND KELSEY: Wes tells Kelsey the real answer to "What are you gonna be?" (he wants to teach) THIS SEASON, in a sincere moment (room picks where: Franklin, the porch, or similar). It bonds them, and it will hurt more later. (She already knows about the History form: e2c2 "There's a form in my coat.")
