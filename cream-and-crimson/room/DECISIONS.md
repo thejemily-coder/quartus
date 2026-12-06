@@ -1249,3 +1249,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - DANI'S SIDE: she tells VERY FEW people the whole thing: JESS (her roommate) only. Her mother asked "did he do something" and was told he didn't. To everyone she gives the shape to, DANI DEFENDS HIM and makes it clear he hadn't done anything.
 - THE PUBLIC READ (the floor, Lambda Nu, Dani's wider circle): NOBODY'S FAULT. She ended it, kindly; it just didn't work. Dani's defense of him makes that the accepted story.
 - WHO SUSPECTS WITHOUT BEING TOLD: NORA (her "two theories"), TACK, ISAIAH and RUTH ANN. Each has seen enough (the watch, the calls, the stairwell, Caroline's side) to guess. None of them says it to Wes unprompted; each may let him know they know, in their own register, when a scene earns it.
+
+## OWEN AND LAMBDA NU (user note, during S3E04 air)
+- Assumption: OWEN has DROPPED ZETA after Pit Night and everything since (writers confirm on the page; if canon has not yet shown it, show it plainly before this beat).
+- After Wes is reinstated/initiated, WES TRIES TO GET OWEN TO RUSH LAMBDA NU "for a better experience." Timing: writers decide (spring informal rush or fall 2010).
+- Whether it SUCCEEDS is left to the writers, decided by: Owen's own character (what Pit Night did to him, his terms, his pride), whether JULIE lets him, and whether he did in fact drop Zeta.
+- Wes VOUCHES for the house and for Owen. If JULIE asks him straight, he tells her HONESTLY: they do drink, but they don't do anything like what happened to Owen. No overselling; the honesty is the pitch (matches her WHO ASKED column).

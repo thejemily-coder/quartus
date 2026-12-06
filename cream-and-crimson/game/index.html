@@ -608,6 +608,38 @@ function dbWrite(path, data, delay=900){
   w.pending = json; clearTimeout(w.t);
   w.t = setTimeout(()=>flush(path), delay);
 }
+/* Cloud docs cap at 256 KiB. The cloud copy drops `undo` (a full second copy of the
+   save) and is gzip-packed when the browser can; packed/plain remain as fallbacks. */
+async function gzB64(str){
+  const cs = new CompressionStream('gzip');
+  const buf = await new Response(new Blob([str]).stream().pipeThrough(cs)).arrayBuffer();
+  const b = new Uint8Array(buf); let bin = '';
+  for(let i=0;i<b.length;i+=0x8000) bin += String.fromCharCode.apply(null, b.subarray(i,i+0x8000));
+  return btoa(bin);
+}
+async function gunzipB64(b64){
+  const bytes = Uint8Array.from(atob(b64), c=>c.charCodeAt(0));
+  const ds = new DecompressionStream('gzip');
+  return await new Response(new Blob([bytes]).stream().pipeThrough(ds)).text();
+}
+async function cloudPayloads(json){
+  const o = JSON.parse(json); delete o.undo;
+  const plain = JSON.stringify(o), out = [];
+  if(typeof CompressionStream === 'function'){
+    try{ out.push({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, gz: await gzB64(plain) }); }catch(e){}
+  }
+  out.push(o);
+  out.push({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, packed:plain });
+  return out;
+}
+async function decodeRemote(remote){
+  if(!remote) return null;
+  try{
+    if(remote.gz) return JSON.parse(await gunzipB64(remote.gz));
+    if(remote.packed) return JSON.parse(remote.packed);
+  }catch(e){ return null; }
+  return remote;
+}
 async function flush(path){
   const w = writers[path];
   if(!w || w.busy || w.pending == null) return;
@@ -615,21 +647,30 @@ async function flush(path){
   if(json === w.last) return;
   w.busy = true; setSync('saving');
   let ok = false;
-  for(let attempt=0; attempt<2 && !ok; attempt++){
-    try{ await db.doc(path).set(JSON.parse(json)); ok = true; }
-    catch(e){
-      const code = e && e.code;
-      if(code === 'invalid_argument' && attempt === 0){
-        try{ const o = JSON.parse(json); await db.doc(path).set({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, packed:json }); ok = true; }catch(e2){ break; }
-      } else if(code === 'unavailable' && attempt === 0){ await sleep(600 + Math.random()*900); }
-      else break;
+  let payloads = [];
+  try{ payloads = await cloudPayloads(json); }catch(e){ payloads = [JSON.parse(json)]; }
+  for(const body of payloads){
+    let tries = 0;
+    while(!ok && tries < 2){
+      tries++;
+      try{ await db.doc(path).set(body); ok = true; }
+      catch(e){
+        const code = e && e.code;
+        if((code === 'unavailable' || code === 'resource_exhausted') && tries === 1){ await sleep(800 + Math.random()*1200); continue; }
+        break;
+      }
     }
+    if(ok) break;
   }
   w.busy = false;
   if(ok){ w.last = json; setSync(Object.values(writers).some(x=>x.busy||x.pending!=null) ? 'saving' : 'cloud'); }
   else setSync('error');
   if(w.pending != null) flush(path);
 }
+document.addEventListener('visibilitychange', ()=>{
+  if(document.visibilityState !== 'hidden') return;
+  for(const p of Object.keys(writers)){ const w = writers[p]; if(w && w.pending != null){ clearTimeout(w.t); flush(p); } }
+});
 function persist(){
   const tmp = Object.assign({}, state, { updatedAt:0 });
   const body = JSON.stringify(tmp);
@@ -653,7 +694,7 @@ async function initDb(){
     if(!db){ setSync('local'); return; }
     const snap = await db.doc('saves/' + SLOT).get();
     let remote = snap && snap.exists ? snap.data() : null;
-    if(remote && remote.packed){ try{ remote = JSON.parse(remote.packed); }catch(e){ remote = null; } }
+    remote = await decodeRemote(remote);
     const lt = Date.parse(state.updatedAt||0) || 0, rt = Date.parse(remote && remote.updatedAt || 0) || 0;
     if(remote && rt > lt && view === 'title'){
       state = normalize(remote); lastBody = JSON.stringify(Object.assign({}, state, {updatedAt:0}));
