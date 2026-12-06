@@ -16,7 +16,7 @@ PART('cold_open', {
       { from: 'sully', text: "twenty-eight.", time: 'Mon 5:15 AM' },
       { from: 'wes', text: "twenty-eight.", time: 'Mon 5:15 AM' }
     ] },
-    { t: 'p', text: "Then the other thread, which had gone quiet on Saturday by agreement. It was Monday. It was the first Monday that was only a Monday, and the thread knew it. The last thing in it was hers, from the Forest lobby, and it was not a number." },
+    { t: 'p', text: "Then the other thread, which had gone quiet on Saturday by agreement. It was Monday. It was the first Monday that was only a Monday, and the thread knew it. The last thing in it was hers, from Friday morning: a number, a time and an order. After that came the lobby, and the rule said out loud, and nothing." },
     { t: 'choice', id: 'e4m2_first', style: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', time: 'Mon 5:20 AM', prompt: "*One number. That is the whole week of it.*", options: [
       { tag: 'Plain', text: "“25”", sms: "25",
         fx: { flag: { numMon: '25' } },

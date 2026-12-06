@@ -65,7 +65,7 @@ PART('desk_likes', {
       { tag: 'Ask', text: "“Is that a problem?”", cond: "false",
         lockedHint: "She has told him what it is. A question would be asking her to say more than she can." }
     ] },
-    { t: 'p', text: "She did not wait for his. In the second before the line shut, a car went by under the window on her stair with its radio up. It was “Need You Now.” Then it was farther off, and then it was not there. Neither of them said anything." },
+    { t: 'p', text: "She did not wait for his. In the second before the line shut, a car went by under the window on her stair with its radio up. It was “Need You Now.” Then it was farther off, and then it was not there." },
     { t: 'p', text: "The clasp clicked." },
     { t: 'beat', text: "*5:47*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 }, log: "Call sixteen. The desk likes her." } },

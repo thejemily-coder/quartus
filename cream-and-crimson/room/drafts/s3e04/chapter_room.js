@@ -16,7 +16,7 @@ PART('chapter_room', {
     { t: 'p', text: "Brick was in the front hall when Wes came in, standing by the radiator with the gray cordless on it, in a collared shirt that had been ironed by somebody who did not iron. He had his Carhartt over his arm. He looked like a man waiting for a bus that had been described to him. He nodded once. Wes nodded back. Neither of them said anything, and Wes went past him down the hall to the door at the end of it, which was open." },
     { t: 'p', text: "He had never been in the chapter room with the lights on." },
     { t: 'p', text: "It was a room. That was the first thing, and it surprised him more than it should have. A long oak table, scarred along one edge where forty years of forearms had leaned on it, and chairs down both sides and one at each end. He counted them because he counted things. Thirty-one. Thirty were pushed in square. One at the far end stood out from the table the width of a man, angled, as if somebody had got up from it and not come back. *There’s one they didn’t put away.* Sully had counted it on the sixteenth, from the inside, and told him on the porch. Nobody had put it away since." },
-    { t: 'p', text: "By day the windows were only windows. Two tall sashes painted shut, the side lot, a downspout, a strip of white sky. A radiator under them knocked and hissed. There was a coffee urn on a card table by the door with a sleeve of foam cups and a sign in Drew’s hand: *DONATIONS WELCOME. THIS MEANS YOU.*" },
+    { t: 'p', text: "By day the windows were only windows. Two tall sashes painted shut, the side lot, a downspout, a strip of sky. A radiator under them knocked and hissed. There was a coffee urn on a card table by the door with a sleeve of foam cups and a sign in Drew’s hand: *DONATIONS WELCOME. THIS MEANS YOU.*" },
     { t: 'p', text: "Colin was at the side of the table, not the head. He had a legal pad squared in front of him and a pen behind his ear and his reading glasses up in his hair, and he was in the tweed, with a tie, which Wes had not seen before and which made him look like his own faculty photograph." },
     { t: 'p', text: "At the head of the table was Todd Fehr." },
     { t: 'p', text: "He was twenty-four. He was in a navy suit that had been bought for this job, recently, with the creases still standing in the sleeves, and a tie with small shields on it. In front of him was a white binder three inches thick with colored tabs, and beside the binder a car key on an orange rental tag, and beside that a gray conference telephone, three-cornered and flat, like something that had washed up. Three gray legs came off it on cords, each with a little microphone at the end, and he had laid them out across the oak in a careful Y, one pointed at each of them." },
@@ -58,7 +58,7 @@ PART('chapter_room', {
           { t: 'p', text: "“That’s a confident answer,” Purvis said." },
           { t: 'p', text: "“It’s a job, sir. I’ve had it since I was seventeen.”" },
           { t: 'p', text: "He had not decided to say the last part. It had been in the answer the whole time, the way the second half of a throw is in the first, and it came out with it. Colin’s pen, which had been resting on the pad, lifted a quarter inch and stayed there." },
-          { t: 'p', text: "Purvis did not say anything to it. Somewhere in Ohio a pen went across paper: a short stroke, a longer one, a dot. Wes could hear it plainly through the little grille nearest him, the sound of a man writing down exactly what he had been told and not one word more. Then the pen stopped, and Columbus was quiet, and the quiet was the sound of a file being shut on something it meant to keep." }
+          { t: 'p', text: "Purvis did not say anything to it. Somewhere in Ohio a pen went across paper: a short stroke, a longer one, a dot. Wes could hear it plainly through the little grille nearest him, the sound of a man writing down exactly what he had been told and not one word more. Then the pen stopped." }
         ] },
       { tag: 'Guarded', text: "“I’d refer you to my letter of January fifth, sir. It says all I’m able to say.”",
         fx: { flag: { room25: 'counsel' }, log: "Twelve minutes. One question." },
@@ -67,7 +67,7 @@ PART('chapter_room', {
           { t: 'p', text: "“It does,” Purvis said. “I’ve read it four times. I was hoping for a fifth sentence.”" },
           { t: 'p', text: "“Most people need one.”" },
           { t: 'p', text: "He had written a fifth, once, on a yellow pad at the kitchen table in Carmel. It had begun *Because.* He had drawn one line through it, straight, and then a second, and then written the four again clean on a new sheet, and his mother had moved a comma, and that was the letter. The fifth sentence was in a drawer in a hall table an hour north. It was going to stay there." },
-          { t: 'p', text: "Purvis let that sit. He let it sit long enough that Fehr looked at the telephone to see whether it was still on. The red light was on. The line had the faint wash a long-distance line has, like a shell held up to the ear, and nobody in Columbus put a word into it. It was not an angry silence. It was the silence of a man who had asked for more, been told there was no more, and found, on examination, that he believed it." },
+          { t: 'p', text: "Purvis let that sit. He let it sit long enough that Fehr looked at the telephone to see whether it was still on. The red light was on. The line had the faint wash a long-distance line has, like a shell held up to the ear, and nobody in Columbus put a word into it." },
           { t: 'p', text: "“All right,” Purvis said at last." }
         ] },
       { tag: 'Trust', text: "Tell them about the watch check, in two sentences.",
@@ -78,7 +78,7 @@ PART('chapter_room', {
           { t: 'p', text: "Columbus did not say anything." },
           { t: 'p', text: "Wes counted it, because he counted things, and because it was the only thing in the room there was to do. One. The radiator ticked as it cooled. Two. Fehr’s pen, which had been moving, was not moving. Three. On his own left wrist the second hand went past the twelve, steady, on its own worn hole. Four." },
           { t: 'p', text: "“…Thank you,” Purvis said." },
-          { t: 'p', text: "He said it differently from the way he had said it after the name. Wes could not have said how. It was the same two words. It was a man in an office in Ohio saying them to somebody he had not expected to have to say them to." },
+          { t: 'p', text: "He said it differently from the way he had said it after the name. Wes could not have said how. It was the same two words." },
           { t: 'if', cond: "(s['tack.bond'] || 0) < 16", then: [
             { t: 'set', fx: { stat: { 'tack.bond': 1 } } }
           ] }
@@ -88,7 +88,7 @@ PART('chapter_room', {
     { t: 'p', text: "Wes looked at his watch. It was ten forty. Purvis had said nine, and it had been nine." },
     { t: 'p', text: "Fehr turned a tab in the binder and read from the page under it, in a voice he had been given along with the binder. “Mr. Kincaid may step out.”" },
     { t: 'p', text: "Wes put a hand on the back of his chair." },
-    { t: 'p', text: "Colin did not look up from the legal pad. “He was on the rail when I heard what comes next,” he said. “He can be in a chair when you do.”" },
+    { t: 'p', text: "Colin did not look up from the legal pad. “He was on the porch when I heard what comes next,” he said. “He can be in a chair when you do.”" },
     { t: 'p', text: "Fehr looked at the telephone, because it outranked him." },
     { t: 'p', text: "“What comes next?” Purvis said." },
     { t: 'p', text: "Colin took his glasses down out of his hair and put them on, and stood, and went to the door, and opened it." },

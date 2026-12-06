@@ -22,8 +22,8 @@ PART('fb_official', {
       { tag: 'Do it', text: "Change it himself.", noSend: true,
         fx: { flag: { fbOfficialK: true, statusBy: 'wes' }, log: "Facebook official." },
         blocks: [
-          { t: 'p', text: "He did not answer the text. He opened the blue app instead, and found his own profile, and the line under his name that had said nothing at all since December, and touched it. *Relationship Status.* There was a list. He chose *In a Relationship,* and a box came up and asked with whom, and he typed a K, and her face came up in a yellow scarf before he had the E." },
-          { t: 'p', text: "It said a request would be sent. It asked if he was sure. He was sure. He pressed the button and put the phone down on the desk face up." },
+          { t: 'p', text: "He did not answer the text. He opened the laptop instead, and found his own profile, and the line under his name that had said nothing at all since December, and touched it. *Relationship Status.* There was a list. He chose *In a Relationship,* and a box came up and asked with whom, and he typed a K, and her face came up in a yellow scarf before he had the E." },
+          { t: 'p', text: "It said a request would be sent. It asked if he was sure. He was sure. He clicked the button, and put the phone down on the desk beside the laptop, face up." },
           { t: 'p', text: "It lit before his hand was off it." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD)', items: [
             { from: 'kelsey', text: "ELEVEN SECONDS. i counted. i was sitting on it like an EGG", time: 'Sun 10:41 PM' }
@@ -49,11 +49,11 @@ PART('fb_official', {
     { t: 'phone', app: 'fb', owner: 'wes', items: [
       { kind: 'news', from: 'Hannah Reyes', text: "likes your relationship status.", time: 'Today at 10:42pm' }
     ] },
-    { t: 'p', text: "No text came after it. He looked at the phone for a while, in case, and none did. It was Sunday, and she had said Mondays, and she was a person who kept to a thing once she had said it out loud. The like was the whole message. It was first, and it was quick, and it said exactly as much as she meant it to: that she had seen, and was not sorry, and was not going to be anywhere near it. He thought it was the kindest thing anyone would do that night, and that nobody else would know it had been done." },
+    { t: 'p', text: "No text came after it. He looked at the phone for a while, in case, and none did. It was Sunday, and she had said Mondays, and she was a person who kept to a thing once she had said it out loud." },
     { t: 'p', text: "Then the rest came, in the order people were awake." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
       { kind: 'news', from: 'Nora Kincaid', text: "commented on your relationship status: “ok.”", time: 'Today at 10:44pm' },
-      { kind: 'news', from: 'Mateo Villarreal', text: "likes your relationship status.", time: 'Today at 10:46pm' },
+      { kind: 'news', from: 'Teo Villarreal', text: "likes your relationship status.", time: 'Today at 10:46pm' },
       { kind: 'news', from: 'Brendan Sullivan', text: "commented on your relationship status: “sixteen days. i counted for you”", time: 'Today at 10:47pm' },
       { kind: 'news', from: 'Bree Novak', text: "commented on your relationship status: “TREATY AMENDED”", time: 'Today at 10:49pm' },
       { kind: 'news', from: 'Lindsay Arnett', text: "commented on your relationship status: “he’s cute. i checked.”", time: 'Today at 10:52pm' },
@@ -78,7 +78,7 @@ PART('fb_official', {
           { t: 'p', text: "He left it. Reid would not notice; Reid did not count likes, Reid assumed them. The three words sat on the wall with nothing under them." }
         ] }
     ] },
-    { t: 'p', text: "He did not write anything under it. It was a friendly thing to write, and it was about a picture he had not drawn." },
+    { t: 'p', text: "He did not write anything under it. It was a friendly thing to write. There had been nothing sly about it." },
     { t: 'card', kind: 'time', text: "12:04 AM" },
     { t: 'p', text: "By midnight he was not looking at his own wall. He was looking at hers. It was the same sentence turned round, *Kelsey Arnett is in a relationship with Wes Kincaid,* and under it the comments ran longer than his, most of them in capitals, and her mother had posted a row of hearts that had come out on the screen as question marks." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [

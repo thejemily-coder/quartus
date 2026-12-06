@@ -81,13 +81,13 @@ PART('lindsay_kitchen', {
           { t: 'p', text: "“What’s the score?”" },
           { t: 'p', text: "“Twenty-two–three.”" },
           { t: 'p', text: "“And you’re the three.” Lindsay nodded slowly. “And you came anyway.”" },
-          { t: 'p', text: "Kelsey said nothing at all. For her that was a paragraph. She had her chin down on the top of the box, and her ears were red." }
+          { t: 'p', text: "Kelsey said nothing. She had her chin down on the top of the box, and her ears said it for her." }
         ] },
       { tag: 'Plain', text: "“I’m not counting that one.”",
         fx: { flag: { lindsayVet: true, lindsayLast: 'nocount' }, log: "Vetted in a kitchen chair." },
         blocks: [
           { t: 'p', text: "“I’m not counting that one.”" },
-          { t: 'p', text: "Kelsey said nothing at all. For her that was a paragraph. She put the box down beside her on the counter. She set it down with care, as if it were full of something else, and left her hand on the lid." }
+          { t: 'p', text: "Kelsey put the box down beside her on the counter. She set it down with care, as if it were full of something else, and left her hand on the lid." }
         ] }
     ] },
     { t: 'if', cond: "(s['kelsey.family'] || 0) < 2", then: [ { t: 'set', fx: { stat: { 'kelsey.family': 1 } } } ] },
@@ -135,7 +135,7 @@ PART('lindsay_kitchen', {
     { t: 'p', text: "“She runs the office at a school,” she said, when she could. “It’s Friday. By four o’clock the *janitor’s* gonna know your name.” She took his arm in both of hers and looked up at the side of his head, and was very happy. “You did so good, bud. Five’s a pass. Nobody gets a pass on five.”" },
     { t: 'p', text: "They went down the walk. She kept the arm. After half a block she said, “That wasn’t the tenth one I thought. I thought it’d be do you like the Colts.”" },
     { t: 'p', text: "“I do.”" },
-    { t: 'p', text: "“I *know* you do, that’s why it would’ve been easy.” She did not say what she had thought of the one that had been asked. She held on to his arm with both of hers, and for nearly a whole block she did not talk." }
+    { t: 'p', text: "“I *know* you do, that’s why it would’ve been easy.” She held on to his arm with both of hers, and for nearly a whole block she did not talk." }
   ],
   next: 'bank_saturday'
 });

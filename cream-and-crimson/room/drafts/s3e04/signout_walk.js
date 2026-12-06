@@ -17,7 +17,7 @@ PART('signout_walk', {
     { t: 'p', text: "Bree and Shayna got their cards back off the same nail. “Night, ladies,” Dani said." },
     { t: 'p', text: "Then she turned the binder round. She turned it to face him, and laid the pen across it by the cap, and looked at the page. He printed the time on the host’s line. She turned the binder back and squared it to the edge of the counter. That was all." },
     { t: 'p', text: "Outside it was cold, and their breath stood about them. Bree took Shayna by the sleeve. “We’re walking fast now,” she told her. “It’s a thing we do.” They went on ahead, on purpose, and were soon a good way off. Kelsey had the peppermint in her cheek. He could hear it against her teeth." },
-    { t: 'p', text: "“Okay, I *love* the desk girl. She gave me one out of her own drawer. I saw. There’s no bowl.” She walked four or five steps. She read a room faster than he did, and she had been in that one twice. “She didn’t look at you once. Is that a you thing or a her thing?”" },
+    { t: 'p', text: "“Okay, I *love* the desk girl. She gave me one out of her own drawer. I saw. There’s no bowl.” She walked four or five steps. She read a room faster than he did, and she had been through that one twice tonight. “She didn’t look at you once. Is that a you thing or a her thing?”" },
     { t: 'p', text: "He had had it for a week. He had been asked on a loading dock, last Thursday, whether she knew, and he had said not yet." },
     { t: 'choice', id: 'e4c11_edit', style: 'dialogue', prompt: "*She asked. He has had the sentence since Thursday.*", options: [
       { tag: 'Short', text: "“That’s Dani. We dated last semester. It didn’t work out.”",
@@ -50,7 +50,7 @@ PART('signout_walk', {
     { t: 'p', text: "“**Is it weird, me signing her book?**”" },
     { t: 'p', text: "“**She’d tell you if it was.**”" },
     { t: 'p', text: "“**Okay.**”" },
-    { t: 'p', text: "She believed it. She had spent four minutes with Dani in two visits, and she had taken her measure, and it was the right one. She stood there a moment longer. Then her chin came up. She had decided something, and she did it as she went up for a ball, all at once and with nothing held back for the landing." },
+    { t: 'p', text: "She believed it. She stood there a moment longer. Then her chin came up. She had decided something, and she did it as she went up for a ball, all at once and with nothing held back for the landing." },
     { t: 'p', text: "“I’m gonna be nice to her. Not weird nice. Regular nice.”" },
     { t: 'p', text: "“Regular’s right.”" },
     { t: 'p', text: "“Like I’d be anyway. I’m not gonna bring her a muffin.” She thought. “I’d kind of like to bring her a muffin. No. Regular.” She got the wrapper out of her mitten. It was cellophane, with a red stripe, twisted at both ends. She flattened it against her leg. “And I’m keeping the wrapper.”" },

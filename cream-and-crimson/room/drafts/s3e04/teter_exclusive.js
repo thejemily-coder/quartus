@@ -18,16 +18,16 @@ PART('teter_exclusive', {
     { t: 'p', text: "She opened the door in the Grizzly Cubs T-shirt and a pair of shorts, and looked at the bag. She looked at it longer than a bag deserved. Then she took it from him and looked inside. There were two Gatorades, both orange, and a box of Cheez-Its, and the receipt." },
     { t: 'p', text: "“**You *got* me snacks.**”" },
     { t: 'p', text: "“There was a note.”" },
-    { t: 'p', text: "“I know there was a note. I wrote the note. Nobody reads the *note,* bud, that’s why there’s two of them.” She had the receipt out, and read it top to bottom, as she might have read a box score. “Four dollars and sixty-one cents. He went to a *store.*”" },
+    { t: 'p', text: "“I know there was a note. I wrote the note. Nobody reads the *note,* bud, that’s why there’s two of them.” She had the receipt out, and read it top to bottom, as she might have read a box score. “Five dollars and eighty-three cents. He went to a *store.*”" },
     { t: 'p', text: "“It’s in the basement.”" },
     { t: 'p', text: "“It’s a store. Don’t take it back.” She smoothed the receipt flat on the desk with the side of her hand and laid it in the shoebox marked STUBS, on top, and put the lid on. He had never seen her put the lid on." },
     { t: 'p', text: "Her phone was on the desk. She slid it open and read from it in Bree’s voice, which was flat and came from somewhere behind the nose. “‘Tables till ten. Room’s yours. Do not touch my tape.’ That last part’s in capitals.” She shut the phone. “I touched it *one* time.”" },
-    { t: 'p', text: "They went up the ladder. She sat cross-legged on the quilt with the Cheez-Its in her lap and got the box open at the wrong end. The lamp was on. It was not yet six, and the window behind the banner was already dark." },
+    { t: 'p', text: "They went up the ladder. She sat cross-legged on the quilt with the Cheez-Its in her lap and got the box open at the wrong end. The lamp was on. It was not yet six, and the window behind the banner was going dark." },
     { t: 'p', text: "“How was your Monday? You had a thing with a shirt.”" },
     { t: 'p', text: "“It’s a pile thing. My house’s national asked me one question about it. I answered.”" },
     { t: 'p', text: "“Did you answer good?”" },
     { t: 'p', text: "“I answered true.”" },
-    { t: 'p', text: "“That why Sully’s got a pin and you’ve got a shovel?”" },
+    { t: 'p', text: "“That why Sully’s got a pin and you’ve got a pile?”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "She looked at him the way she read a rotation, the whole floor at once and where everybody’s weight was. It took about as long." },
     { t: 'p', text: "“Okay. Pile. I don’t ask twice on pile stuff. Pile’s different.” She ate a cracker and dusted her hands, and moved the box out of her lap to the shelf by the rooster. Then she sat up straight, like somebody called on in class." },
@@ -71,7 +71,7 @@ PART('teter_exclusive', {
         fx: { flag: { kStopWho: 'one' } },
         blocks: [
           { t: 'p', text: "“One person. I telephoned her that Tuesday.”" },
-          { t: 'p', text: "“The Tuesday before the ball.”" },
+          { t: 'p', text: "“The Tuesday before the first match.”" },
           { t: 'p', text: "“The night before. Nothing after I met you.”" },
           { t: 'p', text: "She nodded once. It was the nod she gave a line call that had gone her way and that she had seen correctly herself." }
         ] },
@@ -89,7 +89,7 @@ PART('teter_exclusive', {
     { t: 'p', text: "She put the finger down. That was her question. She had no second one, and reached for the Gatorade." },
     { t: 'p', text: "“You should know about Hannah.”" },
     { t: 'p', text: "The Gatorade stopped. She had not asked, and she had not been going to. She set the bottle against her knee and gave him her whole face." },
-    { t: 'p', text: "“She was my girlfriend through most of high school. Three years. She ended it in July.” He had put it in order on the walk over, and he kept to the order. “Over Christmas break, at home, we were seeing each other again. Not together. We both knew it wasn’t that. It had stopped.”" },
+    { t: 'p', text: "“She was my girlfriend in high school. She ended it in July.” He had put it in order on the walk over, and he kept to the order. “Over Christmas break, at home, we were seeing each other again. Not together. We both knew it wasn’t that. It had stopped.”" },
     { t: 'p', text: "“When’d it stop?”" },
     { t: 'p', text: "“January eighth.”" },
     { t: 'p', text: "“A week before I beat you.”" },
@@ -131,7 +131,7 @@ PART('teter_exclusive', {
       { tag: 'Hold', text: "Leave the numbers for a day that isn’t this one.",
         fx: { flag: { kKnowsHannah: true, numbersTold: 'later' }, log: "Exclusive, and a word for it. She knows about Hannah." },
         blocks: [
-          { t: 'p', text: "There was one more thing. It was a small one, and it could have a day of its own. She had said thank you, and he let that be the end of it for tonight." }
+          { t: 'p', text: "“Okay,” she said again, more to the Gatorade than to him, and the cap went round once more under her thumb and stopped." }
         ] }
     ] },
     { t: 'p', text: "She drank a third of the Gatorade without stopping and put it on the shelf. Then she pulled her knees up under her chin and wrapped her arms round them, as she had for the rules." },

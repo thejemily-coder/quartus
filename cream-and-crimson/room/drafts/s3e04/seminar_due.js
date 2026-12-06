@@ -6,7 +6,7 @@
 PART('seminar_due', {
   title: "The Library Is a Woman from Madison",
   location: "Ballantine Hall · the seminar room",
-  time: 'Mon Jan 25, 2010 · 4:20 PM',
+  time: 'Mon Jan 25, 2010 · 2:25 PM',
   pov: 'wes',
   heat: 0,
   blocks: [

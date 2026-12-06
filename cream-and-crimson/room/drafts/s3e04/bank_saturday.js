@@ -82,7 +82,7 @@ PART('bank_saturday', {
     { t: 'p', text: "At the end of the day Lincoln turned the laptop round so the table could see. The number at the bottom of the green column was $4,905." },
     { t: 'p', text: "Drew looked at it, and at the poster board, and did the subtraction in his head where everybody could see him do it." },
     { t: 'p', text: "“Tomorrow,” he said." },
-    { t: 'p', text: "The desk rang near midnight, six minutes, and the first thing he filed with it was a house of forty men gone quiet all at once." },
+    { t: 'p', text: "The desk rang near midnight, six minutes, and the first thing he filed with it was four seconds of a house gone quiet all at once." },
     { t: 'set', fx: { stat: { 'calls.count': 2 }, log: "A phone bank. The N leans." } }
   ],
   next: 'bank_sunday'

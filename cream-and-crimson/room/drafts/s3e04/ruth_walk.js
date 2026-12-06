@@ -27,7 +27,7 @@ PART('ruth_walk', {
     { t: 'p', text: "“I had noted it before she announced it. I said so. I want you to know that I was not being clever. I was only saying what was so.” She shifted the shoes from one hand to the other, so that both pairs of laces were in her left, and looked ahead of them up the walk, where Read was beginning, a long low dark shape with a few windows lit." },
     { t: 'p', text: "Then she said it, at the same pace, without slowing down for it." },
     { t: 'p', text: "“She is kind in the way that does not keep accounts. I would be careful with a person like that. I do not mean careful the way you are with your hands.”" },
-    { t: 'p', text: "He looked down at them. He did not mean to. They were in his coat pockets, where he kept them most of the time now, the right one closed over nothing, the sunk knuckle against the lining. He had been careful with his hands since he was seventeen. Everybody who knew him at all knew that about him." },
+    { t: 'p', text: "He looked down at them. He did not mean to. They were in his coat pockets, where he kept them most of the time now, the right one closed over nothing, the sunk knuckle against the lining." },
     { t: 'p', text: "“What do you mean, then?”" },
     { t: 'p', text: "She thought about it. He watched her decide whether there was more, and how much, and whether it was hers. It took about four steps." },
     { t: 'p', text: "“I have said the amount I had,” Ruth Ann said. “If there is more I will find you.”" },

@@ -31,7 +31,7 @@ PART('wells_three', {
     { t: 'p', text: "“It’s so *quiet,*” she said. “I feel like I’m going to get carded.”" },
     { t: 'p', text: "The table was where it always was, in the bound periodicals. Three chairs. The fourth still faced its wall. The light still hummed, and Lincoln was under it in the necktie with a letter laid flat beside his thermos. His folder said **SESSION 3 (SPRING) — TUESDAY, RESTORED.**" },
     { t: 'p', text: "“The library has replied,” he said, before anything else. “They say it is the bulb. It is unsatisfactory.”" },
-    { t: 'p', text: "She was there already. The camel coat was on, and under it the gray cardigan, with the gold lamb on the collar an inch back from the point. The legal pad in front of her was headed **SESSION 3.** She was grey under the eyes." },
+    { t: 'p', text: "She was there already. The camel coat was on, and under it the gray cardigan, with the gold lamb on the collar an inch back from the point. The legal pad in front of her was headed **SESSION 3.** She was gray under the eyes." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "She did not mention the ten minutes. She had seen that there were two of them, and the ten minutes had stopped being the item." },

@@ -48,7 +48,7 @@ PART('cole_porch', {
         blocks: [
           { t: 'p', text: "“Owen’s mother keeps a list,” Wes said. “There’s a column on it for who asked.”" },
           { t: 'p', text: "“Jesus.”" },
-          { t: 'p', text: "It was true, and it landed on him like a bill. Cole looked down at the concrete between their shoes, where the brick stopped, as if somebody had drawn the line there for him to read." },
+          { t: 'p', text: "It was true, and it landed on him. Cole looked down at the concrete between their shoes, where the brick stopped, as if somebody had drawn the line there for him to read." },
           { t: 'p', text: "“A column.”" },
           { t: 'p', text: "“Yes.”" }
         ] },

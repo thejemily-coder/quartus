@@ -70,7 +70,7 @@ PART('porch_both', {
       { tag: 'Bold', text: "Zeta’s walk, Wednesday at noon. In front of his own house.",
         fx: { flag: { coleAskWhere: 'porch' }, log: "Fehr drove off. Cole gets asked Wednesday." },
         blocks: [
-          { t: 'p', text: "Across the street the parka was gone from Zeta’s porch. The portico stood there in the flat light with its pillars and its letters and its long front walk, and its windows, all of them, looking down Jordan like a jury box." },
+          { t: 'p', text: "Across the street the parka was gone from Zeta’s porch. The portico stood there in the late-morning light with its pillars and its letters and its long front walk, and its windows, all of them, looking down Jordan like a jury box." },
           { t: 'p', text: "Owen had said standing up. There was a loud way to do that, too. You walked across the street at noon and stood on a man’s own walk in front of his own house and asked him, in daylight, where anybody could see that he had been asked." },
           { t: 'p', text: "“Wednesday,” Wes said. “Noon. Their walk.”" },
           { t: 'p', text: "Tack looked at the portico, and all of its glass." },

@@ -87,7 +87,7 @@ HEADER({
     'Caroline Whitlock':       { name: 'Caroline Whitlock' },
     'Reid Halloran':           { name: 'Reid Halloran' },
     'Nora Kincaid':            { name: 'Nora Kincaid' },
-    'Mateo Villarreal':        { name: 'Mateo Villarreal' },
+    'Teo Villarreal':          { name: 'Teo Villarreal' },
     'Brendan Sullivan':        { name: 'Brendan Sullivan' },
     'Bree Novak':              { name: 'Bree Novak' },
     'Lindsay Arnett':          { name: 'Lindsay Arnett' },

@@ -10,7 +10,7 @@ PART('sunday_like', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He was on the step by six minutes past twelve, without a book. The fire door shut behind him on its arm. Through it he could still hear somebody’s laptop in the lounge, playing a thing with a laugh track to nobody." },
-    { t: 'p', text: "It had rung every night that week. Wednesday at ten past six, five minutes, before a president. Thursday at a quarter past twelve, seven, with an alumnae tea still on her hands: “It is told it pours well. It poured.” Friday at half past eleven, eight, when he had reported a haircut and she had said, “Then the source has been vetted. The desk knows a vetting. They begin with tea and end with scissors.” Saturday near midnight, six, from a house where forty men had gone silent at once, “and the desk timed it: four seconds, which for that house is a retreat.” He had not set out to keep the times. He had them anyway, like innings." },
+    { t: 'p', text: "It had rung every night that week. Wednesday at ten past six, five minutes, before a president. Thursday at a quarter past twelve, seven, with an alumnae tea still on her hands: “It is told it pours well. It poured.” Friday at half past eleven, eight, when he had reported a haircut and she had said, “Then the source has been vetted. The desk knows a vetting. They begin with tea and end with scissors.” Saturday near midnight, six, when he had reported his house gone silent for four seconds and she had said, “For that house, four seconds is a retreat.” He had not set out to keep the times. He had them anyway." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: '12:10 AM' }
     ] },

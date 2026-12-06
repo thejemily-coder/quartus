@@ -11,7 +11,7 @@ PART('cole_gym', {
   heat: 0,
   blocks: [
     { t: 'card', kind: 'time', text: "5:15 AM" },
-    { t: 'p', text: "He had slept four hours, and the four had been on the wrong side of a telephone call that ended at ten to one. It did not matter. Catchers slept in buses. He put his shoulder into the left door of the SRSC and it gave with its cooler-lid sound, and the rubber smell came out to meet him like a dog that had waited up." },
+    { t: 'p', text: "He had slept four hours, and the four had been on the wrong side of a telephone call that began at ten to one. It did not matter. Catchers slept in buses. He put his shoulder into the left door of the SRSC and it gave with its cooler-lid sound, and the rubber smell came out to meet him like a dog that had waited up." },
     { t: 'p', text: "Isaiah had the court with the dead light. He was on form shooting, ten minutes of it, elbow in, the doctor’s restriction kept like a route, and he did not look round when Wes went under the basket." },
     { t: 'p', text: "“Don’t narrate,” Isaiah said." },
     { t: 'p', text: "“I haven’t said anything.”" },
@@ -53,7 +53,7 @@ PART('cole_gym', {
         blocks: [
           { t: 'p', text: "“Owen’s mother keeps a list,” Wes said. “There’s a column on it for who asked.”" },
           { t: 'p', text: "“Jesus.”" },
-          { t: 'p', text: "It was true, and it landed like a bill under a windshield wiper. Cole put a hand flat on the upright and kept it there. Wes did not know whether he had ever met Julie Renner. He did not need to have met her. A column was enough." },
+          { t: 'p', text: "It was true, and it hit like a notice on a door. Cole put a hand flat on the upright and kept it there. Wes did not know whether he had ever met Julie Renner. He did not need to have met her. A column was enough." },
           { t: 'p', text: "“A column,” he said." },
           { t: 'p', text: "“Yes.”" }
         ] },

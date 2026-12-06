@@ -38,7 +38,7 @@ PART('monday_call', {
         { t: 'p', text: "“Four sentences. And did they want a fifth?”" },
         { t: 'p', text: "“He said he’d hoped for one.”" },
         { t: 'p', text: "“People do. Do not write it for them.”" },
-        { t: 'p', text: "He had said nearly that to Ohio, in her words, at a quarter to eleven. He did not report it. She would have wanted a royalty." }
+        { t: 'p', text: "He had said nearly that to Ohio, in her words, that morning. He did not report it. She would have wanted a royalty." }
       ], else: [
         { t: 'p', text: "“They asked if I was a risk. I said no, and that I’d know first.”" },
         { t: 'p', text: "“Would you.”" },

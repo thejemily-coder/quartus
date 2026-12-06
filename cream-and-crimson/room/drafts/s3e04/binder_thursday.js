@@ -30,7 +30,7 @@ PART('binder_thursday', {
       { tag: 'Quiet', text: "Hang back by the mailboxes.",
         fx: { flag: { binderStood: 'back' } },
         blocks: [
-          { t: 'p', text: "He stayed by the mailboxes, a little behind, with his hands in his coat, the way a man waits for a bus he is in no hurry to see. It was ten feet. He told himself it was so the guests could have the counter." }
+          { t: 'p', text: "He stayed by the mailboxes, a little behind, with his hands in his coat, a resident with nowhere to be. It was ten feet, and it left the guests the counter." }
         ] }
     ] },
     { t: 'p', text: "“Hi!” Kelsey said. “Is this where I sign? I’ve never been in this one.”" },
@@ -61,7 +61,7 @@ PART('binder_thursday', {
     { t: 'p', text: "There was no bowl. There had never been a bowl on that counter. They came out of the drawer by her knee, and they were hers." },
     { t: 'p', text: "“You need anything in this building, a vacuum, a light bulb, somebody bein’ loud, you come down here and you ask for Dani.”" },
     { t: 'p', text: "“Thank you, Dani!”" },
-    { t: 'p', text: "Kelsey said it with her whole face, the way she said it to bus drivers and dogs and doors, and meant it more than that, because she had been given a peppermint out of somebody’s own drawer and she had seen exactly where it came from. She put it in her coat pocket and kept her hand on it." },
+    { t: 'p', text: "Kelsey said it with her whole face, the way she said it to bus drivers and dogs and doors. She put it in her coat pocket and kept her hand on it." },
     { t: 'p', text: "Bree and Shayna signed under Lincoln’s name, Bree with a smiley face in the o of Novak. They got the same: guest prints, host prints, the nail, you get it back. Shayna got told the microwave on three had been broke since Christmas. Neither of them got a peppermint." },
     { t: 'p', text: "Wes got nothing." },
     { t: 'p', text: "She did not look at him. She had not looked at him since the doors. He went back over it and could not find the moment, because there was not one; she had not said *Carmel* when he came in holding the door, and she had not said it over the binder, and he understood, a beat late, standing at her counter with his name drying in her book, that she was not going to say it in front of this girl. Not tonight. Not one time." },
