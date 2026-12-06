@@ -20,10 +20,12 @@
 
 **Wes, in one line.** Handed Caroline an inch of 1984 without handing it over, said "Okay" to Dani's last word, told Kelsey of the calls before she saw the screen (every word true), and on Friday was "entirely there", then filed the county and the weather to the desk. Interior, never corrected: *He was past it.* (`pastIt` 1); of court four: *He did not know yet which of those two things was the fact.* `daniEdited` is still the silent gap (Dani knows; Kelsey does not).
 
+- **S3E05 patch (midnight call #23, `courtToldCaroline:'told'`):** Wes told her about court four (Kelsey deserves better; December's reason; he did not say Dani was wrong, again). "Received." Then, before hanging up: her finding; his "box score" line; the goose laugh (the first of the week's two surprised laughs); her real voice: sorry it's harder for him because of her, not sorry about any of the reasons; **"I'd like to say it's mutual, but it's not. You haven't made mine more difficult, you've made it better."** "Don't let it go to your head. It's unbecoming of a source." / "The source has found that difficult and better aren't mutually exclusive in his experience." / "The desk... will have more to say." **"Not yet."** (deliberate echo of Dec 15 and Jan 6). [FWD] The desk owes more to say.
+
 ### Stats (canon line; S3 caps: romance meters 30, others 20; wes.want ±12; E5 stops: kelsey.bond 16, trust 13, caroline.bond/trust 18, cole.thaw 9)
 | Meter | Value | Note |
 |---|---|---|
-| caroline.bond / trust / tension / jealous | **17** / **17** / 17 / **11** | bond +1 birthday; trust +1, jealous +1 Sat ("It had looked.") |
+| caroline.bond / trust / tension / jealous | **18** / **17** / 17 / **11** | bond +1 birthday; bond +1 court four told (`e5c14_told`, post-air patch); trust +1, jealous +1 Sat ("It had looked.") |
 | calls.count | **27** | E5: #22-#27 (§5 #94). Kelsey does not know there is a count |
 | caroline.ledger / paid / seen | 3 / 3 / 1 | unchanged |
 | kelsey.bond / trust / ledger / family | **16** / **13** / **5** / 2 | all at E5 stops (ledger +2 the calls) |

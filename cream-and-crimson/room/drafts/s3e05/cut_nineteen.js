@@ -4,6 +4,7 @@
 // CALL receipt: the sheet's "with a correspondent" is rendered "with the source" (the word 'correspondent' must not appear before Friday).
 // pov is 'ensemble' for the cutaway half; the 3:42 PM half is Wes's (one PART per scene id; assembler may restyle).
 // Then Wes, 3:42 PM, the Ballantine steps: the receipt in three road variants, verbatim from the sheet. She never writes "thank you".
+// Post-air patch: on courtToldCaroline 'told' only, one exterior detail (the toast gets eaten). Still under 300 words on every road.
 // No fx but the log. No new flags. "Filed with nineteen" is not explained; he does not understand it.
 PART('cut_nineteen', {
   title: "One Column Inch",
@@ -22,6 +23,9 @@ PART('cut_nineteen', {
     { t: 'p', text: "The girl with the braid turned a page." },
     { t: 'p', text: "“Thank you for the check. It came Monday. I’ll write.” She listened. “Yes. I will. Goodbye.”" },
     { t: 'p', text: "She hung up, and squared the telephone to the edge of the tray." },
+    { t: 'if', cond: "f.courtToldCaroline === 'told'", then: [
+      { t: 'p', text: "Then she ate the toast, both slices, crusts and all. The girl with the braid looked at the plate twice." }
+    ] },
     { t: 'if', cond: "f.bday19 === 'book'", then: [
       { t: 'p', text: "Beside the tray lay a small handbook, closed. There was a rubber band around it, the wide kind, doubled. There had been no rubber band yesterday." },
       { t: 'p', text: "The girl with the braid looked at the rubber band over the top of the classifieds. She looked at it for about as long as a line of type. She asked nothing, and went back to the legal notices." }

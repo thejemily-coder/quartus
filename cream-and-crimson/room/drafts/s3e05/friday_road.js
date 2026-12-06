@@ -104,6 +104,9 @@ PART('friday_road', {
           { t: 'p', text: "The car held its lane. Her eyebrows went up into the scarf." },
           { t: 'p', text: "“Dani *peppermint* Dani? About what?”" },
           { t: 'p', text: "There were several true answers. He took the one he could hand her." },
+          { t: 'if', cond: "f.courtToldCaroline === 'told'", then: [
+            { t: 'p', text: "On a stair, on Wednesday, he had not had to pick." }
+          ] },
           { t: 'p', text: "“About whether I’m being as good to you as I ought to be.”" },
           { t: 'p', text: "Kelsey drove for a while. A truck came the other way with its lights on, and went by, and the sleet closed in again behind it." },
           { t: 'p', text: "“She’s never even really met me.”" },

@@ -129,6 +129,7 @@ Ids were checked against `game/episodes/s1e05.js` and `s2e05.js` (which already 
 | c11 | `e5c11_mister` | persimmon_night | **"I'm trying to be."** / "I am." / "Scoreboard." | `kRight:'trying'|'am'|'scoreboard'` |
 | c12 | `e5c12_book` | persimmon_morning | **both names and the date** / "It snowed." / leave the guest book to her | `guestBook:'names'|'snowed'|'hers'` |
 | c13 | `e5c13_good_night` | saturday_filed | **"He did."** / "The correspondent did." / the pause, then "Yes." | `firstFiled:'did'|'corr'|'yes'` |
+| c14 | `e5c14_told` (post-air patch) | midnight_nineteen | **tell her about court four** / "I lifted. I went to class." (keep it) | `courtToldCaroline:'told'|'kept'`; told: `caroline.bond +1` (clamp 30; stop 18) → 18 |
 
 ### Minors, inline and phone (11)
 
@@ -146,7 +147,7 @@ Ids were checked against `game/episodes/s1e05.js` and `s2e05.js` (which already 
 | m10 | `e5m10_range` P | friday_road | "The source will be on a road tonight." / "I won't be reachable tonight." | `fridayFiled:'road'|'plain'` |
 | m11 | `e5m11_snow` P | persimmon_morning | send the snow photo to the floor thread / keep it | `snowPhoto:'sent'|'kept'` |
 
-**Budget check.** 13 majors (budget 12-14). 11 minors (budget 9-12). Two forks (minimum one). Two locked displays. Every option on every choice is written; none is a dead button.
+**Budget check.** 14 majors with the post-air c14 (budget 12-14). 11 minors (budget 9-12). Two forks (minimum one). Two locked displays. Every option on every choice is written; none is a dead button.
 
 ---
 
@@ -334,7 +335,7 @@ Briscoe north stairs, the step with the penny / Read, the east stair · Wed Feb 
 - 12:08. Curfew was midnight; she is on the stair in her socks past it and says so: "The desk is out of bounds by eight minutes on its own birthday." **"Good night, Kincaid." "Good night, Whitlock."** The card: **8:12.**
 - He sits a minute. The penny. He goes up.
 - `log`: "Wed Feb 3, 12:01 AM. The desk is nineteen. Entered."
-- **Audit hooks:** no confession, no "I wish"; "Wes" from her only on the `caroline` option and only once; the Reid edge only on `whitlock`; nothing about Kelsey; elapsed-time card shown; she does not mention her sister or March; she never thanks him for a gift in the plain register on any road.
+- **Audit hooks:** no confession, no "I wish"; "Wes" from her only on the `caroline` option and only once; the Reid edge only on `whitlock`; nothing about Kelsey on the `kept` road (post-air c14 `told`: Kelsey named once, plainly; court four reported; "Received."; the desk returns to it before the good night; her own voice, then "Not yet." as the deliberate Dec 15 / Jan 6 echo; no "Wes" in that stretch; the word *correspondent* is not used, it is still Friday's); elapsed-time card shown; she does not mention her sister or March; she never thanks him for a gift in the plain register on any road.
 
 ### `cut_nineteen` — "One Column Inch" — TIER-1 (cutaway + desk text)
 Read dining hall, 8:10 AM; then Wes's phone, 3:42 PM · Wed Feb 3 · Caroline, Ruth Ann, Nonny (voice, one side) / Wes · 280 + 350 words
@@ -704,7 +705,7 @@ No other sealed plant is advanced. The gift does not touch Layer 6.
 
 - [ ] Title on screen is "Worth It"; end card names the next episode per the public shape.
 - [ ] Canon path only: no line hedges for an unmade E1-E4 choice.
-- [ ] All 13 majors and 11 minors written on every option; locked options displayed with their hints.
+- [ ] All 14 majors (c14 post-air) and 11 minors written on every option; locked options displayed with their hints.
 - [ ] Both forks (`bday19`, `indict`) written in full on every road; canon expectations marked.
 - [ ] Every fx carries a clamp; no meter leaves its envelope (§0.1); `wes.belief` and `wes.temper` do not move.
 - [ ] calls.count ends at 27; four elapsed-time cards shown; #22 and #25 are single sentences with no dialogue.

@@ -63,7 +63,11 @@ PART('saturday_filed', {
     { t: 'p', text: "“The desk is listening.”" },
     { t: 'p', text: "“He left it out because the correspondent has no desire, at this time or at any other, to hear a report of that kind from the desk. He took it that the desk’s position on his own would be the same. That left the county and the weather. So he filed the county and the weather.”" },
     { t: 'p', text: "And she laughed." },
-    { t: 'p', text: "It was not the bitten cheek, and it was not the breath through the nose that she let the quorum have. It was a real laugh. It had been surprised out of her before she could get a hand to it, short and unhandsome, in a concrete stairwell, and the stairwell gave it back to her a half-second late. He had heard her laugh. He had heard her surprised perhaps twice in his life." },
+    { t: 'if', cond: "f.courtToldCaroline === 'told'", then: [
+      { t: 'p', text: "It was not the bitten cheek, and it was not the breath through the nose that she let the quorum have. It was a real laugh. It had been surprised out of her before she could get a hand to it, short and unhandsome, in a concrete stairwell, and the stairwell gave it back to her a half-second late. He had heard her laugh. He had heard her surprised perhaps three times in his life, and this made two of them in a week." }
+    ], else: [
+      { t: 'p', text: "It was not the bitten cheek, and it was not the breath through the nose that she let the quorum have. It was a real laugh. It had been surprised out of her before she could get a hand to it, short and unhandsome, in a concrete stairwell, and the stairwell gave it back to her a half-second late. He had heard her laugh. He had heard her surprised perhaps twice in his life." }
+    ] },
     { t: 'p', text: "She got it under her hand almost at once. He heard that too." },
     { t: 'p', text: "“That,” she said, and had to start again. “That is the only answer that would be both true and pleasing to the desk.”" },
     { t: 'p', text: "A breath." },

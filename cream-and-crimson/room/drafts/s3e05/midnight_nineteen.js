@@ -2,7 +2,12 @@
 // Major e5c6_entered (bdayName entered|caroline|whitlock). "Thank you, Wes." ONLY on the caroline option, once; the Reid edge ONLY on whitlock.
 // Fixed fx: caroline.bond +1 (16 -> 17, clamp: only while under the S3 stop of 18; cap 30); calls.count +1.
 // Reads bday19: call -> he reads her the 1984 inch (text verbatim from house_box), inchHeld:true; book -> she finds it at page nineteen;
-// print (fallback) -> nothing is said. No Kelsey, no court four (one clause of omission), no confession, no touch. Narration does not wink.
+// print (fallback) -> nothing is said. No confession, no touch. Narration does not wink.
+// POST-AIR PATCH: major e5c14_told (courtToldCaroline told|kept) at "the source’s day". kept = the shipped text (no Kelsey, no court four,
+// one clause of omission). told = he reports court four plainly (Kelsey named once; one line by daniCrux, one by indict); "Received.";
+// the call goes on; she comes back to it before the good night (the honk, her own voice, "Not yet." chosen as the Dec 15 / Jan 6 echo).
+// told fx: caroline.bond +1 (same clamp: under the stop of 18). No wes.belief / wes.want / jealous. No "Wes" aloud in the told stretch.
+// The word 'correspondent' is NOT used here (first use is Friday, friday_road): the patch lines say 'source'.
 PART('midnight_nineteen', {
   title: "Entered",
   location: "Briscoe Quad, the north stairs · Read Center, the east stair (heard)",
@@ -90,9 +95,57 @@ PART('midnight_nineteen', {
     { t: 'p', text: "He laughed, and put the back of his hand against it, because the well carried and it was past midnight on a floor with an RA. She waited. He heard her wait, and heard that she did not mind waiting." },
     { t: 'p', text: "“Five,” he said." },
     { t: 'p', text: "“Five. Enter that nineteen has made no difference. And the source’s day? The desk asks because it was looked at across a table tonight and the source appeared to have been up since the previous century.”" },
-    { t: 'p', text: "“I lifted. I went to class.”" },
-    { t: 'p', text: "Both were true. He had been at the SRSC at a quarter past five and in Ballantine by ten, and what had come between them was a room with a door shut, and it was not the desk’s to carry on its birthday or on any other day." },
-    { t: 'p', text: "“An austere program.”" },
+    { t: 'choice', id: 'e5c14_told', style: 'dialogue', prompt: "*She has asked about his day. Most of it was a room with a door shut.*", options: [
+      { tag: 'Truth', text: "Tell her about court four.",
+        fx: { flag: { courtToldCaroline: 'told' } },
+        blocks: [
+          { t: 'p', text: "“I lifted. I went to class.”" },
+          { t: 'p', text: "Both were true. He had been at the SRSC at a quarter past five and in Ballantine by ten, and what had come between them was a room with a door shut. He had meant to leave it there. He found he could not sit on this step, on this line, and say two true things around a third." },
+          { t: 'p', text: "“And in between, Dani Castellano came into the weight room and took me down the hall to a racquetball court. A quarter past five. Forty minutes. She said going in that she was going to be loud.”" },
+          { t: 'p', text: "Her radiator knocked once." },
+          { t: 'p', text: "“And was she.”" },
+          { t: 'p', text: "“Some. That room repeats things, so I got most of it twice.”" },
+          { t: 'p', text: "He looked at the cinderblock. There was no desk word for the next part, and he did not go looking for one." },
+          { t: 'p', text: "“It was about Kelsey. That she deserves better than what she’s getting from me. And it was the thing Dani said in December. The same thing. She hasn’t changed her mind.”" },
+          { t: 'p', text: "She knew which thing. He had reported it to her himself, the day after it was said, and had not gone on to tell her it was wrong." },
+          { t: 'if', cond: "f.daniCrux === 'stands'", then: [
+            { t: 'p', text: "“She said I couldn’t deny it, because I already hadn’t. I said that was so.”" }
+          ], else: [
+            { t: 'if', cond: "f.daniCrux === 'nothing'", then: [
+              { t: 'p', text: "“She said I couldn’t deny it, because I already hadn’t. I argued about whether it mattered. I didn’t argue about whether it was so.”" }
+            ], else: [
+              { t: 'p', text: "“She said I couldn’t deny it, because I already hadn’t. I asked her what I was supposed to have done instead. She had an answer ready.”" }
+            ] }
+          ] },
+          { t: 'p', text: "“I didn’t tell her she was wrong.” He heard the well take it down a floor. “Again.”" },
+          { t: 'if', cond: "f.indict === 'argued'", then: [
+            { t: 'p', text: "“I told her she was wrong about Kelsey. Only that part. She said she hoped so.”" }
+          ], else: [
+            { t: 'if', cond: "f.indict === 'asked'", then: [
+              { t: 'p', text: "“At the end I asked her what better would look like. She didn’t know either.”" }
+            ], else: [
+              { t: 'p', text: "“She had the last word. I let her keep it.”" }
+            ] }
+          ] },
+          { t: 'p', text: "“She says we’re still friends. That’s the day.”" },
+          { t: 'p', text: "He had not said *Statement* in front of it. He noticed that only now, with all of it out and the line open. He counted, because he counted things. He got to three." },
+          { t: 'p', text: "“Received.”" },
+          { t: 'p', text: "It was the level voice, and it came with nothing attached. She had said the same word in January, to a Statement about a third party, and had let a day go by before she said another about it. It did not mean a thing was finished with. It meant the desk had it." },
+          { t: 'p', text: "“She keeps a very good book,” she said. “The desk has thought so before.”" },
+          { t: 'p', text: "“She does.”" },
+          { t: 'p', text: "“The matter is taken under advisement. The desk does not rule in the same minute.” Paper moved on her end; it might have been the card that came with the honey. “And then the source went to class.”" },
+          { t: 'p', text: "“Ballantine at ten.”" },
+          { t: 'p', text: "“An austere program, after its first hour.”" },
+          { t: 'if', cond: "(s['caroline.bond'] || 0) < 18", then: [ { t: 'set', fx: { stat: { 'caroline.bond': 1 } } } ] }
+        ] },
+      { tag: 'Keep', text: "“I lifted. I went to class.”",
+        fx: { flag: { courtToldCaroline: 'kept' } },
+        blocks: [
+          { t: 'p', text: "“I lifted. I went to class.”" },
+          { t: 'p', text: "Both were true. He had been at the SRSC at a quarter past five and in Ballantine by ten, and what had come between them was a room with a door shut, and it was not the desk’s to carry on its birthday or on any other day." },
+          { t: 'p', text: "“An austere program.”" }
+        ] }
+    ] },
     { t: 'p', text: "“There was also a muffin.”" },
     { t: 'p', text: "“There was a quarter of a muffin. The desk will not have the record inflated.”" },
     { t: 'p', text: "“And the desk’s? What’s a Wednesday got in it?”" },
@@ -140,6 +193,32 @@ PART('midnight_nineteen', {
         { t: 'p', text: "“Both may be entered.”" }
       ] }
     ] },
+    { t: 'if', cond: "f.courtToldCaroline === 'told'", then: [
+      { t: 'p', text: "He thought that was the call. He had his heel off the riser." },
+      { t: 'p', text: "“Kincaid. The desk took a matter under advisement.”" },
+      { t: 'p', text: "“It did.”" },
+      { t: 'p', text: "“It has finished. It finds as follows.” She read it out level, each word set down square. “That the source was told a thing in a racquetball court, at an hour when nobody is at his best, and did not say it was wrong. That this makes twice. And that he is plainly finding it heavy going, and has not tried to make it lighter by saying what was not so.”" },
+      { t: 'p', text: "It was a finding, in the voice for findings. But he had been listening to that voice since the twentieth of December, and under the level of it something had got loose and was enjoying itself." },
+      { t: 'p', text: "“I got yelled at for forty minutes in a room with an echo,” he said. “The desk is reading it back like a box score it liked.”" },
+      { t: 'p', text: "What came down the line was not a word. It was the goose, one note of it, loud and with no manners at all, and it was off down a flight of her stair before she had a hand over it. He kept still and let her get it back." },
+      { t: 'p', text: "She got it back. It took her longer than it usually did. When she spoke again the desk was not on the line, and nothing in the sentence had been arranged before it was sent. It was her own voice. He had heard it a handful of times. It was not quite steady." },
+      { t: 'p', text: "“I’m sorry it’s harder for you because of me. I am.” She stopped. “I’m not sorry about any of the reasons it’s harder. I can’t make myself be.”" },
+      { t: 'p', text: "She had never made him an apology, and he did not think she was making one now. She was sorry about what it cost him. She was keeping what had run it up." },
+      { t: 'p', text: "He did not answer. She had not finished. He heard her start the next thing and leave off, and breathe, and take hold of it again from the other end." },
+      { t: 'p', text: "“I’d like to say it’s mutual, but it’s not.”" },
+      { t: 'p', text: "He had a concrete step under him and a wall at his back, and it went through him anyway." },
+      { t: 'p', text: "“You haven’t made mine more difficult, you’ve made it better.”" },
+      { t: 'p', text: "It came fast and all on one breath, like a thing that would not get said if she slowed down. Then the register came back over it. He heard it come." },
+      { t: 'p', text: "“Don’t let it go to your head. It’s unbecoming of a source.”" },
+      { t: 'p', text: "He said nothing at first. It was going to his head. It was going there by way of everywhere else, and he let it, for the length of one knock of her radiator, before he trusted himself with a sentence." },
+      { t: 'p', text: "“The source has found that difficult and better aren’t mutually exclusive in his experience.”" },
+      { t: 'p', text: "Nothing came back. She had not gone; he could hear her breathing, which she did not as a rule let a telephone have. Across a table he could have seen what the sentence had done. On a stair in Briscoe he had only how long it took." },
+      { t: 'p', text: "“The desk…” She stopped, and he let her. “…will have more to say.”" },
+      { t: 'p', text: "Then, lower, with a space on either side of it, so that he could not take it for an accident:" },
+      { t: 'p', text: "“Not yet.”" },
+      { t: 'p', text: "He knew where he had those two words from: this building, in December, from two inches away, and one of them given back to her in January. She knew it too. She had not come by them by chance." },
+      { t: 'p', text: "“Received,” he said." }
+    ] },
     { t: 'p', text: "The fire door below her went again. Somebody else in that building was out late; he heard her wait until the steps had gone the other way." },
     { t: 'p', text: "“The house wants its pledges in their rooms at midnight,” she said. “The desk is on a stair in its socks, and it is out of bounds by eight minutes on its own birthday. It has checked how that feels. It is not going to tell the house.”" },
     { t: 'p', text: "“The source won’t either.”" },
@@ -148,6 +227,9 @@ PART('midnight_nineteen', {
     { t: 'p', text: "The clasp clicked, and the line went." },
     { t: 'beat', text: "*8:12*" },
     { t: 'p', text: "He sat a minute. It was the third of February and had been for nine minutes, and he had been on the telephone for eight of them. Down the well the bulb on two flickered and held." },
+    { t: 'if', cond: "f.courtToldCaroline === 'told'", then: [
+      { t: 'p', text: "Dani had stood in a white room and told him what he was, and not twenty hours later the person it was about had gone and borne her out down a telephone. He knew whose case that made, and that he would have to look at it in daylight. But she had said *Not yet,* on purpose, in the two words she knew he had kept; and a thing that is not yet is a thing that is coming. He sat on the step and was happy, plainly and all the way through." }
+    ] },
     { t: 'p', text: "He looked at the penny. Heads up, since September. He did not touch it. A friend had turned nineteen and had wanted it written down, and of everybody she knew she had wanted it written down here. He thought that was a good thing to be for a person. He thought it without any trouble at all." },
     { t: 'p', text: "He went up." }
   ],
