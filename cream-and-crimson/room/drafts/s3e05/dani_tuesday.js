@@ -49,7 +49,7 @@ PART('dani_tuesday', {
     { t: 'if', cond: "f.tuesdayDesk === 'hi'", then: [
       { t: 'p', text: "He held the pen out to her handle first, spoon and all, without thinking about it. She looked at it for half a second. Then she took it back that way, by the handle, and put it in the cup." }
     ] },
-    { t: 'p', text: "It was a shoebox inside a grocery bag, taped by somebody who did not trust tape. The address was in his mother’s hand, the round, upright, thirty-one-years-of-blackboards hand, and the return address was Carmel, and through a split in the bag he could see the end of the box, which said what was in it, because his mother labeled things: *W. — SOCKS (WOOL). IT IS FEBRUARY.*" },
+    { t: 'p', text: "It was a shoebox inside a grocery bag, taped by somebody who did not trust tape. The address was in his mother’s hand, the round, upright, twenty-four-years-of-blackboards hand, and the return address was Carmel, and through a split in the bag he could see the end of the box, which said what was in it, because his mother labeled things: *W. — SOCKS (WOOL). WEAR THEM.*" },
     { t: 'p', text: "It was only a package. It was only socks." },
     { t: 'if', cond: "f.indict === 'asked'", then: [
       { t: 'p', text: "A boy had come in behind him with a slip of his own and was waiting on the mat. Dani looked past Wes at the boy, and then back, and said it low, under the lobby, for the counter only." },

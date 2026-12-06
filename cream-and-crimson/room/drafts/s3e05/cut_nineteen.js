@@ -50,7 +50,7 @@ PART('cut_nineteen', {
         { from: 'CORRECTIONS DESK', text: "The desk acknowledges receipt of one column inch, dated. Provenance unknown. Condition good. It was cut straight. It will remain where it was found. No reply requested.", time: '3:42 PM' }
       ] },
       { t: 'p', text: "He read it standing up, and then sat down on the cold step and read it again. *Provenance unknown.* She knew the provenance. She had known it since a silence on a stair, and she was not going to put it in writing on a telephone. So the desk had received an inch from nobody, and was keeping it, and had told nobody so, at 3:42 in the afternoon." },
-      { t: 'p', text: "*It will remain where it was found.* Behind a card with his initials on it three times, on a page she opened every night of her life. He thought about that for a while, with the granola bar going soft in his hand. She had not said thank you. The desk did not. It said where a thing was kept." }
+      { t: 'p', text: "*It will remain where it was found.* Behind a card with his initials on it three times, on a page she opened most nights. He thought about that for a while, with the granola bar going soft in his hand. She had not said thank you. The desk did not. It said where a thing was kept." }
     ], else: [
       { t: 'if', cond: "f.bday19 === 'call'", then: [
         { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [

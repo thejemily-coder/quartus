@@ -12,7 +12,7 @@ PART('teter_sure', {
   heat: 1,
   blocks: [
     { t: 'p', text: "He signed the binder. The boy in the headset had stopped turning it round for him; it lived that way now, on Mondays, facing out. He went up with the Morrow under his arm and forty pages of it owing." },
-    { t: 'p', text: "She was on the floor on her side of the tape with her back against the desk and a deck of index cards fanned in one hand. They were for ed psych, and the quiz was Wednesday. She was not looking at them. She had the top card against her chin and was looking at the door when he opened it." },
+    { t: 'p', text: "She was on the floor on her side of the tape with her back against the desk and a deck of index cards fanned in one hand. They were for ed psych, and the quiz was Thursday. She was not looking at them. She had the top card against her chin and was looking at the door when he opened it." },
     { t: 'p', text: "“Hi. Shoes.”" },
     { t: 'p', text: "He took his shoes off. She watched him do both of them. She had something, he could see that; she had the look of a person holding a full glass on a bus. But she let him get the second one unlaced and set beside the first, square to the tape, before she said anything at all." },
     { t: 'p', text: "“Did you send your number?”" },
@@ -32,7 +32,7 @@ PART('teter_sure', {
     ] },
     { t: 'p', text: "“She signs them all Monday,” he said." },
     { t: 'p', text: "“Like a newspaper. I *like* her. I’m still a little mad about it.” She said it cheerfully. It had been six days and she had not got any madder, and he did not think she was going to." },
-    { t: 'p', text: "The phone went on the desk above her head. It was the blue slider, and it buzzed itself an inch toward the edge. She reached up without looking and brought it down, and slid it open, and read. Then she turned it round and held it up to him at arm’s length, steady, as a lawyer holds up a paper he would like the witness to identify." },
+    { t: 'p', text: "The phone went on the desk above her head. It was the blue flip phone, and it buzzed itself an inch toward the edge. She reached up without looking and brought it down, and flipped it open, and read. Then she turned it round and held it up to him at arm’s length, steady, the way a ref holds up a card." },
     { t: 'phone', app: 'sms', owner: 'kelsey', thread: 'LINDS', items: [
       { from: 'lindsay', text: "mom says is the boy eating", time: 'Mon 9:14 PM' }
     ] },

@@ -11,7 +11,7 @@ PART('persimmon_morning', {
   pov: 'wes',
   heat: 2,
   blocks: [
-    { t: 'p', text: "The window was full of light. It was the white kind that comes up off the ground. The porch rail had a loaf of snow along it, and the Civic was a rounded shape in the lane with no corners left, and the wind had laid drifts against the fence in long clean curves, like bedclothes." },
+    { t: 'p', text: "The window was full of light. It was the white kind that comes up off the ground. The porch rail had a loaf of snow along it, and the Civic was a soft white shape at the end of the lane, with a drift built up along its windward side, and the wind had laid drifts against the fence in long clean curves, like bedclothes." },
     { t: 'p', text: "Kelsey was awake already. She was on her stomach beside him with her chin on her two fists, looking at him from about ten inches. She had clearly been doing it for some time." },
     { t: 'p', text: "“Hi.”" },
     { t: 'p', text: "“Hi.”" },
@@ -23,7 +23,7 @@ PART('persimmon_morning', {
     { t: 'p', text: "“Did you sleep?”" },
     { t: 'p', text: "“Like *rocks,*” Kelsey said. She was radiant, and she was lying, and she looked the woman right in the glasses to do it." },
     { t: 'p', text: "“It’s a quiet house,” Mrs. Deckard said. She set down the coffee. Nothing in her face did anything. “The plow comes when it comes. I wouldn’t hurry your eggs.”" },
-    { t: 'p', text: "Kelsey ate four biscuits. She thanked each of them. He had two, and then, because a plate was being counted in Franklin tomorrow and he thought he had better train, a third." },
+    { t: 'p', text: "Kelsey ate four biscuits. He had two, and then, because a plate was being counted in Franklin tomorrow and he thought he had better train, a third." },
     { t: 'p', text: "The guest book was on the hall table, open, with the ballpoint on its string. The last people in it had come from Terre Haute in November and had written *lovely leaves.* Kelsey picked up the pen and held it out to him by the string." },
     { t: 'p', text: "“You do it. You’re the one with handwriting.”" },
     { t: 'choice', id: 'e5c12_book', style: 'action', prompt: "*A ruled line, a ballpoint, and a date. It is a book; things written in it stay.*", options: [
@@ -52,11 +52,11 @@ PART('persimmon_morning', {
     ] },
     { t: 'p', text: "Mrs. Deckard lent him a dustpan off the porch. There was no shovel that she cared to have go down the lane. He dug the Civic out with it, wheel by wheel, in his coat and gloves, and it took most of half an hour. Kelsey stood on the top step in the yellow scarf with his phone in both her mittens, because hers took pictures the size of a stamp, and photographed him doing it." },
     { t: 'p', text: "“Look up! Look like a pioneer!”" },
-    { t: 'p', text: "He looked up. He had snow to the knee and a dustpan in his hand, and his hair, she told him, was doing the thing." },
-    { t: 'p', text: "The plow had been through by eleven. They were behind it within a mile, and she did not once think of passing. There were no bars on the phone until the highway climbed out of the hollow, by the brown sign for the park, and then it found itself all at once and shook in his hand like something waking up." },
+    { t: 'p', text: "He looked up. He had snow over his boots and a drift to the knee at the fender, and a dustpan in his hand, and his hair, she told him, was doing the thing." },
+    { t: 'p', text: "The plow had been through by eleven. They were behind it within a mile, and she did not once think of passing. There were no bars on the phone until the highway climbed out of the hollow, by a gas station with its sign lit in the snow, and then it found itself all at once and shook in his hand like something waking up." },
     { t: 'p', text: "He looked. There was the floor thread, with forty messages in it. There was a number from Sully, and then another. There was no missed call. There was nothing from the desk at all. He looked, and then he opened the camera roll, where there was a boy with a dustpan." },
     { t: 'choice', id: 'e5m11_snow', style: 'phone', app: 'sms', owner: 'wes', thread: 'Briscoe 4', time: 'Sat 11:52 AM', prompt: "*Forty messages about a snowball war in the Briscoe lot. He has a photograph.*", options: [
-      { tag: 'Share', text: "Send the photo to the floor.", sms: "[photo: a dustpan, a car-shaped drift, one side of a haircut]",
+      { tag: 'Share', text: "Send the photo to the floor.", sms: "[Picture message]",
         fx: { flag: { snowPhoto: 'sent' } },
         blocks: [
           { t: 'p', text: "“Send it to Linds too,” Kelsey said, with her eyes on the plow. “She wants to see how it’s growing in.”" },
@@ -65,6 +65,7 @@ PART('persimmon_morning', {
             { from: 'sully', text: "39 & 40. where ARE you", time: 'Sat 11:54 AM' }
           ] },
           { t: 'phone', app: 'sms', owner: 'wes', thread: '(317) 555-0139', items: [
+            { from: 'wes', text: "[Picture message]", time: 'Sat 11:53 AM' },
             { from: 'lindsay', text: "the left side looks great from far away", time: 'Sat 11:58 AM' }
           ] },
           { t: 'p', text: "He read the second one out. Kelsey laughed so hard that she had to slow down, and they were already going twenty." }

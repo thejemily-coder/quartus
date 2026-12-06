@@ -38,7 +38,7 @@ PART('wells_four', {
     { t: 'p', text: "It took her nine seconds. He had it on the Hamilton. She had not breathed in the middle." },
     { t: 'p', text: "“Then you have the letters,” Ruth Ann said, and picked her pen up." },
     { t: 'p', text: "“It is minuted,” said Lincoln. “Under ‘Feats.’”" },
-    { t: 'p', text: "She said nothing about a blue page with one line on it. He said nothing about Friday. The file on Arnett had four lines in it and the desk did not open it, and it was not the kind of quiet that had anything standing in it. It was a table. There was a list." },
+    { t: 'p', text: "She said nothing about a blue page with one line on it. He said nothing about Friday. The file on Arnett had four lines in it and the desk did not open it. It was a table. There was a list." },
     { t: 'p', text: "At a quarter to ten Lincoln put down his pen. He put it parallel to the folder. Then he reached into his bag and brought out a muffin in a paper case, in a plastic clamshell, and set it in front of himself, and looked at it as a man looks at a document he may be asked to produce." },
     { t: 'p', text: "“Procedural question. Is there a protocol for a pledge’s birthday. I ask because I have a muffin and I do not want to commit an association.”" },
     { t: 'p', text: "Caroline’s pen did not stop." },
@@ -109,7 +109,7 @@ PART('wells_four', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "The two of them went by the east doors. Ruth Ann held the fire door. Lincoln took the west stair with the thermos and the empty clamshell, which he was not going to leave in a library." },
-    { t: 'p', text: "Wes sat on for four minutes by the Hamilton, alone under the hum, with a river and a folded square of paper case. Then he went down the west stair too. Nobody had said happy birthday. It was not her birthday yet." },
+    { t: 'p', text: "Wes sat on for four minutes by the Hamilton, alone under the hum, with a river and a folded square of paper case. Then he went down the west stair too. Nobody had said happy birthday." },
     { t: 'set', fx: { log: "Tue Feb 2. Wells. A muffin, divided in four." } }
   ],
   next: 'midnight_nineteen'

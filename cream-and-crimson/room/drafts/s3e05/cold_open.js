@@ -25,21 +25,21 @@ PART('cold_open', {
         fx: { flag: { numFeb1: '19' } },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "19. somebody's nineteen. not asking. monday.", time: 'Mon 5:41 AM' }
+            { from: 'hannah', text: "19. somebody's nineteen. not asking. monday.", time: 'Mon 5:24 AM' }
           ] }
         ] },
       { tag: 'Honest', text: "“1”", sms: "1",
         fx: { flag: { numFeb1: '1' } },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "one. finally an honest number. monday.", time: 'Mon 5:41 AM' }
+            { from: 'hannah', text: "one. finally an honest number. monday.", time: 'Mon 5:24 AM' }
           ] }
         ] },
       { tag: 'Stubborn', text: "“0 again”", sms: "0",
         fx: { flag: { numFeb1: '0' } },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "you can't send the same zero twice. that's a streak. monday.", time: 'Mon 5:41 AM' }
+            { from: 'hannah', text: "you can't send the same zero twice. that's a streak. monday.", time: 'Mon 5:24 AM' }
           ] }
         ] }
     ] },

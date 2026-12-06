@@ -17,7 +17,7 @@ PART('midnight_nineteen', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "Item. A birthday reported as February 3 is accurate. No reply requested.", time: '12:00 AM' }
     ] },
-    { t: 'p', text: "It went with the small sound of a page being turned somewhere else. First in. Forty people were going to sign a card at dinner. A grandmother was going to telephone at a civilized hour. He had beaten all of them by a working day, and he sat there pleased about it, as a man is pleased who has got to a friend’s door before the rest of the party." },
+    { t: 'p', text: "It went with the small sound of a page being turned somewhere else. First in. Forty people were going to sign a card at dinner. A grandmother was going to telephone at a civilized hour. He had beaten all of them by a working day, and he sat there pleased about it, as a man is pleased who has got to a door before the rest of the party." },
     { t: 'p', text: "No reply requested. He had meant it. He had the phone halfway to his pocket." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: '12:01 AM' }
@@ -44,7 +44,7 @@ PART('midnight_nineteen', {
           { t: 'p', text: "He had said the name to her twice before in his life. Once on a porch in November and once at the top of a new year. This made three." },
           { t: 'p', text: "There was a pause. It was a real one, the kind with nothing arranged in it. The radiator on her stair knocked twice into it and she let it." },
           { t: 'p', text: "“…Thank you, Wes.”" },
-          { t: 'p', text: "It was not in the register. It was a girl on some stairs, at a minute past midnight, saying four words in her own voice. Then the register came back down over it at once, like a typewriter cover." },
+          { t: 'p', text: "It was not in the register. It was a girl on some stairs, at a minute past midnight, saying three words in her own voice. Then the register came back down over it at once, like a typewriter cover." },
           { t: 'p', text: "“The desk will note the informality and take no action.”" },
           { t: 'p', text: "“Noted.”" }
         ] },
@@ -96,8 +96,8 @@ PART('midnight_nineteen', {
     { t: 'p', text: "“There was also a muffin.”" },
     { t: 'p', text: "“There was a quarter of a muffin. The desk will not have the record inflated.”" },
     { t: 'p', text: "“And the desk’s? What’s a Wednesday got in it?”" },
-    { t: 'p', text: "“An eight o’clock in a lecture hall where nobody knows it is nineteen, which the desk expects to enjoy. A house dinner and the card. A telephone call from Lake Forest at an hour chosen so as not to seem eager. And the evening is committed.”" },
-    { t: 'p', text: "He knew where the evening was committed. He had been told on a sidewalk, by a man with his coat open who had got the date wrong and laughed about it. He hoped it was a good dinner. He found that he did hope so, mostly, and that the rest was not anything he had to look at on a stair." },
+    { t: 'p', text: "“A nine o’clock in a lecture hall where nobody knows it is nineteen, which the desk expects to enjoy. A house dinner and the card. A telephone call from Lake Forest at an hour chosen so as not to seem eager. And the evening is committed.”" },
+    { t: 'p', text: "He knew where the evening was committed. He had been told on a sidewalk, by a man with his coat open who had got the date wrong and laughed about it. He hoped it was a good dinner. He found that he did, mostly." },
     { t: 'p', text: "“Sounds like a full paper.”" },
     { t: 'p', text: "“It is all inside pages, Kincaid. The front was at twelve.”" },
     { t: 'if', cond: "f.bday19 === 'call'", then: [
@@ -118,7 +118,7 @@ PART('midnight_nineteen', {
       { t: 'p', text: "“Of course you did.” It was the level voice, with every word put down where she wanted it; only they came a little slower than usual, as if she were setting them on something that might tip. “The desk would like it kept flat.”" },
       { t: 'p', text: "“It’s in a book.”" },
       { t: 'p', text: "“Then it is where it ought to be. The desk has nothing further on the item.”" },
-      { t: 'p', text: "He shut the Morrow on it. He had not given her anything. Nothing had changed hands, and nobody on either stair could have been seen doing it. He had read a friend a date out of an old newspaper. He thought it was probably the best thing he had read aloud all year." },
+      { t: 'p', text: "He shut the Morrow on it. He had not given her anything. Nothing had changed hands, and nobody on either stair could have been seen doing it. He had read a date out of an old newspaper, down a telephone. He thought it was probably the best thing he had read aloud all year." },
       { t: 'set', fx: { flag: { inchHeld: true } } }
     ], else: [
       { t: 'if', cond: "f.bday19 === 'book'", then: [

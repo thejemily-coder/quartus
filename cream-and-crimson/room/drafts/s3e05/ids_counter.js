@@ -26,7 +26,7 @@ PART('ids_counter', {
     { t: 'p', text: "He thought about it for about as long as it took to know that there was only one." },
     { t: 'p', text: "“Then W. K.”" },
     { t: 'p', text: "She wrote *W. K.* on the line, in capitals, with periods, as if it were the most ordinary name in the world, which on that form it was. Twice on a buff card at a table in Wells he had written those two letters in somebody else’s pen. Nobody on earth would read anything in them but the one person who had handed him the pen." },
-    { t: 'p', text: "“It’ll run Wednesday.” She tore the form apart along its perforations, white for the desk, yellow for the file, and slid him the pink. “In case anybody asks you what you were thinking.”" },
+    { t: 'p', text: "“Should run Wednesday, if nothing bumps it.” She tore the form apart along its perforations, white for the desk, yellow for the file, and slid him the pink. “In case anybody asks you what you were thinking.”" },
     { t: 'p', text: "“Thanks.”" },
     { t: 'p', text: "She had already picked the pretzels back up. At the door he heard her say, to the monitor, to nobody, “*Regrets nothing,*” and laugh once through her nose, and he decided that he had been well served." },
     { t: 'p', text: "Outside, still gray, he stood on the step and read the pink copy again, his own capitals pressed through two sheets onto a third. The real one was in the Morrow under his arm, flat, an inch of the actual Friday. And the Friday itself, the whole paper, every page of it, was on a reel of microfilm in Wells, three floors under the table where they sat on Tuesdays. Anybody could go down and look. She would know how to look." },

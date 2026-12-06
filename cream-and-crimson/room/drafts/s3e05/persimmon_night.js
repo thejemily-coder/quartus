@@ -6,7 +6,7 @@
 // the last noticing is about a telephone and names nobody. wes.belief does not move.
 // After-lines intact: Valentine's Day, the thirteenth, the moved booking, he JUMPED the car, "worth it", "you'd better be right
 // about me, mister", the slap. The car he jumped on Jan 28 was BREE'S Civic (S3E04 page), so the line is "her car".
-// e5c11_mister (kRight trying|am|scoreboard). Fixed: kFirst, kWorthIt; kelsey.bond +3 (clamp 30; E5 stop 16, stepped). "bud" once, "rookie" once.
+// e5c11_mister (kRight trying|am|scoreboard). Fixed: kFirst, kWorthIt; kelsey.bond +3 (clamp 30; E5 stop 16, stepped). "bud" once; no "rookie".
 PART('persimmon_night', {
   title: "Worth It",
   location: "The Persimmon House, Nashville, Indiana · the room at the top of the stairs",
@@ -37,9 +37,9 @@ PART('persimmon_night', {
     { t: 'p', text: "The rest came off faster. Her sweatshirt, and the T-shirt under it, and a plain white bra that she undid herself, behind her back, without looking away from him. Her jeans. His. She stepped out of her underwear and kicked it toward the duffel and stood up straight in the lamplight, five foot nine and freckled all the way down, with her small breasts tight from the cold of the room and her nipples gone dark. She did not cover any of it. She looked at him the same way, top to bottom, and at his cock, which was hard, and had been since the stairs." },
     { t: 'p', text: "“Hi,” she said to it. Then, to him: “Watch stays on.”" },
     { t: 'p', text: "She went into the grocery sack to the elbow and came out with a box. It had been at the bottom, under the clementines. The receipt was rubber-banded to it." },
-    { t: 'p', text: "“CVS on Third. I looked the lady right in the eye.” She tore the box open and got one out and turned it over in the light. “There’s directions. There’s a *diagram.*” She read the diagram. She got the foil open with her teeth and knelt on the edge of the bed and took hold of him, warm, with the ridge of callus, and tried to roll it down. It would not roll." },
-    { t: 'p', text: "“Other way, rookie.”" },
-    { t: 'p', text: "“You’re the rookie. I’ve never even *seen* one.” She turned it over. It went on. She smoothed it all the way down with her fist, slowly, to be sure, and he shut his eyes, and she said, “Nope. Open. You don’t get to miss any.”" },
+    { t: 'p', text: "“The drugstore on Third. I looked the lady right in the eye.” She tore the box open and got one out and turned it over in the light. “There’s directions. There’s a *diagram.*” She read the diagram. She got the foil open with her teeth and knelt on the edge of the bed and took hold of him, warm, with the ridge of callus, and tried to roll it down. It would not roll." },
+    { t: 'p', text: "“Other way.”" },
+    { t: 'p', text: "“Don’t help. I’ve never even *seen* one.” She turned it over. It went on. She smoothed it all the way down with her fist, slowly, to be sure, and he shut his eyes, and she said, “Nope. Open. You don’t get to miss any.”" },
     { t: 'p', text: "She lay back across the quilt and pulled him down on top of her by the wrist. Her knees came up on either side of him. She was wet already; he could feel it against him, slick and hot. He pushed, and slid up along her instead, and she yelped and laughed, and he tried again and was too low." },
     { t: 'p', text: "“That’s my *leg.*”" },
     { t: 'p', text: "“I know it’s your leg.”" },
@@ -76,7 +76,7 @@ PART('persimmon_night', {
     { t: 'p', text: "“I know. She told me that too. That made it worse.”" },
     { t: 'p', text: "She rolled onto her side, toward him, with her hand under her cheek. She looked at him. She took a long time over it. All the funny went out of her face while she looked, a piece at a time, and what was left was a good deal plainer. He had seen it once before, for about a second, on a Monday, when she was on her knees on a dorm rug." },
     { t: 'p', text: "“**It was worth it,**” she said. “**I waited for it to be worth it and it was.**”" },
-    { t: 'p', text: "It was not said for him to answer. She was telling it to herself as much as to him, and making sure of the wording. He thought of a card on her door with a date in the corner, and a girl with her forehead on his, laughing, saying *not yet,* and he understood that she had been keeping an account the whole time and that tonight she had closed it, and that it had come out in her favor." },
+    { t: 'p', text: "It was not said for him to answer. She was telling it to herself as much as to him, and making sure of the wording." },
     { t: 'p', text: "He put his hand on the side of her face. She turned her mouth into the palm of it for a second." },
     { t: 'p', text: "Then the funny came back. He watched it come. She could not hold a straight face over a thing that size. It was not in her." },
     { t: 'p', text: "“**So you’d better be right about me, mister.**”" },

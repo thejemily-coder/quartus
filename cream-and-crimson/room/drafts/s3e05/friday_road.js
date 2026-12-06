@@ -13,7 +13,7 @@ PART('friday_road', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "It was raining, and there was ice in the rain. It ticked on the hood of his coat. He had come down the Ballantine steps at five past one with a duffel to pack and nothing else left in the day but waiting, and he was at the crosswalk on Fee Lane when the phone went in his pocket." },
+    { t: 'p', text: "It was sleeting. The ice ticked on the hood of his coat, and the crosswalk was going gray. He had come down the Ballantine steps at five past one with a duffel to pack and nothing else left in the day but waiting, and he was at the crosswalk on Fee Lane when the phone went in his pocket." },
     { t: 'p', text: "It was ten past one in the afternoon. That was not its hour. He had it out before the second ring, and stood under the bare tree by the bus shelter to answer it." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: '1:10 PM' }
@@ -75,17 +75,17 @@ PART('friday_road', {
     { t: 'p', text: "The car that came round was Bree Novak’s Civic. He had last seen it with the hood up. It started now; he could hear that it did, and it had a new sticker on the windshield from a battery place on Walnut. Kelsey was behind the wheel in the yellow scarf with the seat run all the way back for her legs. She leaned across and shoved the door open from inside." },
     { t: 'p', text: "“It’s four! He’s on time! Get in, the heat only works on *loud.*”" },
     { t: 'p', text: "He got in. The heater was roaring. There was a duffel on the back seat, sky blue, and a brown grocery sack beside it with the top rolled down, and the sack had its own seat belt on." },
-    { t: 'p', text: "“Bree loaned it. There was a negotiation. I have to do her whiteboard for a month and I can’t eat anything in here that has a crumb.” She patted the dashboard. “Thank you, car.”" },
+    { t: 'p', text: "“Bree loaned it. There was a negotiation. I have to do her whiteboard for a month and I can’t eat anything in here that has a crumb.” She patted the dashboard." },
     { t: 'p', text: "There was a jewel case in the tray between the seats. It had a strip of masking tape across the front, lettered in purple marker." },
     { t: 'p', text: "*DO NOT READ INTO THIS.*" },
     { t: 'p', text: "“I made a CD,” she said, not looking at it. “It’s just songs. There’s no order. Don’t look at the order.”" },
     { t: 'p', text: "The first one was fast, and she drove out of the circle to it. The second was “Hey, Soul Sister.” It was also what her phone played when it rang, and she had every note of it and about two thirds of the words. There was a man on a radio in the chorus. The first time round she made him a minister. The second time he was a sister, which made no sense, and she sang it without a flicker. By the third he was a blister. Every time she sang it as though she had the sheet music open in front of her." },
-    { t: 'p', text: "At the light on Third, by the mall, she finally looked at the side of his head. She had not looked at it since Monday, which he supposed had been a kind of discipline." },
+    { t: 'p', text: "At the light on Third, by the mall, she finally looked at the side of his head. She had not said a word about it since Monday, which he supposed had been a kind of discipline." },
     { t: 'p', text: "“It’s still surprised.”" },
     { t: 'p', text: "“It’s had a week.”" },
     { t: 'p', text: "“Linds said it’d grow. Linds *lies.* She told Tyler it’d grow, he was in the wedding pictures like that.” She took her right hand off the wheel and reached over and smoothed the hair down flat over his left ear, and held it there a second with two fingers. She let go. It came up again. “Good,” she said. “Don’t let it learn.”" },
     { t: 'p', text: "The light changed. She put both hands on the wheel." },
-    { t: 'p', text: "They went east on Forty-six, past the last of the gas stations, and the hills began. The rain had gone to sleet somewhere behind them. It came at the windshield in flat gray lines and the wipers put it aside, and it had begun to stick on the fence posts, each with a small white cap on the weather side. She drove five under the limit with her hands at ten and two. He had told somebody he would see to it. He found there was nothing to see to." },
+    { t: 'p', text: "They went east on Forty-six, past the last of the gas stations, and the hills began. The sleet had thickened somewhere behind them. It came at the windshield in flat gray lines and the wipers put it aside, and it had begun to stick on the fence posts, each with a small white cap on the weather side. She drove five under the limit with her hands at ten and two. He had told somebody he would see to it. He found there was nothing to see to." },
     { t: 'p', text: "She narrated. She could not help it. “We are now beginning our climb. The captain has turned on the seat belt sign. That’s a curve. We’re going to take that curve like a *grandmother.*” She took it like a grandmother. “Thank you for flying Novak.”" },
     { t: 'p', text: "Between announcements she talked. She talked about the heater, and about a girl in her house who had been made to learn a song with nine verses, and about whether a person could get sorghum in February. Halfway up a hill she heard herself and stopped." },
     { t: 'p', text: "“I’m talking a lot. I know I’m talking a lot. It’s that or I hum, and nobody wants the hum.” She did not look away from the road. “I said I’d be weird. I’m being so weird. I backed into a *cone* yesterday. On foot.”" },
@@ -94,7 +94,7 @@ PART('friday_road', {
     { t: 'p', text: "“I took everything out and put it back. Isaiah watched me do it. He didn’t say anything. He just moved his chair.”" },
     { t: 'p', text: "She laughed, and her shoulders came down an inch from her ears, and stayed down." },
     { t: 'p', text: "It was twenty miles, and it took most of an hour. There were directions printed off the computer and folded into the visor, with the turns gone over in highlighter. She did not look at them. She knew the road as far as the park; her family had been coming down it every October since before she could see over the seat, five kids in the back of a van to look at leaves." },
-    { t: 'p', text: "Somewhere past the brown sign for the state park she turned the music down. She did it with one finger and put the hand straight back." },
+    { t: 'p', text: "Somewhere past the first brown sign for the state park she turned the music down. She did it with one finger and put the hand straight back." },
     { t: 'p', text: "“How was your week? Really. You’ve been quiet since Tuesday. Not bad quiet. Just, like, somebody put a lid on you.”" },
     { t: 'choice', id: 'e5c10_court', style: 'dialogue', prompt: "*She reads a face in one look, and she has had four days of his.*", options: [
       { tag: 'Truth', text: "Tell her Dani yelled at him.",
@@ -125,7 +125,7 @@ PART('friday_road', {
       { tag: 'Hold', text: "Keep Tuesday to himself.",
         fx: { flag: { daniFightTold: 'kept' } },
         blocks: [
-          { t: 'p', text: "“Long. Good. The game was the worst part.”" },
+          { t: 'p', text: "“Long. Tuesday was early. Then Purdue.”" },
           { t: 'p', text: "She accepted it. She had been in the building; she had stood with both hands on top of her head while that last shot was in the air." },
           { t: 'p', text: "“*Gary,*” she said, darkly, and turned the music back up." },
           { t: 'p', text: "He watched the fence posts. He had left out a racquetball court, and a door shut on it, and the better part of an hour, and the road went on the same." }

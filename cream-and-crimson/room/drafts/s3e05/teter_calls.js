@@ -13,7 +13,7 @@ PART('teter_calls', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "They had lost two games to one, and the captain had said in front of everybody whose fault it was. Now it was five past midnight and she was up in the loft in gray sweatpants with the knees gone, cross-legged against the wall, with a bag of pretzel rods open on the quilt and the ed psych cards in her hand. He sat across the bed from her. Her feet were in his lap. She had put them there without discussing it." },
+    { t: 'p', text: "They had lost two games to one, and the captain had said in front of everybody whose fault it was. Now it was five past midnight and she was up in the loft in gray sweatpants with the knees gone, cross-legged against the wall, with a bag of pretzel rods open on the quilt and the ed psych cards in her hand, for the quiz in the morning. He sat across the bed from her. Her feet were in his lap. She had put them there without discussing it." },
     { t: 'p', text: "The room was hers until one. Bree had gone from the gym to somebody’s floor in McNutt with a bag of microwave popcorn and a grievance about the second game, and had written the hour on the whiteboard herself, and underlined it. Under that she had written *THE CAPTAIN WAS THINKING ABOUT OTHER STUFF,* in quotation marks, with the date." },
     { t: 'p', text: "“She’s going to keep that up there till graduation,” Kelsey said. She did not seem to mind. She had showered, and her hair was wet down her back and had made a dark place on the sweatshirt, and she smelled of the green shampoo." },
     { t: 'p', text: "His phone was on the shelf at the head of the bed, by the rooster, face up. It had never once occurred to him to turn it over in this room." },
@@ -118,11 +118,17 @@ PART('teter_calls', {
     { t: 'p', text: "She said it lightly. But she had her head on one side, and it was the look she gave a hitter’s shoulders before the ball was up. It was the one sharp thing she had asked all night, and it was the right one." },
     { t: 'p', text: "“I think so,” he said. “He took her to dinner tonight. For the birthday.”" },
     { t: 'p', text: "“Where?”" },
-    { t: 'p', text: "“Someplace with a tablecloth.”" },
-    { t: 'p', text: "“Good. She should get a tablecloth.” She meant it. “She shook my hand with two hands, you know. At your library. Nobody does two hands. That’s a grandma move, and she did it like it was normal.” She frowned. “I should’ve done a card. I did it across a net. I yelled it at her roommate like a *ref.*”" },
-    { t: 'p', text: "“She kept it.”" },
-    { t: 'p', text: "“Kept what?”" },
-    { t: 'p', text: "“The happy birthday. She said thank you.”" },
+    { t: 'if', cond: "f.callsWhere === 'room'", then: [
+      { t: 'p', text: "“Someplace with a fireplace.”" },
+      { t: 'p', text: "“Good. She should get a fireplace.” She meant it. “She shook my hand with two hands, you know. At your library. Nobody does two hands. That’s a grandma move, and she did it like it was normal.” She frowned. “I should’ve done a card. I did it across a net. And then I yelled it at a *phone.*”" },
+      { t: 'p', text: "“She said thank you. Twice.”" }
+    ], else: [
+      { t: 'p', text: "“Someplace with a tablecloth.”" },
+      { t: 'p', text: "“Good. She should get a tablecloth.” She meant it. “She shook my hand with two hands, you know. At your library. Nobody does two hands. That’s a grandma move, and she did it like it was normal.” She frowned. “I should’ve done a card. I did it across a net. I yelled it at her roommate like a *ref.*”" },
+      { t: 'p', text: "“She kept it.”" },
+      { t: 'p', text: "“Kept what?”" },
+      { t: 'p', text: "“The happy birthday. She said she’s keeping it.”" }
+    ] },
     { t: 'p', text: "“Well. Okay, then.” Kelsey was pleased. It did not take a great deal. She took another pretzel rod and looked across at the phone on the shelf, and then at the rooster beside it. “That was, like, three minutes. She called you up after midnight on her birthday for three minutes of Ethels.”" },
     { t: 'choice', id: 'e5c9_often', style: 'dialogue', prompt: "*She is not asking anything. She is only looking at the clock.*", options: [
       { tag: 'Truth', text: "“She calls a lot. It’s usually about that long.”",
@@ -156,7 +162,7 @@ PART('teter_calls', {
     { t: 'p', text: "His phone lay on the shelf, dark again, face up. She reached over and turned the rooster a quarter inch, so that it looked at the phone. “There. He’s on the desk now. He’ll take messages.”" },
     { t: 'p', text: "“Okay. One more thing, and then you have to go, because Bree’s back at one and I’m being good until Friday.”" },
     { t: 'p', text: "The one more thing took about two minutes. She came across the quilt on her knees and sat on his legs and kissed him with both hands in his hair. One hand kept finding the short place over his left ear and going back to it, as a tongue goes to a chipped tooth. She was warm through the sweatshirt. She was being good, and he could feel exactly how good she was being, and how much of an effort it was." },
-    { t: 'p', text: "“**Friday,**” she said, into his mouth. She said it as a person names a date in court." },
+    { t: 'p', text: "“**Friday,**” she said, into his mouth. She said it the way a server calls the score before she serves." },
     { t: 'p', text: "Then she got off him and pointed at the ladder." },
     { t: 'p', text: "He went. The boy in the headset turned the binder round. It was a cold walk, with nobody on it. The salt on the Teter steps had gone gray, and his breath went ahead of him under the lamps, and up on the fourth floor of Briscoe there was one window lit that he knew for Lincoln’s. Between Teter and the Briscoe lot he counted, because he counted everything, and it was twenty-four." },
     { t: 'p', text: "*He had told her. He was glad he had told her.*" },
