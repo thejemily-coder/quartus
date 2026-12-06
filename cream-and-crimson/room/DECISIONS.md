@@ -1199,3 +1199,11 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - HER RESPONSE: teary-eyed and smiling near the end. She wants to see him as much as they both can over the summer, knowing it won't necessarily be much, but whatever they can. They PLAN SEVERAL SUMMER VISITS/TRIPS (Carmel ↔ Lake Forest/Chicago, about three hours; room picks the itinerary against his work for Jim and her internship).
 - ACROSS THE SUMMER VISITS: their NON-SEXUAL INTIMACY ESCALATES visit by visit, both HYPER-FRIENDLY and CHARGED (romantic and sexual tension), but stays SHORT OF A FIRST KISS UNTIL SEASON 6. (Consistent with ERA PACING: the first kiss is sophomore year.)
 - Implication for the room: "not standing around pining" means Wes's summer life (the Hannah summer rule, other girls per WES'S GIRLS BY SEASON) continues alongside the visits; nothing physical with Caroline beyond the line above.
+- WHAT WES MEANS BY "NOT PINING" (user, clarifies the line above): primarily that he is NOT GOING TO SIT AROUND WITHOUT ANYBODY when he lives across the street from the man she's with. But he is NOT MOVING ON, exactly, either.
+
+## SOPHOMORE YEAR (AND JUNIOR) DIRECTION: WES'S DARK STRETCH AND REPUTATION (user)
+- In reality, PINING IS EXACTLY WHAT HE DOES for a good portion of SOPHOMORE YEAR. Despite CONSISTENT PHYSICALITY WITH CAROLINE (from S6, after the first kiss), he is MISERABLE WHENEVER SHE'S WITH REID, no matter who he's with.
+- So his USE OF OTHER GIRLS TO MAKE HIMSELF FEEL BETTER GETS PRETTY DARK. (Room: play it honestly and unglamorously; the girls are people, not props; the CHEATING RULE and all-18+ rules stand.)
+- REPUTATION: beyond the people closest to him, Wes is regarded as ONE OF THE MORE NOTORIOUS WOMANIZERS ON GREEK ROW, alongside the reputation of his FISTS AND TEMPER, which CAROLINE PROVOKES AND DRAWS OUT OFTEN in sophomore and junior years.
+- Together these make him A FIGURE OF SIGNIFICANT INTEREST ON CAMPUS: some girls are WARNED AWAY from him; some CAN'T RESIST.
+- (Meters: this is where wes.temper's undescribed 11-20 band and wes.rep start to matter; draw those bands at S6 planning.)
