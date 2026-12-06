@@ -1122,6 +1122,15 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
     - Inside his own house, the brothers start wondering and quietly making assumptions about Wes and Caroline. Those assumptions only grow in sophomore year.
     - They NEVER repeat them outside the house. They like Caroline personally a great deal, since she acts more and more like herself there with Wes, and they're romantically attached to the idea of sticking it to Zeta in such an enormous way.
     - This feeds the "fraternity treats Caroline like his girlfriend" canon and the house's role in the secret era.
+    - **LAMBDA NU JOINS THE CAMPAIGN, HALFHEARTEDLY (user).** Zeta and Caroline's house coordinate with Lambda Nu some. The brothers do what's expected of them, but without conviction:
+      - they're pretty sure Kelsey was right;
+      - they don't want to hurt Wes or Caroline;
+      - and most of them think Caroline's Streisand-effect read is correct.
+  - **THE SOCIAL BLESSING (user).** Reid and Caroline's sorority each tell her separately: be careful about perceptions, BUT that means she should NOT see Wes any less than before. Pulling back would look like a tacit admission.
+    - The upshot: the houses that are punishing Kelsey for saying it effectively ORDER the Wes/Caroline public friendship to continue as is.
+    - It's INITIALLY AWKWARD for both: being told to be close is not the same as being close.
+    - Their closeness QUICKLY TURNS INTO JOKES about it. They riff on the mandate ("for appearances," "on orders from the house," the desk register) where people can see them, and the joking itself becomes the cover.
+    - The irony stays unspoken: the campaign built on denying that anything is there gives them more open time together than ever.
 
 ### S4 DIRECTION: AFTER BREAKUP 2, AND S4 PACING (user; supersedes "After breakup 2: a relapse with Dani... if Dani holds firm, it's Hannah")
 - **DANI: HAPPENS REGARDLESS.** Sometime while Wes is single in S4 (AFTER breakup 2; the stretch between breakups 1 and 2 doesn't count, since he's planning to get Kelsey back), Dani is furious at him and yelling about one aspect of what he did (the Greek fight, Kelsey, the lie). They sleep together anyway. She says "I told you so", and that thinking less of him because of what he did MADE IT EASIER. Rare, honest, costly to her (DANI AFTER THE BREAKUP).
