@@ -9,6 +9,7 @@
 // e6c7_still (kStill pew|weekly|palm). Fixed: kelsey.bond +1 (clamp 30; E6 stop 18). bullpen 'caught': the bruise.
 // "bud" once (her last line); "mister" not at all; no "I love you" (Feb 20's). The room is the loft of S3E04-E05 (ladder, rooster,
 // banner, the lamp clipped to the rail, the desk underneath).
+// CARMEL SUNDAY (post-sheet addition, every road): he asks her to Carmel for dinner Sun Feb 28; delighted, then nervous; she will bake.
 PART('teter_jersey', {
   title: "Eighteen",
   location: "Teter Quad · Kelsey’s room",
@@ -36,7 +37,7 @@ PART('teter_jersey', {
     { t: 'p', text: "“He doesn’t. To people. He goes out there by himself. He’s gone out there by himself my whole life, and we all sit and look at the rug.” She drew her head back to see him properly. “You went *out* there. You just got up. I couldn’t believe it. Cody about swallowed his tongue.”" },
     { t: 'p', text: "“You didn’t stop me.”" },
     { t: 'p', text: "“I wanted to see what happened.”" },
-    { t: 'p', text: "She kissed him. She tasted of ham and of having cried. Then she undid his shirt, from the collar down. She was careful with the buttons, though the sleeve was past saving." },
+    { t: 'p', text: "She kissed him. She tasted of the ham, and her face was still hot from crying. Then she undid his shirt, from the collar down. She was careful with the buttons, though the sleeve was past saving." },
     { t: 'if', cond: "f.bullpen === 'caught'", then: [
       { t: 'p', text: "She stopped at the fourth button. It was coming up on his breastbone, dark red going to blue, about the size of a baseball. It was just under the place where her own hand had landed on Friday." },
       { t: 'p', text: "“He threw the *slider?*” She pulled the shirt open with both hands. “He threw you the slider in the dirt, and you—” She looked up at him. She was outraged at her brother. She was also privately thrilled, and with her it did not stay private. She bent her head and kissed the bruise, carefully, in the middle. “That’s mine. I was there first.”" }
@@ -46,7 +47,7 @@ PART('teter_jersey', {
     { t: 'p', text: "“Arnett is in mourning,” she said, in the announcer’s voice. “Kincaid’s been sent in. Let’s see what the kid’s got.”" },
     { t: 'p', text: "He started with his mouth. She had asked to be consoled, and she had taught him herself, in this loft, where to live. He put his tongue flat on her clit and kept it slow. He slid two fingers into her and curled them up. She was hot round them, and slick, and tight, and swollen under his tongue, and she tasted of salt." },
     { t: 'p', text: "“Not sore,” she said, to the ceiling tile. “For the record. That’s a bulletin. Arnett is cleared to—*oh.* Okay. And Kincaid’s working the inside, he’s got good—that’s a real nice job by the—”" },
-    { t: 'p', text: "The play-by-play went a word at a time. Her hand came into his hair and found the short side, over the ear, and held on by it. Her heel came up onto his back in its wool sock, and pressed." },
+    { t: 'p', text: "The play-by-play went a word at a time. Her hand came into his hair, over the ear, where it always went, and held on. Her heel came up onto his back in its wool sock, and pressed." },
     { t: 'p', text: "“Up. A little. No, where you just were. *There.* Stay right there and go faster with your tongue. Faster. Yes. Like—yes—”" },
     { t: 'p', text: "Then they were not sentences. Her thighs shook against his ears. She came loudly, with her back off the quilt and her heel dug in between his shoulder blades, and he felt it on his fingers, one hard squeeze after another. She pushed his head away when it got to be too much." },
     { t: 'p', text: "She lay with her arm over her eyes, laughing at the ceiling." },
@@ -69,7 +70,7 @@ PART('teter_jersey', {
     { t: 'p', text: "She got hot. Her face was red, and her hair stuck to her neck. She took the jersey in both hands and hauled it off over her head herself, and threw it at the lamp." },
     { t: 'p', text: "“Mourning’s over.”" },
     { t: 'p', text: "The lamp swung, and the light went back and forth over her. He looked straight at all of it. Her small breasts moved as she moved, and the nipples were dark and hard. Her stomach was working. She had freckles all the way down. Below that he watched his cock go into her, and come out wet to the ridge, and go in, with the lips of her stretched tight round it." },
-    { t: 'p', text: "*Twice. In her life. Both of them him.* He had thought it in a pew, and here it was a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. He wanted every bit of this to be a thing she was glad she had chosen." },
+    { t: 'p', text: "*Twice. In her life. Both of them him.* He had thought it in a pew, and here it was a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. On a court floor Dani had said she would keep thinking about what better looked like. He did not know either. Paying attention was the part of it he could do tonight. He wanted every bit of this to be a thing she was glad she had chosen." },
     { t: 'p', text: "He had his hands on her hips. She took the right one off, and put his thumb on her clit, and pressed it there with her own fingers until he had the weight of it." },
     { t: 'p', text: "“Like that. Little circles. Don’t get creative.” She rode him harder, down onto the thumb. Her breath had gone ragged. “I’m close. I’m really close. Don’t change anything. Don’t change one *thing*—”" },
     { t: 'p', text: "He did not change one thing. She came with her head down and her hair in his face, shouting into his neck. She clenched on him in long hard pulls, and they took him over with her. He came inside her with his hips up off the quilt and both hands gripping her, and his mouth open against her shoulder." },
@@ -116,7 +117,16 @@ PART('teter_jersey', {
     { t: 'if', cond: "(s['kelsey.bond'] || 0) < 18", then: [
       { t: 'set', fx: { stat: { 'kelsey.bond': 1 } } }
     ] },
-    { t: 'p', text: "She put her head back down. She worked one leg over both of his and got her arm across him. A sock had come off at last, somewhere in the quilt, and her bare foot was against his shin, and it was warm now." },
+    { t: 'p', text: "There was one more thing. He had meant to ask it in the car, and she had been asleep. “My mom wants you for a Sunday. Dinner, in Carmel. She asked for notice. The twenty-eighth. Will you come?”" },
+    { t: 'p', text: "Her whole face went up at once. Then she sat straight up on him with the quilt round her waist, and the face came back down by about a foot." },
+    { t: 'p', text: "“Your mom’s a *surgeon’s wife.*” She said it like a diagnosis. “What do I bring. Do I bake. I’m baking. What do they *eat?*”" },
+    { t: 'p', text: "“Food.”" },
+    { t: 'p', text: "“That is not a *category.*” She was counting on her fingers already. “Not brownies. Brownies are for a funeral. Mamaw’s snickerdoodles. I’m baking.”" },
+    { t: 'p', text: "“She’s going to want to know if you’re kind,” he said. “I already told her.”" },
+    { t: 'p', text: "“What’d you say?”" },
+    { t: 'p', text: "“That you thank doors.”" },
+    { t: 'p', text: "She put her face down into his chest and made a sound there that was not a word. She had not said yes. She had said it with her whole face already." },
+    { t: 'p', text: "She worked one leg over both of his and got her arm across him. A sock had come off at last, somewhere in the quilt, and her bare foot was against his shin, and it was warm now." },
     { t: 'p', text: "“I like you so much it’s stupid, bud,” she said." },
     { t: 'p', text: "She was asleep in about ninety seconds. It went like a switch, as it had on Friday; there was a breath that was hers, and then one that belonged to somebody asleep." },
     { t: 'p', text: "He was awake a little longer. From where he lay he could see over the rail. The jersey had slid off the lamp and was on the floor by the foil plate, with the 18 face up. He looked at it. He thought about a man on a porch in his shirtsleeves, in the cold, holding a door." },

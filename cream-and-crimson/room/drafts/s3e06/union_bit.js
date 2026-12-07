@@ -89,12 +89,12 @@ PART('union_bit', {
     { t: 'p', text: "“I have ed psych,” she said." },
     { t: 'p', text: "She went down the steps. She did not run, and she did not look back. Her hands were in her coat pockets, both of them, and the scarf trailed out of one. It came to him that she had come out of the Union without thanking the door. He had never seen her do that with a door before." },
     { t: 'if', cond: "f.bitHow === 'said'", then: [
-      { t: 'p', text: "He stood where he was. He was wrong too, and he could see where. He had gone formal when he ought to have gone plain. He had meant to be good to her and had been correct at her instead, in front of her friends, and then again on the steps. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice." }
+      { t: 'p', text: "He stood where he was. *I would rather you did not.* He heard it again when she was about forty yards off, by the bus shelter, in his own voice, with the collar and tie on it. He had meant to be good to her. It was too far to say anything across without raising his voice, and he did not raise his voice." }
     ], else: [
       { t: 'if', cond: "f.bitHow === 'later'", then: [
-        { t: 'p', text: "He stood where he was. He was wrong too, and he could see where. He had meant to be good to her, and what he had done was sit and be agreeable while she went on, and hand her the bill afterward. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice." }
+        { t: 'p', text: "He stood where he was. He had meant to be good to her, and he had sat and been agreeable while she went on, and handed her the bill afterward, on the steps. She was about forty yards off by then, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice." }
       ], else: [
-        { t: 'p', text: "He stood where he was. He was wrong too, and he could see where. He had meant not to say a thing badly, and so he had said nothing, and left her standing there with her hand on her wrist. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice." }
+        { t: 'p', text: "He stood where he was. He had meant not to say a thing badly, and so he had said nothing, and left her standing there with her hand on her own wrist. She was about forty yards off by then, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice." }
       ] }
     ] },
     { t: 'p', text: "His phone was in his coat. He did not take it out. At the corner she had her own hands still in her pockets, and she turned north with the crowd and was gone behind a plow." },

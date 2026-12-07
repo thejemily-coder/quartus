@@ -18,7 +18,7 @@ PART('desk_tuesday', {
     { t: 'p', text: "She looked up." },
     { t: 'p', text: "“Hi, Carmel.”" },
     { t: 'p', text: "Level, the way it had been for a week. But she looked at him the whole time she said it, all the way, and at the end of the two words there was one degree in it that had not been there last Tuesday. Not two. He knew a thermostat when somebody had touched it." },
-    { t: 'p', text: "She went back to the log. “Heard y’all lost a football game.”" },
+    { t: 'p', text: "She went back to the log. “Heard you guys lost a football game.”" },
     { t: 'choice', id: 'e6m8_region', style: 'dialogue', prompt: "*Sunday, in Franklin, a man went out on a porch in his shirtsleeves. She wants none of that. She wants a line.*", options: [
       { tag: 'Plain', text: "“The whole state.”",
         fx: { flag: { regionReply: 'state' } },
@@ -39,15 +39,20 @@ PART('desk_tuesday', {
     { t: 'p', text: "“Columbus ruled,” he said. “Today. It came to my mother’s house. I’m cleared.”" },
     { t: 'p', text: "She put the pen down, parallel to the binder, the way she did when the thing on the counter outranked the log." },
     { t: 'p', text: "“For real.”" },
-    { t: 'p', text: "“Deemed.”" },
-    { t: 'p', text: "“*Deemed.*” She said it like a word she meant to use on a witness some day. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”" },
+    { t: 'if', cond: "f.rulingRead === 'wait'", then: [
+      { t: 'p', text: "“Colin says. I haven’t read it. It’s on my mother’s refrigerator.”" },
+      { t: 'p', text: "She looked at him a second longer for that, as if it were a thing she would have done herself. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”" }
+    ], else: [
+      { t: 'p', text: "“Deemed.”" },
+      { t: 'p', text: "“*Deemed.*” She said it like a word she meant to use on a witness some day. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”" }
+    ] },
     { t: 'p', text: "She was. It was on her whole face for a second, and nothing she had said to him a week ago on a court floor was taken back by it. She could hold two things. That was the thing about her." },
     { t: 'p', text: "He opened his mouth." },
     { t: 'p', text: "“Still thinkin’,” she said, before he could. “Don’t look at me like that. It ain’t a quiz.”" },
     { t: 'p', text: "He had not been going to ask. A little. He signed for nothing and went up." },
     { t: 'card', kind: 'time', text: "7:20 PM" },
     { t: 'p', text: "Dinner at the house was over. He had been a pledge again for an hour and had passed the salt by order, and had come back through the snow for his books for Wells and the 8 for after. He was halfway across the lobby when the doors let the cold in behind him, and a voice came in with it." },
-    { t: 'p', text: "“*Bud.*”" },
+    { t: 'p', text: "“*There* he is.”" },
     { t: 'p', text: "Kelsey, in the yellow scarf, with snow in her hair and on her eyelashes, and in both arms, like a baby, a white paper bag gone see-through in spots with grease." },
     { t: 'p', text: "“Gas-station donuts. A dozen. Well, eleven, I had to test one, that’s the law.” She held the bag up. “For the pledge class. All of him.”" },
     { t: 'p', text: "She had to be signed in. She went to the counter with the bag in the crook of one arm, and Dani turned the binder round with one hand and set the spoon pen on it with the other, and Kelsey bent and began, in her round hand, the A taking more than its share of the box. *K. Arn—*" },
@@ -61,8 +66,7 @@ PART('desk_tuesday', {
     { t: 'p', text: "Then she opened the bag across the counter, the way you open a bag to a kid. “Do you want a donut? There’s a blueberry.”" },
     { t: 'p', text: "Wes was standing a yard off with his hand out for a pen he had not been given, and there was nowhere at all to put himself." },
     { t: 'p', text: "*As good to me as he ought to be.* He had handed her those words himself, in the car on 46, with the sleet coming at the windshield. They had been true and they had been the part he could hand her. That was Friday afternoon. He had not known, Friday afternoon, what they would sound like coming back to him in her voice on the far side of Friday night." },
-    { t: 'p', text: "She had told him she was waiting to be sure. She had told him plainly, more than once, the way she told him the score. And on Friday she had been sure, in a white house at the end of a lane, and it had been her first time with anybody, and the anybody had been him. *I waited for it to be worth it and it was.* He had been inside that for four days, happy, and had hardly stood outside it to look. He looked now. A girl who waits until she is sure, leaning on her elbows to thank a stranger for keeping an eye on how he treated her. She would thank a person for that. She would walk over in the snow to do it." },
-    { t: 'p', text: "It did not make him feel guilty, exactly. It made him feel like setting his feet. He liked her more this week than last; he could have said so to anyone in this lobby. He wanted, very simply, to be what she thought she had. He wanted there to be nothing for anybody to check." },
+    { t: 'p', text: "A girl who waited until she was sure. She had been sure on Friday, for the first time in her life, and about him; and tonight she had walked over in the snow to lean on her elbows and thank a stranger for keeping an eye on how he treated her. He wanted, very simply, for there to be nothing for anybody to check." },
     { t: 'p', text: "Dani’s face did one thing. It did it very fast, the way a hand comes off a stove, and then it was put away, and he would not have seen it if he had not spent a semester learning that face." },
     { t: 'p', text: "She looked at Kelsey. Not at him. She did not look at him at all." },
     { t: 'p', text: "“Somebody’s got to, hon,” she said. She reached into the bag and took the blueberry. “He bein’ good to you?”" },

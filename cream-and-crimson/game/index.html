@@ -1200,9 +1200,9 @@ function getThread(owner, app, thread){
 }
 function clockOf(t){ const m = String(t||'').match(/(\d{1,2}:\d{2})\s*([AP]M)/i); return m ? `${m[1]} ${m[2].toUpperCase()}` : ''; }
 function statusBar(fam, time, dark){
-  if(fam === 'ios') return `<div class="sb${dark?' dark':''}"><span class="l"><span class="bars"><b></b><b></b><b></b><b></b><b></b></span> AT&amp;T <span style="font-weight:600">3G</span></span><span>${esc(time||'2:14 PM')}</span><span class="r"><span class="batt"><b></b></span></span></div>`;
-  if(fam === 'bb') return `<div class="bbsb"><span>${esc(time||'2:14 PM')}</span><span class="r">AT&amp;T 3G <span class="bars"><b></b><b></b><b></b><b></b><b></b></span><span class="batt"><b></b></span></span></div>`;
-  return `<div class="rzhd"><span>Yll</span><span>${esc(time||'2:14 PM')}</span><span>[|||]</span></div>`;
+  if(fam === 'ios') return `<div class="sb${dark?' dark':''}"><span class="l"><span class="bars"><b></b><b></b><b></b><b></b><b></b></span> AT&amp;T <span style="font-weight:600">3G</span></span><span>${esc(time||'')}</span><span class="r"><span class="batt"><b></b></span></span></div>`;
+  if(fam === 'bb') return `<div class="bbsb"><span>${esc(time||'')}</span><span class="r">AT&amp;T 3G <span class="bars"><b></b><b></b><b></b><b></b><b></b></span><span class="batt"><b></b></span></span></div>`;
+  return `<div class="rzhd"><span>Yll</span><span>${esc(time||'')}</span><span>[|||]</span></div>`;
 }
 let phoneOpen = null; // {device, owner, el, scr, mode}
 function buildDevice(device){

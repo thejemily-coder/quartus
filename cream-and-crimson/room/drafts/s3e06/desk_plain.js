@@ -64,7 +64,7 @@ PART('desk_plain', {
           { t: 'p', text: "“For the length of the correction. It is nearly over.”" },
           { t: 'p', text: "He turned the penny a quarter turn with his heel and turned it back." },
           { t: 'p', text: "“He meant it gently,” he said. “The voice. It was the gentlest one he had on him.”" },
-          { t: 'p', text: "“The desk knows that it was. That is why the observation is one sentence and not a column.” She did not hurry it. “Gentle and plain are different instruments. He reached for the one he keeps polished. She cannot hear the care in it. Nobody can, from the outside. It sounds like a door being closed quietly, and one would rather it were slammed.”" },
+          { t: 'p', text: "“The desk knows that it was. That is why the observation is one sentence and not a column.”" },
           { t: 'p', text: "“He’s been trying to do right by her. He’d like that in the file.”" },
           { t: 'p', text: "“It has been in the file for some time. The desk can hear it. It is why he is on a step at a quarter to twelve, sounding like a man who has dropped something of somebody else’s.” A breath. “Then do right by her in a short sentence. It need not be a good one.”" },
           { t: 'p', text: "He let that stand. Down on two, a door shut." },

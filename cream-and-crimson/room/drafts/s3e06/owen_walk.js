@@ -92,7 +92,7 @@ PART('owen_walk', {
     { t: 'p', text: "At the doors he stopped, with his hand on the brass. Through the glass, past the long windows of the Commons, past the line and the trays and a table of somebody’s brothers in letters, there were two tables shoved together under the windows. On one of the chairs a tall girl in a sky-blue fleece was standing up, with a donut in one hand, waving the other over her head in a slow wide arc, like somebody bringing in a plane." },
     { t: 'p', text: "“Is that the girl who thanks the bus?”" },
     { t: 'p', text: "“That’s her.”" },
-    { t: 'p', text: "She saw them see her, and waved harder. Somebody at the table, Lincoln by the shape of him, was holding the back of her chair with both hands and looking at the ceiling as if to ask it for patience. Wes lifted a hand to her through the glass. She had stood on a chair in a building full of people to show him where to sit, the way she did everything, all of her and out loud. He meant to be worth that. He held the door for Owen." }
+    { t: 'p', text: "She saw them see her, and waved harder. Somebody at the table, Lincoln by the shape of him, was holding the back of her chair with both hands and looking at the ceiling as if to ask it for patience. Wes lifted a hand to her through the glass. She had stood on a chair in a building full of people to show him where to sit, the way she did everything, all of her and out loud. He held the door for Owen." }
   ],
   next: 'union_nine'
 });

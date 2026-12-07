@@ -12,7 +12,7 @@ PART('monday_floor', {
   heat: 0,
   blocks: [
     { t: 'card', kind: 'time', text: "4:50 AM" },
-    { t: 'p', text: "He came in by the front door at ten to five with a foil plate off the back seat of the Accord and his good shirt over his arm. He had left Teter in the dark, down the ladder in his socks. She had not woken. He had stood at the foot of the ladder a moment anyway. It had been on him since the pew that he was the first person she had ever chosen like this, and it was still on him at the ladder, and it did not feel heavy. It felt like a thing to carry properly." },
+    { t: 'p', text: "He came in by the front door at ten to five with a foil plate off the back seat of the Accord and his good shirt over his arm. He had left Teter in the dark, down the ladder in his socks. She had not woken. He had stood at the foot of the ladder a moment anyway. Then he went back up two rungs and drew the quilt down over her bare foot, and came down again." },
     { t: 'p', text: "The lounge was dark except for the television, selling knives to nobody. A Colts flag hung at half-staff from a hockey stick wedged in the radiator. Two jerseys were asleep on the couch where the game had left them, one face-down with an arm on the floor, one upright with his hands folded on his stomach like a man at his own wake. Wes put the plate on the table between them. There was a Post-it on the foil in Kelsey’s hand, the capitals pressed hard enough to come through on the back." },
     { t: 'beat', text: "*FOR THE FLOOR. FROM A MOM.*" },
     { t: 'p', text: "He changed in the room with the light off. Isaiah’s bed was already empty. At a quarter past, through the wall, flat and to the point:" },

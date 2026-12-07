@@ -13,7 +13,7 @@ PART('reid_owen', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Saturday’s snow had gone to a gray rind along the walk, and the rind had gone to ice where the porch shaded it, and Wes was taking it up with shovel twenty-two and the ice chisel, a foot at a time. Abeyance did not cover porches. Tack had said so in January, and nobody had ever repealed it. It was, though nobody on the porch knew it, the last day it would need to." },
+    { t: 'p', text: "Saturday’s snow had gone to a gray rind along the walk, and the rind had gone to ice where the porch shaded it, and Wes was taking it up with shovel twenty-two and the ice chisel, a foot at a time. Abeyance did not cover porches. Tack had said so in January, and nobody had ever repealed it." },
     { t: 'p', text: "Across Jordan the big door opened, and Reid Halloran came down the portico in a camel topcoat with a coffee in each hand. He crossed without looking, the way he always crossed, and came up the Lambda Nu curb, and held one of the cups out at arm’s length." },
     { t: 'p', text: "“For the state of Indiana,” he said." },
     { t: 'p', text: "Wes leaned the chisel on the rail and took it. It was from the place on Kirkwood, and it was hot all the way through the sleeve." },

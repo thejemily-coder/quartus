@@ -58,8 +58,7 @@ PART('arnett_house', {
         fx: { flag: { rickDad: 'knees' } },
         blocks: [
           { t: 'p', text: "“He’s a doctor. He fixes knees.”" },
-          { t: 'p', text: "“Knees.” Rick looked down at his own. They had been up and down a good many basement stairs, with a good many furnaces. “I’ll keep him in mind.”" },
-          { t: 'p', text: "He nodded, once." }
+          { t: 'p', text: "“Knees.” Rick looked down at his own. They had been up and down a good many basement stairs, with a good many furnaces. “I’ll keep him in mind.”" }
         ] },
       { tag: 'Exact', text: "“Orthopedic surgeon.”",
         fx: { flag: { rickDad: 'surgeon' } },
@@ -76,7 +75,7 @@ PART('arnett_house', {
           { t: 'p', text: "Wes knew. He had held the pieces while the glue went on. “Rabbets at the corners. He cuts them on the table saw, and he glues them and puts two brads in. The floor he leaves loose. He clips the corners off it, so it drains.”" },
           { t: 'p', text: "“Cedar?”" },
           { t: 'p', text: "“Cedar. He won’t paint the inside.”" },
-          { t: 'p', text: "“No. You don’t.” Rick listened to the whole answer, and for a little while after it. Then he nodded, once." }
+          { t: 'p', text: "“No. You don’t.” Rick listened to the whole answer, and for a little while after it." }
         ] }
     ] },
     { t: 'if', cond: "f.rickDad === 'birdhouses' && (s['kelsey.family'] || 0) < 6", then: [
@@ -125,7 +124,14 @@ PART('arnett_house', {
     ] },
 
     { t: 'p', text: "Dinner was at two. The table had both its leaves in and a card table butted up against the end. Mamaw Jean said the grace, and it was eleven words long. He ate. He was watched while he did it, from the stove, by a woman in a blue cardigan with a serving spoon. When his plate got down to half she put something else on it." },
-    { t: 'p', text: "The Arnetts talked across one another. They were funny, all of them, and they knew it, and no story was allowed to be finished by the person who had begun it. He was given the end of the persimmon. He had been owed it since Friday. Cody, who was on shift until five and could not defend himself, had eaten one green on a dare at the age of nine and had been unable to close his mouth until the following afternoon. Mamaw had fed him tea through a straw. Travis, who had dared him, had been made to mow the church." },
+    { t: 'p', text: "The Arnetts talked across one another, and no story was allowed to be finished by the person who had begun it. He was given the end of the persimmon. He had been owed it since Friday." },
+    { t: 'p', text: "“Cody ate one green,” Lindsay told him across the rolls, as if she were reading it into a record. “He’s on shift till five, so he can’t defend himself. Nine years old. On a dare.”" },
+    { t: 'p', text: "“Couldn’t shut his mouth till the next afternoon,” said Pam, from the stove." },
+    { t: 'p', text: "“Mamaw gave him tea through a straw.”" },
+    { t: 'p', text: "“Two straws,” said Mamaw Jean. “He bit the first one.”" },
+    { t: 'p', text: "“Who dared him?” Wes said." },
+    { t: 'p', text: "Everybody looked down the table. Travis ate a roll." },
+    { t: 'p', text: "“He had to mow the church,” Kelsey said." },
     { t: 'p', text: "“Twice,” Travis said. It was his one contribution to the meal." },
     { t: 'p', text: "“Because you did it *badly,*” said Lindsay." },
     { t: 'p', text: "Kelsey had her foot on top of Wes’s under the table. Every so often she looked sideways at his plate, and then at her mother, and the two of them agreed about something." },
@@ -206,7 +212,7 @@ PART('arnett_house', {
     { t: 'p', text: "Nineteen years, she had told him at dinner. She ran the office at the elementary school in town. She ran the school too, but nobody had to know that. She looked through the door at the hall, where Brody sat on the floor in a spot from which he could see Wes’s shoes." },
     { t: 'p', text: "“You’ve got little ones at home.”" },
     { t: 'p', text: "“A brother. He’s eleven. He catches.”" },
-    { t: 'p', text: "“Mm.” The spoon went on. “Kelsey’s going to have room nine. I’ve had it picked out since she was twelve. It’s got the good windows.” She lowered her voice, though there was a crockpot between them and everybody else. “Don’t tell Mrs. Dunlap.”" },
+    { t: 'p', text: "“Mm.” The spoon went on. “Kelsey’s going to have room nine. Mrs. Dunlap’s room. I’ve had it picked out since she was twelve. It’s got the good windows.” She lowered her voice, though there was a crockpot between them and everybody else. “Don’t tell Mrs. Dunlap.”" },
     { t: 'p', text: "He looked where she was looking. Past the hall, in the front room, Kelsey was on the carpet in the jersey with Amber’s baby propped against her knees. She had a wooden spoon in her hand, and the spoon was talking. It had a voice, low and anxious, and it was explaining to the baby that it did not know how it had got out of the drawer. The baby was Kenzie, and she watched the spoon as people in the third pew had watched the minister." },
     { t: 'p', text: "He did not say what he thought. His coat was on the hook by the side door. The form was in the inside pocket of it, folded once." },
     { t: 'p', text: "“Eat that,” Pam said, and put the plate in his hands." },

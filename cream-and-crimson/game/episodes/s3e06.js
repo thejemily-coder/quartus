@@ -758,7 +758,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Thank you!” Kelsey said, behind him. She said it to the usher, who gave her a bulletin, and to the door, and, going by it in the vestibule, to the radiator."
+     "text": "“Thank you!” Kelsey said, behind him. She said it to the usher, who gave her a bulletin."
     },
     {
      "t": "p",
@@ -828,7 +828,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "He took the book back from her and held it for both of them. She put her finger under the first word and ran it along the line as she sang. She kept it a little ahead of the tune, so that a person who was lost could find the place. She would do exactly that in a year or two, for somebody eight years old."
+         "text": "He took the book back from her and held it for both of them. She put her finger under the first word and ran it along the line as she sang. She kept it a little ahead of the tune, so that a person who was lost could find the place."
         },
         {
          "t": "p",
@@ -883,7 +883,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did not take the hand away afterward. She kept it through the doxology and through the benediction, small and cold and dry, with a wedding ring worn thin as wire. He let it stay. Kelsey looked down past him and saw it, and looked at the front of the church again with her whole face shut tight."
+     "text": "She did not take the hand away afterward. She kept it through the doxology and through the benediction, small and cold and dry, with a wedding ring worn thin as wire. He let it stay. Kelsey looked down past him and saw it, and looked at the front of the church again with her whole face held very still, the way she held it when she did not mean to cry in church."
     },
     {
      "t": "p",
@@ -1164,10 +1164,6 @@ CC.registerEpisode({
         {
          "t": "p",
          "text": "“Knees.” Rick looked down at his own. They had been up and down a good many basement stairs, with a good many furnaces. “I’ll keep him in mind.”"
-        },
-        {
-         "t": "p",
-         "text": "He nodded, once."
         }
        ]
       },
@@ -1225,7 +1221,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“No. You don’t.” Rick listened to the whole answer, and for a little while after it. Then he nodded, once."
+         "text": "“No. You don’t.” Rick listened to the whole answer, and for a little while after it."
         }
        ]
       }
@@ -1403,7 +1399,35 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Arnetts talked across one another. They were funny, all of them, and they knew it, and no story was allowed to be finished by the person who had begun it. He was given the end of the persimmon. He had been owed it since Friday. Cody, who was on shift until five and could not defend himself, had eaten one green on a dare at the age of nine and had been unable to close his mouth until the following afternoon. Mamaw had fed him tea through a straw. Travis, who had dared him, had been made to mow the church."
+     "text": "The Arnetts talked across one another, and no story was allowed to be finished by the person who had begun it. He was given the end of the persimmon. He had been owed it since Friday."
+    },
+    {
+     "t": "p",
+     "text": "“Cody ate one green,” Lindsay told him across the rolls, as if she were reading it into a record. “He’s on shift till five, so he can’t defend himself. Nine years old. On a dare.”"
+    },
+    {
+     "t": "p",
+     "text": "“Couldn’t shut his mouth till the next afternoon,” said Pam, from the stove."
+    },
+    {
+     "t": "p",
+     "text": "“Mamaw gave him tea through a straw.”"
+    },
+    {
+     "t": "p",
+     "text": "“Two straws,” said Mamaw Jean. “He bit the first one.”"
+    },
+    {
+     "t": "p",
+     "text": "“Who dared him?” Wes said."
+    },
+    {
+     "t": "p",
+     "text": "Everybody looked down the table. Travis ate a roll."
+    },
+    {
+     "t": "p",
+     "text": "“He had to mow the church,” Kelsey said."
     },
     {
      "t": "p",
@@ -1688,7 +1712,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Mm.” The spoon went on. “Kelsey’s going to have room nine. I’ve had it picked out since she was twelve. It’s got the good windows.” She lowered her voice, though there was a crockpot between them and everybody else. “Don’t tell Mrs. Dunlap.”"
+     "text": "“Mm.” The spoon went on. “Kelsey’s going to have room nine. Mrs. Dunlap’s room. I’ve had it picked out since she was twelve. It’s got the good windows.” She lowered her voice, though there was a crockpot between them and everybody else. “Don’t tell Mrs. Dunlap.”"
     },
     {
      "t": "p",
@@ -1857,7 +1881,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Kelsey was on the floor between Wes’s knees, in the jersey, with her back against the couch and the back of her head against his leg. She was calling the game. She called the coin toss. She called a commercial with a baby in it and gave it a six. Peyton was asleep by the cabinet on a towel that somebody’s brother-in-law had brought as a joke. It was black and gold. He had not been told."
+     "text": "Kelsey was on the floor between Wes’s knees, in the jersey, with her back against the couch and the back of her head against his leg. She was calling the game. She called the coin toss. She called a commercial with a baby in it and gave it a six. She had five dollars on the game with Lindsay, in marker, on the whiteboard on the refrigerator, under ARNETT V. ARNETT. Lindsay had taken the other team, on the principle that somebody in the family had to be an adult, and nobody had forgiven her. Peyton was asleep by the cabinet on a towel that somebody’s brother-in-law had brought as a joke. It was black and gold. He had not been told."
     },
     {
      "t": "p",
@@ -2046,6 +2070,14 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“Well,” Mamaw Jean said, “that’s not *nice.*”"
+    },
+    {
+     "t": "p",
+     "text": "“It’s legal,” said Cody, from the couch. He wrote tickets for a living. “I looked it up once.”"
+    },
+    {
+     "t": "p",
+     "text": "“It’s still not nice,” said Mamaw Jean."
     },
     {
      "t": "p",
@@ -2324,6 +2356,10 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "Lindsay did not say anything. She only held out her hand, low, palm up. Kelsey looked at it. Then she got a five out of her shoe, folded very small, and put it there. “Arnett pays her debts,” she said, thickly. “Arnett is not *happy* about it.” Mamaw Jean reached over, took the five out of Lindsay’s hand, and put it in her own purse, and that was the end of it."
+    },
+    {
+     "t": "p",
      "text": "The room began to come apart, slowly, as a room does after a service. Pam was already wrapping. It was what she did about a loss: she tore foil, and she wrote names on it in marker, and nobody was going to leave that house with empty hands either. Travis’s friends came in from the barn in a line with their chairs folded under their arms. Each of them stopped at the ottoman and said something short to the man on it, and Rick nodded at each."
     },
     {
@@ -2559,7 +2595,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He drove. He was tired, and he was full. He had been all day in a place where people handed him things. He was happy. It was plain, and there was nothing behind it."
+     "text": "He drove. He was tired, and he was full. He had been all day in a place where people handed him things. He was happy. He drove with the window down an inch to stay awake, and did not turn the radio back on."
     },
     {
      "t": "set",
@@ -2615,7 +2651,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She went up the walk on the crust with the plates held level. The door of Teter got thanked too. He saw her say it."
+     "text": "She went up the walk on the crust with the plates held level."
     },
     {
      "t": "phone",
@@ -2744,7 +2780,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The desk sends its condolences to Miss Arnett. It has been informed that it also lives here.”"
+     "text": "“The desk sends its condolences to Miss Arnett. It has been reminded that it lives here now too.”"
     },
     {
      "t": "p",
@@ -2891,7 +2927,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She kissed him. She tasted of ham and of having cried. Then she undid his shirt, from the collar down. She was careful with the buttons, though the sleeve was past saving."
+     "text": "She kissed him. She tasted of the ham, and her face was still hot from crying. Then she undid his shirt, from the collar down. She was careful with the buttons, though the sleeve was past saving."
     },
     {
      "t": "if",
@@ -2925,7 +2961,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The play-by-play went a word at a time. Her hand came into his hair and found the short side, over the ear, and held on by it. Her heel came up onto his back in its wool sock, and pressed."
+     "text": "The play-by-play went a word at a time. Her hand came into his hair, over the ear, where it always went, and held on. Her heel came up onto his back in its wool sock, and pressed."
     },
     {
      "t": "p",
@@ -3013,7 +3049,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "*Twice. In her life. Both of them him.* He had thought it in a pew, and here it was a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. He wanted every bit of this to be a thing she was glad she had chosen."
+     "text": "*Twice. In her life. Both of them him.* He had thought it in a pew, and here it was a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. On a court floor Dani had said she would keep thinking about what better looked like. He did not know either. Paying attention was the part of it he could do tonight. He wanted every bit of this to be a thing she was glad she had chosen."
     },
     {
      "t": "p",
@@ -3184,7 +3220,43 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She put her head back down. She worked one leg over both of his and got her arm across him. A sock had come off at last, somewhere in the quilt, and her bare foot was against his shin, and it was warm now."
+     "text": "There was one more thing. He had meant to ask it in the car, and she had been asleep. “My mom wants you for a Sunday. Dinner, in Carmel. She asked for notice. The twenty-eighth. Will you come?”"
+    },
+    {
+     "t": "p",
+     "text": "Her whole face went up at once. Then she sat straight up on him with the quilt round her waist, and the face came back down by about a foot."
+    },
+    {
+     "t": "p",
+     "text": "“Your mom’s a *surgeon’s wife.*” She said it like a diagnosis. “What do I bring. Do I bake. I’m baking. What do they *eat?*”"
+    },
+    {
+     "t": "p",
+     "text": "“Food.”"
+    },
+    {
+     "t": "p",
+     "text": "“That is not a *category.*” She was counting on her fingers already. “Not brownies. Brownies are for a funeral. Mamaw’s snickerdoodles. I’m baking.”"
+    },
+    {
+     "t": "p",
+     "text": "“She’s going to want to know if you’re kind,” he said. “I already told her.”"
+    },
+    {
+     "t": "p",
+     "text": "“What’d you say?”"
+    },
+    {
+     "t": "p",
+     "text": "“That you thank doors.”"
+    },
+    {
+     "t": "p",
+     "text": "She put her face down into his chest and made a sound there that was not a word. She had not said yes. She had said it with her whole face already."
+    },
+    {
+     "t": "p",
+     "text": "She worked one leg over both of his and got her arm across him. A sock had come off at last, somewhere in the quilt, and her bare foot was against his shin, and it was warm now."
     },
     {
      "t": "p",
@@ -3225,7 +3297,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He came in by the front door at ten to five with a foil plate off the back seat of the Accord and his good shirt over his arm. He had left Teter in the dark, down the ladder in his socks. She had not woken. He had stood at the foot of the ladder a moment anyway. It had been on him since the pew that he was the first person she had ever chosen like this, and it was still on him at the ladder, and it did not feel heavy. It felt like a thing to carry properly."
+     "text": "He came in by the front door at ten to five with a foil plate off the back seat of the Accord and his good shirt over his arm. He had left Teter in the dark, down the ladder in his socks. She had not woken. He had stood at the foot of the ladder a moment anyway. Then he went back up two rungs and drew the quilt down over her bare foot, and came down again."
     },
     {
      "t": "p",
@@ -3400,7 +3472,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "Saturday’s snow had gone to a gray rind along the walk, and the rind had gone to ice where the porch shaded it, and Wes was taking it up with shovel twenty-two and the ice chisel, a foot at a time. Abeyance did not cover porches. Tack had said so in January, and nobody had ever repealed it. It was, though nobody on the porch knew it, the last day it would need to."
+     "text": "Saturday’s snow had gone to a gray rind along the walk, and the rind had gone to ice where the porch shaded it, and Wes was taking it up with shovel twenty-two and the ice chisel, a foot at a time. Abeyance did not cover porches. Tack had said so in January, and nobody had ever repealed it."
     },
     {
      "t": "p",
@@ -3778,7 +3850,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "His mother kept reading. “‘The status of your candidacy for membership, held in abeyance since December 8, 2009, is restored, effective the date of this letter. Matters concerning the chapter have been communicated to its officers under separate cover. Sincerely, Dale Purvis, Director of Risk Management.’ He signs in fountain pen. He has blotted it.” A pause. “The semicolon is correct. I would not have expected it of Ohio.”"
+         "text": "His mother kept reading. “‘The status of your candidacy for membership, held in abeyance since December 8, 2009, is restored, effective the date of this letter. Initiation for your pledge class may proceed on Friday, February 19. Matters concerning the chapter have been communicated to its officers under separate cover. Sincerely, Dale Purvis, Director of Risk Management.’ He signs in fountain pen. He has blotted it.” A pause. “The semicolon is correct. I would not have expected it of Ohio.”"
         },
         {
          "t": "p",
@@ -3905,7 +3977,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "He read it himself. Nobody read it to him. That was the tax, and he saw that it was, and that she had paid it for him and charged him for it in the same four pictures: he got to have it in his own eyes first, in his own hand, before anybody’s voice was on it. Then the next sentence: abeyance, since December 8, *restored, effective the date of this letter.*"
+         "text": "He read it himself. Nobody read it to him. That was the tax, and he saw that it was, and that she had paid it for him and charged him for it in the same four pictures: he got to have it in his own eyes first, in his own hand, before anybody’s voice was on it. Then the next sentence: abeyance, since December 8, *restored, effective the date of this letter.* Then a date: *Friday, February 19.*"
         },
         {
          "t": "p",
@@ -4083,7 +4155,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "Fifty-one seconds. She typed on a phone that made you press the seven four times for an S, and she had got the capitals in, and the two exclamation points, and *all of him*, in fifty-one seconds, in what he happened to know was the middle of a class. He could see her doing it with the phone in her lap and her face perfectly straight for somebody’s benefit and her foot going."
+       "text": "Fifty-one seconds. She typed on a flip phone that made her hunt for every capital, and she had got the capitals in, and the two exclamation points, and *all of him*, in fifty-one seconds, in what he happened to know was the middle of a class. He could see her doing it with the phone in her lap and her face perfectly straight for somebody’s benefit and her foot going."
       },
       {
        "t": "p",
@@ -4575,7 +4647,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She went back to the log. “Heard y’all lost a football game.”"
+     "text": "She went back to the log. “Heard you guys lost a football game.”"
     },
     {
      "t": "choice",
@@ -4648,12 +4720,28 @@ CC.registerEpisode({
      "text": "“For real.”"
     },
     {
-     "t": "p",
-     "text": "“Deemed.”"
-    },
-    {
-     "t": "p",
-     "text": "“*Deemed.*” She said it like a word she meant to use on a witness some day. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”"
+     "t": "if",
+     "cond": "f.rulingRead === 'wait'",
+     "then": [
+      {
+       "t": "p",
+       "text": "“Colin says. I haven’t read it. It’s on my mother’s refrigerator.”"
+      },
+      {
+       "t": "p",
+       "text": "She looked at him a second longer for that, as if it were a thing she would have done herself. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”"
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "“Deemed.”"
+      },
+      {
+       "t": "p",
+       "text": "“*Deemed.*” She said it like a word she meant to use on a witness some day. Then the plain thing, in her own voice: “Good. That’s good, Carmel. I’m glad.”"
+      }
+     ]
     },
     {
      "t": "p",
@@ -4682,7 +4770,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“*Bud.*”"
+     "text": "“*There* he is.”"
     },
     {
      "t": "p",
@@ -4738,11 +4826,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had told him she was waiting to be sure. She had told him plainly, more than once, the way she told him the score. And on Friday she had been sure, in a white house at the end of a lane, and it had been her first time with anybody, and the anybody had been him. *I waited for it to be worth it and it was.* He had been inside that for four days, happy, and had hardly stood outside it to look. He looked now. A girl who waits until she is sure, leaning on her elbows to thank a stranger for keeping an eye on how he treated her. She would thank a person for that. She would walk over in the snow to do it."
-    },
-    {
-     "t": "p",
-     "text": "It did not make him feel guilty, exactly. It made him feel like setting his feet. He liked her more this week than last; he could have said so to anyone in this lobby. He wanted, very simply, to be what she thought she had. He wanted there to be nothing for anybody to check."
+     "text": "A girl who waited until she was sure. She had been sure on Friday, for the first time in her life, and about him; and tonight she had walked over in the snow to lean on her elbows and thank a stranger for keeping an eye on how he treated her. He wanted, very simply, for there to be nothing for anybody to check."
     },
     {
      "t": "p",
@@ -5150,7 +5234,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was not long. It came down on the line, in chalk, and sat there."
+     "text": "It was not long. It came down on the tape and sat there."
     },
     {
      "t": "p",
@@ -5195,7 +5279,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "It cost him something, and nobody in the gym could have said what. Two behind Pratt, the outside hitter took Wes’s hand in turn and looked at his face while he did it, the way he had looked at him all night, and found nothing there to look at. Nothing had happened. That was what there was to see."
+         "text": "Two behind Pratt, the outside hitter took Wes’s hand in turn and looked at his face while he did it, the way he had looked at him all night, and found nothing there to look at. Nothing had happened. That was what there was to see."
         }
        ]
       },
@@ -5800,7 +5884,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She saw them see her, and waved harder. Somebody at the table, Lincoln by the shape of him, was holding the back of her chair with both hands and looking at the ceiling as if to ask it for patience. Wes lifted a hand to her through the glass. She had stood on a chair in a building full of people to show him where to sit, the way she did everything, all of her and out loud. He meant to be worth that. He held the door for Owen."
+     "text": "She saw them see her, and waved harder. Somebody at the table, Lincoln by the shape of him, was holding the back of her chair with both hands and looking at the ceiling as if to ask it for patience. Wes lifted a hand to her through the glass. She had stood on a chair in a building full of people to show him where to sit, the way she did everything, all of her and out loud. He held the door for Owen."
     }
    ],
    "next": "union_nine"
@@ -6312,7 +6396,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "He stood where he was. He was wrong too, and he could see where. He had gone formal when he ought to have gone plain. He had meant to be good to her and had been correct at her instead, in front of her friends, and then again on the steps. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice."
+       "text": "He stood where he was. *I would rather you did not.* He heard it again when she was about forty yards off, by the bus shelter, in his own voice, with the collar and tie on it. He had meant to be good to her. It was too far to say anything across without raising his voice, and he did not raise his voice."
       }
      ],
      "else": [
@@ -6322,13 +6406,13 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "He stood where he was. He was wrong too, and he could see where. He had meant to be good to her, and what he had done was sit and be agreeable while she went on, and hand her the bill afterward. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice."
+         "text": "He stood where he was. He had meant to be good to her, and he had sat and been agreeable while she went on, and handed her the bill afterward, on the steps. She was about forty yards off by then, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice."
         }
        ],
        "else": [
         {
          "t": "p",
-         "text": "He stood where he was. He was wrong too, and he could see where. He had meant not to say a thing badly, and so he had said nothing, and left her standing there with her hand on her wrist. He saw it when she was about forty yards off, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice."
+         "text": "He stood where he was. He had meant not to say a thing badly, and so he had said nothing, and left her standing there with her hand on her own wrist. She was about forty yards off by then, by the bus shelter. It was too far to say anything across without raising his voice, and he did not raise his voice."
         }
        ]
       }
@@ -6498,7 +6582,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He sat on his own bed. He had slept at Teter on Sunday and Monday and Tuesday, and before that there had been Friday, a room in Brown County with the sleet going past the window, and a girl who had decided, weeks ahead and on her own, that the first person would be him. He had been thinking about that since a pew on Sunday. He had meant, since the pew, to be someone who deserved having been chosen like that. He still meant it. It had lasted until about twenty past twelve today in its first form, and he did not yet know what its second form was."
+     "text": "He sat on his own bed. He had slept at Teter on Sunday and Monday and Tuesday, and before that there had been Friday, a room in Brown County with the sleet going past the window, and a girl who had decided, weeks ahead and on her own, that the first person would be him. He had meant, since the pew, to deserve having been chosen like that. He still meant it. Meaning it had not kept him from getting it wrong at twenty past twelve, and he did not know what it was supposed to look like instead."
     },
     {
      "t": "p",
@@ -6506,7 +6590,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was the first night since Sunday that he would sleep in his own bed, and the first night ever, since the flip cup, that it was not because of a plan."
+     "text": "It was the first night in four that he would sleep in his own bed, and the first night since the flip cup that they were apart without either of them having planned it."
     }
    ],
    "next": "desk_plain"
@@ -6713,7 +6797,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“The desk knows that it was. That is why the observation is one sentence and not a column.” She did not hurry it. “Gentle and plain are different instruments. He reached for the one he keeps polished. She cannot hear the care in it. Nobody can, from the outside. It sounds like a door being closed quietly, and one would rather it were slammed.”"
+         "text": "“The desk knows that it was. That is why the observation is one sentence and not a column.”"
         },
         {
          "t": "p",

@@ -17,7 +17,7 @@ PART('arnett_game', {
   blocks: [
     { t: 'p', text: "There were two televisions. One was in the front room, in an oak cabinet with the family’s school pictures along the top of it, five to a row. The other was the set on the workbench in the pole barn. That one was for the smokers, and for Travis’s friends, who had come in three trucks and brought their own chairs. A path had been trodden between the two across the gravel, and people went back and forth along it with plates." },
     { t: 'p', text: "There were about thirty in the house. Rick had the ottoman. He had watched every game from it since the couch filled up with sons, Kelsey said. He sat on it now three feet from the screen, with his elbows on his knees and a cup in both hands, like a man at a fire. Tyler and Cody had the couch. Wes had been put at the end of it by Pam, who had pointed. Travis stood in the kitchen doorway with his arm in against his ribs. Mamaw Jean had the one good chair, and a blanket over her knees, and a rule: nobody swore before halftime." },
-    { t: 'p', text: "Kelsey was on the floor between Wes’s knees, in the jersey, with her back against the couch and the back of her head against his leg. She was calling the game. She called the coin toss. She called a commercial with a baby in it and gave it a six. Peyton was asleep by the cabinet on a towel that somebody’s brother-in-law had brought as a joke. It was black and gold. He had not been told." },
+    { t: 'p', text: "Kelsey was on the floor between Wes’s knees, in the jersey, with her back against the couch and the back of her head against his leg. She was calling the game. She called the coin toss. She called a commercial with a baby in it and gave it a six. She had five dollars on the game with Lindsay, in marker, on the whiteboard on the refrigerator, under ARNETT V. ARNETT. Lindsay had taken the other team, on the principle that somebody in the family had to be an adult, and nobody had forgiven her. Peyton was asleep by the cabinet on a towel that somebody’s brother-in-law had brought as a joke. It was black and gold. He had not been told." },
     { t: 'p', text: "“Arnett is looking at this offensive line,” she said, in the low smooth voice, “and Arnett likes what she sees. These are large men. These men have eaten.” The commercials were watched too, in full, and judged aloud, and the judging was by acclamation. A talking animal got a nine from the couch. A car got nothing. Mamaw Jean gave a four to a man in his underwear and said that she was being generous." },
     { t: 'p', text: "“Say Peyton and nod,” Travis said, from the doorway, to nobody. Then he asked Wes three things about the season. He asked them one after another, flatly, like a man checking a level in three places." },
     { t: 'p', text: "Wes had read up. He answered the three of them, correctly, and added nothing." },
@@ -70,6 +70,8 @@ PART('arnett_game', {
     { t: 'p', text: "It went a little way, along the ground, and the wrong men were running at it. The room understood before the announcers had finished saying what it was. There was a pile, and it took a long time to come apart, and when it had the ball belonged to the men in white." },
     { t: 'p', text: "Nobody spoke. Travis had come one step in from the doorway." },
     { t: 'p', text: "“Well,” Mamaw Jean said, “that’s not *nice.*”" },
+    { t: 'p', text: "“It’s legal,” said Cody, from the couch. He wrote tickets for a living. “I looked it up once.”" },
+    { t: 'p', text: "“It’s still not nice,” said Mamaw Jean." },
     { t: 'p', text: "The phone lit on the cushion." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Query: what is an onside kick and why has the room stopped breathing." },
@@ -145,6 +147,7 @@ PART('arnett_game', {
     { t: 'p', text: "“*Nineteen and oh* in my *heart,*” she said, to the room, with her voice gone to pieces." },
     { t: 'p', text: "“Fourteen and two,” Tyler said. He did not turn his head." },
     { t: 'p', text: "She threw a pillow at the back of it. It hit. It was the only thing Tyler had said to the room all night that was not about the defense, and he took the pillow and put it behind his own back and kept it." },
+    { t: 'p', text: "Lindsay did not say anything. She only held out her hand, low, palm up. Kelsey looked at it. Then she got a five out of her shoe, folded very small, and put it there. “Arnett pays her debts,” she said, thickly. “Arnett is not *happy* about it.” Mamaw Jean reached over, took the five out of Lindsay’s hand, and put it in her own purse, and that was the end of it." },
     { t: 'p', text: "The room began to come apart, slowly, as a room does after a service. Pam was already wrapping. It was what she did about a loss: she tore foil, and she wrote names on it in marker, and nobody was going to leave that house with empty hands either. Travis’s friends came in from the barn in a line with their chairs folded under their arms. Each of them stopped at the ottoman and said something short to the man on it, and Rick nodded at each." },
     { t: 'p', text: "“Next year,” one of them said." },
     { t: 'p', text: "“Next year,” Rick said. It was said as a thing is said in church, and it got the same answer round the room." },
@@ -208,7 +211,7 @@ PART('arnett_game', {
     { t: 'p', text: "“Which was your dad?”" },
     { t: 'p', text: "“Dad’s not in the four. Dad’s the *judge.*” She put her head against the window. “He held the door. Mom told me in the kitchen. She told me *twice.*”" },
     { t: 'p', text: "The road north had nothing on it, and the car had nothing on in it. The fields were blue on either side and the sky had cleared. Before Bargersville she was asleep against the glass, with her mouth a little open and her hand on his knee. It had got there before she went, and it stayed." },
-    { t: 'p', text: "He drove. He was tired, and he was full. He had been all day in a place where people handed him things. He was happy. It was plain, and there was nothing behind it." },
+    { t: 'p', text: "He drove. He was tired, and he was full. He had been all day in a place where people handed him things. He was happy. He drove with the window down an inch to stay awake, and did not turn the radio back on." },
     { t: 'set', fx: { log: "Sun Feb 7. Saints 31, Colts 17. Rick held the door." } }
   ],
   next: 'lot_dateline'

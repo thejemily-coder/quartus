@@ -26,9 +26,9 @@ PART('ribbon_bus', {
     { t: 'card', kind: 'time', text: "Evening" },
     { t: 'p', text: "The lounge on 4 North had the game on, Ohio State at Assembly Hall, and for the first half it had a great deal to say about it. By the second half it had less. By the end it was sixty-nine to fifty-two, at home, the fifth loss running, and the floor, which by every account had stood on the couches on Sunday and hollered at a football game, said nothing at all. Somebody found the remote and put on something with a laugh track, and the laugh track did the laughing for everybody." },
     { t: 'p', text: "He went down the hall to 4N-12. Isaiah was not back yet. No one knocked." },
-    { t: 'p', text: "He sat on his own bed. He had slept at Teter on Sunday and Monday and Tuesday, and before that there had been Friday, a room in Brown County with the sleet going past the window, and a girl who had decided, weeks ahead and on her own, that the first person would be him. He had been thinking about that since a pew on Sunday. He had meant, since the pew, to be someone who deserved having been chosen like that. He still meant it. It had lasted until about twenty past twelve today in its first form, and he did not yet know what its second form was." },
+    { t: 'p', text: "He sat on his own bed. He had slept at Teter on Sunday and Monday and Tuesday, and before that there had been Friday, a room in Brown County with the sleet going past the window, and a girl who had decided, weeks ahead and on her own, that the first person would be him. He had meant, since the pew, to deserve having been chosen like that. He still meant it. Meaning it had not kept him from getting it wrong at twenty past twelve, and he did not know what it was supposed to look like instead." },
     { t: 'p', text: "The phone was face up on the desk. Nothing came. He did not send anything." },
-    { t: 'p', text: "It was the first night since Sunday that he would sleep in his own bed, and the first night ever, since the flip cup, that it was not because of a plan." }
+    { t: 'p', text: "It was the first night in four that he would sleep in his own bed, and the first night since the flip cup that they were apart without either of them having planned it." }
   ],
   next: 'desk_plain'
 });

@@ -55,7 +55,7 @@ PART('arnett_pew', {
     { t: 'p', text: "The small woman in the gray coat had arrived at Wes’s elbow and taken it. She did not ask. She was eighty or near it, and she held his arm as she would have held a rail." },
     { t: 'p', text: "“This is Mamaw,” Kelsey said. “Mamaw, this is—”" },
     { t: 'p', text: "“I know who it is. Somebody young ought to be useful.” Mamaw Jean turned him toward the door. He held it for her. She went through under his arm, and on the way she looked at the back of his shirt, the whole of it, from the yoke to the tail, and said nothing at all. He understood that he had passed." },
-    { t: 'p', text: "“Thank you!” Kelsey said, behind him. She said it to the usher, who gave her a bulletin, and to the door, and, going by it in the vestibule, to the radiator." },
+    { t: 'p', text: "“Thank you!” Kelsey said, behind him. She said it to the usher, who gave her a bulletin." },
 
     { t: 'p', text: "It was the third pew on the left. Nobody else had sat in it, though the church was filling. Rick took the aisle, and then Pam, and then Mamaw Jean, who put Wes down beside her by the elbow. Kelsey was on his other side. Beyond Kelsey there was a space, and nobody remarked on the space." },
     { t: 'p', text: "He looked about him. It was a plain church, with white walls and tall clear windows, and the snow lit it from outside. For this one Sunday a Colts flag stood on a stand beside the pulpit, a little apart from the other two. Along the altar rail the youth group had stacked its cans for the food pantry in a pyramid. It leaned at one corner, where somebody’s little brother had already tested it." },
@@ -75,7 +75,7 @@ PART('arnett_pew', {
       { tag: 'Follow', text: "Hold the hymnal and follow her finger.",
         fx: { flag: { pewHymn: 'held' } },
         blocks: [
-          { t: 'p', text: "He took the book back from her and held it for both of them. She put her finger under the first word and ran it along the line as she sang. She kept it a little ahead of the tune, so that a person who was lost could find the place. She would do exactly that in a year or two, for somebody eight years old." },
+          { t: 'p', text: "He took the book back from her and held it for both of them. She put her finger under the first word and ran it along the line as she sang. She kept it a little ahead of the tune, so that a person who was lost could find the place." },
           { t: 'p', text: "He did not sing. He read every word of it, a word at a time, behind her finger. There were four verses. He had not read anything so carefully since the Purvis letter." }
         ] },
       { tag: 'Watch', text: "Watch her sing.",
@@ -91,7 +91,7 @@ PART('arnett_pew', {
     { t: 'p', text: "He thought of a racquetball court, and a front wall that gave a person’s words back a quarter second late. *You’re a better guy than you’re bein’.* He had asked what better would look like. Dani had thought about it all one day and had not had it." },
     { t: 'p', text: "He thought he had one piece of it. It looked like being the person this pew took him for. He decided that he would be. It was not a heavy thought. It was more like setting his feet. He liked her more this week than he had the week before, and he wanted to be good to her, and he meant to be. The wanting was not complicated." },
     { t: 'p', text: "The hymn ended, and the pew sat down together. The word went over in him once more, by itself, *better,* and for the length of it the voice that had it was a different voice, on a stair, saying that he had made something better. Then Mamaw Jean’s hand came down on his, on the cushion, and patted it twice, for no reason that he could find, and the organ started again, and he stood." },
-    { t: 'p', text: "She did not take the hand away afterward. She kept it through the doxology and through the benediction, small and cold and dry, with a wedding ring worn thin as wire. He let it stay. Kelsey looked down past him and saw it, and looked at the front of the church again with her whole face shut tight." },
+    { t: 'p', text: "She did not take the hand away afterward. She kept it through the doxology and through the benediction, small and cold and dry, with a wedding ring worn thin as wire. He let it stay. Kelsey looked down past him and saw it, and looked at the front of the church again with her whole face held very still, the way she held it when she did not mean to cry in church." },
     { t: 'p', text: "The steps were full of coats and breath. A woman said, “This is the one with the dustpan,” and went on down to her car. The boy in the letter jacket had gone out by the side door before the postlude was done." },
     { t: 'if', cond: "f.pewHymn === 'sang'", then: [
       { t: 'p', text: "Pam was buttoning Mamaw’s coat at the neck. “You sang,” she said, to him, without looking up from the button." },

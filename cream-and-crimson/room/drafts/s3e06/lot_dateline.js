@@ -21,7 +21,7 @@ PART('lot_dateline', {
     { t: 'p', text: "“Tell her we lost. Tell her your girlfriend’s in mourning and requires a witness.” She found the door handle with her elbow. “I’m going up to evict Bree. It’s in the treaty. Thirty seconds, then she has to go.”" },
     { t: 'p', text: "She leaned over both plates and kissed him. She tasted of ham and sleep. Then she was out in fourteen degrees in a Manning jersey with her coat open, and she shut the door with her hip." },
     { t: 'p', text: "“Thank you,” she told it, through the glass." },
-    { t: 'p', text: "She went up the walk on the crust with the plates held level. The door of Teter got thanked too. He saw her say it." },
+    { t: 'p', text: "She went up the walk on the crust with the plates held level." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: '11:50 PM' }
     ] },
@@ -54,7 +54,7 @@ PART('lot_dateline', {
     { t: 'p', text: "“It thought so.”" },
     { t: 'p', text: "The heater ticked. He had a message to deliver, and he delivered it." },
     { t: 'p', text: "“One item from the field. The third party sends word that she is in mourning.”" },
-    { t: 'p', text: "“The desk sends its condolences to Miss Arnett. It has been informed that it also lives here.”" },
+    { t: 'p', text: "“The desk sends its condolences to Miss Arnett. It has been reminded that it lives here now too.”" },
     { t: 'p', text: "“I’ll pass it up.”" },
     { t: 'p', text: "“Do. And one for the examiners, since the correspondent has the list in his head and no light to read by.”" },
     { t: 'p', text: "“Nineteen seventy-seven.”" },

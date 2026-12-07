@@ -56,7 +56,7 @@ PART('wildermuth_four', {
     { t: 'p', text: "She went to the line. She pushed one pin back into her hair. She swung once, from the shoulder, underhand, as she always did, and the ball went over and landed in the back corner of the gold side, in a square foot of floor that nobody was standing in." },
     { t: 'p', text: "She did it again. The same square foot." },
     { t: 'p', text: "She served out the set. Nobody on the gold side touched more than two of them, and those two they touched badly. The last one came over slow and high and seemed to hang, and Pratt watched it come and set his feet and let it go, because he was sure it was long." },
-    { t: 'p', text: "It was not long. It came down on the line, in chalk, and sat there." },
+    { t: 'p', text: "It was not long. It came down on the tape and sat there." },
     { t: 'p', text: "Gary pointed. Teo wrote it in the book, slowly, so it would last." },
     { t: 'card', kind: 'time', text: "11:16 PM" },
     { t: 'p', text: "The two sides made their lines at the net. Kelsey shook every hand and said “Good game” to all six and meant it to five. Ruth Ann shook Pratt’s hand exactly as she shook everybody’s, and went on." },
@@ -67,7 +67,7 @@ PART('wildermuth_four', {
         blocks: [
           { t: 'p', text: "“Good game.”" },
           { t: 'p', text: "The right hand, the bad knuckle, an ordinary grip. A second. Gone. He took the next hand, and the one after that, and said good game to each of them in the same voice." },
-          { t: 'p', text: "It cost him something, and nobody in the gym could have said what. Two behind Pratt, the outside hitter took Wes’s hand in turn and looked at his face while he did it, the way he had looked at him all night, and found nothing there to look at. Nothing had happened. That was what there was to see." }
+          { t: 'p', text: "Two behind Pratt, the outside hitter took Wes’s hand in turn and looked at his face while he did it, the way he had looked at him all night, and found nothing there to look at. Nothing had happened. That was what there was to see." }
         ] },
       { tag: 'Cold', text: "Skip him.",
         fx: { flag: { prattLine: 'skipped' }, log: "Skipped Pratt in the handshake line." },
