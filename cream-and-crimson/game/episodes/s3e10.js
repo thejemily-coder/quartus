@@ -2342,7 +2342,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Reid turned round in his chair with his whole face lit. “Told you he’d make it.”"
+     "text": "Reid turned round in his chair with his whole face lit. “Told you Sean would make it.”"
     },
     {
      "t": "p",
@@ -2350,7 +2350,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Hello again.”"
+     "text": "“Hello again, Sean.”"
     },
     {
      "t": "p",
