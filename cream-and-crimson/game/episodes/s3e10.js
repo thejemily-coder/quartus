@@ -2342,19 +2342,19 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Reid turned round in his chair with his whole face lit. “My brother. You’ll like him, he’s a riot.”"
+     "text": "Reid turned round in his chair with his whole face lit. “Told you he’d make it.”"
     },
     {
      "t": "p",
-     "text": "Caroline stood, because one stands, and gave him her hand."
+     "text": "Caroline stood, because one stands, and gave him her cheek and then her hand, the way she had at the tailgate in October and every time since."
     },
     {
      "t": "p",
-     "text": "“How do you do.”"
+     "text": "“Hello again.”"
     },
     {
      "t": "p",
-     "text": "It was flawless. He kept the hand a while and told the table she was too good for the kid. Reid agreed loudest."
+     "text": "It was flawless. He kissed the cheek, kept the hand a while, and told the table she was too good for the kid, which he had told other tables. Reid agreed loudest."
     },
     {
      "t": "p",
