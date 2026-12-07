@@ -1,0 +1,804 @@
+# Canon save after S3E06 (read from the shared DB, saves/canon, version 1)
+
+Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07, s1e08, s1e09, s1e10, s2e01, s2e02, s2e03, s2e04, s2e05, s2e06, s2e07, s2e08, s3e01, s3e02, s3e03, s3e04, s3e05, s3e06
+
+## S3E06 choices (in order)
+- `e6m1_iron` (cold_open) option 1 [Evidence]: Send a photo of the shirt on the towel.  — log: None
+- `e6m2_voice` (arnett_pew) option 0 [Joke]: Answer in the announcer’s voice.  — log: None
+- `e6c1_hymnal` (arnett_pew) option 0 [Sing]: Sing.  — log: None
+- `e6m3_campaign` (arnett_house) option 0 [Let her]: Let Lindsay campaign.  — log: None
+- `e6c2_father` (arnett_house) option 2 [Truth]: “He’s a surgeon. He builds birdhouses. He’s prouder of the birdhouses.”  — log: None
+- `e6c3_bullpen` (arnett_house) option 0 [Catch]: Take the mitt.  — log: None
+- `e6c4_plates` (arnett_house) option 1 [Joke]: “You’d have found a parking ticket.”  — log: None
+- `e6m4_tyler` (arnett_house) option 0 [Try]: Try him once.  — log: None
+- `e6m5_brody` (arnett_house) option 0 [Carry]: The leg stays.  — log: None
+- `e6m6_teddy` (arnett_game) option 0 [Take it]: Take Teddy’s call himself.  — log: None
+- `e6c5_rick` (arnett_game) option 0 [Stay]: Stand there and say nothing.  — log: None
+- `e6c6_field` (arnett_game) option 0 [Dateline]: The dateline, the score, the mother.  — log: None
+- `e6c7_still` (teter_jersey) option 0 [Truth]: “I’m going to be. I thought about it in your pew.”  — log: None
+- `e6m7_number` (monday_floor) option 2 [Honest]: “17”  — log: None
+- `e6c8_owen` (reid_owen) option 0 [Truth]: “He’s okay. He’s got his reasons. Ask him.”  — log: Mon Feb 8. Reid asked about Owen. I didn’t say.
+- `e6c9_ruling` (ruling_noon) option 0 [Trust]: “Read it to me.”  — log: Tue Feb 9. Columbus ruled. Deemed.
+- `e6m9_nineteenth` (pledge_back) option 0 [Plain]: “I want it.”  — log: None
+- `e6m10_hat` (pledge_back) option 2 [Stuck]: Work the one out of the band.  — log: Tue Feb 9. A pledge again as of dinner. The hat gave me Cicero.
+- `e6m8_region` (desk_tuesday) option 0 [Plain]: “The whole state.”  — log: None
+- `e6c10_checking` (desk_tuesday) option 1 [Resolve]: “I’m going to be better to her. I mean it.”  — log: Told Dani he means to be better to her.
+- `e6c11_line` (wildermuth_four) option 2 [Hard]: Shake it and hold it one beat.  — log: Held Pratt’s hand a beat too long.
+- `e6c12_where` (wildermuth_four) option 0 [Truth]: “I get mad.”  — log: Told her he gets mad.
+- `e6m11_forearms` (wildermuth_four) option 0 [Ask]: “Are you all right?”  — log: None
+- `e6c13_pitch` (owen_walk) option 0 [Honest]: “We drink. Nobody gets carried anywhere. That’s the whole difference and it’s the only one that matters.”  — log: Wed Feb 10. Told Owen it’s there. He didn’t say.
+- `e6c14_bit` (union_bit) option 0 [Say it]: “I would rather you did not do that one.”  — log: None
+- `e6m12_filed` (desk_plain) option 0 [File it]: Tell her about the fight.  — log: Wed Feb 10. The desk said go and be plain.
+- (event) {"ep": "s3e06", "ended": true, "summary": "Sunday a white shirt, a third pew, a house that handed you things, and a football game the whole state had to sit through. Monday a number and a coffee from across the street. Tuesday a letter from Columbus, a bag of donuts at a front desk, and a ball hit at the smallest player in the gym. Wednesday nine minutes at a table, a bit, and some steps."}
+
+## Stats (end of S3E06; S3 caps: romance 30, others 20, wes.want -12..+12)
+- backWay: 4
+- brandi.read: 2
+- brick.interest: 8
+- calls.count: 31 (was 27)
+- cameBack: 1
+- caroline.bond: 18
+- caroline.jealous: 11
+- caroline.ledger: 3
+- caroline.paid: 3
+- caroline.seen: 1
+- caroline.tension: 17
+- caroline.trust: 17
+- case.owen: 15
+- cole.thaw: 9
+- colin.bond: 12
+- dani.anger: 6 (was 5)
+- dani.bond: 11
+- dani.trust: 17
+- drew.bond: 3
+- fatherSon: 13 (was 12)
+- hannah.bond: 14
+- hannah.line: 14
+- isaiah.bond: 11
+- julie.trust: 2
+- kelsey.bond: 17 (was 16)
+- kelsey.family: 6 (was 2)
+- kelsey.ledger: 6 (was 5)
+- kelsey.trust: 13
+- lambda.standing: 9
+- lincoln.bond: 15
+- lot.odds: 7
+- nora.trust: 11
+- otr.played: 6
+- owen.trust: 10 (was 9)
+- pastIt: 1
+- ray.respect: 3
+- reid.radar: 7
+- ruthann.bond: 12
+- strickland.grudge: 13
+- sully.bond: 15
+- tack.bond: 14
+- tanner.bond: 5
+- teo.bond: 8
+- wes.asks: 24
+- wes.belief: 3
+- wes.exposure: 12 (was 13)
+- wes.grades: 7
+- wes.politics: 1
+- wes.rep: 3
+- wes.temper: 3 (was 2)
+- wes.temperFloor: 2
+- wes.want: 11 (was 10)
+- whitney.interest: 8
+
+## Flags
+- abeyance: true
+- admitted: true
+- afterPurvis: "again"
+- album: "truth"
+- announcerAns: "voice" (NEW)
+- arrearsCured: true
+- ask10: "afraid"
+- askDate: "hers"
+- askedRuthAnn: true
+- asleep: "minute"
+- auntBow: "bow"
+- backfire: "job"
+- bankGuy: "told"
+- bankOpener: "roof"
+- barn: "took"
+- basementAfter: "hers"
+- bday19: "print"
+- bdayName: "caroline"
+- bdayProtocol: "dinner"
+- benchTip: true
+- bernieRefused: true
+- bernieSawTanner: 2
+- bidDay: true
+- binderStood: "beside"
+- bitHow: "said" (NEW)
+- blogComment: true
+- board: "wes"
+- bookClub: "book"
+- bowTie: "wes"
+- breakTold: "plain"
+- breeCar: true
+- breeTreaty: "maam"
+- brick: "used"
+- brick2007Told: true
+- brickAfter: "said"
+- brickBlown: true
+- brickDouble: true
+- brickMonday: true
+- brickOwn: "him"
+- brickSawSmile: false
+- brickSteer: true
+- brickStood: "spoke"
+- brodyLeg: "stays" (NEW)
+- bulbBought: true
+- bulbIn: true
+- bullpen: "caught" (NEW)
+- burnerSeen: true
+- button: true
+- byline: "joke"
+- call25: "year"
+- callRoutine: "tomorrow"
+- calledAtThree: true
+- callsHow: "lot"
+- callsKnown: true
+- callsNightly: true
+- callsWhere: "hall"
+- camryLine: "okay"
+- camryWed: "in"
+- card: "read"
+- cardAsk: "asked"
+- carmelRule: true
+- carolineHeardLibrary: true
+- carolineKnowsBridge: true
+- carolineKnowsDebt: true
+- carolineKnowsGone: true
+- carolineKnowsKincaidMoney: true
+- causeway: "answer"
+- chapter: "said"
+- chicago: "her"
+- citationNeeded: true
+- clasp: "offered"
+- clinicLine: "quiet"
+- clip141: true
+- cole: "listened"
+- coleAccount: true
+- coleAskWhere: "gym"
+- coleAsked: true
+- coleCover: "lie"
+- coleDeck: "why"
+- coleSaid: "twice"
+- coleSent: true
+- coleShovel: true
+- coleTwice: "said"
+- coleWait: "waited"
+- coleWarned: true
+- colin: "yard"
+- colin2007Disclosed: true
+- colinAsk: "sealed"
+- colinFirst: "left"
+- colinKnowsJRD: true
+- colinKnowsJune: true
+- colinToldJanuary: true
+- commaMoved: true
+- commons: "against"
+- connor: "truth"
+- connorGood: "said"
+- connorKnows14: true
+- consultRoom: true
+- controller: "play"
+- corrReply: "noted"
+- corrReply2: "smug"
+- correction12_15: true
+- correction12_18: true
+- counsel: "first"
+- count: "asked"
+- courtToldCaroline: "told"
+- crack: "let"
+- ctrlBack: "took"
+- curb: "quiet"
+- curbSeen: true
+- dadCall: true
+- daniAfterK: "better" (NEW)
+- daniBreakTalk: "funny"
+- daniCanStay: true
+- daniCanStayTold: true
+- daniCrowned: true
+- daniCrux: "sit"
+- daniDefined: "yes"
+- daniDraft: "kept"
+- daniEditHow: "decent"
+- daniEdited: true
+- daniExchange: "function"
+- daniFightTold: "told"
+- daniHasCopy: true
+- daniIndicted: true
+- daniJan: "joke"
+- daniKept: true
+- daniKnowsDoorway: true
+- daniKnowsEdit: true
+- daniKnowsHour: true
+- daniKnowsName: true
+- daniKnowsPrint: true
+- daniKnowsZetaKnows: true
+- daniLaughTold: true
+- daniMahler: "door"
+- daniMetK: true
+- daniMinute: true
+- daniName: "withyou"
+- daniNeedsMinute: true
+- daniOffer: "all"
+- daniOkay: "one"
+- daniOne: "never"
+- daniReadLine: true
+- daniSaid: true
+- daniSawLot: true
+- daniSawThu: true
+- daniSawWatch: true
+- daniSmelledCoat: true
+- daniTellHow: "plain"
+- daniTold9: "all"
+- daniTuesday: true
+- daniVoice: "kept"
+- daniWrittenUp: true
+- daniXmas: "nora"
+- dayWalk: "talk"
+- deanOpened: true
+- debate: "forces"
+- declForm: "pocket"
+- den: "talk"
+- denny: "invited"
+- dennyCalled: true
+- deskAm: "receipt"
+- deskAskedName: true
+- deskFight: "told" (NEW)
+- deskLikes: "noted"
+- deskNameSeen: true
+- deskOpen: true
+- deskOwned: true
+- deskRangTwice: true
+- deskReopen: true
+- deskSun: "quit"
+- digServer: "asked"
+- digVote: "dig"
+- dinerRead: "nobody"
+- dinnerLecture: "cicero" (NEW)
+- dock: "buckle"
+- dockWhy: "kinder"
+- doors: "took"
+- draft: "stood"
+- draft2: "owen"
+- draftOffered: true
+- draper: "hat"
+- drew: "defended"
+- drewSuspected: true
+- drewTold2007: true
+- dunn: "exact"
+- e3cole: "nod"
+- e3door: "followed"
+- e3kyle: "steered"
+- e3q: "leak"
+- e4q: "wrong"
+- e5desk: "owned"
+- e5hour: "okay"
+- e5lineup: "covered"
+- e5tag: "commented"
+- e6thursday: "covered"
+- eatReply: "mostly"
+- echoRoom: "asked"
+- ellen: "all"
+- ellenCareful: "notback"
+- ellenK: "room"
+- ellenKnowsK: true
+- else: "owned"
+- emailRead: true
+- emailSent: true
+- embargo: true
+- enteredHow: "twice"
+- everyDoor: true
+- examSendoff: "unkind"
+- eyes: "said"
+- false: "stood"
+- fbOfficial: true
+- fbOfficialK: true
+- fieldReport: "dateline" (NEW)
+- fifthRanOwen: true
+- fight: "her"
+- filed: "text"
+- firstCall: "wes"
+- firstCorrectionText: true
+- firstFiled: "corr"
+- firstReport: "owen"
+- firstServe: "over"
+- firstTouch: true
+- fish: "let"
+- fishTold: true
+- five: "his"
+- floorHasLink: true
+- forestSigned: true
+- fortHood: "followed"
+- fourth2: "asked"
+- frame19Given: true
+- fri: "on"
+- fridayFiled: "road"
+- fridayHead: "said"
+- frontDoor: true
+- giftBulb: true
+- giftCard: true
+- graham: "vouch"
+- grahamKnowsJim: true
+- greenSticker: true
+- guestBook: "names"
+- gwen: true
+- gyro: "told"
+- haitiBoard: "trevor"
+- haitiText: "gave"
+- half: "paid"
+- hallFive: "two"
+- handCount: "source"
+- handHurt: "cut"
+- hannah10: "asked"
+- hannahCount: 4
+- hannahDifferent: "saturday"
+- hannahNews: "asked"
+- hannahNumbers: "mondays"
+- hannahRelapse: true
+- hannahReview: "cleared"
+- hannahSentence: "mouths"
+- hannahSingle: true
+- hannahText: "home"
+- hannahTold: "weird"
+- hasDesk: true
+- hasSweatshirt: true
+- heardGoose: true
+- herMinute: "kept"
+- historyBanter: true
+- horseBack: "dry"
+- hotdog: true
+- hour: "told"
+- houseKnowsSource: true
+- hutchKnown: true
+- hutchToldCaroline: true
+- hysteria: "stands"
+- iceOffer: "plain"
+- icebox: true
+- icu: "alone"
+- idsAsk: "asked"
+- immy: "yes"
+- immyBook: true
+- immyJan: "fight"
+- immyLast: "phoned"
+- immyNYE: "fight"
+- immyNumber: true
+- immyRead: "fights"
+- immyReply: "both"
+- immyS3: 1
+- immySaid: "like"
+- immyShow: "you"
+- immyXmas: "history"
+- incident.tier: "B"
+- indict: "asked"
+- initWatched: "stayed"
+- inside: "clear"
+- insurerNotified: true
+- interval: "standing"
+- invite: "said"
+- ironReply: "photo" (NEW)
+- isaiah.heart: "asked"
+- isaiahAsked: "happened"
+- isaiahCleared: true
+- isaiahDiscuss: "wait"
+- isaiahFri: "counted"
+- isaiahLook: "watching"
+- isaiahMinutes: true
+- isaiahRestricted: true
+- isaiahYes: true
+- iupdClosed: true
+- jacRumor: true
+- jacTip: true
+- jackass: "history"
+- jacket: "napoleon"
+- jacketCorrection: true
+- jealousToo: true
+- jerseyNum: "8"
+- jewelry: "fit"
+- jim1979: "held"
+- jimCall: "fact"
+- jimHypo: "treated"
+- jimKnowsHeart: true
+- jimKnowsLetter: true
+- jimStatement: "dontknow"
+- jimTank: true
+- jimTeach: "route"
+- jimmyCovered: true
+- jimmySaw: true
+- jimmySawCoat: true
+- joke: "stepped"
+- jrdAsked: true
+- jrdLetter: true
+- jrdTraced: true
+- juicePage: true
+- julie: "all"
+- julieNumber: true
+- june: "owned"
+- juneKnown: true
+- justNow: "illinois"
+- kAfter: "sunday"
+- kAskedBe: "form"
+- kAskedTwice: "historian"
+- kExclusive: true
+- kFight: true (NEW)
+- kFirst: true
+- kFirstText: "fifteen"
+- kFriendedC: true
+- kGame: "flipcup"
+- kKiss: true
+- kKnowsDani: true
+- kKnowsForm: true
+- kKnowsHannah: true
+- kMet: true
+- kMetCaroline: true
+- kMorning: "score"
+- kPace: "good"
+- kRematch: "played"
+- kRight: "am"
+- kRules: "liked"
+- kSawField: true (NEW)
+- kSignedBinder: true
+- kStill: "pew" (NEW)
+- kStopWho: "named"
+- kSuperText: "miami"
+- kSure: "too"
+- kThankedDani: true (NEW)
+- kToldCleared: true (NEW)
+- kToldDani: true
+- kToldHannah: true
+- kWord: "captain"
+- kWordText: "captain"
+- kWorthIt: true
+- kasiaAudra: true
+- kaylee: "stayed"
+- kelley: "seminar"
+- kincaidInvests: true
+- kitchenSide: "maggie"
+- knows2007Bench: true
+- knowsBlog: true
+- knowsBrick: true
+- knowsRuleOne: true
+- kristenDock: "know"
+- last212: "own"
+- lastCall: "dry"
+- lastFiled: "text"
+- lastTime: true
+- lastWord: "yet"
+- lavalier: true
+- lavalierSeen: true
+- leak: "history"
+- leakKnown: "half"
+- ledger: "code"
+- letterJim: "told"
+- letterOpened: "kitchen"
+- lincExchange: "second"
+- lincInvoice: "signed"
+- lincScore: "read"
+- lincoln: "asked"
+- lincolnBox: true
+- lincolnCarmel: "ellen"
+- lincolnGift: true
+- lincolnXmas: "nora"
+- lindsayCampaign: "let" (NEW)
+- lindsayLast: "keepup"
+- lindsayTrim: "yes"
+- lindsayVet: true
+- line: "straight"
+- lions: true
+- lot: "on"
+- lotFight: true
+- lowellFeb: "sir"
+- lunch: true
+- mass: "hand"
+- metArnetts: true (NEW)
+- meterSmile: "game"
+- mia: "small"
+- midnight: "caroline"
+- midterm: "forces"
+- minuteWhy: "said"
+- minutesCard: true
+- monFour: true
+- monRecord: "lincoln"
+- monWhere: "house"
+- morrowBack: "renewed"
+- motherSecond: true
+- movedHole: true
+- nameGiven: "once"
+- naveenKnowsSender: true
+- nikon: "jim"
+- nikonCard: "safe"
+- nine: "no"
+- nine2: "own"
+- nineEllen: true
+- noContact: "kept"
+- nobel: "ten"
+- nora: "introduced"
+- nora10: "asked"
+- nora8: "asked"
+- nora9: "truth"
+- noraAnswer: "said"
+- noraAsk: "can"
+- noraAskAgain: true
+- noraBid: "yes"
+- noraChicago: "truth"
+- noraDani: "kept"
+- noraFrame19: true
+- noraHannahQ: "fact"
+- noraHasNumber: true
+- noraMess: "wont"
+- noraReply: "told"
+- noraRingtoneKept: true
+- noraSawHannah: true
+- noraSummer: true
+- noraWhoK: "franklin"
+- notHappy: true
+- notTonight: true
+- notYet: true
+- notebook: "closed"
+- numFeb1: "1"
+- numFeb8: "17" (NEW)
+- numMon: "0"
+- numSent: "1812"
+- numWed: "2"
+- numberKept: true
+- numbers: "told"
+- numbersSwapped: true
+- numbersTold: "now"
+- nye: "brandts"
+- nyeHannah: "kiss"
+- offer: "no"
+- official: "yes"
+- okafor: "asked"
+- okaforDue: "11/23"
+- okaforMet: true
+- opening: "early"
+- oslo: "answered"
+- outletNamed: true
+- owen: "room"
+- owen10: "notyet"
+- owen11: "yes"
+- owenAsk: "cost"
+- owenJan: true
+- owenJanuary: true
+- owenPitch: "honest" (NEW)
+- owenPromise: true
+- owenQuit: true
+- owenReply: "asking"
+- owenSteps: "back"
+- owenTerms: true
+- owenTold: "asked"
+- pad1218: true
+- pad125: true
+- page.road: "PRESS"
+- page41Shown: true
+- pageGone: true
+- paper: "upright"
+- pewHymn: "sang" (NEW)
+- pewStand: "between"
+- plans: "all"
+- platesJoke: "ticket" (NEW)
+- pledgeAns: "want" (NEW)
+- pledgeBack: true (NEW)
+- pokerNight: true
+- porch: "debt"
+- porchCall: "lights"
+- porchHands: "shovel"
+- porchSat: "told"
+- post: "door"
+- postRan: true
+- postSeen: "closed"
+- postcardBought: true
+- postcardSigned: true
+- prattLine: "held" (NEW)
+- pressGaveBack: true
+- print: "home"
+- publicOptionRight: true
+- pulse: "friend"
+- purvisSigned: true
+- pushback: "boyfriend"
+- pyle: "door"
+- q8: "why"
+- q9Silence: true
+- questionNine: true
+- quiz2005: "caught"
+- readLot: "desk"
+- rebounds: true
+- refGary: "yelled"
+- reggieLine: "naps"
+- regionReply: "state" (NEW)
+- reidCongrats: "thanks"
+- reidDoor: "side"
+- reidExchange: "yes"
+- reidKeg: "dry"
+- reidLol: "nice"
+- reidNYE: "sent"
+- reidNumber: true
+- reidOwen: "reasons" (NEW)
+- reidReply: "sent"
+- reidStage2: true
+- reidText: "thanks"
+- reidThanks: "owe"
+- reidXmas: "sent"
+- replyLean: "feeney"
+- resolved: "neg"
+- ribbonSeen: true (NEW)
+- rickDad: "birdhouses" (NEW)
+- rickPorch: "silence" (NEW)
+- room25: "plain"
+- roomLook: "brick"
+- roster: "back"
+- rule4: "gap"
+- rule8: "no"
+- rulingIn: true (NEW)
+- rulingRead: "ellen" (NEW)
+- ruthAccounts: true
+- ruthAnnSaw410: true
+- ruthAnnWalk: true
+- ruthForearms: "asked" (NEW)
+- ruthIce: true
+- ruthKnows1215: true
+- ruthLetters: 2
+- ruthNumber: "asked"
+- ruthReply: true
+- ruthRide: true
+- ruthShoes: "ride"
+- saidBrother: "hand"
+- saidHeDid: true
+- saidStairs: true
+- saidWes: true
+- saltedSteps: true
+- sat: "steps"
+- satHand: "kissed"
+- saturnalia: true
+- sawRail: true
+- scarfMatched: true
+- sean: "asked"
+- secondDate: "hall"
+- secondNo: "sent"
+- seenColumn: true
+- seenEntry: "11/14"
+- seminar: true
+- seminarWhy: "watch"
+- senateVote: "both"
+- shirt25: "blue"
+- shore: "abs"
+- sign: "warned"
+- signedIn: true
+- sill: "held"
+- sitWith: "tack"
+- sixAM: "caroline"
+- sliceVow: true
+- slyDog: true
+- slyReply: "laugh"
+- slyWall: "liked"
+- smolensk: "held"
+- snowPhoto: "sent"
+- sorrySaid: true
+- spared: true
+- speech: "asked"
+- stairsSaid: "garrett"
+- statement: "palm"
+- statusBy: "wes"
+- stayedOver: true
+- stmt: "hand"
+- stmt2: "dani"
+- stmtAfter: "source"
+- stmtCorrected: true
+- stmtDunn: "half"
+- stmtKelsey: "call"
+- stopTold: "said"
+- stoppedOthers: true
+- strick: "laughed"
+- strickHurt: "nose"
+- strickSeen1: true
+- strickSeen2: true
+- stricklandKnowsSource: true
+- stricklandKnowsStudyGroup: true
+- stricklandUsedFirstName: true
+- struck: true
+- stubKept: true
+- studyCard: "wk"
+- studyGroup: true
+- sully: "hannah"
+- sullyAnswer: "tomorrow"
+- sullyBack: true
+- sullyBottle: true
+- sullyCall: "wes"
+- sullyDown: true
+- sullyDry: "12/28"
+- sullyHelp: true
+- sullyRoad: "now"
+- sullyWalk: "waited"
+- sunday: "said"
+- sundayQ: "monon"
+- surveyorCard: true
+- sweatshirt: "iupd"
+- table: "chair"
+- tableTold: "plain"
+- tack: "food"
+- tack.food: true
+- tack10: "brick"
+- tackKnowsBrick: true
+- tackKnowsThing: true
+- tackName: "half"
+- tackSawNora: true
+- tackSeeds: "took"
+- tackToward: "won"
+- tanner: "heard"
+- tannerCouch: "play"
+- tannerDoor: "knocked"
+- tannerFirst: true
+- tannerWavering: true
+- teamReport: "roster"
+- teddyColts: "record"
+- teddyHalf: "wes" (NEW)
+- teddyHeardShe: true
+- teddyMon: "took"
+- tell: "problem"
+- tell1: true
+- tellForm: "sourced"
+- teo: "plan"
+- teoContactWes: true
+- teoPledged: true
+- thanksgiving: "carmel"
+- thinksOrKnows: "her"
+- throat: "received"
+- thuRecord: "reid"
+- toldCarolineHannah: "desk"
+- toldCarolineNames: true
+- toldDaniHannah: true
+- toldTeach: true
+- toothBox: "rate"
+- truth: "futon"
+- tueAsks: "form"
+- tuesdayDesk: "hi"
+- two: "noword"
+- tylerTry: "tried" (NEW)
+- unanswered: "sorry"
+- unionLunch: true (NEW)
+- vets: "tell"
+- visitedOwen: true
+- voicemail: "jim"
+- walkCatch: "joke"
+- warsaw: "dad"
+- watchCheck: true
+- watchEnd: "own"
+- watchGiven: "asked"
+- watchHeld: true
+- watchInSaab: true
+- watchReturned: true
+- waxAsked: "asked"
+- wc: "on"
+- wellsInvite: "up"
+- wellsMoved: true
+- wesCorrection: true
+- wesHasCopy: true
+- wesInvoked: true
+- wesOrange: "called"
+- wesTexted: true
+- where: "deal"
+- whereGo: "mad" (NEW)
+- whichCup: "split"
+- whitneyCollared: true
+- whitneyFriend: true
+- whitneyPhoto1984: true
+- whitneyPhoto44: true
+- whitneySaw345: true
+- whitneySawAddress: true
+- whitneySawFifth: true
+- wholeft: "two"
+- withheld: "called"
+- wordSafe: true
+- wrist: "told"
+- wristJob: true
+- wroteBack: "ink"
+- xmasNight: "said"
+- yet: "okay"
+- youlie: "sumner"
+- zetaVisit: true
