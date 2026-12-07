@@ -1151,4 +1151,66 @@ Needle-drops are all pre-date releases to the best of memory (M); "Home" (2009),
   - kelsey.trust holds at 18 through E10 (recommendation).
   - Banneker starts Mon Mar 8 on `isaiahMondays:'yes'`.
 
+### S3.E10 notes (from `s3e10_beats.md`; the beats govern E10 where they differ)
+
+- **S3.E10-1. Title check.** "Coat Hook" matches the S3E09 end card and public shape row 10. The subtitle is "March 1 – 9, 2010". The end card is `END OF SEASON THREE.` with no "Next:".
+- **S3.E10-2. Calls #50-#53; calls.count 53** (a counter, deliberately incremented; §9's "fifty-three calls" holds).
+  - #50 is the pay telephone on the night of Thu Mar 4 (Fri 2:10 AM by the clock; E9's night-of convention).
+  - #51 is Sat 11:45 PM; #52 is Sun (one sentence); #53 is Mon 11:58 PM, carrying the midnight item at 12:00 sharp, Tue Mar 9.
+  - **Ruth Ann's own count is 52;** she does not count #50 ("it was mine").
+- **S3.E10-3. The kitchen telephone, mechanics.**
+  - She does not know his number by heart, so she finds the house in the directory under Fraternities.
+  - **He is at the house because Thursday is Tack's boiler night** (the bunker key). Brick answers.
+  - The pay telephone is **unbranded**: the Village Pantry at Tenth and Union is not named; 2010 is unverified.
+  - The card: 49 → 19 after the pay phone's share, said only by her and Ruth Ann.
+  - TALK is canon ("Thank you. That was nothing. It was what was wanted."); ASK is written in full. Stingers: the cord (TALK) and the Thursday line on #51 (ASK).
+- **S3.E10-4. The season's one honest moment** (§4.4 rule 5) is after the kitchen receiver is down. At belief 2 it includes **"she's going to marry him," plainly, without bitterness.** It is uncorrected and **unscored**.
+- **S3.E10-5. pastIt / cameBack 5 / 5.** pastIt falls on Saturday morning after Kelsey's initiation (§5.2). **cameBack falls at the porch hug** (DECISIONS: the second sentence kills "a friend's hug"). The kitchen telephone precedes this episode's pastIt, so it is the honest moment, not the count.
+- **S3.E10-6. THE FIRST HUG**, written to DECISIONS exactly:
+  - Tue Mar 9, ~10:50 PM, on the Lambda Nu front porch, after the party has emptied. Kelsey is in the kitchen at cleanup with her siblings and the brothers ("Walk her out, bud! It's *dark!*").
+  - It is a beat longer than a friend's. "Happy birthday, Wes." / "Don't turn your head towards me. It's still not *yet*."
+  - Exterior on her. Three interior movements; the rationalization is uncorrected.
+  - **The witness is WHITNEY** (user revision). She is on the far sidewalk, walking south to Read. She is silent and does not slow; she writes ***3/9.*** with nothing after it. whitney.interest 9.
+  - **Reid sees nothing** (Zeta's porch light is on and nobody is under it).
+  - Nobody remarks on it in S3. **Major `e10c14_afterHug`:** safe / thanks / silent (canon).
+- **S3.E10-7. The hooks.** The bible's final image (the camel coat and the yellow scarf touching) moves to the **start of the porch scene**, when he lifts her coat down.
+  - Wes's thread ends on Kelsey's forgotten scarf, the LINCOLN mug and his own coat on the empty hook beside it.
+  - The last sound is the kitchen through the door.
+  - **Tack hangs the LINCOLN mug on the hooks by the front door** (not the bunker), so that the hooks inventory holds.
+- **S3.E10-8. Caroline stays until the party empties** (DECISIONS: "stayed until the end"), longer than the bible's fifty minutes. **The four minutes a yard apart hold. No desk register is used in the room.**
+- **S3.E10-9. giftOpen.** THERE is canon ("Aw! For class!"). **LATER is opened at 11:40 PM on the porch, not 2 AM,** so that the tag stays last by the clock.
+- **S3.E10-10. Dani (DECISIONS):**
+  - the straight question gets "Yes." / "Yes. I told her. The night after.";
+  - she learns the calls ("most nights, since before Christmas") and court four from him;
+  - DEC. 13. — D.C. at 7:58; canon keeps it behind his student ID;
+  - **dani.anger 10** (the indictment band); dani.trust 18 on "I meant it both times."
+- **S3.E10-11. Ruth Ann.**
+  - The card is given Tue night at Kappa Rho's kitchen door (Dot: as far as the mat). It is told Wed on the Union steps; canon question "How many minutes are left?"
+  - **"What gets it to two?" is answered on the porch:** "It was not a thing you did… **It is two.**"
+  - ruthann.bond is clamped at 13. #11 changes hands Fri 7:05 AM (a hand in a white cuff; the blue box). "I did not read it." is at Read on Sat 11:20 PM.
+- **S3.E10-12. The midnight item:** **"Item. The source is nineteen. The desk would like that entered."** (It mirrors Feb 3.) She does not say "happy birthday" on the call. **Kelsey's 12:14 AM call never asks who was first, so no lie is told.**
+- **S3.E10-13. Caroline was invited by Kelsey's Facebook event** (WES IS 19!!!). That explains "Caroline! You came!". The party is a registered function, so the daylight rule holds (`threshold`).
+- **S3.E10-14. Kelsey's meters:** trust holds at 18; bond 26; **family 14** (Pam on speaker; Tyler's Easter); **ledger 14:** KL +2 ◆ for the kitchen telephone (Brick; payable in front of her in S4) and +1 for "She's the best." **The ledger ends one over the bible's 10-13 line. Reported, not trimmed.**
+- **S3.E10-15. Majors 14 / minors 12 / forks 2.**
+  - **Bible deviations:**
+    - Isaiah's "rush the floor" becomes **"go down to the rail"** (an 88-80 OT win over a fellow cellar team on Senior Day is not a court-storming);
+    - the intro drops "Caroline, from study group." (it edges toward a lie in front of Kelsey) and **displays "My history friend." locked**;
+    - minors are re-chosen to fit the scenes.
+- **S3.E10-16. Lindsay's seed is verbatim** ("Halloran's girl. That's a ring by graduation… He carried the cake plates. My brothers don't carry plates."). Wes carries the plates in `birthday_truck` with no pointer. **Lindsay is never on the porch.**
+- **S3.E10-17. Colin's letter moves to Monday evening.** Strickland's Monday is exterior (150 words): the account with a paragraph left out, the IUPD signature, the locked drawer. grudge 16, exposure 14, `reportSigned`.
+- **S3.E10-18. Hannah.**
+  - Mon Mar 1 is in person: "You've mentioned two… I can count."; canon reply "Thank you for saying it once."; number "Six." aloud.
+  - Mar 8: "8" by text. Mar 9: her card "19." / "me: 6.".
+  - **No "not yet" in any Hannah line.**
+- **S3.E10-19. Cutaways to Caroline: two** (the Zeta dinner < 500; P30 with its Read coda < 300). The kitchen-door hand and Whitney's sidewalk are not Caroline cutaways.
+- **S3.E10-20. Real world.**
+  - Verified and used: IU 88, Northwestern 80, OT, Sat Mar 6, noon ET, Senior Day, the streak snapped; the 82nd Oscars (*The Hurt Locker*; the first woman Best Director); Easter Apr 4; "Home" and "Tik Tok" release dates.
+  - **Kept off the page:** Bloomington weather Mar 4-9 (unverified; "flat, bright" only), real player names, the OT clock, the convenience store's name, and the office name at Strickland's counter.
+  - extremeweatherwatch.com and iuhoosiers.com could not be fetched (hosts not on the network allowlist).
+- **S3.E10-21. Flag collisions:** `morrowBack` (S3E4) is renamed `morrowReturned`; `noraReply` (S2) is renamed `noraBday`; `ilyWall` is renamed `wallReply`. `threshold` has prose-only hits and is set as a key for the first time. **`frameRead` [SEALED] is not set in E10;** it is reserved for S4.
+- **S3.E10-22. Season close (canon line):**
+  - era.gauge3 **47**; `season3.lane` **SAID**; calls 53; Kb 26 / Kt 18 / Kf 14 / KL 14; C 18/18/18; pastIt / cameBack 5/5; Da 10.
+  - Never in S3, all held: no kiss; no confession; Caroline not inside Lambda Nu before Mar 9; no blow; Kelsey has not learned why Dani left or that the calls are nightly; Reid is not past stage 2.
+
+
 *End of the Season 3 bible. Sealed. The player-facing shape is `season3_shape_PUBLIC.md`.*
