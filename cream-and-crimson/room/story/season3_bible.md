@@ -1116,4 +1116,39 @@ Needle-drops are all pre-date releases to the best of memory (M); "Home" (2009),
 - **S3.E8-14. Real world.** Verified and used: Michigan State 72, Indiana 58 (Feb 16; 40-30 at the half); Ash Wednesday Feb 17; Shaun White's halfpipe gold (Feb 17); Minnesota 81, Indiana 58 (Feb 20, at Minneapolis; never trailed); USA 5, Canada 3 (Feb 21); the Artcraft (Franklin, 1922, classic films); "Little Lion Man" (2009), "Fireflies" (2009), "We Are the Champions" (1977). **Unverified and kept off the page:** the Artcraft's balcony, ticket price, program and showtime; the Minnesota tip time; the hockey clock time.
 - **S3.E8-15. For E9:** kelsey.trust is 17. Recommendation: the E9 stop is 18, with the abeyance sentence taking the award on every road (on ROAD the knuckle has no new fact). Abeyance and Q9 are still owed. The yellow scarf returns Mon Feb 22 (Kelsey wore Tori's house scarf all week). Mamaw Jean has March 9 on the church calendar.
 
+### S3.E9 notes (from `s3e09_beats.md`; the beats govern E9 where they differ)
+
+- **S3.E9-1. Calls #43-#49; calls.count 49** (a counter, deliberately incremented; "forty-nine by Feb 28" holds). #44, #46 and #47 are single retrospective sentences. #49 is Mon Mar 1, 12:20 AM, in Kelsey's hall; the basket is 1:00 AM.
+- **S3.E9-2. Canon over bible: the Kincaids knew nothing of the form or History** (SERIES_CANON §2). The line "Ellen has known since December" is struck. **Ellen hears History for the first time at the table**, with Jim.
+- **S3.E9-3. Lowell signed on Jan 11 (canon).** "Lowell signs" becomes **Monday Feb 22: the form is unfolded, and Lowell walks it to the assistant dean for the third line** (`formFiled`). "It is nearly March, Mr. Kincaid."
+- **S3.E9-4. The knuckle, adapted for `road`** (DECISIONS):
+  - She tells the brownie story cheerfully, already knew, and says "He was really nice. I didn't like him at all."
+  - The choice is how he answers: aim / scared / fund. "November. It's him." is displayed locked.
+  - No meter. The bible's `knuckle` is renamed **`knuckleTold`**, and the TRUTH and NOT YET stingers do not apply to this save.
+- **S3.E9-5. Abeyance, Q9 and Columbus are told to Kelsey Monday night on every road** ("So the paperwork was the parking lot."). **kelsey.trust 18, the E9 stop** (moved from 17 per S3.E8-15).
+- **S3.E9-6. Rule four on #45, verbatim, surface only;** canon reply "Noticed.". **caroline.trust 18** (+2, clamped). Interior: "that is what a best friend does". **The E9 "notices a thing he has not told the desk" lands once, on #49, as the porch** (next item).
+- **S3.E9-7. The porch unfiled** (DECISIONS): noticed on #49. His reason, plainly: he would not want that update about her and Reid, so he does not give her one. No narration comment. `porchNoticed`; an `honesty.gap` text entry. **pastIt/cameBack stay 4/4 in E9;** the season's 5/5 is reached in E10.
+- **S3.E9-8. The last call's one crack** (DECISIONS): *"The desk has not gone a night without filing since January. It is told that a week is good for it. The desk has been told a great many things are good for it. … That is not an item."* `lastCrack`: saturday / here / whitlock. **"More to say" is not paid. There is no "Not yet." in E9, and there was none on the tie on this save (`tieLook:'hands'`).**
+- **S3.E9-9. The teacher line** (DECISIONS): Kelsey's hand on his knee at "What do you do with it."; "I'm going to teach" stays locked; on SR 37: "You'd be a good one. When you tell him." `wes.want` holds at the 12 rail (the bible's +2 clamps).
+- **S3.E9-10. jimMoney: TOLD is the canon expectation** (fatherSon 16; 15 on HELD). Jim's ≥14 second-choice sentence is "I'd have built houses. I'd have been good at it. I'm good at this instead." († new invention.)
+- **S3.E9-11. Lincoln's envelope is INSTALLMENT 1 OF 15, $40** (not 2; no first installment exists on the page).
+- **S3.E9-12. kelsey.family 12** (bible line): +1 for the Arnett pie (Pam drove it to Teter Saturday) and +1 for Pam yelling at Wes during the second intermission. `pamEllen`. **kelsey.ledger 11** (Formspring); the season line may end a point high.
+- **S3.E9-13. Explicit passage Sunday at Teter: ≤ 900 words** (the standard cap), tender, unhurried, no Caroline interior.
+- **S3.E9-14. Caroline cutaways: two** (the #45 coda at Kappa Rho; the basket tag). Both are exterior and under 300 words. Ruth Ann's estimation of Kelsey is said aloud to Wes at the Wednesday table.
+- **S3.E9-15. Place and fact holds:**
+  - **Marquette Lane** is not named on the page ("the cul-de-sac off 116th"). The public shape row 9 names it; it is left as is, and is still † to confirm.
+  - **"The Martinsville light"** is M/likely: the page says "a red light in Martinsville" and names no intersection.
+  - Kelsey's Pell and house scholarship are still †.
+- **S3.E9-16. Real world.**
+  - Verified and used: Wisconsin 78, Indiana 46 (Thu Feb 25, Bloomington); Canada 3, USA 2 in OT (Sun Feb 28; 3:15 PM Eastern; tied with 24.4 seconds left; Crosby in OT); Formspring (2010); "The Cave" (*Sigh No More*, US Feb 16, 2010); "Need You Now" (2009).
+  - **Kept off the page:** the Wisconsin and Iowa tip times, the OT clock, and the closing-ceremony broadcast time.
+  - sports-reference.com could not be fetched (host not on the network allowlist).
+- **S3.E9-17. For E10:**
+  - **the question round must calibrate the first hug** (the S3E06 process note). Inputs: caroline 18/18/18; no "Not yet." on the tie; `lastCrack`; `porchNoticed`; `ruleFourSpent`; pastIt/cameBack 4/4.
+  - Dani learns about the calls in E10 (`historyFriend` is the second Tuesday she will count back to).
+  - Ruth Ann's porch line answers `ruthThree:'two'` (ruthann.bond is at the stop, so E10's +1 clamps).
+  - The `tieTold:'told'` door stinger is live.
+  - kelsey.trust holds at 18 through E10 (recommendation).
+  - Banneker starts Mon Mar 8 on `isaiahMondays:'yes'`.
+
 *End of the Season 3 bible. Sealed. The player-facing shape is `season3_shape_PUBLIC.md`.*
