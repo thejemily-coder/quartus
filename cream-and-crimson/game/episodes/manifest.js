@@ -27,5 +27,6 @@ CC.manifest([
   { id: 's3e03', season: 3, number: 3, title: 'Statement', airDate: '2010-01-19', file: 's3e03.js' },
   { id: 's3e04', season: 3, number: 4, title: 'In the Room', airDate: '2010-01-25', file: 's3e04.js' },
   { id: 's3e05', season: 3, number: 5, title: 'Worth It', airDate: '2010-02-01', file: 's3e05.js' },
-  { id: 's3e06', season: 3, number: 6, title: 'Forty-Four', airDate: '2010-02-07', file: 's3e06.js' }
+  { id: 's3e06', season: 3, number: 6, title: 'Forty-Four', airDate: '2010-02-07', file: 's3e06.js' },
+  { id: 's3e07', season: 3, number: 7, title: 'Macaroni', airDate: '2010-02-11', file: 's3e07.js' }
 ]);

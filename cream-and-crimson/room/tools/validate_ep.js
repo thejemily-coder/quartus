@@ -39,7 +39,8 @@ const DEFAULT_MAJORS = {
   s3e03: 'e3c1_server,e3c2_smolensk,e3c3_immy,e3c4_twice,e3c5_rules,e3c6_dawn,e3c7_backway,e3c8_telldani,e3c9_herminute,e3c10_filing,e3c11_after,e3c12_slydog,e3c13_file,e3c14_saturday',
   s3e04: 'e4c1_room,e4c2_look,e4c3_word,e4c4_who,e4c5_mondays,e4c6_witness,e4c7_likes,e4c8_where,e4c9_silence,e4c10_binder,e4c11_edit,e4c12_tenth,e4c13_212',
   s3e05: 'e5c1_inch,e5c2_jordan,e5c3_sure,e5c4_crux,e5c5_lastword,e5c6_entered,e5c7_typed,e5c8_ring,e5c9_often,e5c10_court,e5c11_mister,e5c12_book,e5c13_good_night,e5c14_told',
-  s3e06: 'e6c1_hymnal,e6c2_father,e6c3_bullpen,e6c4_plates,e6c5_rick,e6c6_field,e6c7_still,e6c8_owen,e6c9_ruling,e6c10_checking,e6c11_line,e6c12_where,e6c13_pitch,e6c14_bit'
+  s3e06: 'e6c1_hymnal,e6c2_father,e6c3_bullpen,e6c4_plates,e6c5_rick,e6c6_field,e6c7_still,e6c8_owen,e6c9_ruling,e6c10_checking,e6c11_line,e6c12_where,e6c13_pitch,e6c14_bit',
+  s3e07: 'e7c1_bench,e7c2_desksaid,e7c3_naptold,e7c4_plain,e7c5_one,e7c6_colin,e7c7_venue,e7c8_roses,e7c9_heart,e7c10_duet,e7c11_item,e7c12_head,e7c13_intro'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
