@@ -1443,3 +1443,12 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   4. **THEN WHITNEY** (after Caroline's formal).
   5. **THEN DANI'S FURIOUS NIGHT:** she is FURIOUS ABOUT WHAT GREEK ROW IS DOING TO KELSEY and yells at him; THE ANGER LEADS DIRECTLY INTO THEM HOOKING UP ("I told you so"; thinking less of him made it easier). It is THE LAST STOP OF THE SPIRAL before the first weekend of Little 500.
   - Calendar is the room's to fit (Lambda Nu formal ~Apr 9-10; breakup 2 ~Apr 11-12; Caroline's formal ~Apr 16; Dani by ~Apr 17; Little 500 weekend-before partying Apr 17-18, race Sat Apr 24). If it can't fit, the room flags it at the S4 bible rather than reordering.
+- **(user) THE FORMALS, REVERTED TO THREE.** Supersedes round 1's "Lambda Nu's formal during the second stint with Kelsey" (and the old "Ruth Ann is his Lambda Nu date").
+  1. **KELSEY'S FORMAL (A-D-Tau), DURING THE SECOND STINT, WES HER DATE: A GREAT NIGHT.** (Round 1's "great evening" beat moves here.) Breakup 2 comes not long after.
+  2. **LAMBDA NU'S FORMAL, AFTER BREAKUP 2, DURING THE SPIRAL: WES ASKS IMMY**, who has heard about the breakup.
+     - She asks, half-joking and half-serious, whether he's only asking because he wants to sleep with somebody during a rough patch (not verbatim).
+     - He says NO: it's because his fraternity would love to hear her argue about history and they'd argue back, AND because he'd like to sleep with her.
+     - She LAUGHS QUITE A LOT and deems the MULTI-CAUSAL ANSWER ACCEPTABLE. (Fits IMMY KEPT OPEN: an on-and-off fling whenever both are single; the arguing is the flirting. A formal-night hookup is not the "longer fling," which still waits for summer or sophomore year.)
+  3. **CAROLINE'S FORMAL (Kappa Rho), WHITNEY'S DATE**, as logged (the foursome; the restrained first flashes; Reid's exit line; the hookup).
+  - **THE QUICK SUCCESSION IS NOTICED.** Reid, Dani and others remark on the run of girls after the breakup, to the extent they know of it. It does NOT do him any favors when he later goes to see Kelsey (late S4).
+  - Spiral order is now: Caroline's 2-3 a.m. comfort; Dani's bad coffee (she stops the almost); the bad-idea girl; Immy (Lambda Nu formal) and Whitney (Caroline's formal) in the room's order; Dani's furious night last, before the first weekend of Little 500. The room fits the calendar and flags it in the bible if it cannot.
