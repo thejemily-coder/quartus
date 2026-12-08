@@ -1570,3 +1570,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 
 ## S4E02 AIRED; S4E03 ROUND (user answers)
 - **Q1 FIRST SIGHT (user): ONE PRIVATE BEAT FIRST.** Mon Mar 22, their first time face to face since the drunk call and the desk exchange: before anyone else is around (the porch, the walk), one short exchange that acknowledges the call without naming it; then straight back to normal in public.
+- **Q2 TETER MON (user): LONG, SHE INITIATES, NEEDING IT.** Fully explicit at the lifted length. Kelsey starts it, a little fiercely, as if proving something to herself; tender by the end. The unease is under it, never spoken.
