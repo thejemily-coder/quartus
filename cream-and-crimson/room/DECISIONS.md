@@ -1561,3 +1561,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   3. A new auditor reads the assembled episode end to end against the ledger for intra-episode repeats and knowledge errors; the continuity editor updates the ledger every episode.
   4. SERIES_CANON's cap rises from ~21k to ~26k words.
   5. S4E02's two errors are fixed and republished.
+- **(user) CROSS-EPISODE INCONSISTENCIES GET CORRECTED.** Where the full read finds two episodes disagreeing (a fact, who said or coined something, who knows what), the room picks the correct version (normally the earlier, established one, unless DECISIONS says otherwise), records ONLY that version in KNOWLEDGE_LEDGER.md, and fixes the episode text that got it wrong (republishing affected episodes), so the correct version carries forward. Each correction is listed in the ledger's CORRECTIONS LOG.
