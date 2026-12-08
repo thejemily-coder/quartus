@@ -123,7 +123,7 @@ CC.registerEpisode({
   "teo": {
    "name": "Teo Villarreal",
    "role": "Freshman · Briscoe 4 · Phi Lambda Nu",
-   "bio": "From East Chicago. Calm, quiet, and always standing somewhere with a sightline to the door. Runs the Lambda Nu kitchen off a can ledger and keeps a tab headed KINCAID / OWED. Wes is his emergency contact. Was maître d’ on Valentine’s Day, and asked what to be called was given *Matteo*: “That’s on my birth certificate.” At the Examination he ruled that a dean with a parking space is a head of state, in East Chicago. On the night of the pin, Strand held out a hand down the counter, “Matteo. The salt,” and Teo had it halfway across before he understood what he had done. “One T. It’s one T, and it’s not *that.*” Plays for NOTORIOUS D.I.G., goes where he is put, filing an objection with his eyebrows, and helped lift Lincoln. His mother lent him her silver Sienna for spring break, with a rosary for the mirror, a cooler of tamales, and a card of rules she had laminated at Kinko’s: *1. NO SMOKING. 2. NO FEET ON THE DASH. 3. THE DRIVER PICKS THE MUSIC. 4. CALL WHEN YOU ARRIVE. 5. THIS IS NOT A PARTY BUS, MATEO.* “She wrote my name on it. … I’m in the plastic.” Nobody gets in until they sign. Panics in public the way some people sneeze: when Kelsey asked what she was, he said “the *Girlfriend,*” and it stuck; introducing Caroline to two brothers from Purdue he looked down the sentence, and chose “friend.” Believes in fruit, privately, with a slightly threatening face. His girlfriend Yesenia drives a Corolla."
+   "bio": "From East Chicago. Calm, quiet, and always standing somewhere with a sightline to the door. Runs the Lambda Nu kitchen off a can ledger and keeps a tab headed KINCAID / OWED. Wes is his emergency contact. Was maître d’ on Valentine’s Day, and asked what to be called was given *Mateo*: “That’s on my birth certificate.” At the Examination he ruled that a dean with a parking space is a head of state, in East Chicago. On the night of the pin, Strand held out a hand down the counter, “Matteo. The salt,” and Teo had it halfway across before he understood what he had done. “One T. It’s one T, and it’s not *that.*” Plays for NOTORIOUS D.I.G., goes where he is put, filing an objection with his eyebrows, and helped lift Lincoln. His mother lent him her silver Sienna for spring break, with a rosary for the mirror, a cooler of tamales, and a card of rules she had laminated at Kinko’s: *1. NO SMOKING. 2. NO FEET ON THE DASH. 3. THE DRIVER PICKS THE MUSIC. 4. CALL WHEN YOU ARRIVE. 5. THIS IS NOT A PARTY BUS, MATEO.* “She wrote my name on it. … I’m in the plastic.” Nobody gets in until they sign. Panics in public the way some people sneeze: when Kelsey asked what she was, he said “the *Girlfriend,*” and it stuck; introducing Caroline to two brothers from Purdue he looked down the sentence, and chose “friend.” Believes in fruit, privately, with a slightly threatening face. His girlfriend Yesenia drives a Corolla."
   },
   "sully": {
    "name": "Brendan “Sully” Sullivan",
@@ -1323,7 +1323,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The schedule was Shayna’s. Shayna Briggs was small and dark-haired and wore her reading glasses on a beaded chain, like a librarian who had been in a fight, and she stood by the door while he read it. Down the side, the days. Across the top, MEALS, DISHES, TRASH, GROCERIES and BATHROOM, the last in fifteen-minute blocks from six to ten in the morning, with one block shaded in pencil: *(SULLY—GOD HELP US).*"
+     "text": "The schedule was Shayna’s. Shayna Briggs was six feet tall and dark-haired and wore her reading glasses on a beaded chain, like a librarian who had been in a fight, and she stood by the door while he read it. Down the side, the days. Across the top, MEALS, DISHES, TRASH, GROCERIES and BATHROOM, the last in fifteen-minute blocks from six to ten in the morning, with one block shaded in pencil: *(SULLY—GOD HELP US).*"
     },
     {
      "t": "p",
@@ -2972,7 +2972,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“*Cornhole.* She beat us on Friday. Her and her boyfriend. She’s a *menace.* She asked me for a rematch and I said she was *on.*”"
+     "text": "“*Cornhole.* I beat her on Friday. By *one.* She’s a *menace,* and she asked me for a rematch, and I said she was *on.*”"
     },
     {
      "t": "p",
@@ -7924,19 +7924,19 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "Kelsey read it over his shoulder. “What’s a *floor guy?*”"
+         "text": "Kelsey read it over his shoulder. “*My* word. He’s quoting me.”"
         },
         {
          "t": "p",
-         "text": "“It’s a long story.”"
+         "text": "“He says he got it from you.”"
         },
         {
          "t": "p",
-         "text": "“Is it about *floors?*”"
+         "text": "“He did. Wednesday. I have *witnesses.*”"
         },
         {
          "t": "p",
-         "text": "“Mostly.”"
+         "text": "“He says he’s citing his sources.”"
         }
        ]
       },
@@ -8427,7 +8427,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“*Who let Rhett near a microphone,*” Kelsey read, in a flat Lincoln voice, precise, and Rhett, from the kitchen, said “*Nobody* lets me, I just *am*.” “*Floor guy on a beach,*” she read, low and dry, and then, “What *is* that, *why* does everybody keep—” and then, in a voice she had plainly been doing since she was six, high and bright and from the school office: “*Beautiful!!! Wear sunscreen.*” She let the phone fall onto her chest. “Three exclamation points. Linds set her up an account. She’s been on Facebook for *five weeks.* She doesn’t *text,* but she *comments.*”"
+     "text": "“*Who let Rhett near a microphone,*” Kelsey read, in a flat Lincoln voice, precise, and Rhett, from the kitchen, said “*Nobody* lets me, I just *am*.” “*Floor guy on a beach,*” she read, low and dry, and then, “That’s *mine,* *why* does everybody keep—” and then, in a voice she had plainly been doing since she was six, high and bright and from the school office: “*Beautiful!!! Wear sunscreen.*” She let the phone fall onto her chest. “Three exclamation points. Linds set her up an account. She’s been on Facebook for *seven weeks.* She doesn’t *text,* but she *comments.*”"
     },
     {
      "t": "p",

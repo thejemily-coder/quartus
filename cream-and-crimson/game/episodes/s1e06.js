@@ -479,7 +479,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "*Delivered.* Nothing came back. He saved the number under *Reid Halloran,* because it would have been strange not to."
+         "text": "*Delivered.* Nothing came back. He left the number as a number, with its 847 in front. A name would have been a kind of promise."
         }
        ]
       },

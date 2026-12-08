@@ -86,7 +86,7 @@ PART('exchange_table', {
           { t: 'p', text: "“Good game, rookie.”" },
           { t: 'p', text: "She meant it. He could tell, because she had quit grinning to say it. He had shaken a great many hands at a great many plates, win and lose, and most of them had been looking at the next kid in the line. She was looking at him." },
           { t: 'p', text: "“Eight-nothing,” he said." },
-          { t: 'p', text: "“Eight-nothing. But a *close* eight-nothing.”" }
+          { t: 'p', text: "“Eight-nothing. But a *close* eight-nothing. Seven goes on the trophy, though. The eighth was a courtesy, and I don’t put courtesies in writing.”" }
         ] },
       { tag: 'Game', text: "Concede, with a bow.",
         fx: { flag: { kRematch: 'conceded' }, log: "Seven to nothing. “Scoreboard.”" },

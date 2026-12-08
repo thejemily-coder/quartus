@@ -4770,7 +4770,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Garrett Strickland came behind him in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm. Pruitt had the right. They were on the twelfth stair of sixteen, and they had stalled there, because Cole’s legs had stopped."
+     "text": "Garrett Strickland came behind him in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm. Pratt had the right. They were on the twelfth stair of sixteen, and they had stalled there, because Cole’s legs had stopped."
     },
     {
      "t": "p",
@@ -5024,7 +5024,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Everything on the staircase had a place. Strickland on the fourteenth stair, and where his weight was. The hand, and the neck under it. Hutch and Pruitt, a stair below, each holding an arm he no longer needed held. A camel coat at the wall. Sixteen stairs with brass rods, and a doorway, and himself in it. Nothing in it was loud."
+     "text": "Everything on the staircase had a place. Strickland on the fourteenth stair, and where his weight was. The hand, and the neck under it. Hutch and Pratt, a stair below, each holding an arm he no longer needed held. A camel coat at the wall. Sixteen stairs with brass rods, and a doorway, and himself in it. Nothing in it was loud."
     },
     {
      "t": "p",
@@ -5104,7 +5104,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Garrett,” Pruitt said. “Garrett. Hey.” His voice went up at the end, like a boy’s at a bathroom door."
+     "text": "“Garrett,” Pratt said. “Garrett. Hey.” His voice went up at the end, like a boy’s at a bathroom door."
     },
     {
      "t": "p",
@@ -5112,7 +5112,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The list had a second line, and it was very clear. *Two: the jaw, when he looks up.* His right hand had gone back to the shoulder by itself. He was not angry. He had never been less angry. Hutch had let go of Cole and gone against the wall, and Pruitt against the banister. Cole had sat down on the twelfth stair, where they dropped him, and he had a view. Nobody was going to stop this. There was nobody in the building who could."
+     "text": "The list had a second line, and it was very clear. *Two: the jaw, when he looks up.* His right hand had gone back to the shoulder by itself. He was not angry. He had never been less angry. Hutch had let go of Cole and gone against the wall, and Pratt against the banister. Cole had sat down on the twelfth stair, where they dropped him, and he had a view. Nobody was going to stop this. There was nobody in the building who could."
     },
     {
      "t": "p",
@@ -5153,7 +5153,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Hutch. Pruitt. Cole Mahler on the twelfth stair. Tanner Hollis in the front door with his mouth open. Tack beyond him on the porch boards, who could see all of it and get to none of it. Jimmy Calloway in the foyer with a book shut on one finger. A man on the eleventh stair, breathing through blood. Out on the lawn something clicked, and nobody heard it."
+     "text": "Hutch. Pratt. Cole Mahler on the twelfth stair. Tanner Hollis in the front door with his mouth open. Tack beyond him on the porch boards, who could see all of it and get to none of it. Jimmy Calloway in the foyer with a book shut on one finger. A man on the eleventh stair, breathing through blood. Out on the lawn something clicked, and nobody heard it."
     },
     {
      "t": "p",
@@ -5307,7 +5307,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pruitt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped."
+     "text": "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pratt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped."
     },
     {
      "t": "p",
@@ -5635,7 +5635,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Hutch and Pruitt let go and went after him. Cole Mahler stood on the thirteenth stair under his own power with nobody holding him. He looked at Wes’s wrist. He looked at the pocket."
+     "text": "Hutch and Pratt let go and went after him. Cole Mahler stood on the thirteenth stair under his own power with nobody holding him. He looked at Wes’s wrist. He looked at the pocket."
     },
     {
      "t": "if",
@@ -5785,7 +5785,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pruitt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped."
+     "text": "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pratt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped."
     },
     {
      "t": "p",
@@ -6043,7 +6043,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Hutch had him around the chest from behind by then, and Pruitt had an arm. He did not turn on them. He did not know them. He did not come off, either. He straightened under the two of them as a man stands up under a pack, and Pruitt went into the banister with his back. Two more spindles went. Pruitt sat down on the stairs with his shoulder in his hand and said “Jesus Christ, Jesus Christ,” in the voice of a child. Hutch hung on like a man on a horse."
+     "text": "Hutch had him around the chest from behind by then, and Pratt had an arm. He did not turn on them. He did not know them. He did not come off, either. He straightened under the two of them as a man stands up under a pack, and Pratt went into the banister with his back. Two more spindles went. Pratt sat down on the stairs with his shoulder in his hand and said “Jesus Christ, Jesus Christ,” in the voice of a child. Hutch hung on like a man on a horse."
     },
     {
      "t": "p",
@@ -6164,7 +6164,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Pruitt was still sitting on the ninth stair with his shoulder in his hand. The shoulder was the wrong shape under his shirt. When Wes came level with him he pulled both feet in and turned his face to the banister, and held his breath until Wes was by."
+     "text": "Pratt was still sitting on the ninth stair with his shoulder in his hand. The shoulder was the wrong shape under his shirt. When Wes came level with him he pulled both feet in and turned his face to the banister, and held his breath until Wes was by."
     },
     {
      "t": "p",
@@ -6200,7 +6200,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He made it to the curb on Jordan, beside a silver Saab, before his body did what it does. He went down on his knees on the cold concrete with both hands on the curbstone. The right one would not take his weight. Everything he had eaten since Thursday came up into the gutter, and then things he had not eaten, and the sound of a green branch came up with them and would not come out. He had done it again. He had been asked by everybody he loved to do one thing with his life, which was not that, and he had done it with a clear head, in order."
+     "text": "He made it to the curb on Jordan, beside a navy Saab, before his body did what it does. He went down on his knees on the cold concrete with both hands on the curbstone. The right one would not take his weight. Everything he had eaten since Thursday came up into the gutter, and then things he had not eaten, and the sound of a green branch came up with them and would not come out. He had done it again. He had been asked by everybody he loved to do one thing with his life, which was not that, and he had done it with a clear head, in order."
     },
     {
      "t": "p",
@@ -8840,7 +8840,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "Hutch was in the plastic chair in the corner of the bay, still in last night’s shirt. Pruitt was two curtains down with his shoulder being put back, and they could all hear it."
+         "text": "Hutch was in the plastic chair in the corner of the bay, still in last night’s shirt. Pratt was two curtains down with his shoulder being put back, and they could all hear it."
         }
        ],
        "else": [
@@ -10563,7 +10563,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Kasia stood against the wall by the doors, with a duffel at her feet and nothing whatever on her face. The word had gone around the floor at half past six. Kokomo. In her sleep. Out at the curb a silver Saab had its hazards going."
+     "text": "Kasia stood against the wall by the doors, with a duffel at her feet and nothing whatever on her face. The word had gone around the floor at half past six. Kokomo. In her sleep. Out at the curb a navy Saab had its hazards going."
     },
     {
      "t": "p",

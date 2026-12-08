@@ -3833,7 +3833,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Greenwood. Yellow scarf. Thanked every single door at 19 Party. Out loud. *To the door.*”"
+     "text": "“Greenwood. Pink lanyard. Introduced herself to the *furniture* at 19 Party. Out loud. *To the couch.*”"
     },
     {
      "t": "p",

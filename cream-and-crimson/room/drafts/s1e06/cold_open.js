@@ -64,7 +64,7 @@ PART('cold_open', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
             { from: 'wes', text: "anybody would have.", time: '7:55 AM' }
           ] },
-          { t: 'p', text: "*Delivered.* Nothing came back. He saved the number under *Reid Halloran,* because it would have been strange not to." }
+          { t: 'p', text: "*Delivered.* Nothing came back. He left the number as a number, with its 847 in front. A name would have been a kind of promise." }
         ] },
       { tag: 'Hold', text: "Save it as *Reid Halloran.* Send nothing.",
         fx: { flag: { reidReply: 'saved' }, log: "Saturday, dawn. The west stands." },

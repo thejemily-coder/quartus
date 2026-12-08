@@ -100,7 +100,7 @@ PART('kelseys_day', {
             { from: 'kelsey', text: "this is wes. butler. obviously.", time: 'Thu 4:14 PM' },
             { from: '(317) 555-0126', text: "correct. floor guy knows ball.", time: 'Thu 4:15 PM' }
           ] },
-          { t: 'p', text: "Kelsey read it over his shoulder. “What’s a *floor guy?*”" },
+          { t: 'p', text: "Kelsey read it over his shoulder. “*My* word. He’s quoting me.”" },
           { t: 'p', text: "“It’s a long story.”" },
           { t: 'p', text: "“Is it about *floors?*”" },
           { t: 'p', text: "“Mostly.”" }

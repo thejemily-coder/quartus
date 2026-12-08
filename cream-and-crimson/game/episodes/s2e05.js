@@ -4567,7 +4567,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Most people are. It’s not a knock.” She pulled at a thread on her knee. “I liked her. I only ever met her on the internet, in a wreath, and I liked her. Somebody should know that.”"
+     "text": "“Most people are. It’s not a knock.” She pulled at a thread on her knee. “I liked her. I met her for about four seconds at the end of a hall, and after that only on the internet, in a wreath, and I liked her. Somebody should know that.”"
     },
     {
      "t": "p",

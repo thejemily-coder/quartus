@@ -45,7 +45,7 @@ PART('thursday_floor', {
     { t: 'p', text: "*is franklin a real place* — *it has a courthouse and a college and a dairy queen, in that order. come visit we have parking*" },
     { t: 'p', text: "*are you actually nice to everybody or is it an act* — *i’m nice to everybody. it’s not an act it’s just faster*" },
     { t: 'p', text: "“That,” said Lincoln, “is a philosophy,” and wrote it down." },
-    { t: 'p', text: "*whats the class hamsters name* — *biscuit. he lives in room nine. he’s not mine he belongs to the children*" },
+    { t: 'p', text: "*whats the class hamsters name* — *biscuit. he lives in room nine. (same number as the room i want back home. i took it as a sign.) he’s not mine he belongs to the children*" },
     { t: 'p', text: "*best brownie at the tau dig table??* — *the one you didn’t pay twenty dollars for. long story*" },
     { t: 'p', text: "Wes laughed before he meant to. On Monday night that had been a stranger’s twenty on her table, and here it was three days later on the internet with her name on it, turned into a joke and filed under brownies." },
     { t: 'p', text: "It was the thing he liked best to watch her do on a court, and it turned out she did it on a web page too: be exactly the same person with the whole gym looking as with nobody. He had not known that was a thing a person could just do." },

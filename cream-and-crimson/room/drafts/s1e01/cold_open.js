@@ -11,7 +11,7 @@ PART('cold_open', {
       'dani.bond': 0, 'dani.trust': 0, 'hannah.bond': 4, 'nora.trust': 6, 'reid.radar': 2,
       'isaiah.bond': 0, 'lincoln.bond': 0, 'fatherSon': 5, 'otr.played': 0
     } } },
-    { t: 'p', text: "A right hand on a steering wheel, at two o’clock, loose. The knuckle of the little finger sat lower than the others, flat where it should have been round, like a step somebody had sanded down. The left hand held ten o’clock, and on that wrist a steel field watch rode a canvas strap gone soft as a dish towel, its crystal scuffed in the way that takes decades. It was too old for the wrist it was on. It said 7:52, and it was right." },
+    { t: 'p', text: "A right hand on a steering wheel, at two o’clock, loose. The knuckle of the little finger sat lower than the others, flat where it should have been round, like a step somebody had sanded down. The left hand held ten o’clock, and on that wrist a steel field watch rode a leather strap gone soft as a dish towel, its crystal scuffed in the way that takes decades. It was too old for the wrist it was on. It said 7:52, and it was right." },
     { t: 'p', text: "The car was a silver 1999 Honda Accord with a hundred and sixty thousand miles on it, inherited from Maggie through Connor, smelling of warm vinyl and a French fry nobody had ever found. State Road 37 ran south through corn as tall as a man and the low sun came in flat across the passenger side, where his sister had her feet on the dash." },
     { t: 'p', text: "Nora was sixteen and had his phone. She had taken it out of the cup holder somewhere around the Martinsville stoplights, without asking, and had been doing something to it ever since with the focus of a bomb tech." },
     { t: 'p', text: "“What are you doing.”" },

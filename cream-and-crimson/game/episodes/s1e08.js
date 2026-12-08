@@ -652,12 +652,12 @@ CC.registerEpisode({
          "time": "3:20pm"
         },
         {
-         "from": "Tori Marsh",
+         "from": "Tess Marsh",
          "text": "narc.",
          "time": "3:41pm"
         },
         {
-         "from": "Kelsey Vance",
+         "from": "Kayla Vance",
          "text": "she was BREATHING",
          "time": "3:44pm"
         },

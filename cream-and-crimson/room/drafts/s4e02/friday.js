@@ -93,7 +93,7 @@ PART('friday', {
           { from: 'Tori Halvorsen', text: "ur so cute it’s illegal", time: 'Today at 1:33pm' }
         ] }
     ] },
-    { t: 'p', text: "“*Who let Rhett near a microphone,*” Kelsey read, in a flat Lincoln voice, precise, and Rhett, from the kitchen, said “*Nobody* lets me, I just *am*.” “*Floor guy on a beach,*” she read, low and dry, and then, “What *is* that, *why* does everybody keep—” and then, in a voice she had plainly been doing since she was six, high and bright and from the school office: “*Beautiful!!! Wear sunscreen.*” She let the phone fall onto her chest. “Three exclamation points. Linds set her up an account. She’s been on Facebook for *five weeks.* She doesn’t *text,* but she *comments.*”" },
+    { t: 'p', text: "“*Who let Rhett near a microphone,*” Kelsey read, in a flat Lincoln voice, precise, and Rhett, from the kitchen, said “*Nobody* lets me, I just *am*.” “*Floor guy on a beach,*” she read, low and dry, and then, “That’s *mine,* *why* does everybody keep—” and then, in a voice she had plainly been doing since she was six, high and bright and from the school office: “*Beautiful!!! Wear sunscreen.*” She let the phone fall onto her chest. “Three exclamation points. Linds set her up an account. She’s been on Facebook for *seven weeks.* She doesn’t *text,* but she *comments.*”" },
     { t: 'p', text: "“*Ur so cute it’s illegal,*” said Callie, from the other end of the couch, from memory, with her hand on her heart. “Tori’s *right.* It *is.*”" },
     { t: 'p', text: "Sixty-one photographs, and four comments, and Kelsey’s mother had used three exclamation points. That was everybody." },
     { t: 'card', kind: 'location', text: "The outside stairs, third-floor landing · 11:20 PM" },

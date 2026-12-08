@@ -88,8 +88,8 @@ PART('macaroni', {
         { tag: 'Italian', text: "“Matteo.”",
           fx: { flag: { maitreName: 'Matteo' } },
           blocks: [
-            { t: 'p', text: "“Matteo,” Wes said." },
-            { t: 'p', text: "“That’s on my birth certificate.” Teo wrote it down. “Nobody’s used it since my confirmation. Okay. Matteo’s working tonight.”" }
+            { t: 'p', text: "“Mateo,” Wes said." },
+            { t: 'p', text: "“That’s on my birth certificate.” Teo wrote it down. “Nobody’s used it since my confirmation. Okay. Mateo’s working tonight.”" }
           ] },
         { tag: 'French', text: "“Garçon.”",
           fx: { flag: { maitreName: 'Garçon' } },

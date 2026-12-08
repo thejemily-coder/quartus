@@ -2728,7 +2728,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Twenty turns. Mornings.”"
+     "text": "“Twenty turns. Nights.”"
     },
     {
      "t": "p",

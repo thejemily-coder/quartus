@@ -40,7 +40,7 @@ PART('camry', {
     { t: 'p', text: "“That’s not what I asked. I asked how she is. You’d know.”" },
     { t: 'p', text: "He would. He had not looked at it straight in a week, and it took him a second to." },
     { t: 'p', text: "“…She’s all right.” It came out slowly, because it was true and he had to go and get it. “She’s home. There’s a kitchen up there that won’t let her sit by herself. She made it kind. She’s better at it than I am.”" },
-    { t: 'p', text: "“Most people are. It’s not a knock.” She pulled at a thread on her knee. “I liked her. I only ever met her on the internet, in a wreath, and I liked her. Somebody should know that.”" },
+    { t: 'p', text: "“Most people are. It’s not a knock.” She pulled at a thread on her knee. “I liked her. I met her for about four seconds at the end of a hall, and after that only on the internet, in a wreath, and I liked her. Somebody should know that.”" },
     { t: 'p', text: "“She knows. She said it was annoying.”" },
     { t: 'p', text: "“Good. That’s the right thing for it to be.” Then she waited. She did not help." },
     { t: 'p', text: "“She broke up with me. Monday of finals.” His thumb had found the edge of the watch strap. “Before I could hurt her. Her words.”" },

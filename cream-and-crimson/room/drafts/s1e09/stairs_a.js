@@ -7,7 +7,7 @@ PART('stairs_a', {
   blocks: [
     { t: 'p', text: "Three men were taking a fourth up the main staircase. They had him by both arms and by the back of his belt, and he was letting them." },
     { t: 'p', text: "It was Cole Mahler, in pledge khakis and a blue oxford with the tail out. A Greyhounds lanyard swung from his hip pocket. His feet found each stair half a second late. He was not fighting. That was the thing. Ten days ago he had stood on a landing in Briscoe and said he would still put Wes in jail if he could. Now he had the look of someone who has already been told what happens." },
-    { t: 'p', text: "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pruitt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped." },
+    { t: 'p', text: "Garrett Strickland came behind in a gray quarter-zip with the flag pin on it. He had one hand flat on the back of Cole’s neck and was steering with it, the way you would walk a child through a crowd. Hutch had the left arm and Pratt the right. They had stalled on the twelfth stair of sixteen, because Cole’s legs had stopped." },
     { t: 'p', text: "“Open late tonight, Mahler,” Hutch said, to the ceiling." },
     { t: 'p', text: "Strickland looked over his shoulder, and his face opened as if they had met at a wedding. “Kincaid! You got your letters. Good. This is house business. Remedial reading. He’s behind. You know how it is with Mahlers. Somebody always has to explain things to them twice.”" },
     { t: 'p', text: "Behind Wes, Teo had Sully under the arms and was walking him at the door. Teo’s jacket was on Wes’s back, tight across the shoulders. His hands were in its pockets. They had been there since the curb on Jordan. He had not been asked." },
@@ -81,7 +81,7 @@ PART('stairs_a', {
     { t: 'p', text: "Strickland was looking past him now, up into the doorway. Whatever he had built the count for, it had not been this. He took his hand off Cole’s neck one finger at a time." },
     { t: 'p', text: "She took the hand back and looked at her palm once, like a person checking a figure. The hall was behind her. She did not look at that." },
     { t: 'p', text: "“Psycho,” he said, going down. He did not say it loudly, and he said it to his own actives, like a diagnosis he was sorry not to have confirmed. “Put him to bed. He can read tomorrow.”" },
-    { t: 'p', text: "Hutch and Pruitt let go and went after him. Cole Mahler stood on the thirteenth stair under his own power with nobody holding him. He looked at Wes’s wrist. He looked at the pocket." },
+    { t: 'p', text: "Hutch and Pratt let go and went after him. Cole Mahler stood on the thirteenth stair under his own power with nobody holding him. He looked at Wes’s wrist. He looked at the pocket." },
     { t: 'if', cond: "f.watchBackOn", then: [
       { t: 'p', text: "“You took it off.”" },
       { t: 'p', text: "“Yes.”" },

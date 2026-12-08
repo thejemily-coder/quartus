@@ -1586,7 +1586,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Castellano? It’s Steph.” The RA had the careful brightness of someone working from a handout. “It’s after eleven, and I can hear, like, *everything*.”"
+     "text": "“Castellano? It’s Kristen.” The RA had the careful brightness of someone working from a handout. “It’s after eleven, and I can hear, like, *everything*.”"
     },
     {
      "t": "p",
@@ -1594,7 +1594,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Sorry, Steph!” she yelled over her shoulder. “It’s a *movie!*”"
+     "text": "“Sorry, Kristen!” she yelled over her shoulder. “It’s a *movie!*”"
     },
     {
      "t": "p",
@@ -4120,7 +4120,7 @@ CC.registerEpisode({
      "options": [
       {
        "tag": "Truth",
-       "text": "“My ex. Three years. She’s in Forest.”",
+       "text": "“My ex. Two years. She’s in Forest.”",
        "fx": {
         "stat": {
          "dani.trust": 2
@@ -4133,7 +4133,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "She took it like weather. A front, moving through. “Three *years*,” she said. “And your mom still asks.”"
+         "text": "She took it like weather. A front, moving through. “Two *years*,” she said. “And your mom still asks.”"
         },
         {
          "t": "p",

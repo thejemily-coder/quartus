@@ -5,7 +5,7 @@ PART('dani_wed', {
   pov: 'wes',
   heat: 5,
   blocks: [
-    { t: 'p', text: "At twenty-five to ten on a Wednesday the fifth floor was all at home. Doors stood open on girls with highlighters. The whiteboard on the RA’s door said *QUIET HOURS 11 TO 8. I MEAN IT.* and under that, in another hand, *we know steph.*" },
+    { t: 'p', text: "At twenty-five to ten on a Wednesday the fifth floor was all at home. Doors stood open on girls with highlighters. The whiteboard on the RA’s door said *QUIET HOURS 11 TO 8. I MEAN IT.* and under that, in another hand, *we know kristen.*" },
     { t: 'p', text: "Her door was open six inches, which was the invitation. Something bright was coming out of it, with a marimba in it, from the iPod with the cracked screen. “Horchata.”" },
     { t: 'p', text: "It was the same room. The cinder block was painted the color of a manila folder. On the desk were index cards in rubber bands, in two stacks: a fat one for mock trial, and a thin one with **DEAN** on the top card in capitals. A cup of ice was sweating a ring onto the thin one. And on the closet door, on a hanger hooked over the top of it, hung a blouse, ironed, buttoned to the collar, like a third person who was staying out of it." },
     { t: 'p', text: "Dani was cross-legged on the bed in the Bears fleece and her PIRATES shorts, going through cards. She didn’t look up." },

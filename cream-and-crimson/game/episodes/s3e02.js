@@ -946,7 +946,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“Eight-nothing. But a *close* eight-nothing.”"
+         "text": "“Eight-nothing. But a *close* eight-nothing. Seven goes on the trophy, though. The eighth was a courtesy, and I don’t put courtesies in writing.”"
         }
        ]
       },
@@ -1230,7 +1230,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Her coat began to play “Hey, Soul Sister.” It was at full volume, and it had been set there on purpose by somebody who was not ashamed of it. The dog raised his head. She dug the phone out of her pocket, a slider in a sky-blue case, and thumbed it open without looking."
+     "text": "Her coat began to play “Hey, Soul Sister.” It was at full volume, and it had been set there on purpose by somebody who was not ashamed of it. The dog raised his head. She dug the phone out of her pocket, a flip phone in a sky-blue case, and thumbed it open without looking."
     },
     {
      "t": "p",

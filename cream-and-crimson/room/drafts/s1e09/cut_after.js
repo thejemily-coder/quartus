@@ -46,7 +46,7 @@ PART('cut_after', {
       { t: 'p', text: "He went past the bench without seeing who was on it. A nurse pointed him at a curtain." },
       { t: 'p', text: "“Garrett. Jesus. Jesus Christ.” It was real. It was all over his face, and it was about the right man. “*Who*—”" },
       { t: 'if', cond: "f['incident.tier'] === 'C'", then: [
-        { t: 'p', text: "Hutch was in the plastic chair in the corner of the bay, still in last night’s shirt. Pruitt was two curtains down with his shoulder being put back, and they could all hear it." }
+        { t: 'p', text: "Hutch was in the plastic chair in the corner of the bay, still in last night’s shirt. Pratt was two curtains down with his shoulder being put back, and they could all hear it." }
       ], else: [
         { t: 'p', text: "Hutch was in the plastic chair in the corner of the bay, still in last night’s shirt, with his knee going." }
       ] },

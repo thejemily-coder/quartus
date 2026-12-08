@@ -73,7 +73,7 @@ PART('fire_stairs_1', {
     { t: 'p', text: "“I came out here at ten forty-six,” she said, “and you’re the first person through that door who’s sat down.”" },
     { t: 'p', text: "He looked at his watch. He didn’t mean to; you hear a time, you check it. 10:59. Thirteen minutes, then, to the minute. He had asked her one question, and she had answered a different one to a decimal place." },
     { t: 'p', text: "He put that with the notebook, under things that were not his business." },
-    { t: 'p', text: "When he looked up from the watch, she was looking at it too. Steel case, canvas strap, old enough to have been somebody else’s first. Nobody their age wore a watch; they had phones. She took it in, and took in that he had seen her take it in, and that was the second thing she didn’t say." },
+    { t: 'p', text: "When he looked up from the watch, she was looking at it too. Steel case, leather strap, old enough to have been somebody else’s first. Nobody their age wore a watch; they had phones. She took it in, and took in that he had seen her take it in, and that was the second thing she didn’t say." },
     { t: 'beat', text: "Then she stood up." },
     { t: 'p', text: "She came down the grating barefoot as if it were carpet, the pink cup in one hand and the notebook in the other, and she came directly, the way you walk when there is nothing on a staircase to go around. Four steps. That put her two above him, close enough that he could smell cut grass, and a shampoo that cost more than his textbooks, and under them the plain warm fact of a person who had been sitting outside on an August night." },
     { t: 'if', cond: "has('wristLine')", then: [

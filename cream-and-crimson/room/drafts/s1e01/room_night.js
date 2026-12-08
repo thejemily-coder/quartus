@@ -40,7 +40,7 @@ PART('room_night', {
     { t: 'p', text: "Wes stood in the dark with that for a second. It went in somewhere and stayed." },
     { t: 'p', text: "“Thank you,” he said." },
     { t: 'p', text: "“Don’t thank me, I didn’t do it.” Isaiah yawned enormously. “I just put in the request.”" },
-    { t: 'p', text: "Wes unbuckled the watch. He did it slowly, the way a person does at the end of a day, working the canvas strap back through the keeper with his thumb, and held it a moment in his palm, still warm from his wrist. Then he wound it, the small crown between finger and thumb, twenty turns, the faint ratchet of it the loudest thing in the room. He set it face-up on the desk, by the lamp, where he would see it first thing. He put the phone down next to it, screen up." },
+    { t: 'p', text: "Wes unbuckled the watch. He did it slowly, the way a person does at the end of a day, working the leather strap back through the keeper with his thumb, and held it a moment in his palm, still warm from his wrist. Then he wound it, the small crown between finger and thumb, twenty turns, the faint ratchet of it the loudest thing in the room. He set it face-up on the desk, by the lamp, where he would see it first thing. He put the phone down next to it, screen up." },
     { t: 'p', text: "His wrist felt light without it. It felt like a wrist." },
     { t: 'if', cond: "f.firstCorrection", then: [
       { t: 'p', text: "He took the torn page out of his pocket and unfolded it and read it again by the light of the phone on the desk, bent close over it: the tiny fast slant, his own signature under it, larger, like a kid’s. He folded it back along the same lines." }

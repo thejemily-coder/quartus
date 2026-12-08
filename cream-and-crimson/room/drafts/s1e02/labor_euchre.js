@@ -53,10 +53,10 @@ PART('labor_euchre', {
     { t: 'p', text: "Dani came the rest of the way in. She set the cup of ice on the table Sully had liberated from the laundry room, and squared the deck on it, and looked at Wes with great interest and no hurry." },
     { t: 'p', text: "“Who’s Hannah?”" },
     { t: 'choice', id: 'e2m4_hannah', style: 'dialogue', prompt: "“Who’s Hannah?”", options: [
-      { tag: 'Truth', text: "“My ex. Three years. She’s in Forest.”",
+      { tag: 'Truth', text: "“My ex. Two years. She’s in Forest.”",
         fx: { stat: { 'dani.trust': 2 }, flag: { toldDaniHannah: true }, log: "Told Dani who Hannah was." },
         blocks: [
-          { t: 'p', text: "She took it like weather. A front, moving through. “Three *years*,” she said. “And your mom still asks.”" },
+          { t: 'p', text: "She took it like weather. A front, moving through. “Two *years*,” she said. “And your mom still asks.”" },
           { t: 'p', text: "“Every Sunday.”" },
           { t: 'p', text: "“Okay. Good to know what I’m up against.” She crunched a piece of ice. “It’s your *mom*.”" },
           { t: 'if', cond: "has('newAtNew')", then: [

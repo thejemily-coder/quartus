@@ -25,7 +25,7 @@ PART('open_mic', {
     { t: 'p', text: "Lincoln’s shoulders came down about that far." },
     { t: 'p', text: "A man in a fleece was doing four minutes on his roommate. Across the popcorn, Ruth Ann had been looking at Wes’s wrist since Fee Lane. She was afraid of him. She had told him so in September, with a reading. Tonight she had decided to be polite about it, and she asked the only kind of question she trusted." },
     { t: 'p', text: "“Your watch. Is it wound by hand? My grandfather’s is.”" },
-    { t: 'p', text: "“Twenty turns. Mornings.”" },
+    { t: 'p', text: "“Twenty turns. Nights.”" },
     { t: 'p', text: "“His is at night.”" },
     { t: 'p', text: "“Then his is right at breakfast and wrong at supper.”" },
     { t: 'p', text: "She thought about it. She worked it through, the way she had worked through the joke, and it took about as long. Then she smiled at him. It was a real one, and it was the first he had been given." },

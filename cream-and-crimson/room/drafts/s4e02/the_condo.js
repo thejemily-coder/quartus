@@ -56,7 +56,7 @@ PART('the_condo', {
     { t: 'p', text: "“Floor,” he said. “I’m floor.”" },
     { t: 'p', text: "“Isaiah would be proud,” Wes said." },
     { t: 'p', text: "Sully opened one eye. “Of *who?*”" },
-    { t: 'p', text: "The schedule was Shayna’s. Shayna Briggs was small and dark-haired and wore her reading glasses on a beaded chain, like a librarian who had been in a fight, and she stood by the door while he read it. Down the side, the days. Across the top, MEALS, DISHES, TRASH, GROCERIES and BATHROOM, the last in fifteen-minute blocks from six to ten in the morning, with one block shaded in pencil: *(SULLY—GOD HELP US).*" },
+    { t: 'p', text: "The schedule was Shayna’s. Shayna Briggs was six feet tall and dark-haired and wore her reading glasses on a beaded chain, like a librarian who had been in a fight, and she stood by the door while he read it. Down the side, the days. Across the top, MEALS, DISHES, TRASH, GROCERIES and BATHROOM, the last in fifteen-minute blocks from six to ten in the morning, with one block shaded in pencil: *(SULLY—GOD HELP US).*" },
     { t: 'p', text: "Shayna put out her hand. He shook it. She shook it like a landlord shaking hands with a tenant whose references had checked out, but only just." },
     { t: 'p', text: "“You’re on dishes Tuesday,” she said. “It’s on the sheet.”" },
     { t: 'p', text: "“I saw.”" },

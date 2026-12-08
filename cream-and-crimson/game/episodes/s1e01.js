@@ -222,7 +222,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A right hand on a steering wheel, at two o’clock, loose. The knuckle of the little finger sat lower than the others, flat where it should have been round, like a step somebody had sanded down. The left hand held ten o’clock, and on that wrist a steel field watch rode a canvas strap gone soft as a dish towel, its crystal scuffed in the way that takes decades. It was too old for the wrist it was on. It said 7:52, and it was right."
+     "text": "A right hand on a steering wheel, at two o’clock, loose. The knuckle of the little finger sat lower than the others, flat where it should have been round, like a step somebody had sanded down. The left hand held ten o’clock, and on that wrist a steel field watch rode a leather strap gone soft as a dish towel, its crystal scuffed in the way that takes decades. It was too old for the wrist it was on. It said 7:52, and it was right."
     },
     {
      "t": "p",
@@ -3012,7 +3012,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "When he looked up from the watch, she was looking at it too. Steel case, canvas strap, old enough to have been somebody else’s first. Nobody their age wore a watch; they had phones. She took it in, and took in that he had seen her take it in, and that was the second thing she didn’t say."
+     "text": "When he looked up from the watch, she was looking at it too. Steel case, leather strap, old enough to have been somebody else’s first. Nobody their age wore a watch; they had phones. She took it in, and took in that he had seen her take it in, and that was the second thing she didn’t say."
     },
     {
      "t": "beat",
@@ -7196,7 +7196,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes unbuckled the watch. He did it slowly, the way a person does at the end of a day, working the canvas strap back through the keeper with his thumb, and held it a moment in his palm, still warm from his wrist. Then he wound it, the small crown between finger and thumb, twenty turns, the faint ratchet of it the loudest thing in the room. He set it face-up on the desk, by the lamp, where he would see it first thing. He put the phone down next to it, screen up."
+     "text": "Wes unbuckled the watch. He did it slowly, the way a person does at the end of a day, working the leather strap back through the keeper with his thumb, and held it a moment in his palm, still warm from his wrist. Then he wound it, the small crown between finger and thumb, twenty turns, the faint ratchet of it the loudest thing in the room. He set it face-up on the desk, by the lamp, where he would see it first thing. He put the phone down next to it, screen up."
     },
     {
      "t": "p",

@@ -60,7 +60,7 @@ PART('third_street', {
         ] }
     ] },
     { t: 'p', text: "Somebody hit him from the side." },
-    { t: 'p', text: "It was Tori. He knew her from the clue box and Kelsey’s phone, a tall girl with a lot of dark hair and a face that had been crying since about seven o’clock and had no plans to stop. She hugged him without any warning, round the middle, pinning his arms, and squeezed, and said into his shoulder, with tremendous feeling, “*PROJECT.*”" },
+    { t: 'p', text: "It was Tori. He knew her from the Union table and Kelsey’s phone, a tall girl with a lot of dark hair and a face that had been crying since about seven o’clock and had no plans to stop. She hugged him without any warning, round the middle, pinning his arms, and squeezed, and said into his shoulder, with tremendous feeling, “*PROJECT.*”" },
     { t: 'p', text: "Then she let him go and hugged Kelsey, and then both of them together, and then went off down the sidewalk to hug somebody else’s boyfriend, who took it well." },
     { t: 'p', text: "Lindsay had her coat on now. She looked at her sister, who was holding a sunflower with a bare wrist and a price sticker and crying freely again in the March air, and then at Wes, as one adult to another." },
     { t: 'p', text: "“Take her home,” Lindsay said, “before she cries on you too.”" },

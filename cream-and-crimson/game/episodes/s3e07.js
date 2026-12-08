@@ -2376,7 +2376,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Her phone went in her coat. It was the slider, and she got it open with her teeth and one mitten, and read it under a streetlight, and stopped walking."
+     "text": "Her phone went in her coat. It was the flip phone, and she got it open with her teeth and one mitten, and read it under a streetlight, and stopped walking."
     },
     {
      "t": "p",
@@ -4749,20 +4749,20 @@ CC.registerEpisode({
        "options": [
         {
          "tag": "Italian",
-         "text": "“Matteo.”",
+         "text": "“Mateo.”",
          "fx": {
           "flag": {
-           "maitreName": "Matteo"
+           "maitreName": "Mateo"
           }
          },
          "blocks": [
           {
            "t": "p",
-           "text": "“Matteo,” Wes said."
+           "text": "“Mateo,” Wes said."
           },
           {
            "t": "p",
-           "text": "“That’s on my birth certificate.” Teo wrote it down. “Nobody’s used it since my confirmation. Okay. Matteo’s working tonight.”"
+           "text": "“That’s on my birth certificate.” Teo wrote it down. “Nobody’s used it since my confirmation. Okay. Mateo’s working tonight.”"
           }
          ]
         },

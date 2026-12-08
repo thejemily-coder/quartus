@@ -1967,7 +1967,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Her phone was on the desk. She slid it open and read from it in Bree’s voice, which was flat and came from somewhere behind the nose. “‘Tables till ten. Room’s yours. Do not touch my tape.’ That last part’s in capitals.” She shut the phone. “I touched it *one* time.”"
+     "text": "Her phone was on the desk. She flipped it open and read from it in Bree’s voice, which was flat and came from somewhere behind the nose. “‘Tables till ten. Room’s yours. Do not touch my tape.’ That last part’s in capitals.” She shut the phone. “I touched it *one* time.”"
     },
     {
      "t": "p",

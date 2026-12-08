@@ -93,7 +93,7 @@ PART('lindsay_kitchen', {
       { t: 'set', fx: { stat: { 'kelsey.trust': 1 } } }
     ] },
     { t: 'p', text: "“She looked *wrecked* at the table yesterday,” Kelsey said. “Pretty wrecked. Like a tired deer. Thirty-one hours, oh my gosh. I’d be seeing bugs. I’d be thanking doors that weren’t there.”" },
-    { t: 'p', text: "Her phone went in her coat. It was the slider, and she got it open with her teeth and one mitten, and read it under a streetlight, and stopped walking." },
+    { t: 'p', text: "Her phone went in her coat. It was the flip phone, and she got it open with her teeth and one mitten, and read it under a streetlight, and stopped walking." },
     { t: 'p', text: "“Bree has done something.”" },
     { t: 'p', text: "There had been a show on in the Teter lounge at half past eight. He gathered that it had been watched by nine girls and a bag of microwave popcorn, and that by nine o’clock Bree Novak had instituted a holiday." },
     { t: 'p', text: "“Saturday. The thirteenth. *Galentine’s.*” Kelsey read it off the screen in the voice of a town crier. “Girls only, waffles, you’re not invited, it’s in the treaty now.” She thumbed down. “She’s writing a constitution. There’s a preamble. I’m in charge of syrup.”" },

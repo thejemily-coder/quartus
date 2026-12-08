@@ -102,7 +102,7 @@ PART('reveal', {
     { t: 'p', text: "Dani was ten feet off. The glitter on her cheekbone had gone gray, and there was a ring of salt in the bandana. She had no voice left at all. She turned around in the noise to find him, and found him. She was laughing and crying at once, like everybody. She started over." },
     { t: 'p', text: "The floor was already moving toward the east doors, and it took him with it. By the doors stood a folding table where dancers handed in their wristbands and lanyards. The line went past it. He was in the line. Mia came along on the end of his arm." },
     { t: 'p', text: "Behind the table, pressed into service because she had been standing near it, was a girl in pearls and a white shirt, with a clipboard. Her left cuff was rolled twice. A set of car keys lay by her hand. She had slept eleven minutes since Thursday. He was the only person in the gym who had the figure." },
-    { t: 'p', text: "Kasia stood against the wall by the doors, with a duffel at her feet and nothing whatever on her face. The word had gone around the floor at half past six. Kokomo. In her sleep. Out at the curb a silver Saab had its hazards going." },
+    { t: 'p', text: "Kasia stood against the wall by the doors, with a duffel at her feet and nothing whatever on her face. The word had gone around the floor at half past six. Kokomo. In her sleep. Out at the curb a navy Saab had its hazards going." },
     { t: 'p', text: "When he came level with the table she did not look up at once. She finished a tally mark. Then she looked up." },
     { t: 'p', text: "It was the building voice. Thirty people could hear it, and were meant to." },
     { t: 'p', text: "“Kincaid.”" },

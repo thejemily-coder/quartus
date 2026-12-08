@@ -12,7 +12,7 @@ PART('cut_blinds', {
     { t: 'p', text: "She saw a card go across the space, at arm’s length, from a bare hand to a gloved one. She saw Caroline Whitlock hold it out in front of her and read it." },
     { t: 'p', text: "Then she saw her laugh. No sound came through the glass, and none was needed. Whitney knew the one that was kept for rooms; she had stood next to it since August. This was another. A hand went up to the mouth. The head turned, once, down the row." },
     { t: 'p', text: "She was not the first to have seen that. She was the first to see it with a pen in her hand." },
-    { t: 'p', text: "She sat on the suitcase, quite still, until a hatch came down, and a boy put his head back, and a Saab went out at the far end of the row. She looked at the clock again." },
+    { t: 'p', text: "She sat on the suitcase, quite still, until a trunk lid came down, and a boy put his head back, and a Saab went out at the far end of the row. She looked at the clock again." },
     { t: 'p', text: "She turned the pad over to its back page. There were three lines there already. Each began with a date, and all three were printed small. Under them she printed a fourth." },
     { t: 'beat', text: "***12/18. Lot. Thirty-five minutes. Outdoors. People who are just friends go inside.***" },
     { t: 'p', text: "She capped the pen. She asked nobody anything. She turned back to the front page and stood up, and the suitcase stayed shut." },

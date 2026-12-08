@@ -3188,7 +3188,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was Tori. He knew her from the clue box and Kelsey’s phone, a tall girl with a lot of dark hair and a face that had been crying since about seven o’clock and had no plans to stop. She hugged him without any warning, round the middle, pinning his arms, and squeezed, and said into his shoulder, with tremendous feeling, “*PROJECT.*”"
+     "text": "It was Tori. He knew her from the Union table and Kelsey’s phone, a tall girl with a lot of dark hair and a face that had been crying since about seven o’clock and had no plans to stop. She hugged him without any warning, round the middle, pinning his arms, and squeezed, and said into his shoulder, with tremendous feeling, “*PROJECT.*”"
     },
     {
      "t": "p",

@@ -1826,7 +1826,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It got out of her. It was the real one, the short one with the honk in it, the goose. Somebody had spent a good deal of money, over nineteen years, trying to have it removed. Her wrist was halfway to her mouth, out of habit. He saw her look at the wrist and decide. The wrist went back to the table, and the laugh finished on its own, in the open, with the door propped."
+     "text": "It got out of her. It was the real one, the short one with the honk in it, the goose. Somebody had spent a good deal of money, over nearly nineteen years, trying to have it removed. Her wrist was halfway to her mouth, out of habit. He saw her look at the wrist and decide. The wrist went back to the table, and the laugh finished on its own, in the open, with the door propped."
     },
     {
      "t": "p",
@@ -3312,7 +3312,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "At twenty-five to ten on a Wednesday the fifth floor was all at home. Doors stood open on girls with highlighters. The whiteboard on the RA’s door said *QUIET HOURS 11 TO 8. I MEAN IT.* and under that, in another hand, *we know steph.*"
+     "text": "At twenty-five to ten on a Wednesday the fifth floor was all at home. Doors stood open on girls with highlighters. The whiteboard on the RA’s door said *QUIET HOURS 11 TO 8. I MEAN IT.* and under that, in another hand, *we know kristen.*"
     },
     {
      "t": "p",

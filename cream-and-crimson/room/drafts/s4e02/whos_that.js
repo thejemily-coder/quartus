@@ -79,7 +79,7 @@ PART('whos_that', {
     ] },
     { t: 'p', text: "And then, on top of it, sitting up a little, pointing at him down the balcony with the corner of her cards: “Tell her I’ve been *practicing.*”" },
     { t: 'p', text: "“Practicing *what?*” said Callie." },
-    { t: 'p', text: "“*Cornhole.* She beat us on Friday. Her and her boyfriend. She’s a *menace.* She asked me for a rematch and I said she was *on.*”" },
+    { t: 'p', text: "“*Cornhole.* I beat her on Friday. By *one.* She’s a *menace,* and she asked me for a rematch, and I said she was *on.*”" },
     { t: 'p', text: "“You haven’t been practicing,” said Bree, without lowering the camera. “There isn’t a cornhole *set.* We’ve been here a day.”" },
     { t: 'p', text: "“I’ve been practicing *mentally,* Bree.”" },
     { t: 'p', text: "He put the phone back to his mouth. “Kelsey says hi,” he said. “And that she’s been practicing.”" },

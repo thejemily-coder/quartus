@@ -36,7 +36,7 @@ PART('cut_quiet', {
     { t: 'p', text: "Bernie was in the doorway with a legal pad against her chest and a pencil through her ponytail. She was furious, and for once not at a person." },
     { t: 'p', text: "“Economics is a man drawing two lines and having *feelings* about where they cross. I’m going down to the lounge. Abby Rinehart from our group has had the big table since six. She’s got a *color-coded chart.* She offered me a highlighter like it was communion.” She showed them the highlighter. “I took it. I’m not proud.”" },
     { t: 'p', text: "“Which one is she?”" },
-    { t: 'p', text: "“Greenwood. Yellow scarf. Thanked every single door at 19 Party. Out loud. *To the door.*”" },
+    { t: 'p', text: "“Greenwood. Pink lanyard. Introduced herself to the *furniture* at 19 Party. Out loud. *To the couch.*”" },
     { t: 'p', text: "“That’s rather sweet,” Caroline said, mildly. She meant it." },
     { t: 'p', text: "“It’s deranged. I like her.” Bernie went." },
     { t: 'p', text: "Ruth Ann went back to her card. After a minute she began to hum. It was “You Belong with Me,” and she got three bars into it before she heard herself and stopped. She did not explain it. She looked as though she would have liked someone to." },

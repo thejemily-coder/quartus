@@ -160,7 +160,7 @@ CC.registerEpisode({
   "teo": {
    "name": "Teo Villarreal",
    "role": "Freshman · Briscoe 4 · Phi Lambda Nu",
-   "bio": "From East Chicago. Calm, quiet, and always standing somewhere with a sightline to the door. Runs the Lambda Nu kitchen off a can ledger and keeps a tab headed KINCAID / OWED. Wes is his emergency contact. Was maître d’ on Valentine’s Day, and asked what to be called was given *Matteo*: “That’s on my birth certificate.” At the Examination he ruled that a dean with a parking space is a head of state, in East Chicago. On the night of the pin, Strand held out a hand down the counter, “Matteo. The salt,” and Teo had it halfway across before he understood what he had done. “One T. It’s one T, and it’s not *that.*” Plays for NOTORIOUS D.I.G., goes where he is put, filing an objection with his eyebrows, and helped lift Lincoln."
+   "bio": "From East Chicago. Calm, quiet, and always standing somewhere with a sightline to the door. Runs the Lambda Nu kitchen off a can ledger and keeps a tab headed KINCAID / OWED. Wes is his emergency contact. Was maître d’ on Valentine’s Day, and asked what to be called was given *Mateo*: “That’s on my birth certificate.” At the Examination he ruled that a dean with a parking space is a head of state, in East Chicago. On the night of the pin, Strand held out a hand down the counter, “Matteo. The salt,” and Teo had it halfway across before he understood what he had done. “One T. It’s one T, and it’s not *that.*” Plays for NOTORIOUS D.I.G., goes where he is put, filing an objection with his eyebrows, and helped lift Lincoln."
   },
   "brick": {
    "name": "Brick",
@@ -2979,7 +2979,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "*whats the class hamsters name* — *biscuit. he lives in room nine. he’s not mine he belongs to the children*"
+     "text": "*whats the class hamsters name* — *biscuit. he lives in room nine. (same number as the room i want back home. i took it as a sign.) he’s not mine he belongs to the children*"
     },
     {
      "t": "p",

@@ -21,7 +21,7 @@ PART('teter_exclusive', {
     { t: 'p', text: "“I know there was a note. I wrote the note. Nobody reads the *note,* bud, that’s why there’s two of them.” She had the receipt out, and read it top to bottom, as she might have read a box score. “Five dollars and eighty-three cents. He went to a *store.*”" },
     { t: 'p', text: "“It’s in the basement.”" },
     { t: 'p', text: "“It’s a store. Don’t take it back.” She smoothed the receipt flat on the desk with the side of her hand and laid it in the shoebox marked STUBS, on top, and put the lid on. He had never seen her put the lid on." },
-    { t: 'p', text: "Her phone was on the desk. She slid it open and read from it in Bree’s voice, which was flat and came from somewhere behind the nose. “‘Tables till ten. Room’s yours. Do not touch my tape.’ That last part’s in capitals.” She shut the phone. “I touched it *one* time.”" },
+    { t: 'p', text: "Her phone was on the desk. She flipped it open and read from it in Bree’s voice, which was flat and came from somewhere behind the nose. “‘Tables till ten. Room’s yours. Do not touch my tape.’ That last part’s in capitals.” She shut the phone. “I touched it *one* time.”" },
     { t: 'p', text: "They went up the ladder. She sat cross-legged on the quilt with the Cheez-Its in her lap and got the box open at the wrong end. The lamp was on. It was not yet six, and the window behind the banner was going dark." },
     { t: 'p', text: "“How was your Monday? You had a thing with a shirt.”" },
     { t: 'p', text: "“It’s a pile thing. My house’s national asked me one question about it. I answered.”" },

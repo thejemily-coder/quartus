@@ -3645,7 +3645,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Saab was there with its hatch up. It was packed the way she packed. Two garment bags lay flat on top, zipped, each with a paper tag wired to the hanger, and the tags had numbers on them. A canvas tote of flats stood upright against the wheel well. The passenger seat had been left clear. On it, where a person would go, was the black notebook."
+     "text": "The Saab was there with its trunk up. It was packed the way she packed. Two garment bags lay flat on top, zipped, each with a paper tag wired to the hanger, and the tags had numbers on them. A canvas tote of flats stood upright against the wheel well. The passenger seat had been left clear. On it, where a person would go, was the black notebook."
     },
     {
      "t": "p",
@@ -3653,7 +3653,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She came round the hatch with a shoe box under each arm. She had on the camel coat. The second button was done up."
+     "text": "She came round the trunk lid with a shoe box under each arm. She had on the camel coat. The second button was done up."
     },
     {
      "t": "p",
@@ -3681,7 +3681,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She set the shoe boxes in the hatch and squared them to the tote. She did not turn round at once."
+     "text": "She set the shoe boxes in the trunk and squared them to the tote. She did not turn round at once."
     },
     {
      "t": "p",
@@ -4311,7 +4311,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She looked at him. She took exactly as long as she needed, and no longer, and he could not have said afterward how long that was. The hatch of the Saab ticked once on its struts. His smile was still there. He could feel it, like a hat he had forgotten to take off indoors."
+     "text": "She looked at him. She took exactly as long as she needed, and no longer, and he could not have said afterward how long that was. The trunk lid of the Saab ticked once on its struts. His smile was still there. He could feel it, like a hat he had forgotten to take off indoors."
     },
     {
      "t": "p",
@@ -4653,7 +4653,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She sat on the suitcase, quite still, until a hatch came down, and a boy put his head back, and a Saab went out at the far end of the row. She looked at the clock again."
+     "text": "She sat on the suitcase, quite still, until a trunk lid came down, and a boy put his head back, and a Saab went out at the far end of the row. She looked at the clock again."
     },
     {
      "t": "p",
