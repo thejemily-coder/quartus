@@ -1502,3 +1502,6 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - KILROY'S (Thu Mar 25): an 18-AND-OVER NIGHT; X'd hands at the door; older brothers and sisters pass drinks back. No fake IDs.
   - The double date at Restaurant Tallent (on the square, a block off Kirkwood) is fine (room default; "Kirkwood" in the earlier entry meant the downtown strip).
 - **(user) DAILY VISIBILITY.** For breakup 1 to work, Wes and Caroline are SEEN TOGETHER BASICALLY EVERY SINGLE DAY OR NIGHT outside spring break (Mar 10-12 and Mar 22-26 at minimum; it continues in the second stint and after). The bible's day-by-day for E1 and E3 should show a public sighting on every date (lunch, Lambda Nu dinner, the study spot, a party, a late walk), and the board thread's "always together" comments can cite the pattern.
+
+## S4E01 ROUND (user answers)
+- **BIRTHDAY PART TWO (Wed Mar 10, Teter loft, Hostess cupcake, one candle):** FULLY EXPLICIT, LONGER (lifted cap ~1,400 words for the explicit passage); goofy, varied, celebratory: the high point before it starts to curdle. Both 18+.
