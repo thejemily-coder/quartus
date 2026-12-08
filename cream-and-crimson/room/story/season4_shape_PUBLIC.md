@@ -60,6 +60,7 @@ You will not be told more than Wes is. Sometimes you will be shown a little more
 | Mon Mar 22 | Back to Bloomington |
 | Thu Mar 25 | A Thursday night on Kirkwood |
 | Sat Mar 27 | A spring party on a front porch; Butler to the Final Four |
+| Thu Apr 1 | April Fools' Day |
 | Sat-Sun Apr 3-4 | Butler and Michigan State in a Franklin living room; Easter |
 | Mon Apr 5 | The national championship |
 | Wed Apr 7 | A dinner reservation for four |
@@ -83,8 +84,8 @@ The summer belongs to Season 5.
 | 1 | Birthday Part Two | Mar 10-12 | Lambda Nu's porch, the Commons, Teter |
 | 2 | Panhandle (long) | Mar 13-21 | I-65 south, Panama City Beach, a balcony; elsewhere, Chicago and the mountains |
 | 3 | Dreams | Mar 22-26 | A kitchen telephone, Teter, a bar on Kirkwood, a walk to Read |
-| 4 | Steps | Mar 27-31 | Third Street, a back stair, a loading dock |
-| 5 | Easter | Apr 1-4 | Teter, Carmel, Franklin, a pew |
+| 4 | Steps | Mar 27-28 | Third Street, a porch at night, a loading dock, a front desk |
+| 5 | Easter | Mar 29-Apr 4 | Teter, the Commons, Carmel, Franklin, a pew |
 | 6 | Friends | Apr 5-8 | A TV room, the Commons, a restaurant on the square |
 | 7 | Formal | Apr 9-11 | Lake Monroe, Kirkwood, Briscoe |
 | 8 | Bad Coffee | Apr 11-15 | A stairwell, a loading dock, a party on Third Street, a fountain |
@@ -108,7 +109,7 @@ There are as many choices as in Season 3, and more of them happen in front of ot
 1. **Birthday Part Two.** A scarf, a chair, and the first week anyone is allowed to see.
 2. **Panhandle.** Eight nights on the Gulf, and a phone call from somewhere cold.
 3. **Dreams.** Somebody asks a question. Somebody feeds a jukebox.
-4. **Steps.** A spring party on Third Street, and the longest five days of the year.
+4. **Steps.** A spring party on Third Street, and the longest weekend of the year.
 5. **Easter.** One conversation on a floor, two televisions, and a ham.
 6. **Friends.** A buzzer-beater that isn't, and a toast.
 7. **Formal.** The best night of the spring, and a phone call.
