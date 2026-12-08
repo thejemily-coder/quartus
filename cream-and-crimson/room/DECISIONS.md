@@ -1531,3 +1531,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
      - **WES READS CAROLINE CORRECTLY WITH REID:** she wanted to come be with Wes but couldn't tell Reid not to come too. This is THE FIRST HINT SINCE SHE SAID, WITHOUT ELABORATING, THAT SHE WASN'T HAPPY.
      - **RUNNER (S4 on):** Wes does the same reading at the double date, at Caroline's formal and at similar moments. It is NEVER DIRECTLY ADDRESSED until the practical-realities talk in S5 and the many conversations and arguments of sophomore year. On the page: his read, interior and exact; no one says it aloud.
   5. **WRITERS' CALL (user agreed):** Caroline's cutaways (Kappa Rho the week after initiation; Whitney sitting on the porch hug she saw), Colin's Wisconsin news, the Formspring, pre-break packing and logistics.
+
+## S4E01 AIRED; S4E02 ROUND (user answers)
+- User: "Good episode." Canon save: story/save_after_s4e01.md (db40). Note for the room: the bible's E2 cold open (Kelsey asleep on his shoulder, Bree DJ'ing) predates the MINIVAN ruling: Wes rides in the Sienna with Sully, Teo and Rhett; Kelsey, Bree and the A-D-Tau sisters drive separately.
+- **FOUR KELSEY LOVE SCENES, ALL FOUR LONG:** each fully explicit at the lifted length (~1,400-word explicit passage), each a different shape (emotion-driven, joyful, varied across the week), St. Patrick's night the most intense. The episode may run well over 36k; that's accepted. Both 18+.
