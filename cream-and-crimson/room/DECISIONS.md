@@ -1505,3 +1505,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 
 ## S4E01 ROUND (user answers)
 - **BIRTHDAY PART TWO (Wed Mar 10, Teter loft, Hostess cupcake, one candle):** FULLY EXPLICIT, LONGER (lifted cap ~1,400 words for the explicit passage); goofy, varied, celebratory: the high point before it starts to curdle. Both 18+.
+- **THE FIRST LATE WALK (Thu Mar 11, Wells to Read, the long way): ONE SMALL TOUCH.** A shoulder bump, or she takes his arm over a curb or a puddle for three steps and lets go (writers pick one). Neither mentions it. Add it to the touch ledger.
