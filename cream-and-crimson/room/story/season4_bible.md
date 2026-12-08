@@ -918,3 +918,46 @@ Dates of breakup 1 (§0.2; re-timed to the user's shorter breakup: Mar 27-29); "
 - **Weather (M, search summaries):** Tue rain (~43/35°F); Wed mild and dry (~62°F); Fri wet (~0.97"). Adjectives only on the page. extremeweatherwatch.com was not fetched directly.
 - **Word count:** ≈ 34.6k on one path (~31k raised ~3.5k for the Teter scene).
 - **E3 public title** "Dreams" matches `season4_shape_PUBLIC.md` row 3, S4E02's "Next:" card and §7. No disagreement. E3's end card reads "Next: “Steps.”" (public row 4).
+
+**S4.E4 notes (from `s4e04_beats.md`, sealed; the user's E4 staging in DECISIONS "S4E03 AIRED; S4E04 ROUND" wins over §7 E4 where they differ):**
+- **The road is HONEST** (`s4e3c3_often:'honest'`). Kelsey's ultimatum line is "YOU TOLD ME. I BELIEVED IT WAS FINE." She can't call him a liar, so the humiliation is hers, framed around the public part. Kt −5 (not −6). She quotes the thread from memory, plus ledger 8 and 14, "Reid's fine with it" (thrown back), and "Go. Be twelve." (dance road).
+- **Butler timing corrected (V).** Tip was 3:30 PM CT = 4:30 PM EDT; final Butler 63, Kansas State 56. The game is live on the A-D-Tau window TV during the ultimatum and ends about 6:45 PM. **At 11 PM the house is watching it again on Sully's DVR**, so the user's "inside, watching Butler-Kansas State" holds. Kentucky lost the nightcap to West Virginia, 73-66 (Tack's UK cap).
+- **Lindsay lives in a rented HOUSE on Smith Avenue** (page canon, s4e03), not an apartment. Read "house" wherever this bible says "apartment".
+- **Saturday night Lindsay only holds her.** §7 E4's Saturday line ("He stopped when you said...") is VOID. The vouch still rises (+1 per follow, +1 the text). Her whole verdict is Sunday's: the stairwell cited again, the E3 held half ("He's such a great guy, Kels..."), "He wrote down every single thing you ever beat him at", and the tag "Hear him once. Then decide." `lindsay.vouch` 4 (peak).
+- **Caroline is not at the darty.** She is at Kappa Rho at noon (Reid's call: "You wore a sweatshirt home. Care. It's fine.") and with Reid from five. Hadley forwards the transcript at 4:38 (new [ext] scene `greek_row`; Reid: "Ouch. Poor guy."). On the porch she quotes Wes's refusal exactly.
+- **The porch:**
+  - her first word is "Wes." (S4 #4, the only one in E4);
+  - the advice is verbatim ("Do not follow her again. Give her tonight. Tomorrow, something she can hold in her hand. Then all of it.");
+  - "You're glad." / "I am not." / "Caroline. You're glad." / the admission (relief only; no plain sorry);
+  - "it hurt" is nearly said and not said;
+  - both laugh;
+  - **touch #6, the collar** (like the Feb 19 tie).
+- **"She likes me better single" is REPLACED** by Wes's seven-step chain (user), ending "You can love a friend. You're supposed to. He was pretty sure that was in the Bible." `pastIt`/`cameBack` +0.
+- **"As friends do." moves to Saturday 10:58 PM** (Sully at the window as Caroline comes up the walk; c5 lean/shut). Sunday's TV is Final Four talk only.
+- **Dani's two coffees:**
+  - the Briscoe dock, 9 AM, verbatim line;
+  - the river walk is the Jordan River, with the s1e07 "very serious creek" acknowledged as old;
+  - no Caroline name, no "I told you so", no charge.
+- **NEW: Reid's Sunday scene** (`across_the_street`, 12:50 PM, Jordan Avenue). "Perception matters, though, Brother Kincaid." / "I'd bet you'll remember now, am I right?" / the burgers. **HOLD for E5-E6:** "she came around" and "Caroline will be more careful". Radar +0.
+- **THE SCOREBOARD LETTER IS REDESIGNED (user).** It is a box score of Kelsey's wins since January, not a list of her questions:
+  - flip cup 7-0; the $3 trophy; 16-14; "I said it first"; the lamp and its secret; the candle; doors; "Let me."; "Tie." contested; "best week of my life".
+  - The last line is c11 (canon: "OVERALL RECORD SINCE JANUARY: You — everything on this page. Me — one. I got you. That's the only one I can't lose.").
+  - Caroline is not named in it.
+  - It is delivered at the Teter desk to Shayna, and Bree carries it to Smith Avenue. **§7 E4 major 10 (Lindsay carries it) is CUT; major 11 (Hannah) is a phone minor.**
+  - **E5's cold open must be re-read:** Kelsey hears him out on the letter's terms, not by "answering its questions".
+- **NEW [ext] `brunch`:** A-D-Tau's improved version begins the dislike. Bree's lone correction is overruled. Shayna hears it before her desk shift.
+- **Sunday call #63** (short; "Did you deliver it?"; c13 decides whether Caroline knows about Monday). Then *Sweatshirt laundered. Returning tomorrow.* She doesn't return it.
+- **Stats:**
+  - **Kelsey:** Kb 25, Kt 12, Kl 21.
+  - **Caroline:** Cb 21, Ct 21, Cr (tension) 20, Cj 12.
+  - **Wes and the counters:** Want 16; calls 63; radar 7.
+  - **Others:** dani.anger 9; sully 18 (c5 lean); teo 13.
+- **New flags:** `ultimatumRefused`, `followedTwice`, `reliefAdmitted`, `scoreboardLetter`, `daniCoffees2`, `adtauDislike`, `s4e4Collar`, `s4e4Chain`, `s4e4WesCount:4`, `butlerFinalFour`, `kelseyHearing`, `lindsay.vouch`, plus the `s4e4*` choice flags. No collisions.
+- **Research:**
+  - "Rude Boy" (Feb 5, 2010; No. 1 in March) and "Breakeven" (UK 2008; US airplay Sept 2009; No. 12 in spring 2010) are V.
+  - CollegeACB in 2009-10 is V.
+  - Sat Mar 27 weather (IU station: 47/30°F, dry) is M; Sun Mar 28 weather is unverified (off the page).
+  - **Smith Avenue's location could not be verified.** No new geography is used beyond the page canon (A-D-Tau on Third; "Jordan and Third"; Lindsay's house on Smith Avenue).
+- **Ledger correction for the room:** KNOWLEDGE_LEDGER's S4E03 Wes entries record the canon-expectation road ("Is there a right number?", "4."). The save is HONEST, "4. And 4.", "Dry?", "At ease.", "take it down", the kiss, "put it on her", and "Hey." to Dani. SERIES_CANON §1's "c3 dodge" must be resolved to HONEST.
+- **Word count:** ≈ 29k on one path.
+- **E4 public title** "Steps" matches `season4_shape_PUBLIC.md` row 4 and the S4E03 end card. No disagreement. E4's end card reads "Next: “Easter.”" (public row 5).
