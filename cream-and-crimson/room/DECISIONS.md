@@ -1562,3 +1562,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   4. SERIES_CANON's cap rises from ~21k to ~26k words.
   5. S4E02's two errors are fixed and republished.
 - **(user) CROSS-EPISODE INCONSISTENCIES GET CORRECTED.** Where the full read finds two episodes disagreeing (a fact, who said or coined something, who knows what), the room picks the correct version (normally the earlier, established one, unless DECISIONS says otherwise), records ONLY that version in KNOWLEDGE_LEDGER.md, and fixes the episode text that got it wrong (republishing affected episodes), so the correct version carries forward. Each correction is listed in the ledger's CORRECTIONS LOG.
+
+## STYLE RULE (user): NO "EITHER-OR" NARRATION TO COVER BRANCHES
+- **Banned:** narration hedged to stay true on every path: "Wes did X, or didn't," "he said it, or didn't say it," "Wes did Y, or Kelsey did," "whichever he'd chosen," "whatever he'd said." It is jarring and not how narrative flows.
+- **Instead:** write the scene (or the paragraph) in separate versions keyed to the choice (`if` blocks on the flag/choice, or option.blocks / goto forks), each stated plainly as fact on its own path. Extra versions are expected and accepted.
+- **Enforced:** in the writer prompt, the voice auditor's lens, and the script editor's fix pass; future episodes only unless the user asks for a sweep of aired ones.

@@ -22,6 +22,7 @@ Text-based, choice-driven prestige-TV college drama (IU, 2009-10; leads Wes Kinc
 - Model allocation: Fable writes the beat sheet and the Wes/Caroline and current-romance groups (at most two groups); if Fable is rate-limited, use Opus without asking until the reset. Audits and the ledger run on Sonnet.
 - Content: graphic, character-driven sex; all participants 18+; never sexualize minors; a romantic scene every episode. Write only for the player's canon path.
 - SEALED material never reaches the user (bible, beats, leads §10, mystery solution). Sean's NAME is usable; his ROLE is sealed.
+- No either-or narration to cover branches ("he did X, or didn't"; "Wes did Y, or Kelsey did"): write separate versions per choice instead.
 - Character knowledge must stay accurate: no character forgets what they coined, said or learned, or repeats their own joke as new. Cross-episode inconsistencies are corrected in the text and in the ledger.
 - Deliverables: .docx with page numbers (not on page 1). Text for the user to paste: plain text, in a copyable block.
 - Git: branch `claude/iu-college-romance-game-bxcykn`; no PRs; no model ids in commits or files; never include the user's email anywhere.
