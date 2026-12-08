@@ -1544,3 +1544,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 
 ## BREAKUP 2: WES CHASES AGAIN (user; S4E07-E08; refines "BREAKUP 2: THE COMBINATION" step 4 and the bible's Sun Apr 11)
 - **(user) Wes chases after Kelsey again and tries to fix it, as he did after breakup 1, and it goes EVEN WORSE than the first time.** Her quiet "we're done, for good" at 4N-12 is not the end of his trying. Details are being set in a question round (below); until then the room keeps the bible's other Apr 11-19 beats (Caroline's stair comfort, Dani's bad coffee, the spiral, WES GOES TO KELSEY Apr 19) unchanged.
+- **Q1 WHEN (user): BOTH.** He follows her out of Briscoe right then (Sun Apr 11 ~8:50 AM) and is shut down; then he goes to A-D-Tau later Sunday, and that goes worse.
