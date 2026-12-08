@@ -1596,3 +1596,13 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Q1 THE ULTIMATUM (user): "YOU TOLD ME. I BELIEVED IT WAS FINE."** His honesty makes it worse in a new way: she can't call him a liar, so the humiliation is all hers, in front of her house. She frames it around the public part (her voice): everyone can see it but her, and she let them. Then: her or me. He refuses (kind, plain); she leaves sobbing; he follows twice, is told twice to leave her alone, stops, texts within the hour (as planned).
 - **Q2 THE SCOREBOARD LETTER (user): A SCOREBOARD OF HER.** Written as their running Scoreboard: a ledger of specific things she's won since January (small, funny, true; drawn from the ledger, e.g. flip cup, the cupcake candle, the lamp, Franklin), ending on the one thing he says he can't lose. Funny until the last line, then not.
 - **Q3 LINDSAY (user): SUNDAY, AFTER THE LETTER.** Saturday night Lindsay only holds her. Sunday, with the letter on Kelsey's knees, Lindsay gives the rest of her verdict ("He's such a great guy, Kels. He loves you. He's worth putting up with the weird."), citing the stairwell story again, and the tag lands on "Hear him once. Then decide." Her vouching peaks here (what makes breakup 2 so painful for her).
+- **Q4 THE RELIEF AND WEDNESDAY (user): HE CONNECTS THEM, SILENTLY.** When she admits the relief, Wes puts it next to Wednesday's "it hurt" in his head and almost says so; he doesn't; he laughs, and so does she.
+  - **REPLACES the bible's rationalization** ("she's glad because she likes me better single, as a friend": that reads like something he'd be mad at her about). Instead, his WORSENING SELF-RATIONALIZATION after she goes, a chain in his own voice (gist, not verbatim; the room reworks as needed):
+    1. They have an unusually close friendship that keeps causing problems when he's not single; that's why she's relieved.
+    2. But Reid's fine with it. People can be fine with it.
+    3. Reid doesn't know about the drunk phone call, though.
+    4. Back to the inside-joke analogy: not appropriate for everyone. It's fine.
+    5. He has to admit they're not friends the way most people are friends; but they're still just friends. That's allowed.
+    6. He's in love with Kelsey. The feelings for Caroline that Dani named are fading.
+    7. Anyway, you can love a friend. You're supposed to. He was pretty sure that was in the Bible.
+  - Played sincerely, never corrected by the page; the player sees each step get harder.
