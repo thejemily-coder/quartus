@@ -1,0 +1,76 @@
+// S4E01 long_way_meadow — "The Long Way" — TIER-1 (Group A). ★ s4e1c9 MEADOW (canon). Thu Mar 11, 11:28 PM - Fri 12:08 AM.
+// Jordan Avenue north -> west along Seventh past the Union -> across Dunn Meadow -> the curb onto Indiana Avenue -> south past the
+// Sample Gates -> east on Third -> Read Center, the Jordan Avenue door. DECISIONS: the FIRST LATE WALK, house to Read, the long way,
+// ONE SMALL TOUCH, neither mentions it. Ruling 6: at the meadow's edge, a dark curb onto Indiana Avenue; her hand on his arm just above
+// the elbow for three steps (off the curb, across the gutter, onto the street); then gone, and she is talking about the clock (the
+// Union's: the Commons clock over their table). No interior; the page does not pause. Touch ledger S4 #1. Shared ~900-word core with
+// long_way_kirkwood (the Desk; pong amended; Isaiah; the break: Lake Forest Sat-Tue, "elsewhere, with the Hallorans", unasked; the
+// condo; Sully's playlist). Read door VERBATIM: "This was not a registered function, Kincaid. The desk came anyway." / "Eight nights.
+// Call me from the beach, Kincaid. If the beach permits." / "Not tomorrow. Tomorrow you'll see me." Warm for March; no rain; no
+// puddle. No kiss. "Kincaid" only. No meter moves. Flags: s4e1LongWay, s4e1WalkTouch (set at the choice), s4e1Walk1.
+PART('long_way_meadow', {
+  title: "The Long Way",
+  location: "Jordan Avenue · Seventh Street · Dunn Meadow · Indiana Avenue · Read Center",
+  time: 'Thu Mar 11, 2010 · 11:28 PM',
+  pov: 'wes',
+  heat: 2,
+  blocks: [
+    { t: 'p', text: "It was still warm. It was warm the way it had been at eight, which at half past eleven in March felt like being let off something. She had the coat over her arm, and the gray sweater, and her hands free, and she walked with them free, swinging a little, the way people walk who have not had anywhere to put their hands for a long time and have stopped trying." },
+    { t: 'p', text: "Behind them the house went on without them: the dock through the basement grates, Rhett telling somebody that Ghent was in Belgium, *Belgium,* as if it were a scandal. Across Jordan the Zeta porch light was on over the big double door and nobody was under it. Neither of them looked at it long." },
+    { t: 'p', text: "They went north, toward Seventh, which was the wrong direction for Read, at an ordinary pace, which was slower than either of them walked." },
+    { t: 'p', text: "“**The Desk would like the record to show,**” she said, after half a block, to the sidewalk, “**that it did not object.**”" },
+    { t: 'p', text: "“To what?”" },
+    { t: 'p', text: "“To anything. The Desk has examined the evening and finds nothing to object to. That is not a normal finding. The Desk wishes it noted.”" },
+    { t: 'p', text: "“Noted.” He thought about it. “You went pink.”" },
+    { t: 'p', text: "“The Desk went *briefly* pink. It was a pink of assessment.” She walked on a few steps. “Nobody meant anything by it.”" },
+    { t: 'p', text: "“No.”" },
+    { t: 'p', text: "“The Desk checked,” she said, and that was all she said about it, and he could hear that she was pleased, and that she was going to keep it, the name, the way she kept the things she decided to keep, in ink." },
+    { t: 'p', text: "“**The source cannot throw,**” she said, a little later." },
+    { t: 'p', text: "“The source sank the last cup.”" },
+    { t: 'p', text: "A pause, for the record to be consulted. “**The record is amended.**”" },
+    { t: 'card', kind: 'location', text: "Seventh Street · 11:36 PM" },
+    { t: 'p', text: "At Seventh they turned west, and the Union came up on their left the length of a block, limestone and lit windows and the tower going up into the dark over all of it, the whole building still awake at that hour in a few rooms, the way a ship is. Somewhere in there, on the ground floor, was the table under the clock. She looked at the building as they passed it the way you look at a house you are going to be living in." },
+    { t: 'p', text: "Past the Union the street opened out on the left into Dunn Meadow, and they left the sidewalk without discussing it and went down onto the grass." },
+    { t: 'p', text: "The meadow at night was bigger than the meadow in the day. The grass was dry and short and smelled of having been cold for a long time and being, for one night, not; the creek ran along the far side of it in the dark, low, a sound more than a thing. Across the whole wide black of it the only lights were behind them, the Union’s, and ahead, on Indiana Avenue, the streetlamps along the edge like a row of people waiting to cross. There was nobody else on it. They walked across the middle of it on a path that was mostly an agreement among feet, slowly, her coat over her arm, and talked the way you talk when there is nobody to hear you and nothing in front of you but grass." },
+    { t: 'p', text: "In September the meadow had been tables. Every house on campus had had one, end to end across the grass under a sky like a hot plate, with banners and coolers and boys in matching polos saying *Hey, man* to anything that walked past; and he had walked past all of them, in the wrong shirt, with Sully and Teo and Lincoln, and stopped at a card table at the far end with a hand-lettered sign and a senior behind it reading a history book. He did not say this. He looked at the place where the table had been, which was dark grass now and nothing else, and walked on over it." },
+    { t: 'p', text: "Isaiah had texted at nine, from the bus somewhere on 37 in the dark, coming back from Indianapolis with the season over behind him: *season over. reggie says proud. home late.* He told her. He told her the score had been bad, and that it did not matter, and that Reggie had said *proud,* and that Isaiah had typed it, which was the part that mattered." },
+    { t: 'p', text: "She was quiet for a few steps, which was how she listened to the things that mattered." },
+    { t: 'p', text: "“**Tell him the desk watched the second half.**”" },
+    { t: 'p', text: "“You didn’t.”" },
+    { t: 'p', text: "“**The desk watched the score.** It refreshed it. On the BlackBerry, at dinner, under the table, like a person with a vice. That is a form of watching, Kincaid. It is the form available to the desk.”" },
+    { t: 'p', text: "“I’ll tell him.”" },
+    { t: 'p', text: "“Tell him exactly,” she said, and he looked at her, because that was Teddy’s phrase, and she could not have known it was, and she was looking at the street." },
+    { t: 'p', text: "At the far edge of the meadow the path gave out at a curb onto Indiana Avenue, where the light from the streetlamps did not quite reach, and she did not see it, and her hand found his arm just above the elbow and held it for three steps, off the curb and across the gutter and onto the street, and then it was gone and she was telling him that the clock in the Commons was not merely loud but wrong, four minutes fast, she had checked it against the BlackBerry twice, and that she intended to find out tomorrow who in the Indiana Memorial Union was responsible for the clocks." },
+    { t: 'p', text: "“Gary,” he said." },
+    { t: 'p', text: "“Gary,” she said darkly, “is in charge of the radiators. The desk has a file on Gary.”" },
+    { t: 'card', kind: 'location', text: "Indiana Avenue · 11:50 PM" },
+    { t: 'p', text: "They went south along Indiana with the meadow behind them. The Old Crescent was dark on the left behind its trees; on the right were the houses that had been houses once and were offices now, with their porches empty and their window units off. Kirkwood was a noise ahead of them, coming up the street to meet them: a bass line from a bar, somebody yelling a name, a car horn doing a song." },
+    { t: 'p', text: "They talked about the break, because it was two days off and everybody was talking about it. She was going home Saturday. Lake Forest, Saturday through Tuesday, the house on Green Bay Road, her mother; she said *her mother* the way you name a weather system, with respect and no adjectives. And after that—she said it lightly, the way you read out a forecast for somewhere you are not going to be—“elsewhere, with the Hallorans.”" },
+    { t: 'p', text: "He did not ask where elsewhere was. She did not say. It went past like a car." },
+    { t: 'p', text: "He told her about the condo instead. Sky-blue, at the west end of the beach road, booked in Bree’s name because Bree was the only one of them a rental agency would believe. Four brothers in Teo’s mother’s minivan at four in the morning, with a laminated card of rules on the dashboard that he still had not seen. Sully’s playlist, eight hundred miles of it, which Sully had described as *a journey* and which Rhett had described as *a hostage situation.*" },
+    { t: 'p', text: "“Rule five,” she said." },
+    { t: 'p', text: "“I still don’t know rule five.”" },
+    { t: 'p', text: "“The Desk will need rule five by Saturday. It will not be able to sleep.”" },
+    { t: 'p', text: "“I’ll text you rule five.”" },
+    { t: 'p', text: "“The Desk would like it in writing,” she said. “It understands it is laminated.”" },
+    { t: 'p', text: "The Sample Gates stood at the corner with lights on them, limestone, the town on one side and the campus on the other, and a couple was having their picture taken in the middle of them at midnight by a friend who kept saying *one more*. They went past on the campus side. Kirkwood went off to the right, all of it lit and loud and full of people who had started spring break two days early. They did not turn. They went on down Indiana, and the noise went down behind them, and at Third they turned east, toward Jordan, and the street was quiet again, the way streets are on the way back to a dorm, with the lamps evenly spaced and nobody under them." },
+    { t: 'p', text: "She said nothing for a block. It was not a silence that wanted filling. He did not fill it." },
+    { t: 'p', text: "Then, at the next corner, as if she had been working on it the whole block: “What is the source going to do with eight nights?”" },
+    { t: 'p', text: "“I don’t know. Kelsey has a list.”" },
+    { t: 'p', text: "“Of course she has a list.”" },
+    { t: 'p', text: "“It’s on index cards.”" },
+    { t: 'p', text: "“The Desk has a great respect for index cards,” she said, “and for anyone who keeps her plans on them. Kelsey will have a very good break. The Desk would put money on it.”" },
+    { t: 'card', kind: 'location', text: "Read Center · the Jordan Avenue door · 12:06 AM" },
+    { t: 'p', text: "The door was lit and nobody was at it. Through the glass the lobby was empty and too bright, a vending machine humming to itself, somebody’s laundry basket left at the foot of the stairs with a sock hanging over the side like a flag." },
+    { t: 'p', text: "She stopped on the step below the door and turned round, with her coat over her arm and her key card already out, and looked at him a moment, from one step up, so that her eyes were nearly level with his." },
+    { t: 'p', text: "“**This was not a registered function, Kincaid,**” she said. “**The desk came anyway.**”" },
+    { t: 'p', text: "She said it lightly. It was the light way she said things she had decided to say before she said them. He did not remark on it, and neither did she." },
+    { t: 'p', text: "“**Eight nights,**” she said. “**Call me from the beach, Kincaid. If the beach permits.**”" },
+    { t: 'p', text: "“I’ll call.”" },
+    { t: 'p', text: "“Not tomorrow.” She swiped the card, and the door clicked. “**Tomorrow you’ll see me.**”" },
+    { t: 'p', text: "She went in. She did not look back through the glass. She went past the vending machine and the laundry basket and up the stairs, and the stairwell door swung shut behind her on its arm, slowly, the way those doors do, and then the lobby was empty again and lit for nobody." },
+    { t: 'p', text: "He walked back up Jordan the short way. It took four minutes. He had known it would." },
+    { t: 'set', fx: { flag: { s4e1Walk1: true } } }
+  ],
+  next: 'whitney_read'
+});
