@@ -1615,3 +1615,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - Claps Wes on the shoulder: "I'd bet you'll remember now, am I right?" Another laugh. "Just be more careful. When Arnett calms down, bring her over for those burgers I mentioned." (Canon: Reid promised "burgers in March" in S3E06/S3E09.)
   - Wes holds what he can't say: Caroline's relief (he saw it last night) against "Care feels just terrible." Reid is kind, confident, oblivious.
   - **What stays for the second stint (E5-E6):** the rest of the planned exchange: after the reunion Reid's I-told-you-so ("she came around") and that Caroline will be more careful about how things look; Wes knows that isn't true. Don't repeat Sunday's lines as new (knowledge rule); Reid may call back to them.
+
+## SERIES DIRECTION (user): WHY CAROLINE IS DEEPLY INTO WES — HE CARES
+- **Beyond being seen and known: Wes CARES.** He gets defensive and angry (about her, about things that matter to him, at her). Caroline likes that, and **she is going to provoke it endlessly, for years.**
+- **The contrast: Reid didn't care. He was fine.** ("Reid's fine with it" is the show's own phrase; his being fine with everything is exactly what leaves her cold.)
+- **Seeding (room):** start now, small and deniable: Caroline notices and quietly enjoys his flashes of annoyance (e.g. E4's porch, where he's annoyed at her relief before they laugh) and Reid's easy "it's fine"; she begins, lightly, to poke for it. Never explained on the page in S4; the player should be able to see it in hindsight. Tracked as a runner in SERIES_CANON and the ledger.
