@@ -1590,3 +1590,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **(user) CONTINUITY CALLS FROM THE LEDGER VERIFICATION:**
   - **Caroline's car is the OLD SAAB 900 CONVERTIBLE (canvas top),** as in S1. S2E04's "hatch" lines become "trunk"; SERIES_CANON's "navy 2006 9-3 SportCombi" is corrected.
   - **"Room nine" stays for both** Kelsey's dream classroom in Franklin and her Bloomington practicum room: one added line where the practicum room is first mentioned says it's room nine too and she took it as a sign.
+
+## S4E03 AIRED; S4E04 ROUND (user answers)
+- **Player path note:** in S4E03 the player told Kelsey the truth about the calls ("Most nights. Since before Christmas.", `s4e3c3_often` honest), not the dodge. E4 plays on that path.
+- **Q1 THE ULTIMATUM (user): "YOU TOLD ME. I BELIEVED IT WAS FINE."** His honesty makes it worse in a new way: she can't call him a liar, so the humiliation is all hers, in front of her house. She frames it around the public part (her voice): everyone can see it but her, and she let them. Then: her or me. He refuses (kind, plain); she leaves sobbing; he follows twice, is told twice to leave her alone, stops, texts within the hour (as planned).
