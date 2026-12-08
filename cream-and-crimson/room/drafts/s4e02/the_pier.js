@@ -1,0 +1,70 @@
+// S4E02 the_pier — "The End of the Pier" — TIER-1 (Group D, Kelsey). ★ s4e2c6 road B (full alternative). Tue Mar 16, 9:30 PM - Wed
+// Mar 17, 12:10 AM CDT. THE PIER IS UNNAMED ("the pier"; its 2010 status unverified). Long, dark, windy; the rail is cold; two old men
+// fishing, and a bucket (empty: "Ain't about the fish"; last_night: "The two old guys. The *bucket.*"; tuesday_late: he tells the desk).
+// Just the two of them. THE ROAD'S HEART: she talks about home, her dad (Rick; furnaces), Easter in Franklin (Apr 4; canon), what she
+// wants after college (room nine of her own), and he is in it; she does not know what Vol. Two would be "but you should *write* one."
+// "I might." (last_night: "I'm holding you to *might.*"). Back on the sand barefoot; Callie at the beach access fires ONE flash from
+// much too far away: it will come out a black square with two white dots (Wes's thought, not a flash-forward). The album gets nothing
+// (Bree wounded Wednesday, in green). No Caroline, no phone. Flag s4e2Tuesday 'pier'. -> tuesday_late.
+PART('the_pier', {
+  title: "The End of the Pier",
+  location: "The pier · Panama City Beach",
+  time: 'Tue Mar 16, 2010 · 9:30 PM',
+  pov: 'wes',
+  heat: 1,
+  blocks: [
+    { t: 'set', fx: { flag: { s4e2Tuesday: 'pier' } } },
+    { t: 'p', text: "The pier went out into the dark farther than it had any reason to." },
+    { t: 'p', text: "From the beach it had looked like a pier. From the planks it looked like a road somebody had started building to Mexico and then lost interest in. It ran straight out over the water on its gray legs with a lamp on a pole every so often, and every third lamp was out, so that they walked from a pool of yellow light into the dark and out again into the next pool, and under their feet, between the boards, the Gulf moved, black, and breathed up at them through the cracks." },
+    { t: 'p', text: "It was windy. It had not been windy on the sand. Out here the wind came straight off the water with nothing to stop it, cool and wet and smelling of salt and old bait, and it got into everything. Kelsey had put on his hoodie at the condo door, over the burn, and had said “*Ow,*” and then “The patient accepts the pain,” and had zipped it to her chin. The hood was up. Her face looked out of it, sunburned and pleased, like something in a nest." },
+    { t: 'p', text: "She held his hand the whole way out. She swung it a little as they walked, the way she swung it on Third Street, as if they were on their way somewhere good and might be late." },
+    { t: 'p', text: "At the end of the pier there were two old men fishing." },
+    { t: 'p', text: "They had folding chairs and a cooler and a radio turned so low it was only a voice, and two long rods propped against the rail with their lines going down into the dark at a slant. One wore a cap with a boat on it. The other had a windbreaker zipped to the throat and a face like a walnut. Between their chairs stood a white five-gallon bucket." },
+    { t: 'p', text: "“Evening,” said the one in the cap." },
+    { t: 'p', text: "“*Hi!*” said Kelsey, as though she had been hoping all week to meet them specifically. “Catching anything?”" },
+    { t: 'p', text: "The man in the windbreaker leaned over without getting up and tipped the bucket toward the lamp so they could see in. There was water in it, a few inches. Nothing else." },
+    { t: 'p', text: "“Not a thing since six o’clock,” he said, with satisfaction." },
+    { t: 'p', text: "Kelsey looked into the bucket and then at him. “Then why are you—”" },
+    { t: 'p', text: "“Ain’t about the fish, honey.”" },
+    { t: 'p', text: "“It’s about not being home,” said the one in the cap, and the other one laughed, a dry laugh like a match struck, and they went back to looking at their lines." },
+    { t: 'p', text: "Kelsey turned to Wes with her mouth open and both hands pressed flat to the front of the hoodie, as if to keep something in. “*I love them,*” she said, not quietly enough. The man in the cap lifted two fingers off his rod without turning round." },
+    { t: 'card', kind: 'time', text: "10:15 PM" },
+    { t: 'p', text: "They went to the other corner of the end, away from the lines, and leaned on the rail. The rail was cold, colder than anything had been all week. She put her forearms on it and her chin on her forearms and looked out at the dark, and he stood beside her with his shoulder against her shoulder, gently, on the side where the hoodie covered the burn." },
+    { t: 'p', text: "There was nothing to look at. That was the point of it. No Thomas Drive. No Bree with a camera. No Callie with her hands over her heart. There was the wind and the water slapping the legs of the pier far below and, way off to the left, the lights of the beach going on and on, condos and hotels, a long necklace, and none of it had anything to do with them." },
+    { t: 'p', text: "She talked." },
+    { t: 'p', text: "She talked about home first. Her dad had called her twice on Saturday, while she was in the Civic, and she had not picked up, because you could not pick up to her dad in a car with Bree’s playlist on, he would think it was a riot. She had called him back Sunday from the balcony. “He asked about the drive. He asked about the condo. He asked if it had *central air.* Then he asked if you were wearing sunscreen.” She turned her head on her arms to look at him. “That’s *love,* bud, from my dad. Asking about your sunscreen. That’s a *sonnet.*”" },
+    { t: 'p', text: "“Tell him I am.”" },
+    { t: 'p', text: "“I already did. I lied. You’re not. You’re going to peel like a *grape.*” She looked back at the water. “Easter’s the fourth. You’re coming. Mamaw Jean already set you a place. She told my mom, and my mom told Lindsay, and Lindsay told me. That’s how you find out things in my family. By *relay.*”" },
+    { t: 'p', text: "“I’ll be there.”" },
+    { t: 'p', text: "“I know you will. I’m just telling you so you know you know.”" },
+    { t: 'p', text: "Then, because it was dark and nobody was taking pictures, she told him what she wanted after." },
+    { t: 'p', text: "She did not say it like a dream. She said it like a schedule. She wanted her own room nine. Not Mrs. Dunlap’s; her own, with her own name on the door in those cut-out letters, *Miss Arnett,* and a window that actually opened, which Mrs. Dunlap’s did not, and a hamster, obviously, and a reading corner with a rug shaped like something. Third grade. Not second. Second-graders cried; third-graders argued, and she liked an argument. She wanted to live twenty minutes from Franklin. “Close enough for Sunday dinner. Far enough they have to *call first.*” She wanted a house with a porch, a real porch, a porch you could put two chairs on and leave them there all year." },
+    { t: 'p', text: "She did not stop to check whether he was in it. He was in it. She had put him in it the way you put somebody in a sentence, without asking." },
+    { t: 'p', text: "“And you’ll be at the high school,” she said. “You said it. In Franklin, at noon, on the clinic day. *A teacher. History. High school. Coach, maybe.* I wrote it down that night. On a Post-it. It’s on my mirror.” She lifted her chin off her arms. “So you’ll teach the Civil War to sixteen-year-olds who don’t care, and you’ll make them care, because you’re *annoying* like that. And on Friday nights we’ll go to the game, whatever you’re coaching, and I’ll yell at the refs, and you’ll pretend you don’t know me.”" },
+    { t: 'p', text: "“I won’t pretend.”" },
+    { t: 'p', text: "“You’ll pretend a *little.*” She was grinning out at the dark. “And I’ll have to grade spelling tests at the game. In the bleachers. With a *red pen.*”" },
+    { t: 'p', text: "He could see it. That was the thing that surprised him: how easily he could see it, the bleachers and the red pen and the porch with two chairs, and how little it frightened him. It did not feel like being asked for something. It felt like being shown a room in a house and told, *this one’s yours, if you want it,* and wanting it." },
+    { t: 'p', text: "“What about you,” she said. “After. Besides the teaching.”" },
+    { t: 'p', text: "“That’s most of it.”" },
+    { t: 'p', text: "“What about your notebook?” She bumped his shoulder with hers, softly, on the good side. “Your *class* book. *Vol. One.*” She said it with the period on it, the way it was written on the spine. “I don’t know what’s in it. You don’t have to tell me. A man needs a notebook. But I keep thinking, if there’s a *one,* there’s supposed to be a *two.* That’s just how numbers work.”" },
+    { t: 'p', text: "“Maybe.”" },
+    { t: 'p', text: "“I don’t know what Volume Two would even be.” She thought about it seriously, frowning at the water. “I don’t. But you should *write* one.”" },
+    { t: 'p', text: "He looked at her in his hood, at the side of her face lit yellow on one edge by the lamp behind them and dark on the other, frowning at the Gulf on his behalf." },
+    { t: 'p', text: "“I might,” he said." },
+    { t: 'p', text: "“*Might,*” Kelsey repeated, and nodded once, the way she nodded when a ref’s call went her way, and filed it." },
+    { t: 'p', text: "He kissed her then, at the rail, in the wind, with her hood falling back and her hair going everywhere, and she kissed him back with both hands in the front of his shirt. When they stopped, the man in the cap said, to the water, not turning round, “*Now* that’s worth staying out for,” and the man in the walnut windbreaker laughed his dry laugh, and Kelsey put her face in Wes’s chest and laughed so hard he could feel it in his ribs." },
+    { t: 'card', kind: 'time', text: "11:40 PM" },
+    { t: 'p', text: "They walked back on the sand instead of the road. She took her flip-flops off at the foot of the pier and hooked them on two fingers, and he did the same, and the sand was cold now, cold and packed hard where the water had been, and their feet left dark prints that filled in silver behind them. She walked on the very edge of the wet, where the last of each wave came up thin as a sheet and went back, and every time it touched her toes she said “*Cold,*” and did not move out of its way." },
+    { t: 'p', text: "They were most of the way back, nearly under the condo, when a light went off at the beach access." },
+    { t: 'p', text: "It was one flash, white, small, from a long way up the beach: a person-shaped dark at the top of the wooden steps over the dune, and then the flash, and then the person-shaped dark again, with a sound coming off it like a squeak." },
+    { t: 'p', text: "“*Callie,*” Kelsey said." },
+    { t: 'p', text: "“Sorry!” came down the beach, very faintly, on the wind. “Sorry, sorry, I’m going! I didn’t see *anything!*” A pause. “*I got it, though!*”" },
+    { t: 'p', text: "They watched the dark shape wind the camera with its thumb, and turn, and go back up over the dune." },
+    { t: 'p', text: "From that far, with that flash, with that much night between the camera and them, he knew exactly what Callie had. It would come out a black square. Maybe two white dots in it, low down, if the flash had found their faces. That was all. Two dots in the dark." },
+    { t: 'p', text: "Kelsey was laughing. She leaned against him on the wet sand with her flip-flops in one hand and the hood fallen back and the water coming up thin around their ankles and going away again." },
+    { t: 'p', text: "“She’s going to *frame* it,” she said. “You know she is. She’s going to frame a picture of *nothing* and give it to us at a *wedding.*”" },
+    { t: 'p', text: "She heard herself say it. He felt her hear it, in the arm round his waist, a small catch. She did not take it back. She looked up at him out of his own hood, pink to the ears, daring him to say anything about it." },
+    { t: 'p', text: "He did not say anything about it. He put his arm round her, over the hoodie, careful of her shoulder, and they went up the wooden steps over the dune the way Callie had gone, sandy to the knee, with nothing to show for the night at all, which was the best part." }
+  ],
+  next: 'tuesday_late'
+});
