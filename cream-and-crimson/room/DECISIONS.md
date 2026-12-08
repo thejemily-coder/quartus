@@ -1475,3 +1475,9 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   3. STUDY SPOT: a public study habit (Wells Library or Kelley study rooms), the "desk" made literal; more talking than studying.
   4. PARTY DEFAULT: at parties they drift to each other within twenty minutes, every time, wherever their dates are; game partners; everyone notices.
   - **WES RATIONALIZES ALL OF IT,** as he did with her line during the hug ("an inside joke") and as he will with the drunk spring-break call. Each fixture gets its own sincere, slightly-too-tidy explanation in his interior (good friends; schedules; she's new to having time; the house likes her). The page never corrects him; the player sees the gap.
+- **(user) LAMBDA NU TREATS CAROLINE LIKE HIS GIRLFRIEND, TOO (some brothers, from March; all four):**
+  1. Brothers ASK CAROLINE WHERE WES IS, or ask Wes to bring her, IN FRONT OF KELSEY, as if Caroline is the one who'd know.
+  2. The spring PLEDGES are told, half-joking, to STAND WHEN SHE COMES IN and call her "MA'AM." It sticks.
+  3. A HOUSE NICKNAME pairing her with Wes (room picks; e.g. "the Desk," "Corrections," or "Mrs. Kincaid" muttered once). KELSEY HEARS IT.
+  4. CROSS-HOUSE MIX-UPS: at a mixer a brother introduces Caroline as "Wes's...", catches himself, finishes "friend"; a visiting brother assumes outright she's his girlfriend.
+  - This is "too, not instead of": the same brothers like Kelsey and treat her as his girlfriend as well. It predates and seeds the post-breakup-2 "friendship" runner (which stays house-internal at first).
