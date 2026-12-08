@@ -1607,3 +1607,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
     7. Anyway, you can love a friend. You're supposed to. He was pretty sure that was in the Bible.
   - Played sincerely, never corrected by the page; the player sees each step get harder.
 - **Q5 CAROLINE SATURDAY (user): NOT THERE; SHE HEARS BY PHONE.** She's at Kappa Rho / with Reid after his noon call. The darty's witnesses text it across Greek Row within minutes; by 11 PM on the porch she already knows every word, which is why he doesn't have to tell her.
+- **Q6 ROMANCE (user): THE PORCH, PLUS A LATE CALL SUNDAY.** The porch (relief, the laugh, the collar touch, no kiss) stays. Add their nightly call Sunday night after the letter: short, quiet; she asks if he delivered it. Then her text *"Sweatshirt laundered. Returning tomorrow."* (she doesn't return it).
