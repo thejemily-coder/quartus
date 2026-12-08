@@ -1567,3 +1567,6 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 - **Banned:** narration hedged to stay true on every path: "Wes did X, or didn't," "he said it, or didn't say it," "Wes did Y, or Kelsey did," "whichever he'd chosen," "whatever he'd said." It is jarring and not how narrative flows.
 - **Instead:** write the scene (or the paragraph) in separate versions keyed to the choice (`if` blocks on the flag/choice, or option.blocks / goto forks), each stated plainly as fact on its own path. Extra versions are expected and accepted.
 - **Enforced:** in the writer prompt, the voice auditor's lens, and the script editor's fix pass; future episodes only unless the user asks for a sweep of aired ones.
+
+## S4E02 AIRED; S4E03 ROUND (user answers)
+- **Q1 FIRST SIGHT (user): ONE PRIVATE BEAT FIRST.** Mon Mar 22, their first time face to face since the drunk call and the desk exchange: before anyone else is around (the porch, the walk), one short exchange that acknowledges the call without naming it; then straight back to normal in public.
