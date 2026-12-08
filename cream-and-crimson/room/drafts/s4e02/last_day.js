@@ -39,13 +39,13 @@ PART('last_day', {
     { t: 'p', text: "His phone buzzed a minute later, and it was his sister." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [
       { kind: 'news', from: 'Bree Novak', text: "added 22 photos to the album PCB 2K10.", time: 'Saturday at 4:32pm' },
-      { from: 'Nora Kincaid', text: "who is THAT and why is she better than you", time: 'Saturday at 4:39pm' }
+      { from: 'Nora Kincaid', text: "why is kelsey better than you at the beach too", time: 'Saturday at 4:39pm' }
     ] },
     { t: 'p', text: "It was on an old one, from Sunday, Kelsey on his back at the water’s edge, her arms round his neck and her chin on his shoulder and her mouth open in a laugh, with the Gulf behind them going white. Kelsey, packing, came over and read it over his shoulder, and gasped as if somebody had given her a car." },
     { t: 'p', text: "“Your *sister?* Your sister thinks I’m better than you? I *knew* it. I *knew* she liked me. She looked at me at your parents’ table like I was a *math* problem. A *good* one.” She put her chin on his shoulder exactly as in the photograph. “Answer her. Answer her *nicely.*”" },
     { t: 'choice', id: 's4e2m13_nora', style: 'action', prompt: "*Nora. On the album.*", options: [
       { tag: 'True', text: "“She’s great.”",
-        fx: { flag: { s4e2M13: 'great' }, log: "Sat Mar 20. Nora asked who Kelsey was on the album. I said she's great." },
+        fx: { flag: { s4e2M13: 'great' }, log: "Sat Mar 20. Nora said Kelsey was better than me on the album. I said she's great." },
         blocks: [
           { t: 'phone', app: 'fb', owner: 'wes', items: [
             { from: 'Wes Kincaid', text: "She’s great.", time: 'Saturday at 4:41pm' },
@@ -54,7 +54,7 @@ PART('last_day', {
           { t: 'p', text: "Kelsey read that one too, and pressed both hands over her heart, and went back to the lamp, glowing." }
         ] },
       { tag: 'Brother', text: "“Stop.”",
-        fx: { flag: { s4e2M13: 'stop' }, log: "Sat Mar 20. Nora asked who Kelsey was on the album. I told her to stop." },
+        fx: { flag: { s4e2M13: 'stop' }, log: "Sat Mar 20. Nora said Kelsey was better than me on the album. I told her to stop." },
         blocks: [
           { t: 'phone', app: 'fb', owner: 'wes', items: [
             { from: 'Wes Kincaid', text: "Stop.", time: 'Saturday at 4:41pm' },
@@ -63,7 +63,7 @@ PART('last_day', {
           { t: 'p', text: "“*Nicely,*” said Kelsey, and took the phone out of his hand and liked Nora’s comment herself, from his account, and gave it back." }
         ] },
       { tag: 'The Gulf', text: "Send her a photo of the Gulf instead.", noSend: true,
-        fx: { flag: { s4e2M13: 'gulf' }, log: "Sat Mar 20. Nora asked who Kelsey was on the album. I sent her a picture of the Gulf." },
+        fx: { flag: { s4e2M13: 'gulf' }, log: "Sat Mar 20. Nora said Kelsey was better than me on the album. I sent her a picture of the Gulf." },
         blocks: [
           { t: 'p', text: "He went out to the balcony and took a picture of the Gulf, the whole flat blue width of it, and sent it to her by itself, with no words, the way she sent him things." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [

@@ -8766,7 +8766,7 @@ CC.registerEpisode({
       },
       {
        "from": "Nora Kincaid",
-       "text": "who is THAT and why is she better than you",
+       "text": "why is kelsey better than you at the beach too",
        "time": "Saturday at 4:39pm"
       }
      ]
@@ -8792,7 +8792,7 @@ CC.registerEpisode({
         "flag": {
          "s4e2M13": "great"
         },
-        "log": "Sat Mar 20. Nora asked who Kelsey was on the album. I said she's great."
+        "log": "Sat Mar 20. Nora said Kelsey was better than me on the album. I said she's great."
        },
        "blocks": [
         {
@@ -8825,7 +8825,7 @@ CC.registerEpisode({
         "flag": {
          "s4e2M13": "stop"
         },
-        "log": "Sat Mar 20. Nora asked who Kelsey was on the album. I told her to stop."
+        "log": "Sat Mar 20. Nora said Kelsey was better than me on the album. I told her to stop."
        },
        "blocks": [
         {
@@ -8859,7 +8859,7 @@ CC.registerEpisode({
         "flag": {
          "s4e2M13": "gulf"
         },
-        "log": "Sat Mar 20. Nora asked who Kelsey was on the album. I sent her a picture of the Gulf."
+        "log": "Sat Mar 20. Nora said Kelsey was better than me on the album. I sent her a picture of the Gulf."
        },
        "blocks": [
         {
