@@ -303,7 +303,7 @@ Scale as S3: 1 talk, 2 charge, 3 touch, 4 sex on the page, 5 sex on the page at 
 |---|---|---|---|---|
 | Romance meters (caroline.bond/trust/tension; kelsey.bond/trust; hannah.*; dani.trust/bond; ruthann.bond) | 30 | **30** (unchanged) | see §3 | the 19-30 bands were drawn in S3 for S4; S4 uses them |
 | caroline.jealous | 20 | **25** | 12 | flashes only (E9); no fight |
-| kelsey.family, kelsey.ledger | 20 | **25** | 14 / 14 | ledger reaches 20+ by breakup 1; **both frozen from Apr 19** |
+| kelsey.family, kelsey.ledger | 20 | **25** | 14 / 14 | ledger reaches 20+ by breakup 1; **family frozen from Apr 11 (the chair); ledger frozen from Apr 19** |
 | dani.anger | 20 | **25** | 10 | peaks E9 |
 | All other 0-N meters (tack, sully, fatherSon, strickland.grudge, lincoln, wes.exposure, case.owen, whitney.interest, isaiah, nora, lambda.standing, lot.odds) | 20 | **25** | per save | — |
 | **reid.radar** | stage cap 8 | **stage cap 9** | 7 | +1 E8 (the one direct question) = 8; 9 is reachable only on off-canon picks |
