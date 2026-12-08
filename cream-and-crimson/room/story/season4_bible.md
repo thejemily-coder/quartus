@@ -852,3 +852,69 @@ Dates of breakup 1 (§0.2; re-timed to the user's shorter breakup: Mar 27-29); "
 - **Stats as §7 E2:** pastIt 6, cameBack 6, Want 14, Cb/Ct/Cr 19, Kb 28; `kelsey.ledger` +0 (17; the gull re-read scores nothing); `vol1Dates:['3/18']` first set here. Plants: two (Frankie, Sean).
 - **Word count:** ≈ 53k on one path (bible ~36k; the user accepts well over).
 - **E2 public title** "Panhandle" matches `season4_shape_PUBLIC.md` and S4E01's "Next:" card. No disagreement. E2's end card reads "Next: “Dreams.”", matching public row 3.
+
+**S4.E3 notes (from `s4e03_beats.md`, sealed; the user's E3 answers in DECISIONS "S4E02 AIRED; S4E03 ROUND" win over §7 E3 where they differ):**
+- **The cold open is re-staged.** It is now a private beat, Mon Mar 22, 7:41 AM, Jordan Avenue.
+  - Caroline texts her walking "schedule" at 7:02, and he falls into step from the porch.
+  - "The desk has been told it was incorrigible." / "The desk said that about itself." / "The desk stands by it." / "We're all right, Kincaid."
+  - Then public with Bernie.
+  - **Brick's story moves to the Monday house dinner** (`kitchen`), where §7's daily-sighting list already placed it.
+  - Wes answers "Who was it?" truthfully ("Caroline. She didn't have her phone."), then dodges the count (★ c3).
+- ***Vol. 1.*: "That's not for class." is VOID.**
+  - Kelsey reads *3/18.* as **Thursday Mar 18, her day** (E2 `kelseys_day`). She is pleased and teases: "One date. All year. And it's *mine.*"
+  - Her "write something in *this* one first, rookie" is a knowing callback.
+  - The page states that St. Patrick's was Wed Mar 17 and that the call was 12:40 AM CDT Thu Mar 18.
+  - ★ c6 (silent, canon / grab / start) keeps her reading on all roads. Wes's silence is not a lie (only the dodge is a lie-shape) and is noted once in his head.
+  - Ledger +1 ◆ (hindsight).
+- **Girls' night is the user's slip and costly fix.**
+  - **The slip is the Hamilton: "Twenty turns. He counts them—" / "—or so I'd imagine."** Caroline wound it in the Saab on Nov 14.
+  - It is set up Monday night, when Kelsey winds the watch for the first time and he stops her with "That's good." and no number.
+  - The fix is in the Teter vending alcove by the stair door. Its half-truth says "for a while" (2h47m), with no floor, and is silent on the two inches and "Not yet."
+  - Caroline's cost is shown only through her tells ("At ten thirty-two.", the cheek, the alcove alone).
+  - **The scene is EXTERIOR** (no interior to anyone), as are `lindsay_kitchen`, the Kelsey half of `the_thread`, and `six_fifty`.
+  - Kelsey tells Bree that night, in the dark, and Lindsay on Thursday in her Smith Avenue kitchen (a bangs trim).
+  - **Lindsay's verdict is split:** the "just friendship ... however weird it looks" half is in E3. **"He's such a great guy, Kels. He loves you. He's worth putting up with the weird." is held for E4** (her couch, Sat night).
+  - **Knowledge change:** Kelsey, Bree and Lindsay know Caroline sat with Wes "in the stairwell at Briscoe" the night Dani ended it (`s4e3StairwellTold`). This arms Apr 12.
+- **New: call #62, Wed night (Thu 12:52-1:31 AM).**
+  - Wes sits on the FIRST step of the flight to five, the Dec 15 step, without deciding to.
+  - Caroline tells him all of it. Her apology is in register, with no plain "I'm sorry".
+  - Then, plainly: "Wes. It hurt to say. I don't mean the stairwell... I mean saying I was glad. That she makes you happy." That is Caroline's S4 "Wes" #3.
+  - Wes's rationalization is said twice, and he winds the watch late (1:53), counting twenty aloud.
+  - Calls 60 → 62 (#61 Tue 12:21 AM, two minutes; no call Mon, Thu or Fri).
+- **Bible majors removed or replaced:** 9 (who tells Wes: Teo, fixed); 10 (tell Kelsey first); 11 (Caroline's Fri 4 PM text, CUT; its content moves to the porch in person); 12 (walk Caroline home from girls' night; he walks her TO the door instead); 13 (Friday night Teter; Kelsey asks for the night). The new majors are: first words (c1), "Why is Caroline here?" (c4, Monday at the glider), "Does Reid know about that?" (c5), "Why does she know that?" (c7, Wed dinner: Ballantine, Thursday at four), "it hurt" (c8), and the porch reply (c14). 14 majors, 13 minors.
+- **Friday is the user's.**
+  - The 2:14 PM post. Jordyn (A-D-Tau, Kelsey's pledge class) forwards the link at 2:51.
+  - Kelsey texts only, at 3:26 PM: "Can I have a night to myself tonight?" It is capitalized and plain, unlike her usual texts. She skips thanking a door.
+  - Teo tells Wes at 4:05; then Wes sees her text and gives her the night.
+  - Dani nods once at the Briscoe desk.
+- **The dusk porch moves from 6:40 PM to 7:52-8:02 PM** (computed sunset ≈ 8:03 PM EDT, civil dusk ≈ 8:30; the user says "dusk").
+  - The comment "update she's on the porch rn" posts at **7:58 PM**, seen by the player in Teo's window. Wes sees only Teo's face.
+  - "The desk has reviewed the coverage."; the sweatshirt goes "in a drawer". Neither says she came anyway.
+- **Kilroy's.** The door is as the user staged it (18+ Thursday, X'd hands, drinks passed back, no fake IDs; Teo: "It's on a *card.*").
+  - **RESEARCH CONFLICT:** a local wiki summary says Kilroy's on Kirkwood went 21+ in May 2007. The 18+ Thursdays found online belong to Kilroy's Sports (Walnut St), from later years. Nothing could be verified for Kirkwood in 2010.
+  - **bloomingpedia.org could not be fetched from this session; it has to be allowed in the session's network settings to verify.** The page shows no policy text.
+  - Kelsey leaves at 12:30 ("Go. Be twelve."). At 1:20 a hand in a camel cuff feeds the jukebox ("Jukeboxes are random, Kincaid.").
+  - The dance is goofy and sung. One held look comes in the last chorus, and she breaks it with "You sing like a radiator, Kincaid." The flash catches the laughing part.
+  - Sully: "Forty-one."
+- **Butler 63, Syracuse 59 (V; tip 7:07 PM ET, over by ~9:15)** is on the Lambda Nu house TV before Kilroy's, not on Kilroy's TVs. The ACA signing (Tue Mar 23, V) is one line on the Commons TV.
+- **Fixtures begun:**
+  - the glider and "the Kappa seat" (Rhett, Mon);
+  - the Monday and Wednesday house dinners;
+  - the Wells table (Tue; 4th floor, west windows†).
+- **Ledger 17 → 21:**
+  - the count question +1 (all roads);
+  - *3/18.* +1 ◆;
+  - the thread +2;
+  - Brick +0 (S3-booked; pays);
+  - the slip +0 (`s4e3Slip`; the fix explains it).
+- **Stats:**
+  - **Kelsey:** Kb 28, Kt 18 (dodge; −2 waits for E4).
+  - **Caroline:** Cb 20, Ct 20, Cr 19, Cj 12 (unchanged by design; "it hurt" is not jealousy).
+  - **Wes and the counters:** Want 15; cameBack 7; pastIt 6; teo 12; grudge 18.
+  - **Touch ledger:** S4 5 (dance, walk, hug); series hugs 3.
+- **New flags:** `lnSweatshirt`, `kilroysDance` and `boardThreadSeen` are first set here, plus `s4e3*`. `lindsay.vouch` is NOT set in E3 (it is breakup-1-only).
+- **Plants:** Brick (spent) and Strickland's drawer (*Arnett?*, tag, run out of order after the end card). New names: Jordyn's role, and Hadley (Kappa Rho, one line).
+- **Ledger correction for the room:** KNOWLEDGE_LEDGER's Wes S4E02 lines "Hannah 'Early.' Sun Mar 21" and Hannah "Mar 15 '3'" are canon-expectation values. The save has the desk text and "Sunburned. No number." E3's m1 follows the save.
+- **Weather (M, search summaries):** Tue rain (~43/35°F); Wed mild and dry (~62°F); Fri wet (~0.97"). Adjectives only on the page. extremeweatherwatch.com was not fetched directly.
+- **Word count:** ≈ 34.6k on one path (~31k raised ~3.5k for the Teter scene).
+- **E3 public title** "Dreams" matches `season4_shape_PUBLIC.md` row 3, S4E02's "Next:" card and §7. No disagreement. E3's end card reads "Next: “Steps.”" (public row 4).

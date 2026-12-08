@@ -1541,7 +1541,7 @@ function renderFb(newIds, onClose, closeLabel){
     <div class="fbbody"><div class="fbl"><div class="me">${fbAvatar(me, true)}<span>${esc(nameOf(me))}</span></div><ul><li class="on">News Feed</li><li>Messages</li><li>Events</li><li>Photos</li><li>Friends</li></ul></div>
     <div class="fbm"><h2>News Feed <span>Top News · <b>Most Recent</b></span></h2><div class="fbpub"><span class="ta">What’s on your mind?</span><span class="fbsh">Share</span></div>
     ${feed.length ? feed.map(it=>fbStory(it, newIds && newIds.includes(it.id))).join('') : '<p style="padding:20px 0;color:#999">No news to show.</p>'}</div>
-    <div class="fbr"><h3>Requests</h3><p>1 friend request</p><h3>Sponsored</h3><p><a>Kilroy’s on Kirkwood</a><br>$2 wells Thursday. Must be 21.</p></div></div></div>
+    <div class="fbr"><h3>Requests</h3><p>1 friend request</p><h3>Sponsored</h3><p><a>Kilroy’s on Kirkwood</a><br>$2 wells Thursday.</p></div></div></div>
     <div class="pctl"><button class="btn small primary" id="fbDone">${esc(closeLabel||'Close')}</button></div>`;
   $('#fb').hidden = false; fbOpen = true;
   const el = wrap.querySelector('.win'); if(!reduced()) el.classList.add('pop');
