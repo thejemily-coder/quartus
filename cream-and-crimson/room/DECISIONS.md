@@ -1496,3 +1496,8 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   - **SUN MAR 28:** DANI shows up at his dorm with THE TWO COFFEES (the first coffee visit; "you're my jackass"); they walk and talk as logged. Wes TRIES AGAIN WITH KELSEY, MAKING A GESTURE (room invents it). She is still crying over it but tells him SHE'LL HEAR HIM OUT THE NEXT DAY, and goes to Lindsay again, who now vouches for Wes EVEN MORE STRONGLY.
   - **MON MAR 29:** they meet the earliest their schedules allow and TALK IT OUT as planned (the make-up talk: the whole truth about Dani, plus THE LIE). THEY'RE BACK TOGETHER, STRONG AND VERY GOOD, the entire week leading up to Easter.
   - Net: breakup 1 lasts about two days; the second stint runs Mon Mar 29 to Sun Apr 11 (~13 days).
+- **(user) S4 BIBLE QUESTIONS, ANSWERED.**
+  - RUTH ANN ASKS CAROLINE ONCE, before the stretch starts: "Is there anything I should know?" Caroline: "No." Ruth Ann takes her at her word, then watches it not be true.
+  - DANI'S SUMMER HOME IS MERRILLVILLE (canon). The "home in Chicago (family, the restaurant)" note in S4 ENDING AND S5 is retired.
+  - KILROY'S (Thu Mar 25): an 18-AND-OVER NIGHT; X'd hands at the door; older brothers and sisters pass drinks back. No fake IDs.
+  - The double date at Restaurant Tallent (on the square, a block off Kirkwood) is fine (room default; "Kirkwood" in the earlier entry meant the downtown strip).
