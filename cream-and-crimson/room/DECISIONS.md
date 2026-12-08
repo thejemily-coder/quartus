@@ -1481,3 +1481,7 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
   3. A HOUSE NICKNAME pairing her with Wes (room picks; e.g. "the Desk," "Corrections," or "Mrs. Kincaid" muttered once). KELSEY HEARS IT.
   4. CROSS-HOUSE MIX-UPS: at a mixer a brother introduces Caroline as "Wes's...", catches himself, finishes "friend"; a visiting brother assumes outright she's his girlfriend.
   - This is "too, not instead of": the same brothers like Kelsey and treat her as his girlfriend as well. It predates and seeds the post-breakup-2 "friendship" runner (which stays house-internal at first).
+- **(user) CAROLINE AND KELSEY, S4.**
+  - **FIRST STINT (Mar 10 to breakup 1):** Caroline WARMS MORE TO KELSEY: one-on-one things, or a GIRLS' NIGHT with their friends, PRECISELY BECAUSE she notices Kelsey's growing discomfort and is DESPERATE TO KEEP HER TIME WITH WES now that she doesn't have to steal it. Kelsey doesn't like it but CAN'T ARTICULATE THE PROBLEM; it makes things worse.
+  - **SECOND STINT (make-up to breakup 2):** Caroline likes it LESS: she thought she was rid of Kelsey. Now KELSEY is the one making the effort (part of the make-up's new understanding). BOTH HATE IT AND FEEL THEY HAVE TO DO IT ANYWAY. (Pairs with Reid's double date: the same forced closeness, in a group.)
+  - Caroline's motive is never stated aloud on the page; the player reads it through her cutaways and the desk.
