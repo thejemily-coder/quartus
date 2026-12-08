@@ -20,7 +20,7 @@ PART('teter_friday', {
     { t: 'p', text: "“Lights off at eleven,” Bree said, from the loft, when they came in. “I’m *serious.* I have an alarm at five forty-five and I’m driving eight hundred miles with Shayna’s blender in my lap. Eleven.”" },
     { t: 'p', text: "“*Eleven,*” said Kelsey. “We know. Go to sleep.”" },
     { t: 'p', text: "“I’m going to sleep *at* eleven. I’m *preparing* to sleep now.” Bree pulled the mask down, and then pushed it up again. “Did you see the mirror?”" },
-    { t: 'p', text: "There was a Post-it on the mirror on the back of the door, at eye height, yellow, in purple ink, in Bree’s small neat hand. Bree had heard about it from Shayna within the hour; Shayna had walked back from the cookout early to find an outlet for the blender, and had evidently found Bree first." },
+    { t: 'p', text: "There was a Post-it on the mirror on the back of the door, at eye height, yellow, in purple ink, in Bree’s small neat hand. Bree had been on the lawn when Teo said it, and had written the Post-it before the cookout was over." },
     { t: 'p', text: "***THE GIRLFRIEND — 6:30 SHARP — B.***" },
     { t: 'p', text: "Kelsey laughed. She stood in front of the mirror and read it and laughed, and said “Oh my *gosh,* Bree,” and peeled it off the glass and stuck it on the front of her own hoodie, over her heart, like a name tag at a conference." },
     { t: 'p', text: "It was a real laugh. It was a little shorter than it would have been on Wednesday. He noticed it the way you notice a clock is a minute off, without doing anything about it; she had a lot to pack." },
@@ -49,7 +49,7 @@ PART('teter_friday', {
         blocks: [
           { t: 'p', text: "He let her be. He folded the shirt he had, and the next one, and said nothing, and after a moment she put the flip-flops into the suitcase, one on each side, and zipped the lid most of the way, and got up." },
           { t: 'p', text: "She went up the ladder with a magazine. It was one of Bree’s, a beach issue, with a girl on the cover laughing at something outside the frame, and she lay on her stomach on the quilt with her chin on her fists and opened it and looked at a page." },
-          { t: 'p', text: "She did not turn it for a while. He could see from the floor that she did not turn it. It was a page with a list of ten things on it, and she lay looking at it with her feet crossed in the air behind her, not moving." },
+          { t: 'p', text: "She did not turn it for a while. He could see from the floor that she did not turn it. It was a page of sunglasses with the prices beside them, and she lay looking at it with her feet crossed in the air behind her, not moving." },
           { t: 'p', text: "Then she said, to the page, “Eight days.”" },
           { t: 'p', text: "“Eight days.”" },
           { t: 'p', text: "She turned the page." }

@@ -56,7 +56,7 @@ PART('the_desk_is_born', {
       { from: 'kelsey', text: "studying :( have fun!! dont let rhett name anything", time: 'Thu 8:30 PM' },
       { from: 'wes', text: "will try. go get an A captain", time: 'Thu 8:31 PM' }
     ] },
-    { t: 'p', text: "She would be at the A-D-Tau house on Third Street at the long table in the chapter room with four sisters and a stack of flash cards for a Friday-morning exam in a class she called *Kids and Their Brains*, which was not its name. She had said on the phone at dinner that she was *so jealous,* in the voice that meant she was not jealous at all, and that he had to take Caroline to the basement and beat Rhett, *for me,* and that she loved him, and that she had to go because Shayna had made a schedule with a bathroom column." },
+    { t: 'p', text: "She would be at the A-D-Tau house on Third Street at the long table in the chapter room with four sisters and a stack of flash cards for a Friday-morning exam in a class she called *Kids and Their Brains*, which was not its name. She had said on the phone at dinner that she was *so* sad to miss it, and that he had to take Caroline to the basement and beat Rhett, *for me,* and that she loved him, and that she had to go because Shayna had made a schedule with a bathroom column." },
     { t: 'card', kind: 'location', text: "The basement · 8:50 PM" },
     { t: 'p', text: "The basement was low and long, with pipes along the ceiling that tall brothers had learned the hard way and a pong table at one end that had been a door until 1998, still with the hinge holes in it. The dock sat on a shelf by the stairs with an iPod in it that belonged to whoever had last been brave enough to plug one in. The cups were in triangles. Rhett Strand, social chair, in a shirt with flamingos on it in March, had the far end of the table with Hallie, and the near end belonged to Wes and Caroline, because Rhett had pointed at them on the stairs and said “You two. *Now,*” and that had been the draw." },
     { t: 'p', text: "She was bad at it. She was bad at it with the precision of a person who has never been bad at anything in public and has decided to treat it as research. Her first ball went over the table entirely and into the dark beyond it, where something metal rang. Her second hit a pipe. She watched each one go like a scientist watching a rat go the wrong way in a maze: with interest, and without taking it personally." },
@@ -68,14 +68,14 @@ PART('the_desk_is_born', {
     { t: 'p', text: "She picked up the next ball, held it at eye level, considered the far triangle for a long second as though it owed her money, and threw. It went in. It went in so cleanly that it did not touch the rim, just a small wet *plock* and the ball turning in the beer. Hallie said a word that Hallie’s mother would not have liked." },
     { t: 'p', text: "Caroline looked at the cup without any expression at all. “Item.”" },
     { t: 'p', text: "There was a pause in the basement. Not a silence; the dock was going, and somebody upstairs dropped something, and the pipes knocked. But the far end of the table had stopped." },
-    { t: 'p', text: "Rhett had a cup halfway to his mouth. He put it down. He looked at Caroline, and then at Wes, and then at Caroline again, slowly, like a man in a museum who has just noticed that the painting is looking back." },
+    { t: 'p', text: "Rhett had a cup halfway to his mouth. He put it down. He looked at Caroline, and then at Wes, and then at Caroline again, slowly." },
     { t: 'p', text: "“Did she just call herself *the desk?*”" },
-    { t: 'p', text: "Nobody answered him. That was enough for Rhett. Rhett had never in his life needed an answer to go on." },
+    { t: 'p', text: "Nobody answered him. That was enough for Rhett. Rhett had never needed an answer to go on." },
     { t: 'p', text: "“**She’s the Desk,**” he announced, to the basement, with both hands, as if unveiling something. “**Kincaid. The *Desk* is thirsty.**”" },
     { t: 'p', text: "And it went round the basement the way things go round a basement, which is all at once. “Desk’s up.” “Desk, you’re on the left.” Somebody on the couch by the dock said “*The Desk,*” in a deep voice, like a movie trailer. Sully, coming down the stairs, heard it from the fourth step and said “Who’s the Desk?” and four people pointed." },
     { t: 'p', text: "Caroline went pink." },
     { t: 'p', text: "It started at her ears. He had never seen it before; he had seen her go white, once, and he had seen her go very still, more than once, but he had never seen her go pink, and it went from her ears down her neck into the collar of the gray sweater as if somebody were filling her from the top. She looked at him. It was a quick look and it had a question in it, and he did not know the answer, and she did not wait for him to find it." },
-    { t: 'p', text: "She looked at the room instead. He watched her do it. She read it the way she read every room, in order, from the top: Rhett, grinning with all his teeth, delighted with himself the way he was delighted with anything loud; Hallie, laughing at Rhett, not at her; Sully on the stairs with a Coke; the couch by the dock, where nobody was looking at anybody but the table. Across the street there was a porch where a name was a thing that got done to you, where there was a list of names that was a kind of weather. He watched her look for that here, carefully, the way you test ice, and not find it. Nobody in the basement meant anything by it. It was a name. It was the kind of thing Lambda Nu did to anybody it liked, the way it had made Lincoln House Statistician and Pete a permanent guest, because a house of broke history nerds would rather give you a title than a hard time." },
+    { t: 'p', text: "She looked at the room instead. He watched her do it. She read it the way she read every room, in order, from the top: Rhett, grinning with all his teeth, delighted with himself the way he was delighted with anything loud; Hallie, laughing at Rhett, not at her; Sully on the stairs with a Coke; the couch by the dock, where nobody was looking at anybody but the table. Across Jordan there was a porch, Zeta’s, where a name was a thing that got done to you, and a list of them was a kind of weather. He watched her look for that here, carefully, the way you test ice, and not find it. It was a name. It was the kind of thing Lambda Nu did to anybody it liked, the way it had made Lincoln House Statistician and Pete a permanent guest, because a house of broke history nerds would rather give you a title than a hard time." },
     { t: 'p', text: "Something in her shoulders let go a quarter of an inch." },
     { t: 'p', text: "Rhett held a fresh cup out to her across the table, at arm’s length, with a little bow." },
     { t: 'p', text: "She took it. “**Thank you,**” she said. “**The Desk is thirsty.**”" },
@@ -84,7 +84,7 @@ PART('the_desk_is_born', {
       { tag: 'Wince', text: "Wince.",
         fx: { flag: { s4e1DeskName: 'wince', deskNick: true }, log: "Thu Mar 11. The house named Caroline the Desk. I winced." },
         blocks: [
-          { t: 'p', text: "He winced. He did not mean to; it got onto his face on its own, the face of a man watching somebody else open his mail." },
+          { t: 'p', text: "He winced. He did not mean to; it got onto his face on its own." },
           { t: 'p', text: "Rhett saw it, because Rhett saw everything that might be funny. “Oh, he *hates* it. Look at him. Desk, he *hates* it.”" },
           { t: 'p', text: "Caroline did not look at him. She looked at the triangle, and chose a cup. “**The source is overruled.**”" }
         ] },
@@ -146,7 +146,7 @@ PART('the_desk_is_born', {
     { t: 'p', text: "“New Orleans,” said Wes, at the same time as the end of her sentence, so that it sounded like one person talking. “January eighth. Two weeks after the war was over. Nobody’d told Jackson.”" },
     { t: 'p', text: "“Nobody had told the British,” she said." },
     { t: 'p', text: "“Nobody had told anybody. It was a boat.”" },
-    { t: 'p', text: "“The desk regrets the boat.”" },
+    { t: 'p', text: "“The Desk regrets the boat.”" },
     { t: 'p', text: "Brick looked at the card, and at the back of the card, and at Colin. “That’s—yeah. That’s what it says. Short couch.”" },
     { t: 'p', text: "Colin closed his mouth. He looked at the two of them on the short couch for a moment, and said “Hm,” the way he said it at a chapter meeting when somebody had made a better argument than he had expected from that side of the room. Something crossed his face that on anybody else would have been plain pleasure; on Colin it looked like a man putting a paper in a file he meant to keep. Then he toasted them, an inch, with the beer." },
     { t: 'p', text: "Rhett, from the doorway, where he had come up to watch: “The *Desk* knows *Ghent?*”" },
@@ -212,13 +212,13 @@ PART('the_desk_is_born', {
         blocks: [
           { t: 'p', text: "“We could go the long way,” he said. “Up to Seventh, through Dunn—”" },
           { t: 'p', text: "“Yes,” she said, before he had finished, already on the second step. “**For exercise.**”" }
-        ], goto: 'long_way_meadow' },
+        ], then: 'long_way_meadow' },
       { tag: 'Kirkwood', text: "“We could go the long way. Down Kirkwood.”",
         fx: { flag: { s4e1LongWay: 'kirkwood', s4e1WalkTouch: 'shoulder' }, log: "Thu Mar 11. Walked Caroline back to Read the long way, down Kirkwood." },
         blocks: [
           { t: 'p', text: "“We could go the long way,” he said. “Over to Indiana, down Kirk—”" },
           { t: 'p', text: "“Yes,” she said, before he had finished, already on the second step. “**For exercise.**”" }
-        ], goto: 'long_way_kirkwood' }
+        ], then: 'long_way_kirkwood' }
     ] }
   ]
 });

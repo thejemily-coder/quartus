@@ -22,7 +22,7 @@ PART('one_text', {
       { from: 'CORRECTIONS DESK', text: "Item. Tuesdays and Thursdays, 12:15, the table under the clock. The desk has written it in ink. No reply requested.", time: 'Wed 11:52 PM' }
     ] },
     { t: 'p', text: "He read it by the light of the screen." },
-    { t: 'p', text: "There was nothing in it for the night he was having. It did not ask how the night was. It did not say happy birthday, part anything. It did not say good night. It was the schedule, written down, sent at about the hour she would have called, so that the hour would have something in it; and that was what made it the right text, and that was all it was." },
+    { t: 'p', text: "There was nothing in it for the night he was having. It did not ask how the night was. It did not say happy birthday, part anything. It did not say good night. It was the schedule, written down; and that was what made it the right text, and that was all it was." },
     { t: 'choice', id: 's4e1m3_wedText', style: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', time: 'Wed 11:54 PM', prompt: "*No reply requested.*", options: [
       { tag: 'Received', text: "“Received.”", sms: "Received.", time: 'Wed 11:54 PM',
         fx: { flag: { s4e1WedText: 'received' }, log: "Wed Mar 10, 11:52 PM. One text from the desk, the schedule. Received." },
@@ -39,7 +39,7 @@ PART('one_text', {
         cond: "f.itemReply !== 'thanks'", lockedHint: "The desk is not owed thanks. It said so.",
         fx: { flag: { s4e1WedText: 'thanks' }, log: "Wed Mar 10, 11:52 PM. One text from the desk, the schedule. I thanked it." },
         blocks: [
-          { t: 'p', text: "Nothing came back. Nothing had been requested." }
+          { t: 'p', text: "Nothing came back. He had not expected anything to." }
         ] }
     ] },
     { t: 'p', text: "It was nice of her not to call." },

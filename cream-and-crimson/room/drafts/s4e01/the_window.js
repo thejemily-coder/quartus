@@ -15,7 +15,7 @@ PART('the_window', {
   heat: 1,
   blocks: [
     { t: 'p', text: "He had told her at the Union door, at half past one, in front of Bernie and Kasia and a tray of somebody’s cold fries: three-fifteen, and where. He had said it fast, the way you give directions to somebody who already knows the town, so that it would sound like nothing. Bernie had looked at Kasia. Caroline had said “Noted,” and gone." },
-    { t: 'p', text: "Kelsey had come and gone since then with her index card, and the house had gone back to its afternoon. He had the card in his back pocket. He had an hour and three-quarters, and then four, and the four were spoken for." },
+    { t: 'p', text: "Kelsey had come and gone since then with her index card, and the house had gone back to its afternoon. He had the card in his shirt pocket. He had from a quarter past three until seven, and seven was spoken for." },
     { t: 'choice', id: 's4e1c3_window', style: 'action', prompt: "*Three-fifteen. You told her where.*", options: [
       { tag: 'Window', text: "The window seat on Kirkwood.",
         fx: { flag: { s4e1Window: 'kirkwood' }, log: "Wed Mar 10. Met Caroline in the afternoon. A window seat on Kirkwood." },
@@ -31,9 +31,9 @@ PART('the_window', {
         fx: { flag: { s4e1Window: 'wells' }, log: "Wed Mar 10. Met Caroline in the afternoon. The bench by the Wells statue." },
         blocks: [
           { t: 'card', kind: 'location', text: "The Old Crescent · 3:15 PM" },
-          { t: 'p', text: "Herman B Wells sat at one end of his bench in the Old Crescent in bronze, in a suit, with his hand up, the way he had sat there through every football weekend and every freshman who had climbed into his lap for a picture: as if he had just seen somebody he knew across the lawn and was about to call out to them, and had been about to for years. The limestone buildings stood around him at a respectful distance. A squirrel was going through a trash can with the seriousness of an auditor." },
+          { t: 'p', text: "Herman B Wells sat at one end of his bench in the Old Crescent in bronze, in a suit, with his right hand held out to be shaken, the way he had sat there for every exam week and every freshman who had ever sat down beside him for a picture: as if he had just seen somebody he knew across the lawn and was waiting, patiently, for them to come over, and had been waiting for years. The limestone buildings stood around him at a respectful distance. A squirrel was going through a trash can with the seriousness of an auditor." },
           { t: 'p', text: "Wes got there at five past with two coffees from the Union in a cardboard tray and stood holding them, because sitting down on the bench next to a statue by yourself felt like something you would have to explain." },
-          { t: 'p', text: "She came along the path from the gates in the camel coat. She took one of the coffees out of the tray without asking which, because she knew which, and looked at the bench, and at the man on it, and at his hand." },
+          { t: 'p', text: "She came along the path from the gates in the camel coat. She took one of the coffees out of the tray without asking which, because she knew which, and looked at the bench, and at the man on it, and at the hand he held out." },
           { t: 'p', text: "“We are interrupting a man,” she said." },
           { t: 'p', text: "“He doesn’t mind. He ran this place for a quarter of a century. He’s seen worse.”" },
           { t: 'p', text: "“Then we shall sit at the other end and not look at him.” She sat. She put both of her hands flat on the slat beside her, as if the bench might go somewhere. “Item one,” she said, to the lawn." },
@@ -54,12 +54,12 @@ PART('the_window', {
         ] }
     ] },
     { t: 'p', text: "It was the first afternoon since August that was not something else." },
-    { t: 'p', text: "He worked it out somewhere in the first ten minutes, while she was taking the lid off her coffee to let it cool and putting the lid back on because it had cooled too fast. Everything they had had since August had been something else first. A call at an hour she set, counted. A study group with Lincoln for a chaperone. A Wednesday table she left at one o’clock sharp to sign a book. A stair. A pay telephone on Tenth Street at two in the morning. A registered function, with a guest list and a sign. All of it had been late, or listed, or stolen from somebody’s rule. This was a quarter past three on a Wednesday in daylight, and nobody had it written down." },
+    { t: 'p', text: "He worked it out somewhere in the first ten minutes, while she was taking the lid off her coffee to let it cool and putting the lid back on because it had cooled too fast. Everything they had had since August had been something else first: late, or listed, or stolen from somebody’s rule. This was a quarter past three on a Wednesday in daylight, and nobody had it written down." },
     { t: 'p', text: "He kept checking anyway. He caught himself at it twice: a look at the street for a boy in a parka with a clipboard. In December Cole Mahler had told him on a deck in Carmel that a Zeta pledge kept a clipboard, and that his Tuesdays were on it. There was no parka. There was a woman with a stroller and a guy on a skateboard eating an apple. It was allowed. He checked again." },
     { t: 'p', text: "“I keep waiting for somebody to tell us to leave,” he said." },
     { t: 'p', text: "“Who?”" },
     { t: 'p', text: "“I don’t know. Somebody with a clipboard.”" },
-    { t: 'p', text: "“The desk has met everybody in this town with a clipboard,” she said. “None of them are here. The desk looked.” She held the cup with both hands. She looked down at them, holding it. “**The desk is not accustomed to being without a schedule. It has found that it does not know what to do with its hands.**”" },
+    { t: 'p', text: "“I have met everybody in this town with a clipboard,” she said. “None of them are here. I looked.” She held the cup with both hands. She looked down at them, holding it. “**The desk is not accustomed to being without a schedule. It has found that it does not know what to do with its hands.**”" },
     { t: 'p', text: "She showed him: both of them, around the cup, holding on. Then she put the cup down and did not know what to do with them again, and put them in the pockets of the coat, and took them out." },
     { t: 'p', text: "“There’s a board at the house,” she said. “By the door. Name, destination, time out, time back. The pledge column had a box for the escort. It has been painted over since Saturday, in a white that does not match. The desk signed itself out at five past three. It wrote down a time out. It left the time back empty.” She turned the cup a quarter turn on the ledge, the way you would turn a valve. “Nobody has telephoned to ask.”" },
     { t: 'p', text: "“Nobody’s going to.”" },
@@ -86,7 +86,7 @@ PART('the_window', {
       { t: 'p', text: "“It is in progress. The desk will tick it on the way out.”" }
     ] },
     { t: 'if', cond: "f.s4e1Window === 'wells'", then: [
-      { t: 'p', text: "He looked at it, and at the lawn, and at the bronze man at the far end of the bench with his hand up. “This is a bench.”" },
+      { t: 'p', text: "He looked at it, and at the lawn, and at the bronze man at the far end of the bench with his hand out. “This is a bench.”" },
       { t: 'p', text: "“The desk is aware it is a bench. The desk will count it as a draft.”" }
     ] },
     { t: 'if', cond: "f.s4e1Window === 'gates'", then: [
@@ -96,7 +96,7 @@ PART('the_window', {
     { t: 'p', text: "“What’s two?”" },
     { t: 'p', text: "“**The desk is working on two.**”" },
     { t: 'p', text: "She closed the notebook before he could think of anything for it." },
-    { t: 'p', text: "Then she asked about tonight, which she had been going to do since three-fifteen; he could see her get there by stages, like a reporter coming round to the question she had actually come for. She asked it as the desk asked about Kelsey, which was the way a beat reporter asks about a story she follows closely and likes: with interest, and in order. What was the program. He did not know the program. He took the index card out of his back pocket and gave it to her." },
+    { t: 'p', text: "Then she asked about tonight, which she had been going to do since three-fifteen; he could see her get there by stages, like a reporter coming round to the question she had actually come for. She asked it as the desk asked about Kelsey, which was the way a beat reporter asks about a story she follows closely and likes: with interest, and in order. What was the program. He did not know the program. He took the index card out of his shirt pocket and gave it to her." },
     { t: 'p', text: "She read it. ***BIRTHDAY PART TWO. 7:00 PM. TETER. BRING NOTHING.*** The last two words had been underlined twice." },
     { t: 'p', text: "“The desk admires the underlining.”" },
     { t: 'p', text: "“I asked her not to tell me the rest.”" },
@@ -105,7 +105,7 @@ PART('the_window', {
     { t: 'p', text: "“The desk hopes so. A birthday that is sung well is a performance. One that is sung badly is a present.” She thought about it. “On Tuesday, at the party—” she said, and stopped, and finished somewhere else: “—Travis Arnett told the desk you were a catcher. He said one can tell by the feet.”" },
     { t: 'p', text: "Tuesday came back for a second with the word, the porch and the cold wool of the coat, and he filed it where he had filed it Tuesday night at the sink: good friends, the kind of thing you didn’t say in front of people. It went back into its place without any trouble." },
     { t: 'p', text: "“He’s right,” Wes said. “You can.”" },
-    { t: 'p', text: "“The desk looked. It could not tell.” She drank the last of the coffee and set the cup down and looked at her hands again, which had nothing to hold now, and folded them. “The desk is going to want this again,” she said. “Not *this.* A version of this that can be scheduled. The desk does better with a schedule. It has just discovered that about itself, at some expense.”" },
+    { t: 'p', text: "“I looked. I could not tell.” She drank the last of the coffee and set the cup down and looked at her hands again, which had nothing to hold now, and folded them. “The desk is going to want this again,” she said. “Not *this.* A version of this that can be scheduled. The desk does better with a schedule. It has just discovered that about itself, at some expense.”" },
     { t: 'choice', id: 's4e1c4_lunch', style: 'dialogue', prompt: "*A version of this that can be scheduled.*", options: [
       { tag: 'Schedules', text: "“Tuesdays and Thursdays. Our schedules line up.”",
         fx: { flag: { s4e1LunchHow: 'line' }, log: "Wed Mar 10. Caroline and I agreed to lunch Tuesdays and Thursdays. Our schedules line up." },
@@ -170,7 +170,7 @@ PART('the_window', {
         fx: { flag: { s4e1KCall: 'table' } },
         blocks: [
           { t: 'p', text: "“Hey.”" },
-          { t: 'p', text: "“*Are you on your way?* Don’t be early. Don’t be late. Be *exactly.*” He could hear the chemistry building around her, a door, somebody’s keys. Then she stopped. “Wait. Who’s that? Is that—is that *Caroline?* HI CAROLINE.”" },
+          { t: 'p', text: "“*Are you on your way?* Don’t be early. Don’t be late. Be *exactly.*” He could hear the biology building around her, a door, somebody’s keys. Then she stopped. “Wait. Who’s that? Is that—is that *Caroline?* HI CAROLINE.”" },
           { t: 'p', text: "Caroline leaned an inch toward the phone, no more, and said in her clearest voice, the one for porches and parents, “Good evening, Kelsey.”" },
           { t: 'p', text: "“*Tell her she’s the best.* Bye. Seven.”" },
           { t: 'p', text: "She was gone. Caroline was already standing up, buttoning the coat from the bottom, all of the buttons." }
@@ -204,7 +204,7 @@ PART('the_window', {
     { t: 'p', text: "“Okay,” he said." },
     { t: 'p', text: "“Tomorrow. Twelve-fifteen. The clock.” She looked once up the street and once down it, the way you look before you cross, though she was not crossing. “Good night, Kincaid.”" },
     { t: 'p', text: "“Night, Whitlock.”" },
-    { t: 'p', text: "She went one way and he went the other. He did not watch her go. He had somewhere to be in twenty minutes, and it was across campus, and he walked it fast with his hands in his jacket and the index card in his back pocket, north past the dark Old Crescent and the lit library and up toward the Teter lights, which were on, all of them, in every window, the way dorms are at seven on a Wednesday." },
+    { t: 'p', text: "She went one way and he went the other. He did not watch her go. He had somewhere to be in twenty minutes, and it was across campus, and he walked it fast with his hands in his jacket and the index card in his shirt pocket, north past the dark Old Crescent and the lit library and up toward the Teter lights, which were on, all of them, in every window, the way dorms are at seven on a Wednesday." },
     { t: 'p', text: "It was a good afternoon. He was going to a better night." }
   ],
   next: 'birthday_two'

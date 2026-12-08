@@ -28,7 +28,7 @@ PART('cold_open', {
     { t: 'p', text: "The hooks were where they always were, the iron row on its board by the door. Most of them were empty in the daytime. The mug that said LINCOLN was hung by its handle on the end one, where Tack had hung it last night for somebody to find." },
     { t: 'p', text: "Her scarf was on its hook. The yellow one, the long one, right where she had left it when she had run out of here at eleven-thirty with Lindsay leaning on the horn, and she had been in bed at Teter before she thought, *My scarf,* and been too happy to care." },
     { t: 'p', text: "On the next hook was Wes’s coat." },
-    { t: 'p', text: "She looked at it. It was a half second, maybe; the scarf on one hook and his coat on the hook beside it, the shoulders of it hanging down a little slack the way his coats always hung, as if they were tired. She did not know why she looked at it. There was nothing to look at. It was a coat on a hook." },
+    { t: 'p', text: "She looked at it. It was a half second, maybe; the scarf on one hook and his coat on the hook beside it, the shoulders of it hanging down a little slack the way his coats always hung, as if they were tired." },
     { t: 'p', text: "She took the scarf." },
     { t: 'p', text: "She was winding it round her neck, twice, and then a third time for luck, when she heard him on the stairs." },
     { t: 'p', text: "He came down from the second floor two steps at a time and slowed down at the landing when he saw her, which she liked, she liked very much that he still slowed down. He had on a clean shirt, the blue one, and his hair was damp at the back. He had texted her at seven, *slept in the bunker. tack made the couch like a hospital,* and she had sent back nine exclamation points and gone to practicum in room nine with no voice left at all." },
@@ -60,7 +60,7 @@ PART('cold_open', {
     { t: 'p', text: "It was written in purple marker, in capitals, with the letters gone over twice so they would be fat." },
     { t: 'p', text: "***BIRTHDAY PART TWO. 7:00 PM. TETER. BRING NOTHING.***" },
     { t: 'p', text: "“Seven,” he said." },
-    { t: 'p', text: "“I said *after* two. Seven is after two. Seven is *extremely* after two.” She ticked it off on her fingers. “I have class at two-thirty. I have a lab until five-fifteen, which is three hours of a whole dead *frog.* And I need the room, to *myself,* to do things to it, and Bree’s at Shayna’s, because it’s Wednesday. So.” She put the card into his shirt pocket and patted it flat. “Seven.”" },
+    { t: 'p', text: "“I said *after* two. Seven is after two. Seven is *extremely* after two.” She ticked it off on her fingers. “I have class at two-thirty. I have a lab until six-fifteen, which is three hours of a whole dead *frog.* And I need the room, to *myself,* to do things to it, and Bree’s at Shayna’s, because it’s Wednesday. So.” She put the card into his shirt pocket and patted it flat. “Seven.”" },
     { t: 'p', text: "“Don’t tell me the rest.”" },
     { t: 'p', text: "“You *asked* me not to. On Third Street. On the *sidewalk.* And I had to stand there and *not tell you,* which was the hardest thing I have ever done, and I was a *pledge.*” She put her hand on her heart. “I’m a woman of my word, bud. You get a time and a place. You get *nothing* else. You don’t even get a hint.” A pause. “It’s a good one. That’s not a hint. That’s a fact.”" },
     { t: 'choice', id: 's4e1m1_seven', style: 'dialogue', prompt: "*Seven. Teter. Bring nothing.*", options: [

@@ -31,5 +31,6 @@ CC.manifest([
   { id: 's3e07', season: 3, number: 7, title: 'Macaroni', airDate: '2010-02-11', file: 's3e07.js' },
   { id: 's3e08', season: 3, number: 8, title: 'Brother', airDate: '2010-02-16', file: 's3e08.js' },
   { id: 's3e09', season: 3, number: 9, title: 'History', airDate: '2010-02-22', file: 's3e09.js' },
-  { id: 's3e10', season: 3, number: 10, title: 'Coat Hook', airDate: '2010-03-01', file: 's3e10.js' }
+  { id: 's3e10', season: 3, number: 10, title: 'Coat Hook', airDate: '2010-03-01', file: 's3e10.js' },
+  { id: 's4e01', season: 4, number: 1, title: 'Birthday Part Two', airDate: '2010-03-10', file: 's4e01.js' }
 ]);

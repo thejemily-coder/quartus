@@ -43,7 +43,8 @@ const DEFAULT_MAJORS = {
   s3e07: 'e7c1_bench,e7c2_desksaid,e7c3_naptold,e7c4_plain,e7c5_one,e7c6_colin,e7c7_venue,e7c8_roses,e7c9_heart,e7c10_duet,e7c11_item,e7c12_head,e7c13_intro',
   s3e08: 'e8c1_pickle,e8c2_midnight,e8c3_tie,e8c4_knot,e8c5_bunker,e8c6_watch,e8c7_livein,e8c8_glad,e8c9_hand,e8c10_cart,e8c11_mitt,e8c12_ily,e8c13_look,e8c14_three',
   s3e09: 'e9c1_knuckle,e9c2_tack,e9c3_strickfile,e9c4_rulefour,e9c5_formspring,e9c6_isaiah,e9c7_jimmoney,e9c8_letter,e9c9_hall,e9c10_nora,e9c11_announce,e9c12_whatdo,e9c13_martinsville,e9c14_crack',
-  s3e10: 'e10c1_hannah,e10c2_daniReply,e10c3_slip,e10c4_ruthCard,e10c5_nothing,e10c6_tackDoor,e10c7_sidewalk,e10c8_isaiah,e10c9_krhoWalk,e10c10_deskOpen,e10c11_easter,e10c12_intro,e10c13_gift,e10c14_afterHug'
+  s3e10: 'e10c1_hannah,e10c2_daniReply,e10c3_slip,e10c4_ruthCard,e10c5_nothing,e10c6_tackDoor,e10c7_sidewalk,e10c8_isaiah,e10c9_krhoWalk,e10c10_deskOpen,e10c11_easter,e10c12_intro,e10c13_gift,e10c14_afterHug',
+  s4e01: 's4e1c1_hook,s4e1c2_charter,s4e1c3_window,s4e1c4_lunch,s4e1c5_program,s4e1c6_formspring,s4e1c7_invite,s4e1c8_deskName,s4e1c9_longWay,s4e1c10_wisconsin,s4e1c11_maam,s4e1c12_cornhole,s4e1c13_vol1'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
@@ -291,16 +292,22 @@ for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
 }
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
-/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12) ---------- */
+/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12; S4 romance 30, others 25, wes.want +/-20) ---------- */
 const SEASON = EP.season ?? 1, capHits = new Set();
 function capFor(k) {
   if (k === 'wes.asks' || k === 'otr.played') return null; // counts, not meters
   // S3 (season3_bible.md §5.1): more uncapped counts; romance 30 (incl. kelsey.bond/trust), others 20, wes.want +/-12
-  if (SEASON >= 3 && ['caroline.paid', 'kelsey.ledger', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
+  // S4 (season4_bible.md §5.1): kelsey.ledger becomes a capped meter (25); romance 30 adds hannah.* and ruthann.bond; others 25;
+  // wes.want +/-20; reid.radar stage cap 9.
+  if (SEASON >= 4 && ['caroline.paid', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
+  if (SEASON === 3 && ['caroline.paid', 'kelsey.ledger', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
   if (k === 'wes.politics') return [-10, 10];
   if (k === 'wes.temperFloor') return [0, 5];
   if (k === 'wes.belief') return [-5, 5];
-  if (k === 'wes.want') return SEASON >= 3 ? [-12, 12] : SEASON >= 2 ? [-8, 8] : [-5, 5];
+  if (k === 'wes.want') return SEASON >= 4 ? [-20, 20] : SEASON >= 3 ? [-12, 12] : SEASON >= 2 ? [-8, 8] : [-5, 5];
+  if (SEASON >= 4 && k === 'reid.radar') return [-Infinity, 9];
+  if (SEASON >= 4 && /^(caroline\.(bond|tension|trust)|dani\.(bond|trust)|hannah\.\w+|kelsey\.(bond|trust)|ruthann\.bond)$/.test(k)) return [-Infinity, 30];
+  if (SEASON >= 4) return [-Infinity, 25];
   if (SEASON >= 3 && /^(caroline\.(bond|tension|trust)|dani\.(bond|trust)|hannah\.(bond|line)|kelsey\.(bond|trust))$/.test(k)) return [-Infinity, 30];
   if (SEASON >= 3) return [-Infinity, 20];
   if (/^(caroline|dani|hannah)\./.test(k)) return SEASON >= 2 ? [-Infinity, 20] : [-Infinity, 10];
