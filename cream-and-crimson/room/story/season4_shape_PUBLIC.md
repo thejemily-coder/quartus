@@ -18,11 +18,11 @@ Season 4 is the spring half of spring semester: a beach week in the Florida panh
 
 ## The questions the season asks
 
-**Wes.** He has always been the honest one. What does honesty cost when the facts are true and something else is not? And what does he do when he finds out?
+**Wes.** He has always been the honest one. What does honesty cost when the facts are true and something else is not? And what does he do when it matters?
 
 **Kelsey.** She reads a room in one look, she says what she sees, and she is funny even when it hurts. What does she see this spring?
 
-**Caroline.** In December she said two words to him and has never explained them. What were they for?
+**Caroline.** In December she said two words to him, and twice since, and has never explained them. What were they for?
 
 **Wes and Caroline.** The best conversation on campus moves out of the stairwell and onto the porch. What happens to a friendship when it is no longer a secret, and everyone has an opinion about it?
 
@@ -44,9 +44,7 @@ Season 4 is the spring half of spring semester: a beach week in the Florida panh
 
 Season 3 was about what gets said out loud.
 
-Season 4 is about what gets *seen*, and who decides what it means. A photograph can be posted by anyone. A sign-in sheet has a time on it. Across the street, the man who keeps a clipboard has a hearing of his own coming, and he would like company.
-
-And there is a postcard that goes out on the fifth of every month.
+Season 4 is about what gets *seen*, and who decides what it means. Some things get posted. Some things get signed. Across the street, the man who keeps a clipboard has a hearing of his own coming.
 
 You will not be told more than Wes is. Sometimes you will be shown a little more than he sees.
 
@@ -57,7 +55,7 @@ You will not be told more than Wes is. Sometimes you will be shown a little more
 | Date | What is on the calendar |
 |---|---|
 | Wed Mar 10 | Birthday, part two |
-| Sat Mar 13 - Sun Mar 21 | Spring break: a beach, a sky-blue condo, nine nights |
+| Sat Mar 13 - Sun Mar 21 | Spring break: a beach, a sky-blue condo, eight nights |
 | Wed Mar 17 | St. Patrick's Day |
 | Mon Mar 22 | Back to Bloomington |
 | Thu Mar 25 | A Thursday night on Kirkwood |
@@ -92,8 +90,8 @@ The summer belongs to Season 5.
 | 8 | Bad Coffee | Apr 11-15 | A stairwell, a loading dock, a party on Third Street, a fountain |
 | 9 | The Weekend Before | Apr 16-18 | Brown County, Monument Circle, Briscoe |
 | 10 | Little Five | Apr 19-24 | Third Street, Dunn Meadow, a stadium in the rain, a backyard |
-| 11 | Hearing | Apr 25-May 1 | A police station, Jordan Avenue, the library stacks, a marina |
-| 12 | Not Yet (long) | May 2-8 | Wells, the post office, a bench, one front step |
+| 11 | Hearing | Apr 25-May 1 | A police station, the library stacks, a marina |
+| 12 | Not Yet (long) | May 2-8 | Wells, a bench, one porch |
 
 ---
 
@@ -108,14 +106,14 @@ There are as many choices as in Season 3, and more of them happen in front of ot
 ## Episode one-liners
 
 1. **Birthday Part Two.** A scarf, a chair, and the first week anyone is allowed to see.
-2. **Panhandle.** Nine nights on the Gulf, and a phone call from somewhere cold.
+2. **Panhandle.** Eight nights on the Gulf, and a phone call from somewhere cold.
 3. **Dreams.** Somebody asks a question. Somebody feeds a jukebox.
 4. **Steps.** A spring party on Third Street, and the longest five days of the year.
 5. **Easter.** One conversation on a floor, two televisions, and a ham.
 6. **Friends.** A buzzer-beater that isn't, and a toast.
-7. **Formal.** The best night of the spring, and an empty chair.
+7. **Formal.** The best night of the spring, and a phone call.
 8. **Bad Coffee.** Four in the morning, seven in the morning, two in the morning.
 9. **The Weekend Before.** Three nights, three places, one Sunday.
 10. **Little Five.** A race week, a rainstorm, and a game of beer pong.
-11. **Hearing.** A man across the street wants one more swing.
-12. **Not Yet.** Finals week, and first light on a front step.
+11. **Hearing.** The last week of classes, and a Dean decides.
+12. **Not Yet.** Finals week, and one last night in Bloomington.
