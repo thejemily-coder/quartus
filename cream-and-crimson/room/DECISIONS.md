@@ -1606,3 +1606,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
     6. He's in love with Kelsey. The feelings for Caroline that Dani named are fading.
     7. Anyway, you can love a friend. You're supposed to. He was pretty sure that was in the Bible.
   - Played sincerely, never corrected by the page; the player sees each step get harder.
+- **Q5 CAROLINE SATURDAY (user): NOT THERE; SHE HEARS BY PHONE.** She's at Kappa Rho / with Reid after his noon call. The darty's witnesses text it across Greek Row within minutes; by 11 PM on the porch she already knows every word, which is why he doesn't have to tell her.
