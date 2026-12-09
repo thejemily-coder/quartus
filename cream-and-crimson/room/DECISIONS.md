@@ -1682,3 +1682,6 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
   - Lincoln and Owen pair up through rush (a quiet one who keeps his own counsel, and one who minutes everything).
 - Placement is the room's call. The ask can be planted this spring, near Owen's "the fall"; rush itself is fall 2010. Reconcile with Lincoln's sealed material; nothing sealed reaches the page early.
 - No either-or: write only the canon path once the player's choices exist.
+
+## S4E06 AIRED-FIX (user): SAY IT OUT LOUD: TALLENT WAS MISERABLE (NOT THE FOOD)
+- On the 1 AM walk (one_am), Wes and/or Caroline finally say out loud how miserable sitting through the Tallent dinner was (never the food; the duck stays good), and they laugh and enjoy the honesty of saying it. It goes into the walk itself, a few hours after dinner. This supersedes the beat sheet's "no mention of the toast" on this walk for the dinner as a whole. The restroom stays unknown to Wes, and the wrist is not mentioned.
