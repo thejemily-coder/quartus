@@ -27,3 +27,4 @@ Text-based, choice-driven prestige-TV college drama (IU, 2009-10; leads Wes Kinc
 - Deliverables: .docx with page numbers (not on page 1). Text for the user to paste: plain text, in a copyable block.
 - Git: branch `claude/iu-college-romance-game-bxcykn`; no PRs; no model ids in commits or files; never include the user's email anywhere.
 - No silent drops: standing threads (Wells study group with Lincoln, the Fifth Paper, Caroline's IDS work, political banter) stay on the page; each beat sheet has a THREAD MAINTENANCE line and SERIES_CANON keeps a DORMANT THREADS table.
+- Episode length: may exceed the bible's §10 target by up to ~15% to fit threads (ceiling ~36k words on the canon path); fold threads into existing scenes rather than adding scenes.
