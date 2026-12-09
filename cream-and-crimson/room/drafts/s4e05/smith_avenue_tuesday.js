@@ -2,7 +2,7 @@
 // Smith Avenue: the kitchen, then the back step. No interior for either sister. Lindsay at the counter with the PT-school paperwork under the
 // Indiana magnet; chore-wheel arrow still on BATHROOMS. Kelsey tells her: Dani's reason (known to Kelsey on both c1 roads), then the
 // answer to Lindsay's question, REPEATED IN KELSEY'S OWN VOICE ("He said if he wanted to be with her like that, he would be. He wouldn't be
-// with me."). Lindsay's long measuring look (the look only; "Material support" not reused). "Okay. That's a real answer." / "I'm glad I
+// with me."). Lindsay's long measuring look (the look only). "Okay. That's a real answer." / "I'm glad I
 // made you ask." Vouch +1 to cap 5 (clamped); lindsayHeardLie. "No rules. I told him no rules." / "Good. Rules are for people who already
 // decided not to." Then K - CALL MOM on the back step, Peyton's chin on her knee; Kelsey's side only: "a big fight... We got through it."
 // "Yes, he's still coming. Yes, Saturday. *Mom.* Yes, he eats." Pam delighted (read in Kelsey's face). Nov 14 not mentioned (branch-free).

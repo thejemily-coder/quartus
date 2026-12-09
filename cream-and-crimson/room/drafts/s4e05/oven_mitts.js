@@ -1,0 +1,117 @@
+// S4E05 oven_mitts — "A Knife Fight in Oven Mitts" — TIER-1 SET PIECE (Group D, the good week). Wed Mar 31, 2010, 5:40 – 7:20 PM.
+// The Lambda Nu dining room; the porch steps. Wes carries Reid's half burger in (Herman B). The speed is the point: two days ago she was
+// on Lindsay's couch. Kelsey comes in with the yellow scarf back on (the page's scarf is yellow; the beat's "sky blue" is not canon) and
+// sits NEXT TO CAROLINE ON PURPOSE (the second stint's effort; both hate it, both feel they have to; exterior only). THE OVERLY POLITE
+// DUET: compliments (coat; scarf, Caroline's own S4E01 line recalled knowingly; posture; "a gift for doors"; the IDS correction, which
+// Kelsey knows from Wes, s4e03; the serve, via Lincoln), finishing each other's small talk, laughing a beat too long. "your friend
+// Caroline" once, corrected. The cook sets down her order unasked: "He *knows* your order." / "He is very kind." / "He is *so* kind."
+// Rhett/Colin: "since the war" / "Which war." / "All of them." The table thinks it's sweet. The narration says "a knife fight in oven
+// mitts" ONCE. Cj +1 (fixed; small). 7:02 Kelsey's hand on his knee; his right hand over it (the wrist tell inverted). 7:20 porch:
+// "Goodnight, Kincaid. Goodnight, *Kelsey.*" m8 s4e5m8_teo nice / something (canon). He walks Kelsey to Teter (Wed call #65 is recalled
+// in undefeated). No touch Wes/Caroline; no "Wes" from her; no "Caroline" from him. Kelsey never says "Kincaid".
+PART('oven_mitts', {
+  title: "A Knife Fight in Oven Mitts",
+  location: "Phi Lambda Nu · the dining room; the porch steps",
+  time: 'Wed Mar 31, 2010 · 5:40 PM',
+  pov: 'wes',
+  heat: 0,
+  blocks: [
+    { t: 'p', text: "Herman B met him at the screen door, as Herman met everybody, with his whole back end, and looked at the paper plate, and looked at Wes, and sat down on the hall runner with the gravity of a dog who has been waiting all his life for exactly this half of a cheeseburger." },
+    { t: 'p', text: "“Don’t,” said Teo, from the kitchen door, with a dish towel over his shoulder. “He’s on a *plan.*”" },
+    { t: 'p', text: "“It’s from Zeta.”" },
+    { t: 'p', text: "Teo considered it. “Then it doesn’t count,” he said, and went back into the kitchen, and Herman B had it in two bites and walked away from them both without a word, which was how Herman said grace." },
+    { t: 'p', text: "The dining room was filling. The long table under the composite photographs, thirty chairs, the pledges at the far end with their elbows in, Tack at his corner with his back to the wall where he could see both doors. The windows were open; it was warm, the last night of March, still full light at a quarter to six, and the room smelled of cut grass and the kitchen." },
+    { t: 'p', text: "Caroline was there. She was always there first. She sat halfway down on the street side in the camel coat with the coat off, folded over the back of her chair with the lining out, and the chair beside her was empty the way it was empty every Wednesday: not saved, nobody had ever saved it, it was only that nobody else ever sat in it. He was walking toward it." },
+    { t: 'p', text: "The screen door banged." },
+    { t: 'p', text: "Kelsey came into the arch of the dining room, and stopped, the way she stopped in every doorway, to take the room. She had come straight from practice; her hair was still damp at the ends. And she had the scarf on." },
+    { t: 'p', text: "The yellow one. The long one, wound twice. He had not seen it since before the steps. She had not worn it on Saturday or on Monday, and he had not let himself think about where it was; and here it was, on the last day of March, the brightest thing in the room. Two days ago she had been on Lindsay’s couch. Monday she had been on her own floor with one finger up. Tonight she stood in the arch of his house in her yellow scarf and looked down the table, and found the empty chair beside Caroline, and went to it." },
+    { t: 'p', text: "She did not go fast. She went straight. She pulled the chair out, the one he had been walking to, and sat in it, next to Caroline, and put her bag under it, and then she reached over without looking and pulled out the next chair along, the one on her other side, and patted the seat of it twice, for him." },
+    { t: 'p', text: "He sat in it." },
+    { t: 'p', text: "Caroline had watched the whole thing happen over the rim of her water glass. Now she set the glass down, and turned in her chair, and smiled at Kelsey. It was a beautiful smile. He had never seen her use it before. It had every one of its teeth." },
+    { t: 'p', text: "“Kelsey,” she said. “Good evening.”" },
+    { t: 'p', text: "“*Hi!*” Kelsey said. “Hi. Oh my gosh. I love your *coat.*”" },
+    { t: 'p', text: "Caroline looked at the coat on the back of her own chair as though she were being introduced to it. “Thank you.”" },
+    { t: 'p', text: "“No, I’m serious, I’ve always wanted to say. Is it vintage? It has to be vintage. It looks like it has a *story.*”" },
+    { t: 'p', text: "“It belonged to somebody’s grandfather,” Caroline said. “The desk has never established whose.”" },
+    { t: 'p', text: "“That is *so* cool. It’s like a coat with a secret.”" },
+    { t: 'p', text: "“It is very much like that.” Caroline’s eyes went down, once, and came back up. “The scarf has returned. The desk said once that it was a beautiful scarf. The desk was correct at the time and remains so.”" },
+    { t: 'p', text: "“You *remembered!*” Kelsey put her hand flat on her chest. “Thank you. Honestly. That’s so nice.”" },
+    { t: 'p', text: "And they both laughed." },
+    { t: 'p', text: "It was nothing to laugh at. That was the first thing he noticed. The second was the length of it. It went on, both of them, Kelsey’s real laugh with the goose in it and Caroline’s short one with the honk at the back, and they went on a beat after the place where a laugh at nothing stops; they went on together, looking at each other, like two people holding a door for each other at the same door, neither one going through." },
+    { t: 'p', text: "Then it stopped, at the same moment, as if somebody had blown a whistle." },
+    { t: 'p', text: "Down the table, Rhett had put his fork down." },
+    { t: 'p', text: "It went on like that through the salad." },
+    { t: 'p', text: "“It’s so *warm* out,” Kelsey said. “It’s like—”" },
+    { t: 'p', text: "“—as if April had come early to look at the place,” said Caroline." },
+    { t: 'p', text: "“*Yes.* Before it—”" },
+    { t: 'p', text: "“—signs anything.”" },
+    { t: 'p', text: "Laughter. A beat too long. Stop." },
+    { t: 'p', text: "“You have *such* good posture,” Kelsey said. “Like, I’m sitting up straighter just being *next* to you. I’m going to have to *stretch* after this.”" },
+    { t: 'p', text: "“You are very kind. And you,” said Caroline, “have such a gift for doors.”" },
+    { t: 'p', text: "There was the smallest possible pause." },
+    { t: 'p', text: "“For— doors?”" },
+    { t: 'p', text: "“You thank them. The desk has observed it. It is the most generous thing the doors of Bloomington have experienced in a hundred and fifty years. They are, the desk believes, quite overcome.”" },
+    { t: 'p', text: "“I *do* do that,” Kelsey said, and laughed, and Caroline laughed, and it went on, and it stopped." },
+    { t: 'p', text: "Wes ate a crouton. Under the table his right hand went to his left wrist and turned the watch on it a quarter turn, and turned it back." },
+    { t: 'p', text: "Kelsey turned to him. “Bud, your friend Caroline was just—” She stopped. It was a very small stop; nobody else at the table would have heard it, a skip in a record. “*Caroline* was just telling me about the essay. For your Lowell guy. The everyday thing.”" },
+    { t: 'p', text: "“The history of the everyday,” said Caroline." },
+    { t: 'p', text: "“Which is so *smart.* Wes told me you corrected the IDS. Back in October. He said it was funny.” Kelsey leaned in, warm, delighted, both elbows on the table. “Like, who *does* that? Who just *corrects* the *newspaper?*”" },
+    { t: 'p', text: "“It was a very modest correction.”" },
+    { t: 'p', text: "“I bet it *wasn’t.*”" },
+    { t: 'p', text: "“The desk is told,” said Caroline, turning her water glass a quarter turn on the tablecloth, “that your serve has been entered into evidence. Lincoln says he has never been served at so hard in his life.”" },
+    { t: 'p', text: "From the far end of the table, without looking up from his plate, Lincoln Zhou said, “Documented.”" },
+    { t: 'p', text: "Kelsey laughed. Caroline laughed. It went on. It stopped." },
+    { t: 'p', text: "The table loved it." },
+    { t: 'p', text: "The pledges had stopped pretending not to listen. Sully, across from Wes, was grinning into his Coke with the lime in it as if he were watching a puppy and a kitten share a bed. Colin wore the face of a man at the back of an auditorium during a school play. Even Tack had stopped chewing." },
+    { t: 'p', text: "Rhett leaned back in his chair until the front legs came off the floor, and laced his hands over his stomach, and addressed the ceiling." },
+    { t: 'p', text: "“This,” Rhett said, “is the best dinner this house has had since the war.”" },
+    { t: 'p', text: "Colin did not look up. “Which war.”" },
+    { t: 'p', text: "“All of them.”" },
+    { t: 'p', text: "The table laughed, the real kind, all down its length, and somebody at the pledge end said *aw* and meant it. They thought it was sweet. They thought it was the sweetest thing they had seen in this room all year: the Girlfriend and the Desk, side by side at the Wednesday table, being nice to each other." },
+    { t: 'p', text: "Wes alone was sitting close enough to see what it was. It was a knife fight in oven mitts. Every compliment went in at the ribs, padded, quilted, smelling of somebody’s kitchen, and nobody could prove a thing; and both of them were smiling, and both of them were very, very good at it, and neither of them, he could see, wanted to be doing it at all." },
+    { t: 'p', text: "The kitchen door swung." },
+    { t: 'p', text: "The cook came through it with plates up both arms, a big man in a white T-shirt and a burned apron, and went down the table setting them down without asking anybody anything, because there was one thing on Wednesday and you got it. When he got to Caroline he stopped, and reached behind him to the plate he had kept on his forearm apart from the others, and set it in front of her: the chicken with no sauce on it, rice, the green beans on their own side of the plate not touching anything, and a lemon cut in eighths with one eighth laid on the rim." },
+    { t: 'p', text: "He did not say anything. He gave her the smallest nod and went on down the table." },
+    { t: 'p', text: "Kelsey looked at the plate." },
+    { t: 'p', text: "Kelsey looked at the lemon on the rim of it, the one eighth, for a second longer than she had looked at anything else tonight." },
+    { t: 'p', text: "“He *knows* your order,” she said." },
+    { t: 'p', text: "“He is very kind,” said Caroline." },
+    { t: 'p', text: "“He is *so* kind.”" },
+    { t: 'p', text: "Nobody laughed at that. Nobody heard it. Sully was asking Teo for the salt, and Rhett had moved on to rating the chicken out loud, and the table rolled on around the three of them, and the two sentences sat there on the cloth between the plates like a pair of knives laid down crossed." },
+    { t: 'p', text: "Then Kelsey reached over and took a green bean off Wes’s plate, without asking, the way she took things off his plate, and ate it, and said “*Thank* you, bud,” to him, with her mouth full." },
+    { t: 'p', text: "Caroline squared her knife to the edge of her plate. She did it exactly. Then she cut her chicken into pieces of very regular size, and asked Colin across the table a question about his thesis, and listened to the answer with real attention, and did not look to her left again for some time." },
+    { t: 'if', cond: "(s['caroline.jealous'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
+    { t: 'card', kind: 'time', text: "7:02 PM" },
+    { t: 'p', text: "Dessert was sheet cake. The light outside had gone gold and long." },
+    { t: 'p', text: "Under the table, a hand came down on his knee." },
+    { t: 'p', text: "Kelsey’s. She did not look at him. She was listening to Rhett with her chin on her other hand, laughing at the right places, and her hand was on his knee, flat, and then not flat; the fingers closed. She was holding on. Not a squeeze. Holding on, the way you hold a rail on a boat when you have decided you are not going to be sick." },
+    { t: 'p', text: "He put his hand over hers." },
+    { t: 'p', text: "His right one. The one that had been going to his left wrist all evening, on its own, to turn the watch a quarter turn and turn it back. He put it over the back of her hand, on his knee, under the table, where nobody could see, and left it there, and her fingers loosened under his, a little, and stayed." },
+    { t: 'card', kind: 'location', text: "The porch steps · 7:20 PM" },
+    { t: 'p', text: "Caroline left first. She always left first. She stood at the top of the porch steps in the camel coat with her bag on her shoulder, and the evening behind her was the color of weak tea, and she turned and looked at the two of them, at Kelsey on the step and Wes standing in the doorway." },
+    { t: 'p', text: "“Goodnight, Kincaid,” she said. And then, with great care, every syllable of it in its place: “Goodnight, *Kelsey.*”" },
+    { t: 'p', text: "“*Night!*” Kelsey said. “It was so fun. Let’s do it *again.*”" },
+    { t: 'p', text: "“Let’s,” said Caroline, and went down the steps and up Jordan in the last of the light, not hurrying, and did not look back." },
+    { t: 'p', text: "Kelsey watched her go. Then she stood up, and said she had to find her other shoe, which was in her bag, and went inside for it anyway." },
+    { t: 'p', text: "Teo came out and stood beside him in the doorway with the dish towel. He watched Jordan Avenue for a while. He did not look at Wes." },
+    { t: 'p', text: "“That was nice, right?” Teo said, low. “That was nice.”" },
+    { t: 'choice', id: 's4e5m8_teo', style: 'dialogue', prompt: "*“That was nice, right? That was nice.”*", options: [
+      { tag: 'Nice', text: "“That was nice.”",
+        fx: { flag: { s4e5Teo: 'nice' }, log: "Wed Mar 31, 7:20 PM. Teo asked if dinner was nice. I said it was." },
+        blocks: [
+          { t: 'p', text: "“That was nice.”" },
+          { t: 'p', text: "Teo turned his head and looked at him. He looked a second too long, the look he gave a receipt that added up correctly and that he did not believe. Then he folded the dish towel in half, and in half again, and went back inside without another word." }
+        ] },
+      { tag: 'Something', text: "“That was something.”",
+        fx: { flag: { s4e5Teo: 'something' }, log: "Wed Mar 31, 7:20 PM. Teo asked if dinner was nice. I said it was something." },
+        blocks: [
+          { t: 'p', text: "“That was something.”" },
+          { t: 'p', text: "Teo breathed out through his nose, a long one, like a man setting down a box." },
+          { t: 'p', text: "“...Yeah,” he said." },
+          { t: 'p', text: "That was all. Teo knew. He had known since a dinner in March, maybe before; he had read a thread on a Friday and closed the laptop like a book in a church. He put a hand on the doorframe beside Wes’s head, briefly, and went in." }
+        ] }
+    ] },
+    { t: 'p', text: "Kelsey came back out with the shoe she had not needed and took his hand on the steps, and they walked up Jordan toward Teter in the dusk, her hand swinging his, the yellow scarf loose, talking about the cake." }
+  ],
+  next: 'undefeated'
+});

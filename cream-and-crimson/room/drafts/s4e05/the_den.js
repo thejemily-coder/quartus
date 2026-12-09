@@ -3,10 +3,10 @@
 // texted (seam with A's two_oh_seven at 2:07: the sequence is stated there, not here). 1:00 the stairs creak once; Kelsey down in her
 // socks; he is in the crimson-and-cream socks: "Told you. Floors are cold." (knowing callback, her Mar 10 line). Mamaw Jean's door at the
 // end of the upstairs hall ("She reads lips. Not walls."); "Peyton's with Linds. I checked." Hushed, graphic, both adults; the one spring
-// that talks; laughter swallowed into the quilt; she unbuckles the Hamilton (the buckle knocks the couch arm) and sets it on the end table.
+// that talks; laughter swallowed into the quilt; she unbuckles the Hamilton (the buckle knocks the couch arm); he sets it on the end table.
 // No consent device. After, the knife in dialogue: "I told Linds what you said... She said okay like it was a *verdict.*" His right hand
 // goes to his left wrist and finds bare skin. 1:48 she goes up, whispering "Thank you." to the stair rail. Phone stays face down. No
-// Kelsey interior. Not used: "I believe you", "not worried anymore", Mamaw's shirt-back (the_pew's), the announcer voice.
+// Kelsey interior. Not used: Mamaw's shirt-back (the_pew's), the announcer voice.
 PART('the_den', {
   title: "Floors Are Cold",
   location: "Franklin · the Arnetts’ den",
@@ -27,7 +27,7 @@ PART('the_den', {
     { t: 'p', text: "Her face did several things in the dark. Then she bent down close to his ear, and whispered it, very pleased with herself, the way you whisper the answer to a riddle in church." },
     { t: 'p', text: "“Told you. Floors are *cold.*”" },
     { t: 'p', text: "He put his hand over his own mouth. She lifted the edge of the quilt and got under it, along him, on her side, between him and the back of the couch, and the spring in the middle said something long and complicated about it, and they both went rigid, and listened." },
-    { t: 'p', text: "Upstairs, Rick snored on." },
+    { t: 'p', text: "Rick snored on." },
     { t: 'p', text: "“Mamaw,” Kelsey breathed, with her mouth against his jaw. She pointed straight up at the ceiling, and then along it, toward the end of the upstairs hall, where her grandmother’s door was, shut, with a plug-in nightlight outside it that made the whole hall the color of weak tea." },
     { t: 'p', text: "“She’ll hear,” he whispered." },
     { t: 'p', text: "“She reads lips.” Kelsey’s breath was warm in his ear. “Not walls.” Then, before he could ask: “Peyton’s with Linds. I checked. Door’s shut.”" },
@@ -38,14 +38,14 @@ PART('the_den', {
     { t: 'p', text: "He got his hand up under the Grizzly Cubs shirt. Her skin was warm from bed. He found her breast and she pressed it into his palm, and he rolled her nipple between his fingers until her eyes shut, and then he slid his hand down over her stomach and lower, and she had nothing on under the shirt, and she was wet. She opened her legs for his hand under the quilt and bit down on her own lip, hard, so as to make no sound, and rocked against his fingers, slow, slow, her forehead pressed into his collarbone." },
     { t: 'p', text: "She reached for his left hand to pull it where she wanted it, and his watch knocked the wooden arm of the couch. *Tock.* Small and hard, loud as a door in the dark." },
     { t: 'p', text: "They both froze. Rick snored. Nothing else in the house moved." },
-    { t: 'p', text: "Kelsey took his left wrist in both hands, and without a word, without even looking, she worked the strap out of its worn hole and slid the Hamilton off his wrist, and reached over the arm of the couch and set it on the end table, face up, beside the lamp that was not on. Then she took his bare wrist back and put his hand where she had been going to put it, and he felt her mouth smile against his neck." },
+    { t: 'p', text: "Kelsey took his left wrist in both hands, and without a word, without even looking, she worked the strap out of its worn hole and slid the Hamilton off his wrist and put it in his hand, and he reached over the arm of the couch and set it on the end table, face up, beside the lamp that was not on. Then she took his bare wrist back and put his hand where she had been going to put it, and he felt her mouth smile against his neck." },
     { t: 'p', text: "She had brought a condom down the stairs in the top of her sock. She got it out from under the red stripe and tore it with her teeth with enormous care, a quarter-inch at a time, so that it would not crackle, which took about a year, and he started to laugh, and she put the flat of her hand over his face until he stopped, and her shoulders were shaking too." },
     { t: 'p', text: "She rolled it on him under the quilt. Then she got over him, very slowly, one knee and then the other, the spring muttering under them, and she lowered herself onto him an inch at a time, with her hands braced on his chest and her lip in her teeth and her eyes on his, until he was all the way inside her, and she stopped there and let her breath out through her nose so slowly it took the whole of the quilt with it." },
     { t: 'p', text: "They could not move much. That was the rule the couch made. She moved on him in small slow rolls of her hips, never lifting, grinding down, and he held her by the waist and moved up into her as little and as deep as he could, and it was nothing like the loft and it was almost worse, the slowness, the not being allowed. She bent down over him with her hair falling round both their faces and put her mouth against his and breathed into it, and he breathed back, and they kept it there, the two of them breathing into each other’s mouths so that nobody else would hear them breathe." },
     { t: 'p', text: "Once she forgot. She rolled her hips too far and the spring said, very clearly, *eeeeenk,* like a question, and she collapsed onto his chest with her face in the quilt and laughed into it, silently, her whole body shaking on him and round him, and he pressed his own face into the top of her head and shook with her, and neither of them made a sound, and it went on a long time, and it was the best laugh of the year." },
     { t: 'p', text: "When it let her go she lifted her head. She was looking at him in the dark, close, her eyes wet from laughing. She started to move again." },
     { t: 'p', text: "She came quietly. She did it with her hand clapped over her own mouth and her eyes squeezed shut and then open again, on his, as if she had remembered to open them, and her whole body tightened over him in long slow pulls, and he felt every one, and she did not make a single sound, and it was the loudest thing he had ever felt in his life. He went after her with his face turned into her wrist and his teeth set." },
-    { t: 'p', text: "She lay down on him and stayed there, with the quilt over both of them, her ear on his chest, and he dealt with the condom one-handed into a tissue and the tissue into the pocket of his sweatpants, which was not a shot, and she noticed, and shook with one more silent laugh about it, and was still." },
+    { t: 'p', text: "She lay down on him and stayed there, with the quilt over both of them, her ear on his chest, and he dealt with the condom one-handed into a tissue and the tissue into the pocket of his sweatpants, and she noticed, and shook with one more silent laugh about it, and was still." },
     { t: 'p', text: "For a while there was nothing but the house." },
     { t: 'p', text: "Then she whispered, without lifting her head, into his T-shirt, so that he felt the words as much as heard them." },
     { t: 'p', text: "“I told Linds what you said.”" },
