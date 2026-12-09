@@ -41,7 +41,7 @@ PART('one_am', {
     { t: 'p', text: "She looked out over the meadow a while longer. Then, in exactly the same ordinary voice, she added to the record." },
     { t: 'p', text: "“It was the longest dinner of my life.”" },
     { t: 'p', text: "He turned his head." },
-    { t: 'p', text: "“Two hours and fifty-eight minutes,” she told the meadow. “From the car. I have sat through chapter meetings that were shorter, and one of them voted on napkins. I once told you I would rather have a tooth out than go through rush. I would like the record to show that I have now been offered the comparison.”" },
+    { t: 'p', text: "“Two hours and fifty-eight minutes,” she told the meadow. “From the car. I have sat through chapter meetings that were shorter, and one of them was about the composite photograph. I once told you I would rather have a tooth out than go through rush. I would like the record to show that I have now been offered the comparison.”" },
     { t: 'p', text: "It went out of him before he could stop it, and it came out sounding like relief, like setting down something he had carried up four flights. “It was *so bad.*”" },
     { t: 'p', text: "“It was unspeakable.”" },
     { t: 'p', text: "“He closed the menus.”" },

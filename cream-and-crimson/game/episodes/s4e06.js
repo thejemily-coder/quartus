@@ -5251,7 +5251,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Two hours and fifty-eight minutes,” she told the meadow. “From the car. I have sat through chapter meetings that were shorter, and one of them voted on napkins. I once told you I would rather have a tooth out than go through rush. I would like the record to show that I have now been offered the comparison.”"
+     "text": "“Two hours and fifty-eight minutes,” she told the meadow. “From the car. I have sat through chapter meetings that were shorter, and one of them was about the composite photograph. I once told you I would rather have a tooth out than go through rush. I would like the record to show that I have now been offered the comparison.”"
     },
     {
      "t": "p",

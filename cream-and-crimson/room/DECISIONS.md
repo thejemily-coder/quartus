@@ -1685,3 +1685,6 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 
 ## S4E06 AIRED-FIX (user): SAY IT OUT LOUD: TALLENT WAS MISERABLE (NOT THE FOOD)
 - On the 1 AM walk (one_am), Wes and/or Caroline finally say out loud how miserable sitting through the Tallent dinner was (never the food; the duck stays good), and they laugh and enjoy the honesty of saying it. It goes into the walk itself, a few hours after dinner. This supersedes the beat sheet's "no mention of the toast" on this walk for the dinner as a whole. The restroom stays unknown to Wes, and the wrist is not mentioned.
+
+## S4E06 AIRED; S4E07 ROUND (user answers)
+- **Q1 THE FORMAL'S BIG MOMENT (user):** no Dec 14 echo (that was a loading dock; tying it to a lake dock is a stretch). The movement at Fourwinds is interior: how happy Wes is and how much he loves Kelsey, AND, inside that happiness, he still thinks of the lie, and of Caroline admitting she has thought about not stopping their kiss (the E2 drunk call: "I've thought about not stopping you."). Both are true at once; the page does not resolve it and he does not rationalize it away. Location at Fourwinds is the room's call (a real lake dock is fine as a place; no Dani echo).
