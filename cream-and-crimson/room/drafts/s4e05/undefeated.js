@@ -58,7 +58,6 @@ PART('undefeated', {
         fx: { flag: { s4e5Wall: 'confirmed' }, log: "Thu Apr 1, 7:16 AM. Kelsey posted on my wall that she's undefeated. I replied: Confirmed." },
         blocks: [
           { t: 'phone', app: 'fb', owner: 'wes', items: [
-            { from: 'Wes Kincaid', text: "Confirmed.", time: 'Thu at 7:16am' },
             { kind: 'news', from: 'Lindsay Arnett', text: "likes this.", time: 'Thu at 7:40am' }
           ] },
           { t: 'p', text: "Lindsay liked it at 7:40. Lindsay, who had sent her sister to his floor with one question. He looked at her name under his one word for a long time." }

@@ -3447,11 +3447,6 @@ CC.registerEpisode({
          "owner": "wes",
          "items": [
           {
-           "from": "Wes Kincaid",
-           "text": "Confirmed.",
-           "time": "Thu at 7:16am"
-          },
-          {
            "kind": "news",
            "from": "Lindsay Arnett",
            "text": "likes this.",
