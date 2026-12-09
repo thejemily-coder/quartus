@@ -541,3 +541,11 @@ Rule: page wins over digests; digests win over bibles; DECISIONS wins over all.
 - [FWD, S4; **PAID E5**] Make-up talk: Wes tells Kelsey the whole truth about Dani and calls Caroline his best friend only; later he says he loves Kelsey and that if he wanted Caroline he'd be with her: only love is true, his first knowing big lie. Breakup 2 is SOMETHING BIG short of cheating (her ultimatum again and he chooses Caroline, or she ends it furiously; Lindsay talks her down; she finds Caroline, clothed, in his dorm). Afterward A-D-Tau dislikes Wes and Lambda Nu (runner: a brother takes their drinks as "compensation"); Zeta and Caroline's house ostracize A-D-Tau for "lying." **Greek Row fight:** Caroline privately pleads, is refused, tells Wes; Wes's public line: Kelsey told the truth about what she saw but didn't understand it; Dani furious again; Lambda Nu says nothing. Girlfriend #3 and the admission: `season4_bible.md`.
 - [FWD] Caroline calls Wes "Kincaid"; a LATER girlfriend who keeps doing so is first relationship Caroline DELIBERATELY blows up.
 
+## DORMANT THREADS (maintained by the continuity editor; user direction "REVIVE DROPPED THREADS")
+| Thread | Last real page time | Revive |
+|---|---|---|
+| Tuesday study group at Wells (full group, cover that cannot be dropped) | S4E03 (Tue Mar 23, Wells table); thin since | Every Tuesday from S4E06 (Tue Apr 6) |
+| Lincoln Zhou as a presence | S4E01 (House Statistician); one-liners in S4E03-E05 | S4E06+ via study group, next door, Nikon, $600 |
+| The Fifth Paper (Caroline's anonymous blog) | S3E09 | S4E06+ |
+| Caroline's IDS work (byline life, not scenery) | thin since S3E05 | S4E06+ |
+| Wes-Caroline political banter (real, dated 2010 news) | S3E07-E08 | S4E06+ (health-care law signed Mar 23 went unmentioned; Indiana Senate race) |
