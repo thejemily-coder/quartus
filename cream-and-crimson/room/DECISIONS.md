@@ -1673,3 +1673,12 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 - When they start dating, they friend each other. Play it for comedy: the request/accept itself, and everyone else's reactions on Facebook (wall posts, comments, likes, texts about it from the ensemble, e.g. Reid, Jordyn, Lincoln, Kelsey's circle, Jordan Ave Confidential, as fits canon at that point).
 - The Facebook RELATIONSHIP STATUS is separate and HOLDS: no "In a Relationship" until they have dealt with what is going on with Caroline's family (sealed specifics stay with the room). The friending is the public half-step; the status is the later one.
 - Showrunner places it in the bible/plan; writers check the ledger for who is and is not Facebook friends with whom at that point.
+
+## PLAN (user): WES GETS LINCOLN TO RUSH LAMBDA NU AGAIN, WITH OWEN (FALL 2010)
+- Wes tries to get Lincoln to rush Lambda Nu again in the fall, alongside Owen (Owen's "Ask me in the fall" = rushing the house). Lincoln says yes, in character, not easily:
+  - The history stays exact: denied a bid by two votes (Oct 5, 2009); since then, without a bid, he ran the phone bank and the spreadsheet, managed the volleyball team, and was voted "House Statistician, Non-Member. For Life" thirty to nothing ("Thirty. I counted."); the LINCOLN mug on the hook row.
+  - He treats it as a statistics question (the seniors who voted are gone; the electorate has turned over; two votes is inside the margin), and he declares the conflict.
+  - Giving up "Non-Member, For Life" is a real cost to him; it is a title he is proud of. He wants a bid on his own merits, not as Wes's favor, and may say so.
+  - Lincoln and Owen pair up through rush (a quiet one who keeps his own counsel, and one who minutes everything).
+- Placement is the room's call. The ask can be planted this spring, near Owen's "the fall"; rush itself is fall 2010. Reconcile with Lincoln's sealed material; nothing sealed reaches the page early.
+- No either-or: write only the canon path once the player's choices exist.
