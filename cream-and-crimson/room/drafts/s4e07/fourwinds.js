@@ -1,0 +1,217 @@
+// S4E07 fourwinds — "Loud Girl from Franklin" — TIER-1 (Group B: Kelsey) — SET PIECE (lifted). Fri Apr 9, 2010, 5:30 – 11:35 PM.
+// The A-D-Tau buses; Fourwinds on Lake Monroe: the ballroom, the terrace, the lawn. The play is BACK (announcing, scoring,
+// thanking) by presence, never by list. Place card with his name (planted, no comment). A NEW chicken review. She dances like a
+// loud girl from Franklin and the room loves her. "Haven't Met You Yet" early, lights half up; "Your Love Is My Drug" at ten
+// (titles only, no lyrics). c4 s4e7c4_lindsay (one slow dance; "You done scaring her?"). m6 s4e7m6_bree (Bree forgives).
+// THE MOVEMENT (Q1), ~10:20, at the edge of the floor holding her shoes, five steps in order, UNRESOLVED: happy; he loves her;
+// inside that, the sentence on her floor; inside that, the balcony and *I've thought about not stopping you.* (once, italic);
+// both true; filed under nothing; ends on Kelsey pointing at him. Right hand to left wrist once. m5 s4e7m5_lawn. 11:35: he booked
+// a room. NEVER here: Caroline's name; any phone check for the desk; the diner; a deliberate "I love you"; anyone standing on
+// a pier; "Dreams"; the word that means final.
+PART('fourwinds', {
+  title: "Loud Girl from Franklin",
+  location: "Fourwinds · Lake Monroe",
+  time: 'Fri Apr 9, 2010 · 5:30 PM',
+  pov: 'wes',
+  heat: 2,
+  blocks: [
+    { t: 'p', text: "“Buses at five-thirty,” Tori Halvorsen was saying, to Third Street in general, with the clipboard over her head like a referee’s card. “*Not* five-thirty-five. Five-thirty-five is a different bus. Five-thirty-five is the bus of *regret.*”" },
+    { t: 'p', text: "There were two coaches at the curb with their engines running and their doors folded open, and a hundred and forty women in long dresses going up the steps of them with their skirts held in their fists, and about that many men in suits standing on the grass waiting to be told which one. Tori counted them on by touching the air over each head with her pencil. When she got to Wes the pencil stopped." },
+    { t: 'p', text: "“Project,” she said. Then she saw the tie, and what color it was, and her whole long face came apart. “Oh, he *matches.* Kelsey. He matches the *house.*”" },
+    { t: 'p', text: "“I *know,*” Kelsey said. “I did that.”" },
+    { t: 'p', text: "“I’m going to cry.”" },
+    { t: 'p', text: "“You can’t cry *yet,* Tor, we haven’t even *left.*”" },
+    { t: 'p', text: "“I’m just telling you where I’m at.” The pencil touched the air over him. “Seventy-one. Go.”" },
+    { t: 'p', text: "They took the back, because Kelsey took the back of anything that had one. She put him by the window and sat on the aisle with the yellow skirt folded up over her knees, and she had her shoes on by then, and the bus pulled out past the stone house on the corner and went south." },
+    { t: 'p', text: "It was twenty-five minutes down the Fairfax road, out past the end of the apartment buildings and the boat-storage places and into the woods, with the evening sun coming flat through the right-hand windows and lighting up everybody’s hair. He remembered about four of those minutes as scenery. The rest was her." },
+    { t: 'p', text: "“Good evening and welcome to the back of the bus,” Kelsey said, low, into her fist, in the voice. “I’m Kelsey Arnett. With me, as always, is a guy in a tie. We are *moments* from tipoff here on Bus Two, and folks, I have to tell you, the mood is *electric.* Row twelve: Callie Duvall has *already* cried. We clocked that at five-thirty-four, that is a *personal best* for Duvall, she did not make it out of the *parking* lot.”" },
+    { t: 'p', text: "“I *heard* that,” Callie said, two rows up, without turning round. She was crying a little. Beside her Rhett Strand, in a white dinner jacket that nobody had asked him for, patted her hand and looked back over the seat at Wes with the face of a man who had found his audience." },
+    { t: 'p', text: "“Strand has come dressed as a *cruise,*” Kelsey reported. “Across the aisle, Novak, who has not blinked since Kirkwood, because of the *eyelashes.* Novak, can you blink? Give us a blink.”" },
+    { t: 'p', text: "Bree, across the aisle, turned her head a careful inch and blinked once, slowly, like an owl. The back of the bus applauded." },
+    { t: 'p', text: "“*And* she’s got it. Up front, your driver tonight is Gary. I have not met him. I can just tell.” She dropped the fist and said it to Wes in her own voice, delighted: “He’s *such* a Gary. Look at his *neck.*”" },
+    { t: 'p', text: "He looked at Gary’s neck. He looked at her. She had turned in the seat to face him, with one knee up under the yellow, and the sun was on the side of her face and every freckle on it was lit, and she was already laughing at whatever she was going to say next." },
+    { t: 'p', text: "The woods opened. There was water through the trees ahead, and then a great deal of it, gray-gold, with a line of hills on the far side, and the whole bus said *oh.*" },
+    { t: 'card', kind: 'location', text: "FOURWINDS" },
+    { t: 'p', text: "It sat right down on the lake: a long low place the color of sand, with a marina beside it full of masts, and a lawn that ran from a stone terrace to the edge of the water without anything in the way. The ballroom was all windows on that side. Somebody had put sky-blue cloths on forty round tables and a yellow napkin, standing up folded, on every plate, and the light lay gold along the far hills, and the water below them had gone the color of brass, and the napkins glowed with it like lampshades." },
+    { t: 'p', text: "“We voted on those,” Kelsey told him. “That was a *forty-minute* vote. Look at them. *Worth* it.”" },
+    { t: 'p', text: "She had thanked the lobby door on the way in, and the girl at the coat check, who had nothing of hers to check, and the man who pointed them to table nineteen. By the time they sat down she had thanked more of Fourwinds than most people ever met." },
+    { t: 'p', text: "There was a card at each place, a little tent of cream stock with the house’s letters stamped at the top and a name under them in somebody’s careful felt-tip. *Kelsey Arnett.* And at the place to her left, leaning a little against the water glass: *Wes Kincaid.*" },
+    { t: 'p', text: "He looked at it for a second. He had been on a list since Thursday, and now there was a card. He squared it to the edge of the plate." },
+    { t: 'p', text: "“That’s you,” Kelsey said, sitting. “I checked the spelling. Jordyn did the cards, and Jordyn spelled *Shayna* with an *i.*”" },
+    { t: 'p', text: "The bread came, and she thanked it. It was not warm, and she forgave it out loud. Then the dinner came, under a silver lid, which a boy in a black vest took off for her with a small flourish; and Kelsey looked down at her plate, and folded her hands on the edge of the table, and he saw her decide to do it." },
+    { t: 'p', text: "“The chicken,” she said, in another voice altogether, a slow, grave, full-mouthed voice from a newspaper in a larger town, “has been *stuffed.* With what, this reviewer cannot say. This reviewer is not sure the *chicken* could say. It is wearing a slice of lemon like a small hat. It arrives on a bed of rice which has been told it is a *pilaf.*” She lifted a green bean on her fork and regarded it. “The beans are tied in a bundle. With another bean. Somebody in that kitchen tied a *bow* in a *bean,* a hundred and forty times, and I’d like to shake her hand.”" },
+    { t: 'p', text: "“Stars,” Bree said, from across the table, not looking up from her own." },
+    { t: 'p', text: "“Three and a half. The half is for the bean lady.” She ate the bean. Her own voice came back, quick: “No, it’s *good,* though. It’s honestly good. Bud, eat yours, it’s good.”" },
+    { t: 'p', text: "He ate his. It was good. The sun went down at about a quarter past eight, behind the building and the trees at their backs, while they were on the cake. It was the sky over the far hills that did it: the whole room turned its chairs to the windows, and the water went orange and then a color like the inside of a shell, and the masts in the marina went black against it, and for about a minute a hundred and forty Taus and their dates did not say anything at all. Kelsey had her hand on his knee under the cloth. She was looking at the lake with her mouth a little open. She had frosting on her thumb." },
+    { t: 'p', text: "“Okay,” she said, when it was down. “That was a nine. I’d have given it a ten but it knew we were watching.”" },
+    { t: 'card', kind: 'time', text: "8:40 PM" },
+    { t: 'p', text: "The DJ was a man of about thirty in a vest, set up in the corner under the windows with two speakers on poles, and he began the way they all begin, gently, with the lights still half up and the tables still being cleared, on something that somebody’s mother would have approved of. It was “Haven’t Met You Yet.” Nobody dances to the first song. There is a rule about it. The floor was forty feet of empty parquet with the chandelier lights lying on it, and a hundred and forty women stood round the edge of it holding their little bags and looking at one another’s shoes." },
+    { t: 'p', text: "Kelsey listened to about four bars." },
+    { t: 'p', text: "“Oh, I *know* this one,” she said, and gave him her bag, and went." },
+    { t: 'p', text: "She went out alone into the middle of the empty floor in the yellow dress and started to dance." },
+    { t: 'p', text: "She was not graceful. He had known that; he had seen her at the house, and in Florida, and in the kitchen on Smith Avenue with a spatula. She was an outside hitter, five foot nine and a half, with shoulders, and she danced the way she played: all of her, at once, a little ahead of the beat because she could not stand to wait for it. Her elbows went out. Her head went back. She knew every word and sang it, loud, in a true strong alto that had been trained in the third pew on the left, at the ceiling, with her eyes shut on the high part. She pointed at people. She pointed at Tori. She pointed at a senior she had never spoken to in her life, a tall girl in green standing by the bar with a glass of white wine, and curled her finger at her, and the senior looked behind herself to see who was meant." },
+    { t: 'p', text: "“*You!*” Kelsey shouted, over the horns. “Green! Your dress is so *pretty,* come *on!*”" },
+    { t: 'p', text: "The senior put her glass down. She came. That was all it took. Tori went after her, already wet-eyed, and then Callie, dragging Rhett by his white sleeve, and then it gave way all along the edge like a bank going into a river, and by the second chorus there were sixty people on the parquet and the DJ, who knew what he had been handed, had brought the lights down and the sound up." },
+    { t: 'p', text: "Wes stood at the edge with her bag in his hand and watched." },
+    { t: 'p', text: "He could not have said, later, how long it went on, song after song. He remembered pieces. She did the sprinkler. She did it without one grain of irony, one hand behind her head and the other arm out, ticking round by degrees, with her face perfectly serious; and four girls in a row did it back at her, and then a boy in a bow tie, and she laughed so hard she had to bend over and hold her knees. A ring formed, the way rings form, with her in the middle of it; and she looked round at all the faces and saw what had happened, and reached out and caught a small dark girl by both wrists, a pledge sister, a quiet one from the third floor of Teter whom he had never heard say a word, and swung her into the middle and stepped back out into the ring herself and clapped for her. The quiet girl danced. She was terrific. “*Thank* you!” Kelsey screamed at her. “Oh my gosh, *thank* you!”" },
+    { t: 'p', text: "The ring formed again an hour afterward and she did the same thing, with a sophomore’s date in suspenders. Tori cried openly from about nine o’clock on, dancing, with a cocktail napkin in her fist. The room turned toward Kelsey the way a table turns toward the person telling the story. Seniors who were four weeks from never seeing this house again learned her name that night and shouted it. He watched it happen, and he knew what he was watching, because it had happened to him on a January night at a flip-cup table, in about the same amount of time." },
+    { t: 'p', text: "She came and got him on the fourth song." },
+    { t: 'p', text: "“Nope,” she said, and took the bag out of his hand and set it on a chair, and took the hand. “You’re not *holding* things. You’re *dancing.*”" },
+    { t: 'p', text: "“I’m bad at it.”" },
+    { t: 'p', text: "“I’ve *seen* you. You’re *so* bad. Come be bad with me.”" },
+    { t: 'if', cond: "chose('s4e7m3_sully', 1)", then: [
+      { t: 'p', text: "*dance bad on purpose,* Sully had sent him at a quarter past five that morning. *its kinder.* He had not needed the advice. On purpose was not available to him. But he could commit, and he committed." }
+    ], else: [
+      { t: 'p', text: "He was bad at it. It was not a thing he could do anything about. But he could commit, and he committed." }
+    ] },
+    { t: 'p', text: "He went out onto that floor in a charcoal suit and a sky-blue tie and danced like a catcher: low, square, from the knees, with his elbows in, as if something were about to be thrown at him. He did not know what his hands were for. Kelsey, a foot away, watched him do it with an expression of such open joy that he did more of it. Rhett went by backward with Callie and said, “Kincaid, you move like a man *signing* for something,” and was gone. Wes did not care. He was nineteen and the music was very loud and she had hold of his tie, lightly, between two fingers, below the knot, where it would not hurt it, and was using it to steer." },
+    { t: 'card', kind: 'time', text: "9:25 PM" },
+    { t: 'p', text: "The DJ slowed it down once before ten, to let them breathe. Kelsey had gone off toward the ladies’ in a pack of six with her skirt in her fist, and he was standing at the edge of the parquet getting his wind back when somebody tapped him on the shoulder blade with two fingers, hard, like a nurse finding a vein." },
+    { t: 'p', text: "“Come on,” Lindsay Arnett said. “One. I’m a senior. I get to requisition.”" },
+    { t: 'p', text: "She was in black, plain, to the knee, with her hair up and nothing round her neck. She was taller than her sister by a hand, twenty-two years old, four weeks from a cap and gown; and she had the chin. She took his right hand and put her other hand on his shoulder and stood off from him at the full length of both arms, the way you would dance with a cousin at a wedding, and looked at him from there." },
+    { t: 'p', text: "They turned. He was better at slow. Anybody is." },
+    { t: 'p', text: "“That’s my dress she’s got on,” Lindsay said. She was looking past his shoulder, at the double doors. “I wore that a year ago this month. I looked like a pencil in it.” A turn. “It likes her better. I’m not even mad. It’s like watching your old house get bought by somebody who fixes the porch.”" },
+    { t: 'p', text: "“She said your mom did the sides.”" },
+    { t: 'p', text: "“Mom did the sides. Mom took two inches out of each side and said *there,* like I’d been the rough draft.” Her eyes came back to him. They were Kelsey’s color, with less in them that she was willing to show. “I’ve got a question. I’m asking it once.”" },
+    { t: 'p', text: "He waited." },
+    { t: 'p', text: "“You done scaring her?”" },
+    { t: 'choice', id: 's4e7c4_lindsay', style: 'dialogue', prompt: "*“You done scaring her?”*", options: [
+      { tag: 'Plain', text: "“Yes.”",
+        fx: { flag: { s4e7Lindsay: 'yes' }, log: "Fri Apr 9, Fourwinds. Lindsay asked if I was done scaring her sister. I said yes." },
+        blocks: [
+          { t: 'p', text: "“Yes,” he said." },
+          { t: 'p', text: "He did not put anything on either side of it. Lindsay looked at him for the length of a turn, the whole way round, with the chin up." },
+          { t: 'p', text: "“Good,” she said. “I told my mother you were. I’d hate to have to drive to Franklin and take it back. She’d make me stay for lunch.”" }
+        ] },
+      { tag: 'Honest', text: "“I’m trying to be.”",
+        fx: { flag: { s4e7Lindsay: 'trying' }, log: "Fri Apr 9, Fourwinds. Lindsay asked if I was done scaring her sister. I said I was trying to be." },
+        blocks: [
+          { t: 'p', text: "“I’m trying to be,” he said." },
+          { t: 'p', text: "Lindsay breathed out through her nose." },
+          { t: 'p', text: "“That’s the right answer and I hate it,” she said. “I wanted *yes.* I wanted to go home and sleep. Fine. Try. I’ve seen you try, you’re good at it.”" }
+        ] },
+      { tag: 'Deflect', text: "“Ask her.”",
+        fx: { flag: { s4e7Lindsay: 'askher' }, log: "Fri Apr 9, Fourwinds. Lindsay asked if I was done scaring her sister. I told her to ask Kelsey." },
+        blocks: [
+          { t: 'p', text: "“Ask her,” he said." },
+          { t: 'p', text: "“I did,” Lindsay said. “Tuesday. On my couch. She said ask you.” The corner of her mouth went, a quarter inch, and came back. “So that’s both of you handing me to the other one. That’s a married thing to do. I’ll take it as a yes and you can both be embarrassed.”" }
+        ] }
+    ] },
+    { t: 'p', text: "They turned again. The song was going to end soon; you could hear it getting ready to. Over her shoulder he could see the lake through the long windows, dark now, with the lights of the marina lying on it in strings." },
+    { t: 'p', text: "“I’m going to say one nice thing,” Lindsay said, “and then I’m retired again. So listen, because I don’t do encores.” She was not looking at him. She was looking at his tie, at the knot, as though she knew exactly whose it was. “You came back when she told you to go away. And you stopped when she told you to stop. Most of them only know how to do one.”" },
+    { t: 'p', text: "He did not say anything. There was not a thing to say to it that would not have made it smaller." },
+    { t: 'p', text: "“That’s it. That was the thing.” The song ended. She let go of his hand and of his shoulder at the same moment and stepped back, and gave him one short nod, a haircutter’s nod, the kind that meant the cape was coming off. “You dance like you’re guarding the plate. Don’t fix it. She thinks it’s hilarious.”" },
+    { t: 'p', text: "She went off toward the seniors’ table and the bar, where she was allowed to be, and did not look back." },
+    { t: 'p', text: "He went to get a drink of something. There was a long table against the inside wall with a glass bowl of pink punch on it, and a ladle, and a tower of plastic cups, for everybody whose birthday had not come round enough times yet; and Bree Novak was standing at it with a cup in her hand, alone, not drinking, watching the floor with her eyelashes." },
+    { t: 'p', text: "He stopped a yard off. Bree had spoken to him once in two weeks. It had been a Tuesday morning in the room at Teter, with a towel over her arm, and she had said *Hi, Wes* the way you would initial a form, without one muscle of her face. Before that, on the steps of his own house, he had said hi to her and she had walked by him as if he were a mailbox. He filled a cup and did not say anything." },
+    { t: 'p', text: "“Hi, Wes,” Bree said." },
+    { t: 'p', text: "It was a different one. It had a face on it. She had turned her head to say it and she was looking right at him, level, the way she looked at a hitter before she decided where the ball was going." },
+    { t: 'p', text: "“Hi, Bree.”" },
+    { t: 'p', text: "“She’s been happy for two weeks,” Bree said. It was her setter’s voice, flat, giving him a fact. “Not, like, *fine.* Happy. She sings in the shower again. She did the rooster’s voice on Tuesday. I counted. I’m not counting tonight, because tonight isn’t over.” She finally took a sip of the punch, and made a face at it. “I’m the process. The process says you’re okay.”" },
+    { t: 'choice', id: 's4e7m6_bree', style: 'dialogue', prompt: "*“The process says you’re okay.”*", options: [
+      { tag: 'Thanks', text: "“Thank you.”",
+        fx: { flag: { s4e7Bree: 'thanks' }, log: "Fri Apr 9, Fourwinds. Bree said hi and meant it. I thanked her." },
+        blocks: [
+          { t: 'p', text: "“Thank you,” he said." },
+          { t: 'p', text: "“Don’t thank me. I just count.” But she touched her cup to his, plastic on plastic, no sound at all." }
+        ] },
+      { tag: 'Own it', text: "“I earned the two weeks.”",
+        fx: { flag: { s4e7Bree: 'earned' }, log: "Fri Apr 9, Fourwinds. Bree said hi and meant it. I told her I'd earned the two weeks." },
+        blocks: [
+          { t: 'p', text: "“I earned the two weeks,” he said. “Of you not saying it.”" },
+          { t: 'p', text: "“You did.” She did not soften it. “I’m glad you know. It’s no fun doing it to somebody who doesn’t know.” And she touched her cup to his, plastic on plastic, no sound at all." }
+        ] },
+      { tag: 'Joke', text: "“Is that in the Treaty?”",
+        fx: { flag: { s4e7Bree: 'treaty' }, log: "Fri Apr 9, Fourwinds. Bree said hi and meant it. I asked if it was in the Treaty." },
+        blocks: [
+          { t: 'p', text: "“Is that in the Treaty?”" },
+          { t: 'p', text: "“Article twelve,” Bree said, at once. “I just wrote it. You’ll have to initial.” She almost smiled. It got as far as one side. “With the dots.”" }
+        ] }
+    ] },
+    { t: 'p', text: "She set the cup down on the cloth, three-quarters full, and squared her shoulders in the strapless thing she had on, and went back out onto the floor to find her date. He stood there a minute with pink punch in his hand. It tasted like a melted popsicle. He drank all of it." },
+    { t: 'card', kind: 'time', text: "10:00 PM" },
+    { t: 'p', text: "At ten the DJ played “Your Love Is My Drug,” and the house lost its mind." },
+    { t: 'p', text: "He was coming back along the wall when it started, and he felt it before he placed it: a sound from a hundred and forty throats at once, not a cheer, higher, the sound a gym makes when the ball is still in the air. Every chair in the room emptied. Girls who had sat out the whole night with their shoes off under the table ran for the parquet in their stocking feet. The seniors came off the bar in a body. He saw Shayna Briggs, six feet tall, who did not care about anything that could not be scheduled, with both arms over her head. He saw Tori go by with her mascara on her cheekbones. They knew all of it. They had been singing it into hairbrushes since January, and they screamed it now, the whole house, word for word, at the chandeliers." },
+    { t: 'p', text: "Kelsey was in the middle. Of course she was. He found her by the yellow. The DJ had the sense not to let them down afterward; he gave them another like it, and then another." },
+    { t: 'p', text: "It was in the third that she saw him. She came through them sideways, laughing, breathing hard, with her hair coming down in the back and a shine on her collarbones, and stood on one foot in front of him with a hand on his chest for balance, and took off first one shoe and then the other." },
+    { t: 'p', text: "“Hold these,” she said. She did not look to see whether he had them. She put them into his hand the way she put anything into his hand, her keys, her phone, a hot plate, with her eyes already somewhere else, sure that the hand was there. “They’re *killing* me. I love them. Don’t *lose* them.”" },
+    { t: 'p', text: "And she went back in, barefoot, holding the skirt up, three inches shorter and twice as fast." },
+    { t: 'p', text: "He stood at the edge of the floor with a pair of gold shoes hooked over two fingers of his left hand. They were still warm. It was about twenty past ten." },
+    { t: 'p', text: "He was happy." },
+    { t: 'p', text: "He noticed it the way you notice that you have stopped being cold. It was in his body before it was a word. His shirt was stuck to his back and his feet hurt and his face ached at the hinges from grinning; the bass was coming up through the parquet into his shins; there was a lake outside the glass, and a room upstairs with his name on it that she did not know about yet. He was nineteen years old, in a suit, holding a girl’s shoes while she danced. There was not a minute of his life he would have taken in trade for this one. Not the best inning he had ever caught. Not anything." },
+    { t: 'p', text: "And he loved her." },
+    { t: 'p', text: "It was simply there, like the bass through the floor, with no argument attached. He loved Kelsey Arnett, who was at this moment in the center of a ring of her sisters with her head thrown back, doing something with her arms that had no name. He loved how loud she was. He loved that she had bitten the tag off a tie. He loved her freckles and her alto, and that she said thank you to rice cookers, and the way she fell asleep in the middle of her own sentences, and that she had handed him her shoes without looking. It was not in question. It had not been in question since a barn door in February." },
+    { t: 'p', text: "And inside that, not after it, with the music still going and the shoes still warm in his hand, he was sitting on her rug." },
+    { t: 'p', text: "A Monday. The radiator ticking. Her eyes, very blue and very dry, and her sister’s one question, and his own voice answering it: plain, level, kind, the voice he kept for the truth. He heard himself say it. He heard the whole sentence, every word in its place. He had known what it was while it was still in his mouth, and he had gone on to the end of it, and she had believed him. He knew what it was now. It had not changed into anything else in eleven days. It was right there, inside the happiness, like a stone in a peach." },
+    { t: 'p', text: "His right hand had gone to his left wrist. It had to go round the shoes to get there. It closed on the Hamilton, over the crystal, and stayed." },
+    { t: 'p', text: "And inside that, further in: a balcony, and the Gulf black below it, and a telephone against his ear at twenty to one in the morning with half a continent in it. A voice that had been drinking and was not hiding it. Not the desk’s voice. Hers, with the corners off." },
+    { t: 'p', text: "*I’ve thought about not stopping you.*" },
+    { t: 'p', text: "He stood at the edge of a dance floor on Lake Monroe with all three of them in him at once. They did not take turns. The happiness did not go anywhere; it was as large as it had been a minute ago, and as real, and it was his. He loved her, and that had not moved an inch. And the sentence on the rug was there, and the sentence on the balcony was there, and they did not cancel anything, and nothing canceled them. He did not put a name on it. He held a girl’s shoes in one hand and his own wrist in the other, and the room went on screaming a song, and all of it was true." },
+    { t: 'p', text: "In the middle of the floor Kelsey turned all the way round, looking for something, and found it. She pointed at him. She pointed with her whole arm, straight out from the shoulder, across forty feet of people, the way she pointed at a spot on the court where the ball was about to be; and then she pulled the hand back toward herself, twice, hard. *You. Here. Now.*" },
+    { t: 'p', text: "He went." },
+    { t: 'p', text: "She took the shoes out of his hand when he got to her, and dropped them on the parquet at her feet without a glance, and his right hand came off his wrist, because she wanted both of them." },
+    { t: 'card', kind: 'time', text: "10:50 PM" },
+    { t: 'p', text: "“*Air,*” Kelsey said. “Bud. I need *air.* I’m going to die in a borrowed dress and Linds will *kill* me.”" },
+    { t: 'p', text: "She towed him out through the terrace doors by two fingers. She thanked the doors. The night came down on them cool and enormous, smelling of water and cut grass, and behind them the ballroom shut like a lid on a music box and went on thumping faintly through the glass." },
+    { t: 'p', text: "There were a few couples on the terrace, along the stone rail, being quiet at each other. She did not stop there. She went down the three steps onto the lawn in her bare feet, holding the yellow up out of the dew, and said “*Oh,*” to the grass, with feeling, and kept going, down the long slope toward the lake, until the building was a row of lit windows behind them and the only sound was a rope somewhere in the marina knocking against a mast." },
+    { t: 'p', text: "The lake was black. Across the cove the marina lights lay on it in long broken strings, yellow and white and one green, and moved a little when the water moved. That was all there was out there. She stood at the bottom of the lawn where the grass gave out, with her arms a little away from her sides to let the air at her, and looked at it." },
+    { t: 'p', text: "He looked at her looking at it." },
+    { t: 'p', text: "“*What?*” Kelsey said. She had not turned her head. “You’ve got a face. I can feel it from here. You’ve had it since the shoes.”" },
+    { t: 'choice', id: 's4e7m5_lawn', style: 'dialogue', prompt: "*“You’ve got a face.”*", options: [
+      { tag: 'True', text: "“I’m happy.”",
+        fx: { flag: { s4e7Lawn: 'happy' }, log: "Fri Apr 9, the lawn at Fourwinds. She asked what the face was. I told her I was happy." },
+        blocks: [
+          { t: 'p', text: "“I’m happy,” he said." },
+          { t: 'p', text: "She turned her head then. She looked at him in the light from the windows, carefully, the way she looked at a thing twice; and whatever she was checking for, she found it." },
+          { t: 'p', text: "“Yeah,” Kelsey said. “You *are.* Look at you. That’s what it looks like on you, it looks like you’re about to *sneeze.*” She bumped him with her shoulder, hard, a hitter’s shoulder. “Me too, bud. It’s so *stupid.* I’ve been happy since the *bus.*”" }
+        ] },
+      { tag: 'Her', text: "“You. In there.”",
+        fx: { flag: { s4e7Lawn: 'you' }, log: "Fri Apr 9, the lawn at Fourwinds. She asked what the face was. I told her it was her, in there." },
+        blocks: [
+          { t: 'p', text: "“You,” he said. “In there.”" },
+          { t: 'p', text: "“*Me* in there?” She turned round to him. “What’d I *do?*”" },
+          { t: 'p', text: "“You got a girl in a green dress to put her drink down.”" },
+          { t: 'p', text: "“Her name’s *Greta.* She’s pre-law. She was just *standing* there, bud, in that *dress,* somebody had to.” But she was pleased; she was pleased all the way down to her bare feet, and she bumped him with her shoulder, hard, a hitter’s shoulder, so that he would not see how much." }
+        ] },
+      { tag: 'Point', text: "“Nothing. Look at that.”",
+        fx: { flag: { s4e7Lawn: 'look' }, log: "Fri Apr 9, the lawn at Fourwinds. She asked what the face was. I told her to look at the lake." },
+        blocks: [
+          { t: 'p', text: "“Nothing,” he said. “Look at that.”" },
+          { t: 'p', text: "He meant the water, and the strings of light on it, and the hills on the far side that you could only tell were there because the stars stopped. He meant her in front of it. He could not have said where one left off." },
+          { t: 'p', text: "“I’m *looking,*” Kelsey said, softer. “I’ve been looking. I’m going to be so mad when I have to stop.” And she bumped him with her shoulder, hard, a hitter’s shoulder, and left it there against his arm." }
+        ] }
+    ] },
+    { t: 'p', text: "She found his hand. They stood a while. Her palm was hot and damp and she did not apologize for it." },
+    { t: 'p', text: "“Okay,” she said. “Scores so far. I’ve been keeping them.” She held up her free hand and counted on it, to the lake. “The bus: seven. Would’ve been an eight, but Gary took that one curve like he had a grudge. The napkins: ten, I’m biased, I don’t care. The chicken, six and a half, it *tried.* The sunset I already did. Tori crying: nine. She cried through the *fast* ones, that’s a degree of difficulty.” A finger. “Bree’s eyelashes. One of them’s on her cheek now, I’m not telling her. Eight.”" },
+    { t: 'p', text: "“And me.”" },
+    { t: 'p', text: "“Dancing?”" },
+    { t: 'p', text: "“Dancing.”" },
+    { t: 'p', text: "She considered it. She gave it the consideration she had given a belly flop in March, on a napkin, with a borrowed pen." },
+    { t: 'p', text: "“In Florida you got a four,” Kelsey said. “On the pool deck. For lack of commitment. You *turned.*” She squeezed his hand. “Tonight you did not turn. Tonight you went out there in front of God and my Big and you looked like a man trying to block the plate at a *wedding,* and you did it for an *hour.* Seven. I’m giving you a seven, and I want it noted that’s the same as the bus.”" },
+    { t: 'p', text: "“I’ll take it.”" },
+    { t: 'p', text: "“You should. The bus was *great.*”" },
+    { t: 'p', text: "She leaned her head on his shoulder. Her hair smelled of hair spray and heat. Out on the water the green light went under and came back." },
+    { t: 'p', text: "“I want Mamaw to see it,” she said, after a while, in the smaller voice, the one that came out when she was not doing anything for anybody. She meant the dress. She had a fold of it in her other hand, holding it up off the wet. “Tomorrow. Before I give it back to Linds. I want her to see it *on.* She’s going to put her glasses on to look at the seams and then she’s going to say Mom should’ve used the other thread.” A breath, half a laugh. “And then she’s going to say I look like a girl in a hymn.”" },
+    { t: 'p', text: "“You do.”" },
+    { t: 'p', text: "“I *know* I do. I’ve been looking at myself in every window in this building.”" },
+    { t: 'card', kind: 'time', text: "11:35 PM" },
+    { t: 'p', text: "The lights came up in the ballroom at half past eleven, to groans, and the coaches were at the front doors by 11:35 with their engines running. Tori stood at the top of the steps with the clipboard, hoarse, her face washed clean of everything she had put on it at four that afternoon, counting the ones who were going home by touching the air above them." },
+    { t: 'p', text: "Kelsey had her shoes on again. She had her bag, and a yellow napkin folded into it that she thought he had not seen her take. She started for the nearer bus." },
+    { t: 'p', text: "“Kels.”" },
+    { t: 'p', text: "She turned round. He took the key out of his jacket pocket, a real key, brass, on a green plastic tag with a number on it, and held it up." },
+    { t: 'p', text: "She looked at it. She looked at him. She looked at the key again, twice, to be sure of it." },
+    { t: 'p', text: "“You did not.”" },
+    { t: 'p', text: "“Second floor. It’s on the lake side.”" },
+    { t: 'p', text: "“*When?*”" },
+    { t: 'p', text: "“Tuesday. I called them.”" },
+    { t: 'p', text: "“You *called* them.” Her hand had come up flat on her own chest, over the yellow. Her eyes were very bright. She was a girl on a Pell grant and a house scholarship who had paid for a bed-and-breakfast out of her own Christmas money once, in February, and had never said one word about what it cost her; and she stood on the steps of Fourwinds and looked at a brass key as if he had pulled it out of her ear. “You *booked* it. On a *phone.* With your *voice.*”" },
+    { t: 'p', text: "“Nobody does that,” he said." },
+    { t: 'p', text: "“*Nobody* does that!” She had him round the neck. She was careful of the knot, even then; she got her arm over it. She said into his collar, muffled, furious with joy: “I didn’t bring a *toothbrush,* bud.”" },
+    { t: 'p', text: "“They have them at the desk. I asked.”" },
+    { t: 'p', text: "“He *asked.*” She let go of him and wheeled on the steps. “Tor! *Tori!* Put us on the staying list! Arnett and one!”" },
+    { t: 'p', text: "Tori looked down from the top step at the two of them, and at the key, and at the sky-blue tie; and her chin went. She wrote it down. She wrote it slowly, in capitals, pressing hard, and under it she drew a line." },
+    { t: 'p', text: "“Twenty-two staying,” Tori said, to the clipboard, thickly. “Twenty-three. Twenty-four. I’m *fine.* Everybody get on a bus.”" },
+    { t: 'p', text: "The coaches pulled out with the house on them, waving out of the windows. Bree waved. Callie blew a kiss, and Rhett, beside her, bowed from the waist in his seat like a man leaving a stage. The taillights went up the drive and into the trees. Then it was quiet, and there was the lake, and the brass key in his hand with her hand closed over it, and she pulled him back in through the lobby doors and thanked them both." }
+  ],
+  next: 'lake_window'
+});
