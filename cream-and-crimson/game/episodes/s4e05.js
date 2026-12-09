@@ -2657,7 +2657,77 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I didn’t mean to—”"
+     "text": "And then he knew what for. Not the voice. The floor in Teter."
+    },
+    {
+     "t": "p",
+     "text": "“The correspondent,” he said, “has a correction to file.”"
+    },
+    {
+     "t": "p",
+     "text": "A pause. Her pen, or nothing. “The desk is listening.”"
+    },
+    {
+     "t": "p",
+     "text": "“On Monday I told Kelsey something that wasn’t true.” He said it to the radiator. It came out of him plainer than anything had all night, plainer than he had planned, because he had not planned it. “About you. Sort of about you. You should hear it. What I said, and that it wasn’t true. You’re owed both of those.”"
+    },
+    {
+     "t": "p",
+     "text": "The line was very still."
+    },
+    {
+     "t": "p",
+     "text": "“But not today,” he said."
+    },
+    {
+     "t": "if",
+     "cond": "f.s4e5Nov14==='notyet'",
+     "then": [
+      {
+       "t": "p",
+       "text": "He heard it after he said it. He had said those same two words on Monday afternoon, on a rug, to the other one. Two days, two women, the same two words, and both times he had meant them, and both times they had been the only true thing he could find to stand on."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "He knew why not today. He had known it on the floor in Teter, while the sentence was still in his mouth. *If I’d wanted to be with Caroline like that, I would be.* There was only one way a sentence built like that could be false. The *if* had to be true, and the rest of it had to be what wasn’t. To tell her it was a lie was to tell her which half. He could not hand her that over a stairwell phone at twelve-thirty on a Wednesday with her boyfriend’s *told u* still on her screen. He did not know if he could hand it to her ever. He knew he could not tonight."
+    },
+    {
+     "t": "p",
+     "text": "He waited for her to ask. She asked everything. She had asked him a hypothetical ten minutes ago just to watch what it did to him."
+    },
+    {
+     "t": "p",
+     "text": "She did not ask."
+    },
+    {
+     "t": "p",
+     "text": "“The desk,” she said at last, and her voice was the desk’s voice, entirely, square at every corner, with something under it holding very still, “will hold the space. Front page.”"
+    },
+    {
+     "t": "p",
+     "text": "“Okay.”"
+    },
+    {
+     "t": "p",
+     "text": "“It does not hold space indefinitely, Kincaid. That is not what space is for.”"
+    },
+    {
+     "t": "p",
+     "text": "“I know.”"
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "owedCarolineTheLie": true
+      }
+     }
+    },
+    {
+     "t": "p",
+     "text": "Then a breath, and a page turned, or nothing did."
     },
     {
      "t": "p",

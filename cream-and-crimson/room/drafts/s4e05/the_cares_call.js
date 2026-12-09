@@ -1,7 +1,8 @@
 // S4E05 the_cares_call — "Inn—" — TIER-1 (Group A, the desk). Call #64. Wed Mar 31, 12:14 – 1:01 AM (Tue night).
 // Briscoe north stairs, the fourth-floor landing, the third step (his usual). First line: he walked Kelsey to Teter at 11:40 (A's line;
 // B does not stage it), kissed her at the door, walked back (eleven minutes). Q4: nothing has changed; same hour as ever, no rule, nobody
-// says a word; the lie under the call, said ONCE, lightly (never again this episode). Q6, the "Wes cares" first seed: Reid's text
+// says a word; the lie under the call, said ONCE, lightly. AIRED-FIX (user): after "Noted." he files a correction: he told Kelsey
+// something untrue, Caroline is owed what and that it wasn't true; "But not today." (conditional logic in his head, once). She does not ask. Q6, the "Wes cares" first seed: Reid's text
 // surfaces (she brings it up); her distaste in diction only: "He said 'It's fine' to a photograph." / "It was exactly what I needed him
 // to say. I should like that noted." Wes hears that "fine" was what she needed, not what she wanted (his read; one line). The hypothetical;
 // "Well, I know all the facts, though, so it's not a fair comparison. I know it was completely inn—" (the drunk call: "Your stair. At
@@ -75,7 +76,24 @@ PART('the_cares_call', {
     { t: 'if', cond: "(s['caroline.tension'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "He sat there with his face hot in the cold stairwell and did not know what he had just given her, or why she had thanked him for it, or what the desk had required. He thought about apologizing. He did not know what for. He looked at the penny." },
-    { t: 'p', text: "“I didn’t mean to—”" },
+    { t: 'p', text: "And then he knew what for. Not the voice. The floor in Teter." },
+    { t: 'p', text: "“The correspondent,” he said, “has a correction to file.”" },
+    { t: 'p', text: "A pause. Her pen, or nothing. “The desk is listening.”" },
+    { t: 'p', text: "“On Monday I told Kelsey something that wasn’t true.” He said it to the radiator. It came out of him plainer than anything had all night, plainer than he had planned, because he had not planned it. “About you. Sort of about you. You should hear it. What I said, and that it wasn’t true. You’re owed both of those.”" },
+    { t: 'p', text: "The line was very still." },
+    { t: 'p', text: "“But not today,” he said." },
+    { t: 'if', cond: "f.s4e5Nov14==='notyet'", then: [
+      { t: 'p', text: "He heard it after he said it. He had said those same two words on Monday afternoon, on a rug, to the other one. Two days, two women, the same two words, and both times he had meant them, and both times they had been the only true thing he could find to stand on." }
+    ] },
+    { t: 'p', text: "He knew why not today. He had known it on the floor in Teter, while the sentence was still in his mouth. *If I’d wanted to be with Caroline like that, I would be.* There was only one way a sentence built like that could be false. The *if* had to be true, and the rest of it had to be what wasn’t. To tell her it was a lie was to tell her which half. He could not hand her that over a stairwell phone at twelve-thirty on a Wednesday with her boyfriend’s *told u* still on her screen. He did not know if he could hand it to her ever. He knew he could not tonight." },
+    { t: 'p', text: "He waited for her to ask. She asked everything. She had asked him a hypothetical ten minutes ago just to watch what it did to him." },
+    { t: 'p', text: "She did not ask." },
+    { t: 'p', text: "“The desk,” she said at last, and her voice was the desk’s voice, entirely, square at every corner, with something under it holding very still, “will hold the space. Front page.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“It does not hold space indefinitely, Kincaid. That is not what space is for.”" },
+    { t: 'p', text: "“I know.”" },
+    { t: 'set', fx: { flag: { owedCarolineTheLie: true } } },
+    { t: 'p', text: "Then a breath, and a page turned, or nothing did." },
     { t: 'p', text: "“Lowell,” she said, “has assigned a paper on a question to which he admits, in class, that he does not know the answer. The desk would like the correspondent’s views. It has eleven minutes before it intends to be asleep.”" },
     { t: 'p', text: "So they talked about Lowell." },
     { t: 'p', text: "The question was whether a historian could be fair to a man he would have hated. Caroline thought the answer was yes, with effort, and that the effort was the history. Wes thought it was no, and that the honest thing was to say so on the first page and let the reader adjust. She said that was not an answer, that was a disclaimer. He said a disclaimer was an answer that had read the fine print. She laughed, the short one, with the honk, and he heard her put her wrist to her mouth, which you could hear, if you knew it; and that was the call again, the ordinary call, the one they had every night, as if nothing had been said on it at all." },
