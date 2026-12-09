@@ -1688,3 +1688,4 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 
 ## S4E06 AIRED; S4E07 ROUND (user answers)
 - **Q1 THE FORMAL'S BIG MOMENT (user):** no Dec 14 echo (that was a loading dock; tying it to a lake dock is a stretch). The movement at Fourwinds is interior: how happy Wes is and how much he loves Kelsey, AND, inside that happiness, he still thinks of the lie, and of Caroline admitting she has thought about not stopping their kiss (the E2 drunk call: "I've thought about not stopping you."). Both are true at once; the page does not resolve it and he does not rationalize it away. Location at Fourwinds is the room's call (a real lake dock is fine as a place; no Dani echo).
+- **Q2 CAROLINE ON FORMAL FRIDAY (user):** no call Friday night. Instead they DELIBERATELY meet much earlier in the day (breakfast, a walk, etc.) in lieu of the call that night: arranged on purpose, both understanding why. Friday night itself has no Caroline contact.
