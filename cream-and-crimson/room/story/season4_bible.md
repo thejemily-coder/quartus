@@ -961,3 +961,35 @@ Dates of breakup 1 (§0.2; re-timed to the user's shorter breakup: Mar 27-29); "
 - **Ledger correction for the room:** KNOWLEDGE_LEDGER's S4E03 Wes entries record the canon-expectation road ("Is there a right number?", "4."). The save is HONEST, "4. And 4.", "Dry?", "At ease.", "take it down", the kiss, "put it on her", and "Hey." to Dani. SERIES_CANON §1's "c3 dodge" must be resolved to HONEST.
 - **Word count:** ≈ 29k on one path.
 - **E4 public title** "Steps" matches `season4_shape_PUBLIC.md` row 4 and the S4E03 end card. No disagreement. E4's end card reads "Next: “Easter.”" (public row 5).
+
+### S4.E5 notes (beat sheet `s4e05_beats.md`; canon save `save_after_s4e04.md`)
+- **Public title "Easter"** matches `season4_shape_PUBLIC.md` row 5 and the S4E04 end card ("Next: “Easter.”"). No disagreement. E5's end card reads "Next: “Friends.”" (public row 6).
+- **The make-up talk is re-read.** The letter is a box score with no questions. Kelsey hears him out on the letter's terms (she reads its last line aloud and quotes c4's "all of it"). Then he answers HER questions from the four-question sheet in his back pocket, straight and in order, with "Her or me" added. The frequency answer is "Most nights. Since before Christmas." again.
+- **The lie answers Lindsay's question, asked through Kelsey: "why not her?"** (DECISIONS Q1/Q2.) Major 2 is register-only (three phrasings, all the lie, all with "I love you"). The narration is explicit once, and the porch-hug correction comes once.
+  - Lindsay hears it secondhand on Tue Mar 30 (`smith_avenue_tuesday` [ext]). `lindsay.vouch` reaches 5 and is spent; `lindsayHeardLie` is set (it costs her in E10).
+  - Wes learns in the den (Sat night) that Lindsay heard it.
+- **§0.26 (the terms pact) is VOID** (Q3: no terms). The "11:30 truce's hour" is VOID (Q4: nothing changes). The E5 tag is a late call like the others.
+- **The Saturday call is the secrecy ask** (Q8; major 9 is wording-only). No window is found, and they exchange texts 2:07-4:12 AM EDT after Kelsey's den visit (1:00-1:48 AM). `secrecyAsk` and `longTexts` are set. The bible's "yard, ten minutes" and VM options are cut.
+- **The "Wes cares" seed** is the call on Tue night (#64), per Q6 verbatim. Caroline's "Wes" goes to S4 #5 and #6 (the second is the 4:12 AM text). Wes's "Caroline" to her goes to S4 #2.
+- **Reid in person: only "Told you she'd come around."** It comes on Wed Mar 31 at a quiet Zeta grill, paying his "March. I'll do burgers." The task text's "used in S4E05" means S4E04.
+  - **E6's planned Reid lunch joke loses "Caroline felt just awful… She'll be more careful"** (Q5).
+  - The E6 showrunner must give Reid a new closing line. Don't reuse "Perception matters", either.
+- **Corrections to §7 E5:**
+  - The drawing is **Brody's** (Kenzie is a baby).
+  - Tyler's S3E10 line is "You're invited, **dumbass**" (not "dummy"). It pays as "Invited."
+  - The Facebook "status back" beat is re-thought, since the status never changed (`s4e4Status:'leave'`). It becomes Kelsey's April Fools' wall post.
+  - Major 7 (the Civic/Accord drive) is replaced by **Ellen in the driveway: "Pam said you two had a fight."** That is how the Kincaids hold "a big fight they got through".
+  - Tuesday's sighting is the standing lunch, not Wells.
+- **Caroline learns of the reconciliation from Reid's text**, not from Wes (c13 SAID kept her ignorant of Monday).
+- **Stats out (canon):**
+  - **Kelsey:** Kb 27, Kt 16, Kf 16, Kl 21; vouch 5.
+  - **Caroline:** Cb 22, Ct 21, Cr 21, Cj 13.
+  - **Wes:** Want 14; pastIt 6 (frozen; `knowsNotPast`); cameBack 7.
+  - **Calls:** 69 (+6, deliberate).
+  - **Others:** radar 7.
+- **New flags:** `knowsNotPast`, `knuckleWhole` (c3 YES), `easterSplit` (all bible-reserved), `lindsayHeardLie`, `wesCaresSeed`, `secrecyAsk`, `longTexts`, `noTerms`, `s4e5WesCount`, `s4e5CarolineCount`, and the `s4e5*` choice flags. No collisions.
+- **Research:**
+  - **Verified:** Butler 52, MSU 50, Sat Apr 3, Lucas Oil, tip 6:07 PM EDT on CBS (Nored's FTs to 52-49 at 0:06; Hayward's rebound at 0:02; one Butler field goal in the last 12:18); Duke-WV ~8:47 PM; iPad Wi-Fi Sat Apr 3, 9 AM; Easter Apr 4; Apr 1 Thursday; "Need You Now" single Aug 11, 2009, album Jan 26, 2010; April 2010 the 2nd-warmest Indianapolis April.
+  - **Unverified, kept off the page:** daily weather (adjective only), IU's Good Friday schedule and the spring calendar.
+- **Plants:** one (Jim's statement; ASK → "land" once).
+- **Word count:** ≈31.5k on one path.
