@@ -1624,3 +1624,4 @@ The Ruth Ann sequencing rule still holds: nothing with Whitney during the talkin
 
 ## S4E04 AIRED; S4E05 ROUND (user answers)
 - **Q1 THE LIE: LINDSAY'S QUESTION, THROUGH KELSEY.** In the make-up talk (Mon Mar 29, Teter), after the Dani truth, Kelsey says Lindsay told her to ask one thing, and asks it. THE LIE is his answer to Lindsay's question as much as Kelsey's, and Lindsay hears it secondhand (it becomes part of why she vouched; it costs her later, E10).
+- **Q2 LINDSAY'S QUESTION = "WHY NOT HER?"** Kelsey: Lindsay told her to ask why he isn't with Caroline, if Caroline is everything Dani thought. The lie fits it exactly: "If I'd wanted to be with Caroline like that, I would be. I wouldn't be with you." (Their voices, not verbatim.)
