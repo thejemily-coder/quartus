@@ -59,7 +59,7 @@ PART('carmel_saturday', {
         fx: { flag: { s4e5Denny: 'kelsey' }, log: "Sat Apr 3, Carmel, the back step. Told Uncle Denny about Kelsey." },
         blocks: [
           { t: 'p', text: "“Franklin,” Wes said. “My girlfriend’s family. Kelsey.”" },
-          { t: 'p', text: "And then, because Denny did not say anything and the step was warm and the coffee was good, he told him. Franklin, four miles east of the square. Her dad, who did furnaces, and whose truck had a furnace painted on the door. Her brothers, all of them, one of whom threw a slider he tipped with his glove. The game at six-oh-seven, on two televisions, one in the kitchen, a second behind. Her grandmother, who could read lips. And that they had had a fight, last weekend. A big one. And that they were okay." },
+          { t: 'p', text: "And then, because Denny did not say anything and the step was warm and the coffee was good, he told him. Franklin, four miles east of the square. Her dad, who did furnaces, and whose truck had a furnace painted on the door. Her brothers, all of them, one of whom threw a slider he tipped with his glove. The game at six-oh-seven, on two televisions, one in the kitchen, a second behind. Her grandmother, who could read lips. “We had a fight,” he said. “Last weekend. A big one.” He looked into the coffee. “We’re okay.”" },
           { t: 'p', text: "Denny listened to all of it. He listened the way he looked at an outboard, without hurrying it." },
           { t: 'p', text: "“Fight about what?”" },
           { t: 'p', text: "Wes looked at his coffee." },
@@ -73,7 +73,7 @@ PART('carmel_saturday', {
         blocks: [
           { t: 'p', text: "Wes did not answer that. He turned his mug round on the step instead, a quarter turn, and said, “I’ve got a friend.”" },
           { t: 'p', text: "Denny waited." },
-          { t: 'p', text: "So he talked about the friend. He did not say a name, and Denny did not ask for one. He said that it was the best friend he had at school, and the smartest person he knew, and that people had opinions about it, a lot of people, on the internet and off it, and that the opinions had cost somebody something last weekend, and that he had not stopped, because he had said he wouldn’t. He said more than he meant to. Denny listened to the whole thing the way he listened to an outboard that was running rough, without hurrying it, with his head a little on one side." },
+          { t: 'p', text: "So he talked about the friend. He did not say a name, and Denny did not ask for one. “She’s the best friend I’ve got at school,” he said. “She’s the smartest person I know. And everybody’s got an opinion about it.” A lot of people, on the internet and off it, and the opinions had cost somebody something last weekend. “I didn’t stop,” he said. “I said I wouldn’t.” He said more than he meant to. Denny listened to the whole thing the way he listened to an outboard that was running rough, without hurrying it, with his head a little on one side." },
           { t: 'p', text: "When it was done Denny did not say anything for a while. Then he turned on the step and looked back through the screen door, through the kitchen and down the length of the hall, to the board, where the gray marker said *SUN — FRANKLIN (W.)*." },
           { t: 'p', text: "“Who’s in Franklin?”" },
           { t: 'p', text: "“Kelsey.”" },
@@ -83,7 +83,7 @@ PART('carmel_saturday', {
         ] }
     ] },
     { t: 'card', kind: 'time', text: "1:45 PM" },
-    { t: 'p', text: "His mother sent him to the garage for the cooler, because the lily was going to ride on the passenger seat and the deviled-egg carrier his mother was sending Pam was not going to ride on the floor unprotected, not on 37." },
+    { t: 'p', text: "His mother sent him to the garage for the cooler, because the lily was going to ride on the passenger seat and the deviled-egg carrier his mother was sending Pam was not going to ride on the floor unprotected, not on 65." },
     { t: 'p', text: "His father was at the bench under the one bulb, with his reading glasses come down out of his hair at last, and the pegboard behind him with every tool inside its black outline. In front of him was a long envelope, cream, slit clean along the top with a knife. Wes could read the return address from the door. He had seen it on this bench at Christmas, in a typeface that cost money." },
     { t: 'p', text: "*WHITLOCK, PRUITT & CO.*" },
     { t: 'p', text: "His father had four pages out of it, flat on the bench, and he was reading the third one with one finger on the margin, the way he read an operative report somebody else had written." },

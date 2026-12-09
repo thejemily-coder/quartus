@@ -22,7 +22,7 @@ PART('tag', {
     { t: 'p', text: "The bulb in its cage. The radiator, ticking. The penny where it always was. It was a call like every other call; it was late, the way they were late, and nobody had picked the hour." },
     { t: 'p', text: "She filed Easter. The hymn, all of it, every verse and every refrain, and her mother’s descant over the top like a kite nobody could reel in. Nonny’s eggs in a wooden bowl on the sideboard at the Hallorans’, the color of violins, which nobody but the desk had looked at twice. A luncheon that had ended at a quarter to four because Mrs. Halloran’s cousin had told a story about a boat. The Saab, and the drive, and Indiana coming up flat and dark out of Illinois, as it did, without apology." },
     { t: 'p', text: "Then she said, “And Franklin, Kincaid. File it.”" },
-    { t: 'p', text: "So he filed it. The pew, the whole Arnett row of it, and the lilies, and the sermon, which had been about a stone. The ham at one. Pam’s table with every leaf in, and everybody talking at once, and the dishes after. He had sung. He had dried. The drive back at five, the radio low, Kelsey asleep for twenty minutes of it." },
+    { t: 'p', text: "So he filed it. The pew, the whole Arnett row of it, and the lilies, and the sermon, which had been about a stone. The ham at one. Pam’s table with every leaf in, and everybody talking at once, and the dishes after. He had sung. He had dried. The drive back at five, the radio low, Kelsey asleep for half an hour of it." },
     { t: 'p', text: "“Did you eat.”" },
     { t: 'p', text: "“Some.”" },
     { t: 'p', text: "“Some is not a number, Kincaid.” A pause. “The desk will let it go. It is a holiday.”" },
@@ -36,8 +36,8 @@ PART('tag', {
     { t: 'beat', text: "It was." },
     { t: 'p', text: "They talked a few minutes more about nothing: Lowell’s paper, which neither of them had started; whether the clock in the Commons had ever once been right. At six minutes past twelve she said, “The desk is going to bed. Goodnight, Kincaid.”" },
     { t: 'p', text: "“Night, Whitlock.”" },
-    { t: 'p', text: "She hung up first. She always did." },
-    { t: 'p', text: "He sat a while on the third step with the dark phone on his knee. Then he unbuckled the Hamilton and wound it, there on the stairs, twenty turns, and buckled it back on, and went down the hall in his socks to bed." },
+    { t: 'p', text: "She hung up first." },
+    { t: 'p', text: "He sat a while on the third step with the dark phone on his knee. Then he unbuckled the Hamilton and wound it, there on the stairs, twenty turns, counting, and buckled it back on." },
     { t: 'card', kind: 'act', text: "END OF EPISODE FIVE. Next: “Friends.”" },
     { t: 'end', summary: "Monday a door in Teter, one finger, a floor under a loft, a question from Lindsay, and an answer. No rules. Tuesday Zeta Chi informed the desk, and after midnight the desk asked a hypothetical. Wednesday a dinner of compliments. Thursday a phone that was very happy. Friday a glider and a state line. Saturday Carmel, two televisions, a sandwich for the Hayward boy, a yard, and a very long night of very short messages. Sunday a pew, a ham, and a dish towel. Then one more call, and one word." }
   ]

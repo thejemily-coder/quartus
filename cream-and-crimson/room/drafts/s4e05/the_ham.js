@@ -74,7 +74,11 @@ PART('the_ham', {
         fx: { flag: { s4e5Towel: 'mostly' }, log: "Easter, Pam's sink. She said whatever it was, she was glad. I told her it was mostly my fault." },
         blocks: [
           { t: 'p', text: "“It was mostly my fault,” he said." },
-          { t: 'p', text: "Pam stopped washing. She turned and looked at him, all of her, with her whole face, soap to the elbows; and he understood that he had used her word in her kitchen, and that she had heard him use it." },
+          { t: 'if', cond: "f.s4e5Ellen==='true'", then: [
+            { t: 'p', text: "Pam stopped washing. She turned and looked at him, all of her, with her whole face, soap to the elbows; and he heard that it was the second time in two days he had put her word in his own mouth, and that this time the one it belonged to was standing at the sink." }
+          ], else: [
+            { t: 'p', text: "Pam stopped washing. She turned and looked at him, all of her, with her whole face, soap to the elbows; and he understood that he had used her word in her kitchen, and that she had heard him use it." }
+          ] },
           { t: 'p', text: "“*Mostly,*” said Pam Arnett." },
           { t: 'p', text: "She let him have it, that once. Then she turned back to the sink and handed him a plate." }
         ] },

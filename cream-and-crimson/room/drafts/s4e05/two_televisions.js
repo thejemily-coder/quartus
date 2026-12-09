@@ -56,7 +56,7 @@ PART('two_televisions', {
     { t: 'p', text: "The radio on the windowsill had one station, the country one out of Indianapolis, and at twenty to six it played “Need You Now.”" },
     { t: 'p', text: "Kelsey and Lindsay knew it. Everybody in Indiana knew it that spring. They picked up two wooden spoons out of the crock on the counter without a word between them, and turned to face each other across the kitchen island, and sang it at each other into the spoons. They sang it terribly. Kelsey took the high part and missed it by a county. Lindsay did the low part with her eyes shut and one hand on her heart, and pointed the spoon at her sister on every line as if she were accusing her of it. Pam said “*Girls,*” and did not mean it, and shook paprika in time." },
     { t: 'p', text: "Wes stood by the refrigerator with a bag of ice and laughed with everybody else." },
-    { t: 'p', text: "It was a song about calling somebody late at night. That was all it was about; a phone, and the hour, and somebody who should not be called and was. In that kitchen it was two sisters with spoons, and a song that was on the radio, and nobody heard anything else in it. He heard it. He stood there with the ice going cold through the bag against his chest and heard it all the way through, every word of it, from inside, and he went on smiling, and nobody in the kitchen knew that a song was happening to him." },
+    { t: 'p', text: "It was a song about calling somebody late at night. In that kitchen it was two sisters with spoons. He stood there with the ice going cold through the bag against his chest, and heard it all the way through, and went on smiling." },
     { t: 'p', text: "At six Pam reached over the sink and turned the radio off in the middle of a commercial for trucks." },
     { t: 'p', text: "“Pregame,” she said. “Ice. Living room. Go.”" },
     { t: 'card', kind: 'time', text: "6:07 PM" },
@@ -104,11 +104,11 @@ PART('two_televisions', {
         fx: { flag: { s4e5Drawing: 'wallet' }, log: "Sat Apr 3, Franklin. Brody drew us. I kept it in my wallet." },
         blocks: [
           { t: 'p', text: "He folded it in four, along lines that did not go through either of them, and took out his wallet and put it in behind his driver’s license, with Pam’s Valentine card and Dani’s slips of paper, and put the wallet away." },
-          { t: 'p', text: "Kelsey watched him do it. She put her chin on his shoulder and kept it there through the whole of the halftime show." }
+          { t: 'p', text: "Kelsey watched him do it. She put her chin on his shoulder and kept it there through the whole of halftime." }
         ] }
     ] },
     { t: 'p', text: "In the second half Butler stopped making baskets altogether. It was not a manner of speaking. Cody counted. From twelve minutes left until the end of the game Butler made one field goal, one, and Michigan State could not get past them anyway, and every possession took a year, and the front room yelled and the kitchen yelled a second later and Kenzie began, in the kitchen, to cry about it, and was walked." },
-    { t: 'p', text: "With about four minutes left the camera found Gordon Hayward at the free-throw line, standing with his hands on his hips, very tall, very pale, with his arms like two lengths of rope." },
+    { t: 'p', text: "Late, the camera found Gordon Hayward at the free-throw line, standing with his hands on his hips, very tall, very pale, with his arms like two lengths of rope." },
     { t: 'p', text: "Mamaw Jean spoke. It was the first thing she had said since the tip. She said it to the television, kindly, as to a neighbor’s boy." },
     { t: 'p', text: "“That Hayward boy needs a sandwich.”" },
     { t: 'p', text: "Nobody laughed for one full second. Then Tyler did, a single bark, and then the whole front room, and then the kitchen, one second later, without having heard it, because the front room had." },
@@ -133,7 +133,7 @@ PART('two_televisions', {
     { t: 'p', text: "At half past nine Mamaw Jean got up out of her chair, with Cody’s hand under one elbow, and went to the doorway, and turned round in it, and looked at the room." },
     { t: 'p', text: "“Night,” she said." },
     { t: 'p', text: "She was looking at Wes. He said it back, “Night,” without any sound behind it, only the shape, the way you would say it to somebody across a church. Mamaw Jean read it off his mouth from across the room, and nodded once, satisfied, and went." },
-    { t: 'p', text: "Kelsey was asleep on him by ten, or nearly, with her feet under Lindsay and her head on his chest and the card and the game and the whole day in her, going slow. Duke was ahead by a lot. In the kitchen Pam was running the dishwasher, and somebody was wrapping eggs. The phone in his pocket was dark and quiet, and stayed that way, and he did not take it out to look." }
+    { t: 'p', text: "Kelsey was drowsing on him by ten, with her feet under Lindsay and her head on his chest and the card and the game and the whole day in her, going slow. Duke was ahead by a lot. In the kitchen Pam was running the dishwasher, and somebody was wrapping eggs. The phone in his pocket was dark and quiet, and stayed that way until twenty to eleven, and he did not take it out to look." }
   ],
   next: 'the_yard'
 });

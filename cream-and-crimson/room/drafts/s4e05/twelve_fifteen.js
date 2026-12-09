@@ -51,7 +51,7 @@ PART('twelve_fifteen', {
     { t: 'p', text: "“Yeah.”" },
     { t: 'p', text: "“Good.” The arm stayed where it was. “Then get up. You’re thinking so loud the bed’s moving.”" },
     { t: 'card', kind: 'time', text: "11:51 AM" },
-    { t: 'p', text: "His ten-ten let out at ten to twelve. He stood on the steps of the Kelley building in the sun with his bag on one shoulder and the phone in his hand and three hours to get through, and nowhere he had to be until two-forty." },
+    { t: 'p', text: "His class let out at ten to twelve. He stood on the steps of the Kelley building in the sun with his bag on one shoulder and the phone in his hand and three hours to get through, and nowhere he had to be until two-forty. He had settled on two-forty himself, lying on the bunk at five: Kelsey’s one o’clock let out at one-fifty, and he would give her the walk back across the quad and the time to take her shoes off, and not one minute more." },
     { t: 'p', text: "Her name was at the top of the screen, where it lived. *CORRECTIONS DESK.* Last night’s call, eight minutes and twelve seconds. Her text at 10:58, four words. His one word back." },
     { t: 'p', text: "Twelve-fifteen on a Monday was nothing. It was not the clock table; the clock table was Tuesdays and Thursdays and was written in ink. Monday was nobody’s. Monday he could do anything with." },
     { t: 'choice', id: 's4e5m2_coffee', style: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', time: 'Mon 11:52 AM', prompt: "*Twelve-fifteen. Monday is nobody’s.*", options: [
@@ -68,7 +68,7 @@ PART('twelve_fifteen', {
           { t: 'p', text: "“Good afternoon,” she said." },
           { t: 'p', text: "“Hey.”" },
           { t: 'p', text: "He sat. She slid the black one an inch toward him, which was the whole greeting, as always." },
-          { t: 'p', text: "She did not ask him anything. She did not know there was anything to ask. On Sunday night he had said *I did what you said*, and she had said that then he had done it correctly, and the drawer had shut on it. She did not know about after her one o’clock." },
+          { t: 'p', text: "She did not ask him anything. She did not know there was anything to ask. On Sunday night he had said *I did what you said*, and she had said that then he had done it correctly, and the drawer had shut on it. She did not know about after Kelsey’s one o’clock." },
           { t: 'p', text: "So they talked about nothing, and it was a relief like cold water." },
           { t: 'p', text: "Lowell had assigned forty pages of a Frenchman on the history of the everyday, and she had read all forty and objected to thirty-one. Kappa Rho had sent round a standards memo that she had been asked, as a pledge with a reputation, to edit for tone. “It uses the word *reminder* nine times,” she said. “In one page. Nine reminders. It is not a memo. It is a man in a hallway clearing his throat.” The *Indiana Daily Student* had run a photograph of a squirrel on its front page, above the fold, without a caption. She had written the caption in her head. She would not tell him what it was. “It is too good,” she said. “It would go to your head, and you would think you had written it.”" },
           { t: 'p', text: "He laughed. It surprised him how easy it came." },

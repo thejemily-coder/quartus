@@ -61,7 +61,7 @@ PART('two_oh_seven', {
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "She has my birthday on the church calendar. In pen.", time: 'Sun 2:15 AM' },
-      { from: 'CORRECTIONS DESK', text: "In pen. Received. The desk would like it noted that it has never been written anywhere in pen.", time: 'Sun 2:15 AM' }
+      { from: 'CORRECTIONS DESK', text: "The desk was informed on Thursday, by the source. It would like it noted that it has never been written anywhere in pen.", time: 'Sun 2:15 AM' }
     ] },
     { t: 'p', text: "Somewhere under the floor the furnace caught and came on with a long low roar, and every vent in the den breathed at once. It was an Arnett & Sons. You could tell. It did not apologize for anything." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
@@ -83,16 +83,20 @@ PART('two_oh_seven', {
     ] },
     { t: 'p', text: "He laughed. He got it into the pillow in time. It was exactly what it had looked like: the ball coming off the rim to him, and him taking it, carefully, with both hands, as if he had been told it was fragile and there was a signature required." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'wes', text: "Mamaw Jean would want him fed first. Then he can sign for it.", time: 'Sun 2:26 AM' },
-      { from: 'CORRECTIONS DESK', text: "Noted.", time: 'Sun 2:26 AM' }
+      { from: 'wes', text: "Mamaw Jean, at the end, to the TV: \"That Hayward boy needs a sandwich.\"", time: 'Sun 2:26 AM' }
+    ] },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "The desk has just laughed aloud on the third floor. Out loud. It apologizes to Lake Forest.", time: 'Sun 2:26 AM' },
+      { from: 'wes', text: "She'd want him fed first. Then he can sign for it.", time: 'Sun 2:27 AM' },
+      { from: 'CORRECTIONS DESK', text: "Noted.", time: 'Sun 2:27 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "The kitchen TV here was a second behind the living room. Every basket went off twice. The whole house cheered and then the kitchen cheered.", time: 'Sun 2:28 AM' },
       { from: 'CORRECTIONS DESK', text: "An echo with a kitchen in it. The desk would like to have heard that.", time: 'Sun 2:29 AM' }
     ] },
-    { t: 'p', text: "They went on. He stopped looking at the clock on the cable box and then stopped noticing he had stopped. The thread grew down the screen and off the top of it, gray bubbles and blue ones, hers long and punctuated and his short, and every time he thought it had reached its natural end, one of them sent something else." },
+    { t: 'p', text: "They went on. He stopped looking at the clock on the cable box and then stopped noticing he had stopped. The thread grew down the screen and off the top of it, gray bubbles and green ones, hers long and punctuated and his short, and every time he thought it had reached its natural end, one of them sent something else." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'wes', text: "You said the eggs needed a diagram.", time: 'Sun 2:41 AM' }
+      { from: 'wes', text: "You said your grandmother has views on eggs.", time: 'Sun 2:41 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Statement. Nonny dyes eggs with onion skins. Yellow onions, saved in a paper bag since Ash Wednesday. She presses a leaf against each egg, parsley or fern, wraps it in a square of old stocking, ties it with thread, and boils it in the skins.", time: 'Sun 2:44 AM' },
@@ -107,11 +111,11 @@ PART('two_oh_seven', {
       { from: 'CORRECTIONS DESK', text: "The desk would like that egg entered into the record. Next to Nonny's. For contrast.", time: 'Sun 2:48 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'CORRECTIONS DESK', text: "Item. Tomorrow the desk will be made to sing Hail Thee, Festival Day. It has a refrain. The refrain comes back after every verse, like a dog that has been told to stay.", time: 'Sun 2:53 AM' }
+      { from: 'CORRECTIONS DESK', text: "Item. Nonny's light is on in the coach house. The desk can see it from the window. The desk will not go and ask.", time: 'Sun 2:53 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'wes', text: "How many verses", time: 'Sun 2:53 AM' },
-      { from: 'CORRECTIONS DESK', text: "Enough. My mother sings the descant. No one asked her to in 1991 and no one has been able to stop her since.", time: 'Sun 2:54 AM' }
+      { from: 'wes', text: "Warm milk again?", time: 'Sun 2:53 AM' },
+      { from: 'CORRECTIONS DESK', text: "Or the eggs. They are finished. She checks on them anyway, the way one checks on a sleeping child.", time: 'Sun 2:54 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Item. The radio in my mother's kitchen has played one station since 1988. The desk listened to it all afternoon, over the eggs. The song from the jukebox did not come on.", time: 'Sun 3:02 AM' }
@@ -123,18 +127,18 @@ PART('two_oh_seven', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "So the desk has been told. By an authority.", time: 'Sun 3:04 AM' }
     ] },
-    { t: 'p', text: "At ten past three a little red bar appeared at the top of the screen. *11%.* The phone had been on all day, at Carmel, at the game, in the yard, and it was older than it acted." },
+    { t: 'p', text: "At ten past three the phone put a box over the thread: *Low Battery. 10% of battery power remaining.* The phone had been on all day, at Carmel, at the game, in the yard, and it was older than it acted." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'wes', text: "11%. Hold on.", time: 'Sun 3:10 AM' },
-      { from: 'CORRECTIONS DESK', text: "The desk will hold. The desk is at 40% and is insufferable about it.", time: 'Sun 3:10 AM' }
+      { from: 'wes', text: "10%. Hold on.", time: 'Sun 3:10 AM' },
+      { from: 'CORRECTIONS DESK', text: "The desk will hold. The desk is at about half and is insufferable about it.", time: 'Sun 3:10 AM' }
     ] },
-    { t: 'p', text: "The charger was in his bag by the door. The only outlet was behind the couch, low on the wall, and the cord was the short white one that came in the box, which had never in its life reached anything. He knelt and fed it down behind the cushions by feel and plugged it in, and it reached the edge of the rug and not one inch farther. So he got down on the floor. He pulled the quilt off the couch after him and lay on his back on the carpet between the couch and the coffee table with the phone on his chest, tethered, like something at the end of a line. The carpet smelled faintly of beagle. The ceiling was very far away." },
+    { t: 'p', text: "The charger was in his bag by the door. The only outlet was behind the couch, low on the wall, and the cord was the spare, a stubby white dock cable he had never thrown out, which had never in its life reached anything. He knelt and fed it down behind the cushions by feel and plugged it in, and it reached the edge of the rug and not one inch farther. So he got down on the floor. He pulled the quilt off the couch after him and lay on his back on the carpet between the couch and the coffee table with the phone on his chest, tethered, like something at the end of a line. The carpet smelled faintly of dog. The ceiling was very far away." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "Plugged in. The cord is about a foot long. I'm where it reaches.", time: 'Sun 3:14 AM' },
       { from: 'CORRECTIONS DESK', text: "Received. The desk is under a duvet that has been ironed. We are each at our stations.", time: 'Sun 3:15 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'CORRECTIONS DESK', text: "Item. Mr. Halloran texted at ten to say that the Hallorans will expect us at one, and that it would be, quote, all good. The desk would observe that it has now been told things are all good twice this week and is beginning to", time: 'Sun 3:19 AM' }
+      { from: 'CORRECTIONS DESK', text: "Item. Mr. Halloran texted at ten o'clock to say that the Hallorans will expect us at one, and that it would be, quote, all good. The desk would observe that it has now been told things are all good twice this week and is beginning to", time: 'Sun 3:19 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Withdrawn.", time: 'Sun 3:19 AM' }
@@ -151,19 +155,19 @@ PART('two_oh_seven', {
       { from: 'wes', text: "You can catch up. It's only an hour.", time: 'Sun 3:31 AM' },
       { from: 'CORRECTIONS DESK', text: "The desk has never caught up to anything. Things wait for the desk. It is a matter of posture.", time: 'Sun 3:32 AM' }
     ] },
-    { t: 'p', text: "After that there was no subject. They sent each other things the way you pass things across a table when the meal is over and nobody wants to get up: a line from Lowell; a sign she had seen on the Edens that said ENTRANCE ONLY with no exit anywhere; the name of the Arnetts’ beagle, which she wanted spelled; the Cubs, who would open on Monday in Atlanta and lose, she reported, with dignity. He laughed at the Cubs into the quilt. She sent *Noted.* to something he had not meant as a statement, and he sent *Received.* to something she had, and once, at nearly four, neither of them sent anything for six minutes, and he lay on the floor with his eyes shut and the phone warm on his chest, and was not asleep, and did not want to be, and then it buzzed." },
+    { t: 'p', text: "After that there was no subject. They sent each other things the way you pass things across a table when the meal is over and nobody wants to get up: a line from Lowell; a sign she had seen on the Edens that said ENTRANCE ONLY with no exit anywhere; the name of Lindsay’s beagle, which she wanted spelled; the Cubs, who would open on Monday in Atlanta and lose, she reported, with dignity. He laughed at the Cubs into the quilt. She sent *Noted.* to something he had not meant as a statement, and he sent *Received.* to something she had, and once, at nearly four, neither of them sent anything for six minutes, and he lay on the floor with his eyes shut and the phone warm on his chest, and was not asleep, and did not want to be, and then it buzzed." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Item. A bird has begun outside. It is far too early and it is very sure of itself.", time: 'Sun 4:03 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'wes', text: "Same here. Robin, I think. On the barn.", time: 'Sun 4:04 AM' },
+      { from: 'wes', text: "Same here. Owl, I think. On the barn.", time: 'Sun 4:04 AM' },
       { from: 'CORRECTIONS DESK', text: "Then it is a conspiracy, across two states, and the desk will not dignify it.", time: 'Sun 4:05 AM' }
     ] },
-    { t: 'p', text: "The screen said 4:11. The battery said 38%. Upstairs, the truck downshifted, and went on." },
+    { t: 'p', text: "The screen said 4:11. The battery icon had gone from red to a sliver of green. Upstairs, the truck downshifted, and went on." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Go to sleep, Wes.", time: 'Sun 4:12 AM' }
     ] },
-    { t: 'p', text: "Three words. The last of them was his name, and not the other one." },
+    { t: 'p', text: "Four words. The last of them was his name, and not the other one." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "You first.", time: 'Sun 4:12 AM' }
     ] },
@@ -174,7 +178,7 @@ PART('two_oh_seven', {
     { t: 'p', text: "Then it went dark." },
     { t: 'set', fx: { flag: { longTexts: true, s4e5WesCount: 2 } } },
     { t: 'if', cond: "(s['caroline.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'caroline.bond': 1 } } } ] },
-    { t: 'p', text: "He did not get back up on the couch. He lay where the cord reached, under the quilt, on the floor of the Arnetts’ den, and listened to the robin on the barn, and the furnace, and the house asleep above him, all of it, every room; and somewhere in there, long before the window thought about going gray, he slept." }
+    { t: 'p', text: "He did not get back up on the couch. He lay where the cord reached, under the quilt, on the floor of the Arnetts’ den, and listened to the owl on the barn, and the furnace, and the house asleep above him, all of it, every room; and somewhere in there, long before the window thought about going gray, he slept." }
   ],
   next: 'the_pew'
 });

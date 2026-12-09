@@ -13,7 +13,7 @@ PART('smith_avenue_tuesday', {
   pov: 'ensemble',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had her yellow scarf wound twice and her book bag over one shoulder, and she let the screen door bang behind her and said “*Thank* you” to it without looking." },
+    { t: 'p', text: "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had her yellow scarf wound twice and her book bag over one shoulder, and she let the screen door bang behind her." },
     { t: 'p', text: "Lindsay was at the kitchen counter in a pair of reading glasses she did not need for anything but paperwork. The three envelopes were open on the counter in fanned piles, with a highlighter and a cold mug of coffee, and the magnet shaped like Indiana held down the corner of a form. By the door the chore wheel’s arrow was still on BATHROOMS." },
     { t: 'p', text: "Peyton came out from under the table, looked at Kelsey’s face, and wagged." },
     { t: 'p', text: "Lindsay looked at the dog, and at the face the dog had looked at, and took the reading glasses off." },
@@ -24,11 +24,24 @@ PART('smith_avenue_tuesday', {
     { t: 'p', text: "Kelsey told her." },
     { t: 'p', text: "She told it in order, the way she told a match, point by point, with her hands. The door. The floor. “And I read him the bottom,” and Lindsay nodded; she had read the bottom too. The other piece of paper out of his back pocket, her own questions in his handwriting. Each answer. *Most nights. Since before Christmas.* She said that part slowly." },
     { t: 'p', text: "Then she said, “And then I asked him about Dani,” and Lindsay put the highlighter down." },
-    { t: 'p', text: "“Dani broke up with him because she thought he was in love with Caroline.” Kelsey said it flat, to the table. “In December. On a dock. She said it right to him, and then she ended it. And he didn’t tell me because he was scared it’d happen again.” She turned her scarf once round her finger. “I signed in at her *desk,* Linds.”" },
+    { t: 'if', cond: "f.s4e5Dani==='partial'", then: [
+      { t: 'p', text: "“Dani broke up with him because she thought he wasn’t over somebody.” Kelsey said it flat, to the table. “Somebody, Linds. And the somebody’s Caroline. I had to say it for him. And he didn’t tell me because he was scared it’d happen again.” She turned her scarf once round her finger. “I signed in at her *desk.*”" }
+    ], else: [
+      { t: 'p', text: "“Dani broke up with him because she thought he was in love with Caroline.” Kelsey said it flat, to the table. “In December. On a dock. She said it right to him, and then she ended it. And he didn’t tell me because he was scared it’d happen again.” She turned her scarf once round her finger. “I signed in at her *desk,* Linds.”" }
+    ] },
     { t: 'p', text: "Lindsay did not say anything. Her mouth had gone into a line." },
     { t: 'p', text: "“So then I asked yours,” Kelsey said." },
     { t: 'p', text: "Lindsay’s eyebrows went up a quarter of an inch." },
-    { t: 'p', text: "“I did it how you said. One thing. I said, why aren’t you with her. If she’s everything Dani thought.” Kelsey looked up from the table at her sister. She said the rest in her own voice, not doing his, carefully, the way you carry a full cup across a room. “He said if he wanted to be with her like that, he would be. He wouldn’t be with me.” She stopped. “He said he loves me. He said he’s meant it every time.”" },
+    { t: 'p', text: "“I did it how you said. One thing. I said, why aren’t you with her. If she’s everything Dani thought.” Kelsey looked up from the table at her sister. She said the rest in her own voice, not doing his, carefully, the way you carry a full cup across a room." },
+    { t: 'if', cond: "f.s4e5Lie==='light'", then: [
+      { t: 'p', text: "“He said if he wanted to be with her, he’d be with her. He said he’s on my floor.” She stopped. “He said he loves me. He said he’s meant it every time.”" }
+    ] },
+    { t: 'if', cond: "f.s4e5Lie==='heavy'", then: [
+      { t: 'p', text: "“He said he doesn’t want to be. If he did, he would be, and he’s not.” She stopped. “He said he loves me. He said he’s meant it every time.”" }
+    ] },
+    { t: 'if', cond: "f.s4e5Lie!=='light' && f.s4e5Lie!=='heavy'", then: [
+      { t: 'p', text: "“He said if he wanted to be with her like that, he would be. He wouldn’t be with me.” She stopped. “He said he loves me. He said he’s meant it every time.”" }
+    ] },
     { t: 'p', text: "The refrigerator hummed. Peyton sighed on Kelsey’s foot." },
     { t: 'p', text: "Lindsay did not answer right away. She looked at her sister across the kitchen for a long time, a level, unhurried look, the look she gave the back of somebody’s neck in the chair before she touched it with the comb, as if she were checking a line from three sides and would not be rushed into saying it was straight. Kelsey let her. She sat there and let herself be looked at." },
     { t: 'p', text: "“Okay,” Lindsay said finally. “That’s a real answer.”" },
@@ -42,7 +55,7 @@ PART('smith_avenue_tuesday', {
     { t: 'p', text: "“Good,” said Lindsay." },
     { t: 'p', text: "Kelsey blinked at her." },
     { t: 'p', text: "“Rules are for people who already decided not to.” Lindsay went back to her form. “You either trust a person or you’re running a jail.”" },
-    { t: 'p', text: "Kelsey laughed, the short honking one, and put her face down on her arms for a second." },
+    { t: 'p', text: "Kelsey laughed, loud, her head going back, and then put her face down on her arms for a second." },
     { t: 'p', text: "“Go call Mom,” Lindsay said, without looking up. “Bree says it’s been on your whiteboard for a week.”" },
     { t: 'card', kind: 'time', text: "6:02 PM" },
     { t: 'p', text: "The back step was still warm from the afternoon. Kelsey sat on the top one with her knees up and her Razr open, and Peyton came out after her and lay down on the step and put his chin across her knee." },

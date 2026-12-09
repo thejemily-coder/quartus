@@ -1,7 +1,7 @@
 // S4E05 cold_open — "Once." — TIER-1 (Group B, Kelsey). Mon Mar 29, 2:36 - 2:44 PM. Teter: the desk, the hall, her door.
 // Shayna: "She's expecting you." (new; not "Noted."). The nod from Sunday answered by absence of one. K - CALL MOM still up; Bree's half
 // wiped. 2:40 Kelsey opens the door with the letter folded to a hard square; gray hoodie, no scarf; "Once." with one finger (Lindsay's
-// rule; Wes does not know the source). She does not thank the door; he notices, only that. Hard cut: *Two hours earlier.* -> twelve_fifteen.
+// rule; Wes does not know the source). She does not thank the door; he notices, only that. Hard cut: *Earlier that day.* -> twelve_fifteen.
 PART('cold_open', {
   title: "Once.",
   location: "Teter Quad · the front desk, then her hall",
@@ -38,7 +38,7 @@ PART('cold_open', {
     { t: 'p', text: "Her hand came off the knob. She had thanked every door in Bloomington since January, out loud, and the plow and the bus and the storm door at his mother’s house, *Thank you,* as if each had done something kind." },
     { t: 'p', text: "She did not thank it." },
     { t: 'p', text: "He noticed." },
-    { t: 'card', kind: 'time', text: "*Two hours earlier.*" }
+    { t: 'card', kind: 'time', text: "*Earlier that day.*" }
   ],
   next: 'twelve_fifteen'
 });

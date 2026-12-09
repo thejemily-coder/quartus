@@ -4,7 +4,7 @@
 // a garment bag hung in the back; Caroline in the glider (the Kappa seat) twenty minutes before the drive north. Nothing important is
 // said, which is the point: her mother's Easter, Nonny's coach house, the hymns; his Saturday in Carmel, his Sunday in Franklin. Nobody
 // says "Kelsey" until she does, once: "Give Kelsey my regards. Sincerely." Sully at the front window as she goes down the steps, low,
-// out of her hearing: "As friends do." (his coinage; Wes lets it go). m9 s4e5m9_stateline safe / stateline (canon: 4:51 PM *Illinois.
+// out of her hearing: "As friends do." (his coinage; Wes lets it go). m9 s4e5m9_stateline safe / stateline (canon: 5:27 PM *Illinois.
 // It has not improved.*) / monday. Close: Friday night's call (#67, 11:58 PM, from Lake Forest, her childhood room; one line; calls +1).
 // No touch. No "Wes" from her; no "Caroline" from him.
 PART('glider_friday', {
@@ -19,7 +19,7 @@ PART('glider_friday', {
       { from: 'kelsey', text: "on the road w linds. she is singing. pray for me. love you.", time: 'Fri 12:30 PM' },
       { from: 'wes', text: "Love you. Tell Linds I'm praying.", time: 'Fri 12:31 PM' }
     ] },
-    { t: 'p', text: "He could see it. Lindsay’s car on 37 going north out of town with the windows down because it was warm, Peyton in the back seat with her ears inside out from the wind, Lindsay with both hands on the wheel at ten and two singing something from 1997 at full volume and getting the words wrong on purpose, and Kelsey in the passenger seat with her feet on the dash, typing *pray for me* with her thumb and laughing. Home for Easter. He would see her Saturday night in Franklin, in time for Butler. Twenty-nine hours. He found he was counting them." },
+    { t: 'p', text: "He could see it. Lindsay’s car on 37 going north out of town with the windows down because it was warm, Peyton in the back seat with his ears inside out from the wind, Lindsay with both hands on the wheel at ten and two singing something from 1997 at full volume and getting the words wrong on purpose, and Kelsey in the passenger seat with her feet on the dash, typing *pray for me* with her thumb and laughing. Home for Easter. He would see her Saturday night in Franklin, in time for Butler. Twenty-nine hours. He found he was counting them." },
     { t: 'card', kind: 'location', text: "The Lambda Nu porch · 1:30 PM" },
     { t: 'p', text: "The Saab was at the curb with the top up." },
     { t: 'p', text: "A garment bag hung from the hook over the back window, long and black, zipped to the top, with something inside it for church. A small suitcase on the back seat. A bottle of water in the cup holder. She had packed the car the way she did everything, as if somebody would be grading it." },
@@ -39,7 +39,7 @@ PART('glider_friday', {
     { t: 'p', text: "At 1:50 she looked at the time on her phone, the first time she had looked at anything but the street, and stood, and picked up the bag." },
     { t: 'p', text: "She stood on the top step beside him, looking down Jordan toward the car. Then she said it, not to him exactly, to the street, plainly, in the voice she used for a correction she had checked twice." },
     { t: 'p', text: "“Give Kelsey my regards,” she said. “Sincerely.”" },
-    { t: 'p', text: "He heard the word. *Sincerely.* She had chosen it. She did not use words she had not chosen, and she had put this one at the end where it would be the last thing he heard, the way you sign a letter. He did not know if it was meant for Kelsey or for him, or for herself, or what it would have cost her to leave it off." },
+    { t: 'p', text: "He heard the word. *Sincerely.* She had chosen it. She did not use words she had not chosen." },
     { t: 'p', text: "“I will,” he said." },
     { t: 'p', text: "She went down the steps." },
     { t: 'p', text: "Behind him, the front window was open a few inches at the bottom, the way it had been all week. Sully was kneeling on the window seat inside with the remote, and as she reached the sidewalk he said it through the gap in the window, very low, for Wes and nobody else; she was ten feet off and walking, and did not hear." },
@@ -58,9 +58,9 @@ PART('glider_friday', {
         blocks: [
           { t: 'p', text: "“Text me from the state line.”" },
           { t: 'p', text: "She looked at him over the roof of the car for a second, as if he had asked for something she had not known was on the menu. Then she nodded once, and got in, and the Saab went up Jordan and turned at Tenth and was gone." },
-          { t: 'card', kind: 'time', text: "4:51 PM" },
+          { t: 'card', kind: 'time', text: "5:27 PM" },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-            { from: 'CORRECTIONS DESK', text: "Illinois. It has not improved.", time: 'Fri 4:51 PM' }
+            { from: 'CORRECTIONS DESK', text: "Illinois. It has not improved.", time: 'Fri 5:27 PM' }
           ] },
           { t: 'p', text: "He read it in the house kitchen with a box of cereal in his hand, and laughed out loud, alone, and Teo looked up from the stove." }
         ] },

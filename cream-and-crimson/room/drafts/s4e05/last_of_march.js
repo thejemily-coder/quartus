@@ -28,7 +28,7 @@ PART('last_of_march', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
             { from: 'sully', text: "still weird.", time: 'Wed 5:16 AM' }
           ] },
-          { t: 'p', text: "Through the wall, one short laugh in the dark. Sully remembered what he had told him on Sunday, and was telling him again, on purpose, which was a different thing." }
+          { t: 'p', text: "Through the wall, one short laugh in the dark. Sully remembered what he had sent on Sunday, *dont make it weird,* and was answering it himself, on purpose, which was a different thing." }
         ] }
     ] },
     { t: 'card', kind: 'location', text: "Jordan Avenue · 5:12 PM" },
@@ -50,7 +50,7 @@ PART('last_of_march', {
         fx: { flag: { s4e5Reid: 'suredid' }, log: "Wed Mar 31, 5:12 PM. Reid said he told me she'd come around. I said he sure did." },
         blocks: [
           { t: 'p', text: "“Sure did.”" },
-          { t: 'p', text: "“That’s my—” Reid stopped. He heard himself about to say it again, the same thing he had said on Sunday, and he laughed at himself instead, out loud, the spatula against his chest. He looked pleased to have caught himself. It was a kind of being right, too." }
+          { t: 'p', text: "“That’s my—” Reid stopped, and grinned, the way a man grins when he catches his own hand in the cookie jar, and laughed out loud with the spatula against his chest. He looked pleased. It was a kind of being right, too." }
         ] },
       { tag: 'Laugh', text: "Laugh.",
         fx: { flag: { s4e5Reid: 'laugh' }, log: "Wed Mar 31, 5:12 PM. Reid said he told me she'd come around. I laughed." },
