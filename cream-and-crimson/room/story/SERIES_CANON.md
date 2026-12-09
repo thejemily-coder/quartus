@@ -552,3 +552,4 @@ Rule: page wins over digests; digests win over bibles; DECISIONS wins over all.
 | Dani | **S4E04** (the dock) | **absent 2 episodes (E5, E6); FLAG at E7**: bad coffee Apr 12 (E8) |
 | Hannah's Mondays | **S4E06** ("3.") | Mon Apr 12 |
 | Colin's binder / risk plan | **S4E06** (Wes holds it) | due Apr 30; E9 elections |
+- **Runner (user plan, DECISIONS "PLAN: THE FACEBOOK FRIEND REQUEST"):** Wes and Caroline are NOT Facebook friends and stay so until they start dating; then they friend each other (comic, with ensemble reactions). The relationship status holds until Caroline's family situation is dealt with.
