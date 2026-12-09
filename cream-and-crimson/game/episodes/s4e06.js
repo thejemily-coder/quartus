@@ -5235,11 +5235,99 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Nobody laughed. It was not a joke. It was the whole review. Three hours, four people, a white cloth, and when it had all been weighed that was what could be said of it that was true and that hurt nobody: one sentence about a bird. She had filed it. He had confirmed it. She turned from the meadow, and he turned with her, and they started back."
+     "text": "Nobody laughed. It was not a joke. It was the whole review, or it was meant to be. Three hours, four people, a white cloth, and when it had all been weighed that was what could be said of it that was true and that hurt nobody: one sentence about a bird. She had filed it. He had confirmed it. That ought to have been the end of it."
     },
     {
      "t": "p",
-     "text": "They had gone a block, the Union coming up again on the other hand, when he understood that he was going to say it. He had not decided to. It had been under his shirt all night, behind the bread and behind the duck, and now the review was in and there was nothing left standing in front of it."
+     "text": "She looked out over the meadow a while longer. Then, in exactly the same ordinary voice, she added to the record."
+    },
+    {
+     "t": "p",
+     "text": "“It was the longest dinner of my life.”"
+    },
+    {
+     "t": "p",
+     "text": "He turned his head."
+    },
+    {
+     "t": "p",
+     "text": "“Two hours and fifty-eight minutes,” she told the meadow. “From the car. I have sat through chapter meetings that were shorter, and one of them voted on napkins. I once told you I would rather have a tooth out than go through rush. I would like the record to show that I have now been offered the comparison.”"
+    },
+    {
+     "t": "p",
+     "text": "It went out of him before he could stop it, and it came out sounding like relief, like setting down something he had carried up four flights. “It was *so bad.*”"
+    },
+    {
+     "t": "p",
+     "text": "“It was unspeakable.”"
+    },
+    {
+     "t": "p",
+     "text": "“He closed the menus.”"
+    },
+    {
+     "t": "p",
+     "text": "“He closed *mine.* I was reading it. There was a cheese with a woman’s name, and now I will never know anything about her.”"
+    },
+    {
+     "t": "p",
+     "text": "“The water came with a towel on it.”"
+    },
+    {
+     "t": "p",
+     "text": "“As though it had a *year* on it.” Something had gone out of her posture; the starch was still there, but she was no longer quite holding it up. “In wine glasses. For four people not one of whom can buy wine.”"
+    },
+    {
+     "t": "p",
+     "text": "“A staircase,” he said."
+    },
+    {
+     "t": "p",
+     "text": "“That was *my* answer. It was an excellent answer. It is in writing. I would like never to hear it said aloud at a dinner table again as long as I live.”"
+    },
+    {
+     "t": "p",
+     "text": "“You almost said it. Over the egg. ‘The d—’”"
+    },
+    {
+     "t": "p",
+     "text": "“I did not.”"
+    },
+    {
+     "t": "p",
+     "text": "He just looked at her."
+    },
+    {
+     "t": "p",
+     "text": "“…Over the egg,” she conceded. “I passed the butter. I would like that entered as well. I passed it at precisely the wrong moment, with the dish turned to him, and I would do it again.”"
+    },
+    {
+     "t": "p",
+     "text": "And that was when it got out of her: the laugh, the real one, the one that honked, the one she kept put away so well that he had heard it only a handful of times since August. It went out across the wet meadow toward the creek and she put her hand up over her mouth, much too late, and that made it worse. Then he was gone too. He bent over his own knees at the edge of the sidewalk at twenty past one in the morning and laughed until it hurt under his ribs, laughed at nothing, at a towel round the neck of a bottle of water, and every time it started to die one of them said something (“*Trust me,*” she said, in a voice so far down in her chest it was nobody’s; he said, “*Perfect,*” and she had to turn all the way round) and it started again."
+    },
+    {
+     "t": "p",
+     "text": "Neither of them said one word about Kelsey. It was not discussed. It did not have to be. There was a whole person at that table who had been kind to the bread, and they left her out of it, both of them, by an agreement that neither of them had made."
+    },
+    {
+     "t": "p",
+     "text": "It wound down the way those things do, in starts. She took her hand down. She breathed in through her nose, once, and pressed two fingers under one eye, and was the desk again, or nearly; there was something still loose at the corner of her mouth that she did not bother to put away."
+    },
+    {
+     "t": "p",
+     "text": "“That,” she said, “was very bad for the desk.”"
+    },
+    {
+     "t": "p",
+     "text": "“Felt good, though.”"
+    },
+    {
+     "t": "p",
+     "text": "She did not answer that. She did not have to. It had felt good: just to say it, the true thing, out loud, to the one other person who had been sitting there knowing it too. Three hours of being correct, and it had come apart in four sentences. She turned from the meadow, and he turned with her, and they started back."
+    },
+    {
+     "t": "p",
+     "text": "They had gone a block, the Union coming up again on the other hand, when he understood that he was going to say it. He had not decided to. It had been under his shirt all night, behind the bread and behind the duck, and now the real review was in, and they had laughed at it, and there was nothing left standing in front of it."
     },
     {
      "t": "choice",
