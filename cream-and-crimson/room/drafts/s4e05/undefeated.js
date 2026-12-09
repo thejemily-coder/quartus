@@ -18,7 +18,10 @@ PART('undefeated', {
     { t: 'p', text: "Wednesday night’s call had come at 12:20, on the third step, with the radiator ticking, and run thirty-one minutes, and the desk had filed the dinner as *a very pleasant evening* and not one word more, and he had not asked for one." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "Sully’s *48.* came through the wall at 5:15. He sent it back and slept again, hard, the way he had not slept in a week, and at 7:10 the phone went off on the mattress by his ear." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD: UNDEFEATED)', items: [
+    // Contact rename (Wed night): the thread keeps its id 'KELSEY (SCOREBOARD)' so the history stays in one conversation; the display
+    // name changes via fx.cast (engine applyFx). CHANGE road renames it back. E6's header must not re-set this cast entry's name.
+    { t: 'set', fx: { cast: { 'KELSEY (SCOREBOARD)': { name: 'KELSEY (SCOREBOARD: UNDEFEATED)' } } } },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'KELSEY (SCOREBOARD)', items: [
       { from: 'kelsey', text: "good morning. check ur contacts. APRIL FOOLS. jk. its true.", time: 'Thu 7:10 AM' }
     ] },
     { t: 'p', text: "He looked at the top of the screen." },
@@ -31,7 +34,7 @@ PART('undefeated', {
           { t: 'p', text: "He left it. It was not a joke. She had said so herself, in the text, in capitals and then in lowercase, the way she said true things: *jk. its true.*" }
         ] },
       { tag: 'Change it back', text: "Change it back to *Kelsey (Scoreboard)*.",
-        fx: { flag: { s4e5Fools: 'change' }, log: "Thu Apr 1, 7:10 AM. Kelsey renamed herself in my phone: Scoreboard: Undefeated. I changed it back." },
+        fx: { flag: { s4e5Fools: 'change' }, cast: { 'KELSEY (SCOREBOARD)': { name: 'KELSEY (SCOREBOARD)' } }, log: "Thu Apr 1, 7:10 AM. Kelsey renamed herself in my phone: Scoreboard: Undefeated. I changed it back." },
         blocks: [
           { t: 'p', text: "He went into the contact and backspaced over *: Undefeated* one letter at a time, and saved it, and it was *Kelsey (Scoreboard)* again, the name she had typed into it herself in January, the night of the flip cup. He felt, doing it, like a man taking down somebody else’s Christmas lights." }
         ] }

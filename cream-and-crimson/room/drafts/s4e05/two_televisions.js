@@ -83,9 +83,9 @@ PART('two_televisions', {
         ] }
     ] },
     { t: 'p', text: "It was not a pretty game. Butler missed from everywhere and kept on not losing anyway, by guarding people until the people gave up. Mamaw Jean watched all of it with her hands folded on the purse in her lap and did not say a word." },
-    { t: 'p', text: "At halftime there was chili, handed out through the kitchen doorway with cornbread balanced on top. Wes ate half of his. He was not hungry, which he had never been in that house before, and he set the bowl down on the floor by his foot and nobody noticed it, because there was a game on, and because Brody had arrived with a piece of paper." },
+    { t: 'p', text: "At halftime there was chili, handed out through the kitchen doorway with cornbread balanced on top. Wes ate half of his. He was not hungry, which he had never been in that house before, and he set the bowl down on the floor by his foot and nobody noticed it, because there was a game on, and because of a piece of paper." },
     { t: 'if', cond: "f.s4e5Brody === 'after'", then: [
-      { t: 'p', text: "Brody had not arrived; Brody had been carried. He had fallen asleep with ten minutes left in the half, on the floor, with his head on Wes’s shoe and the foam ball under his arm, and Amber came in from the kitchen and looked at him there, and smiled, and did not move him. She bent and put a piece of paper in Wes’s hand instead. “He made you something,” she whispered. “He’s been holding it since three. He told me how to spell it.”" }
+      { t: 'p', text: "Brody was asleep. He had gone with ten minutes left in the half, on the floor, with his head on Wes’s shoe and the foam ball under his arm, and Amber came in from the kitchen and looked at him there, and smiled, and did not move him. She bent and put a piece of paper in Wes’s hand instead. “He made you something,” she whispered. “He’s been holding it since three. He told me how to spell it.”" }
     ], else: [
       { t: 'p', text: "He came in from the kitchen holding it with both hands by its top corners, like a flag, and walked it all the way across the front room through the legs of three grown men, and stopped at Wes’s knee, and held it out. Amber was in the doorway behind him. “He dictated,” she said. “I just spelled.”" }
     ] },

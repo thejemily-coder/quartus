@@ -19,7 +19,7 @@ PART('twelve_fifteen', {
       { from: 'hannah', text: "monday.", time: 'Mon 7:52 AM' }
     ] },
     { t: 'p', text: "That was the whole text. She opened with it now, the same word she signed off with, as if Monday were a door she held from both sides. She knew about Saturday. *She broke up with me. I’m trying.* She had written back *anyway*, and here was anyway, on time, wanting a number." },
-    { t: 'p', text: "He lay there and took it honestly, the way she had taught him to. Not the afternoon, which had not happened yet. The two days. The steps and Third Street and a porch and a dock and a letter he had put into a stranger’s hands at a front desk. The text that said *after my 1:00.* Hannah would know if he rounded." },
+    { t: 'p', text: "He lay there and took it honestly, the way she had taught him to. Not the afternoon, which had not happened yet. The two days. The steps and Third Street and a porch and a dock and a letter he had left on a front desk in Teter. The text that said *after my 1:00.* Hannah would know if he rounded." },
     { t: 'choice', id: 's4e5m1_hannah', style: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', time: 'Mon 7:53 AM', prompt: "*monday.*", options: [
       { tag: 'Honest', text: "“2.”", sms: "2.",
         fx: { flag: { s4e5Hannah: '2' }, log: "Mon Mar 29, 7:53 AM. Hannah asked for my Monday number. I sent 2." },
@@ -35,7 +35,7 @@ PART('twelve_fifteen', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
             { from: 'hannah', text: "5. liar. monday.", time: 'Mon 7:53 AM' }
           ] },
-          { t: 'p', text: "Eleven seconds. She had not even had to think about it. Somewhere in Forest Quad a girl in scrubs was putting on her shoes and calling him a liar in lowercase, and she was right, and he found that it helped." }
+          { t: 'p', text: "Nine seconds. She had not even had to think about it. Somewhere in Forest Quad a girl in scrubs was putting on her shoes and calling him a liar in lowercase, and she was right, and he found that it helped." }
         ] },
       { tag: 'Zero', text: "“0.”", sms: "0.",
         fx: { flag: { s4e5Hannah: '0' }, log: "Mon Mar 29, 7:53 AM. Hannah asked for my Monday number. I sent 0." },
