@@ -993,3 +993,34 @@ Dates of breakup 1 (§0.2; re-timed to the user's shorter breakup: Mar 27-29); "
   - **Unverified, kept off the page:** daily weather (adjective only), IU's Good Friday schedule and the spring calendar.
 - **Plants:** one (Jim's statement; ASK → "land" once).
 - **Word count:** ≈31.5k on one path.
+
+### S4.E6 notes (beat sheet `s4e06_beats.md`; canon save `save_after_s4e05.md`)
+- **Public title "Friends"** matches `season4_shape_PUBLIC.md` row 6 and the S4E05 end card ("Next: “Friends.”"). No disagreement. E6's end card reads "Next: “Formal.”" (public row 7).
+- **E6 is played on the save, not on E5's canon-expectation values.** The save says: c4 LEAD; "Reid told you before I did."; "47. Still proud."; "Sure did."; Brody's drawing in the WALLET (not STUBS); the secrecy ask in the DESK register; *Desk open?*; "Better than good." SERIES_CANON §1 Method and the ledger's S4E05 entries need correcting to match.
+- **§7 E6 "A (Reid's joke)" is replaced** (DECISIONS Q1): Reid drops into the Tuesday lunch and pitches the double date (Tallent, Wed, seven; his booking; he pays Kelsey's unpaid burger "in duck").
+  - His one new line is **"Happy wife, happy life, Brother K. Doesn't rhyme with 'girlfriend,' but the math holds."** It is now spent.
+  - Kelsey and Caroline are both at the table. Bible major 3 ("tell Caroline about the joke") is cut.
+- **The Tuesday group is restored on the page** (Q2; REVIVE THREADS). Lincoln's folder is **SESSION 12 (SPRING)**: he numbers Tuesdays; session 2 was the cancelled one "restored" at 3.
+  - Sessions 10 and 11 (Mar 23, Mar 30) he sat alone at the old table in the bound periodicals, because nobody told him the table had moved to the west windows. Caroline reconvenes it on call #70 and sends him a written notice of change of venue.
+  - **INSTALLMENT 2 OF 15** changes hands (two twenties and a one-dollar late fee he assessed on himself).
+  - His count: 212 frames this semester with both of them; in 190 one is looking at the other. He withdraws the observation, not the count.
+  - The walk to the 1 AM is offered by Caroline in the last half-sheet Item (*It reopens at one. East door.*). Ruth Ann is a guest at the table.
+- **The Fifth Paper** (Q3 REDO supersedes Q3):
+  - Caroline asks Wes to ask Owen (call #70). **Owen declines** at Wright, Tue 4:40 PM: "I said it once, to the person it goes to." He keeps "the fall" for the house ("It's April." / "The house one's still the fall."). He has a hearing date and keeps it to himself.
+  - Caroline reports officially on Wed and posts ***"HOW A HOUSE IS HEARD; A CALENDAR"*** at 4:55 PM. It is procedural: how a hearing works, the calendar, and "abeyance" (her own December ruling for Wes, now in print).
+  - It carries three confirmed items: the written response is due **Fri Apr 9, 5 PM**; the hearing is **Tue Apr 27** (§0.12); a decision comes in writing within **three business days** (= Fri Apr 30). And one line: asked whether the record includes more than one in-person statement, the office said "Yes."
+  - **The HOLD draft is not opened.** Reid mentions the post at Tallent without knowing who wrote it. Colin circles Apr 27.
+- **IDS (new, room):** Gretchen Pohl offers Caroline the Greek-life beat for fall with a byline. Unanswered. A thread for E8-E11.
+- **Political banter** is call #71 (Tue night): the health-care law. She has read it (no page count is given); he argues the accounting (c6); the public option pays her Sep 10 "resting" correction ("It is merely *furious.*").
+- **Tallent** follows the user's staging. Nobody is 21, so the toast is sparkling water. `friendsToast` is first set ('drank'|'said'|'kelsey'). The restroom is offscreen; "Girl stuff."; Wes never learns.
+- **Teter after** [X] heat 4 (not a lifted-length scene). She takes the Hamilton off and holds his left wrist where the watch was, so the wrist tell is blocked by her hand. She holds it asleep. He eases out at 12:38 AM, once, with no comment.
+- **The 1 AM walk** is late walk #3 (Q6/Q7): the duck twice; "It was about us."; her ruling; **"I've bent things about us too, Wes."** (her "Wes" S4 #7). No touch. c12 GOODNIGHT is Wes's "Caroline" S4 #3 on that road only.
+- **C-thread:** Strickland's window is folded into the walk home from Wells (Tue 10:58 PM; Reid at the table). Colin's binder is Thu 4:30 PM ("You've been the incident."; `riskManager` stays reserved for Apr 18). **Simone† makes her FIRST appearance** Thu 6:40 PM (Thursdays at Banneker; "Booker"); Isaiah says in passing that he is home Saturday.
+- **Moms' Weekend:** Kelsey tells him by text Thu 7:05 PM (*i wrote u on the list in PEN*). The tag's "+ WES" is in blue pen, added after the typed line.
+- **Stats out (canon expectation):** Kb 27, Kt 16, Kf 16, Kl 21; Cb 22, tension 21, **trust 22** (+1, the plain line), Cj 13; Want 14; **calls 72** (+3, deliberate: #70, #71, #72; no call Wed); lincoln 18; owen.trust 12; colin 13; radar 7. Touches 6, hugs 3.
+- **New flags:** `friendsToast` (bible-reserved), `doubleDate`, `owenDeclined`, `fifthProcessPost`, `holdStillHeld`, `studyGroupRestored`, `healthCareBanter`, `liedAboutUs`, `carolineBentToo`, `lateWalk3`, `restroomUnknown`, `binderHeld`, `metSimone`, `malibuList`, `s4e6WesCount`, `s4e6CarolineCount`, and the `s4e6*` choice flags. No collisions (grepped). There is no `s4e6c5`.
+- **Research:**
+  - **Verified:** Duke 61, Butler 59, Mon Apr 5, Lucas Oil, CBS (Zoubek 1-of-2 with 3.6 s, the second missed on purpose; Hayward's heave off backboard and rim); the law signed Mar 23 and the reconciliation act Mar 30; no public option; Tallent at 208 N. Walnut (5-10 PM, Mon-Sat; local, seasonal; tasting menus); "Bulletproof" (UK June 2009; US Hot 100 in spring 2010).
+  - **Unverified, kept off the page:** the final's tip time (9:21 PM in one table); the law's page count; any CBO dollar figure; IU's 2010 discipline-office name (page says "the Dean of Students' office"); a duck on Tallent's April 2010 menu (user canon; generic); Bloomington's daily weather (regional storms Apr 5 and Apr 7 only; adjectives on the page).
+- **Plants:** none.
+- **Word count:** ≈29.5k on one path (ceiling 33k).
