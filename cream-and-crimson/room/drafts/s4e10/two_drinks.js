@@ -3,7 +3,7 @@
 // The porch at nine: genuinely bummed; knows he cannot be mad (AFTERMATH: "And yet she's with Reid. Not you." as a plain description
 // of where everybody is standing). Tack: "You're off the clock, Catcher. Go be nineteen." The yard: string lights; "Nothin' on You"
 // from a window (title only). Ruth Ann there because he asked her at the stadium gate and Caroline, leaving on Reid's arm, said
-// "Go. Someone ought to keep him out of trouble." Partners vs Sully (water) and Teo ("House rules: Sullivan's side is hydrating.").
+// "Go, Ruth Ann. Keep him company until I get there." (plan stated Fri in the_bleachers) Partners vs Sully (water) and Teo ("House rules: Sullivan's side is hydrating.").
 // Lethal by the third cup: "I have thrown feed to hens. The hens were farther." Two drinks each (the risk manager's inch; then one
 // more each, by choice): "It is bread that has given up." The high five she has to have explained. The most fun conversation he has
 // had with her: the Speedway uncle; "I do not keep accounts. I keep a column." (knowingly); Samuel. She laughs twice in a row at her own
