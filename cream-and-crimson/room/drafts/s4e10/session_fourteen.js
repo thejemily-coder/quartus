@@ -14,7 +14,7 @@ PART('session_fourteen', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "At lunch she had been first. She was always first. His tray was beside hers with the fork laid across it, the way it had been at every lunch for two weeks, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still, and she did not once look down at the salt. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it." },
+    { t: 'p', text: "At lunch she had been first. She was always first. His tray was beside hers with the fork laid across it, the way it had been at every lunch for two weeks, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still,. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it." },
     { t: 'card', kind: 'location', text: "Wells Library · 7:58 PM" },
     { t: 'p', text: "Lincoln was already at the table, in the necktie, with the thermos and the three pencils sharpened to one length. The folder in front of him had come out of the label maker that afternoon. **SESSION 14 (SPRING) — TUESDAY.** Beside it lay a thinner folder with no label, and a green ledger from the Kelley bookstore." },
     { t: 'p', text: "Ruth Ann came at 7:58 with her flat blue cushion under one arm and the dented green thermos in the other hand. She set the cushion on the library’s chair and sat on it, and squared her pharmacology text to the edge of the table." },
@@ -45,7 +45,7 @@ PART('session_fourteen', {
     { t: 'p', text: "“And Brother Sullivan,” he went on, “has been placed on the pit crew, in the exchange zone. Since the first of March he has been handed a bicycle forty times in practice and has caught it forty times. Forty of forty. I do not have a column for one hundred percent. I have had to rule a new one.”" },
     { t: 'p', text: "“What is an exchange?” Ruth Ann said." },
     { t: 'p', text: "Wes drew it for her on a half-sheet: a track that came out as an egg, the pits as a row of boxes, a rider coming in, a rider waiting. One bicycle between them." },
-    { t: 'p', text: "“One bike per team. You come into your pit, somebody catches the bike, the next guy gets on and goes. If nobody catches it, it goes down. Maybe the rider with it.”" },
+    { t: 'p', text: "“One bike on the track at a time. You come into your pit and jump off, and the next guy’s already running. Somebody catches you, and he takes the bike and goes. If it goes wrong, it goes down. Maybe the rider with it.”" },
     { t: 'p', text: "Ruth Ann took the half-sheet and looked at it gravely, as if it were a chart at the foot of a bed." },
     { t: 'p', text: "“So he is the one who stands still while everything comes at him at speed.”" },
     { t: 'p', text: "“Pretty much.”" },
@@ -109,13 +109,19 @@ PART('session_fourteen', {
     { t: 'p', text: "“You sound less like a gate,” she said. “Last week you sounded like a gate. Tonight you sound like a gate that has been oiled. I will keep bringing the thermos. I do not know which part of it is working.”" },
     { t: 'p', text: "“Maybe all of it.”" },
     { t: 'p', text: "“That is not how medicine is done,” she said. “But it is how my mother does it.”" },
-    { t: 'p', text: "She walked the length of Jordan looking at him, when he talked and when he did not. She did not look at Caroline once. He did not notice that. He was listening to Caroline." },
-    { t: 'p', text: "At the side door of Read, Caroline had her card out first. She looked back at him from the step, in the door light, for about as long as it took the lock to clack. “Good night, Kincaid.” She went up." },
+    { t: 'p', text: "Halfway down, a house had turned its front lawn into a pit lane: a strip of duct tape for the exchange line, a lawn chair standing in for the bicycle, and boys in socks running relays across the grass while a porch full of people timed them on somebody’s phone and booed every handoff. A boy came to the curb with a Sharpie and a white T-shirt and asked Caroline, very politely, to sign it as a guest judge. She signed it *W. Huskisson, M.P.*, and handed it back, and he thanked her and ran off holding it over his head." },
+    { t: 'p', text: "“The man with the locomotive,” Wes said, when they were past." },
+    { t: 'p', text: "“A tribute. He would have wanted to be remembered at a race.” She looked at him sideways, across the Hobsbawm. “If you ask nicely I will sign something of yours. I shall sign it *Corrections,* and you may frame it.”" },
+    { t: 'p', text: "“I’d hang it over my desk.”" },
+    { t: 'p', text: "“Then it would be somewhere improving,” she said, and walked on a little ahead of them, pleased with herself." },
+    { t: 'p', text: "Ruth Ann, on the curb side, said that a lawn chair would not have held a real rider. She said it to Wes. She had watched every handoff, and she had counted the dropped ones." },
+    { t: 'p', text: "She walked the length of Jordan looking at him, when he talked and when he did not. He was listening to Caroline." },
+    { t: 'p', text: "At the side door of Read, Caroline had her card out first. She looked back at him from the step, in the door light, and waited for the lock to clack. “Good night, Kincaid.” She went up." },
     { t: 'p', text: "Ruth Ann stayed on the walk. She had been halfway through a sentence about heparin, which came partly from pigs, and she finished it, because she did not leave sentences." },
     { t: 'p', text: "“Thank you for the walk,” she said then. “I would like to thank you in advance. For the week. I am told it is a dangerous week.”" },
     { t: 'p', text: "“Who told you that?”" },
     { t: 'p', text: "“A poster in the stairwell. It had a picture of a bicycle and a list of telephone numbers.” She shifted the thermos to her other hand. “Good night, Wesley.”" },
-    { t: 'p', text: "She went in. He walked back up Jordan thinking about the half-sheet in his back pocket, and nine inches under a table. He did not think about the walk home as anything except a walk home. It was a good one. That was all it was." }
+    { t: 'p', text: "She went in. He walked back up Jordan thinking about the half-sheet in his back pocket, and nine inches under a table. He did not think about the walk home as anything except a walk home." }
   ],
   next: 'box_score'
 });

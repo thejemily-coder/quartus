@@ -1,6 +1,6 @@
 // S4E10 good — [ext] EXTERIOR — TAG — "Good." Read Center, their room. Sun Apr 25, 1:24–1:27 AM. Caroline, Ruth Ann.
 // Camera only. Caroline on the edge of her bed in the navy dress, shoes off, BlackBerry face down, her hand on it; one lamp; the coat on
-// the chair. Ruth Ann in, back against the door: "I kissed Wesley. Outside, a few minutes ago. I wanted you to hear it from me, and
+// the chair. Ruth Ann in, back against the door: "I kissed Wesley. Outside, a little while ago. I wanted you to hear it from me, and
 // tonight, and not from a hallway." The composed face already there; one second; the approving voice for clean copy and a small real
 // smile: "Good." Ruth Ann looks a moment longer than the word requires; nods; takes down her hair. Caroline turns the BlackBerry over:
 // no new message; face down; lamp out. Two beds, a yard and a half apart. Nobody is asleep. End card: public row 11, "Hearing."
@@ -18,7 +18,7 @@ PART('good', {
     { t: 'p', text: "Caroline Whitlock sat on the edge of hers in the navy dress with her shoes off, side by side on the floor, toes even. The pearls were still on. The camel coat lay over the back of the desk chair, dark at the hem. The BlackBerry was face down on the blanket beside her. Her hand was still resting on it." },
     { t: 'p', text: "The door opened. Ruth Ann Yoder came in and shut it, and stood with her back against it, with her hands behind her on the knob." },
     { t: 'p', text: "She did not take off her shoes. She did not cross the room. She said it at once, to Caroline’s face, as she said everything." },
-    { t: 'p', text: "“I kissed Wesley. Outside, a few minutes ago. I wanted you to hear it from me, and tonight, and not from a hallway.”" },
+    { t: 'p', text: "“I kissed Wesley. Outside, a little while ago. I wanted you to hear it from me, and tonight, and not from a hallway.”" },
     { t: 'set', fx: { flag: { raToldCaroline: true } } },
     { t: 'p', text: "Caroline looked up." },
     { t: 'p', text: "The composed face was already there. It had been there before the door opened. It held for one second, or less." },

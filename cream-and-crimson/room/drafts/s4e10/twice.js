@@ -44,7 +44,7 @@ PART('twice', {
     { t: 'p', text: "He had not known that. He had written that letter alone at a table for twenty-six and sent it across town in an envelope. He had imagined one girl reading it. He had not imagined her sister on a couch on Smith Avenue, doing him, for a laugh, to get a crying girl through the funny part. She must have liked him, to do the voice." },
     { t: 'p', text: "A bus went by on Seventh. She waited for it." },
     { t: 'p', text: "“And a week ago Saturday she sat at that restaurant with an empty chair next to her and my mother patting her hand. I drove her home. And I said, ‘Go in the morning. Hear it from him.’” She said it in the voice she must have said it in, the reasonable one. “I *drove* her. I sat in your lot with the engine on, like this, and watched her go in the door.”" },
-    { t: 'p', text: "He remembered the windshield. Sunday the eleventh, twenty to nine, the Buick at the Briscoe curb and both her hands on the wheel, and one flat look across the glass with the chin in it. He had carried that look for a week and taken it for plain anger. It had been a woman watching what she had sent her sister into." },
+    { t: 'p', text: "He remembered the windshield. Sunday the eleventh, twenty to nine, the Buick at the Briscoe curb and both her hands on the wheel, and one flat look across the glass with the chin in it. He had carried that look for a week and taken it for plain anger. He still did." },
     { t: 'set', fx: { flag: { lindsaySent: true } } },
     { t: 'p', text: "“I told her you were a good guy with a sick friend,” Lindsay said. “That was my whole read. Good guy, sick friend, go hear him out. Then you went through half of Greek Row in a week.”" },
     { t: 'p', text: "He did not correct the arithmetic. She had three of them. There were four, and it was no better with the fourth in it." },
@@ -52,7 +52,7 @@ PART('twice', {
     { t: 'p', text: "“I asked you a question in March. Through her. You know which one.” She looked at him steadily. “I stood on a sidewalk eight days ago and told you I was in the minority about your answer. I’ve left the minority, Wes.”" },
     { t: 'set', fx: { flag: { lindsayVote: 'changed' } } },
     { t: 'p', text: "He knew which one. He had heard the answer to it quoted back to him fifteen minutes ago, word for word, from one step up." },
-    { t: 'p', text: "“And she’s not scared of you,” Lindsay said. “In case you’re standing there on that. She was, for about one second. I saw it too. That one’s yours. You can carry it.”" },
+    { t: 'p', text: "“And she’s not scared of you,” Lindsay said. “In case you’re standing there on that. She was, for about one second. I know what my sister’s back does when she is. That one’s yours. You can carry it.”" },
     { t: 'choice', id: 's4e10c5_lindsay', style: 'dialogue', prompt: "*She has stopped. It is his, if he wants it.*", options: [
       { tag: 'Take it', text: "Take it.",
         fx: { flag: { s4e10Lindsay: 'took' }, log: "Mon Apr 19, Seventh Street. Lindsay told me she sent Kelsey to me, twice. I took it." },
@@ -64,7 +64,7 @@ PART('twice', {
         fx: { flag: { s4e10Lindsay: 'answered' }, log: "Mon Apr 19, Seventh Street. Lindsay told me she sent Kelsey to me, twice. I said I never asked her to." },
         blocks: [
           { t: 'p', text: "“I didn’t ask you to send her,” he said." },
-          { t: 'p', text: "“No. You didn’t.” She had gone back a step, to the open door, and put her hand on the top of the frame. “I did that on my own. On your say-so. That’s the part I get to live with.”" },
+          { t: 'p', text: "“No. You didn’t.” She had gone back a step, to the open door, and put her hand on the top of the frame. “I did that on my own.”" },
           { t: 'p', text: "He heard that she was angry. Her knuckles on the door frame had gone white, and she did not seem to know it." }
         ] },
       { tag: 'Silence', text: "Say nothing.",

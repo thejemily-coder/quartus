@@ -20,7 +20,7 @@ PART('shopping_cart', {
     { t: 'p', text: "They walked down the middle of it: Ruth Ann on the outside, Caroline in the middle, Wes on the lawns. It was the third night. He had started to think of it as a thing the week did, like the weather. Caroline and Ruth Ann had come to the porch at ten. Ruth Ann had stood at the rail for half an hour watching Lambda Nu’s four riders argue about tire pressure on the front walk, and had asked Dobrowski one question about his knees that made him go quiet and then thank her." },
     { t: 'p', text: "Caroline was in the middle of the Liverpool and Manchester again, because Ruth Ann had asked what had happened to the man who was run over, and Caroline had been waiting since Tuesday to be asked." },
     { t: 'p', text: "“They put him on the engine and drove him fifteen miles to a vicar’s house at thirty-six miles an hour. It was the fastest any human being had ever traveled, and he was in no condition to enjoy it. He died that evening. They opened the railway anyway, the same afternoon, because the Duke had come all that—”" },
-    { t: 'p', text: "“And they’re *off*!” somebody shouted, up ahead, in a voice like a radio." },
+    { t: 'p', text: "“And they’re *off*!” somebody shouted, up ahead, in a voice that had swallowed a loudspeaker." },
     { t: 'p', text: "Sig Theta’s front lawn sloped. It ran down from the porch to the sidewalk at an angle that somebody had clearly measured, in spirit, and at the top of it, on the porch steps, was a shopping cart from a grocery store it was never going back to. In the cart, standing up, one hand on the handle and one arm thrown out in front of her like the figurehead of a ship, was a small girl in a red letter jacket with cream sleeves, three sizes too big, with DOUG across the back of it in felt script. Her hair was bleached nearly white and stood up in the porch light." },
     { t: 'p', text: "“—and it’s *Stroud* on the pole, folks, Stroud from Speedway in the number one cart, she has *no* business being in this race and *everybody* knows it—”" },
     { t: 'p', text: "Two boys in Sig Theta T-shirts had hold of the back of the cart. They were laughing too hard to let go." },
@@ -52,7 +52,7 @@ PART('shopping_cart', {
     { t: 'p', text: "She did not say anything. For Piper, that was a speech." },
     { t: 'p', text: "Caroline inclined her head about a quarter of an inch." },
     { t: 'p', text: "“That,” she said to him, quietly, without turning her head, “is the fountain.”" },
-    { t: 'p', text: "She had had the fountain from the row for nine days. She had never once asked him about it. She was not asking now." },
+    { t: 'p', text: "She had had the fountain from the row for eight days. She had never once asked him about it. She was not asking now." },
     { t: 'p', text: "“That’s Piper.”" },
     { t: 'p', text: "“It has a name.” She watched the cart. “How thorough of it.”" },
     { t: 'p', text: "Ruth Ann, on her other side, was considering the slope with the same face she used on a chart. “She is going to strike the mailbox,” she said." },
@@ -69,7 +69,7 @@ PART('shopping_cart', {
     { t: 'p', text: "She was enjoying herself enormously. It was all over her face, and it was entirely at his expense, and she was not hiding either part. She looked up at him sidelong, under the streetlight, to see how he was taking it, and he was grinning like a fool. He could not help it. He would have let her do that to him all night." },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
     { t: 'p', text: "And Ruth Ann laughed." },
-    { t: 'p', text: "It was a short, surprised sound. It came out of her as if it had got past her on its way somewhere else, and she put her fingers to her lips afterward as though to find out where it had come from. He had known her eight months and he had not heard it before. It was a good laugh. He liked it. He looked over at her and she was pink, and looking at the mailbox, and not at him." },
+    { t: 'p', text: "It was a short, surprised sound. It came out of her as if it had got past her on its way somewhere else, and she put her fingers to her lips afterward as though to find out where it had come from. He had heard her laugh before, late, on the fourth beat, with a whole table. He had not heard this one. It got out ahead of her. It was a good laugh. He liked it. He looked over at her and she was pink, and looking at the mailbox, and not at him." },
     { t: 'p', text: "“I am sorry,” she said. “It was a very straight line.”" },
     { t: 'p', text: "He did not think about it any further than that. Caroline had taken up the railway again, and was walking, and he went with her." },
     { t: 'if', cond: "(s['ruthann.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'ruthann.bond': 1 } } } ] },
@@ -80,7 +80,7 @@ PART('shopping_cart', {
     { t: 'card', kind: 'time', text: "12:41 AM" },
     { t: 'p', text: "The desk rang. It did not wish to discuss shopping carts. It wished that Entered, and then it discussed them for nineteen minutes." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "Dani and Kelsey had had their coffee that afternoon, somewhere he would never be told about. He had not been a topic. He knew that because he had been told so on Sunday, and he did not go looking for any more of it than that." }
+    { t: 'p', text: "Thursday had been the day Dani named. He had been told he was not a topic, and he did not go looking for more than that." }
   ],
   next: 'the_bleachers'
 });

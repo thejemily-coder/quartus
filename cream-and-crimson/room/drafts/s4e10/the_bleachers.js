@@ -34,8 +34,8 @@ PART('the_bleachers', {
     { t: 'p', text: "It stayed." },
     { t: 'p', text: "She did not move it. She was talking to Ruth Ann about the scoring tower, a white box on stilts at the far end of the straight, and about whether the men inside it were counting laps by hand, and if so, what they did when they lost count. She was entirely occupied with it. Her knee lay against the side of his, through her jeans and his, warm and quite still, as if it had been put there on purpose and left." },
     { t: 'p', text: "He did not look down, and neither did she." },
-    { t: 'p', text: "He counted it. He did not mean to. Teter’s rider was out in front of the pack in the yellow, and he watched her go down the back straight and into turn three, round the far end, and down the front stretch under them with the whole row feeling it in the seat. Then back up the other side, into the turn. Then round again. One lap." },
-    { t: 'p', text: "“—which would mean,” Caroline said to Ruth Ann, “that the entire outcome rests with a man in a box with a pencil, which I find I have no objection to.”" },
+    { t: 'p', text: "He counted it. He did not mean to. Teter’s rider was out in front of the pack, and he watched her go down the back straight and into turn three, round the far end, and down the front stretch under them with the whole row feeling it in the seat. Then back up the other side, into the turn. Then round again. One lap." },
+    { t: 'p', text: "“—which would mean,” Caroline said to Ruth Ann, “that the entire outcome rests with a man in a box with a pencil, which I have no objection to.”" },
     { t: 'p', text: "Then the kid with the nachos stood up to yell at something and the row shifted back, and it was gone." },
     { t: 'set', fx: { flag: { bleacherKnee: true } } },
     { t: 'p', text: "She went on talking. She turned a page of the program. Then she held it out to him, open, with her pencil on the place." },
@@ -45,6 +45,9 @@ PART('the_bleachers', {
     { t: 'p', text: "Around lap seventy she said, not looking at him, that tonight’s call would be short. Reid’s parents had driven down for the race and there was a dinner, and she would be late, and tired, and she would ring anyway, but briefly." },
     { t: 'p', text: "“That’s fine,” he said." },
     { t: 'p', text: "It was nearly true. She nodded as if it had been entirely true, and made a tick in the margin." },
+    { t: 'p', text: "“Tomorrow is another matter,” she said, to the program. “Zeta will want me until the tent has been sufficiently admired. After that I am crossing the street, Kincaid. To your yard. I should like a chair, and I should like it to be a good one.”" },
+    { t: 'p', text: "“I’ll hold one.”" },
+    { t: 'p', text: "“See that you do. I shall be late, and I shall not be sorry, and you will be pleased to see me regardless.” She made another tick, though nothing on the track had earned it." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "Teter stayed out front for most of the afternoon. With six laps left there was a tangle behind the leader, two bikes down in the far turn among the teams chasing her and a third going over them, and the yellow flag came out, and the whole stadium made one sound and then held still. Both girls got up. Then it was the last lap, and Teter came round under the checkered flag in front, for the first time since 2005, and Teter’s corner of the stands came apart." },
     { t: 'set', fx: { flag: { teterWon: true } } },
@@ -61,15 +64,15 @@ PART('the_bleachers', {
       { tag: 'Fence', text: "Go down to the fence.",
         fx: { flag: { s4e10Teter: 'fence' }, log: "Fri Apr 23, the women's race. Teter won. I went down to the fence. I didn't cross." },
         blocks: [
-          { t: 'p', text: "He got up and went down the bleacher steps to the fence. He did not decide to. He was simply at the bottom with his hands on the chain link, with the whole infield in front of him and her on the other side of it." },
+          { t: 'p', text: "He got up and went down the bleacher steps to the fence. He did not decide to. He was simply at the bottom, an arm’s length from the chain link, with the whole infield in front of him and her on the other side of it." },
           { t: 'p', text: "There was a gate fifty feet down, open, with a man in an orange vest beside it letting people through. He looked at the gate. He did not go toward it." }
         ] }
     ] },
     { t: 'p', text: "Behind him, a few rows up, Caroline had stopped writing. She had seen where he was looking. She looked at the track." },
     { t: 'p', text: "He did not go over." },
-    { t: 'p', text: "He had shouted at her. On Monday, on the steps of her building, with people going by, he had raised his voice at a girl for the first time in his life, and he had heard it come back off the stone. He had not said he was sorry. He wanted to say it so badly that he could feel the shape of it in his mouth." },
+    { t: 'p', text: "He had shouted at her. On Monday, on the steps of her building, with people going by, he had raised his voice in anger at a girl for the first time in his life, and he had heard it come back off the stone. He had not said he was sorry. He wanted to say it so badly that he could feel the shape of it in his mouth." },
     { t: 'p', text: "And that was the trouble with it. If he crossed the infield now, on her best day, and stood in front of her with her face wet and her sister watching, it would not be for her. It would be so that he could have said it. She would have to stand there and receive it, on the day her dorm won, so that he could walk back across the cinders lighter than he came." },
-    { t: 'p', text: "So he stood at the east fence with his hands at his sides and looked across the whole width of the infield, and did not go, and it was the only decent thing he could find to do, and it felt like nothing." }
+    { t: 'p', text: "So he stood at the east fence with his hands at his sides and looked across the whole width of the infield, and did not go, and it was the only clean thing he could find to do, and it felt like nothing." }
   ],
   next: 'first_since'
 });

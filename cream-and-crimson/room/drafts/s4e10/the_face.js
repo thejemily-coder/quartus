@@ -17,7 +17,7 @@ PART('the_face', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "The desk will walk tonight. Your porch, 11:30. This is not a request.", time: 'Mon 10:58 PM' }
     ] },
-    { t: 'p', text: "She was on the bottom step when he came out. She had the camel coat over her arm, because the night was warm enough not to need it, and nothing else in her hands. The Kappa seat was empty behind her. Somebody in the front room had a ball game on with the sound down." },
+    { t: 'p', text: "She was on the bottom step when he came out. She had the camel coat over her arm, because the night was mild enough to carry it, and nothing else in her hands. The Kappa seat was empty behind her. Behind that the porch was still going. It was the first night of race week, and the house had a speaker in the front window and the riders’ bikes upside down on the lawn and forty men toasting four of them out of the cooler. Somebody on the swing had shouted his name twice. He had stood in the middle of it for an hour with a cup he did not drink from. Nobody had said one word to him about the morning, which was how he knew they had all heard it, and he had never been so alone at a party." },
     { t: 'p', text: "They had not done this since the eighth of April. That had been eleven days and one girlfriend ago." },
     { t: 'set', fx: { flag: { lateWalk4: true } } },
     { t: 'p', text: "“Kincaid,” she said. She looked at him for about as long as it takes to read a headline. “North, I think. The long way.”" },
@@ -35,7 +35,7 @@ PART('the_face', {
     { t: 'p', text: "“Teo left a plate.”" },
     { t: 'p', text: "“That is not the question I asked, and you know it is not.”" },
     { t: 'p', text: "“Some of it.” He was walking a half step ahead of her, and of himself. His legs wanted to be somewhere before the rest of him got there. He made them slow, and a block later they had done it again. “Her sister found me after. Then I sat in my room.”" },
-    { t: 'p', text: "She did not ask which sister, or after what. They passed the dark front of the music school. His right hand went across to his left wrist and closed over the watch, and held it, and let go. He had not sent it there. It had been going there on its own all day, like a tongue to a tooth." },
+    { t: 'p', text: "She did not ask which sister, or after what. They passed the dark front of the music school. His right hand went across to his left wrist and closed over the watch, and held it, and let go. He had not sent it there. It had been going there on its own all day." },
     { t: 'p', text: "“The desk has had a report,” Caroline said. It was her filing voice, and it was pitched lightly. “From a party who was not present, by way of a party who was. It would prefer the correspondent’s version. It generally does.”" },
     { t: 'p', text: "“It’s not much of a version.”" },
     { t: 'p', text: "“Then it will be brief, which the desk likes.”" },
@@ -133,11 +133,11 @@ PART('the_face', {
         ] }
     ] },
     { t: 'if', cond: "(s['wes.belief'] || 0) < 5", then: [ { t: 'set', fx: { stat: { 'wes.belief': 1 } } } ] },
-    { t: 'p', text: "She let her breath go. It took a while, and it was not steady, and she did not pretend that it was. She nodded twice. He would have said that morning that he could not trust her any further than he did. That was still so. There was nowhere further for it to go. What had changed was that she had needed to ask." },
+    { t: 'p', text: "She let her breath go. It took a while, and it was not steady, and she did not pretend that it was. She nodded twice. He had trusted her all the way before she asked. That had not changed. What was new was that she had needed to ask." },
     { t: 'p', text: "He owed her the rest of it, because he did not lie to her." },
     { t: 'p', text: "“She’s right about me, though,” he said. “Most of it. I do answer.”" },
     { t: 'p', text: "“I know you do.” It was very quiet. She folded the coat over once more on her arm. “I’m the one who rings.”" },
-    { t: 'p', text: "Neither of them made that mean anything more than it said. A car went by on Tenth Street with its windows down. She turned and began to walk again, and he went with her." },
+    { t: 'p', text: "A car went by on Tenth Street with its windows down. She turned and began to walk again, and he went with her." },
     { t: 'card', kind: 'location', text: "The Arboretum" },
     { t: 'p', text: "Behind the library the paths had no lights. The trees were in new leaf and closed over most of the sky, and the gravel showed a little paler than the grass. That was all there was to steer by. Nobody was there. It was past midnight on a Monday, and the campus was saving itself for the weekend." },
     { t: 'set', fx: { flag: { arboretumWalk: true } } },
@@ -169,7 +169,7 @@ PART('the_face', {
     { t: 'p', text: "There was no warning in it. It was warm, and a little rueful, and she had not taken her hand away to say it. They kept walking. The path went round the pond and up under the trees again." },
     { t: 'p', text: "“The desk withdrew a note on Thursday,” Caroline said, into the dark. “It is refiling.”" },
     { t: 'p', text: "“The thing I do.”" },
-    { t: 'p', text: "“The thing you do. I have chosen the venue with some care. Don’t interrupt, or I shan’t manage it.” Her steps were even on the gravel. “It concerns your face. When you see me. Before you’ve arranged anything. It lasts about half a second, and then you put it away, and you put it away badly.”" },
+    { t: 'p', text: "“The thing you do. I have chosen the venue with some care. Don’t interrupt, or I won’t manage it.” Her steps were even on the gravel. “It concerns your face. When you see me. Before you’ve arranged anything. It lasts about half a second, and then you put it away, and you put it away badly.”" },
     { t: 'p', text: "He said nothing. He could feel his ears." },
     { t: 'p', text: "“I have the instances. The doorway of the Commons, last Tuesday at noon. The top of the west stair at Wells the same night; I came up four steps with it pointed at me. And forty yards of the Commons on Thursday. I watched you cross the whole room doing it. Then I looked at the salt, because one of us had to.”" },
     { t: 'p', text: "“You saw all of those?”" },
@@ -178,10 +178,10 @@ PART('the_face', {
     { t: 'p', text: "“And then I found that I didn’t write that part down.”" },
     { t: 'p', text: "She took a step. She took another. The gravel was loud." },
     { t: 'p', text: "“I find that I cared for it,” Caroline said." },
-    { t: 'p', text: "She let it stand there in the dark. He knew the sentence. It was her own. She had sent it to him in March, on a line by itself, the day after she had telephoned him out of the snow. He had kept it. He had never once quoted it back to her. He had not known whether she remembered sending it." },
+    { t: 'p', text: "She let it stand there in the dark. He knew the sentence. It was her own. She had sent it to him in March, on a line by itself, the morning after she had telephoned him out of the snow. He had kept it. He had never once quoted it back to her. He had not known whether she remembered sending it." },
     { t: 'p', text: "“Yes,” she said, as if he had asked. “I’m aware of where I have used that sentence before. I chose it.”" },
     { t: 'p', text: "Her hand had tightened in his pocket. She was not holding on for comfort. She was waiting to hear how a thing had been received." },
-    { t: 'p', text: "“I should be disappointed if it stopped,” she said. “I’d like that entered. And I would like not to be asked about it in daylight.”" },
+    { t: 'p', text: "“I should be disappointed if it stopped,” she said. “And I would like not to be asked about it in daylight.”" },
     { t: 'p', text: "“Why tell me now?”" },
     { t: 'p', text: "“Because I can’t see it now. That is the only reason I’m able to tell you about it at all.”" },
     { t: 'choice', id: 's4e10c9_face', style: 'dialogue', prompt: "*It is too dark for her to see what his face is doing.*", options: [
@@ -189,7 +189,7 @@ PART('the_face', {
         fx: { flag: { s4e10Face: 'cant', faceTold: true }, log: "She told me, in the dark, what my face does when I see her, and that she'd be disappointed if it stopped. I told her I couldn't stop it." },
         blocks: [
           { t: 'p', text: "“I can’t stop it,” he said. “I’d have stopped it by now. I didn’t know it was getting out.”" },
-          { t: 'p', text: "“I had rather counted on that,” Caroline said." }
+          { t: 'p', text: "“I was counting on that,” Caroline said." }
         ] },
       { tag: 'Honest', text: "“I didn’t know I was doing it.”",
         fx: { flag: { s4e10Face: 'didnt', faceTold: true }, log: "She told me, in the dark, what my face does when I see her, and that she'd be disappointed if it stopped. I told her I hadn't known I was doing it." },

@@ -16,7 +16,7 @@ PART('usual_hour', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sun 1:14 AM' }
     ] },
-    { t: 'p', text: "It was 1:14, the usual hour. He stopped on the wet sidewalk and looked at the name. He let it ring once all the way through while he looked. He had never done that. He had picked up eighty-three of these, and most of them before the first ring was finished. He answered on the second." },
+    { t: 'p', text: "It was 1:14, near enough the usual hour. He stopped on the wet sidewalk and looked at the name. He let it ring once all the way through while he looked. He had never done that. He had picked up eighty-three of these, and most of them before the first ring was finished. He answered on the second." },
     { t: 'set', fx: { stat: { 'calls.count': 1 }, flag: { shortCall: true } } },
     { t: 'p', text: "“Hey.”" },
     { t: 'p', text: "“Kincaid. The desk is open, briefly.” Her voice was pleasant and awake. He could hear a room round it, not a stairwell. “It wished to say that Lambda Nu finished a bicycle race today, and that nobody was arrested at your house tonight. Both seemed worth marking.”" },
@@ -45,7 +45,7 @@ PART('usual_hour', {
     { t: 'p', text: "The line closed. He looked at the screen. One minute fifty." },
     { t: 'p', text: "He stood on the corner of Third with the phone in his hand. There had been no Item. There had been no box score. She had not said his first name. The “Kincaid” was the one from the bench. In eighty-three calls the desk had telephoned to correct him, to be read to, to be told what he had eaten, and to say nothing at all for an hour. It had never before rung up to say nothing in under two minutes." },
     { t: 'p', text: "He knew what he was hearing. He did not put a word to it." },
-    { t: 'p', text: "His mouth still tasted of honey. The screen went dark. He did not call back. He did not tell her. It was a minute old, and it was not his to carry to her door before the person it belonged to had got up the stairs." },
+    { t: 'p', text: "His mouth still tasted of honey. The screen went dark. He did not call back. He did not tell her. It was not his to carry to her door before the person it belonged to had got up the stairs." },
     { t: 'p', text: "He put the phone in his pocket and walked on." }
   ],
   next: 'good'

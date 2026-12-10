@@ -74,7 +74,7 @@ PART('bryan_hall', {
     { t: 'p', text: "“We are?”" },
     { t: 'p', text: "“The desk has assigned you.” She smiled at the building and not at him. “Bring something to sit on that isn’t your binder. Good afternoon, Kincaid.”" },
     { t: 'p', text: "She went off toward the Union with the pencil still behind her ear. He stood on the walk and watched her go as far as the corner." },
-    { t: 'p', text: "*When she beckons, you come.* It came back to him in Kelsey’s voice, on the walk outside Bryan Hall, with the sun on it. He had come. She had said *twenty to five* at a side door at a quarter to two on Monday morning, and he had been on the steps at twenty to five. He had held a door, or stood in a room and said nothing, and watched her open a building with her name and her patience. He had liked it more than anything else he had done all day." },
+    { t: 'p', text: "Kelsey’s sentence came back on the walk outside, with the sun on it: *When she beckons, you come.* He had come. She had said *twenty to five* at a side door at a quarter to two on Tuesday morning, and he had been on the steps at twenty to five. He had held a door, or stood in a room and said nothing, and watched her open a building with her name and her patience. He had liked it more than anything else he had done all day." },
     { t: 'p', text: "He did not know what a person was supposed to do with that. He walked back up Jordan to the house, where there was baked ziti for forty, and a binder with a white half-page at the end of it." }
   ],
   next: 'the_plan'
