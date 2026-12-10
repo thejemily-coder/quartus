@@ -1727,3 +1727,6 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 - The user asked whether the kiss should come sooner, given how close Wes and Caroline are by S4E07. **Decision: HOLD. No Wes/Caroline kiss through the end of S4**; the S4 finale admission stays words only. ERA PACING and WHITNEY -> THE FIRST KISS stand.
 - Room reasoning the user accepted: Caroline is the brake on the page ("Not yet."; "Wes. We should stop."); a kiss right after breakup 2 would prove Kelsey's "You were there, Wes" true; she cannot choose while still with Reid; she is carrying her family's weight. Spend the extra closeness on escalating almosts that SHE stops, each costing her more (Little 500 week = physical charge).
 - **OPEN, decide at S5:** the summer 2010 visits may test the hold. Revisit kiss timing when S5 is planned; do not decide it early.
+
+### S4E08 AIRED-FIX (user): WHO IS FIRST AT LUNCH
+- Wes has never been first at their lunches; it is always Caroline. Tue Apr 13 (quieter) he is first for once, and the narration now says so ("He never was; it was always Caroline..."). Standing runner: Caroline arrives first unless the page marks the exception.

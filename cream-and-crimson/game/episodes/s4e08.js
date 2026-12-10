@@ -3127,7 +3127,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He was there first. He always was. He had the grilled cheese and the fries and the Cherry Coke on a tray in front of him and had not started on any of it."
+     "text": "He was there first. He never was; it was always Caroline, settled under the clock with her tray squared before he came through the doors. Today he had not been able to sit in his room any longer. He had the grilled cheese and the fries and the Cherry Coke on a tray in front of him and had not started on any of it."
     },
     {
      "t": "p",
