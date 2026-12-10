@@ -1,0 +1,83 @@
+// S4E10 first_since — [ext] EXTERIOR — "Room Nine" — TIER-1 (Kelsey; Wes absent until the last image).
+// [S] INSERT (~120 words, camera only): Thu Apr 22, 11:10 PM, Lindsay's kitchen, Smith Avenue: the search, the 2005 blotter item,
+// "no charges filed."; she thinks nothing of it. NEVER EXPLAINED, never referred to again.
+// Fri Apr 23, ~5:20–5:45 PM, the infield at turn three: Kelsey's best day of the spring. The voice is back ("Teter has left the
+// building."). Teter wins (first since 2005). She cries for a different reason; "Feel my face." Tori's hand, under the banner.
+// Her side of Monday ("I said a mean thing." / "You said a true thing." / "It was both."). "Halloran" ONCE, about a chandelier.
+// One line of Thursday's coffee with Dani (nothing of what was said). HER WANT, ALOUD: room nine; Johnson County; a house that's loud
+// enough; somebody who's *in* it. Last image: Wes across the infield, not coming; Lindsay sees him; Kelsey never looks.
+// NEVER: Kelsey's interior; Wes speaking; her softening or asking after him; the lie's sentence; whether Dani told her about Sunday;
+// Pam; a grade number for room nine; a real rider's name; weather.
+// Flags: lindsayFinding [S], kelseyWant, daniCoffee1.
+PART('first_since', {
+  title: "Room Nine",
+  location: "Smith Avenue · Bill Armstrong Stadium, the infield at turn three",
+  time: 'Fri Apr 23, 2010 · 5:20 PM',
+  pov: 'ensemble',
+  heat: 0,
+  blocks: [
+    { t: 'card', kind: 'time', text: "THURSDAY · 11:10 PM · SMITH AVENUE" },
+    { t: 'p', text: "A kitchen with one light on over the stove. A laptop was open on the table, and a beagle was asleep under the chair with his chin on a bare foot. On the refrigerator, under a magnet in the shape of Indiana, there were three envelopes that nobody had opened. Lindsay Arnett typed three words into a search field: *halloran indiana university.* A list of blue links came up. She clicked the fourth. It was an archived page of the student paper, plain text, the police blotter for a week in 2005: a house on Jordan Avenue, a party, a complaint. The last words of the item were *no charges filed.* She read it as she might have read the weather for another city. She scrolled on, found something with a wedding registry in it, snorted, and shut the laptop." },
+    { t: 'set', fx: { flag: { lindsayFinding: true } } },
+    { t: 'card', kind: 'time', text: "FRIDAY · 5:20 PM · TURN THREE" },
+    { t: 'p', text: "Kelsey Arnett was standing on the bottom rail of the infield fence with both hands on the top one, in a Teter T-shirt two sizes too big, with a bicycle painted on her left cheek. Whoever had painted it was not good at bicycles. It had three wheels, or possibly two wheels and a mistake." },
+    { t: 'p', text: "Bree Novak was on the rail beside her. Callie Duvall was behind them with a yellow disposable camera, winding it. Lindsay stood a yard back on the grass with her arms folded. She had come under protest to a bicycle race and she meant it to show." },
+    { t: 'p', text: "The pack came through the turn with a sound like a long zipper, and the cinders hissed, and Teter’s rider was out in front of it by the length of a classroom." },
+    { t: 'p', text: "“Ten to go,” Bree said." },
+    { t: 'p', text: "Kelsey cupped her hands round her mouth. She did not shout it at the track. She announced it to the fence, to the infield, and to a man in an orange vest who had not asked, in a voice like a radio in a barber shop." },
+    { t: 'p', text: "“Teter has *left the building.* Teter is not taking *questions.* Teter would like to thank the other teams for coming out.”" },
+    { t: 'p', text: "Nobody at that fence had heard the voice since the tenth of April. Bree looked at Lindsay over the top of Kelsey’s head. Lindsay looked back. Neither of them said one word about it. Bree turned to the track again and Lindsay studied her own elbow." },
+    { t: 'p', text: "“Arnett is aware she pays *dues* somewhere else,” Kelsey said. “Arnett doesn’t care. Arnett *sleeps* in that building. Arnett has eaten every dinner since August in that building.”" },
+    { t: 'p', text: "“Nine,” said Bree." },
+    { t: 'p', text: "There was a tangle with six laps left. It was behind the leader, among the teams chasing her, two bikes down in the far turn and a third going over them. The yellow came out. The whole stadium made one sound. Kelsey got down off the rail and stood with her fingers through the chain link and said nothing at all until both girls were up and walking. Then she said, “Okay,” to nobody, and got back on the rail." },
+    { t: 'p', text: "Teter came round under the checkered flag in front." },
+    { t: 'p', text: "Teter’s corner of the bleachers came apart. Kelsey came apart with it. She hung on the fence by both arms with her head down between them, and she was laughing, and then her shoulders were going, and she was crying too. Her face was wide open. It was not the crying her sister had sat up with on a couch for two weeks, and Lindsay took one step forward and stopped, because she could see that it was not." },
+    { t: 'p', text: "“Feel my face,” Kelsey said. She turned round with it running. “Linds. Feel my *face.*”" },
+    { t: 'p', text: "Lindsay put the back of her hand against her sister’s cheek, the one without the bicycle. “It’s hot.”" },
+    { t: 'p', text: "“It’s so *hot.* I know those girls. They live on my *hall.* The one in front borrowed my bike pump in February and she never gave it back. I was gonna ask for it.” She wiped her nose on the shoulder of the T-shirt. “She can have it. She can have it forever. I’m gonna tell her it’s a *trophy.*”" },
+    { t: 'p', text: "Callie took the picture. The camera made its small ratchet. Callie was crying as well, and by her own account she had no idea who had won." },
+    { t: 'p', text: "Twenty yards down the fence a bedsheet hung between two poles, sky blue and yellow, twelve feet of it. It was finished now, with all six letters of LITTLE. Under it stood about half of a sorority. It was the half that had kept its hands down on Saturday and kept a page up on the internet. Tori Halvorsen was at the front of it, tall, with a cup. She had seen who was on the rail." },
+    { t: 'p', text: "She lifted a hand." },
+    { t: 'p', text: "Kelsey looked at the hand. It took her about as long as it takes to count a rotation. Then she lifted one back, to the height of her shoulder and no higher, and held it there a second. It cost her something and she paid it. She turned round again to the track." },
+    { t: 'p', text: "Afterward the infield emptied toward the podium, and the four of them did not go at once. Kelsey sat down in the grass and took her shoes off. Bree and Callie went to find out where the winners would come out. Lindsay stayed standing for a while and then sat too, a foot away, like someone who did not sit on grass." },
+    { t: 'p', text: "“He yelled at me, Linds.”" },
+    { t: 'p', text: "It was Friday. She had not said it Monday, or any day since." },
+    { t: 'p', text: "“I know. I was in the car.”" },
+    { t: 'p', text: "“I wasn’t scared of him.” She pulled up a piece of grass and looked at the white end of it. “I was for a second. And then I wasn’t. And that’s how I knew.”" },
+    { t: 'p', text: "“Knew what.”" },
+    { t: 'p', text: "“That I was done being careful of him.”" },
+    { t: 'p', text: "Lindsay did not answer that. She watched a boy in a pit crew shirt carry a bicycle across the track over his head." },
+    { t: 'p', text: "“I said a mean thing,” Kelsey said." },
+    { t: 'p', text: "“You said a true thing.”" },
+    { t: 'p', text: "“It was both.” She pulled up another piece. “I’m not taking it back. I’m not. I just want it written down somewhere that I knew it was mean.”" },
+    { t: 'p', text: "“Okay,” Lindsay said. “It’s written down.”" },
+    { t: 'p', text: "“Where.”" },
+    { t: 'p', text: "“I’m the where. I’m very organized.”" },
+    { t: 'p', text: "Kelsey laughed, once, through her nose. Across the track, past the bleachers, the tops of the fraternity tents stood up over the lot fence in a row. Lindsay was squinting at the largest of them." },
+    { t: 'p', text: "“Halloran’s tent has a *chandelier* in it,” she said. “I’m not kidding. Look through the flap. That’s a light fixture. In a field.”" },
+    { t: 'p', text: "Kelsey did not look. She was lying back on her elbows now with her face to the sky and the bicycle beginning to run." },
+    { t: 'p', text: "“Dani makes it in a French press,” she said. “The coffee. It’s so strong. I had one cup yesterday and I reorganized my whole closet. She’s so mean and she’s so funny. I’m going back next week.”" },
+    { t: 'set', fx: { flag: { daniCoffee1: true } } },
+    { t: 'p', text: "“Good.”" },
+    { t: 'p', text: "Lindsay picked a cinder out of the grass and threw it at the track. Then she asked it as a sister does who is expecting a joke and has a comeback ready." },
+    { t: 'p', text: "“So what do you want, Kelsey Mae. Now that Teter’s got its trophy.”" },
+    { t: 'p', text: "She did not get a joke." },
+    { t: 'p', text: "Kelsey sat up. She put her arms round her knees." },
+    { t: 'p', text: "“I want room nine,” she said. “At the school at home. Mrs. Dunlap’s room, with the good windows. I’ve wanted it since I sat in it.” She said it slowly, as if she were counting it out. “I want Johnson County. I don’t want to go see what else there is. I *know* what else there is, I’ve been to Florida. I want a house that’s loud enough.”" },
+    { t: 'p', text: "“Loud enough for what.”" },
+    { t: 'p', text: "“Just loud enough. Like ours.” She wiped her face with the heel of her hand and took most of the back wheel with it; a streak of black came off on her wrist. “And I want somebody who’s *in* it. That’s all. Who’s in the room when he’s in the room. I thought that was a normal amount to want.”" },
+    { t: 'p', text: "Lindsay looked at her. Whatever she had been going to say, she did not say it." },
+    { t: 'p', text: "“It is a normal amount.”" },
+    { t: 'p', text: "“Okay.” Kelsey nodded at her own knees, several times. “Good. Then I’m fine. I’m gonna be so fine it’s *annoying.*”" },
+    { t: 'p', text: "“You’re already annoying.”" },
+    { t: 'p', text: "“*Thank* you.”" },
+    { t: 'set', fx: { flag: { kelseyWant: true } } },
+    { t: 'p', text: "Bree and Callie came back at a run. The winners were coming out by the scoring tower, and there was a girl with a bike pump to find. They took Kelsey by both hands and pulled, and she came up off the grass in her socks, yelling about her shoes, and Callie had the shoes." },
+    { t: 'p', text: "They went. And the length of the infield lay open behind them: the trampled grass, the cinders raked into long curves by a hundred laps, the far straight. On the other side of it was the east fence, and a boy stood at the fence." },
+    { t: 'p', text: "He was tall, in a plain shirt, with his hands at his sides. Behind him, a few rows up in the aluminum, two girls were still sitting. One of them wore sunglasses and had a program open on her knee. The boy was looking this way. He had plainly been looking this way for some time. He was not coming. He did not put a hand on the fence." },
+    { t: 'p', text: "Lindsay had seen him." },
+    { t: 'p', text: "She looked across the track at him for about as long as she had given him on a sidewalk on Monday. Then she caught up to her sister in four strides, took her by both shoulders from behind, and turned her a few degrees to the left, toward the podium and the noise. She said nothing." },
+    { t: 'p', text: "Kelsey went where she was turned, still talking, with one shoe on. She never looked." }
+  ],
+  next: 'the_pit'
+});
