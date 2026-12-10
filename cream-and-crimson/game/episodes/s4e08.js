@@ -6529,6 +6529,66 @@ CC.registerEpisode({
      "text": "He sat at the table under the clock with two empty chairs. All over the Commons, phones were coming out."
     },
     {
+     "t": "if",
+     "cond": "f.iupdCard === 'thu'",
+     "then": [
+      {
+       "t": "card",
+       "kind": "location",
+       "text": "Ballantine Hall · the third-floor stairwell · 2:05 PM"
+      },
+      {
+       "t": "p",
+       "text": "He had said Thursday. He took the card out from behind his ID between classes and stood in the stairwell with the door shut on the hall noise, and dialed the printed number, and then the four digits written beside it in blue ballpoint."
+      },
+      {
+       "t": "p",
+       "text": "It rang three times. A man picked up and said his own last name, and then, after Wes gave his, “Mr. Kincaid. Thanks for calling back.” A level voice. Somewhere behind it, a radio turned low and a printer working."
+      },
+      {
+       "t": "p",
+       "text": "“I got your card. At the desk.”"
+      },
+      {
+       "t": "p",
+       "text": "“You did. I appreciate it.” Paper moved. “I’m taking another look at some things from the fall. October, and a little after. You’re not in any trouble that I know of. I’d like to sit down with you for half an hour and hear it in your own words.”"
+      },
+      {
+       "t": "p",
+       "text": "He had been told in the fall that the file was closed. He did not say so. Files were not his to open or close."
+      },
+      {
+       "t": "p",
+       "text": "“Okay. When?”"
+      },
+      {
+       "t": "p",
+       "text": "“My next two weeks are spoken for. Monday the twenty-sixth, ten in the morning, the station on Seventeenth. Bring yourself. You don’t need to bring anything else.” A pause, not unkind. “If you want somebody with you, that’s your right. Most people your age don’t bother.”"
+      },
+      {
+       "t": "p",
+       "text": "“Monday the twenty-sixth. Ten.”"
+      },
+      {
+       "t": "p",
+       "text": "“Ten.” The man said thank you again and hung up first."
+      },
+      {
+       "t": "p",
+       "text": "Wes wrote it on the back of the card, under *re: Oct.*, in his own pen: *4/26 · 10 AM.* Then he put it back behind his ID, where his own face looked out over it, and went down the stairs to his two-thirty, and did not think about it for the whole of the class except twice."
+      },
+      {
+       "t": "set",
+       "fx": {
+        "flag": {
+         "iupdCalled": true,
+         "iupdAppt": "apr26"
+        }
+       }
+      }
+     ]
+    },
+    {
      "t": "card",
      "kind": "location",
      "text": "Briscoe Quad · 4N-12 · 4:30 PM"
