@@ -556,6 +556,8 @@ Rule: page wins over digests; digests win over bibles; DECISIONS wins over all.
 
 - **Ruth Ann ends the talking (user; late S4):** answering his "fourth girl" line, she says she thought she could be the one who did not mind how close he is with Caroline; she is not blind, she has seen how they look at each other, but they are both good people who will not act on it; she was so focused on whether SHE would mind that she missed that CAROLINE would; once seen, Caroline minding was as obvious as how they look at each other. (Seed Caroline minding on the page first, by behavior.) See DECISIONS.
 
+- **Caroline's jealousy, from the formal-weekend calls (user, S4E09 round Q10):** from #78-#79 on, neither pretends his girls are a priority; she is nakedly displeased on the phone (Saturday, after drinks, looser); exception: Ruth Ann, where she tries to contain it and the containment feeds the admission. **Fall 2010 on:** no deference to his girlfriends; at Lambda Nu openly jealous and possessive, picks fights she enjoys, uses Reid (lavalier, plans) to provoke him; elsewhere private, legible only to Wes; public side grows slowly. See DECISIONS.
+
 ### Kelsey and S3-S4 specifics (DECISIONS rounds; sealed)
 - **Lindsay†** (senior, off-campus kitchen) vets Wes Jan 29, defends the couple later, and feels private guilt and anger after breakup 2. Kelsey: elementary ed; volleyball; Pell and house scholarship.
   - **S4E03.** Girls' night ("Material support."); Thu 4:10 PM **Smith Avenue** kitchen (PT-school envelopes under an Indiana magnet): bangs, **"See, that's just friendship..."** (§5 #226); privately holds the envelopes, not the verdict. **She does not know of the thread (E4).**
