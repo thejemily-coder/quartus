@@ -51,7 +51,8 @@ const DEFAULT_MAJORS = {
   s4e05: 's4e5c1_dani,s4e5c2_lie,s4e5c3_nov14,s4e5c4_night,s4e5c5_denny,s4e5c6_statement,s4e5c7_ellen,s4e5c8_butler,s4e5c9_ask,s4e5c10_hymn,s4e5c11_towel,s4e5c12_mamaw,s4e5c13_good',
   s4e06: 's4e6c1_stand,s4e6c2_cliche,s4e6c3_yes,s4e6c4_owen,s4e6c6_accounting,s4e6c7_order,s4e6c8_toast,s4e6c9_restroom,s4e6c10_fun,s4e6c11_file,s4e6c12_door,s4e6c13_binder',
   s4e07: 's4e7c1_tie,s4e7c2_primary,s4e7c3_pohl,s4e7c4_lindsay,s4e7c5_night,s4e7c6_love,s4e7c7_call,s4e7c8_text,s4e7c9_backdoor,s4e7c10_turn,s4e7c11_sister,s4e7c12_door,s4e7c13_lot,s4e7c14_wait',
-  s4e08: 's4e8c1_first,s4e8c2_hand,s4e8c3_look,s4e8c4_coffee,s4e8c5_almost,s4e8c6_formspring,s4e8c7_go,s4e8c8_fountain,s4e8c9_piperq,s4e8c10_tried,s4e8c11_orders,s4e8c12_line,s4e8c13_brotherk,s4e8c14_immy'
+  s4e08: 's4e8c1_first,s4e8c2_hand,s4e8c3_look,s4e8c4_coffee,s4e8c5_almost,s4e8c6_formspring,s4e8c7_go,s4e8c8_fountain,s4e8c9_piperq,s4e8c10_tried,s4e8c11_orders,s4e8c12_line,s4e8c13_brotherk,s4e8c14_immy',
+  s4e09: 's4e9c1_rule,s4e9c2_somebody,s4e9c3_porch,s4e9c4_photo,s4e9c5_chosewell,s4e9c6_toast,s4e9c7_trade,s4e9c8_exit,s4e9c9_door,s4e9c10_leave,s4e9c11_circle,s4e9c12_risk,s4e9c13_yell,s4e9c14_gotell'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };

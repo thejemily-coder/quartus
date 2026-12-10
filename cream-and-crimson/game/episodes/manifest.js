@@ -39,5 +39,6 @@ CC.manifest([
   { id: 's4e05', season: 4, number: 5, title: 'Easter', airDate: '2010-03-29', file: 's4e05.js' },
   { id: 's4e06', season: 4, number: 6, title: 'Friends', airDate: '2010-04-05', file: 's4e06.js' },
   { id: 's4e07', season: 4, number: 7, title: 'Formal', airDate: '2010-04-09', file: 's4e07.js' },
-  { id: 's4e08', season: 4, number: 8, title: 'Bad Coffee', airDate: '2010-04-11', file: 's4e08.js' }
+  { id: 's4e08', season: 4, number: 8, title: 'Bad Coffee', airDate: '2010-04-11', file: 's4e08.js' },
+  { id: 's4e09', season: 4, number: 9, title: 'The Weekend Before', airDate: '2010-04-16', file: 's4e09.js' }
 ]);
