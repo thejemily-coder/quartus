@@ -1,6 +1,6 @@
 // S4E08 on_orders — "Sugar" — TIER-1 (Group B; Wes/Caroline; Kelsey by absence). The lunch; Whitney; the group.
 // The Commons under the clock, Thu Apr 15, 12:15–1:20 PM; Briscoe 4N-12, ~4:30 PM. Wes, Caroline; Whitney; Isaiah.
-// LUNCH: she is there FIRST (never happens); she watches him cross the whole room; a composed face by the time he sits. Q10 by
+// LUNCH: she is there FIRST (as always; Tue was the exception), his lunch on a second tray; she watches him cross the whole room; a composed face by the time he sits. Q10 by
 // behavior only; her interior never written; THE FACE IS NOT NAMED. THE WITHDRAWN NOTE: "I had a note for you. About something you
 // do." / "It's been withdrawn. The desk reserves the right to refile." Quarter-turn. facePlant true (E10 pays it; content never said).
 // c11 s4e8c11_orders (make the first joke / let her): both reach the three coined jokes, "for appearances", "on orders from the
@@ -23,15 +23,15 @@ PART('on_orders', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "On Thursday she was there first." },
-    { t: 'p', text: "That never happened. In all the Tuesdays and Thursdays under that clock it had not happened once; he was the one sitting, and she was the one who arrived. Sully’s text that morning had said *62.* He had slept five hours, which was the most since Saturday. He came through the doors of the Commons at a quarter past twelve with a tray, and looked where he always looked, and the table under the clock had somebody at it already." },
+    { t: 'p', text: "On Thursday she was there first, as she always was." },
+    { t: 'p', text: "Tuesday had been the one exception, and the order of things had put itself back. Sully’s text that morning had said *62.* He had slept five hours, which was the most since Saturday. He came through the doors of the Commons at a quarter past twelve with nothing in his hands, and looked where he always looked, and she was at the table under the clock with two trays, hers and his, the second one squared across from her." },
     { t: 'p', text: "So it was he who had to cross the room." },
     { t: 'p', text: "It was a long room, and full at that hour, and it had been turning its head at him since Monday. He went down the middle aisle past the registers and the salad bar and a table of Zetas who stopped talking, and the whole way he could see her, at the far end, sitting very straight, with the tea in front of her and its tag over the rim." },
     { t: 'p', text: "She was not reading. She was not looking at her tray, as people do when somebody is coming toward them across forty yards of cafeteria. She was watching him come. She watched all of it, from the doors, with her chin up a little and her hands folded on the table’s edge; and he saw her see him. Somewhere around the salad bar the room got easier to walk through. He could not have said why." },
     { t: 'p', text: "About ten feet out, something crossed her face, quickly, and she looked down at the salt." },
-    { t: 'p', text: "By the time he set his tray down she had composed one that was not doing anything at all." },
-    { t: 'p', text: "“You’re early,” he said." },
-    { t: 'p', text: "“The desk was released from a lecture on depreciation eleven minutes ahead of schedule. It did not know what to do with itself.” She looked at his tray. “That is a grilled cheese. Good. Eat the whole of it; I shall be watching.”" },
+    { t: 'p', text: "By the time he pulled out his chair she had composed one that was not doing anything at all." },
+    { t: 'p', text: "“You’re early,” he said. “Even for you.”" },
+    { t: 'p', text: "“The desk was released from a lecture on depreciation eleven minutes ahead of schedule. It did not know what to do with itself.” She nodded at the second tray. “The grilled cheese. Eat the whole of it; I shall be watching.”" },
     { t: 'p', text: "He sat. Above them the clock said nineteen past, four minutes wrong, as it had been all year." },
     { t: 'p', text: "“I had a note for you,” Caroline said." },
     { t: 'p', text: "“A note.”" },

@@ -6167,11 +6167,11 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "On Thursday she was there first."
+     "text": "On Thursday she was there first, as she always was."
     },
     {
      "t": "p",
-     "text": "That never happened. In all the Tuesdays and Thursdays under that clock it had not happened once; he was the one sitting, and she was the one who arrived. Sully’s text that morning had said *62.* He had slept five hours, which was the most since Saturday. He came through the doors of the Commons at a quarter past twelve with a tray, and looked where he always looked, and the table under the clock had somebody at it already."
+     "text": "Tuesday had been the one exception, and the order of things had put itself back. Sully’s text that morning had said *62.* He had slept five hours, which was the most since Saturday. He came through the doors of the Commons at a quarter past twelve with nothing in his hands, and looked where he always looked, and she was at the table under the clock with two trays, hers and his, the second one squared across from her."
     },
     {
      "t": "p",
@@ -6191,15 +6191,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "By the time he set his tray down she had composed one that was not doing anything at all."
+     "text": "By the time he pulled out his chair she had composed one that was not doing anything at all."
     },
     {
      "t": "p",
-     "text": "“You’re early,” he said."
+     "text": "“You’re early,” he said. “Even for you.”"
     },
     {
      "t": "p",
-     "text": "“The desk was released from a lecture on depreciation eleven minutes ahead of schedule. It did not know what to do with itself.” She looked at his tray. “That is a grilled cheese. Good. Eat the whole of it; I shall be watching.”"
+     "text": "“The desk was released from a lecture on depreciation eleven minutes ahead of schedule. It did not know what to do with itself.” She nodded at the second tray. “The grilled cheese. Eat the whole of it; I shall be watching.”"
     },
     {
      "t": "p",
