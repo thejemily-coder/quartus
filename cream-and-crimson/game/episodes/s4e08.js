@@ -3127,7 +3127,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He was there first. He never was; it was always Caroline, settled under the clock with her tray squared before he came through the doors. Today he had not been able to sit in his room any longer. He had the grilled cheese and the fries and the Cherry Coke on a tray in front of him and had not started on any of it."
+     "text": "He was there first. He never was; it was always Caroline, settled under the clock before he came through the doors, with his lunch already waiting on a second tray. Today he had not been able to sit in his room any longer. So he had done it her way. Her tray sat across from his: the tea, a salad assembled to her standards as nearly as he could remember them, the water glass. His own was the grilled cheese and the fries and the Cherry Coke, and he had not started on any of it."
     },
     {
      "t": "p",
@@ -3139,7 +3139,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She came in at seventeen past with her bag on her shoulder and no tray yet. She stopped in the doorway."
+     "text": "She came in at seventeen past with her bag on her shoulder. She stopped in the doorway."
     },
     {
      "t": "p",
@@ -3147,7 +3147,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She got her tea and a salad and came across the room at her usual pace. A hundred people did not watch her do it. She sat down. She set her water glass a hand’s width from the edge of the tray, and looked at it, and gave it a quarter turn."
+     "text": "She saw the second tray. Then she came across the room at her usual pace. A hundred people did not watch her do it. She sat down in front of it and considered the salad for a moment, as an editor considers copy that has come in clean from an unexpected hand. She said nothing about it. She set her water glass a hand’s width from the edge of the tray, and looked at it, and gave it a quarter turn."
     },
     {
      "t": "p",

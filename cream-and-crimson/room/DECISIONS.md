@@ -1730,3 +1730,4 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 
 ### S4E08 AIRED-FIX (user): WHO IS FIRST AT LUNCH
 - Wes has never been first at their lunches; it is always Caroline. Tue Apr 13 (quieter) he is first for once, and the narration now says so ("He never was; it was always Caroline..."). Standing runner: Caroline arrives first unless the page marks the exception.
+- Whoever is first gets the other's lunch on a second tray (she has always got his, from the first lunch in S4E01; less so once Kelsey joined them). Tue Apr 13 Wes has her tea, salad and water waiting; she sees the second tray and says nothing about it.
