@@ -11,7 +11,7 @@
 // "Good night, Wesley." She sits on the bench to decide what to say upstairs. At the corner he looks back once.
 // NEVER: more than two kisses; hands under clothing; "I love you"; "not yet" or limit-talk; Ruth Ann uncertain or giggling; Caroline
 // at a window; Wes thinking this settles anything; "girlfriend"; "date"; him telling her about Monday's walk. Her interior never.
-// SECOND PASS (E): before the choice, fixed: 'Ruth Ann. You know how it is with me. About Caroline.' / 'I know... I have decided anyway.'
+// SECOND PASS (E): before the choice, fixed: 'Ruth Ann. Before you do. It's Caroline, with me. You know that.' / 'I know... I have decided anyway.'
 // (F) no Reid: his cheer carries to E11.
 // Flags: walkOfThree, raKiss, raTalking, s4e10Kiss, raKnowsCaroline. Stats: ruthann.heat set 1.
 PART('decided', {
@@ -47,13 +47,12 @@ PART('decided', {
     { t: 'p', text: "The lamp buzzed. Ruth Ann looked up at him under it, straight, with her hands folded, as she had looked at him on a curb in November at a quarter to seven in the morning, when she told him she was less afraid of him than she had been and thought he should have the amount." },
     { t: 'p', text: "“I would like to kiss you,” she said. “I have decided.”" },
     { t: 'p', text: "By then he saw it. He had been seeing it for two hours, since a hen walked slowly away from a three-year-old across a yard in LaGrange County. And he wanted it. He did not tell himself any story about why. She was funny, and she was steady, and she had looked at him all week, and tonight he had looked back. That was the whole of it, and it was enough." },
-    { t: 'p', text: "Kelsey’s sentence came up under it: *some other girl.* Kelsey had said that on Monday, on the steps, and she had not been wrong about the pattern. But this girl had stood under a grandstand at four o’clock and been shown exactly what she would be standing next to." },
-    { t: 'p', text: "He owed her one thing before the step, and he said it plainly." },
-    { t: 'p', text: "“Ruth Ann. You know how it is with me. About Caroline.”" },
-    { t: 'p', text: "He said the name. He did not say the word. She did not need the word." },
-    { t: 'p', text: "“I know,” Ruth Ann said. She did not unfold her hands. “I asked about her side of it, and was told no. I did not need to ask about yours. I have decided anyway.”" },
+    { t: 'p', text: "*Some other girl* came up once more, and went down again. This one had been shown first." },
+    { t: 'p', text: "He owed her one thing before anything else, and he said it plainly." },
+    { t: 'p', text: "“Ruth Ann. Before you do. It’s Caroline, with me. You know that.”" },
+    { t: 'p', text: "“I know,” Ruth Ann said. She did not unfold her hands. “I did not need to be told it, and I did not need to ask about your side of it. I have decided anyway.”" },
     { t: 'set', fx: { flag: { raKnowsCaroline: true } } },
-    { t: 'p', text: "She was the one girl all spring who had seen all of it before she decided. She had decided anyway, out loud, at a bike rack, with her hands folded." },
+    { t: 'p', text: "She was the one girl all spring who had seen all of it before she decided. She had said so, out loud, at a bike rack, with her hands folded." },
     { t: 'choice', id: 's4e10c13_kiss', style: 'dialogue', prompt: "*“I would like to kiss you. I have decided.”*", options: [
       { tag: 'Yes', text: "Kiss her.",
         fx: { flag: { raKiss: true, s4e10Kiss: 'yes' }, log: "Sun Apr 25, the Read bike racks. Ruth Ann said she had decided to kiss me. I kissed her." },
