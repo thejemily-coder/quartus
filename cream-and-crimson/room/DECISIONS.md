@@ -1837,3 +1837,11 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 - **The shout at Kelsey has witnesses who talk; keep it small.** A few people see or hear Wes raise his voice at Kelsey on the steps (classmates coming out, a passer-by, the girls); it gets a few retellings, not a scandal. It is the first PUBLIC seed of the temper reputation (the Strickland punch and the lot fight remain private).
 - **"Backup boyfriend" escapes the steps; keep it small.** Kelsey's frame (Caroline's "little backup boyfriend" who takes it out on other girls) travels via the girls who heard it and becomes a phrase a few people on the row use about him: a handful of retellings, not a campaign. It sits on top of the gossip mill's three-girls-in-a-week (Piper's fountain, Immy, Whitney; not Dani).
 - E10 second pass: plant both lightly (who saw; one retelling the reader hears, or Wes hears of, before the episode ends). Ledger: record who has heard the phrase and the shout. Forward (S5/S6): summer cools it; the frame is waiting in the fall and an early-S6 fling confirms it.
+
+## S6 OPENING: "BACKUP BOYFRIEND" RESURFACES (user)
+- Early S6: Wes has a few good days back at Lambda Nu, partying with the brothers and Caroline.
+- At a Lambda Nu function, a Greek from OUTSIDE the involved houses (not A-D-Tau, Zeta, Kappa Rho or Lambda Nu) sees Wes and Caroline having defensibly innocent fun and makes the "backup boyfriend" comment.
+- Wes reacts hot, in Caroline's defense. HALFWAY THROUGH he twists it, realizing every word will be repeated all over Greek Row: he adds that Reid is his friend, how dare anyone imply that about any of them, and so on.
+- **Caroline catches which part was genuine and which was bullshit; no one else does.** It is a stark contrast to Reid's reactions and further seeds how much she likes Wes's temper (cf. SOPHOMORE DIRECTION: Caroline provokes and draws out his temper).
+- She stays a while with him and tells him quietly that she liked it: the true part, where he defended her, not the wise part he added. Then she heads to Zeta, because Reid will have heard by now.
+- Wes is left with "backup boyfriend" rattling in his head; he drinks more as the function runs late, and **his hookup that night starts his darker period.**
