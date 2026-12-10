@@ -1791,3 +1791,5 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 
 ## S4E09 AIRED; S4E10 ROUND (user answers)
 - **Q0 DANI AND KELSEY: THE FRIENDSHIP STARTS NOW (user; supersedes "probably starting in the fall").** E9's line stands ("Me and her are gettin' coffee Thursday. Real coffee. You ain't a topic."). The Thursday coffee (Apr 22) starts it this spring; it stays quiet and off screen. Wes is not a topic.
+- **Q1 WES GOES TO KELSEY: OUTSIDE HER CLASS, ALONE (user).** Mon Apr 19, before her morning class: he waits outside her building; just the two of them on the steps, students passing. More private, so she can say more. Lindsay finds him afterward (her E10 steps scene follows, elsewhere).
+- **Q2 THE RUN OF GIRLS: A FULL TURN (user).** Kelsey takes it on directly: what it did to her to hear about each one (Piper's fountain, Immy at Brown County, Whitney in Indianapolis) from her own sisters, in her own house, in the same week, and to set that beside "I love you." (Not Dani: nobody knows.) She is never a scold or a fool; it is hurt and precise, in her voice.
