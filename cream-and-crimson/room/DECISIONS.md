@@ -1742,3 +1742,4 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 
 ## S4E08 AIRED; S4E09 ROUND (user answers)
 - **Q1 IMMY'S NIGHT (Fri Apr 16, Brown County): A FULL, FUN NIGHT.** The talk (arguing history) is the foreplay; they sleep together and it is genuinely good; a playful, unhurried scene is the night's high point. Supersedes the bible's "mostly talk, sex short" register for Immy. Her cabin-door check still happens; she decides he is not using her to be miserable.
+- **Q2 "THERE'S SOMEBODY" (Immy night): HE SAYS IT; SHE GUESSES.** Unnamed. Immy reads what he leaves out, like a source, and works out it is someone unavailable; amused and kind; it does not spoil the night. (Writers: check the ledger for what Immy already knows of Caroline before writing her guess.)
