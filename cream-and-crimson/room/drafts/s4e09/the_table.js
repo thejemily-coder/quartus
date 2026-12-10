@@ -39,7 +39,7 @@ PART('the_table', {
     { t: 'p', text: "“You all know my man here went *swimming* this week,” Reid said." },
     { t: 'p', text: "He had a hand on Wes’s shoulder. It was meant as a compliment and he gave it the whole table’s worth. “Tuesday night. Two in the morning. Showalter Fountain, in his *clothes,* after some girl who took his *cup.* I heard it from four guys and it got better every time. I said, that’s not Kincaid. Kincaid alphabetizes. And they said, no, man, the guy went *in.*” He shook the shoulder. “I’ve been at this school three years and I’ve never been in that fountain. I’m ashamed of myself.”" },
     { t: 'p', text: "The table laughed. Kasia’s date asked how cold. Wes said cold." },
-    { t: 'p', text: "He had never told her. She had known there was a Tuesday, and that it had been stupid; she had not had a fountain, or a girl, or a cup. She had them now, in Reid’s voice, over a chicken." },
+    { t: 'p', text: "He had never told her. She had known there was a Tuesday, that it had been stupid, and that a Formspring had said he couldn’t swim; she had not had the fountain itself, or the cup, or whose answer it was. She had them now, in Reid’s voice, over a chicken." },
     { t: 'p', text: "Caroline looked at her plate. Then she looked up, across the flowers, at him. It lasted about as long as a breath, and it was not what he had braced for. There was no reproach in it anywhere. It was the look you give somebody when you hear after the fact what the weather was, where they were." },
     { t: 'p', text: "“Huh,” said Bernie Travers, from down the cloth, to the fountain in general." },
     { t: 'p', text: "And at the far corner Kasia Kowalczyk, with her chin in her hand and her Docs crossed under the long dress, looked at him for a second, levelly, and took two fingers off her eyebrow." },
@@ -56,7 +56,7 @@ PART('the_table', {
         ] }
     ] },
     { t: 'card', kind: 'time', text: "8:50 PM" },
-    { t: 'p', text: "A waiter came round with champagne and poured eight glasses without asking anyone anything. It was that kind of club." },
+    { t: 'p', text: "A waiter came round with champagne and poured seven glasses without asking anyone anything, and a water for the one who was driving. It was that kind of club." },
     { t: 'p', text: "Reid stood up." },
     { t: 'p', text: "He buttoned one button. He took his glass by the stem. Down the room Bitsy Hargrove was on her feet with a list of seniors and had not yet begun; Reid judged that he had ninety seconds, and used them." },
     { t: 'p', text: "“Okay. Y’all know I’ve only got the one.” The voice came out, the low slow one, somebody’s uncle at a rehearsal dinner; he knew he was doing it and so by now did everyone else. “I used it on these two last week, at a very nice dinner, and I’m here to report that it *took.* So I’m not fixing it.”" },
@@ -88,7 +88,7 @@ PART('the_table', {
           { t: 'p', text: "“To friends,” Caroline said. She said it to her own glass, with the rim an inch from her mouth, and drank. The water in his tasted of the pitcher." }
         ] }
     ] },
-    { t: 'p', text: "Down the table six other people had said it, cheerfully, and touched glasses, and gone back to the chicken. Only two of the eight had heard what it cost to say that word twice in one month." },
+    { t: 'p', text: "Down the table six other people had said it, cheerfully, and touched glasses, and gone back to the chicken." },
     { t: 'p', text: "Then Bitsy began to read out the seniors, and at the fourth name the tall alumna by the band put a napkin to her face with both hands. Whitney did not look round. She laid her palm open on the cloth beside his plate. He put a dollar in it." },
     { t: 'card', kind: 'time', text: "9:15 PM" },
     { t: 'p', text: "The band played four numbers that the alumnae could dance to, and then stood down, and the boy in the corner put his headphones on. What came out of his table first was “Rude Boy.” It had been the number-one song in the country for a month. Kappa Rho took the floor in a body, with its shoes in its hands." },

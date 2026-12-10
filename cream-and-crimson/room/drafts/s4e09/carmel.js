@@ -85,7 +85,7 @@ PART('carmel', {
         fx: { flag: { breeAlbum: true }, log: "Sun Apr 18, Carmel. Looked at Bree's formal album on Nora's screen." },
         blocks: [
           { t: 'p', text: "“Go ahead,” he said." },
-          { t: 'p', text: "Nora clicked through them without comment, at the speed of somebody who developed her own film. The lake at Fourwinds with the light going. The dock, and forty people on it in a row, and himself at one end in the charcoal suit. A table: the sky-blue tie, his own knot, and Kelsey’s hand flat on it. And one of Kelsey by herself, laughing, with her whole head thrown back and her eyes shut and the lake behind her. He had been standing a yard to the left of the frame when it was taken." },
+          { t: 'p', text: "Nora clicked through them without comment, at the speed of somebody who developed her own film. The lake at Fourwinds with the light going. The dock, and forty people on it in a row, and himself at one end in the charcoal suit. A table: the sky-blue tie, her knot, and Kelsey’s hand flat on it. And one of Kelsey by herself, laughing, with her whole head thrown back and her eyes shut and the lake behind her. He had been standing a yard to the left of the frame when it was taken." },
           { t: 'p', text: "He looked at all four. It was nine days ago. He did not ask her to go back." }
         ] },
       { tag: 'Don’t', text: "“Close it.”",
@@ -99,8 +99,8 @@ PART('carmel', {
     { t: 'p', text: "The page came back. The album was there. The lake was there, and the dock, and the tie. Under them, where the blue name had been, there was nothing. The tags were gone, all of them; and of the four pictures there were three. The one of Kelsey laughing had been taken out altogether." },
     { t: 'p', text: "“Huh,” Nora said. “She’s fast.”" },
     { t: 'p', text: "She went back to the top of her News Feed to see what else had moved. One thing had. It was small, one line, with a little broken heart beside it in red, and it had been posted at 10:52 AM, which by the clock in the corner of the screen was one minute ago." },
-    { t: 'p', text: "***Kelsey Arnett** is single.*" },
-    { t: 'p', text: "Eleven people liked it. Tori Halvorsen had left a sunflower underneath." },
+    { t: 'p', text: "***Kelsey Arnett** is now single.*" },
+    { t: 'p', text: "Eleven people liked it. Tori Halvorsen had left a <3 underneath." },
     { t: 'set', fx: { flag: { kelseySingle: true } } },
     { t: 'p', text: "He read it standing behind his sister’s chair. He could not have read it anywhere else. On his own machine she did not exist; he had gone looking, a week ago, and found a search with nothing in it. It had taken her seven days to change the line." },
     { t: 'p', text: "Nora reached out and pressed the button on the monitor herself, and the screen went black with the two of them in it." },

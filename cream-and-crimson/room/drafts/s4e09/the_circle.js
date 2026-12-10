@@ -72,7 +72,7 @@ PART('the_circle', {
     { t: 'p', text: "“I did. At seven-twenty, in front of people. It was the most dishonest sentence I have uttered in that building, and I have said a good many things in it tonight.” Her consonants had slipped a little further. “She did not choose it. I chose it. I should like the credit, and I am prepared to take the blame. And she calls you *sugar.* I counted. I had nothing else to do with my hands.”" },
     { t: 'p', text: "“How many?”" },
     { t: 'p', text: "“Eleven. It may have been twelve. There was one behind a napkin.”" },
-    { t: 'p', text: "He was laughing. He was alone in a Honda on a cold street, and he was laughing with his mouth open and no sound coming out, and his eyes had gone wet with it. An hour ago he had stood under a brass arrow and thought he would not feel like a person again before Monday. He had not seen this coming. She had not told him how his night had been. She had told him how hers had been, and it had been terrible, and it was all about him." },
+    { t: 'p', text: "He was laughing. He was alone in a Honda on a cold street, and he was laughing with his mouth open and no sound coming out, and his eyes had gone wet with it. Two hours ago he had stood under a brass arrow and thought he would not feel like a person again before Monday. He had not seen this coming." },
     { t: 'p', text: "She heard it. She could hear a thing like that through a wall." },
     { t: 'p', text: "“You’re enjoying this.”" },
     { t: 'p', text: "“Yes.”" },
@@ -136,7 +136,7 @@ PART('the_circle', {
     { t: 'p', text: "“Good night, Wes.”" },
     { t: 'p', text: "She hung up first." },
     { t: 'set', fx: { stat: { 'calls.count': 1 }, flag: { circleCall: true } } },
-    { t: 'p', text: "*53:02.* He sat with the engine running and the phone warm in his hand. He had not said it back. She had never yet left him the time to." },
+    { t: 'p', text: "*53:02.* He sat with the engine running and the phone warm in his hand. He had not said good night back. She had never yet left him the time." },
     { t: 'p', text: "Up on the limestone a light went off. It might have been on the seventh floor. It might have been the sixth; from the street, at that angle, he could not have sworn to it either way, and he did not try. He put the car in gear and went round the Circle the long way, past the monument, and turned north onto Meridian. Every light for a mile ahead of him was green." },
     { t: 'p', text: "He was driving away from a building with her in it, and with Reid in it, at three in the morning. He was more cheerful than he had been in eight days." }
   ],

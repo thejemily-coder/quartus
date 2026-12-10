@@ -50,9 +50,9 @@ PART('monument_circle', {
     { t: 'set', fx: { flag: { whitneyFormal: true, whitneyCard: true } } },
     { t: 'p', text: "Nothing more was said about it by anyone. The first card went back into the tote, in a different pocket from the second." },
     { t: 'p', text: "She went up to dress. He sat for forty minutes in a leather chair in the lobby of a private club, nineteen years old, in the blazer, with a tie he had knotted himself, while boys in gray suits came through the doors with girls on their arms. He counted, because there was nothing else to do. Charcoal. Dove. A gray with a stripe. By a quarter to seven thirty-one jackets had crossed the marble and not one of them was blue." },
-    { t: 'p', text: "*It is that sort of room; they are issued it at the door.* She had told him on Thursday night, to the letter." },
+    { t: 'p', text: "*It is that sort of room; they are issued it at the door.* Caroline had told him on Thursday night, to the letter." },
     { t: 'p', text: "The elevator opened and Whitney came out of it in a dress the color of the inside of a shell, with her hair up, and stopped." },
-    { t: 'p', text: "“Well, look at *that,*” she said. She came all the way across the lobby looking at him as you would look at a horse somebody else had bought. “One blue boy in a gray room. Who *dressed* you?” She held up a finger before he had opened his mouth. “No. Don’t tell me. I know exactly who dressed you.”" },
+    { t: 'p', text: "“Well, look at *that,*” she said. She came all the way across the lobby looking at him as you would look at a car somebody else had parked. “One blue boy in a gray room. Who *dressed* you?” She held up a finger before he had opened his mouth. “No. Don’t tell me. I know exactly who dressed you.”" },
     { t: 'choice', id: 's4e9m7_navy', style: 'dialogue', prompt: "*“Who dressed you? No. Don’t tell me.”*", options: [
       { tag: 'Truth', text: "“Somebody told me to.”",
         fx: { log: "Sat Apr 17, the lobby. Told Whitney somebody told me to wear the navy." },
@@ -92,7 +92,7 @@ PART('monument_circle', {
     { t: 'p', text: "“Reid, you’re a *menace,*” Whitney said, and gave him her cheek. “Caro! That *green.* I’m so glad you came over to us first. I told him you would.”" },
     { t: 'p', text: "“Good evening, Whitney,” Caroline said. She said the name beautifully, every letter of it, as you would set down a full glass. Then her eyes came to him: to the blazer, the lapel, the white square in the pocket that had not been his idea, the knot of the tie; and up." },
     { t: 'p', text: "“You look very well, Kincaid,” she said, in the silver voice. “Whitney chose well.”" },
-    { t: 'p', text: "The polish was the cut. Whitney had not chosen it. Three of the four people standing there knew who had, and at what hour, and from what telephone; and one of the three was Whitney, on his arm, perfectly still." },
+    { t: 'p', text: "The polish was the cut. Whitney had not chosen it. Three of the four people standing there knew who had. Two of them knew at what hour, and from what telephone. The third was Whitney, on his arm, perfectly still." },
     { t: 'choice', id: 's4e9c5_chosewell', style: 'dialogue', prompt: "*“You look very well, Kincaid. Whitney chose well.”*", options: [
       { tag: 'Dry', text: "“I had advice.”",
         fx: { flag: { choseWell: 'dry' }, log: "Sat Apr 17, the ballroom. \"Whitney chose well.\" Said I'd had advice." },
@@ -110,7 +110,7 @@ PART('monument_circle', {
           { t: 'p', text: "“I think she did,” Wes said." },
           { t: 'p', text: "He meant it kindly, of Whitney; she had asked him, and paid, and folded a square of silk. It was the wrong thing to be kind about. He knew it while the last word was still in his mouth." },
           { t: 'p', text: "“How fortunate,” Caroline said." },
-          { t: 'p', text: "The temperature of the place where he stood went down by one degree. He felt it on his face. He could not have named what had changed in hers, because nothing had." }
+          { t: 'p', text: "He felt it on his face, like a door left open somewhere. He could not have named what had changed in hers, because nothing had." }
         ] },
       { tag: 'Silence', text: "Hold her look. Say nothing.",
         fx: { flag: { choseWell: 'nothing' }, log: "Sat Apr 17, the ballroom. \"Whitney chose well.\" Held her look and said nothing." },
@@ -143,8 +143,8 @@ PART('monument_circle', {
     { t: 'p', text: "“And *smile.* That’s the one.”" },
     { t: 'p', text: "The flash went. For the length of it the four of them were white, and the monument in the windows behind the backdrop was black." },
     { t: 'p', text: "Her hand was gone from his sleeve before the photographer said “Got it.”" },
-    { t: 'p', text: "Reid was already asking how soon for prints. Wes stood where he had been stood, and he knew what the picture was; he had known what the cookout was, and the dinner on the square. Reid had wanted this photograph. His girl, and her best friend, a good guy, and a Kappa Rho on the good guy’s arm: everybody settled, in one frame, to put on a mantel. He had wanted it out of plain good nature. Whitney had wanted to stand close enough to read the temperature, and had read it. And Caroline had wanted to be standing exactly where she was, with two fewer people in the picture." },
-    { t: 'p', text: "He knew that as he knew his own middle name. He knew that he wanted the same. And he knew, from the pressure of two hands on his right arm, friendly, in no hurry, that Whitney Blanton had just watched him know it." },
+    { t: 'p', text: "Reid was already asking how soon for prints. Wes stood where he had been stood, and he knew what the picture was; he had known what the cookout was, and the dinner on the square. Reid had wanted this photograph. His girl, and her best friend, a good guy, and a Kappa Rho on the good guy’s arm: everybody settled, in one frame, to put on a mantel. He had wanted it out of plain good nature. Whitney had wanted to stand close enough to read the temperature, and had read it." },
+    { t: 'p', text: "He knew what he wanted himself. And he knew, from the pressure of two hands on his right arm, friendly, in no hurry, that Whitney Blanton had just watched him know it." },
     { t: 'p', text: "“Dinner, y’all,” Whitney said. “I did the place cards myself. You’re going to *love* where I’ve put you.”" }
   ],
   next: 'the_table'

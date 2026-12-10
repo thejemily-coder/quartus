@@ -49,7 +49,7 @@ PART('four_seventeen', {
     { t: 'p', text: "He did it without warning, his hands under her thighs, and lifted her straight up off the carpet, and she laughed. It came out of her before she could arrange it, a high startled whoop, the real one, and she grabbed his shoulders and laughed again into his collar." },
     { t: 'p', text: "“Well, *that* doesn’t count,” she said. “That’s a technicality.”" },
     { t: 'p', text: "“That’s a point.”" },
-    { t: 'p', text: "“That’s a point,” she allowed, and kissed him. She kissed the way she talked, quick and certain, with her teeth in it, and the bourbon from the bar was still on her tongue. He walked her back the two steps to the wall by the window and she wrapped her legs round him and pulled the strapless thing down herself and put his hand on her breast. “There. No. Your *thumb.* There.” She arched against the cold wallpaper. “Good. You took direction better at dinner.”" },
+    { t: 'p', text: "“That’s a point,” she allowed, and kissed him. She kissed the way she talked, quick and certain, with her teeth in it, and the champagne was still on her tongue. He walked her back the two steps to the wall by the window and she wrapped her legs round him and pulled the strapless thing down herself and put his hand on her breast. “There. No. Your *thumb.* There.” She arched against the cold wallpaper. “Good. You took direction better at dinner.”" },
     { t: 'p', text: "“At dinner you were telling me which fork.”" },
     { t: 'p', text: "“And you used it.” Her hand went down between them and opened his belt as if she had done it every day of her life. She got his trousers open and her hand round him, and held him, and looked at him while she did it, and her mouth went small and satisfied. “Oh,” she said. “Well, *hello.* Desk. Top drawer. The little silver case.”" },
     { t: 'p', text: "He carried her the two steps to the desk without putting her down and got the drawer open one-handed, with her laughing in his ear that he would never manage it. It was a slim silver case of the kind a woman kept cards in, engraved on the lid in a curly script: *WAB.* Inside, in a neat row, were condoms." },
@@ -73,12 +73,12 @@ PART('four_seventeen', {
     { t: 'p', text: "“Sugar,” she said. “I watched you want to. I had the best seat in the house.”" },
     { t: 'p', text: "There was nothing in her voice at all. No hurt, and no pity, and no triumph either. She might have been telling him the weather in Louisville." },
     { t: 'p', text: "“I’m not going to ask you a thing about it,” she said. “Asking’s how people find out you know.” She let that sit. Then, almost kindly: “You should’ve seen your face when that elevator closed. I’d have paid for the ticket.”" },
-    { t: 'p', text: "That was all. She did not say a name. She did not say a floor, or a color of dress, or a word that could have been carried down a hall and repeated. He lay there and understood that she had just put something away, neatly, in a place where she would be able to find it again." },
+    { t: 'p', text: "That was all. She did not say a name. She did not say a floor, or a color of dress, or a word that could have been carried down a hall and repeated." },
     { t: 'p', text: "Across the room, on the little desk, the planner lay shut with the gold pen across it. She did not look at it. She had not opened it, and nothing had been written yet. He looked at it anyway, once, the way you look at a camera you know is on, and then he looked at the ceiling with her." },
     { t: 'set', fx: { flag: { whitneyNight: true, whitneyHonest: true } } },
     { t: 'if', cond: "(s['whitney.interest'] || 0) <= 23", then: [ { t: 'set', fx: { stat: { 'whitney.interest': 2 } } } ] },
     { t: 'p', text: "At ten past two he sat up and found his shirt." },
-    { t: 'p', text: "He had told her on Thursday night that he was driving himself, and that he would not be staying over, and his parents’ house was twenty minutes north. That had been the plan before there was a ballroom, or a dance, or an elevator. It was still the plan. He was not getting up because anything was waiting for him, and he was not getting up to get away from her. He was getting up because he had said he would." },
+    { t: 'p', text: "That had been the plan before there was a ballroom, or a dance, or an elevator. It was still the plan. He was not getting up because anything was waiting for him, and he was not getting up to get away from her. He was getting up because he had said he would." },
     { t: 'choice', id: 's4e9c10_leave', style: 'dialogue', prompt: "*She watches him find his shoes.*", options: [
       { tag: 'Plain', text: "“I said I wasn’t staying.”",
         fx: { flag: { leftWhitney: true, s4e9Leave: 'said' }, log: "Sun Apr 18, about 2:15 AM. I told Whitney I'd said I wasn't staying. I didn't." },
@@ -95,8 +95,8 @@ PART('four_seventeen', {
       { tag: 'Say nothing', text: "Dress, and say nothing.",
         fx: { flag: { leftWhitney: true, s4e9Leave: 'silent' }, log: "Sun Apr 18, about 2:15 AM. I dressed and left Whitney's room without a word. I didn't stay." },
         blocks: [
-          { t: 'p', text: "He dressed without a word. Shirt, trousers, socks, the shoes he had shined on Isaiah’s bed at four the afternoon before. She watched him the whole time from the pillows, propped on one elbow, with the spread pulled up exactly as far as she wanted it." },
-          { t: 'p', text: "“Not even a line,” Whitney said. “Not one.” She shook her head slowly, in admiration. “She really did take them all.”" }
+          { t: 'p', text: "He dressed without a word. Shirt, trousers, socks, the shoes he had shined on Isaiah’s bed at three the afternoon before. She watched him the whole time from the pillows, propped on one elbow, with the spread pulled up exactly as far as she wanted it." },
+          { t: 'p', text: "“Not even a line,” Whitney said. “Not one.” She shook her head slowly, in admiration. “Somebody’s got all your lines.”" }
         ] }
     ] },
     { t: 'p', text: "She got up when he was nearly done, and put on the club’s white robe, and went to the wardrobe door herself. She took the navy down off its hanger and held it open for him, and he turned round and put his arms into it like a man being helped into his coat at a good restaurant. She came round the front and brushed the left shoulder with the side of her hand, twice, though there was nothing on it." },
@@ -105,8 +105,8 @@ PART('four_seventeen', {
       { t: 'p', text: "Then she picked up the gold pen, slid his valet ticket out from under it, and put the pen straight again on the planner. She tucked the ticket into his breast pocket, behind the square. “I said it was going upstairs,” she said. “I never said it was *staying.*”" }
     ] },
     { t: 'if', cond: "f.s4e9Door !== 'valet'", then: [
-      { t: 'p', text: "Then she opened her evening bag, took out a small paper ticket, and tucked it into his breast pocket behind the square. He looked down at it. It was his. He had not known it was gone." },
-      { t: 'p', text: "“I had it by the salad,” Whitney said. “Insurance. You never felt a thing.”" }
+      { t: 'p', text: "Then she opened her evening bag, took out a small paper ticket, and tucked it into his breast pocket behind the square. He looked down at it. It was the ticket she had taken off the valet at six, to mind, and he had forgotten she had it." },
+      { t: 'p', text: "“I said I’d mind it,” Whitney said. “I never said for how long. Insurance.”" }
     ] },
     { t: 'p', text: "He laughed. She looked pleased with herself, and opened the door." },
     { t: 'p', text: "“Drive careful, Wes,” she said. And as it was closing, through the last of the gap, pleasantly: “Tell your mother I liked the car.”" },

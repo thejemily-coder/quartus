@@ -85,7 +85,7 @@ PART('trade_me', {
     { t: 'p', text: "He thought once of a bar in March and a different song, and of her laughing through all of it. She was not laughing now." },
     { t: 'p', text: "He knew the tune. Everyone did; his mother played the record at Christmas. He knew about how much of it was left, and he felt each phrase go by. Her eyes stayed where they were. Once her lashes came down, slowly, and went up again, and that was all the moving either of them did that was not the waltz." },
     { t: 'p', text: "He would have given a great deal for the band to play it twice." },
-    { t: 'p', text: "It was a short song. The piano came down the last phrase and stopped, and the brushes made one more circle on the snare and lifted." },
+    { t: 'p', text: "The piano came down the last phrase and stopped, and the brushes made one more circle on the snare and lifted." },
     { t: 'p', text: "They were still standing in the frame. Her hand was still in his. For the length of one more bar, which the band did not play, neither of them let go. He felt her fingers close a little, as if on the next step. There was no next step, and they stopped." },
     { t: 'p', text: "Then her hand was her own again. She took the other off his shoulder. People were clapping for the band, politely, with their fingertips." },
     { t: 'p', text: "“Thank you, Kincaid,” Caroline said." },
@@ -95,8 +95,8 @@ PART('trade_me', {
     { t: 'p', text: "“She makes everybody look good, doesn’t she?” Reid was flushed and happy, and he had his arm round Caroline’s shoulders already. “It’s unfair. I’ve been saying it for years. Brother K, you looked like you knew what you were doing out there for a second.”" },
     { t: 'p', text: "“For a second,” Wes said." },
     { t: 'p', text: "Reid laughed and kissed the top of Caroline’s head. Caroline stood under it. She was looking at the floor, at the bare parquet a yard away where the two of them had been standing when the music stopped." },
-    { t: 'p', text: "Whitney took Wes’s arm and looked up at him from under her lashes. She did not say anything else, and she did not need to. She had the look of a girl who had bet on a horse and watched it come in." },
-    { t: 'p', text: "He tested it, on the way back to the table, as he had got in the habit of testing things. He did not want her any more than he had on Thursday. There was no more room for it. What had changed was that he had now held the thing he wanted, at arm’s length, for two minutes and a half, in public and by permission, and had given it back when the music stopped." }
+    { t: 'p', text: "Whitney took Wes’s arm and looked up at him from under her lashes. She did not say anything else, and she did not need to. She had the look of a girl whose seat had come good." },
+    { t: 'p', text: "On the way back to the table he tested the wanting, as he had got in the habit of testing it. It was no larger than it had been on Thursday; there was no more room for it. What had changed was that he had now held the thing he wanted, at arm’s length, for two minutes and a half, in public and by permission, and had given it back when the music stopped." }
   ],
   next: 'dont_wait_up'
 });
