@@ -79,5 +79,5 @@ PART('first_since', {
     { t: 'p', text: "She looked across the track at him for about as long as she had given him on a sidewalk on Monday. Then she caught up to her sister in four strides, took her by both shoulders from behind, and turned her a few degrees to the left, toward the podium and the noise. She said nothing." },
     { t: 'p', text: "Kelsey went where she was turned, still talking, with one shoe on. She never looked." }
   ],
-  next: 'the_pit'
+  next: 'long_lawn'
 });

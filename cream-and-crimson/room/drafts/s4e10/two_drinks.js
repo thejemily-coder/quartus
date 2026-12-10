@@ -11,6 +11,8 @@
 // NEVER: a kiss; a touch beyond the high five; "date"; Wes drunk; Ruth Ann tipsy as a joke; Caroline discussed between them; the rain
 // mentioned by either; "not yet"; Sully holding a beer; his interior skipping ahead to wanting to kiss her.
 // DEVIATION: the beat's "m13" here is a typo (m13 is usual_hour's call); no choice in this scene; s4e10Partner set to 'ruthann'.
+// SECOND PASS: the chair back under the maple at 9:10 (Teo); the half-sheet in his wallet; inside 'started to see it' the look back
+// along the week (shoes Tue, the step Wed, the cushion Fri, 'I saw, and did not ask') and Dobrowski asleep in the chair.
 // Flags: beerPong, raOne, raSeen, s4e10Partner. Stats: ruthann.bond +1 (cap 25).
 PART('two_drinks', {
   title: "It Is One",
@@ -33,8 +35,9 @@ PART('two_drinks', {
     { t: 'p', text: "“I read it. It’s a good rule. Go round the back and have two, and I’ll be the one countin’.” He took the chair, and a seed out of his pocket, and looked across the street at Zeta the way he looked at weather. “Two, Catcher. I can count to two.”" },
     { t: 'card', kind: 'location', text: "The back yard · 9:10 PM" },
     { t: 'p', text: "Teo had strung the lights himself on Thursday, from the porch roof to the maple to the garage in three loose swags, and two of the bulbs were a different color, which Teo felt was character. A second-floor window had “Nothin’ on You” coming out of it for probably the fifth time since dark. The table was a door on two sawhorses. The yard smelled of cut grass and warm beer and somebody’s charcoal next door." },
+    { t: 'p', text: "The chair was back under the maple. It had spent the storm on the back porch, and somebody had wiped the arms down with a dish towel and set it out again, facing the yard. It was dry, and it was empty. Teo reported, in passing, that he had defended it from two freshmen, and that one of them had cried." },
     { t: 'p', text: "Ruth Ann was standing by the garage, alone, with her hands folded in front of her, watching the table as if it were a procedure she would later be tested on." },
-    { t: 'p', text: "She had come because he had asked her. He had asked at the stadium gate after the finish, with the crowd going out past them in ponchos, and she had considered it, and then Caroline, already on Reid’s arm and turning toward the lot, had said over her shoulder, within his hearing, “Go, Ruth Ann. Keep him company until I get there.” Ruth Ann had taken that as a ruling. She had gone back to Read and changed. She was in a dry dress, dark green, to the knee, and the pale cream cardigan, and the flat brown shoes, and her hair was pinned again, every pin accounted for." },
+    { t: 'p', text: "She had come because he had asked her. He had asked at the stadium gate after the finish, with the crowd going out past them in ponchos and a half-sheet of notebook paper folded in his wallet, and she had considered it, and then Caroline, already on Reid’s arm and turning toward the lot, had said over her shoulder, within his hearing, “Go, Ruth Ann. Keep him company until I get there.” Ruth Ann had taken that as a ruling. She had gone back to Read and changed. She was in a dry dress, dark green, to the knee, and the pale cream cardigan, and the flat brown shoes, and her hair was pinned again, every pin accounted for." },
     { t: 'p', text: "“Good evening, Wesley.”" },
     { t: 'p', text: "“You came.”" },
     { t: 'p', text: "“I said I would. I have never seen this game.” She looked at the table. “I have watched it for twenty minutes. I believe I understand it. I do not understand why.”" },
@@ -81,6 +84,9 @@ PART('two_drinks', {
     { t: 'set', fx: { flag: { raSeen: true } } },
     { t: 'p', text: "That was where he started to see it." },
     { t: 'p', text: "Not all at once. It came to him in pieces, the way you notice afterward that a room has been warm. He noticed that he had been looking at her hands, which were long and chapped across the knuckles from scrubbing in, and steady, and had not once all night needed anything to hold on to. He noticed that she had looked at him all night, and not at the gate, and not at the street, and not over his shoulder at anybody. He noticed that it was ten past eleven, and that he had not thought about the lit house across the street for an hour, and that the hour had been hers." },
+    { t: 'p', text: "Then he went back along the week, and she was in it. She was at the edge of every day of it. A pair of shoes, his, held in both hands on a lawn on Tuesday, squared, until he wanted them. A step she had made room on. A flat blue cushion on an aluminum bench, brought for somebody who would bring nothing. *I saw, and did not ask.* He had been handed each of those things, one a day, and he had said thanks and looked past every one of them at somebody else." },
+    { t: 'p', text: "He looked for the chair." },
+    { t: 'p', text: "Dobrowski was asleep in it. He had got up off the front-room couch at some point and come out under the maple, in his race jersey, and gone down again in the one good chair in the house, with his head back and a bag of peas on each knee. Wes did not know when. He had not seen it happen. Nobody had done that to him, either." },
     { t: 'p', text: "The week had been about somebody else. He saw it now because the somebody else was across the street. He did not dress it up as anything better." },
     { t: 'p', text: "The rest of Kelsey’s sentence came up with it: *some other girl, who doesn’t realize.* He looked at Ruth Ann, who had stood eighteen inches from his hand on her roommate’s face at four o’clock and seen the whole of it. She was sitting here at eleven." },
     { t: 'p', text: "She realized. Whatever she was doing, she was doing it with her eyes open. He did not know whether that made it better." },

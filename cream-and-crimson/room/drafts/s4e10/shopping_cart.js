@@ -9,6 +9,8 @@
 // further (ruthann.bond +1). Read: Caroline up; Ruth Ann a sentence behind. 12:41: #82, one line. Dani and Kelsey's coffee: one sentence.
 // NEVER: Piper's question; Piper sorry/hurt; Wes explaining Piper; Caroline asking about the fountain; his interior on Ruth Ann; Dani on page;
 // "Wes" from her. Flags: piperCart, s4e10Piper. Stats: caroline.jealous +1, ruthann.bond +1, calls.count +1 (82).
+// SECOND PASS: two riders out of bed; his door shift ended at ten; the ladder (Teo's lights; Ruth Ann watched him hold it); Thu rung a block
+// past the lawn ('The desk says that it noticed'; the third ask: 'Three. The desk is obliged. It will name the place.').
 PART('shopping_cart', {
   title: "Mailbox",
   location: "Jordan Avenue · the Sig Theta lawn",
@@ -17,7 +19,7 @@ PART('shopping_cart', {
   heat: 1,
   blocks: [
     { t: 'p', text: "The night before the women’s race, every lawn on Jordan was a party. Somebody had a grill going on a porch roof. Somebody else had a couch on the sidewalk and four people on it, watching the street as if it were television. A kiddie pool on one lawn had a boy in it in a suit and tie, holding a beer above the water with great care. The air smelled of charcoal and cut grass and the beginning of something." },
-    { t: 'p', text: "They walked down the middle of it: Ruth Ann on the outside, Caroline in the middle, Wes on the lawns. It was the third night. He had started to think of it as a thing the week did, like the weather. Caroline and Ruth Ann had come to the porch at ten. Ruth Ann had stood at the rail for half an hour watching Lambda Nu’s four riders argue about tire pressure on the front walk, and had asked Dobrowski one question about his knees that made him go quiet and then thank her." },
+    { t: 'p', text: "They walked down the middle of it: Ruth Ann on the outside, Caroline in the middle, Wes on the lawns. It was the third night. He had started to think of it as a thing the week did, like the weather. Caroline and Ruth Ann had come to the porch at ten. His door shift had ended at ten, and they had found him round the back holding a ladder, with Teo at the top of it stringing lights out to the maple. Ruth Ann had stood and watched him hold it until Teo came down. She had said nothing about it. After that she had stood at the rail for half an hour watching two of Lambda Nu’s riders, who had been sent to bed at seven and had not stayed there, argue about tire pressure on the front walk. One of them was Dobrowski, and she had asked him one question about his knees that made him go quiet and then thank her." },
     { t: 'p', text: "Caroline was in the middle of the Liverpool and Manchester again, because Ruth Ann had asked what had happened to the man who was run over, and Caroline had been waiting since Tuesday to be asked." },
     { t: 'p', text: "“They put him on the engine and drove him fifteen miles to a vicar’s house at thirty-six miles an hour. It was the fastest any human being had ever traveled, and he was in no condition to enjoy it. He died that evening. They opened the railway anyway, the same afternoon, because the Duke had come all that—”" },
     { t: 'p', text: "“And they’re *off*!” somebody shouted, up ahead, in a voice that had swallowed a loudspeaker." },
@@ -73,6 +75,14 @@ PART('shopping_cart', {
     { t: 'p', text: "“I am sorry,” she said. “It was a very straight line.”" },
     { t: 'p', text: "He did not think about it any further than that. Caroline had taken up the railway again, and was walking, and he went with her." },
     { t: 'if', cond: "(s['ruthann.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'ruthann.bond': 1 } } } ] },
+    { t: 'p', text: "A block on she set the railway down, in the middle of the Duke of Wellington." },
+    { t: 'p', text: "“You were offered a seat in that vehicle,” she said, “and declined it.” She did not turn her head to say it. “The desk does not say that it was pleased. The desk says that it noticed, and that you may do your own arithmetic.”" },
+    { t: 'p', text: "“I’m pretty good at arithmetic.”" },
+    { t: 'p', text: "“So I was informed on Tuesday. Five Republicans were standing near it.”" },
+    { t: 'p', text: "He had done the sum already. It came out the same each time, and he walked the next ten yards on it." },
+    { t: 'p', text: "“Then here’s the third time,” he said. “Please. Would the desk sign something of mine.”" },
+    { t: 'p', text: "“Three.” She counted it as Lincoln would have, and was pleased with it. “The desk is obliged. It will name the place.”" },
+    { t: 'p', text: "Then she took the Duke up again where she had left him. On the curb side Ruth Ann had not finished with the mailbox, and wished to know whether it had been a federal one." },
     { t: 'card', kind: 'location', text: "Read Center · 11:25 PM" },
     { t: 'p', text: "At the side door Caroline had her card out first, as she did every night. “Good night, Kincaid.” She went up." },
     { t: 'p', text: "Ruth Ann was one sentence behind, as she was every night. Tonight it was about the mailbox, and whether the Postal Service would be informed, and whether anyone would be fined, and if so, whom. She thought the cart." },

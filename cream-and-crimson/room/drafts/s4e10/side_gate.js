@@ -8,6 +8,7 @@
 // NEVER: a jealous or cutting line; "Wes"; her explaining; Reid named by her; a touch; her leaving alone; Wes naming the difference;
 // Ruth Ann apologizing or retreating. No aftermath sentence (behavior only). Her interior is never written.
 // Flags: sideGate, carolineCooler, s4e10Gate. Stats: caroline.jealous +1 (cap 25).
+// SECOND PASS: the chair (Dobrowski asleep in it; she saw it from the gate); the pencil that was going to sign the half-sheet (in his wallet; stays).
 PART('side_gate', {
   title: "A Yard",
   location: "Phi Lambda Nu · the back yard",
@@ -44,7 +45,7 @@ PART('side_gate', {
     { t: 'p', text: "“Kincaid. Ruth Ann. Who is winning.”" },
     { t: 'p', text: "“We are,” Ruth Ann said. “Twice. We have retired.”" },
     { t: 'p', text: "“Undefeated. Then I’ve arrived in time for the memoirs.”" },
-    { t: 'p', text: "It was a picnic bench, eight feet long. Ruth Ann sat in the middle of it. Wes was on her left. Caroline sat down at the far end, on Ruth Ann’s right, and arranged the coat. That left a yard of air between herself and anybody. It was the old rule, from the fall. Nobody had kept it since March. Every day this week she had sat down nearer to him than the day before. Tonight she sat as she would have sat in a pew. She had the water bottle in both hands in her lap." },
+    { t: 'p', text: "It was a picnic bench, eight feet long. Ruth Ann sat in the middle of it. Wes was on her left. Caroline sat down at the far end, on Ruth Ann’s right, and arranged the coat. That left a yard of air between herself and anybody. It was the old rule, from the fall. Nobody had kept it since March. Every day this week she had sat down nearer to him than the day before. Tonight she sat as she would have sat in a pew. She had the water bottle in both hands in her lap. The chair he had held for her since Friday was behind her, under the maple, with Dobrowski asleep in it. She would have seen that from the gate as well." },
     { t: 'set', fx: { flag: { carolineCooler: true } } },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
     { t: 'p', text: "The “Kincaid” had been the public one. It had every letter and no weather. He had heard the other all week. He had not known there were two until he heard this one again." },
@@ -55,7 +56,7 @@ PART('side_gate', {
     { t: 'p', text: "“So the reward for accuracy is that someone else is made to drink,” Caroline said. “That is the first argument for a sound education I’ve heard on this street.” She said it to Ruth Ann. Ruth Ann laughed again. Caroline smiled at her, and the smile was real. Then she looked at the table. She did not look at him at any point while she was being funny. She had not once been funny this week without looking to see whether it had landed." },
     { t: 'p', text: "Teo was re-racking. He had filled both ends with water this time, on the risk manager’s standing order, and he wanted a rematch. He held a ball out to Caroline across the yard." },
     { t: 'p', text: "“No. Thank you, Mr. Villarreal. The desk will keep the count.”" },
-    { t: 'p', text: "She kept it. She took a race program out of her coat pocket, wrinkled from the afternoon. She turned it to the blank back and produced the pencil. Wes and Ruth Ann played Sully and Teo one more time and won it. Caroline sat on the end of the bench with her ankles crossed and made a mark for every cup, in two columns under two headings. She called the score when asked, and she was never wrong. She said “Well thrown” to Ruth Ann twice. She told Sully that his form was sound and his luck was not. Sully was delighted and repeated it to the yard. It was the politest thing Wes had ever seen. He could not have said what was wrong with it." },
+    { t: 'p', text: "She kept it. She took a race program out of her coat pocket, wrinkled from the afternoon. She turned it to the blank back and produced the pencil. It was the one from the bleachers, the one that had been going to sign a half-sheet. The half-sheet was in his wallet. He left it there. Wes and Ruth Ann played Sully and Teo one more time and won it. Caroline sat on the end of the bench with her ankles crossed and made a mark for every cup, in two columns under two headings. She called the score when asked, and she was never wrong. She said “Well thrown” to Ruth Ann twice. She told Sully that his form was sound and his luck was not. Sully was delighted and repeated it to the yard. It was the politest thing Wes had ever seen. He could not have said what was wrong with it." },
     { t: 'p', text: "He came back and sat down between throws." },
     { t: 'p', text: "“How was the thing?” he said. “At Zeta.”" },
     { t: 'p', text: "“Loud. Well attended.”" },

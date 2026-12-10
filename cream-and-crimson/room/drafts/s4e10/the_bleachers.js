@@ -8,6 +8,8 @@
 // the bleachers (first_since's last image). AFTERMATH (assigned): the shouting; shame, not argument; he cannot go and apologize
 // because going over would be for him. NEVER: Kelsey seeing him (first_since owns it); a real rider's name; Friday's weather; a "Wes".
 // Flags: teterWon, bleacherKnee, s4e10Teter. Stats: calls.count +1 (83).
+// SECOND PASS: Ruth Ann's cushion, brought for him ('I was raised on benches.'; 'He was told.'); after the plan lines: 'Bring the half-sheet.'
+// and one sentence of his anticipation. Plan lines and calls.count untouched.
 PART('the_bleachers', {
   title: "A Lap",
   location: "Bill Armstrong Stadium · the east bleachers",
@@ -20,6 +22,10 @@ PART('the_bleachers', {
       { from: 'wes', text: "70.", time: 'Fri 7:31 AM' }
     ] },
     { t: 'p', text: "The women went off at four o’clock with a sound he had not expected, a long soft tearing, like a zipper the size of a stadium. Thirty-three bikes came round the first turn in a pack, close enough to touch wheels, and the cinders went up behind them in a low red haze and hung there. The pits ran down the front stretch, thirty-three of them, each with its crew crouched at the line. The east bleachers were aluminum and full, and every time the pack came by the whole row felt it in the seat." },
+    { t: 'p', text: "He was sitting on the flat blue cushion. Ruth Ann had carried it from Read under her arm, and had held it out to him across Caroline before he could sit down." },
+    { t: 'p', text: "“Caroline said that you would bring nothing,” she had said. “I do not need it. I was raised on benches.”" },
+    { t: 'p', text: "“He was told,” Caroline had said, to the program." },
+    { t: 'p', text: "He had taken it. Lincoln had ruled the cushion a member, Ruth Ann said, and a member could be lent." },
     { t: 'p', text: "Ruth Ann had never seen a race of any kind. She had told them so at the gate, as she might have told them her blood type. She sat on the far side of Caroline with her hands folded on her knees and watched it with total attention, as if she expected to be examined on it." },
     { t: 'p', text: "By lap twenty she had worked out the exchanges. By lap thirty she was watching nothing else." },
     { t: 'p', text: "“That one,” she said, and lifted one finger, as rider after rider came off a bike in the pits and another went on. “The girl in green. She has hurt her knee and she is not telling them.”" },
@@ -48,6 +54,8 @@ PART('the_bleachers', {
     { t: 'p', text: "“Tomorrow is another matter,” she said, to the program. “Zeta will want me until the tent has been sufficiently admired. After that I am crossing the street, Kincaid. To your yard. I should like a chair, and I should like it to be a good one.”" },
     { t: 'p', text: "“I’ll hold one.”" },
     { t: 'p', text: "“See that you do. I shall be late, and I shall not be sorry, and you will be pleased to see me regardless.” She made another tick, though nothing on the track had earned it." },
+    { t: 'p', text: "“Bring the half-sheet,” she said. “I owe a signature, and I pay in a good chair.”" },
+    { t: 'p', text: "The pack went round twice after that and he did not see it. He was a day ahead, in a back yard, going through the chairs in his house for one that was good enough." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "Teter stayed out front for most of the afternoon. With six laps left there was a tangle behind the leader, two bikes down in the far turn among the teams chasing her and a third going over them, and the yellow flag came out, and the whole stadium made one sound and then held still. Both girls got up. Then it was the last lap, and Teter came round under the checkered flag in front, for the first time since 2005, and Teter’s corner of the stands came apart." },
     { t: 'set', fx: { flag: { teterWon: true } } },

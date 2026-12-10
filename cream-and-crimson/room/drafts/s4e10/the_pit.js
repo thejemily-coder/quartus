@@ -10,6 +10,7 @@
 // NEVER: a crash; an injury; Sully drinking, holding a drink, or wanting more than he says; Lambda Nu's position; Caroline; the
 // joke answered with a number; Strickland baited further; the hearing named by Reid. Flags: reidSuccession, strickTent, sullyPit,
 // s4e10Reid. Stats: sully.bond +1.
+// SECOND PASS: the Friday prologue (Jordan, the milk crates, call #83) moved to long_lawn; the scene opens Sat 5:16 AM; one line of (C).
 PART('the_pit', {
   title: "Seventy-One",
   location: "The grass lot · Bill Armstrong Stadium, Lambda Nu’s pit",
@@ -17,15 +18,6 @@ PART('the_pit', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'card', kind: 'time', text: "FRIDAY · 10:15 PM · JORDAN AVENUE" },
-    { t: 'p', text: "Friday night Jordan was one long lawn. The women had raced, and every house with a team in it was toasting its team, and every house without one was toasting somebody else’s. Somebody near Seventh had built a podium out of three milk crates and was letting anyone stand on it who could name a rider from any year but this one. Nobody could. They stood on it anyway, and were cheered." },
-    { t: 'p', text: "Caroline was at the dinner. Ruth Ann had come to the porch at ten all the same, by herself, as though it were on a schedule, and said she had been told this was the last night before the dangerous one and would like to see it. So he walked her down Jordan and back. She watched the milk crates with deep suspicion. When a girl in a race T-shirt hugged her by mistake she stood quite still and let it happen, and then said “Congratulations” correctly to the girl’s back." },
-    { t: 'p', text: "“You’re a natural,” he said." },
-    { t: 'p', text: "“I am a guest. Guests are hugged.” She walked a little way with her hands folded. “You watched the fence a long time today. At the end.”" },
-    { t: 'p', text: "“Yeah.”" },
-    { t: 'p', text: "“I did not ask why. I am not asking now.” She looked straight ahead. “I wanted you to know that I saw, and did not ask.”" },
-    { t: 'p', text: "He left her at the side door of Read at eleven. “Good night, Wesley,” she said, and went up, and he walked home along the lawns without thinking about it once." },
-    { t: 'p', text: "The call came a little before midnight, from a corridor in a restaurant, with plates going by behind her. Reid’s father had ordered for the table and been wrong about the fish. She had heard that Teter won, she said, which he knew she had seen. She was tired and did not pretend otherwise. Before she rang off she said, “Tomorrow, Kincaid,” as though it were an appointment, and he said tomorrow back." },
     { t: 'card', kind: 'time', text: "SATURDAY · 5:16 AM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "71.", time: 'Sat 5:15 AM' },
@@ -33,6 +25,7 @@ PART('the_pit', {
     ] },
     { t: 'p', text: "He had sent it back inside the minute, from under the blanket, and then lain there looking at what he had typed. He had added words to the number before: proud, once; *I can see you,* a week ago Friday. He had not decided to now. His thumb had simply gone on after the period, because today was the day it would cost something, and Sully would know that, and would know that Wes knew." },
     { t: 'p', text: "Sully did not answer it. On a day like this one he would not." },
+    { t: 'p', text: "It was Saturday. There was a chair under a maple." },
     { t: 'card', kind: 'time', text: "12:50 PM · THE LOT" },
     { t: 'p', text: "The air was gray and warm and heavy, like a towel just out of the washer. It had been the warmest April anybody could remember and the sky had decided to make a point about it. The grass lot west of the stadium was a city of tailgates: pickups with their gates down, grills, flags, a couch somebody had carried from a house on Tenth Street, a kiddie pool full of ice and cans with a boy lying in it fully clothed. Everybody was already loud. It was not one o’clock." },
     { t: 'p', text: "Zeta’s tent was in the middle of it, because of course it was. It was white and enormous, a wedding tent with the sides rolled up, and it took up the space of three trucks. There were round tables inside with cloths on them. There was a bar with a man behind it in a vest. And from the peak of the tent, on a chain, run off a generator that was hammering away behind a hedge, there hung a chandelier." },

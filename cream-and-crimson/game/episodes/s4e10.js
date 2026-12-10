@@ -1911,11 +1911,115 @@ CC.registerEpisode({
   },
   "the_face": {
    "title": "Half a Second",
-   "location": "Jordan Avenue · the Lambda Nu porch, then north",
-   "time": "Mon Apr 19, 2010 · 11:32 PM",
+   "location": "Phi Lambda Nu · the porch, then Jordan Avenue north",
+   "time": "Mon Apr 19, 2010 · 10:20 PM",
    "pov": "wes",
    "heat": 3,
    "blocks": [
+    {
+     "t": "p",
+     "text": "It was the first night of race week, and the house had a speaker in the front window and the riders’ bikes upside down on the lawn and forty men toasting four of them out of the cooler. Wes had been standing in the middle of it since half past nine, with a cup he did not drink from."
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "partyWeek": true
+      }
+     }
+    },
+    {
+     "t": "p",
+     "text": "Rhett was on the porch steps in the silk robe, blessing the bicycles. He had a sprig off the hedge and a red cup, and he went along the row of them shaking beer over the spokes like a bishop."
+    },
+    {
+     "t": "p",
+     "text": "“Bless this one, darlings. It has one gear and no opinions. Bless this one, which Raman has not let out of his sight since March. And bless Raman, who ought to blink.”"
+    },
+    {
+     "t": "p",
+     "text": "Dev Raman, on the grass, blinked. The porch cheered him for it."
+    },
+    {
+     "t": "p",
+     "text": "Altman and Faircloth had the swing, and a toast."
+    },
+    {
+     "t": "p",
+     "text": "“To the back of the grid—”"
+    },
+    {
+     "t": "p",
+     "text": "“—where nobody can see what we’re—”"
+    },
+    {
+     "t": "p",
+     "text": "“—doing. Yeah. To that.”"
+    },
+    {
+     "t": "p",
+     "text": "Forty cups went up. His went up a second after them and came down as full as it had gone."
+    },
+    {
+     "t": "p",
+     "text": "The screen door banged, and Teo came out with a plate in a dish towel. It had been in the oven since six with foil over it. He set it on the rail at Wes’s elbow and took the foil off and laid a fork across it."
+    },
+    {
+     "t": "p",
+     "text": "“Kincaid,” he said. That was all he said. He stood there and looked at the lawn, and the bicycles, and Rhett, and he went on standing there until Wes had picked up the fork and eaten some of it. It was pork chops and rice. Then he folded the dish towel and went back in."
+    },
+    {
+     "t": "p",
+     "text": "Across the porch Sully had the far post and a Coke with a lime in it. He found Wes over thirty heads and lifted the glass an inch. He did not say a number. Wes lifted the cup back. Sully went on watching Rhett."
+    },
+    {
+     "t": "p",
+     "text": "“Kincaid!” That was the swing. “*Kincaid!* Risk manager!”"
+    },
+    {
+     "t": "p",
+     "text": "Altman was holding up a can of beer, unopened, like an exhibit."
+    },
+    {
+     "t": "p",
+     "text": "“Ruling. One beer. One. Split—”"
+    },
+    {
+     "t": "p",
+     "text": "“—two ways. It’s Monday. The race is—”"
+    },
+    {
+     "t": "p",
+     "text": "“—Saturday. That’s five days.”"
+    },
+    {
+     "t": "p",
+     "text": "Dobrowski was on the top step with the rulebook on his knee. He did not look up from it. “Don’t ask me. Ask him. It’s what we voted for.”"
+    },
+    {
+     "t": "p",
+     "text": "The porch turned round to hear it. It was the first thing the house had asked him in the job, and they had made it an easy one on purpose. He could see the joke lying there to be picked up. He had nothing to pick it up with."
+    },
+    {
+     "t": "p",
+     "text": "“Water,” he said. “Until Saturday.”"
+    },
+    {
+     "t": "p",
+     "text": "It came out as flat as a posted sign. They booed him, all forty of them, fondly, and Altman put the can back in the cooler. On any other night he would have taken a bow."
+    },
+    {
+     "t": "p",
+     "text": "Tack came along the rail in the blue cap. He took the cup out of Wes’s hand and set it on the rail, and put a bottle of water where it had been."
+    },
+    {
+     "t": "p",
+     "text": "“They got them tires at ninety pounds,” he said. “I’d run eighty-five. Nobody asked me.” He spat a seed over the rail. He stayed a minute longer, saying nothing else, and then he went down to see about the tires."
+    },
+    {
+     "t": "p",
+     "text": "Nobody had said one word to him about the morning, which was how he knew they had all heard it, and he had never been so alone at a party."
+    },
     {
      "t": "phone",
      "app": "sms",
@@ -1930,8 +2034,13 @@ CC.registerEpisode({
      ]
     },
     {
+     "t": "card",
+     "kind": "time",
+     "text": "11:30 PM"
+    },
+    {
      "t": "p",
-     "text": "She was on the bottom step when he came out. She had the camel coat over her arm, because the night was mild enough to carry it, and nothing else in her hands. The Kappa seat was empty behind her. Behind that the porch was still going. It was the first night of race week, and the house had a speaker in the front window and the riders’ bikes upside down on the lawn and forty men toasting four of them out of the cooler. Somebody on the swing had shouted his name twice. He had stood in the middle of it for an hour with a cup he did not drink from. Nobody had said one word to him about the morning, which was how he knew they had all heard it, and he had never been so alone at a party."
+     "text": "She was on the bottom step when he came out. She had the camel coat over her arm, because the night was mild enough to carry it, and nothing else in her hands. The Kappa seat was empty behind her. Behind that the porch was still going."
     },
     {
      "t": "p",
@@ -2684,6 +2793,18 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "“She has also sent a question. The desk put it to you earlier tonight on its own account. This one is hers. I am to ask whether you have eaten, and I am to report the answer to her and not to the desk. I told her those were one office. She says they are not.”"
+    },
+    {
+     "t": "p",
+     "text": "“Some of a plate. Teo stood there till I did.”"
+    },
+    {
+     "t": "p",
+     "text": "“I shall report it verbatim. She will know if I improve it.”"
+    },
+    {
+     "t": "p",
      "text": "“I’ve got one,” he said. “The binder. Colin’s risk plan. It’s mine now. They voted Sunday. I’m risk manager.”"
     },
     {
@@ -3112,7 +3233,7 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "time",
-     "text": "10:50 PM"
+     "text": "10:30 PM"
     },
     {
      "t": "p",
@@ -3155,7 +3276,7 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "location",
-     "text": "Jordan Avenue · 10:55 PM"
+     "text": "Jordan Avenue · 10:35 PM"
     },
     {
      "t": "p",
@@ -3191,7 +3312,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The man with the locomotive,” Wes said, when they were past."
+     "text": "“The man with the locomotive,” Wes said, when he had gone."
     },
     {
      "t": "p",
@@ -3204,6 +3325,102 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“Then it would be somewhere improving,” she said, and walked on a little ahead of them, pleased with herself."
+    },
+    {
+     "t": "p",
+     "text": "He took the half-sheet out of his back pocket. It was the one from under the table, with her item on it and his line beneath."
+    },
+    {
+     "t": "p",
+     "text": "“Then please,” he said, to her back. “Would the desk sign this.”"
+    },
+    {
+     "t": "p",
+     "text": "She stopped and came round. She looked at the half-sheet in his hand, and then at him, under somebody else’s porch light, with Ruth Ann standing by and a lawn full of strangers in their socks."
+    },
+    {
+     "t": "p",
+     "text": "“That is once,” Caroline said. “It was very nicely done. I should like to see how you do it the second time.”"
+    },
+    {
+     "t": "p",
+     "text": "He put the half-sheet away. She watched it go into the pocket."
+    },
+    {
+     "t": "p",
+     "text": "The boy with the T-shirt was back at the curb before any of them had moved. The last heat was a team short, he said. Also the porch had ruled that a judge who signed things had to come up and judge. He looked at Wes’s feet."
+    },
+    {
+     "t": "p",
+     "text": "“You run. Shoes off. House rules.”"
+    },
+    {
+     "t": "p",
+     "text": "“I have a watch,” Caroline said. It was not a refusal. She went up the walk to the porch steps with the Hobsbawm as if she had been sent for, and the porch made room at the top."
+    },
+    {
+     "t": "p",
+     "text": "Wes sat down on the curb and unlaced his shoes. When he looked up, Ruth Ann had put the thermos down on the grass and was holding out both hands. He gave them to her. She set them heel to heel and held them in front of her in both hands, squarely, as she might have held something that belonged to a patient."
+    },
+    {
+     "t": "p",
+     "text": "“We need a catch,” the boy told her. “You stand at the tape. He brings you the chair. You can’t come over the line for it.”"
+    },
+    {
+     "t": "p",
+     "text": "“I know what an exchange is,” Ruth Ann said. “I have a drawing.”"
+    },
+    {
+     "t": "p",
+     "text": "She went and stood behind the duct tape with his shoes, and set her feet."
+    },
+    {
+     "t": "p",
+     "text": "Sully and Teo were on that porch rail with a two-liter of Coke between them, which settled where they had gone after dinner. Sully saw who was lining up, and stood."
+    },
+    {
+     "t": "p",
+     "text": "“*Carmel!*” he roared. “*Knees!*”"
+    },
+    {
+     "t": "p",
+     "text": "Somebody dropped a hand. Wes ran. The lawn was forty feet long and felt like more. He went down it in his socks with an aluminum lawn chair held out in front of him, like a man returning it to a store, and the grass was slicker than it looked. Ruth Ann stood exactly where she had been put. She did not come forward to meet him, and she did not lean away. She shifted both shoes into her left hand. When the chair arrived she took it by the arm with her right and set it down on its four legs, on her own side of the tape. Her back foot had not moved."
+    },
+    {
+     "t": "p",
+     "text": "He had no such luck. He went past the chair and past her, over the tape, and three more steps into a bed of somebody’s tulips before his socks found anything to hold."
+    },
+    {
+     "t": "p",
+     "text": "The porch booed. It had booed every handoff, and it booed this one with real feeling."
+    },
+    {
+     "t": "p",
+     "text": "Caroline stood at the top of the steps with her wrist turned to the porch light."
+    },
+    {
+     "t": "p",
+     "text": "“The desk has Mr. Kincaid at eleven seconds,” she said, to the porch, in the voice she kept for rulings. “The desk was being kind.”"
+    },
+    {
+     "t": "p",
+     "text": "They cheered that. She went on looking at him over the watch, across a lawn of people she did not know, and was in no hurry to stop."
+    },
+    {
+     "t": "p",
+     "text": "He came back out of the tulips. Ruth Ann handed him his shoes, the left and then the right. She waited until he had one of them on and nobody else was near."
+    },
+    {
+     "t": "p",
+     "text": "“You came at me faster than the chair did,” she said. “I caught the chair. I thought you would manage.”"
+    },
+    {
+     "t": "p",
+     "text": "He was tying the second shoe before he heard that it was a joke. By then she had picked up the thermos, and Caroline was coming down the walk."
+    },
+    {
+     "t": "p",
+     "text": "They went on down Jordan as they had been, three abreast."
     },
     {
      "t": "p",
@@ -3270,7 +3487,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "So it had got that far. A guy with a coffee had stopped on the steps, and two girls had turned round, and by one o’clock Teo had texted. Now it was on a website, lower-case, with no name on it. It was not even unfair. He had stood on limestone in front of fifty people and done the one thing he had always said he did not do, and the internet had simply noticed."
+     "text": "So it had got that far. A guy with a coffee had stopped on the steps, and two girls had turned round, and by one o’clock Teo had texted. Now it was on a website, lower-case, with no name on it. It was not even unfair. He had stood on limestone in front of whoever had been on those steps and done the one thing he had always said he did not do, and the internet had simply noticed."
     },
     {
      "t": "choice",
@@ -3813,15 +4030,120 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "location",
+     "text": "PHI LAMBDA NU · 10:05 PM"
+    },
+    {
+     "t": "p",
+     "text": "The riders’ rollers were on the porch that night, and the riders were not allowed on them. Dobrowski had ruled that nobody who was racing on Saturday would fall off anything before Saturday. So the brothers rode them instead, one at a time, with no hands, on a pledge’s ten-speed, for an audience of thirty. Nobody had lasted ten seconds. Sully sat on the rail with a Coke with a lime in it and Tack’s stopwatch, timing the falls. Tack stood beside him with a pocket of seeds and did not ask for it back."
+    },
+    {
+     "t": "p",
+     "text": "Caroline and Ruth Ann had come up the walk at ten. Caroline had come from wherever the Range Rover had taken her, with her color back, and she had gone to the Kappa seat as a person goes to her own pew. Rhett had drawn up a chair beside it in the silk robe, with the legal pad, and was reading her the tab."
+    },
+    {
+     "t": "p",
+     "text": "“Item. The thirtieth of March. One glass of water, with ice, requested with the words *if it is no trouble.* It was trouble, darling. Item. One cushion, moved.”"
+    },
+    {
+     "t": "p",
+     "text": "“I dispute the cushion.”"
+    },
+    {
+     "t": "p",
+     "text": "“Noted, and overruled.”"
+    },
+    {
+     "t": "p",
+     "text": "Wes was at the post at the top of the steps, with a flat of bottled water in his arms that he had carried up from the walk and not yet found a place for."
+    },
+    {
+     "t": "p",
+     "text": "Teo got on the rollers with his arms out, like a man on a wire. He got the wheels humming. Then he took his eyes off the front one to see who was watching, and the bicycle went left, off the drums and off the end of the porch, and into the hedge with him on it."
+    },
+    {
+     "t": "p",
+     "text": "The porch stood up."
+    },
+    {
+     "t": "p",
+     "text": "“Four-two,” Sully said, to the stopwatch. “*Four-two.* That’s the house record. He’s got the record.”"
+    },
+    {
+     "t": "p",
+     "text": "Teo’s arm came up out of the hedge with the thumb raised."
+    },
+    {
+     "t": "p",
+     "text": "“Kincaid.” Caroline had not raised her voice. The Kappa seat was not far from the post, and she did not need to. “I am told I slept eleven minutes this afternoon. Who timed it?”"
+    },
+    {
+     "t": "p",
+     "text": "“Me.”"
+    },
+    {
+     "t": "p",
+     "text": "“Naturally.” She said it to Rhett’s legal pad. Rhett had stopped reading. “I have had worse pillows, Kincaid. I have had very few better. Do not let it go to your shoulder.”"
+    },
+    {
+     "t": "p",
+     "text": "She said it on his own porch, in her ordinary voice, with thirty of his brothers in hearing. Somebody on the swing said *oh,* quietly, and Tack looked at him until he stopped."
+    },
+    {
+     "t": "p",
+     "text": "“Does the pillow get anything signed?” Wes said. He heard himself say it. “The desk made an offer last night. I’m asking nicely. Please.”"
+    },
+    {
+     "t": "p",
+     "text": "“Twice.” Now she looked at him, along the rail, and took her time over it. “Two is a coincidence. Mr. Zhou has ruled.”"
+    },
+    {
+     "t": "p",
+     "text": "“He ruled on three, too.”"
+    },
+    {
+     "t": "p",
+     "text": "“So he did,” Caroline said, and gave her attention back to Rhett. “You were at the cushion.”"
+    },
+    {
+     "t": "p",
+     "text": "Ruth Ann had not taken a chair. She had sat down on the top step, at the post, which was the one he was standing at, with her skirt tucked under her knees. She looked up at him, and at the flat of water."
+    },
+    {
+     "t": "p",
+     "text": "“I have been to this porch three times,” she said, “and you have not sat at it. You carry things.”"
+    },
+    {
+     "t": "p",
+     "text": "“Somebody has to.”"
+    },
+    {
+     "t": "p",
+     "text": "“There is room on the step.” She moved her hand six inches along the board, to show him where."
+    },
+    {
+     "t": "p",
+     "text": "He set the water down by the post, and sat. Caroline was above them in the Kappa seat, disputing an item from April. Ruth Ann was at his right elbow, with her hands round her knees. Out on the lawn two pledges were getting Teo out of the hedge a limb at a time."
+    },
+    {
+     "t": "p",
+     "text": "“Mr. Sullivan has timed the wrong part,” Ruth Ann said. She said it low, and it went no farther than him. “He was four seconds on the bicycle. He has been a good deal longer in the hedge. I would have timed the hedge.”"
+    },
+    {
+     "t": "p",
+     "text": "It took him a moment. Then he laughed, and she looked pleased, and went back to watching the rollers."
+    },
+    {
+     "t": "card",
+     "kind": "location",
      "text": "Jordan Avenue · 10:45 PM"
     },
     {
      "t": "p",
-     "text": "That night a house near Eighth had put a bicycle on its roof. Nobody on Jordan knew how. It stood up by the chimney with a work light on it, and the lawn below was full of people looking up at it and arguing about the method, and there was a keg on the porch, and a boy on a ladder whom a girl kept telling he was not going to be allowed to try."
+     "text": "He walked them down at a quarter to eleven. A house near Eighth had put a bicycle on its roof. Nobody on Jordan knew how. It stood up by the chimney with a work light on it, and the lawn below was full of people looking up at it and arguing about the method, and there was a keg on the porch, and a boy on a ladder whom a girl kept telling he was not going to be allowed to try."
     },
     {
      "t": "p",
-     "text": "Caroline and Ruth Ann had come to the porch at ten, Caroline from wherever the Range Rover had taken her, with her color back. They stopped on the curb to look up at the roof, the three of them, because everybody did."
+     "text": "They stopped on the curb to look up at the roof, the three of them, because everybody did."
     },
     {
      "t": "p",
@@ -4531,7 +4853,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They walked down the middle of it: Ruth Ann on the outside, Caroline in the middle, Wes on the lawns. It was the third night. He had started to think of it as a thing the week did, like the weather. Caroline and Ruth Ann had come to the porch at ten. Ruth Ann had stood at the rail for half an hour watching Lambda Nu’s four riders argue about tire pressure on the front walk, and had asked Dobrowski one question about his knees that made him go quiet and then thank her."
+     "text": "They walked down the middle of it: Ruth Ann on the outside, Caroline in the middle, Wes on the lawns. It was the third night. He had started to think of it as a thing the week did, like the weather. Caroline and Ruth Ann had come to the porch at ten. His door shift had ended at ten, and they had found him round the back holding a ladder, with Teo at the top of it stringing lights out to the maple. Ruth Ann had stood and watched him hold it until Teo came down. She had said nothing about it. After that she had stood at the rail for half an hour watching two of Lambda Nu’s riders, who had been sent to bed at seven and had not stayed there, argue about tire pressure on the front walk. One of them was Dobrowski, and she had asked him one question about his knees that made him go quiet and then thank her."
     },
     {
      "t": "p",
@@ -4763,6 +5085,38 @@ CC.registerEpisode({
      ]
     },
     {
+     "t": "p",
+     "text": "A block on she set the railway down, in the middle of the Duke of Wellington."
+    },
+    {
+     "t": "p",
+     "text": "“You were offered a seat in that vehicle,” she said, “and declined it.” She did not turn her head to say it. “The desk does not say that it was pleased. The desk says that it noticed, and that you may do your own arithmetic.”"
+    },
+    {
+     "t": "p",
+     "text": "“I’m pretty good at arithmetic.”"
+    },
+    {
+     "t": "p",
+     "text": "“So I was informed on Tuesday. Five Republicans were standing near it.”"
+    },
+    {
+     "t": "p",
+     "text": "He had done the sum already. It came out the same each time, and he walked the next ten yards on it."
+    },
+    {
+     "t": "p",
+     "text": "“Then here’s the third time,” he said. “Please. Would the desk sign something of mine.”"
+    },
+    {
+     "t": "p",
+     "text": "“Three.” She counted it as Lincoln would have, and was pleased with it. “The desk is obliged. It will name the place.”"
+    },
+    {
+     "t": "p",
+     "text": "Then she took the Duke up again where she had left him. On the curb side Ruth Ann had not finished with the mailbox, and wished to know whether it had been a federal one."
+    },
+    {
      "t": "card",
      "kind": "location",
      "text": "Read Center · 11:25 PM"
@@ -4831,6 +5185,22 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "The women went off at four o’clock with a sound he had not expected, a long soft tearing, like a zipper the size of a stadium. Thirty-three bikes came round the first turn in a pack, close enough to touch wheels, and the cinders went up behind them in a low red haze and hung there. The pits ran down the front stretch, thirty-three of them, each with its crew crouched at the line. The east bleachers were aluminum and full, and every time the pack came by the whole row felt it in the seat."
+    },
+    {
+     "t": "p",
+     "text": "He was sitting on the flat blue cushion. Ruth Ann had carried it from Read under her arm, and had held it out to him across Caroline before he could sit down."
+    },
+    {
+     "t": "p",
+     "text": "“Caroline said that you would bring nothing,” she had said. “I do not need it. I was raised on benches.”"
+    },
+    {
+     "t": "p",
+     "text": "“He was told,” Caroline had said, to the program."
+    },
+    {
+     "t": "p",
+     "text": "He had taken it. Lincoln had ruled the cushion a member, Ruth Ann said, and a member could be lent."
     },
     {
      "t": "p",
@@ -4947,6 +5317,14 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“See that you do. I shall be late, and I shall not be sorry, and you will be pleased to see me regardless.” She made another tick, though nothing on the track had earned it."
+    },
+    {
+     "t": "p",
+     "text": "“Bring the half-sheet,” she said. “I owe a signature, and I pay in a good chair.”"
+    },
+    {
+     "t": "p",
+     "text": "The pack went round twice after that and he did not see it. He was a day ahead, in a back yard, going through the chairs in his house for one that was good enough."
     },
     {
      "t": "set",
@@ -5321,19 +5699,63 @@ CC.registerEpisode({
      "text": "Kelsey went where she was turned, still talking, with one shoe on. She never looked."
     }
    ],
-   "next": "the_pit"
+   "next": "long_lawn"
   },
-  "the_pit": {
-   "title": "Seventy-One",
-   "location": "The grass lot · Bill Armstrong Stadium, Lambda Nu’s pit",
-   "time": "Sat Apr 24, 2010 · 12:50 PM",
+  "long_lawn": {
+   "title": "Reserved",
+   "location": "Phi Lambda Nu · the back yard, then Jordan Avenue",
+   "time": "Fri Apr 23, 2010 · 9:40 PM",
    "pov": "wes",
-   "heat": 0,
+   "heat": 1,
    "blocks": [
+    {
+     "t": "p",
+     "text": "There was one good chair in the house. It was wicker, with arms, and it had outlasted three couches in the front room because nobody had ever dared to stand on it. At twenty to ten on Friday night Wes carried it out through the kitchen and down the back steps, and set it under the maple, where Teo’s lights came across from the porch roof. He turned it a few degrees, so that it faced the yard and not the garage. Then he turned it back a little."
+    },
+    {
+     "t": "p",
+     "text": "Teo was on the back steps with a trash bag and a box of spare bulbs. He watched the whole of this."
+    },
+    {
+     "t": "p",
+     "text": "“Kincaid. Who’s that for?”"
+    },
+    {
+     "t": "p",
+     "text": "“Somebody who’s going to be late.”"
+    },
+    {
+     "t": "p",
+     "text": "Teo looked at the chair, and then at Wes, and did not ask who."
+    },
+    {
+     "t": "p",
+     "text": "“Does the binder cover chairs?” he said, gravely."
+    },
+    {
+     "t": "p",
+     "text": "“It does now.”"
+    },
+    {
+     "t": "p",
+     "text": "Teo nodded, as at a new section, and went back to his bulbs. Nobody was going to sit in it. Wes knew that as surely as if he had put a rope across the arms."
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "heldChair": true
+      }
+     }
+    },
     {
      "t": "card",
      "kind": "time",
-     "text": "FRIDAY · 10:15 PM · JORDAN AVENUE"
+     "text": "FRIDAY · 10:00 PM · THE FRONT PORCH"
+    },
+    {
+     "t": "p",
+     "text": "The riders were upstairs by Dobrowski’s order, with the shades down and a box fan going, and so the house was under a quiet rule. No speaker in the window. The screen door let shut by hand. It was the only quiet house on the street, and the whole of Jordan was breaking the rule for it."
     },
     {
      "t": "p",
@@ -5341,7 +5763,87 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Caroline was at the dinner. Ruth Ann had come to the porch at ten all the same, by herself, as though it were on a schedule, and said she had been told this was the last night before the dangerous one and would like to see it. So he walked her down Jordan and back. She watched the milk crates with deep suspicion. When a girl in a race T-shirt hugged her by mistake she stood quite still and let it happen, and then said “Congratulations” correctly to the girl’s back."
+     "text": "Sully went up at ten, like a rider, with his Coke. Dobrowski had the pit sleeping at the house tonight, on a cot in the upstairs hall, where he could count it. Sully stopped at the screen door and lifted the glass an inch at Wes, and let the door shut behind him by hand. Tack was on the rail with the bag of seeds, and watched him go without turning his head."
+    },
+    {
+     "t": "p",
+     "text": "“Let him sleep,” Tack said. “He’s got the one job tomorrow a man can’t do over.”"
+    },
+    {
+     "t": "p",
+     "text": "Rhett sat on the swing in the silk robe with the legal pad on his knee. In deference to the rule he was speaking in a stage whisper, which carried farther than his voice did. “We are a *monastery,* darling,” he told the porch. “Until Sunday. I have taken a vow. I forget which one.”"
+    },
+    {
+     "t": "p",
+     "text": "Caroline was at the dinner. Ruth Ann had come to the porch at ten all the same, by herself, as though it were on a schedule, and said she had been told this was the last night before the dangerous one and would like to see it."
+    },
+    {
+     "t": "p",
+     "text": "Rhett rose. He swept a hand at the folding chair at the end of the rail, with its cushion, as a man offers a box at the opera."
+    },
+    {
+     "t": "p",
+     "text": "“That is Caroline’s,” Ruth Ann said. “I will take the step.”"
+    },
+    {
+     "t": "p",
+     "text": "She took it. It was the top one, by the post, where Wes was standing. She sat with her hands on her knees and looked down the street at the noise for a while, and then up at him."
+    },
+    {
+     "t": "p",
+     "text": "“I have studied your drawing, Wesley. The one with the egg.” It had been in her pharmacology text since Tuesday. “You drew the rider who comes in and the rider who waits. You did not draw Mr. Sullivan. I have put him in, in pencil, where I believe he stands. I will know tomorrow whether I was right.”"
+    },
+    {
+     "t": "p",
+     "text": "“You’ll be right.”"
+    },
+    {
+     "t": "p",
+     "text": "“I would still like to know.”"
+    },
+    {
+     "t": "p",
+     "text": "So he walked her down Jordan and back. She watched the milk crates with deep suspicion. Near Seventh a girl in a race T-shirt came off the podium with her arms out and hugged her by mistake, and Ruth Ann stood quite still and let it happen."
+    },
+    {
+     "t": "p",
+     "text": "He was a yard behind her, waiting, when two girls went by at his back the other way. He saw them only from behind. They had matching race shirts, gray, with the letters of a house on Third across the shoulders. He could not have said which house. They did not lower their voices much."
+    },
+    {
+     "t": "p",
+     "text": "“That’s him. The one from the Ed building.”"
+    },
+    {
+     "t": "p",
+     "text": "“The yeller?”"
+    },
+    {
+     "t": "p",
+     "text": "“Caroline Whitlock’s backup boyfriend. That’s what the girl called him. On the steps.”"
+    },
+    {
+     "t": "p",
+     "text": "One of them laughed. It was not an unkind laugh. It was already going away up the sidewalk, toward the next lawn and the next thing."
+    },
+    {
+     "t": "p",
+     "text": "He did not turn round. His right hand went to his left wrist and closed over the watch."
+    },
+    {
+     "t": "p",
+     "text": "It had taken four days to get from Rose Avenue to a milk crate. On the way it had lost the name of the girl who said it. It had kept Caroline’s. That was the part he minded."
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "backupHeard": true
+      }
+     }
+    },
+    {
+     "t": "p",
+     "text": "In front of him the girl in the race T-shirt let go, and saw her mistake, and fled. Ruth Ann said “Congratulations” correctly to the girl’s back."
     },
     {
      "t": "p",
@@ -5349,7 +5851,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I am a guest. Guests are hugged.” She walked a little way with her hands folded. “You watched the fence a long time today. At the end.”"
+     "text": "“I am a guest. Guests are hugged.” She looked at his hand, where it was, round his wrist. She looked at it a moment longer than at the milk crates. Then she walked a little way with her hands folded. “You watched the fence a long time today. At the end.”"
     },
     {
      "t": "p",
@@ -5361,12 +5863,67 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He left her at the side door of Read at eleven. “Good night, Wesley,” she said, and went up, and he walked home along the lawns without thinking about it once."
+     "text": "He let go of the watch. He left her at the side door of Read at eleven. “Good night, Wesley,” she said, and went up, and he walked home along the lawns without thinking about it once."
+    },
+    {
+     "t": "card",
+     "kind": "location",
+     "text": "Briscoe · 4N-12 · 11:50 PM"
     },
     {
      "t": "p",
-     "text": "The call came a little before midnight, from a corridor in a restaurant, with plates going by behind her. Reid’s father had ordered for the table and been wrong about the fish. She had heard that Teter won, she said, which he knew she had seen. She was tired and did not pretend otherwise. Before she rang off she said, “Tomorrow, Kincaid,” as though it were an appointment, and he said tomorrow back."
+     "text": "The call came a little before midnight, from a corridor in a restaurant, with plates going by behind her. Reid’s father had ordered for the table and been wrong about the fish. She had heard that Teter won, she said, which he knew she had seen. She was tired and did not pretend otherwise."
     },
+    {
+     "t": "p",
+     "text": "He did not tell her about the milk crates. She had a dinner to carry back into, and it would keep."
+    },
+    {
+     "t": "p",
+     "text": "“Describe the chair,” she said."
+    },
+    {
+     "t": "p",
+     "text": "He had not said there was one yet. He sat up on the bed."
+    },
+    {
+     "t": "p",
+     "text": "“Wicker. Arms. It’s the only one in the house nobody’s broken. It’s under the maple in the back, under Teo’s lights, facing the yard.”"
+    },
+    {
+     "t": "p",
+     "text": "“And who is in it?”"
+    },
+    {
+     "t": "p",
+     "text": "“Nobody. Teo’s been told. He thinks it’s in the binder.”"
+    },
+    {
+     "t": "p",
+     "text": "A tray went by behind her. He heard her wait for it to pass."
+    },
+    {
+     "t": "p",
+     "text": "“You have hidden a chair for me,” Caroline said. “The desk has had flowers that pleased it less.”"
+    },
+    {
+     "t": "p",
+     "text": "Before she rang off she said, “Tomorrow, Kincaid,” as though it were an appointment, and he said tomorrow back."
+    },
+    {
+     "t": "p",
+     "text": "He lay in the dark with the phone on his chest. There was a race to get through first, and a binder, and a door list. He found he was thinking past all of it, to a chair under a tree, and a girl crossing a street to sit in it."
+    }
+   ],
+   "next": "the_pit"
+  },
+  "the_pit": {
+   "title": "Seventy-One",
+   "location": "The grass lot · Bill Armstrong Stadium, Lambda Nu’s pit",
+   "time": "Sat Apr 24, 2010 · 12:50 PM",
+   "pov": "wes",
+   "heat": 0,
+   "blocks": [
     {
      "t": "card",
      "kind": "time",
@@ -5397,6 +5954,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Sully did not answer it. On a day like this one he would not."
+    },
+    {
+     "t": "p",
+     "text": "It was Saturday. There was a chair under a maple."
     },
     {
      "t": "card",
@@ -5830,6 +6391,26 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“Then the plan is working on two fronts, and I shall want that in writing.”"
+    },
+    {
+     "t": "p",
+     "text": "“And tonight,” she said. “Has my chair been rained on?”"
+    },
+    {
+     "t": "p",
+     "text": "“It’s on the back porch. I had it moved at the first drop.”"
+    },
+    {
+     "t": "p",
+     "text": "He had sent a pledge the text from the pit wall, before he had thought of getting under anything himself."
+    },
+    {
+     "t": "p",
+     "text": "“Then somebody has been thinking about my evening since lunch.” She did not lower her voice for it. It was gray daylight, and there were people a yard off on every side, and one of them stood eighteen inches away under a program. “I like being expected. It is not a thing I can say of most rooms.”"
+    },
+    {
+     "t": "p",
+     "text": "Ruth Ann, under the hat, went on looking at the rain."
     },
     {
      "t": "p",
@@ -6455,11 +7036,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "The chair was back under the maple. It had spent the storm on the back porch, and somebody had wiped the arms down with a dish towel and set it out again, facing the yard. It was dry, and it was empty. Teo reported, in passing, that he had defended it from two freshmen, and that one of them had cried."
+    },
+    {
+     "t": "p",
      "text": "Ruth Ann was standing by the garage, alone, with her hands folded in front of her, watching the table as if it were a procedure she would later be tested on."
     },
     {
      "t": "p",
-     "text": "She had come because he had asked her. He had asked at the stadium gate after the finish, with the crowd going out past them in ponchos, and she had considered it, and then Caroline, already on Reid’s arm and turning toward the lot, had said over her shoulder, within his hearing, “Go, Ruth Ann. Keep him company until I get there.” Ruth Ann had taken that as a ruling. She had gone back to Read and changed. She was in a dry dress, dark green, to the knee, and the pale cream cardigan, and the flat brown shoes, and her hair was pinned again, every pin accounted for."
+     "text": "She had come because he had asked her. He had asked at the stadium gate after the finish, with the crowd going out past them in ponchos and a half-sheet of notebook paper folded in his wallet, and she had considered it, and then Caroline, already on Reid’s arm and turning toward the lot, had said over her shoulder, within his hearing, “Go, Ruth Ann. Keep him company until I get there.” Ruth Ann had taken that as a ruling. She had gone back to Read and changed. She was in a dry dress, dark green, to the knee, and the pale cream cardigan, and the flat brown shoes, and her hair was pinned again, every pin accounted for."
     },
     {
      "t": "p",
@@ -6654,6 +7239,18 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Not all at once. It came to him in pieces, the way you notice afterward that a room has been warm. He noticed that he had been looking at her hands, which were long and chapped across the knuckles from scrubbing in, and steady, and had not once all night needed anything to hold on to. He noticed that she had looked at him all night, and not at the gate, and not at the street, and not over his shoulder at anybody. He noticed that it was ten past eleven, and that he had not thought about the lit house across the street for an hour, and that the hour had been hers."
+    },
+    {
+     "t": "p",
+     "text": "Then he went back along the week, and she was in it. She was at the edge of every day of it. A pair of shoes, his, held in both hands on a lawn on Tuesday, squared, until he wanted them. A step she had made room on. A flat blue cushion on an aluminum bench, brought for somebody who would bring nothing. *I saw, and did not ask.* He had been handed each of those things, one a day, and he had said thanks and looked past every one of them at somebody else."
+    },
+    {
+     "t": "p",
+     "text": "He looked for the chair."
+    },
+    {
+     "t": "p",
+     "text": "Dobrowski was asleep in it. He had got up off the front-room couch at some point and come out under the maple, in his race jersey, and gone down again in the one good chair in the house, with his head back and a bag of peas on each knee. Wes did not know when. He had not seen it happen. Nobody had done that to him, either."
     },
     {
      "t": "p",
@@ -6858,7 +7455,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was a picnic bench, eight feet long. Ruth Ann sat in the middle of it. Wes was on her left. Caroline sat down at the far end, on Ruth Ann’s right, and arranged the coat. That left a yard of air between herself and anybody. It was the old rule, from the fall. Nobody had kept it since March. Every day this week she had sat down nearer to him than the day before. Tonight she sat as she would have sat in a pew. She had the water bottle in both hands in her lap."
+     "text": "It was a picnic bench, eight feet long. Ruth Ann sat in the middle of it. Wes was on her left. Caroline sat down at the far end, on Ruth Ann’s right, and arranged the coat. That left a yard of air between herself and anybody. It was the old rule, from the fall. Nobody had kept it since March. Every day this week she had sat down nearer to him than the day before. Tonight she sat as she would have sat in a pew. She had the water bottle in both hands in her lap. The chair he had held for her since Friday was behind her, under the maple, with Dobrowski asleep in it. She would have seen that from the gate as well."
     },
     {
      "t": "set",
@@ -6916,7 +7513,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She kept it. She took a race program out of her coat pocket, wrinkled from the afternoon. She turned it to the blank back and produced the pencil. Wes and Ruth Ann played Sully and Teo one more time and won it. Caroline sat on the end of the bench with her ankles crossed and made a mark for every cup, in two columns under two headings. She called the score when asked, and she was never wrong. She said “Well thrown” to Ruth Ann twice. She told Sully that his form was sound and his luck was not. Sully was delighted and repeated it to the yard. It was the politest thing Wes had ever seen. He could not have said what was wrong with it."
+     "text": "She kept it. She took a race program out of her coat pocket, wrinkled from the afternoon. She turned it to the blank back and produced the pencil. It was the one from the bleachers, the one that had been going to sign a half-sheet. The half-sheet was in his wallet. He left it there. Wes and Ruth Ann played Sully and Teo one more time and won it. Caroline sat on the end of the bench with her ankles crossed and made a mark for every cup, in two columns under two headings. She called the score when asked, and she was never wrong. She said “Well thrown” to Ruth Ann twice. She told Sully that his form was sound and his luck was not. Sully was delighted and repeated it to the yard. It was the politest thing Wes had ever seen. He could not have said what was wrong with it."
     },
     {
      "t": "p",
@@ -7079,7 +7676,35 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Kelsey’s sentence came up under it: *some other girl.* Kelsey had said that on Monday, on the steps, and she had not been wrong about the pattern. But this girl had stood under a grandstand at four o’clock and been shown exactly what she would be standing next to. She was the one girl all spring who had seen all of it before she decided. She had decided anyway, out loud, at a bike rack, with her hands folded."
+     "text": "Kelsey’s sentence came up under it: *some other girl.* Kelsey had said that on Monday, on the steps, and she had not been wrong about the pattern. But this girl had stood under a grandstand at four o’clock and been shown exactly what she would be standing next to."
+    },
+    {
+     "t": "p",
+     "text": "He owed her one thing before the step, and he said it plainly."
+    },
+    {
+     "t": "p",
+     "text": "“Ruth Ann. You know how it is with me. About Caroline.”"
+    },
+    {
+     "t": "p",
+     "text": "He said the name. He did not say the word. She did not need the word."
+    },
+    {
+     "t": "p",
+     "text": "“I know,” Ruth Ann said. She did not unfold her hands. “I asked about her side of it, and was told no. I did not need to ask about yours. I have decided anyway.”"
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "raKnowsCaroline": true
+      }
+     }
+    },
+    {
+     "t": "p",
+     "text": "She was the one girl all spring who had seen all of it before she decided. She had decided anyway, out loud, at a bike rack, with her hands folded."
     },
     {
      "t": "choice",
@@ -7184,7 +7809,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not say anything about anybody he loved. There was nothing in him that wanted to, standing there. He said her name. He said it the way she said his, all of it, as if it were worth the time."
+     "text": "He did not say anything more about anybody he loved. There was nothing in him that wanted to, standing there. He said her name. He said it the way she said his, all of it, as if it were worth the time."
     },
     {
      "t": "p",

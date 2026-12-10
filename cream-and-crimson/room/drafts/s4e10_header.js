@@ -498,6 +498,7 @@ HEADER({
   "shopping_cart",
   "the_bleachers",
   "first_since",
+  "long_lawn",
   "the_pit",
   "under_the_stands",
   "infield",

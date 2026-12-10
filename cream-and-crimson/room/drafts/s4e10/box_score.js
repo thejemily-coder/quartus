@@ -20,7 +20,7 @@ PART('box_score', {
     { t: 'phone', app: 'news', owner: 'wes', thread: 'formspring.me/weskincaid', items: [
       { from: 'anonymous', text: "do u yell at all ur girlfriends or just the ones who dump u", time: 'Tue 11:39 PM' }
     ] },
-    { t: 'p', text: "So it had got that far. A guy with a coffee had stopped on the steps, and two girls had turned round, and by one o’clock Teo had texted. Now it was on a website, lower-case, with no name on it. It was not even unfair. He had stood on limestone in front of fifty people and done the one thing he had always said he did not do, and the internet had simply noticed." },
+    { t: 'p', text: "So it had got that far. A guy with a coffee had stopped on the steps, and two girls had turned round, and by one o’clock Teo had texted. Now it was on a website, lower-case, with no name on it. It was not even unfair. He had stood on limestone in front of whoever had been on those steps and done the one thing he had always said he did not do, and the internet had simply noticed." },
     { t: 'choice', id: 's4e10m6_formspring', style: 'action', prompt: "*Question #4.*", options: [
       { tag: 'Own it', text: "Answer it: *Once. I’m not proud of it.*",
         fx: { flag: { s4e10Formspring: 'answered' }, log: "Tue Apr 20. An anonymous Formspring question about the yelling. I answered: once, and I'm not proud of it." },

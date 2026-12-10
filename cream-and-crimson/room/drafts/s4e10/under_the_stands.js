@@ -7,6 +7,7 @@
 // "Go. You've a bicycle to supervise." No "Kincaid" spoken; no "Wes".
 // NEVER: a kiss; "Wes"; "Not yet."; a word about the thumb from anyone but his own option line; Reid in person; Ruth Ann commenting;
 // the sister; a second touch. Flags: rainThumb, raSawRain, hannahSawRain, s4e10Rain. Stats: caroline.tension +1 (cap 30).
+// SECOND PASS: the Sat rung after 'in writing' ('Has my chair been rained on?' / 'I like being expected.'); no name in it; Ruth Ann hears, does nothing.
 PART('under_the_stands', {
   title: "Lap 104",
   location: "Bill Armstrong Stadium · under the grandstand",
@@ -38,6 +39,11 @@ PART('under_the_stands', {
     { t: 'p', text: "“So the Cutters are winning a race that isn’t occurring,” Caroline said. “How like them.” She pushed the wet hair off her cheek with the back of her hand. “And your house? Is it upright?”" },
     { t: 'p', text: "“All four of them. Sully hasn’t dropped a bike.”" },
     { t: 'p', text: "“Then the plan is working on two fronts, and I shall want that in writing.”" },
+    { t: 'p', text: "“And tonight,” she said. “Has my chair been rained on?”" },
+    { t: 'p', text: "“It’s on the back porch. I had it moved at the first drop.”" },
+    { t: 'p', text: "He had sent a pledge the text from the pit wall, before he had thought of getting under anything himself." },
+    { t: 'p', text: "“Then somebody has been thinking about my evening since lunch.” She did not lower her voice for it. It was gray daylight, and there were people a yard off on every side, and one of them stood eighteen inches away under a program. “I like being expected. It is not a thing I can say of most rooms.”" },
+    { t: 'p', text: "Ruth Ann, under the hat, went on looking at the rain." },
     { t: 'p', text: "There was thunder, a long way off to the south. Somebody near the stair had a radio going, tuned to the race broadcast. A man on it was filling the time. The rain was warm. It had been warm all month, and it came through the gaps in the bleachers in bright strings and broke on the concrete. Ruth Ann put her hand out into one of them and looked at her palm." },
     { t: 'p', text: "“Reid’s mother,” Caroline said, “brought one umbrella from Winnetka. It is a golf umbrella. It has the name of a bank on it. When the sky opened she gave it to Reid’s father, who was holding the drinks. So I have no doubt there are two gin and tonics in that tent which are perfectly dry, and Mrs. Halloran, who is not. She has taken it as she takes most—”" },
     { t: 'p', text: "She was blinking as she talked. There was water standing in her eyelashes. It had gathered there in beads, top and bottom. Every time she blinked some of it ran, and more came down out of her hair to replace it. She kept on with the sentence. She was holding the coat in one hand and the sunglasses in the other, and had no hand free." },
