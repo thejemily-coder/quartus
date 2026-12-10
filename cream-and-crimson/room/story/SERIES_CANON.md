@@ -554,6 +554,8 @@ Rule: page wins over digests; digests win over bibles; DECISIONS wins over all.
 
 **S5 (summer 2010)** Late calls, Desk items, one charged visit. **Families:** later girlfriends only by accident; at least one or two parents know or suspect; Nora at IU from fall 2011. S5-S7 arcs: §2 [FWD] bullets.
 
+- **Ruth Ann ends the talking (user; late S4):** answering his "fourth girl" line, she says she thought she could be the one who did not mind how close he is with Caroline; she is not blind, she has seen how they look at each other, but they are both good people who will not act on it; she was so focused on whether SHE would mind that she missed that CAROLINE would; once seen, Caroline minding was as obvious as how they look at each other. (Seed Caroline minding on the page first, by behavior.) See DECISIONS.
+
 ### Kelsey and S3-S4 specifics (DECISIONS rounds; sealed)
 - **Lindsay†** (senior, off-campus kitchen) vets Wes Jan 29, defends the couple later, and feels private guilt and anger after breakup 2. Kelsey: elementary ed; volleyball; Pell and house scholarship.
   - **S4E03.** Girls' night ("Material support."); Thu 4:10 PM **Smith Avenue** kitchen (PT-school envelopes under an Indiana magnet): bangs, **"See, that's just friendship..."** (§5 #226); privately holds the envelopes, not the verdict. **She does not know of the thread (E4).**

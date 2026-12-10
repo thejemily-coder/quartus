@@ -1731,3 +1731,11 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
 ### S4E08 AIRED-FIX (user): WHO IS FIRST AT LUNCH
 - Wes has never been first at their lunches; it is always Caroline. Tue Apr 13 (quieter) he is first for once, and the narration now says so ("He never was; it was always Caroline..."). Standing runner: Caroline arrives first unless the page marks the exception.
 - Whoever is first gets the other's lunch on a second tray (she has always got his, from the first lunch in S4E01; less so once Kelsey joined them). Tue Apr 13 Wes has her tea, salad and water waiting; she sees the second tray and says nothing about it.
+
+### RUTH ANN ENDS THE "TALKING" (user; late S4, for whichever episode the room schedules it)
+- Somewhere in the conversation where Ruth Ann stops it, possibly as her answer to Wes's "fourth girl" line ("You know you're the FOURTH girl to tell me she can't be with me because of Caroline Whitlock, who's been with the same guy this entire time"), Ruth Ann says (user's content, NOT verbatim; fit to her voice: no contractions, plain declaratives, funny half a second late):
+  - She thought she could be the one who did not mind how close he is with Caroline.
+  - She is not blind. She has seen how they look at each other. But they are also both good people who are not going to act on whatever that is.
+  - She had been so focused on whether SHE would mind that she had not realized CAROLINE would mind.
+  - Once Ruth Ann saw it, it was just as obvious to her that Caroline did mind as it is obvious when Caroline and Wes look at each other.
+- Consistent with existing canon: she stops it unhurt, stays his friend, tells Caroline they are going to be just friends, and becomes an early Wes+Caroline booster. Caroline's minding must be SEEN on the page before this (behavior only; her interior is never narrated), so Ruth Ann's observation is earned.
