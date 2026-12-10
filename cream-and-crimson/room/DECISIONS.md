@@ -1739,3 +1739,6 @@ Several standing threads thinned out in the crowded S3-S4 stretch. From S4E06 on
   - She had been so focused on whether SHE would mind that she had not realized CAROLINE would mind.
   - Once Ruth Ann saw it, it was just as obvious to her that Caroline did mind as it is obvious when Caroline and Wes look at each other.
 - Consistent with existing canon: she stops it unhurt, stays his friend, tells Caroline they are going to be just friends, and becomes an early Wes+Caroline booster. Caroline's minding must be SEEN on the page before this (behavior only; her interior is never narrated), so Ruth Ann's observation is earned.
+
+## S4E08 AIRED; S4E09 ROUND (user answers)
+- **Q1 IMMY'S NIGHT (Fri Apr 16, Brown County): A FULL, FUN NIGHT.** The talk (arguing history) is the foreplay; they sleep together and it is genuinely good; a playful, unhurried scene is the night's high point. Supersedes the bible's "mostly talk, sex short" register for Immy. Her cabin-door check still happens; she decides he is not using her to be miserable.
