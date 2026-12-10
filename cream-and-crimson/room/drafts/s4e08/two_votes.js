@@ -20,7 +20,7 @@ PART('two_votes', {
     { t: 'p', text: "He looked up when Wes came round the stacks, for exactly as long as he did on any Tuesday, about one second, and then at his watch." },
     { t: 'p', text: "“You’re twenty-five minutes early,” Lincoln said. “I’ll note it as enthusiasm.”" },
     { t: 'p', text: "He wrote something very small in the top margin of the agenda and set the pencil back in its row." },
-    { t: 'p', text: "Wes sat down in the chair with its back to the stacks. He waited for the question. Lincoln lived four doors down; the fourth floor of Briscoe had heard Sunday morning through its own windows. Wes waited for him to mention it." },
+    { t: 'p', text: "Wes sat down in the chair with its back to the stacks. He waited for the question. Lincoln lived next door; the fourth floor of Briscoe had heard Sunday morning through its own windows. Wes waited for him to mention it." },
     { t: 'p', text: "Lincoln uncapped his thermos and poured a capful of tea and drank it and looked at the agenda." },
     { t: 'p', text: "That was all. Lincoln was not going to ask. Not tonight, not in the minutes. He was going to call the session to order at eight as if it were any Tuesday, and that was the kindest thing anybody had done for Wes in two days, and Lincoln would have denied it was a thing at all." },
     { t: 'p', text: "Wes had come up early for a reason. He had been carrying it since Owen passed him the bread twice." },

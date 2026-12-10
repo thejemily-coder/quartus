@@ -19,7 +19,7 @@ PART('i_tried', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "The Wednesday cookout was a registered function, with a form on file and Tack at the grill in the UK cap. It took up the porch and the front lawn and one end of the driveway. There were forty people at it. Brick was explaining charcoal to a pledge who had not asked. Teo had a clipboard. It was seventy-four degrees and had not rained in ten days, and the whole street was out on its porches, where it could see the other porches." },
+    { t: 'p', text: "The Wednesday cookout was a registered function, with a form on file and Tack at the grill in the UK cap. It took up the porch and the front lawn and one end of the driveway. There were forty people at it. Brick was explaining charcoal to a pledge who had not asked. Teo had a clipboard. It was seventy-four degrees and had not rained in a week, and the whole street was out on its porches, where it could see the other porches." },
     { t: 'p', text: "Wes was on the top step with a paper plate. He had been awake since half past eleven that morning. He had asked a girl to a formal at three. He had a burger he was not eating." },
     { t: 'p', text: "She came up Jordan from the south at a quarter past five, alone, with her bag on her shoulder. She had been coming to these since March; she had a hook in the hall and a seat on the glider and a rank. Nobody had ever needed to ask her. This week her house had told her to come. He had read that in pencil, in her hand, under a library table." },
     { t: 'p', text: "He saw her before she reached the walk. He did not do anything about it. He was holding a plate." },
@@ -87,7 +87,7 @@ PART('i_tried', {
         blocks: [
           { t: 'p', text: "“Thank you for trying,” he said." },
           { t: 'p', text: "She stopped walking. It was for one step. Her foot came down and did not go on, and he was half a pace past her before he knew." },
-          { t: 'p', text: "“You are thanking me,” she said, “for failing to protect your—” She stopped. He watched her go looking for the noun and find that every one on the shelf had a past tense on it now. “For failing.”" },
+          { t: 'p', text: "“You are thanking me,” she said, “for failing.”" },
           { t: 'p', text: "“For trying.”" },
           { t: 'p', text: "She looked at him. They were on a sidewalk with four porches in view, and it was a short look, but it went all the way in." },
           { t: 'p', text: "“Received,” she said. It was very quiet. She started walking again." },
@@ -117,7 +117,7 @@ PART('i_tried', {
         ] }
     ] },
     { t: 'p', text: "The corner was coming up. He could see the stop sign, and beyond it the black roof of a car." },
-    { t: 'p', text: "“So that is the report,” she said. “I failed. The orders stand, and the house has added its own. You and I are to be seen.” She looked straight ahead, at the corner. “I’d apologize, but I find I don’t mind the sentence.”" },
+    { t: 'p', text: "“So that is the report,” she said. “I failed. The orders stand, and the house has added its own. You and I are to be seen.” She looked straight ahead, at the corner. “I’d apologize, but I don’t mind the sentence.”" },
     { t: 'p', text: "He did not answer that. He did not think it had been said to be answered. They walked the last sixty feet without speaking, a yard apart, as instructed." },
     { t: 'card', kind: 'location', text: "ZETA CHI · THE TOP STEP · TUESDAY, MARCH 9 · 11:58 PM" },
     { t: 'p', text: "A boy in a quarter-zip stood under a porch light with a red cup. He took a phone out of his pocket. There was a clock at the head of the screen, and under it a photograph. He had been smiling. He stopped. He looked at it for a while. Then he put the phone away, and looked across Jordan at a yellow square of glass in a door, and drank, and smiled again." },
@@ -131,7 +131,7 @@ PART('i_tried', {
     { t: 'p', text: "He leaned across and popped the passenger door from inside. Caroline went round the hood. She said, “Kincaid,” over the roof, in the voice for leaving, and got in, and the door shut on her with the sound those doors made." },
     { t: 'p', text: "Reid did not pull out. He got out. He came round the back of the Range Rover in a hunter-green quarter-zip with his sunglasses pushed up in his hair, and he hung his arm round Wes’s neck from the side. All of it came down on him, the weight of a bigger, older boy who liked him. He smelled of cut grass and a good laundry. He walked Wes three steps up the sidewalk, away from the open window." },
     { t: 'p', text: "“You good, Brother K?”" },
-    { t: 'p', text: "He meant Kelsey. He meant the lot and the porch and the Facebook group. He said it low, and there was nothing in it but kindness. He had a girlfriend in the car who had asked him on Monday to call the whole thing off, and he had refused her, smiling, and none of that was in his face either. He wanted to know if his guy was all right." },
+    { t: 'p', text: "He meant Kelsey. He meant the lot and the porch. He said it low, and there was nothing in it but kindness. He had a girlfriend in the car who had asked him for a favor on Monday, and none of that was in his face. He wanted to know if his guy was all right." },
     { t: 'choice', id: 's4e8c13_brotherk', style: 'dialogue', prompt: "*“You good, Brother K?”*", options: [
       { tag: 'Friend', text: "“She’s my friend. I’m good.”",
         fx: { flag: { s4e8BrotherK: 'friend' }, log: "Wed Apr 14, Third and Jordan. Reid asked if I was good. I said she's my friend, I'm good." },
@@ -197,7 +197,7 @@ PART('i_tried', {
     ] },
     { t: 'p', text: "She did not ask about Tuesday night." },
     { t: 'p', text: "She might have. She had counted his sleep for three days running, and Tuesday’s figure was missing from the column, and she had asked about every night but that one. She let it be. And he did not tell her. He did not tell her about a fountain, or a room in Wright Quad, or a girl who had called him by the name of his house. He had told the desk about the worst afternoon of his year inside twelve hours. He had left a night out of the accounting, and said nothing to show there was a gap. He could not remember doing that before. He noted it, and went on." },
-    { t: 'p', text: "“Goodnight, Kincaid,” she said, at twenty-seven past. “Sleep. The desk is closed.”" },
+    { t: 'p', text: "“Goodnight, Kincaid,” she said, at twenty-seven past. “Sleep.”" },
     { t: 'p', text: "She hung up first." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "*17:06.* It was two minutes longer than last night, and four longer than the night before that. He did the subtraction without meaning to. He sat on the step and thought about a car going up Third Street with the sun on the glass, and a face in the back of it, turned." }

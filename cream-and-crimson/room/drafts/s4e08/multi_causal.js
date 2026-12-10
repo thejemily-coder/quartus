@@ -23,7 +23,7 @@ PART('multi_causal', {
     { t: 'p', text: "Isaiah looked at him for a while." },
     { t: 'p', text: "“That’s not a number yet,” he said. “That’s an incident.”" },
     { t: 'p', text: "He reached across the desk without turning round any further and held a Gatorade up over his shoulder, the blue kind, until Wes leaned down off the bunk and took it. Then he went back to his fractions." },
-    { t: 'p', text: "Wes smiled. He felt it happen, at the ceiling, with the Gatorade cold in his hand. It was the first one of the day and it surprised him." },
+    { t: 'p', text: "Wes smiled. He felt it happen, at the ceiling, with the Gatorade cold in his hand. It was the first one since he woke, and it surprised him." },
     { t: 'p', text: "Friday was the problem. He had known it since Monday and had been not looking at it, the way you don’t look at a bill. Lambda Nu’s spring formal was Friday the sixteenth: a bus from the house at three, down to Brown County, to the Abe Martin Lodge in the state park, cabins in the trees, a dinner, a dance in a room with a stone fireplace. His date had been Kelsey. Tack had told him at dinner Monday that the seat was paid for and to bring a human being, and Tack did not say things twice." },
     { t: 'p', text: "He lay there and went through the human beings he knew. It was a short list and most of it was wrong. Then he thought of one person who would find the entire week, all of it, every part, funny; who would find it funny accurately; who would argue with Colin about Napoleon over the salad and win, and who would not want anything from him that he could not afford to give. He drank half the Gatorade and got up." },
     { t: 'card', kind: 'location', text: "Ballantine Hall · the front steps · 3:02 PM" },
@@ -70,8 +70,8 @@ PART('multi_causal', {
     { t: 'p', text: "“FRIDAY,” she said. “I’LL BRING A PENCIL.”" },
     { t: 'set', fx: { flag: { immyAsked: true } } },
     { t: 'p', text: "Then she was gone through the doors with the tote bag pulling her a few degrees off true, reading again before the doors had shut behind her." },
-    { t: 'p', text: "He stood at the bottom of the steps with his hands in his pockets. The quad was full of sun and people going places. He could feel his face, and what it was doing, and he stood there and counted: once at the ceiling of 4N-12 with a Gatorade, and once just now. He had smiled twice today. Neither time had been at the person he smiled at." },
-    { t: 'p', text: "He did not think about that any harder than that. He went to find something to eat." }
+    { t: 'p', text: "He stood at the bottom of the steps with his hands in his pockets. The quad was full of sun and people going places. He could feel his face, and what it was doing, and he stood there and counted: once at the ceiling of 4N-12 with a Gatorade, and once just now. He had smiled twice since he woke." },
+    { t: 'p', text: "He went to find something to eat." }
   ],
   next: 'i_tried'
 });

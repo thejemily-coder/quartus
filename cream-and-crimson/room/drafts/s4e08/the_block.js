@@ -38,7 +38,8 @@ PART('the_block', {
         fx: { flag: { sweatshirtKept: true, s4e8Sweatshirt: 'wore' }, log: "Sun Apr 11. I put the gray sweatshirt on." },
         blocks: [
           { t: 'p', text: "He picked it up and shook it out. It took one shake to undo it, and then he could not have folded it that way again if he had been paid. He pulled it over his head. It was softer than he had ever got it, and for a second, inside it, with the gray over his face, there was nothing but her: her detergent, her loft, the warm plain top of her head. Then his head came through the collar and it was his room. The sleeves had been pushed up so long they held the shape of her elbows. He pulled them down." },
-          { t: 'p', text: "Isaiah moved his arm, looked, and put the arm back." }
+          { t: 'p', text: "Isaiah moved his arm, looked, and put the arm back." },
+          { t: 'p', text: "He wore it until dark. Then he took it off and laid it on the chair, folded badly, and put on a sweater of his own." }
         ] },
       { tag: 'Leave', text: "Leave it where Isaiah put it.",
         fx: { flag: { sweatshirtKept: true, s4e8Sweatshirt: 'left' }, log: "Sun Apr 11. I left the gray sweatshirt on the chair where Isaiah put it." },
@@ -48,7 +49,7 @@ PART('the_block', {
     ] },
     { t: 'card', kind: 'time', text: "11:05 PM" },
     { t: 'p', text: "He had not sent her anything. He had started to, in the afternoon and again after dark, and each time he had looked at the two letters at the bottom of the thread, *ok,* and put the phone down. At five past eleven he pulled the laptop onto his knees, only to look at her page. He told himself that it was not the same as going over there." },
-    { t: 'p', text: "Her name was not in the box on the left where it had been for three months. He scrolled. He opened the whole list, four hundred and some people in alphabetical order, and went to the *A*s. There was an Arnett. It was Lindsay. There was not another one." },
+    { t: 'p', text: "Her name was not in the chat list at the bottom of the screen, where it had sat since January. He scrolled. He opened the whole list, four hundred and some people in alphabetical order, and went to the *A*s. There was an Arnett. It was Lindsay. There was not another one." },
     { t: 'p', text: "He typed her name into the search bar, all of it. *No results found.* He took out the middle name and tried again, and it offered him a Kelsey Arnold in Tulsa." },
     { t: 'p', text: "He went to his own photos. There was the one from Friday at the lake, the two of them on the lawn at Fourwinds with the water behind them, which somebody had put up on Saturday morning with both names on it. It was still there. She was still in it, in the yellow dress, with her chin up, laughing at whoever held the camera. When he moved the cursor over his own face a little box came up that said *Wes Kincaid.* He moved it over hers and nothing came up at all." },
     { t: 'p', text: "Facebook did not tell you. There was no message, no line in the feed. Nothing came with a date on it. It simply quit knowing her. As far as the machine could say, he had been to a formal on a lake on Friday night with nobody." },

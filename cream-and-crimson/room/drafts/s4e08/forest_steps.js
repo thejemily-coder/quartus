@@ -18,7 +18,7 @@ PART('forest_steps', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He did not sleep. He lay on the top bunk with his shoes off and his eyes open and the ceiling twenty-eight inches away, the way he had lain there the night of the steps in March, and the room filled up with daylight around him like water coming into a boat. Isaiah had gone to class at nine and put a Gatorade on the corner of the desk on his way out, the blue kind, without a word." },
-    { t: 'p', text: "His phone had a text on it from 7:52 that he had not answered, because at 7:52 he had been sitting on a dock with cinnamon in his throat." },
+    { t: 'p', text: "His phone had a text on it from 7:52 that he had not answered, because at 7:52 he had been sitting on a creek bench with cinnamon in his throat." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "monday.", time: 'Mon 7:52 AM' }
     ] },
@@ -79,7 +79,7 @@ PART('forest_steps', {
       { tag: 'Ignore', text: "Leave it.",
         fx: { flag: { s4e8Fs3: 'ignored' }, log: "Mon Apr 12. An anonymous Formspring question about a Sig Theta in February. I left it." },
         blocks: [
-          { t: 'p', text: "He left it. It sat on his page in its gray box with *0 answers* under it, like a coat on a hook that nobody would claim. He did not know who had written it. He turned the phone face down and did not think about the hottest girl in Sig Theta, because he did not know who that was either." }
+          { t: 'p', text: "He left it. It stayed in his inbox, unanswered, where only he could see it, like a coat on a hook that nobody would claim. He did not know who had written it. He turned the phone face down and did not think about the hottest girl in Sig Theta, because he did not know who that was either." }
         ] }
     ] },
     { t: 'p', text: "Sometime after one he closed his eyes to rest them and the room went away." },
@@ -133,7 +133,7 @@ PART('forest_steps', {
     { t: 'p', text: "“Kelsey told the truth about what she saw,” he said. “She just didn’t understand it.”" },
     { t: 'p', text: "Teo did not write it down. He looked at it for a second, as if it were a number he would check again in the dark, and then he picked up his own fork for the first time and started to eat." },
     { t: 'p', text: "“That’s generous,” Rhett said, from the kitchen door, with a plate." },
-    { t: 'p', text: "It was not generous. Wes knew exactly what it cost and who it charged: he would not say that she was right, because of who it would convict if he did, and he had found a sentence that let him not say it and sound kind." },
+    { t: 'p', text: "It was not generous. It was a sentence that let him not say the other one." },
     { t: 'set', fx: { flag: { publicLine: true } } },
     { t: 'p', text: "Sully, from the stairs, said nothing at all. Owen passed him the bread again, though he had not finished the first piece." }
   ],

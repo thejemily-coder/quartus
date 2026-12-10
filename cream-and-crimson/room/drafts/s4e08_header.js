@@ -454,6 +454,8 @@ HEADER({
   "forest_steps",
   "streisand",
   "quieter",
+  "house_half",
+  "center_desk",
   "two_votes",
   "session_thirteen",
   "the_dex",

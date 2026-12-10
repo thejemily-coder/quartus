@@ -48,7 +48,7 @@ PART('quieter', {
     { t: 'p', text: "There were three chairs at the table under the clock. There had been three since the first of April. He had sat down in his own without looking at the third, and then had looked at it." },
     { t: 'p', text: "The Commons was loud, and it got a little less loud around him. He had noticed that at the door. Nobody stared. People looked for a second longer than they needed to and then looked at their food, and at two tables he heard his own last name go by, low, in the middle of a sentence about something else. He kept his eyes on the entrance. He was not looking for anything. It was just the direction his chair faced." },
     { t: 'p', text: "She came in at seventeen past with her bag on her shoulder and no tray yet. She stopped in the doorway." },
-    { t: 'p', text: "It was half a second. Anyone else would have taken it for a girl letting her eyes adjust. She had found the table already, and she was looking at him, and he was looking up. He had seen her, and something in his chest had let go that had been holding since about midnight; he felt it go, like a fist opening. He did not know what that had done to his face. She did. She had been standing right there for it. Whatever it was, she had it, and she stood in the doorway a half second with it before she came on in." },
+    { t: 'p', text: "It was half a second. Anyone else would have taken it for a girl letting her eyes adjust. She had found the table already, and she was looking at him, and he was looking up. He had seen her, and something in his chest had let go that had been holding since about midnight; he felt it go, like a fist opening. He did not know what that had done to his face. He saw her take it in, all of it, from the doorway, and stand there a half second longer than the doorway needed before she came on in." },
     { t: 'p', text: "She got her tea and a salad and came across the room at her usual pace. A hundred people did not watch her do it. She sat down. She set her water glass a hand’s width from the edge of the tray, and looked at it, and gave it a quarter turn." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
@@ -56,7 +56,6 @@ PART('quieter', {
     { t: 'p', text: "“I should tell you,” she said, “that the desk is under instruction.”" },
     { t: 'p', text: "“From who?”" },
     { t: 'p', text: "“From a car.” She did not correct the pronoun. “Parked, at Third and Jordan, yesterday at twenty to six. I had asked for ten minutes about something else. I did not get the something else. I was told instead that I am to go on having lunch with you, exactly as before, and that it was meant.”" },
-    { t: 'p', text: "So it was Reid. She had not used his name and did not need to; there was one car she would call a car in that tone. Wes put it together. Reid Halloran had sat in a Range Rover on Monday afternoon and told his girlfriend to keep eating lunch with Wes Kincaid, so that nobody on Third Street could say she was hiding." },
     { t: 'p', text: "“He said why?”" },
     { t: 'p', text: "“He said that staying away is what they want. He asked me to look normal.” She moved a piece of lettuce from one side of the plate to the other. “I am telling you so that you know on whose motion I am sitting here today. It seemed a thing you ought to have before you’d eaten with it.”" },
     { t: 'p', text: "She did not joke about it. He looked for the joke, out of habit, the dry turn on the end, and there wasn’t one. He did not make one either. It was not funny yet. It was a girl telling him the terms." },
@@ -64,12 +63,12 @@ PART('quieter', {
     { t: 'p', text: "On the table, beside her tray, the BlackBerry lit." },
     { t: 'p', text: "It lay face up, as it always did at lunch, and from where he sat he could read the one word on it upside down. *Reid.* She looked at it. She put two fingers on it and turned it over, screen to the wood. Her hand stayed on the back of it. A second went by, perhaps two. Then she turned it face up again, with the same two fingers, and squared it to the edge of the tray, and took her hand away and left it there, lit, until it went dark by itself." },
     { t: 'p', text: "She picked up her fork." },
-    { t: 'p', text: "“Now,” she said. “Someone asked the desk what it wanted last week, you may recall. At a breakfast. He was given half an answer. The desk has since found the other half.”" },
+    { t: 'p', text: "“Now,” she said. “Someone asked the desk what it wanted last week, you may recall. At a breakfast. He was given half an answer. The desk has since found the other half. It undertook to telephone you before it told Miss Pohl. It has not kept that; the letter went yesterday morning, before the desk could talk itself out of it. The breach is entered.”" },
     { t: 'p', text: "He put the sandwich down." },
     { t: 'p', text: "“I have written to Miss Pohl. Yes to the fall. Yes to the byline. No to Greek life.” She said the three of them at one speed. “I have asked her for the administration instead. Bryan Hall. The Dean of Students’ office, the trustees, the budget. Who decides what, and in which room, and what it costs.”" },
     { t: 'p', text: "“That’s a real beat.”" },
     { t: 'p', text: "“It is close enough that I know where the doors are. It is not my own street.” She lifted one shoulder a quarter inch. “One doesn’t report on one’s own dinner table.”" },
-    { t: 'p', text: "That was the whole of the reason, as given. He thought of a blog with an empty About box, which had reported on her own dinner table for most of a year, at night, with no name on it. He did not bring that to lunch. It was hers, and she had just told him, in one sentence, which of her two papers she would sign." },
+    { t: 'p', text: "That was the whole of the reason, as given. He did not ask for the rest. It was hers." },
     { t: 'set', fx: { flag: { pohlCounter: 'sent' } } },
     { t: 'choice', id: 's4e8m8_pohl', style: 'dialogue', prompt: "*Yes to the byline. No to her own street.*", options: [
       { tag: 'Approve', text: "“Good.”",
@@ -94,32 +93,7 @@ PART('quieter', {
     { t: 'p', text: "At two minutes to one she stood, and put the BlackBerry in her bag, and lifted her tray." },
     { t: 'p', text: "“Thursday,” she said." },
     { t: 'p', text: "“Thursday.”" },
-    { t: 'p', text: "He watched her cross the room and set the tray on the belt and go out through the doors into the sun. She did not look back. She never did; in a month of lunches she had not once turned round at the door. He noticed today that she hadn’t. Then he noticed that he had been sitting there with a cold fry in his hand, waiting to see if she would." },
-    { t: 'card', kind: 'location', text: "BRISCOE · THE CENTER DESK · 4:40 PM" },
-    { t: 'p', text: "Dani was on the desk. She had the binder open and the red pen behind her ear, and she saw him come through the lobby doors and did not go back to the binder. She waited until he was at the counter. Then she put one finger on a small white card that had been lying by the peppermint dish, and slid it across to him without picking it up." },
-    { t: 'p', text: "“Somebody wants you,” she said. “Detective. Don’t make that face.”" },
-    { t: 'p', text: "He had not known he was making one. He looked at the card. It had the university seal on it, and INDIANA UNIVERSITY POLICE DEPARTMENT, and a name he did not know with the word *Detective* under it. Somebody had written a four-digit extension beside the printed number in blue ballpoint. He turned it over. On the back, in the same pen, two words: *re: Oct.*" },
-    { t: 'p', text: "“He came by at two,” Dani said. “Suit jacket, no tie. Asked for you by first and last. I said you were in class, which, I don’t know your life, maybe you were. He said no rush. He said have him call when it’s convenient.” She took the pen from behind her ear and clicked it. “He was polite. That’s the bad kind.”" },
-    { t: 'p', text: "“Did he say what about?”" },
-    { t: 'p', text: "“Carmel. It says on the back what about.”" },
-    { t: 'p', text: "It did. He knew what October was. Everybody who had lived on the fourth floor of this building knew what October was; there was a square of linoleum on the third-floor landing that people still stepped across. He had been told in the fall that the file was closed. He turned the card face up again." },
-    { t: 'choice', id: 's4e8m7_card', style: 'dialogue', prompt: "*re: Oct.*", options: [
-      { tag: 'Soon', text: "“I’ll call him Thursday.”",
-        fx: { flag: { iupdCard: 'thu' }, log: "Tue Apr 13. An IUPD detective left his card at the Briscoe desk about October. I said I'd call him Thursday." },
-        blocks: [
-          { t: 'p', text: "“I’ll call him Thursday,” he said." },
-          { t: 'p', text: "“Thursday.” She wrote something in the margin of the binder, in red, the size of a fingernail. He thought it was the day. “Do it sitting down. Not walking to class with the thing on your shoulder. You sound different when you’re walking.”" }
-        ] },
-      { tag: 'Later', text: "“I’ll call him Monday.”",
-        fx: { flag: { iupdCard: 'mon' }, log: "Tue Apr 13. An IUPD detective left his card at the Briscoe desk about October. I said I'd call him Monday." },
-        blocks: [
-          { t: 'p', text: "“I’ll call him Monday,” he said. “I can’t do one more thing this week.”" },
-          { t: 'p', text: "“Monday.” She wrote something in the margin of the binder, in red, the size of a fingernail. He thought it was the day. “He said no rush and I believe him. Guy like that’s got all month. Just don’t let Monday turn into a different Monday.”" }
-        ] }
-    ] },
-    { t: 'p', text: "He took out his wallet and put the card in behind his ID, in the slot with the clear window. The detective’s name was covered. His own face looked out over the top of it, eighteen years old and sunburned, from a photograph taken in August." },
-    { t: 'p', text: "Dani had gone back to the binder. She did not ask him how he was. She had asked him that on Monday at ten past seven in the morning, over the worst coffee in Monroe County, and she was not a person who asked a thing twice in two days. She pushed the peppermint dish an inch toward him with the back of her hand, and kept reading." },
-    { t: 'p', text: "He took one. It was Tuesday. In three hours he had a library to sit in." }
+    { t: 'p', text: "He watched her cross the room and set the tray on the belt and go out through the doors into the sun. She did not look back. She never did; in a month of lunches she had not once turned round at the door. He noticed today that she hadn’t. Then he noticed that he had been sitting there with a cold fry in his hand, waiting to see if she would." }
   ],
-  next: 'two_votes'
+  next: 'house_half'
 });

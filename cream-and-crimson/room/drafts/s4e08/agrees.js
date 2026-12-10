@@ -22,7 +22,7 @@ PART('agrees', {
     { t: 'p', text: "Reid Halloran sat at the other end, turned toward her, one ankle on his knee. His arm lay along the back of the couch. The hand at the end of it rested on the leather about six inches from her shoulder." },
     { t: 'p', text: "“Here’s all it is,” he said. “A girl had a bad morning in a parking lot and did it at the top of her lungs. The row’s going to chew on it for a week because it’s April and nobody’s got anything else, and then somebody’ll fall off a roof and they’ll chew on that.”" },
     { t: 'p', text: "“Yes,” Caroline said." },
-    { t: 'p', text: "“But, Care. Saturday.” He rubbed his jaw. “You tell Jimmy’s dad you’re sick. You tell *me* you’re going to bed. I’ve got sixty alumni and I’m telling every one of them you’re asleep. And then I find out at eleven this morning, from *G,* where you woke up. I’m not mad about Kincaid. Kincaid drove you around, that’s what I’d want a buddy to do. I’m saying you handled the leaving badly.”" },
+    { t: 'p', text: "“But, Care. Saturday.” He rubbed his jaw. “Jimmy tells me you’re sick. You tell *me* you’re going to bed. I’ve got sixty alumni and I’m telling every one of them you’re asleep. And then I find out at eleven this morning, from *G,* where you woke up. I’m not mad about Kincaid. Kincaid drove you around, that’s what I’d want a buddy to do. I’m saying you handled the leaving badly.”" },
     { t: 'p', text: "“You’re right.”" },
     { t: 'p', text: "“I should have told you where I was going,” Caroline said." },
     { t: 'p', text: "She said it to him directly, in a level voice. He nodded, and breathed out, and patted the back of the couch twice." },

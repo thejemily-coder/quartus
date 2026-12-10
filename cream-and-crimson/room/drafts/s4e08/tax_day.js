@@ -35,15 +35,15 @@ PART('tax_day', {
     { t: 'p', text: "“That’s not an argument. That’s a wardrobe note.”" },
     { t: 'p', text: "“It is both. The desk is versatile.”" },
     { t: 'p', text: "He had not heard *versatile* in a week. Since Sunday she had asked him forty questions about his sleep, and every one of them had been kind. He had not known how much he missed being talked to like this, by someone who assumed he could take it. He could tell that she knew. She was giving it to him at full strength, with nothing held back, and she was very good at it." },
-    { t: 'p', text: "“And in nineteen days,” Caroline said, “the correspondent goes into a booth with a pen. The desk has been following his primary as other people follow baseball. Mr. Hostettler has the people who are angry. Mr. Stutzman has the people who are young. The two businessmen have each other. And Mr. Coats has everyone who answers a telephone at dinnertime.”" },
+    { t: 'p', text: "“And in nineteen days,” Caroline said, “the correspondent’s envelope is due at a clerk’s office in Noblesville, and the desk has still not been shown it. The desk has been following his primary as other people follow baseball. Mr. Hostettler has the people who are angry. Mr. Stutzman has the people who are young. The two businessmen have each other. And Mr. Coats has everyone who answers a telephone at dinnertime.”" },
     { t: 'p', text: "“So Coats.”" },
-    { t: 'p', text: "“Mr. Coats wins. The desk said so over toast, and it says so now with four more newspapers behind it. He will get rather more than he deserves. That is what being ahead is.”" },
+    { t: 'p', text: "“Mr. Coats wins. The desk conceded him the furniture over toast, and it says so now with four more newspapers behind it. He will get rather more than he deserves. That is what being ahead is.”" },
     { t: 'p', text: "“And your side’s got who?”" },
     { t: 'p', text: "“My side has a committee that has not met.” She said it with perfect dignity. “The desk remains uninformed of its own nominee. It expects to read about him.”" },
     { t: 'p', text: "“You’re going to lose that seat.”" },
     { t: 'p', text: "“Very probably. The desk would like it remembered in November that it lost it in a room, without once being asked. One thing more, and then it will let you sleep. Iceland.”" },
     { t: 'p', text: "“Iceland.”" },
-    { t: 'p', text: "“There is a volcano. It has a name, which the desk declines to attempt. It has put a cloud of ash over the North Atlantic, and today the British closed their airspace. All of it, Kincaid. Not one aeroplane.” Her voice went quite soft with pleasure. “The entire United Kingdom has been grounded by a mountain. The desk finds that restful.”" },
+    { t: 'p', text: "“There is a volcano. It has a name, which the desk declines to attempt. It has put a cloud of ash over the North Atlantic, and today the British closed their airspace. Nearly all of it, Kincaid. Hardly an aeroplane.” Her voice went quite soft with pleasure. “The United Kingdom has been grounded by a mountain. The desk finds that restful.”" },
     { t: 'p', text: "“Eya—” he said. “Hang on, I saw it written down. Eyja. Fyalla—”" },
     { t: 'p', text: "“Stop.”" },
     { t: 'p', text: "“—yokel.”" },
@@ -66,7 +66,7 @@ PART('tax_day', {
     { t: 'p', text: "All week she had told him to sleep and to eat. This was the first thing she had told him to do for any other reason, and it was about how he would look on Saturday night, in a room where she would be standing on Reid Halloran’s arm and he would be standing on Whitney’s. Neither of them remarked on that. He heard her not remark on it. He supposed she heard him." },
     { t: 'p', text: "The call was nearly over. He could tell by the way she was breathing. He found that he did not want to carry the other thing out of the week with him." },
     { t: 'p', text: "“I did something stupid Tuesday,” he said." },
-    { t: 'p', text: "“I know. It has a Formspring.”" },
+    { t: 'p', text: "“I know. It has a Formspring. The row forwards them; one was read aloud at dinner.”" },
     { t: 'p', text: "There was a pause. He braced for it to be a cold one. It was not. It was only a pause, with her on the other side of it." },
     { t: 'p', text: "“The desk doesn’t require an accounting, Kincaid,” she said. “It would like you to have slept.”" },
     { t: 'p', text: "“I will.”" },
@@ -93,16 +93,16 @@ PART('tax_day', {
         fx: { flag: { s4e8Tag: 'twice' }, log: "Fri Apr 16, about 1 AM. I found the Formspring. I read her answer twice." },
         blocks: [
           { t: 'p', text: "He read it twice. It did not change. It was not addressed to him; it was addressed to whoever had asked, and to everyone who came after. He could not decide whether it was kind or only loyal, or whether a girl who narrated her own life like a race call knew the difference. He thought she probably did." },
-          { t: 'p', text: "The desk had read this. She had read it, at some hour today, on a BlackBerry, and then telephoned him at eight to midnight and talked for fifty-six minutes about hats." }
+          { t: 'p', text: "The desk had heard this read aloud over dinner, and then telephoned him at eight to midnight and talked for fifty-six minutes about hats." }
         ] },
       { tag: 'Enough', text: "Put the phone face down.",
         fx: { flag: { s4e8Tag: 'facedown' }, log: "Fri Apr 16, about 1 AM. I found the Formspring. I put the phone face down." },
         blocks: [
           { t: 'p', text: "He turned the phone over on his chest. The light went out of the room. He had read it once and that was the number of times it needed." },
-          { t: 'p', text: "The desk had read this. She had read it, at some hour today, on a BlackBerry, and then telephoned him at eight to midnight and talked for fifty-six minutes about hats." }
+          { t: 'p', text: "The desk had heard this read aloud over dinner, and then telephoned him at eight to midnight and talked for fifty-six minutes about hats." }
         ] }
     ] },
-    { t: 'p', text: "Across the room Isaiah turned over in his sleep. In the morning there was a bus to Brown County, and a tie he had promised to knot himself. On Saturday there was a ballroom in Indianapolis, and a navy blazer." },
+    { t: 'p', text: "Across the room Isaiah turned over in his sleep. In the afternoon there was a bus to Brown County, and a tie he had promised to knot himself. On Saturday there was a ballroom in Indianapolis, and a navy blazer." },
     { t: 'card', kind: 'act', text: "END OF EPISODE EIGHT. Next: “The Weekend Before.”" },
     { t: 'end', summary: "Sunday a porch on Third Street and a sister’s verdict, taken without a word. Monday a stair at four in the morning and a second name on the bill; then the worst coffee in Monroe County. Tuesday a study group that never asked, and a fountain. Wednesday a walk on orders, and two words: I tried. Thursday a chair still warm, a yes, and the desk open again until a quarter to one." }
   ]

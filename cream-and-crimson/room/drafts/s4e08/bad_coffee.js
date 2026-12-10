@@ -37,7 +37,7 @@ PART('bad_coffee', {
         ] }
     ] },
     { t: 'card', kind: 'location', text: "Briscoe · the loading dock · 7:10 AM" },
-    { t: 'p', text: "The sun came up over the recycling cage as he came round the dumpsters. It was the first sun of the day and it came in flat and orange along the asphalt and lit up the yellow stripe on the edge of the dock, and the steel door with *BACK DOOR IS A FIRE DOR* on it in Trevor’s marker, and Dani." },
+    { t: 'p', text: "The sun was just coming up over the recycling cage as he came round the dumpsters. It was the first sun of the day and it came in flat and orange along the asphalt and lit up the yellow stripe on the edge of the dock, and the steel door with *BACK DOOR IS A FIRE DOR* on it in Trevor’s marker, and Dani." },
     { t: 'p', text: "She was sitting on the lip with her legs over the edge, in the desk polo and khakis, which at ten past seven in the morning meant nothing except that they had been clean. Hair up tight. One gold hoop. Two cups beside her on the concrete, tall paper ones from the gas station on Tenth, with the gas station’s name on them in a green that had never been near a leaf. She watched him come up the ramp the whole way and did not wave." },
     { t: 'if', cond: "f.s4e8Post === 'texted'", then: [
       { t: 'p', text: "“You texted me,” she said. “That’s ten cents of mine, Carmel. I want it noted I read it anyway.”" }
@@ -63,8 +63,8 @@ PART('bad_coffee', {
         ] }
     ] },
     { t: 'p', text: "“Eight Splenda,” she said. “Half Jess’s almond milk, which she buys for her skin, and her skin can come up here and take it up with me. Cinnamon on the lid so it gets you on the way in.” She picked up her own cup. It had nothing on the lid. She drank from it and it was black; he could smell it from where he sat, plain and burnt and gas-station honest, and she held it on the far side of her body, away from him." },
-    { t: 'p', text: "“You still deserve it,” Dani said, “even more for doin’ it again, but I’m here anyway. If there’s a third go-round, I’m dumpin’ the coffee onto you.”" },
-    { t: 'p', text: "The sun had cleared the cage now and was on both of them. He sat there and took it, all three parts. It was the same shape as March. She had built it on purpose to be the same shape, and then put one thing in it that had not been there in March, and the thing was *again,* and he felt it go in." },
+    { t: 'p', text: "“Same coffee as March,” Dani said. “I only got the one recipe. If there’s a third go-round, I’m dumpin’ the coffee onto you.”" },
+    { t: 'p', text: "The sun had cleared the cage now and was on both of them. He sat there and took it. It was the same shape as March. She had built it on purpose to be the same shape." },
     { t: 'set', fx: { flag: { badCoffee: true } } },
     { t: 'if', cond: "(s['dani.anger'] || 0) <= 22", then: [ { t: 'set', fx: { stat: { 'dani.anger': 3 } } } ] },
     { t: 'p', text: "“How’d you hear,” he said. His voice came out of him like something dragged over a road. He had not used it since the stair." },
@@ -78,18 +78,18 @@ PART('bad_coffee', {
     { t: 'p', text: "“I don’t know yet,” he said. “I think bad. I think I haven’t got there yet.”" },
     { t: 'p', text: "“Okay.” She nodded slowly, as if he had told her the time. “That’s a real answer. I’ll take a real one.” Then she looked at him straight on." },
     { t: 'p', text: "“Did you lie to her?”" },
-    { t: 'p', text: "“No.” He said it and then made himself say the rest. “She thinks I did. She thinks something I told her was a lie. I don’t think it was. I don’t know how to make it not be one now.”" },
-    { t: 'p', text: "Dani considered that for a while, looking at the dumpsters. She did not ask what the something was. She never asked for the part he hadn’t offered; it was one of the first things he had learned about her, on this dock, in August." },
-    { t: 'p', text: "“Then that’s still the one thing,” she said. She heard herself say it. He watched her hear it, and decide to let it stand, and put the *still* on it like a date on a slip. “I said that before. I know I did. I’m sayin’ it again on purpose.”" },
+    { t: 'p', text: "“Once.” He made himself say the rest. “Not about what she saw. About something she asked me, before. I gave her a sentence that wasn’t true. She’s right about the sentence. She’s wrong about the night.”" },
+    { t: 'p', text: "Dani considered that for a while, looking at the dumpsters. She did not ask what the sentence was. She never asked for the part he hadn’t offered; it was one of the first things he had learned about her, on this dock, in August." },
+    { t: 'p', text: "“Last time I asked you that, you said no,” she said. “I believed you. I still do, about then.” She put it down between them like a slip on the counter, dated, and did not pick it up again." },
     { t: 'p', text: "“Your Post-it went up at five-thirty,” she said. “You weren’t in. I could hear Booker breathin’ through the door. I could not hear you.” A pause. “Where were you all night, Carmel.”" },
     { t: 'p', text: "He could have said out. He could have said walking. He was too tired to build anything, and it was her, and she had asked it straight." },
     { t: 'p', text: "“Read,” he said. “A stairwell. With Caroline. Till six-thirty.” And because her face did not move, because she was waiting to see if he would add it: “Nothing happened. We sat on a step. That’s all it was.”" },
     { t: 'p', text: "Dani looked at him for a long time. It was not the package-check look. It was a look he did not have a name for, and it went over his face like a hand going over a table in the dark for a light switch, and found it, and did not turn it on." },
-    { t: 'p', text: "“Nothin’ ever happens with you two,” she said. “Y’all didn’t do a thing and it still knocked a girl clean over.”" },
-    { t: 'p', text: "There was no heat in it. It was not an accusation. She said it the way she read a line out of the binder. A finding. She drank her coffee and let it lie there between them on the concrete next to the cup he had not finished." },
+    { t: 'p', text: "“Nothin’ ever happens with you two,” she said. “Huh.”" },
+    { t: 'p', text: "There was no heat in it. She said it the way she read a line out of the binder. She drank her coffee and let it lie there between them on the concrete next to the cup he had not finished." },
     { t: 'p', text: "Then she put her free hand flat on the dock and pushed off and dropped the four feet to the asphalt, both feet, and started walking." },
     { t: 'card', kind: 'location', text: "The creek · behind the Musical Arts Center · 7:40 AM" },
-    { t: 'p', text: "She took them the long way. South through the quiet campus, past buildings opening their doors one at a time, a girl in pajama pants carrying a laundry basket across a lawn with her face set like a person crossing a border. Down the slope to the creek, and along it, where the water went in its cut-stone channel, low and clear today after a dry week, quiet over the rocks." },
+    { t: 'p', text: "She took them the long way. South through the quiet campus, past buildings opening their doors one at a time, a girl in pajama pants carrying a laundry basket across a lawn with her face set like a person crossing a border. Down the slope to the creek, and along it, where the water went in its cut-stone channel, low and clear today after a dry few days, quiet over the rocks." },
     { t: 'p', text: "He carried his cup because she had handed it to him. She saw him carry it and said nothing." },
     { t: 'p', text: "The path went along behind the Musical Arts Center, along its back, a long blank wall of pale stone the size of a dam. Somebody inside was practicing the same eight bars of something on a cello, over and over, getting them wrong in the same place and going back. There was a bench there, set back from the water, and she sat on one end of it and he sat on the other, and the cello stopped and started again." },
     { t: 'p', text: "He did not decide to say it. It came out of him while he was looking at the water." },
@@ -123,12 +123,12 @@ PART('bad_coffee', {
           { t: 'p', text: "“No,” Dani said. “I’m not doin’ this to me.”" },
           { t: 'p', text: "She breathed out through her nose. Then, to the creek, not to him: “And thank you for makin’ me be the one.”" },
           { t: 'p', text: "He did not know if it was thanks or the other thing. He thought, from her voice, that it was both, and that she had wanted it to be one and had not been able to get it there." },
-          { t: 'if', cond: "(s['dani.trust'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'dani.trust': 1 } } } ] }
+          { t: 'if', cond: "(s['dani.trust'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'dani.trust': 1 } } } ] }
         ] }
     ] },
     { t: 'p', text: "The cello had stopped. The creek went on. Somewhere up behind the wall a door banged and a voice called something about a key." },
     { t: 'p', text: "Dani stood up. She dusted her hands on the front of her khakis, twice, though there was nothing on them, and picked up her empty cup, and then she reached down and took his cup out of his hands too. It was still half full. He had been holding it the whole way from the dock and had drunk none of it since the first swallow." },
-    { t: 'p', text: "“You were gonna finish that,” she said. “Outta manners. I know you. You’d have drunk the whole thing on the walk back so I wouldn’t feel bad.” She held both cups against her chest. “I don’t feel bad. It was a punishment coffee. Go to bed, Carmel. Go sleep. You look like a dog somebody left out.”" },
+    { t: 'p', text: "“You were gonna finish that,” she said. “Outta manners. I know you. You’d have drunk the whole thing on the walk back so I wouldn’t feel bad.” She held both cups against her chest. “I don’t feel bad. It was a bad coffee. Go to bed, Carmel. Go sleep. You look like a dog somebody left out.”" },
     { t: 'p', text: "She went up the path. He sat on the bench and watched her go, small and straight in her desk polo, with a cup in each hand, not looking back. At ten yards she stopped and turned round." },
     { t: 'p', text: "“Shift’s at four,” Dani said. “Sign in like a person.”" },
     { t: 'p', text: "Then she was round the end of the long stone wall and gone. Behind it, the cello started the eight bars again, from the top, and got them wrong in the same place." }

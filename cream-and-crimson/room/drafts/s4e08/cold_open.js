@@ -54,7 +54,7 @@ PART('cold_open', {
     { t: 'p', text: "The screen door opened again." },
     { t: 'p', text: "The porch parted for it without looking round. Lindsay Arnett came through the gap and past Tori and down the three steps to the walk." },
     { t: 'p', text: "She was in a gray T-shirt and the jeans from yesterday, and her hair was tied up in a knot with a pencil through it, and she had not slept. He could see that from where he stood. She had her car keys in one hand. She had the family chin and Kelsey’s ears, and she was taller than her sister. She had cut his hair in her kitchen with her face six inches from his, and danced with him on Friday. This morning, through a windshield, she had given him one flat look with nothing in it but anger. He had been carrying that look around since nine. He had thought it was the worst she had." },
-    { t: 'p', text: "It was not anger now. She only looked tired, and very clear." },
+    { t: 'p', text: "She was not shouting. It was the same anger, gone cold and very clear, and he took it for nothing else." },
     { t: 'p', text: "She did not come all the way down. She stopped on the walk with ten feet of concrete between them, as you stop when you have a thing to hand over and do not intend to stay." },
     { t: 'p', text: "“Go home, Wes.”" },
     { t: 'p', text: "It was not unkind. She said it the way you would tell somebody the office was closed." },
@@ -80,7 +80,7 @@ PART('cold_open', {
     { t: 'p', text: "She turned and went up the three steps. Tori moved aside for her and then followed her in. Shayna took Callie by the shoulders and steered her through the door. Ardis went, and the senior with the French braid, and Jordyn, closing the phone. Bree was last. She stood at the rail a second longer with her arms still crossed, and looked at him, and he could not have said what the look was; then she went in too, and caught the screen door behind her with two fingers, and let it shut. It did not slam." },
     { t: 'p', text: "The porch was empty. There was a porch swing on it, and a flower box, and a doormat." },
     { t: 'set', fx: { flag: { porchVerdict: true } } },
-    { t: 'p', text: "He did not say anything. There was nobody to say it to, and there was nothing to say. She had not left a single clause open. Every word of it had been fair. He had stood in the sun and listened for the place where she was wrong, as he would have listened for it in a seminar, and it was not there." },
+    { t: 'p', text: "He did not say anything. There was nobody to say it to, and there was nothing to say. She had not left a single clause open. Every word of it had been fair." },
     { t: 'p', text: "He turned round and went back down the walk." },
     { t: 'p', text: "The street watched him do it. The mother with the cooler was still holding the cooler. The boys on the bicycles had not gone anywhere. On a second-floor balcony across the street two Zetas were leaning on the rail with red cups, and one of them said something to the other without taking his eyes off the sidewalk. A white Jetta with Kappa Rho’s letters in the back window came up Third at the speed of a parade float, with four faces turned in it, and went by, and its brake lights came on at the corner and stayed on." },
     { t: 'if', cond: "(s['wes.exposure'] || 0) < 25", then: [

@@ -78,7 +78,7 @@ PART('the_dex', {
     { t: 'p', text: "She looked down at the jacket as if she had only now noticed she was in it. “Doug’s fine. Doug has other jackets.”" },
     { t: 'p', text: "He knew her from somewhere. It sat in the back of his head the way a word does when you can’t get it, and he looked at her, at the hair, at the jacket that didn’t fit, and could not put her anywhere." },
     { t: 'p', text: "She watched him try. She let him go on trying for a while, because she was enjoying it. Then she put him out of his misery." },
-    { t: 'p', text: "“Sunday,” she said. “Third Street. I was on the far curb with a Slurpee. I watched you get *told,* Lambda. In front of everybody. And you just stood there and took it and walked off, and you didn’t say *one word.*” She shook her head slowly, with something very like respect. “That was a *clinic.* I’ve been wanting to meet you for like sixty hours.”" },
+    { t: 'p', text: "“Sunday,” she said. “Third Street. I was on the far curb with a gas-station slushie. I watched you get *told,* Lambda. In front of everybody. And you just stood there and took it and walked off, and you didn’t say *one word.*” She shook her head slowly, with something very like respect. “That was a *clinic.* I’ve been wanting to meet you for like sixty hours.”" },
     { t: 'p', text: "“Who are you?”" },
     { t: 'p', text: "“Piper. Sig Theta. Before you ask, yes, we’re the ones on probation. We’re always the ones on probation. It’s like a sport with us.” She tipped her head at him. “Did you get my question?”" },
     { t: 'p', text: "“What question?”" },
@@ -91,7 +91,7 @@ PART('the_dex', {
     { t: 'p', text: "“Where did you learn to talk like that?” he said. “The voice.”" },
     { t: 'p', text: "“Speedway. My dad’s a crew chief, for a car you’ve never heard of. I grew up in the shop with the radio on.” She shrugged inside DOUG. “I learned to talk off the radio. I’m in Telecom now, so it turns out it was school.”" },
     { t: 'p', text: "He laughed." },
-    { t: 'p', text: "He heard himself do it, a short surprised sound that got out before he had decided anything about it. She was the first person in three days who was neither careful with him nor cruel to him. She did not want to know how he was. She had a beer that was his and a jacket that was Doug’s and a tooth she would not discuss, and she was having a perfectly good time, and she seemed to assume he might, too. It was a different laugh from the one the stairwell had been getting out of him at eleven at night, all year. He did not set the two of them side by side." },
+    { t: 'p', text: "He heard himself do it, a short surprised sound that got out before he had decided anything about it. She was the first person in three days who was neither careful with him nor cruel to him. She did not want to know how he was. She had a beer that was his and a jacket that was Doug’s and a tooth she would not discuss, and she was having a perfectly good time, and she seemed to assume he might, too." },
     { t: 'p', text: "She heard it. She looked extremely pleased, as if she had called it in advance." },
     { t: 'if', cond: "f.s4e8Dex==='went'", then: [
       { t: 'p', text: "She tipped the cup up and finished it and put it down empty on top of the dryer behind her, upside down, with a little click, as you would set down a trophy you had already decided you did not need." }

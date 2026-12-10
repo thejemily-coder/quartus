@@ -40,15 +40,15 @@ PART('on_orders', {
     { t: 'p', text: "She did not answer at once. She looked at him across the two trays, and it was plain that she was actually considering it. She was not doing the bit. She was weighing something, with her mouth a little tight, as she weighed a sentence before she let it into print. It went on for long enough that he felt it in the back of his neck." },
     { t: 'p', text: "“It’s been withdrawn,” she said. “The desk reserves the right to refile.”" },
     { t: 'p', text: "“You can’t tell me there’s a note and then—”" },
-    { t: 'p', text: "“I find that I can. It was easily done.” She put two fingers on the base of her water glass and gave it a quarter-turn on the tray, and looked at the glass, and that was all there was going to be of it. He went back over the week for anything he did. He could not find it, and she did not help him look." },
+    { t: 'p', text: "“I can. It was easily done.” She put two fingers on the base of her water glass and gave it a quarter-turn on the tray, and looked at the glass, and that was all there was going to be of it. He went back over the week for anything he did. He could not find it, and she did not help him look." },
     { t: 'set', fx: { flag: { facePlant: true } } },
     { t: 'p', text: "Then there was only lunch, which this week was the hard part. Three tables in every direction had gone a little too quiet. He was sitting across from the person he had been ordered to sit across from, by her boyfriend and by her house, and she knew that he knew, and each of them was holding a fork." },
     { t: 'choice', id: 's4e8c11_orders', style: 'dialogue', prompt: "*Two people at a table, being seen.*", options: [
       { tag: 'Joke', text: "Make the first joke.",
         fx: { setStat: { 'orders.jokes': 3 }, flag: { s4e8Orders: 'wes' }, log: "Thu Apr 15, the clock table. We were under orders to be seen together. I made the first joke about it." },
         blocks: [
-          { t: 'p', text: "He hooked his foot round the front leg of her chair, under the table, and drew it in an inch." },
-          { t: 'p', text: "She looked down at the chair, and then at him." },
+          { t: 'p', text: "He moved his tray an inch toward the middle of the table and squared it." },
+          { t: 'p', text: "She looked down at the tray, and then at him." },
           { t: 'p', text: "“Sorry,” he said. “I’ve been told to be seen.”" },
           { t: 'p', text: "Her mouth went. It went at one corner first, against instructions, and then she got hold of it, and then she lost it again. He had been waiting all week to see that happen to her." },
           { t: 'p', text: "“The desk is under instruction to be seen with you,” she said, gravely. “On orders from the house.”" },
@@ -76,7 +76,12 @@ PART('on_orders', {
     { t: 'p', text: "And then they were laughing. It was not loud. It was the low kind, mostly in the shoulders, hers with a hand flat on the table to keep it down, his into the grilled cheese. It came up out of him rusty and surprised." },
     { t: 'p', text: "It took them the rest of the half hour to use it up. By the end there were three of them, and they knew the three by heart: *on orders from the house,* and *I’ve been told to enjoy this,* and *for appearances.* She asked him, for appearances, whether he had slept. He reported five hours, on orders from the house. She said she had been told to enjoy that, and found that she did." },
     { t: 'p', text: "Every table in the Commons could see it: Reid Halloran’s girlfriend and the Lambda Nu, under the clock, at noon, laughing. It was exactly what Kappa Rho had asked for. He did not think it was what Kappa Rho had meant." },
-    { t: 'p', text: "At four minutes to one by the wrong clock she squared her knife and fork on the plate. She looked at the salt shaker, which was still on his side." },
+    { t: 'p', text: "At four minutes to one by the wrong clock she squared her knife and fork on the plate." },
+    { t: 'if', cond: "f.s4e8Orders === 'her'", then: [
+      { t: 'p', text: "She looked at the salt shaker, which was still on his side." }
+    ], else: [
+      { t: 'p', text: "She looked at the salt shaker between the two trays." }
+    ] },
     { t: 'p', text: "“It’s the first instruction that house has ever given me,” she said to it, “that I’d have followed anyway.”" },
     { t: 'p', text: "She did not look up to see how that had landed. She took her tray and her bag, and said, “Kincaid,” in the voice for leaving, and went up the long aisle toward the doors at her usual pace. He watched her as far as the registers. Then he made himself look at his plate, and ate the rest of the sandwich, since she had told him to." },
     { t: 'card', kind: 'time', text: "1:05 PM" },
@@ -102,7 +107,7 @@ PART('on_orders', {
     { t: 'p', text: "“Okay,” he said." },
     { t: 'p', text: "Whitney waited, pleasantly, until he had said it in a form she could use." },
     { t: 'p', text: "“Yes. Okay.”" },
-    { t: 'p', text: "He would be in the room. That was the whole of his reason, and he did not look at it any harder than that." },
+    { t: 'p', text: "He would be in the room." },
     { t: 'set', fx: { flag: { whitneyAsked: true } } },
     { t: 'p', text: "She uncapped a gold pen. She turned the planner toward herself, so that the cover stood between him and the page, and wrote something short. He did not see what. He saw only, as the page went over, that it was not an empty one. There was a column of other entries down it in the same small hand, each a few characters long, and they went back a good way." },
     { t: 'p', text: "“Oh, you’re *good,*” Whitney said, capping the pen. He had not done anything." },
@@ -134,8 +139,18 @@ PART('on_orders', {
     { t: 'p', text: "There was a new one at the top, from a quarter past three." },
     { t: 'beat', text: "*was she lying*" },
     { t: 'p', text: "It had no capital and no question mark. Anybody on that street could have written it, from either side. He had said his answer at a dinner table on Monday and on a porch last night. He had not yet put it anywhere that it would stay." },
-    { t: 'p', text: "He typed it. He did not change a word." },
-    { t: 'beat', text: "*No. She told the truth about what she saw. She just didn’t understand it.*" },
+    { t: 'if', cond: "f.s4e8Line === 'gracious'", then: [
+      { t: 'p', text: "He typed the porch’s version, the kinder one. He did not change a word of it." },
+      { t: 'beat', text: "*No. She’s not a liar. She saw something real and read it wrong. That’s all it is.*" }
+    ] },
+    { t: 'if', cond: "f.s4e8Line === 'short'", then: [
+      { t: 'p', text: "He typed the porch’s version, the short one. He did not change a word of it." },
+      { t: 'beat', text: "*No. She told the truth. She got it wrong. Both.*" }
+    ] },
+    { t: 'if', cond: "f.s4e8Line !== 'gracious' && f.s4e8Line !== 'short'", then: [
+      { t: 'p', text: "He typed it. He did not change a word." },
+      { t: 'beat', text: "*No. She told the truth about what she saw. She just didn’t understand it.*" }
+    ] },
     { t: 'p', text: "He pressed the button. It went up under the question, in black, with *Wes Kincaid* over it and the date; and it was on the record now, his, where two hundred and twelve people and three houses could quote it at each other. He read it once on the page. It was as much of the truth as he could tell without telling whose it was." },
     { t: 'set', fx: { flag: { publicLine: true } } }
   ],
