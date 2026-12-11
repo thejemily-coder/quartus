@@ -303,7 +303,7 @@ for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
 }
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
-/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12; S4 romance 30, others 25, wes.want +/-20) ---------- */
+/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12; S4 romance 30, others 25, wes.want +/-20; S5 see capFor) ---------- */
 const SEASON = EP.season ?? 1, capHits = new Set();
 function capFor(k) {
   if (k === 'wes.asks' || k === 'otr.played') return null; // counts, not meters
@@ -314,6 +314,18 @@ function capFor(k) {
   if (SEASON === 3 && ['caroline.paid', 'kelsey.ledger', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
   if (k === 'wes.politics') return [-10, 10];
   if (k === 'wes.temperFloor') return [0, 5];
+  // S5 (season5_bible.md §5.1; DECISIONS S5 Q22): caroline bond/trust/tension 35, caroline.jealous 30, wes.want +/-25,
+  // wes.belief +/-10, lincoln/tack/sully/exposure 30, piper.spark 20, piper.closer + immy.spark 10, reid.radar stays 9, others 25.
+  if (SEASON >= 5) {
+    if (k === 'wes.belief') return [-10, 10];
+    if (k === 'wes.want') return [-25, 25];
+    if (k === 'reid.radar') return [-Infinity, 9];
+    if (/^caroline\.(bond|tension|trust)$/.test(k)) return [-Infinity, 35];
+    if (k === 'caroline.jealous') return [-Infinity, 30];
+    if (/^(lincoln|tack|sully)\.bond$|^(lincoln|tack|sully|exposure)$|^wes\.exposure$/.test(k)) return [-Infinity, 30];
+    if (k === 'piper.spark') return [-Infinity, 20];
+    if (k === 'piper.closer' || k === 'immy.spark') return [-Infinity, 10];
+  }
   if (k === 'wes.belief') return [-5, 5];
   if (k === 'wes.want') return SEASON >= 4 ? [-20, 20] : SEASON >= 3 ? [-12, 12] : SEASON >= 2 ? [-8, 8] : [-5, 5];
   if (SEASON >= 4 && k === 'reid.radar') return [-Infinity, 9];
