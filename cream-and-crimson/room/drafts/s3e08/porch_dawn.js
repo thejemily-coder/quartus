@@ -22,7 +22,7 @@ PART('porch_dawn', {
     { t: 'p', text: "A senior in shirtsleeves came out behind him and clapped him on the shoulder hard enough to slop the coffee." },
     { t: 'p', text: "“Brother Mahler.”" },
     { t: 'p', text: "Cole let it land. Then he looked across the street, for a second, at the porch of the house opposite." },
-    { t: 'p', text: "Wes was on that porch. He had slept on the couch off the kitchen under his own coat and woken at six with the pin in his chest. Now he was on the top step in a sweatshirt with a coffee, his overnight bag at his feet, waiting for it to be late enough to drive to Teter." },
+    { t: 'p', text: "Wes was on that porch. He had slept on the couch off the kitchen under somebody’s fleece blanket and woken at six with the pin still on the coat across the chair. Now he was on the top step in a sweatshirt with a coffee, his overnight bag at his feet, waiting for it to be late enough to drive to Teter." },
     { t: 'p', text: "Across sixty feet of street, Cole Mahler was looking at him. They had graduated in the same class in Carmel, and at Christmas, at Mass, Cole had taken his hand at the peace. Neither of them had a hand free now that was not holding something hot." },
     { t: 'choice', id: 'e8c9_hand', style: 'action', prompt: "*Cole Mahler, across the street, with a new pin.*", options: [
       { tag: 'Lift a hand', text: "Lift a hand.",

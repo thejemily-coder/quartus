@@ -139,7 +139,7 @@ PART('late_minute', {
     { t: 'p', text: "“Then mark it.”" },
     { t: 'p', text: "He had kept the count on his fingers, as he had kept pitch counts, and by his count one year had been answered twice." },
     { t: 'p', text: "“Thirty-eight for forty,” he said." },
-    { t: 'p', text: "“That will do. The desk has curfew at one and it is a quarter to.”" },
+    { t: 'p', text: "“That will do. The desk has curfew at one and it is nearly the hour.”" },
     { t: 'p', text: "“You’ve got eight minutes.”" },
     { t: 'p', text: "“The desk rounds up.” The blower went off. He heard a key come out, and a door. “Thank you for the examination. You’re a hard marker. I’d like that entered.”" },
     { t: 'p', text: "“Entered.”" },
@@ -179,7 +179,7 @@ PART('late_minute', {
         ] }
     ] },
     { t: 'p', text: "He read it twice, and was aware of reading it twice. He was grinning at a telephone on a staircase at five to one. Two flights down somebody came in from the cold and stamped, and he got up off the step." },
-    { t: 'p', text: "He went up to four. The hall was dark, and down at the far end somebody’s door stood open on a movie with the sound low. Isaiah was asleep with his bag packed by the door. Wes got his boots off in the dark and sat on the edge of the bed with his coat still on." },
+    { t: 'p', text: "He went up to four. The hall was dark, and down at the far end somebody’s door stood open on a movie with the sound low. Isaiah was asleep with his bag packed by the door. Wes got his boots off in the dark on the desk chair and sat there a minute with his coat still on." },
     { t: 'p', text: "There was a girl he liked, and it was easy. This was what getting on with it looked like." },
     { t: 'p', text: "He set the alarm for five. He put the phone on the desk, face up, as he always did." }
   ],

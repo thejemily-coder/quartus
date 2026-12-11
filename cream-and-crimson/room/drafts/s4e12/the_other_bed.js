@@ -25,7 +25,7 @@ PART('the_other_bed', {
     { t: 'p', text: "Her book bag stood on the desk chair with its buckles done up. It had come back from the library at ten and nothing had been taken out of it. The laptop was inside it. The desk was bare except for a planner, shut, with a pen laid across it." },
     { t: 'p', text: "The bottom drawer of her dresser stood open three inches. A gray sleeve hung out of it over the lip, as far as the cuff. It was a man’s sweatshirt sleeve, heavy cotton, with the ribbing gone soft." },
     { t: 'set', fx: { flag: { drawerOpen: true } } },
-    { t: 'p', text: "A card went through the reader outside. The handle turned. Last Wednesday that door had opened at five minutes to one. Tonight a margin downstairs at Briscoe said half past twelve, and it had been kept to within a quarter of an hour." },
+    { t: 'p', text: "A card went through the reader outside. The handle turned. Last Wednesday that door had opened at five minutes to one. Tonight a margin downstairs at Briscoe said half past twelve, and it had been kept to within half an hour." },
     { t: 'p', text: "Ruth Ann Yoder came in with her coat on and her hair down her back, loose, inside the collar. She had the door shut behind her before she looked up." },
     { t: 'p', text: "Caroline had lifted her head at the sound of the card. She had not had time to do anything else." },
     { t: 'p', text: "Her eyes were red. The lids were swollen, and the skin under them was blotched, and there was a crease down one cheek from the sheet. Her hair was pushed back off her forehead on one side only. Her mouth was a little open. Nothing on the face had been arranged. All year, in every room, a smile had been ready on it before the door finished opening. It was not there." },

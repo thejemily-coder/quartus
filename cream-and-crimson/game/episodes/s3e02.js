@@ -1274,7 +1274,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“*Whole* chapters. So I got down behind the cage.” She made herself small on the step, and her voice went up into her nose and came out tiny and businesslike. “‘Excuse me. I didn’t follow that last part. Why’d the frog do that?’” Then she dropped it into her chest, slow and grave, a seven-year-old with a great deal to bear. “‘He was *sad,* Biscuit.’ ‘Oh. Okay. Go on.’ We did that for three weeks. Then Biscuit got tired a lot. Biscuit goes, ‘Can Miss Kelsey listen today? She won’t look.’ And then one day Biscuit was at the dentist.”"
+     "text": "“*Whole* chapters. So I got down behind the cage.” She made herself small on the step, and her voice went up into her nose and came out tiny and businesslike. “‘Excuse me. I didn’t follow that last part. Why’d the frog do that?’” Then she dropped it into her chest, slow and grave, a seven-year-old with a great deal to bear. “‘He was *sad,* Biscuit.’ ‘Oh. Okay. Go on.’ We did that for three weeks. Then the boy got tired a lot. He goes, ‘Can Miss Kelsey listen today? She won’t look.’ And then one day he was at the dentist.”"
     },
     {
      "t": "p",
@@ -1800,7 +1800,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Across the street Zeta was lit to the roof. There was a list at that door tonight with his name on it, in somebody’s round hand, and a man who had meant it when he put it there. He did not look over."
+     "text": "Across the street Zeta was lit to the roof. Reid had said there would be a list at that door tonight, with his name on it. He did not look over."
     },
     {
      "t": "p",
@@ -2571,7 +2571,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“That will do. The desk has curfew at one and it is a quarter to.”"
+     "text": "“That will do. The desk has curfew at one and it is nearly the hour.”"
     },
     {
      "t": "p",
@@ -2732,7 +2732,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He went up to four. The hall was dark, and down at the far end somebody’s door stood open on a movie with the sound low. Isaiah was asleep with his bag packed by the door. Wes got his boots off in the dark and sat on the edge of the bed with his coat still on."
+     "text": "He went up to four. The hall was dark, and down at the far end somebody’s door stood open on a movie with the sound low. Isaiah was asleep with his bag packed by the door. Wes got his boots off in the dark on the desk chair and sat there a minute with his coat still on."
     },
     {
      "t": "p",
@@ -6143,7 +6143,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The hall on four was dark and smelled of somebody’s microwave popcorn from the night before. He let himself into 4N-12 with the key held flat so it would not ring on the others. The blind was down. Isaiah was face down on the far bed with one arm hanging off it and the ankle up on a folded towel, and he did not move at all."
+     "text": "The hall on four was dark and smelled of somebody’s microwave popcorn from the night before. He let himself into 4N-12 with the key held flat so it would not ring on the others. The blind was down. Isaiah was face down on the bottom bunk with one arm hanging off it and the ankle up on a folded towel, and he did not move at all."
     },
     {
      "t": "if",
@@ -6183,7 +6183,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He took his shoes off sitting on the edge of his own bed. It was made. It had been made since Sunday morning, and it looked at him as if it had waited up."
+     "text": "He took his shoes off sitting in the desk chair, under his own bunk. The bed above him was made. It had been made since Sunday morning, and it looked down at him as if it had waited up."
     },
     {
      "t": "set",
@@ -6203,7 +6203,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "He slept four hours and woke up hungry, in a room with the blind down and nobody in the other bed. There was noise down the hall. It was the noise a floor makes when nobody on it has anywhere to be."
+     "text": "He slept four hours and woke up hungry, in a room with the blind down and nobody in the bunk below. There was noise down the hall. It was the noise a floor makes when nobody on it has anywhere to be."
     },
     {
      "t": "p",

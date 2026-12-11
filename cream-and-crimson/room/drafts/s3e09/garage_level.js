@@ -45,7 +45,7 @@ PART('garage_level', {
           { t: 'p', text: "His father’s hand stopped on the level." },
           { t: 'p', text: "It stopped an inch short of the pegboard, the bubble dead center. He did not turn round. Wes looked at his father’s back, the Sunday sweater, and waited." },
           { t: 'p', text: "“You know the daughter.”" },
-          { t: 'p', text: "It was the same sentence. It was word for word the sentence from December, at this bench, under this bulb, over a page of cream paper, and in December Wes had said he didn’t." },
+          { t: 'p', text: "It was the same sentence. It was word for word the sentence from December, at this bench, under this bulb, over a page of cream paper, and in December Wes had let his father answer it for him: *From the study group.*" },
           { t: 'p', text: "He did not say it now." },
           { t: 'p', text: "The radio on the shelf was off. Down the basement stairs somebody slapped a card on the carpet and said “*Mine,*” in Kelsey’s voice, and Teddy yelled, and the house went quiet again. His father stood with the level held out in front of him for what Wes would have called a long time, if anybody had asked." },
           { t: 'p', text: "“…All right,” said his father." },

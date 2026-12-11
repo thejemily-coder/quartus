@@ -39,7 +39,7 @@ PART('sully_one', {
         { t: 'p', text: "Then, as if he had found one more thing on it: “Tanner said you knocked.”" }
       ] }
     ] },
-    { t: 'p', text: "Wes had taken forty-four of them, by text and lately through the plaster, and sent every one of them back, and not once had he thought about what the number was for on a morning it went back to one. He thought about it now, in his own doorway, in his socks." },
+    { t: 'p', text: "Wes had taken every one of them, by text and lately through the plaster, and sent every one of them back, and not once had he thought about what the number was for on a morning it went back to one. He thought about it now, in his own doorway, in his socks." },
     { t: 'choice', id: 'e7c5_one', style: 'action', prompt: "*He said it first. Nobody asked.*", options: [
       { tag: 'Sit', text: "Sit down on the floor across from him.",
         fx: { flag: { sullyDid: 'sat', sullySlip: true } },

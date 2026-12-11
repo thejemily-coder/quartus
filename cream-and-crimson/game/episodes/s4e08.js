@@ -2271,7 +2271,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“She was good to the desk,” Dani said, after a while. “I’ll tell you that. Every time. Signed in every time, her whole name, nice handwriting, little circle over the i like a sixth grader. Never once tried to walk past me. Always said my name. *Hi, Dani.*” She did Kelsey’s voice for two words, not as a joke; she did it exactly, bright and up at the end, and then put it down again. “People don’t say my name at that desk. They say *hey* and they look at the elevator. She said it every time like it was a nice thing to say.”"
+     "text": "“She was good to the desk,” Dani said, after a while. “I’ll tell you that. Every time. Signed in every time, her whole name, nice handwriting, big round letters like a sixth grader. Never once tried to walk past me. Always said my name. *Hi, Dani.*” She did Kelsey’s voice for two words, not as a joke; she did it exactly, bright and up at the end, and then put it down again. “People don’t say my name at that desk. They say *hey* and they look at the elevator. She said it every time like it was a nice thing to say.”"
     },
     {
      "t": "p",
@@ -3587,7 +3587,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“A candidate falls short of a bid by two votes. Seven months later the house has turned over. Owen Renner says ask him in the fall. What are the odds on the same candidate, same house, in September, if he runs with Owen?”"
+         "text": "“A candidate falls short of a bid by two votes. Six months later the house has turned over. Owen Renner says ask him in the fall. What are the odds on the same candidate, same house, in September, if he runs with Owen?”"
         },
         {
          "t": "p",

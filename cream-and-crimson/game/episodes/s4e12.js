@@ -2016,7 +2016,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was not in a file. There was a stamp on it. It was addressed in her own upright hand, the hand that wrote the Items."
+     "text": "It was not in a file. There was a stamp on it. It was addressed in her own slanted hand, the hand that wrote the Items."
     },
     {
      "t": "p",
@@ -3032,7 +3032,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He was on four north again by a quarter to one. The tape was still on the door. He left it for Isaiah to take down."
+     "text": "He was on four north again a little after one. The tape was still on the door. He left it for Isaiah to take down."
     }
    ],
    "next": "the_other_bed"
@@ -3078,7 +3078,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A card went through the reader outside. The handle turned. Last Wednesday that door had opened at five minutes to one. Tonight a margin downstairs at Briscoe said half past twelve, and it had been kept to within a quarter of an hour."
+     "text": "A card went through the reader outside. The handle turned. Last Wednesday that door had opened at five minutes to one. Tonight a margin downstairs at Briscoe said half past twelve, and it had been kept to within half an hour."
     },
     {
      "t": "p",
@@ -3774,7 +3774,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He found that his right hand had gone round his left wrist, over the watch, and was holding on. She had wound that watch on a Wednesday. He made the hand let go."
+     "text": "He found that his right hand had gone round his left wrist, over the watch, and was holding on. Ruth Ann had counted that watch to twenty on a Wednesday. He made the hand let go."
     },
     {
      "t": "p",
@@ -7215,7 +7215,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Saab went up Jordan with its top up and its one yellow headlight. The BlackBerry lay on the passenger seat, where she had dropped it getting in."
+     "text": "The Saab went up Jordan with its top up. The BlackBerry lay on the passenger seat, where she had dropped it getting in."
     },
     {
      "t": "p",
@@ -7281,7 +7281,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A car came up Jordan from the south with one yellow headlight. It did not turn in anywhere. It came to the far curb, straight across from him, and stopped. The headlight went out."
+     "text": "A car came up Jordan from the south, slowly, with its top up. It did not turn in anywhere. It came to the far curb, straight across from him, and stopped. The headlights went out."
     },
     {
      "t": "p",
@@ -7369,7 +7369,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She signed against her knee, under the porch light, in the upright hand."
+     "text": "She signed against her knee, under the porch light, in the small slanted hand."
     },
     {
      "t": "p",

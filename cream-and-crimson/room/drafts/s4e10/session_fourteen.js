@@ -16,7 +16,7 @@ PART('session_fourteen', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "At lunch she had been first. She was always first. His tray was beside hers with the fork laid across it, the way it had been at every lunch for two weeks, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it." },
+    { t: 'p', text: "At lunch she had been first. She was nearly always first now. His tray was beside hers with the fork laid across it, the way it had been at most lunches that fortnight, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it." },
     { t: 'card', kind: 'location', text: "Wells Library · 7:58 PM" },
     { t: 'p', text: "Lincoln was already at the table, in the necktie, with the thermos and the three pencils sharpened to one length. The folder in front of him had come out of the label maker that afternoon. **SESSION 14 (SPRING) — TUESDAY.** Beside it lay a thinner folder with no label, and a green ledger from the Kelley bookstore." },
     { t: 'p', text: "Ruth Ann came at 7:58 with her flat blue cushion under one arm and the dented green thermos in the other hand. She set the cushion on the library’s chair and sat on it, and squared her pharmacology text to the edge of the table." },

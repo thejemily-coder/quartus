@@ -22,7 +22,7 @@ PART('moms_weekend', {
     { t: 'p', text: "“I ironed Friday.”" },
     { t: 'p', text: "“Then you’re on time for the first time in your life.” He hitched the bag. He was going home to Warren Township for the night, and church in the morning with his father watching him from the deacons’ row. “Back tomorrow. Afternoon. Don’t let the grandmother find anything.”" },
     { t: 'p', text: "“She does collars now.”" },
-    { t: 'p', text: "“Then God help your collar.” And he was gone down the hall, six foot five of him, ducking the exit sign out of habit." },
+    { t: 'p', text: "“Then God help your collar.” And he was gone down the hall, six foot two of him, the bag swinging." },
     { t: 'p', text: "The room was very quiet without him. Isaiah’s bed was made square, as it was always made. On the desk Colin’s binder sat where it had sat since Thursday, *RISK MANAGEMENT PLAN — DRAFT* on the spine, without a mark in it. Wes showered off the lake and the bus. He put on the white shirt and the gray trousers and stood in front of the mirror on the back of the door with his collar up." },
     { t: 'p', text: "*saturday u can dress urself,* she had written. He had two ties to do it with." },
     { t: 'choice', id: 's4e7m8_wear', style: 'action', prompt: "Two ties on the closet door.", options: [

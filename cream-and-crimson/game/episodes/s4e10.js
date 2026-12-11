@@ -516,7 +516,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not go to Third Street. He thought about it in the shower, and it took about as long as the shower. There was a porch on Third Street with a swing on it, and eight days ago he had stood on the walk in front of that porch while nine girls watched her sister send him home, and half the row had watched him go. If he went up that walk again he would be saying it to a house. Dani had said *that house* and *nine o’clock*, and he did not think she had pictured nine girls on a porch; she had pictured a schedule. And Kelsey had a ten-ten on Mondays in the Education building on Rose Avenue. For ten weeks he had walked her to it from Teter with her bag on his shoulder. He knew which door."
+     "text": "He did not go to Third Street. He thought about it in the shower, and it took about as long as the shower. There was a porch on Third Street with a swing on it, and eight days ago he had stood on the walk in front of that porch while nine girls watched her sister send him home, and half the row had watched him go. If he went up that walk again he would be saying it to a house. Dani had said *that house* and *mornin’*, and he did not think she had pictured nine girls on a porch; she had pictured a schedule. And Kelsey had a ten-ten on Mondays in the Education building on Rose Avenue. For ten weeks he had walked her to it from Teter with her bag on his shoulder. He knew which door."
     },
     {
      "t": "card",
@@ -2902,7 +2902,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "At lunch she had been first. She was always first. His tray was beside hers with the fork laid across it, the way it had been at every lunch for two weeks, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it."
+     "text": "At lunch she had been first. She was nearly always first now. His tray was beside hers with the fork laid across it, the way it had been at most lunches that fortnight, and when he came through the Commons door she looked up and did not look away. She watched him the whole forty yards. She did it on purpose, with the corner of her mouth held very still. He sat. She passed him the pepper he had not asked for. Neither of them mentioned it."
     },
     {
      "t": "card",
@@ -4619,7 +4619,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was Colin’s binder still, mostly. It had Colin’s eleven sections and a second hand in the margins in pencil, small and certain, disagreeing with the dates of things. Since last night it also had a twelfth section, one page in his own handwriting. It had come out of a telephone call on Tuesday. He had written it at two in the morning at the desk in 4N-12 and gone over it four times, and it said less every time."
+     "text": "It was Colin’s binder still, mostly. It had Colin’s eleven sections and a second hand in the margins in pencil, small and certain, disagreeing with the dates of things. Since Wednesday morning it also had a twelfth section, one page in his own handwriting. It had come out of a telephone call on Tuesday. He had written it at two in the morning at the desk in 4N-12 and gone over it four times, and it said less every time."
     },
     {
      "t": "p",
@@ -7587,7 +7587,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Mrs. Halloran,” she said, “has taken it as she takes most things. Which is to say, as an opportunity. By five o’clock she had told the story of her own soaking to three tables, and it had improved every time, and by the last of them she had been struck by lightning and refused medical attention. Mr. Halloran’s gin was perfectly dry throughout. Nobody has thanked her for it.”"
+     "text": "“Mrs. Halloran,” she said, “has taken it as she takes most things. Which is to say, as an opportunity. By four o’clock she had told the story of her own soaking to three tables, and it had improved every time, and by the last of them she had been struck by lightning and refused medical attention. Mr. Halloran’s gin was perfectly dry throughout. Nobody has thanked her for it.”"
     },
     {
      "t": "p",

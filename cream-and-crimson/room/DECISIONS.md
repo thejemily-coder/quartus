@@ -1921,3 +1921,8 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - **Poorer families:** keep older devices longer.
 - The room motivates each upgrade on the page (gift, broken phone, contract renewal), logs it in KNOWLEDGE_LEDGER C24 (Devices and cars), and never upgrades anyone off-period (check s5_period_notes.md and later period notes for release dates).
 - Supersedes the period-research brief's "do not change any established device"; that brief meant no silent or anachronistic changes.
+
+## END-OF-S4 FRESH READ (S3 + S4), rulings
+- Done: review/s3e*/s4e*_fresh.md, season3_summary.md, season4_summary.md, SERIES_CANON revised (25,405 words), KNOWLEDGE_LEDGER corrections (PENDING-save blocks for S4E08-E11 reconciled to the real saves), cast_bible "CURRENT STATE AFTER S4", 95 text fixes across all 22 episodes (review/s34_text_errata.md), s5_period_notes.md.
+- RULING (showrunner, established version): Wes's Briscoe call step is the FIRST stair above the fourth-floor landing (flight up toward five), the penny against its riser (S2E03, S4E03). S3E10 cold_open fixed from "third step".
+- OPEN for S5 planning: Teddy's 2010 birthday (11 in fall 2009); the remaining open flags listed in SERIES_CANON §8 and the ledger's CORRECTIONS LOG #39.

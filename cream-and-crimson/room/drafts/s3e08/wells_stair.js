@@ -69,7 +69,7 @@ PART('wells_stair', {
     { t: 'p', text: "“It is a practice that has kept men decent for a century. You will not be the one to end it.”" },
     { t: 'p', text: "He laughed, and the stairwell took it up and down two floors, and she pressed her mouth flat against whatever it did and picked up her bag." },
     { t: 'p', text: "“**…Go be initiated. The desk will not call tomorrow. It has been told what a Friday is.**”" },
-    { t: 'p', text: "Then she went down the stairs, at an ordinary pace, with the bag on her shoulder and one gloved hand on the rail, and did not look back up, and the door at the bottom opened and let in the noise of the lobby and closed on it." },
+    { t: 'p', text: "Then she went down the stairs, at an ordinary pace, with the bag on her shoulder and one bare hand on the rail, and did not look back up, and the door at the bottom opened and let in the noise of the lobby and closed on it." },
     { t: 'set', fx: { flag: { tieTied: true }, log: "Thu Feb 18. The tie. Half-Windsor." } },
     { t: 'if', cond: "(s['caroline.tension'] || 0) < 18", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
     { t: 'p', text: "He went up. He had a reading due, so he went to the third floor and stood among the stacks by a window that looked over Tenth Street, where the buses were putting their lights on, and he put his hand up to his throat. A girl at a carrel looked up at him, and at the tie, with the suspicion a library keeps for a man in a tie, and went back to her book." },

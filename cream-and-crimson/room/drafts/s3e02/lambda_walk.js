@@ -65,7 +65,7 @@ PART('lambda_walk', {
     { t: 'p', text: "“Walk me. It’s on your way.”" },
     { t: 'p', text: "“It’s not on my way.”" },
     { t: 'p', text: "“Walk me anyway. I won seven times.”" },
-    { t: 'p', text: "Across the street Zeta was lit to the roof. There was a list at that door tonight with his name on it, in somebody’s round hand, and a man who had meant it when he put it there. He did not look over." },
+    { t: 'p', text: "Across the street Zeta was lit to the roof. Reid had said there would be a list at that door tonight, with his name on it. He did not look over." },
     { t: 'p', text: "They went down Jordan the other way." }
   ],
   next: 'teter_door'

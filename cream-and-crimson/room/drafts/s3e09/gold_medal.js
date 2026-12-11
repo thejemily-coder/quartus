@@ -74,7 +74,7 @@ PART('gold_medal', {
     { t: 'set', fx: { flag: { pamEllen: true } } },
     { t: 'if', cond: "(s['kelsey.family'] || 0) < 12", then: [ { t: 'set', fx: { stat: { 'kelsey.family': 1 } } } ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
-      { from: 'Lincoln', text: "Report: did the quorum’s manager make a good impression. I have a rubric.", time: 'Sun 5:10 PM' }
+      { from: 'Lincoln', text: "Report: did the quorum’s captain make a good impression. I have a rubric.", time: 'Sun 5:10 PM' }
     ] },
     { t: 'choice', id: 'e9m7_rubric', style: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', time: 'Sun 5:12 PM', prompt: "*Lincoln has a rubric.*", options: [
       { tag: 'Exceeds', text: "“Exceeds.”", sms: "Exceeds.",

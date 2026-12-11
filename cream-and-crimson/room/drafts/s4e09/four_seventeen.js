@@ -65,7 +65,7 @@ PART('four_seventeen', {
     { t: 'p', text: "“Well,” Whitney said to the ceiling. “There it is.”" },
     { t: 'p', text: "She said it like a woman closing a ledger she had enjoyed keeping. Then she patted his back twice, briskly, and pushed him off her." },
     { t: 'card', kind: 'time', text: "1:26 AM" },
-    { t: 'p', text: "They lay side by side on top of the spread, on their backs, not touching. It was a narrow bed for a high one, and there were about four inches between her shoulder and his. Neither of them did anything about the four inches. On the dresser the laptop had started “Paparazzi” for the third time. She had put it on repeat. He did not know if that was a joke and did not ask." },
+    { t: 'p', text: "They lay side by side on top of the spread, on their backs, not touching. It was a narrow bed for a high one, and there were about four inches between her shoulder and his. Neither of them did anything about the four inches. On the dresser the laptop had started “Paparazzi” over again. She had put it on repeat. He did not know if that was a joke and did not ask." },
     { t: 'p', text: "The radiator knocked. Somewhere above them, a long way off, a toilet flushed in the old pipes." },
     { t: 'p', text: "He did not decide to say it. It was just the next true thing, and she was the one person in the building he could say it to who would not do anything about it." },
     { t: 'p', text: "“I wanted to leave with somebody else tonight,” he said." },

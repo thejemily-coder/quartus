@@ -55,7 +55,7 @@ PART('alabama', {
     { t: 'p', text: "“**It has a sign up.**” A beat. “**It’s a very small sign.**”" },
     { t: 'p', text: "At the front bumper Teo put a hand over his mouth. The peel of the banana swung." },
     { t: 'p', text: "“**How is the vehicle,**” she said. “**How are its rules. The desk has been thinking about rule five since yesterday. It is the only rule the desk has ever read that is addressed to a person by name. Has Mateo complied?**”" },
-    { t: 'p', text: "“Mateo drove the first leg. No party. He picked Rhett’s playlist to keep the peace, so Rhett sang ‘Party in the U.S.A.’ at five in the morning outside Columbus, Indiana. All of it. With the parts where she talks.”" },
+    { t: 'p', text: "“Mateo drove the first leg. No party. He said he picked the music, to keep the peace, and Rhett sang ‘Party in the U.S.A.’ at a quarter to five outside Columbus, Indiana. All of it. With the parts where she talks.”" },
     { t: 'p', text: "“**The desk is aware of that song. The desk did not consent to it.**”" },
     { t: 'p', text: "“Nobody did. It was an act of war.” He looked into the van. The laminated card hung from the rearview on its loop of red yarn, turning a little in the air from the open door, and on the back of it, which was facing him, there was a new line in black Sharpie in Teo’s square capitals and four sets of initials under it in four different hands. “There’s a rule six now.”" },
     { t: 'p', text: "“**There was a rule six yesterday. The desk was told it was crossed out.**”" },

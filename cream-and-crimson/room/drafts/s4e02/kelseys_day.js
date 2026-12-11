@@ -101,9 +101,9 @@ PART('kelseys_day', {
             { from: '(317) 555-0126', text: "correct. floor guy knows ball.", time: 'Thu 4:15 PM' }
           ] },
           { t: 'p', text: "Kelsey read it over his shoulder. “*My* word. He’s quoting me.”" },
-          { t: 'p', text: "“It’s a long story.”" },
-          { t: 'p', text: "“Is it about *floors?*”" },
-          { t: 'p', text: "“Mostly.”" }
+          { t: 'p', text: "“He says he got it from you.”" },
+          { t: 'p', text: "“He did. Wednesday. I have *witnesses.*”" },
+          { t: 'p', text: "“He says he’s citing his sources.”" }
         ] },
       { tag: 'Not Butler', text: "Type: *not butler.*",
         fx: { flag: { s4e2M7: 'notbutler' }, log: "Thu Mar 18. Isaiah has Butler in his Sweet 16. I said not Butler." },

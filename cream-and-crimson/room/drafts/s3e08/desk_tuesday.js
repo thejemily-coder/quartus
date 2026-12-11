@@ -14,7 +14,7 @@ PART('desk_tuesday', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Kelsey had opened the box at eleven, cross-legged on the bottom bunk, while Bree read the clues aloud from the top one in the voice of a woman reading a will. There was a great deal of sky-blue tissue. Under it was a house scarf, sky blue and yellow in wide stripes, with a card safety-pinned to the fringe: *since yours is on a nurse.* Under the scarf, in the same bubble letters as the label Dani had signed over the counter at eight, was a note." },
+    { t: 'p', text: "Kelsey had opened the box at eleven, cross-legged up on the loft, while Bree read the clues aloud from her own bed in the voice of a woman reading a will. There was a great deal of sky-blue tissue. Under it was a house scarf, sky blue and yellow in wide stripes, with a card safety-pinned to the fringe: *since yours is on a nurse.* Under the scarf, in the same bubble letters as the label Dani had signed over the counter at eight, was a note." },
     { t: 'p', text: "*YOUR BIG IS WATCHING. SO IS HIS FLIP CUP RECORD.*" },
     { t: 'p', text: "Kelsey had read it three times. “She’s *good,*” she had said, with real professional respect, and had put the scarf on to see how it went with a T-shirt and a pair of boxer shorts with tacos on them. It went. Then she had lain back to think about who it could be, and that was forty minutes ago. She was asleep in it now, on her side, with the tissue paper in her lap and the lamp on the rail still burning. Nothing hung off the lamp. Since this morning there had been nothing to hang." },
     { t: 'p', text: "The phone lit on the desk. He took it out into the hall." },

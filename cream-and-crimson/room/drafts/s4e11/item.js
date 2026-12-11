@@ -63,7 +63,7 @@ PART('item', {
     { t: 'p', text: "“It was a good session,” Caroline said. It was pleasant. It was the door of it shut on its arm, quietly, the way the inner door at Read shut, without a sound until the very end. “I have a piece to finish. Good night, Kincaid.”" },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "Eighteen minutes. He lay with the phone on his chest." },
-    { t: 'p', text: "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October. A week ago last night, on a dark path, she had asked him not to think one particular thing of her. Since Saturday nothing she had said to him could have been mistaken for it." }
+    { t: 'p', text: "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October. A week ago Monday night, on a dark path, she had asked him not to think one particular thing of her. Since Saturday nothing she had said to him could have been mistaken for it." }
   ],
   next: 'whitlocks'
 });

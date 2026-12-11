@@ -140,7 +140,7 @@ PART('this_much', {
     { t: 'p', text: "“Good luck at nine.”" },
     { t: 'p', text: "“I do not require luck. I require the kidneys, and I have them.” She put the card to the reader. “Good night, Wesley.”" },
     { t: 'p', text: "She went in, and up, with her hair down her back." },
-    { t: 'p', text: "He was on four north again by a quarter to one. The tape was still on the door. He left it for Isaiah to take down." }
+    { t: 'p', text: "He was on four north again a little after one. The tape was still on the door. He left it for Isaiah to take down." }
   ],
   next: 'the_other_bed'
 });

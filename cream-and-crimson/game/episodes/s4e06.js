@@ -810,7 +810,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "Caroline had not stepped back from the glass. The room inside had already let go of the television; men were finding their shoes, a pledge was being sent for a trash bag. She went on looking at the screen two seconds longer than any of them, at a boy in white standing at half court with his hands on his head. Then she looked at Wes, once: at him, not at the hand Kelsey was holding, and not for long. Then she bent, and picked up her bag off the boards, and when Kelsey had finished telling him what her father would be like at breakfast and he looked round, the glider was moving an inch forward and an inch back with nobody in it, and the camel coat was already past the hedge, going up Jordan under the streetlights."
+       "text": "Caroline had not stepped back from the glass. The room inside had already let go of the television; men were finding their shoes, a pledge was being sent for a trash bag. She went on looking at the screen two seconds longer than any of them, at a boy in white standing at half court with his hands on his head. Then she looked at Wes, once: at him, not at the hand Kelsey was holding, and not for long. Then she bent, and picked up her bag off the boards, and when Kelsey had finished telling him what her father would be like at breakfast and he looked round, the glider was moving an inch forward and an inch back with nobody in it, and the camel coat was already past the hedge, going down Jordan under the streetlights."
       }
      ],
      "else": [
@@ -3297,7 +3297,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Range Rover was due at twenty to seven. She closed the laptop and squared it to the edge of the desk. She took the camel coat down off its hanger and laid it on the bed beside the pharmacology, and went to the closet, and came back with a dark green dress on its hanger and laid that beside the coat."
+     "text": "The Range Rover was due at half past six. She closed the laptop and squared it to the edge of the desk. She took the camel coat down off its hanger and laid it on the bed beside the pharmacology, and went to the closet, and came back with a dark green dress on its hanger and laid that beside the coat."
     },
     {
      "t": "p",

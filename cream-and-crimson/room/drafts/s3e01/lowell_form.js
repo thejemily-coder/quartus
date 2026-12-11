@@ -63,7 +63,12 @@ PART('lowell_form', {
     ] },
     { t: 'p', text: "“Monday,” Lowell said, to the page in front of him. “You march on Moscow or you don’t; I forget which I told you. Read it either way. Shut the door to about there.”" },
     { t: 'p', text: "He shut it to about there." },
-    { t: 'p', text: "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap. Wherever the book was this morning, the bus transfer was in it, at 412, where it belonged." },
+    { t: 'p', text: "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap." },
+    { t: 'if', cond: "f.immyBook", then: [
+      { t: 'p', text: "He knew where the book was this morning. It was shut on its transfer, at 412, where it belonged." }
+    ], else: [
+      { t: 'p', text: "The book was on a desk in Collins this morning, open at 412, with the bus transfer in it where it belonged." }
+    ] },
     { t: 'p', text: "He went out the front. The steps had been shoveled to the stone, and they were full of people going up. He went down past them. At the bottom step, where a navy coat had turned round on Tuesday, he found that he was walking with one hand flat on the outside of his coat pocket. He took the hand away and went on down the walk." }
   ],
   next: 'reid_jordan'

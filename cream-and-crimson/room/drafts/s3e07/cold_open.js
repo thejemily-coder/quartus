@@ -25,7 +25,7 @@ PART('cold_open', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: '(317) 555-0139', items: [
       { from: 'lindsay', text: "did you do something or do i need to come over there. i have scissors.", time: 'Thu 7:38 AM' }
     ] },
-    { t: 'p', text: "Lindsay Arnett was the only person he knew under thirty who punctuated a text. She did it the way other people cocked a gun." },
+    { t: 'p', text: "Lindsay Arnett was the only person he knew who put a period on a lowercase text. She did it the way other people cocked a gun." },
     { t: 'choice', id: 'e7m1_scissors', style: 'phone', app: 'sms', owner: 'wes', thread: '(317) 555-0139', time: 'Thu 7:39 AM', prompt: "*The older sister. She has scissors.*", options: [
       { tag: 'Own it', text: "“i did. on my way to fix it.”", sms: "i did. on my way to fix it.",
         fx: { flag: { scissorsReply: 'mine' } },

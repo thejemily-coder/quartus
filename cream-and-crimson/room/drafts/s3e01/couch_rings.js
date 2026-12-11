@@ -56,7 +56,7 @@ PART('couch_rings', {
           { t: 'p', text: "“That’s not why,” Tanner said, and did not explain, and did not have to." }
         ] }
     ] },
-    { t: 'p', text: "At 5:41 the phone went in Wes’s coat, on the right." },
+    { t: 'p', text: "At 5:41 the phone went in Wes’s coat, on the left." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "three people and a table. i made them say the sentence. 'no violation.' also your number this morning was 17 and i liked it.", time: 'Mon 5:41 PM' }
     ] },

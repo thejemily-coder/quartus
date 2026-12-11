@@ -898,7 +898,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Mateo drove the first leg. No party. He picked Rhett’s playlist to keep the peace, so Rhett sang ‘Party in the U.S.A.’ at five in the morning outside Columbus, Indiana. All of it. With the parts where she talks.”"
+     "text": "“Mateo drove the first leg. No party. He said he picked the music, to keep the peace, and Rhett sang ‘Party in the U.S.A.’ at a quarter to five outside Columbus, Indiana. All of it. With the parts where she talks.”"
     },
     {
      "t": "p",
@@ -1729,7 +1729,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Bree had assigned them the master by text from the condo at twenty-five past five, under the subject line *DON’T MAKE IT WEIRD.* It had a king bed under a spread printed with seashells, a dresser with a big mirror bolted to the back of it, a nightstand on each side, and a ceiling fan turning slowly over all of it as if it had been turning since the Carter administration and saw no reason to stop. On the near nightstand was her lamp, unwrapped from its beach towel after eight hundred miles, plugged in and lit, beside his notebook with *Vol. 1.* on the spine. Beside the notebook, his phone, face down."
+     "text": "Bree had assigned them the master by text from the condo at twenty-five past five, under the subject line *DON’T MAKE IT WEIRD.* It had a king bed under a spread printed with seashells, a dresser with a big mirror bolted to the back of it, a nightstand on each side, and a ceiling fan turning slowly over all of it as if it had been turning since the Carter administration and saw no reason to stop. On the near nightstand was her lamp, unwrapped from its beach towel after eight hundred miles, plugged in and lit, beside his notebook, *Vol. 1.* Beside the notebook, his phone, face down."
     },
     {
      "t": "p",
@@ -1825,7 +1825,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He took the cover-up by the hem and lifted, and she put her arms straight up over her head like a kid being got ready for a bath and came out of it with her hair full of static and her eyes enormous. The bikini was yellow. It had been yellow since four o’clock and he had been looking at it since four o’clock through a balcony door and across a kitchen and on a staircase in front of four brothers, and he got the tie at her neck with one pull, and then could not do the one at her back at all; the knot was wet and his hands had stopped being any good. She reached behind herself and did it one-handed without looking."
+     "text": "He took the cover-up by the hem and lifted, and she put her arms straight up over her head like a kid being got ready for a bath and came out of it with her hair full of static and her eyes enormous. The bikini was navy. It had been navy since twenty to six, under a cover-up, on a staircase in front of four brothers, and he had been looking at the edge of the cover-up ever since, and he got the tie at her neck with one pull, and then could not do the one at her back at all; the knot was wet and his hands had stopped being any good. She reached behind herself and did it one-handed without looking."
     },
     {
      "t": "p",
@@ -1849,7 +1849,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He picked her up. She was five-nine and a volleyball player and not built to be picked up by anybody, and she yelped, and locked her ankles behind him out of pure reflex, and he carried her four steps across the room on legs that had squatted behind home plate for nine years and set her down on the edge of the dresser. Bottles went over behind her. Something rolled off and hit the carpet. In the mirror over her shoulder he could see the back of her, the white lines where the bikini had been and the red everywhere it hadn’t, and his own face, which he did not recognize."
+     "text": "He picked her up. She was five-nine and a volleyball player and not built to be picked up by anybody, and she yelped, and locked her ankles behind him out of pure reflex, and he carried her four steps across the room on legs that had squatted behind home plate for nine years and set her down on the edge of the dresser. Bottles went over behind her. Something rolled off and hit the carpet. In the mirror over her shoulder he could see the back of her, the pale of her back with the red marks of the bikini ties across it, and his own face, which he did not recognize."
     },
     {
      "t": "p",
@@ -1933,7 +1933,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He looked. She wanted him to; he could see her wanting it, her chin up and her eyes on his face to watch where his went. The lamp put a warm light down the whole length of her. The burn across her collarbones and the tops of her thighs, and the pale bikini shapes against it like something cut out of paper. The two small white scars on her knees from a gym floor in Franklin. Her nipples dark and tight. The dark trimmed hair between her legs, and her, swollen and wet and open where he had just been. There was sand on her shins and the arch of one foot. She was breathing hard enough that he could see it in her stomach."
+     "text": "He looked. She wanted him to; he could see her wanting it, her chin up and her eyes on his face to watch where his went. The lamp put a warm light down the whole length of her. The pink along her left cheek where the Civic’s window had been, and the rest of her the pale of an Indiana March. The two small white scars on her knees from a gym floor in Franklin. Her nipples dark and tight. The dark trimmed hair between her legs, and her, swollen and wet and open where he had just been. There was sand on her shins and the arch of one foot. She was breathing hard enough that he could see it in her stomach."
     },
     {
      "t": "p",
@@ -2174,7 +2174,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes was at the coffeemaker. He remembered Kentucky, a gas station at four-something in the morning near Elizabethtown, Sully holding up his Razr in the dark, *We got an hour,* and Teo from the back, gravely: *We didn’t* get *it. It’s* lent. It had seemed like a joke at the time. Teo, it was becoming clear, did not make jokes about time."
+     "text": "Wes was at the coffeemaker. He remembered Kentucky, a truck stop in the last of the dark, Sully holding up his Razr, *We got an hour,* and Teo from the back, gravely: *We didn’t* get *it. It’s* lent. It had seemed like a joke at the time. Teo, it was becoming clear, did not make jokes about time."
     },
     {
      "t": "p",
@@ -2921,7 +2921,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "Kelsey looked up at that, delighted, over her cards. “Is that what we’re *calling* her? Okay.” She raised the palm-tree cup toward the end of the balcony. “*Hi, Desk!* Tell her hi.”"
+         "text": "Kelsey looked up at that, delighted, over her cards. “The *Desk!*” She raised the palm-tree cup toward the end of the balcony. “*Hi, Desk!* Tell her hi.”"
         },
         {
          "t": "p",
@@ -4966,7 +4966,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“What about your notebook?” She bumped his shoulder with hers, softly, on the good side. “Your *class* book. *Vol. One.*” She said it with the period on it, the way it was written on the spine. “I don’t know what’s in it. You don’t have to tell me. A man needs a notebook. But I keep thinking, if there’s a *one,* there’s supposed to be a *two.* That’s just how numbers work.”"
+     "text": "“What about your notebook?” She bumped his shoulder with hers, softly, on the good side. “Your *class* book. *Vol. One.*” She said it with the period on it, the way it was written on the first page. “I don’t know what’s in it. You don’t have to tell me. A man needs a notebook. But I keep thinking, if there’s a *one,* there’s supposed to be a *two.* That’s just how numbers work.”"
     },
     {
      "t": "p",
@@ -5792,7 +5792,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did his first. She stood him with his back to the counter and ran the water warm and wet the cloth and wrung it out, and took his chin in her fingers and turned his face toward the light, and wiped the green off him a stroke at a time: the stripe on each cheekbone, the one across his forehead, the shamrock Callie had put on the side of his neck as a surprise. She did it carefully. She did it the way she would do it for a kid in room nine after art, holding the face still with two fingers and looking only at the work. Except that every few strokes her eyes came off the work and found his and stayed a second before they went back."
+     "text": "She did his first. She stood him with his back to the counter and ran the water warm and wet the cloth and wrung it out, and took his chin in her fingers and turned his face toward the light, and wiped the green off him a stroke at a time: the small neat shamrock on his left cheek, and the smudge along his jaw where he had wiped at his own face. She did it carefully. She did it the way she would do it for a kid in room nine after art, holding the face still with two fingers and looking only at the work. Except that every few strokes her eyes came off the work and found his and stayed a second before they went back."
     },
     {
      "t": "p",
@@ -7010,7 +7010,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Teo came out first, in a Bulls shirt and with the shamrock still on his cheek, faded to a bruise, and stopped in the kitchen doorway and looked at the counter as if at a shrine."
+     "text": "Teo came out first, in a Bulls shirt and with a stripe still on each cheekbone, faded to a bruise, and stopped in the kitchen doorway and looked at the counter as if at a shrine."
     },
     {
      "t": "p",
@@ -7361,7 +7361,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "He opened it to the first page, which was blank, as all of them were. He clicked the pen. He wrote it in the top corner, small, the way she would have, pressing hard enough that it would come through on the next page:"
+         "text": "He opened it to the first page, which said *Vol. 1. For the record.* in her blue ink and nothing under it. He clicked the pen. He wrote it in the top corner, small, the way she would have, pressing hard enough that it would come through on the next page:"
         },
         {
          "t": "p",
@@ -7386,7 +7386,7 @@ CC.registerEpisode({
        "blocks": [
         {
          "t": "p",
-         "text": "He opened it to the first page, which was blank, as all of them were, and held the pen over it, clicked, for a while."
+         "text": "He opened it to the first page, which said *Vol. 1. For the record.* in her blue ink and nothing under it, and held the pen over it, clicked, for a while."
         },
         {
          "t": "p",

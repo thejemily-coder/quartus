@@ -376,7 +376,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He went the way he had gone most nights since before Christmas. Past the lounge, where somebody’s popcorn had been burned into the carpet in October and was now part of the building. Past the bathroom and the drinking fountain that ran warm. To the fire door at the north end, which you had to lean on with a shoulder, because the bar stuck. Through it, onto the landing, and down on the third step of the flight that went up toward five, with his back to the cinderblock and his heels on the step below. The cinderblock was painted the color of a filing cabinet and was always cold, in every season, like the inside of a refrigerator nobody had opened."
+     "text": "He went the way he had gone most nights since before Christmas. Past the lounge, where somebody’s popcorn had been burned into the carpet in October and was now part of the building. Past the bathroom and the drinking fountain that ran warm. To the fire door at the north end, which you had to lean on with a shoulder, because the bar stuck. Through it, onto the landing, and down on the first step of the flight that went up toward five, the one with the penny, with his back to the cinderblock and his heels on the step below. The cinderblock was painted the color of a filing cabinet and was always cold, in every season, like the inside of a refrigerator nobody had opened."
     },
     {
      "t": "p",
@@ -830,7 +830,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Somewhere in it his coat slid on the bench and a paperback came half out of the pocket, a library discard with a green spine and a bus transfer sticking out of it for a bookmark. She tipped her head to read the spine sideways."
+     "text": "Somewhere in it his coat slid on the bench and a book came half out of the pocket, a library discard in blue cloth gone gray, with a bus transfer sticking out of it for a bookmark. She tipped her head to read the spine sideways."
     },
     {
      "t": "p",

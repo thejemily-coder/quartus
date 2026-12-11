@@ -3049,7 +3049,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "*Twice. In her life. Both of them him.* He had thought it in a pew, and here it was a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. On a court floor Dani had said she would keep thinking about what better looked like. He did not know either. Paying attention was the part of it he could do tonight. He wanted every bit of this to be a thing she was glad she had chosen."
+     "text": "*Twice. In her life. Both of them him.* He had thought the first half of it in a pew, and here was the second, a fact about a body, hers, moving on his. It did not make him careful. She would not have thanked him for careful. It made him pay attention. On a court floor Dani had said she would keep thinking about what better looked like. He did not know either. Paying attention was the part of it he could do tonight. He wanted every bit of this to be a thing she was glad she had chosen."
     },
     {
      "t": "p",
@@ -4420,7 +4420,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The pledge-labor list,” Strand announced, “for the week of February eighth.” He had read every roll in that room since September in the same voice, a Kentucky auctioneer who had been to college, by surname, and he had skipped the K every time, because the K was not his to read. He did not skip the tradition now. He looked at the sheet, on which there was one name, and drew a long breath, as though it were going to take some time."
+     "text": "“The pledge-labor list,” Strand announced, “for the week of February eighth.” He had read every roll in that room since September in the same voice, a Kentucky auctioneer who had been to college, by surname, and he had skipped the K every time but once, in January, when it had got out of him and been entered as tables; the K was not his to read. He did not skip the tradition now. He looked at the sheet, on which there was one name, and drew a long breath, as though it were going to take some time."
     },
     {
      "t": "p",
@@ -6011,7 +6011,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Ruth Ann gave me last night’s fourth game point by point. She does not embellish. I was impressed anyway.”"
+     "text": "“Ruth Ann gave me last night’s match point by point. She does not embellish. I was impressed anyway.”"
     },
     {
      "t": "p",

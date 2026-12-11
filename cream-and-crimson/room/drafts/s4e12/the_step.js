@@ -23,7 +23,7 @@ PART('the_step', {
     { t: 'p', text: "He was sitting up straight. He had been told to, from a doorway, by a man going in with two empty bottles. It was very likely the last order Tack would ever give him in that house, and he was carrying it out. He sat on the top step with his back off the post and his hands on his knees." },
     { t: 'p', text: "Behind him the house was half in boxes and all asleep. Across Jordan the big house had shut its door at half past twelve, on a song that everybody in it knew the words to. Since then the windows had gone out one at a time. It was dark now from the gutters down. The chairs on its porch were stacked. He had watched the last light go out an hour ago, because there was nothing else to watch." },
     { t: 'p', text: "At about one he had stopped expecting her. He had not gone in. She had said late, and he had said he would be there, and the porch light was on. Somewhere in the last hour it had become simpler to sit than to decide anything." },
-    { t: 'p', text: "A car came up Jordan from the south with one yellow headlight. It did not turn in anywhere. It came to the far curb, straight across from him, and stopped. The headlight went out." },
+    { t: 'p', text: "A car came up Jordan from the south, slowly, with its top up. It did not turn in anywhere. It came to the far curb, straight across from him, and stopped. The headlights went out." },
     { t: 'p', text: "For a minute nothing happened. Then the door opened. She got out and shut it behind her, and stood a moment, and crossed the street." },
     { t: 'p', text: "She crossed it in his sweatshirt." },
     { t: 'p', text: "He saw that before he saw anything else. He saw the gray of it under the one streetlight, and the house’s three letters across the chest. It hung to her hip, over a dress. The sleeves were shoved up to the elbow. Her hair was down. She had nothing in her hands, no bag and no book, and he could not remember ever having seen her without something to carry. She came across Jordan Avenue at her even pace, with the same weight on every step, and up the walk, and stopped at the foot of the steps." },
@@ -45,7 +45,7 @@ PART('the_step', {
     ], else: [
       { t: 'p', text: "She took a pen out of the front pocket of the sweatshirt. She had crossed a street at two in the morning with nothing in her hands and a pen in his pocket. She uncapped it." }
     ] },
-    { t: 'p', text: "She signed against her knee, under the porch light, in the upright hand." },
+    { t: 'p', text: "She signed against her knee, under the porch light, in the small slanted hand." },
     { t: 'p', text: "***C.E.W.***" },
     { t: 'p', text: "And under it, as promised on a sidewalk in April:" },
     { t: 'p', text: "***Corrections.***" },

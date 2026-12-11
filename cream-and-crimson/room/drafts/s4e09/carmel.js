@@ -51,8 +51,7 @@ PART('carmel', {
     { t: 'p', text: "“That is the first true sentence you have said in this kitchen since Christmas,” his mother said, and took the cap off the pen again." },
     { t: 'p', text: "She did not ask him anything else. She did not ask where he had been in a blazer until four in the morning, or with whom he had been dancing. She read half a paragraph. Then, without raising her head, she tipped the pen an inch toward the hall." },
     { t: 'p', text: "“Who told you to wear that? It suits you. You would have gone in the gray.” A mark in the margin. “Somebody has an eye.”" },
-    { t: 'p', text: "“Is Kelsey coming to opening day?”" },
-    { t: 'p', text: "Teddy had put the bowl down. He had the mask in his hand now, by the strap. “She said she would. I wrote her down.” He had; somewhere in the house there was a clipboard with her name on a line of it, in pencil, spelled right." },
+    { t: 'p', text: "Teddy had put the bowl down. “Is Kelsey coming to opening day?” He had the mask in his hand now, by the strap. “She said she would. I wrote her down.” He had; somewhere in the house there was a clipboard with her name on a line of it, in pencil, spelled right." },
     { t: 'choice', id: 's4e9m12_teddy', style: 'dialogue', prompt: "*“Is Kelsey coming to opening day? I wrote her down.”*", options: [
       { tag: 'Truth', text: "“No. We broke up, Ted.”",
         fx: { log: "Sun Apr 18, Carmel. Told Teddy the truth, short: we broke up." },

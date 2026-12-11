@@ -63,7 +63,7 @@ PART('statement_call', {
         { t: 'p', text: "“The altos were told on Tuesday that they were flat. The desk was not flat. The desk was standing next to the girl who was, and has been convicted along with her. There is a second practice. It is on a Sunday afternoon. I was not aware that a Sunday afternoon could be taken from a person. I had thought there was a statute.”" },
         { t: 'p', text: "“Four notes.”" },
         { t: 'p', text: "“And they want all four. One would have thought three, sincerely meant.” Something scraped on her side, a shoe on a step. “The source’s forehead was noted at the session. It is a yellow the desk has only ever seen on a legal pad. Has it been looked at?”" },
-        { t: 'p', text: "“By a nursing student. On the court. She used her thumb.”" },
+        { t: 'p', text: "“By a nursing student, from the sideline. The captain used her thumb.”" },
         { t: 'p', text: "“Then it has been looked at. There is a seam in it.”" },
         { t: 'p', text: "“That’s the ball.”" },
         { t: 'p', text: "“Then the source has been autographed. I’d keep it out of the sun.”" },

@@ -2882,7 +2882,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "There were five of them in the lounge and eleven pizza boxes, four of them current. Wes had the end of the couch nearest the door, which had been his by usage since September. Naveen had the floor. Lincoln had the good chair, the one with both arms, which he had won in a vote nobody else remembered taking. Teo was at the house with a stockpot, and Sully had texted the room a single word, *asleep*, earlier, which Lincoln had read aloud as a dispatch from the front."
+     "text": "There were four of them in the lounge and eleven pizza boxes, four of them current. Wes had the end of the couch nearest the door, which had been his by usage since September. Naveen had the floor. Lincoln had the good chair, the one with both arms, which he had won in a vote nobody else remembered taking. Teo was at the house with a stockpot, and Sully had texted the room a single word, *asleep*, earlier, which Lincoln had read aloud as a dispatch from the front."
     },
     {
      "t": "p",
@@ -4317,7 +4317,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "It was the same sentence. It was word for word the sentence from December, at this bench, under this bulb, over a page of cream paper, and in December Wes had said he didn’t."
+         "text": "It was the same sentence. It was word for word the sentence from December, at this bench, under this bulb, over a page of cream paper, and in December Wes had let his father answer it for him: *From the study group.*"
         },
         {
          "t": "p",
@@ -4643,7 +4643,7 @@ CC.registerEpisode({
      "items": [
       {
        "from": "Lincoln",
-       "text": "Report: did the quorum’s manager make a good impression. I have a rubric.",
+       "text": "Report: did the quorum’s captain make a good impression. I have a rubric.",
        "time": "Sun 5:10 PM"
       }
      ]
@@ -5797,7 +5797,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Inside, the room was cold and dark and smelled of the day before’s baking. She went straight to the mini-fridge under the desk and crouched in front of it with the Pyrex, and then stopped, and said, “Hang on,” and reached up over her head without looking and turned on the lamp on the loft rail. She turned it to low. It was the first time she had wanted the lamp, and it was for the plate. She wanted to see the plate go in right."
+     "text": "Inside, the room was cold and dark and smelled of the day before’s baking. She went straight to the mini-fridge under the desk and crouched in front of it with the Pyrex, and then stopped, and said, “Hang on,” and reached up over her head without looking and turned on the lamp on the loft rail. She turned it to low. She wanted to see the plate go in right."
     },
     {
      "t": "p",

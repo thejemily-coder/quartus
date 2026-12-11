@@ -30,7 +30,7 @@ PART('after_porch', {
     { t: 'p', text: "Good. That one held." },
     { t: 'p', text: "A car came down Jordan, slowly, with its high beams on, and lit the porch rail white for a second, and went on toward Third, and the dark came back in behind it." },
     { t: 'p', text: "*Reid doesn’t know about the phone call, though.*" },
-    { t: 'p', text: "That one came on its own, the way the cold came up out of the step through his jeans: a quarter to one in the morning, nine days ago, her voice from somewhere with snow in it, and the things they had said, which he did not let himself say over again, even to himself. *We were drunk. That’s what drunk is.* He had said that to her the next morning. It had been true." },
+    { t: 'p', text: "That one came on its own, the way the cold came up out of the step through his jeans: twenty to one in the morning, nine days ago, her voice from somewhere with snow in it, and the things they had said, which he did not let himself say over again, even to himself. *We were drunk. That’s what drunk is.* He had told himself that on the balcony. It had been true." },
     { t: 'p', text: "Reid did not know." },
     { t: 'p', text: "He sat with that for a while. It did not go anywhere. It sat next to him on the step, like somebody who had sat down without asking." },
     { t: 'p', text: "In his pocket the phone buzzed once." },

@@ -65,7 +65,7 @@ PART('whos_that', {
         fx: { flag: { s4e2Whos: 'desk', s4e2KHi: true }, log: "Sun Mar 14. Kelsey asked who was on the phone. I said Caroline; the Desk says good evening." },
         blocks: [
           { t: 'p', text: "“Caroline. The Desk says good evening.”" },
-          { t: 'p', text: "Kelsey looked up at that, delighted, over her cards. “Is that what we’re *calling* her? Okay.” She raised the palm-tree cup toward the end of the balcony. “*Hi, Desk!* Tell her hi.”" },
+          { t: 'p', text: "Kelsey looked up at that, delighted, over her cards. “The *Desk!*” She raised the palm-tree cup toward the end of the balcony. “*Hi, Desk!* Tell her hi.”" },
           { t: 'p', text: "At the table Rhett made a small sound, as of a man swallowing a whole broadcast, and Teo’s foot found his shin again." }
         ] },
       { tag: 'She says hi', text: "“Caroline. She says hi.”",

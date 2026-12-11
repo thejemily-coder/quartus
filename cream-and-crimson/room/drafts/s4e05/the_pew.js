@@ -37,7 +37,7 @@ PART('the_pew', {
           { t: 'p', text: "He sang." },
           { t: 'p', text: "He could not sing; that had not changed since a music teacher in the fourth grade had kindly asked him not to. He kept it low and near the tune, and when it went up he waited for it underneath, the way he had in February. Kelsey sang it as an alto sings it, all the way, with her chin up. Her shoulder came against his arm and stayed." },
           { t: 'p', text: "On his other side, without turning her head, without looking at him at all, Mamaw Jean said, under the organ, “There he is.”" },
-          { t: 'p', text: "Somebody else had said that to him a week ago on Jordan Avenue, and meant something else by it. He sang through it." },
+          { t: 'p', text: "He sang through it." },
           { t: 'p', text: "Down the pew, Rick did not sing. Rick stood with the hymnal shut in his big hand and his eyes on the cross, a man at attention. Beside him Pam sang the first line and then stopped singing and stood with her eyes closed, holding the open book against her chest, while the whole church went on around her." }
         ] },
       { tag: 'Mouth it', text: "Mouth it.",
@@ -60,7 +60,7 @@ PART('the_pew', {
     { t: 'p', text: "He watched. He watched with his head down and his eyes open on the hymnal rack." },
     { t: 'p', text: "In the middle of the prayer for the sick, Lindsay’s hand came across. It came across low, below the line of the pew back, where nobody could see, and found Kelsey’s hand in Kelsey’s lap and took it, and squeezed it, once, hard, and held it. Kelsey squeezed back. Neither of them looked. Neither of them lifted her head." },
     { t: 'p', text: "Then Lindsay let go of her sister’s hand, and reached further. Past Kelsey, across her, across the green of the dress, her arm along Kelsey’s lap, until her hand found his, on his knee, by his wrist." },
-    { t: 'p', text: "She squeezed it. Once. Hard. The hand that had cut his hair in her kitchen, that had held the long silver scissors to the back of his neck and said *Sit.* The hand of the person who had been told his sentence on Tuesday and had said *okay* to it." },
+    { t: 'p', text: "She squeezed it. Once. Hard. The hand that had cut his hair in her kitchen, that had held the long silver scissors to the back of his neck and said *Sit.* The hand of the person who had been told his sentence and had said *okay* to it." },
     { t: 'choice', id: 's4e5m12_pew', style: 'action', prompt: "*Lindsay’s hand on his.*", options: [
       { tag: 'Squeeze back', text: "Squeeze back.",
         fx: { flag: { s4e5Pew: 'squeeze' }, log: "Easter, the Arnett pew. Lindsay squeezed my hand. I squeezed back." },

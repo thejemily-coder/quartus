@@ -19,7 +19,11 @@ PART('cut_pin', {
     { t: 'p', text: "There was a pause the length of someone else’s sentence." },
     { t: 'p', text: "“Yes. On the stairs.”" },
     { t: 'p', text: "She lowered the phone. For one second the screen was toward the stairwell." },
-    { t: 'beat', text: "*Sent Items. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*" },
+    { t: 'if', cond: "f.handCount === 'none'", then: [
+      { t: 'beat', text: "*Sent Items. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*" }
+    ], else: [
+      { t: 'beat', text: "*Sent Items. 10:58 AM. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*" }
+    ] },
     { t: 'beat', text: "*Under them, one outgoing call. 11:32 AM.*" },
     { t: 'p', text: "Then her thumb, and it was dark." }
   ],

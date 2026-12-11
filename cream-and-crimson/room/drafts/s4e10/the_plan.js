@@ -35,7 +35,7 @@ PART('the_plan', {
     { t: 'p', text: "Drew stood up at the end of the meal with his clipboard. He had been president for four days and had not yet made a speech, and he did not make one now." },
     { t: 'p', text: "“Saturday,” he said. “Kincaid has the floor. Short.”" },
     { t: 'p', text: "Wes stood up with the binder." },
-    { t: 'p', text: "It was Colin’s binder still, mostly. It had Colin’s eleven sections and a second hand in the margins in pencil, small and certain, disagreeing with the dates of things. Since last night it also had a twelfth section, one page in his own handwriting. It had come out of a telephone call on Tuesday. He had written it at two in the morning at the desk in 4N-12 and gone over it four times, and it said less every time." },
+    { t: 'p', text: "It was Colin’s binder still, mostly. It had Colin’s eleven sections and a second hand in the margins in pencil, small and certain, disagreeing with the dates of things. Since Wednesday morning it also had a twelfth section, one page in his own handwriting. It had come out of a telephone call on Tuesday. He had written it at two in the morning at the desk in 4N-12 and gone over it four times, and it said less every time." },
     { t: 'p', text: "Thirty men looked at him over the ruins of the ziti. He had never stood up in this room with anything in his hands but a plate." },
     { t: 'choice', id: 's4e10m8_rule', style: 'action', prompt: "*The line he reads the house first.*", options: [
       { tag: 'Water', text: "The water table.",

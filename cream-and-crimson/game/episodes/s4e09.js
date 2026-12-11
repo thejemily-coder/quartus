@@ -655,7 +655,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not laugh. It took some doing. On Wednesday night this same girl had been told about the historian, and had said *good,* and had entered it, and had not asked her name. He had a garment bag cutting into his shoulder and a bus to catch, and something had got loose in his chest that had no business there this week."
+     "text": "He did not laugh. It took some doing. On Thursday night this same girl had been told about the historian, and had said *good,* and had entered it, and had not asked her name. He had a garment bag cutting into his shoulder and a bus to catch, and something had got loose in his chest that had no business there this week."
     },
     {
      "t": "p",
@@ -675,7 +675,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She took that in. A week ago today a girl had tied one on him in a room at Teter, and had tied it well, and he had stood still for it. He did not say so. Caroline did not need it said. Back in February, on a stair, she had turned down his collar herself, and neither of them said that either."
+     "text": "She took that in. A week ago today a girl had tied one on him in a room at Teter, and had tied it well, and he had stood still for it. He did not say so. Caroline did not need it said. Back in February, on a stair, she had retied his tie herself, and neither of them said that either."
     },
     {
      "t": "p",
@@ -2111,11 +2111,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“You said good. On Wednesday.”"
+     "text": "“You said good. On Thursday.”"
     },
     {
      "t": "p",
-     "text": "“I did. I was being gracious, and it lasted nearly two days.” A breath. “I mind the pencil, Kincaid. I’ve been minding it since Wednesday. I mind that she is funny; I assume she’s funny. You may tell me she isn’t.”"
+     "text": "“I did. I was being gracious, and it lasted barely a day.” A breath. “I mind the pencil, Kincaid. I’ve been minding it since Thursday. I mind that she is funny; I assume she’s funny. You may tell me she isn’t.”"
     },
     {
      "t": "p",
@@ -4674,7 +4674,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They lay side by side on top of the spread, on their backs, not touching. It was a narrow bed for a high one, and there were about four inches between her shoulder and his. Neither of them did anything about the four inches. On the dresser the laptop had started “Paparazzi” for the third time. She had put it on repeat. He did not know if that was a joke and did not ask."
+     "text": "They lay side by side on top of the spread, on their backs, not touching. It was a narrow bed for a high one, and there were about four inches between her shoulder and his. Neither of them did anything about the four inches. On the dresser the laptop had started “Paparazzi” over again. She had put it on repeat. He did not know if that was a joke and did not ask."
     },
     {
      "t": "p",
@@ -5535,11 +5535,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Is Kelsey coming to opening day?”"
-    },
-    {
-     "t": "p",
-     "text": "Teddy had put the bowl down. He had the mask in his hand now, by the strap. “She said she would. I wrote her down.” He had; somewhere in the house there was a clipboard with her name on a line of it, in pencil, spelled right."
+     "text": "Teddy had put the bowl down. “Is Kelsey coming to opening day?” He had the mask in his hand now, by the strap. “She said she would. I wrote her down.” He had; somewhere in the house there was a clipboard with her name on a line of it, in pencil, spelled right."
     },
     {
      "t": "choice",
@@ -6469,7 +6465,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had written both of them. She had written the birthday one in March, in the red pen. She had written the other one and laid it face up on the counter in front of him a week before that, and told him she was dating it so she would not have to say it twice. She had told him to carry the first, in March, and had not believed he would. She had not known he kept the second beside it, or that the two had lived six weeks behind the same face."
+     "text": "She had written both of them. She had written the birthday one in March, in the red pen. She had written the other one in December, the Sunday before she ended it, and laid it face up on the counter in front of him, and told him she was dating it so she would not have to say it twice. She had told him to carry the first, in March, and had not believed he would. She had not known he kept the second beside it, or that the two had lived six weeks behind the same face."
     },
     {
      "t": "choice",

@@ -31,7 +31,7 @@ PART('girls_night', {
     { t: 'p', text: "Bree was on her knees in front of the little TV on her dresser, feeding a disc into the slot of the DVD player underneath it, and she did not look round either. “Nobody talk during the first ten minutes,” she said. “The first ten minutes *set up the whole thing.*”" },
     { t: 'p', text: "Everybody talked during the first ten minutes." },
     { t: 'card', kind: 'location', text: "8:35 PM" },
-    { t: 'p', text: "Lindsay had seen Caroline before. She had seen her across the Lambda Nu living room on the ninth, in a camel coat, coming in by the front door, and had said things about the coat to Kelsey over a sheet cake. This was different. Caroline sat down on the rug with her back against Kelsey’s desk and her legs folded under her, and Lindsay looked at her over the pint the way she had looked at Wes across her own kitchen in January, with her head a little on one side and the spoon in her mouth, measuring." },
+    { t: 'p', text: "Lindsay had met Caroline once, on the ninth, for about ninety seconds over a sheet cake, after watching her come in by the front door in a camel coat, and had said things about the coat to Kelsey afterward. This was different. Caroline sat down on the rug with her back against Kelsey’s desk and her legs folded under her, and Lindsay looked at her over the pint the way she had looked at Wes across her own kitchen in January, with her head a little on one side and the spoon in her mouth, measuring." },
     { t: 'p', text: "“Where from,” Lindsay said." },
     { t: 'p', text: "“Lake Forest.”" },
     { t: 'p', text: "“God help us.” Lindsay took the spoon out. “Illinois Lake Forest. With the lake.”" },

@@ -28,7 +28,7 @@ PART('corrections', {
     { t: 'p', text: "There were two dozen eggs, because Shayna had bought for eight, and two packs of bacon, and bread, and a cantaloupe nobody had touched since Saturday, and a bag of oranges." },
     { t: 'p', text: "He made breakfast." },
     { t: 'p', text: "He did all of it. The bacon went in first, a whole pack laid in rows like shingles, and then the second pack in a second pan, and the condo began to smell like a Saturday in Carmel. He cracked eighteen eggs into a mixing bowl two at a time the way his mother did. The toaster did two slices at a time and he stood over it and fed it, two and two and two, and stacked the toast under a dish towel to keep it warm. He cut the cantaloupe into moons. He peeled four oranges and broke them into pieces and put them in a bowl, because Teo’s mother had asked about fruit, and it seemed to him, at the counter at a quarter to eight in the morning, that she had been right to, and that somebody ought to do what she said." },
-    { t: 'p', text: "Teo came out first, in a Bulls shirt and with the shamrock still on his cheek, faded to a bruise, and stopped in the kitchen doorway and looked at the counter as if at a shrine." },
+    { t: 'p', text: "Teo came out first, in a Bulls shirt and with a stripe still on each cheekbone, faded to a bruise, and stopped in the kitchen doorway and looked at the counter as if at a shrine." },
     { t: 'p', text: "“You cut *fruit,*” he said." },
     { t: 'p', text: "“Your mother asked.”" },
     { t: 'p', text: "“She’d like you,” Teo said, gravely, and took a picture of the fruit with his Razr, to send to her." },
@@ -110,14 +110,14 @@ PART('corrections', {
       { tag: 'Write it', text: "Write the date.",
         fx: { flag: { s4e2Vol1: 'write', vol1Dates: ['3/18'] }, log: "Thu Mar 18. Wrote the date in Vol. 1." },
         blocks: [
-          { t: 'p', text: "He opened it to the first page, which was blank, as all of them were. He clicked the pen. He wrote it in the top corner, small, the way she would have, pressing hard enough that it would come through on the next page:" },
+          { t: 'p', text: "He opened it to the first page, which said *Vol. 1. For the record.* in her blue ink and nothing under it. He clicked the pen. He wrote it in the top corner, small, the way she would have, pressing hard enough that it would come through on the next page:" },
           { t: 'p', text: "*3/18.*" },
           { t: 'p', text: "And nothing else. He looked at it. He closed the book, and put it back exactly where it had been, and the coffee cup on top of it, in its ring." }
         ] },
       { tag: 'Don’t', text: "Don’t.",
         fx: { flag: { s4e2Vol1: 'blank', vol1Dates: [] }, log: "Thu Mar 18. Left Vol. 1 blank." },
         blocks: [
-          { t: 'p', text: "He opened it to the first page, which was blank, as all of them were, and held the pen over it, clicked, for a while." },
+          { t: 'p', text: "He opened it to the first page, which said *Vol. 1. For the record.* in her blue ink and nothing under it, and held the pen over it, clicked, for a while." },
           { t: 'p', text: "Then he clicked it again and put it back in the drawer, and closed the book, and put it back exactly where it had been, and the coffee cup on top of it, in its ring." }
         ] }
     ] },

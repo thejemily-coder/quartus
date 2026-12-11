@@ -988,7 +988,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "Kelsey had opened the box at eleven, cross-legged on the bottom bunk, while Bree read the clues aloud from the top one in the voice of a woman reading a will. There was a great deal of sky-blue tissue. Under it was a house scarf, sky blue and yellow in wide stripes, with a card safety-pinned to the fringe: *since yours is on a nurse.* Under the scarf, in the same bubble letters as the label Dani had signed over the counter at eight, was a note."
+     "text": "Kelsey had opened the box at eleven, cross-legged up on the loft, while Bree read the clues aloud from her own bed in the voice of a woman reading a will. There was a great deal of sky-blue tissue. Under it was a house scarf, sky blue and yellow in wide stripes, with a card safety-pinned to the fringe: *since yours is on a nurse.* Under the scarf, in the same bubble letters as the label Dani had signed over the counter at eight, was a note."
     },
     {
      "t": "p",
@@ -1967,7 +1967,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At minute nine Drew moved to table the question until the national could be consulted. Strand seconded it out of spite. Colin was about to put it when Brick stood up again, by the window, very straight."
+     "text": "At minute nine Drew moved to table the question until the national could be consulted. Strand seconded it out of spite. Colin was about to put it when Brick stood up, by the window, very straight."
     },
     {
      "t": "p",
@@ -2454,7 +2454,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then she went down the stairs, at an ordinary pace, with the bag on her shoulder and one gloved hand on the rail, and did not look back up, and the door at the bottom opened and let in the noise of the lobby and closed on it."
+     "text": "Then she went down the stairs, at an ordinary pace, with the bag on her shoulder and one bare hand on the rail, and did not look back up, and the door at the bottom opened and let in the noise of the lobby and closed on it."
     },
     {
      "t": "set",
@@ -3151,8 +3151,20 @@ CC.registerEpisode({
      "text": "Then the oath. It was not long. He said it after Tack, a line at a time, and it was in English, and he meant it, which surprised him only by how little it surprised him."
     },
     {
-     "t": "p",
-     "text": "Then the room sang. It sang in Latin, all of it at once out of the dark, low, thirty men who could not sing doing it anyway, and badly, and as one. He had heard it before. He had heard it in January, through a floor, from a bunker, with a bowl of chili on his knees and a football game with the sound down, while two other men went up the stairs he had just come up. He had sat outside it then. He stood inside it now and did not know the words, and nobody expected him to, and he found that it did not matter in the least."
+     "t": "if",
+     "cond": "f.initWatched === 'stayed'",
+     "then": [
+      {
+       "t": "p",
+       "text": "Then the room sang. It sang in Latin, all of it at once out of the dark, low, thirty men who could not sing doing it anyway, and badly, and as one. He had heard it before. He had heard it in January, from the far end of the porch rail, in the cold, through the bay window, while two other men went up the stairs he had just come up. He had sat outside it then. He stood inside it now and did not know the words, and nobody expected him to, and he found that it did not matter in the least."
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "Then the room sang. It sang in Latin, all of it at once out of the dark, low, thirty men who could not sing doing it anyway, and badly, and as one. He had heard it before. He had heard it in January, through a floor, from a bunker, with a bowl of chili on his knees and a football game with the sound down, while two other men went up the stairs he had just come up. He had sat outside it then. He stood inside it now and did not know the words, and nobody expected him to, and he found that it did not matter in the least."
+      }
+     ]
     },
     {
      "t": "p",
@@ -4081,7 +4093,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes was on that porch. He had slept on the couch off the kitchen under his own coat and woken at six with the pin in his chest. Now he was on the top step in a sweatshirt with a coffee, his overnight bag at his feet, waiting for it to be late enough to drive to Teter."
+     "text": "Wes was on that porch. He had slept on the couch off the kitchen under somebody’s fleece blanket and woken at six with the pin still on the coat across the chair. Now he was on the top step in a sweatshirt with a coffee, his overnight bag at his feet, waiting for it to be late enough to drive to Teter."
     },
     {
      "t": "p",

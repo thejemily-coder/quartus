@@ -19,7 +19,7 @@ PART('the_door', {
   heat: 0,
   blocks: [
     { t: 'card', kind: 'location', text: "THE FRONT DESK · 8:38 AM" },
-    { t: 'p', text: "A tan Buick stood at the curb outside the lobby doors with its engine running. Lindsay Arnett was at the wheel. She had both hands on it." },
+    { t: 'p', text: "A tan Buick stood at the far curb of the lot, across from the lobby doors, with its engine running. Lindsay Arnett was at the wheel. She had both hands on it." },
     { t: 'p', text: "Inside, Kelsey Arnett stood at the desk in jeans and a sweatshirt that was not hers. It was Wes Kincaid’s, the one she had borrowed in March and had not given back, with the sleeves pushed up to the elbow. Her hair was wet from the shower and combed straight. Trevor was behind the counter at the far end of a night shift with a paperback open on his knee; he knew her, and had been waving her up without a host since January; he lifted the pen on its string and waved it at the page without getting up." },
     { t: 'p', text: "She pulled the binder round. She wrote, in the next empty line, in the big round hand: *K. ARNETT — 8:40 AM —*" },
     { t: 'p', text: "Her pen stopped." },

@@ -23,7 +23,7 @@ PART('sunday_home', {
     { t: 'p', text: "Teddy’s voice came closer to the receiver and went down, the way it did for the important plays." },
     { t: 'p', text: "“Is Kelsy with a Y or an E-Y.”" },
     { t: 'p', text: "“E-Y.”" },
-    { t: 'p', text: "Teddy breathed out through his nose, the breath of a scorer who had entered a thing wrong in ink. “I *had* it Y. On my arm. For like four days.”" },
+    { t: 'p', text: "Teddy breathed out through his nose, the breath of a scorer who had entered a thing wrong in ink. “I *had* it Y. On my arm. For like a week.”" },
     { t: 'p', text: "“I saw.”" },
     { t: 'p', text: "“Everybody saw. Mom saw.” A pencil was found. “E-Y. Okay. It’s in.” Then, at a slightly different angle, as if he had turned his head toward the stairs: “Nora says you owe her a fact. She says it’s a tax. She says you know what for.”" },
     { t: 'p', text: "He knew what for. A vault was not free; nothing on the third stair of that house was free." },

@@ -450,7 +450,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Lower case. A period. No other word, ever. It had come every morning since a garage in Beverly, a little earlier each day as if the number were walking toward something and getting there sooner. Fourteen days ago a man had flushed an envelope down a toilet in his father’s house and then told one person. This was what he told now."
+     "text": "Lower case. A period. No other word, ever. It had come every morning since a garage in Beverly, a number higher each day, as if it were walking toward something and getting there sooner. Fourteen days ago a man had flushed an envelope down a toilet in his father’s house and then told one person. This was what he told now."
     },
     {
      "t": "p",
@@ -1436,8 +1436,20 @@ CC.registerEpisode({
      "text": "She lowered the phone. For one second the screen was toward the stairwell."
     },
     {
-     "t": "beat",
-     "text": "*Sent Items. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*"
+     "t": "if",
+     "cond": "f.handCount === 'none'",
+     "then": [
+      {
+       "t": "beat",
+       "text": "*Sent Items. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*"
+      }
+     ],
+     "else": [
+      {
+       "t": "beat",
+       "text": "*Sent Items. 10:58 AM. 10:52 AM. 10:52 AM. 10:52 AM. 10:52 AM.*"
+      }
+     ]
     },
     {
      "t": "beat",
@@ -2313,7 +2325,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At 5:41 the phone went in Wes’s coat, on the right."
+     "text": "At 5:41 the phone went in Wes’s coat, on the left."
     },
     {
      "t": "phone",
@@ -6404,7 +6416,23 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap. Wherever the book was this morning, the bus transfer was in it, at 412, where it belonged."
+     "text": "He took the stairs down, because the elevators in Ballantine were a thing you did to yourself. The seminar room was on his way. The door stood open and the room was empty, with twelve chairs pushed in and the year still on the board. Nobody had wiped it since Monday. He looked under the table. He did not know why he looked. There was nothing under it but a pen cap."
+    },
+    {
+     "t": "if",
+     "cond": "f.immyBook",
+     "then": [
+      {
+       "t": "p",
+       "text": "He knew where the book was this morning. It was shut on its transfer, at 412, where it belonged."
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "The book was on a desk in Collins this morning, open at 412, with the bus transfer in it where it belonged."
+      }
+     ]
     },
     {
      "t": "p",

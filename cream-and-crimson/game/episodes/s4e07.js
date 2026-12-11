@@ -2987,7 +2987,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Then God help your collar.” And he was gone down the hall, six foot five of him, ducking the exit sign out of habit."
+     "text": "“Then God help your collar.” And he was gone down the hall, six foot two of him, the bag swinging."
     },
     {
      "t": "p",
@@ -5564,7 +5564,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A tan Buick stood at the curb outside the lobby doors with its engine running. Lindsay Arnett was at the wheel. She had both hands on it."
+     "text": "A tan Buick stood at the far curb of the lot, across from the lobby doors, with its engine running. Lindsay Arnett was at the wheel. She had both hands on it."
     },
     {
      "t": "p",
@@ -6459,7 +6459,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The desk has not opened them. It can tell by the count.” She looked down at the telephone, and for a second she looked simply tired, and nineteen. “I have to go and deal with this.”"
+     "text": "“The desk has read only the first lines. It can tell the rest by the count.” She looked down at the telephone, and for a second she looked simply tired, and nineteen. “I have to go and deal with this.”"
     },
     {
      "t": "p",

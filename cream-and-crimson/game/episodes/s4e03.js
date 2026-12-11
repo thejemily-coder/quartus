@@ -1400,7 +1400,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At ten past eight Kelsey slid off his knee and said she needed another Coke and so did he, which he did not, and took his hand and towed him in through the front hall to the kitchen. The kitchen was empty. The dishes were in the rack, Rhett’s appeal having failed, and the wall phone hung by the stove with its cord in a tangle that nobody had straightened since before break."
+     "text": "At ten past eight Kelsey slid off his knee and said she needed another Coke and so did he, which he did not, and took his hand and towed him in through the front hall to the kitchen. The kitchen was empty. The dishes were in the rack, Rhett’s appeal having failed, and the wall phone hung by the pantry door with its cord in a long loop that had not gone back since before break."
     },
     {
      "t": "p",
@@ -2121,7 +2121,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The correspondent is on time,” she said, “by the clock.”"
+     "text": "“The correspondent is four minutes late,” she said, “by the clock.”"
     },
     {
      "t": "p",
@@ -2799,7 +2799,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Twelve-forty is not a study question, bud.”"
+     "text": "“Midnight is not a study question, bud.”"
     },
     {
      "t": "p",
@@ -3621,7 +3621,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Lindsay had seen Caroline before. She had seen her across the Lambda Nu living room on the ninth, in a camel coat, coming in by the front door, and had said things about the coat to Kelsey over a sheet cake. This was different. Caroline sat down on the rug with her back against Kelsey’s desk and her legs folded under her, and Lindsay looked at her over the pint the way she had looked at Wes across her own kitchen in January, with her head a little on one side and the spoon in her mouth, measuring."
+     "text": "Lindsay had met Caroline once, on the ninth, for about ninety seconds over a sheet cake, after watching her come in by the front door in a camel coat, and had said things about the coat to Kelsey afterward. This was different. Caroline sat down on the rug with her back against Kelsey’s desk and her legs folded under her, and Lindsay looked at her over the pint the way she had looked at Wes across her own kitchen in January, with her head a little on one side and the spoon in her mouth, measuring."
     },
     {
      "t": "p",

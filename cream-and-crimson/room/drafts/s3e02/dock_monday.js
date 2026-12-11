@@ -97,7 +97,7 @@ PART('dock_monday', {
         ] }
     ] },
     { t: 'p', text: "He sat a little longer than a minute. Then he went up." },
-    { t: 'p', text: "The hall on four was dark and smelled of somebody’s microwave popcorn from the night before. He let himself into 4N-12 with the key held flat so it would not ring on the others. The blind was down. Isaiah was face down on the far bed with one arm hanging off it and the ankle up on a folded towel, and he did not move at all." },
+    { t: 'p', text: "The hall on four was dark and smelled of somebody’s microwave popcorn from the night before. He let himself into 4N-12 with the key held flat so it would not ring on the others. The blind was down. Isaiah was face down on the bottom bunk with one arm hanging off it and the ankle up on a folded towel, and he did not move at all." },
     { t: 'if', cond: "f.secondDate === 'rink'", then: [
       { t: 'p', text: "“Overtime,” Isaiah said, into the pillow. “Eighty-one, seventy-eight. You missed *overtime.* For what.”" },
       { t: 'p', text: "“Skating.”" },
@@ -108,7 +108,7 @@ PART('dock_monday', {
       { t: 'p', text: "“When?”" },
       { t: 'p', text: "“Not now. It’s a holiday.” The arm that was hanging came up off the floor and pointed two fingers at the ceiling, and dropped." }
     ] },
-    { t: 'p', text: "He took his shoes off sitting on the edge of his own bed. It was made. It had been made since Sunday morning, and it looked at him as if it had waited up." },
+    { t: 'p', text: "He took his shoes off sitting in the desk chair, under his own bunk. The bed above him was made. It had been made since Sunday morning, and it looked down at him as if it had waited up." },
     { t: 'set', fx: { log: "The back way. A third morning." } }
   ],
   next: 'floor_holiday'

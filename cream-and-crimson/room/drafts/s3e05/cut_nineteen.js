@@ -73,8 +73,8 @@ PART('cut_nineteen', {
     { t: 'p', text: "No reply requested. He had written that to her fifteen hours ago and she had called inside a minute. He put the phone in his coat and did not reply, because one of them ought to be able to follow an instruction." },
     { t: 'p', text: "The bell in the Student Building went a quarter to four. He went in." },
     { t: 'if', cond: "f.bday19 !== 'book' && f.bday19 !== 'call'", then: [
-      { t: 'card', kind: 'time', text: "11:20 PM" },
-      { t: 'p', text: "That night he took the *Daily Student* he had carried around all day and laid it flat on the desk, and cut the twelve words out of it with Isaiah’s scissors, along the rules. He pinned it to the corkboard next to the other one. Two boxes, twenty-six years apart, the same inch. Isaiah looked at them from his bed, and at him, and decided against it." }
+      { t: 'card', kind: 'time', text: "7:30 PM" },
+      { t: 'p', text: "That evening he took the *Daily Student* he had carried around all day and laid it flat on the desk, and cut the twelve words out of it with Isaiah’s scissors, along the rules. He pinned it to the corkboard. The other one stayed flat at the back of the Morrow. Two boxes, twenty-six years apart, the same inch, one on a wall and one in a book. Isaiah looked at them from his bed, and at him, and decided against it." }
     ], else: [
       { t: 'p', text: "The corkboard over his desk got nothing new that night. There was a bus schedule on it, and a laundry card, and a volleyball roster with a sunflower drawn in the corner by somebody else." }
     ] },

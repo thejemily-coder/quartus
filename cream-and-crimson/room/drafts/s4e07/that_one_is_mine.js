@@ -98,7 +98,7 @@ PART('that_one_is_mine', {
     { t: 'p', text: "She laid the thing against her chest, screen in." },
     { t: 'p', text: "“It is twenty to eleven on a Sunday,” she said. “Miss Arnett left that parking lot an hour and a half ago. Her house had a table of five to talk about before she ever got in the car, and now it has a lot, and a binder downstairs with two names in it that anyone may read who signs for a pizza.” She was not complaining. She was giving the times. “They have been quick. One has to admire the distribution.”" },
     { t: 'p', text: "“What are they saying?”" },
-    { t: 'p', text: "“The desk has not opened them. It can tell by the count.” She looked down at the telephone, and for a second she looked simply tired, and nineteen. “I have to go and deal with this.”" },
+    { t: 'p', text: "“The desk has read only the first lines. It can tell the rest by the count.” She looked down at the telephone, and for a second she looked simply tired, and nineteen. “I have to go and deal with this.”" },
     { t: 'p', text: "She said it to the screen first. Then she lifted her head and said it to him, and it was plain that she did not want to. She did not hide that, and she did not explain it." },
     { t: 'p', text: "“I have to go. There is a house president who will have been telephoned by another house president, and there is—” She stopped that sentence where it was. “I cannot do it from here. But I’ll come back.”" },
     { t: 'p', text: "He looked up." },

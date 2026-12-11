@@ -85,8 +85,8 @@ PART('macaroni', {
       { t: 'p', text: "Kelsey had both hands over her mouth. She took them down. “What do we call you?”" },
       { t: 'p', text: "Teo looked at Wes. There were two pages on the clipboard, and a seating plan, and it was not on either." },
       { t: 'choice', id: 'e7m7_maitre', style: 'dialogue', prompt: "*He is waiting. So is she. Tonight he answers to:*", options: [
-        { tag: 'Italian', text: "“Matteo.”",
-          fx: { flag: { maitreName: 'Matteo' } },
+        { tag: 'Italian', text: "“Mateo.”",
+          fx: { flag: { maitreName: 'Mateo' } },
           blocks: [
             { t: 'p', text: "“Mateo,” Wes said." },
             { t: 'p', text: "“That’s on my birth certificate.” Teo wrote it down. “Nobody’s used it since my confirmation. Okay. Mateo’s working tonight.”" }

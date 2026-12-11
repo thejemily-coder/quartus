@@ -2798,7 +2798,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "There were four of them at the table, which had never happened, and the table did not know what to do about it. The light hummed over the bound periodicals. The fourth chair still faced its wall, with three coats on it now. The camel one had not come off. The new chair had been carried in from the carrels by the person sitting in it."
+     "text": "There were four of them at the table, which had happened once before, with a guest, and the table did not know what to do about it. The light hummed over the bound periodicals. The fourth chair still faced its wall, with three coats on it now. The camel one had not come off. The new chair had been carried in from the carrels by the person sitting in it."
     },
     {
      "t": "p",
@@ -4283,11 +4283,11 @@ CC.registerEpisode({
       {
        "t": "card",
        "kind": "time",
-       "text": "11:20 PM"
+       "text": "7:30 PM"
       },
       {
        "t": "p",
-       "text": "That night he took the *Daily Student* he had carried around all day and laid it flat on the desk, and cut the twelve words out of it with Isaiah’s scissors, along the rules. He pinned it to the corkboard next to the other one. Two boxes, twenty-six years apart, the same inch. Isaiah looked at them from his bed, and at him, and decided against it."
+       "text": "That evening he took the *Daily Student* he had carried around all day and laid it flat on the desk, and cut the twelve words out of it with Isaiah’s scissors, along the rules. He pinned it to the corkboard. The other one stayed flat at the back of the Morrow. Two boxes, twenty-six years apart, the same inch, one on a wall and one in a book. Isaiah looked at them from his bed, and at him, and decided against it."
       }
      ],
      "else": [
@@ -6726,7 +6726,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Okay. I’m not done. I was close, and then you did the face, and I lost it.” She lifted off him and dropped onto her back beside him and took his hand by the wrist, the one with the watch on it, and put it between her legs. “Fingers. Two. And then your mouth, like Tuesday. I’ll drive.”"
+     "text": "“Okay. I’m not done. I was close, and then you did the face, and I lost it.” She lifted off him and dropped onto her back beside him and took his hand by the wrist, the one with the watch on it, and put it between her legs. “Fingers. Two. And then your mouth, like that Tuesday. I’ll drive.”"
     },
     {
      "t": "p",

@@ -450,7 +450,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Lindsay Arnett was the only person he knew under thirty who punctuated a text. She did it the way other people cocked a gun."
+     "text": "Lindsay Arnett was the only person he knew who put a period on a lowercase text. She did it the way other people cocked a gun."
     },
     {
      "t": "choice",
@@ -3343,7 +3343,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes had taken forty-four of them, by text and lately through the plaster, and sent every one of them back, and not once had he thought about what the number was for on a morning it went back to one. He thought about it now, in his own doorway, in his socks."
+     "text": "Wes had taken every one of them, by text and lately through the plaster, and sent every one of them back, and not once had he thought about what the number was for on a morning it went back to one. He thought about it now, in his own doorway, in his socks."
     },
     {
      "t": "choice",
@@ -6044,7 +6044,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not know whether she had found it. It was under an inch of snow by now, or it was not."
+     "text": "He did not know whether she had found it. It had been under the wiper in the cold since twenty-five past six."
     },
     {
      "t": "set",

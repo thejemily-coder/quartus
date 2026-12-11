@@ -13,8 +13,8 @@ PART('smith_avenue_tuesday', {
   pov: 'ensemble',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had her yellow scarf wound twice and her book bag over one shoulder, and she let the screen door bang behind her." },
-    { t: 'p', text: "Lindsay was at the kitchen counter in a pair of reading glasses she did not need for anything but paperwork. The three envelopes were open on the counter in fanned piles, with a highlighter and a cold mug of coffee, and the magnet shaped like Indiana held down the corner of a form. By the door the chore wheel’s arrow was still on BATHROOMS." },
+    { t: 'p', text: "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had the hood of her sweatshirt up and her book bag over one shoulder, and she let the screen door bang behind her." },
+    { t: 'p', text: "Lindsay was at the kitchen counter in a pair of reading glasses she did not need for anything but paperwork. The three envelopes were where they had been since March, flat and unopened under the magnet shaped like Indiana; on the counter were a highlighter, a cold mug of coffee and a form. By the door the chore wheel’s arrow was still on BATHROOMS." },
     { t: 'p', text: "Peyton came out from under the table, looked at Kelsey’s face, and wagged." },
     { t: 'p', text: "Lindsay looked at the dog, and at the face the dog had looked at, and took the reading glasses off." },
     { t: 'p', text: "“Well,” she said." },

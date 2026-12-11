@@ -36,7 +36,7 @@ PART('two_votes', {
         blocks: [
           { t: 'p', text: "“I have a question for the House Statistician,” Wes said." },
           { t: 'p', text: "Lincoln picked up a pencil." },
-          { t: 'p', text: "“A candidate falls short of a bid by two votes. Seven months later the house has turned over. Owen Renner says ask him in the fall. What are the odds on the same candidate, same house, in September, if he runs with Owen?”" },
+          { t: 'p', text: "“A candidate falls short of a bid by two votes. Six months later the house has turned over. Owen Renner says ask him in the fall. What are the odds on the same candidate, same house, in September, if he runs with Owen?”" },
           { t: 'p', text: "Lincoln looked at him over the pencil for some time." },
           { t: 'p', text: "“You have framed it as my second point,” he said. “I will have to give my first point anyway. It is in the order.”" }
         ] }

@@ -94,7 +94,7 @@ PART('cole_gym', {
     { t: 'p', text: "Wes stood where he had stood for another moment. The forty-five faced out on its peg. On the rower the woman in the Purdue sweatshirt pulled, and slid, and pulled, and the radio in the ceiling started its ninth song of eleven, and nothing about the room said that anything had happened in it." },
     { t: 'set', fx: { flag: { coleAsked: true } } },
     { t: 'p', text: "Wes went back through to the court. The ball was where he had left it, on Isaiah’s hip. Isaiah had been watching through the glass the whole time and had made no effort to look as if he had not." },
-    { t: 'p', text: "“That the brother’s brother?”" },
+    { t: 'p', text: "“That somebody from home?”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "Isaiah considered the glass, and the empty rack beyond it, for about as long as it took to decide not to discuss it." },
     { t: 'p', text: "“Hm.” He put the ball up. “Rebound.”" },

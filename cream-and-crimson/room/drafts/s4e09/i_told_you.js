@@ -109,7 +109,7 @@ PART('i_told_you', {
     { t: 'p', text: "“Thursday. Monday week, at ten.”" },
     { t: 'p', text: "“Good.”" },
     { t: 'p', text: "That was all she said about it. Then she looked at the slips." },
-    { t: 'p', text: "She had written both of them. She had written the birthday one in March, in the red pen. She had written the other one and laid it face up on the counter in front of him a week before that, and told him she was dating it so she would not have to say it twice. She had told him to carry the first, in March, and had not believed he would. She had not known he kept the second beside it, or that the two had lived six weeks behind the same face." },
+    { t: 'p', text: "She had written both of them. She had written the birthday one in March, in the red pen. She had written the other one in December, the Sunday before she ended it, and laid it face up on the counter in front of him, and told him she was dating it so she would not have to say it twice. She had told him to carry the first, in March, and had not believed he would. She had not known he kept the second beside it, or that the two had lived six weeks behind the same face." },
     { t: 'choice', id: 's4e9m13_slip', style: 'action', prompt: "*Three things on her floor.*", options: [
       { tag: 'Pick up', text: "Pick them up.",
         fx: { log: "Sun Apr 18, Dani's room. My wallet split and her two slips fell out. I picked them up." },

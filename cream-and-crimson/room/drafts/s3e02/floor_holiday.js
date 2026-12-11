@@ -8,7 +8,7 @@ PART('floor_holiday', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "He slept four hours and woke up hungry, in a room with the blind down and nobody in the other bed. There was noise down the hall. It was the noise a floor makes when nobody on it has anywhere to be." },
+    { t: 'p', text: "He slept four hours and woke up hungry, in a room with the blind down and nobody in the bunk below. There was noise down the hall. It was the noise a floor makes when nobody on it has anywhere to be." },
     { t: 'p', text: "The lounge had everybody in it. That did not happen on a Monday. Naveen was on the arm of the couch with the MacBook open on his knees. Juice was asleep in the orange chair with his mouth open and a Zeta pledge pin on his sweatshirt, a little crooked, as if he had pinned it on in a car. The Jimmy Buffett door had sent both its men, in Colts jerseys, and they were arguing about a defense with a boy from the south hall who agreed with them." },
     { t: 'p', text: "Sully was on the ottoman. He was asleep sitting up, with his back against nothing, like a man on a train. He had his one good white shirt on, and a pin on the pocket of it. That was twenty-one days and one pin. Nobody was going near him." },
     { t: 'p', text: "Teo stood at the vending machine in the far doorway with his clipboard. The machine had kept a dollar of his on Thursday and given him nothing for it, and he was writing that down. HELD, the column said. He had not yet had cause to use the other column." },

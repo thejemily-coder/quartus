@@ -5503,7 +5503,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“By a nursing student. On the court. She used her thumb.”"
+         "text": "“By a nursing student, from the sideline. The captain used her thumb.”"
         },
         {
          "t": "p",
@@ -6303,7 +6303,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The whiteboard was still Lincoln’s. The number across the top in his capitals, the column under it headed **4 NORTH**, and beside the column, since the week before, a coffee can on the ledge with a slot cut in the lid and a rule in Lincoln’s hand taped to it: **$2 IN THE CAN = 1 STROKE. SHOW ME THE BILL.** For people whose parents read the phone bill, Lincoln had explained, and for people who had already given once by text and wanted to again without telling anybody in Carmel."
+     "text": "The whiteboard was still Lincoln’s. The number across the top in his capitals, the column under it headed **4 NORTH**, and beside the column, since Tuesday, a coffee can on the ledge with a slot cut in the lid and a rule in Lincoln’s hand taped to it: **$2 IN THE CAN = 1 STROKE. SHOW ME THE BILL.** For people whose parents read the phone bill, Lincoln had explained, and for people who had already given once by text and wanted to again without telling anybody in Carmel."
     },
     {
      "t": "p",
@@ -7220,7 +7220,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Standing, Wes thought about the night before. She had telephoned at ten to twelve, from wherever she telephoned from on a Saturday; six minutes, by her count, and all six of them work. March of a year she would not name, and then the order of a staircase, top to bottom and back up, while he held the page and examined her on it. She did not miss. Not once in six minutes. Neither of them said “Statement,” or anything near it, and neither of them said a name. It had been, he thought, standing in a basement with his hand over his heart, a normal call. He had been glad of that in a way that he did not take apart."
+     "text": "Standing, Wes thought about the night before. She had telephoned at ten to twelve, from wherever she telephoned from on a Saturday; six minutes, by her count, and all six of them work. March of a year she would not name, and then the order of a staircase, top to bottom and back up, while he held the watch and listened for holes. She did not miss. Not once in six minutes. Neither of them said “Statement,” or anything near it, and neither of them said a name. It had been, he thought, standing in a basement with his hand over his heart, a normal call. He had been glad of that in a way that he did not take apart."
     },
     {
      "t": "set",

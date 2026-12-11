@@ -2165,11 +2165,11 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had her yellow scarf wound twice and her book bag over one shoulder, and she let the screen door bang behind her."
+     "text": "Kelsey came in the back way, through the chain-link gate and past the neighbor’s trampoline and up the two wooden steps, and this time nobody had to bring her. She had the hood of her sweatshirt up and her book bag over one shoulder, and she let the screen door bang behind her."
     },
     {
      "t": "p",
-     "text": "Lindsay was at the kitchen counter in a pair of reading glasses she did not need for anything but paperwork. The three envelopes were open on the counter in fanned piles, with a highlighter and a cold mug of coffee, and the magnet shaped like Indiana held down the corner of a form. By the door the chore wheel’s arrow was still on BATHROOMS."
+     "text": "Lindsay was at the kitchen counter in a pair of reading glasses she did not need for anything but paperwork. The three envelopes were where they had been since March, flat and unopened under the magnet shaped like Indiana; on the counter were a highlighter, a cold mug of coffee and a form. By the door the chore wheel’s arrow was still on BATHROOMS."
     },
     {
      "t": "p",
@@ -6315,7 +6315,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "Somebody else had said that to him a week ago on Jordan Avenue, and meant something else by it. He sang through it."
+         "text": "He sang through it."
         },
         {
          "t": "p",
@@ -6399,7 +6399,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She squeezed it. Once. Hard. The hand that had cut his hair in her kitchen, that had held the long silver scissors to the back of his neck and said *Sit.* The hand of the person who had been told his sentence on Tuesday and had said *okay* to it."
+     "text": "She squeezed it. Once. Hard. The hand that had cut his hair in her kitchen, that had held the long silver scissors to the back of his neck and said *Sit.* The hand of the person who had been told his sentence and had said *okay* to it."
     },
     {
      "t": "choice",

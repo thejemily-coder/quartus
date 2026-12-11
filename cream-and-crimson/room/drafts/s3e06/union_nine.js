@@ -40,7 +40,7 @@ PART('union_nine', {
     { t: 'p', text: "“We’re *guests,*” Bernie said. “Huh.” She began to eat as if somebody might take it back." },
     { t: 'p', text: "Kasia saluted Teo with her fork, for no reason. Teo had never seen her before in his life. He saluted back, and made a note." },
     { t: 'p', text: "Caroline turned to Kelsey, and was simply warm." },
-    { t: 'p', text: "“Ruth Ann gave me last night’s fourth game point by point. She does not embellish. I was impressed anyway.”" },
+    { t: 'p', text: "“Ruth Ann gave me last night’s match point by point. She does not embellish. I was impressed anyway.”" },
     { t: 'p', text: "“She served it *out,*” Kelsey said." },
     { t: 'p', text: "“I served,” said Ruth Ann. “Out is where it ended.”" },
     { t: 'p', text: "Caroline’s mouth did the thing it did instead of smiling. “I’d have liked to see it. I was being graded on a song.”" },

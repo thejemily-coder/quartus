@@ -1014,3 +1014,158 @@ Every friendship carries the clock: **will the house cut one of us in January?**
 **Zeta.** Strickland: broken nose, unsigned report, grudge 13, thinks he has been paid; the spring showdown waits. Cole: took Wes's hand at Mass; owed a standing-up ask before Owen goes to the Dean. Owen: yes, in his own words, Cole first. Jimmy covered for Caroline Dec 15. Hutch keeps a clipboard of Wes's Tuesdays.
 
 **Families of the North Shore.** Meredith: "a very quiet January." Graham: insolvent, carried by Big Tom to "June" [sealed]. Nonny: "Did you *mail* something?" Mrs. Carrow presides over recruitment [her history sealed].
+
+---
+
+## CURRENT STATE AFTER S4 (from the end-of-season fresh read)
+
+**Appended after the S4 finale (state at Sat May 8, 2010, ~6:15 AM, Lambda Nu porch; S5 opens that morning / Sun May 9, Mother's Day, and ends at move-in weekend, late August).** The original bible and the "CURRENT STATE AFTER S2" section above are left as written. Where this section disagrees with them, this section wins; `room/story/SERIES_CANON.md` and the two season summaries (`season3_summary.md`, `season4_summary.md`) win over it on detail and quotes; `room/DECISIONS.md` wins over everything. **Writers only. Items tagged [SEALED] never reach the user surface.** [WDK] = Wes doesn't know. Content rule: Nora (16), Maeve (16) and Teddy (11, rising seventh-grader; turns 12 in 2010, date unset) are minors and stay away from any sexual framing; everyone on a romantic or sexual page is 18+. Each paragraph ends with where the character is for **summer 2010 (S5)** on the canon path. Devices and cars are logged in KNOWLEDGE_LEDGER C24; per DECISIONS (DEVICE UPGRADES) upgrades happen only by family means and only in period (iPhone 4 on sale Thu Jun 24; iOS 4 Mon Jun 21; only black iPhone 4s exist; BlackBerry Torch Aug 12; see `s5_period_notes.md`).
+
+**What S5 inherits, in four lines.** (1) Caroline said "I'm in love with you" first, at first light, words only; Wes answered to the street and paid her the lie; no kiss, no touch, no Reid, no "what now." (2) The S5 premiere is the long talk: she is not breaking up with Reid, maybe never, and gives no timetable; Wes is hurt but keeps hope; he will not sit alone (others are allowed); several Carmel and Lake Forest visits; non-sexual intimacy escalates; **no kiss until S6**. (3) Three real threads: Caroline, Hannah, Nora. (4) Wes works for Jim on a Noblesville labor crew from Mon May 17.
+
+---
+
+### THE LEADS
+
+**Wes (Wesley James) Kincaid.** 19 (b. Mar 9, 1991). Carmel, IN, cul-de-sac off 116th; Carmel High '09; third of five; 6'1", former catcher with a broken-and-reset right hand (fifth knuckle sunk). Briscoe 4N-12 until move-out; Phi Lambda Nu brother (pinned Feb 19, Tack his Big) and **risk manager** (signed the plan Apr 30 with Colin's Sheaffer, now his); third-floor-front live-in card for 2010-11. Kelley accounting plus a History second major (Lowell's seminar; filed Feb 22, effective fall 2010; "Teach" still unsaid to Jim). Black iPhone 3GS on AT&T (grandfathered unlimited data; Jim pays the 15th; "the keyboard has opinions about the letter p"), silver 1999 Accord (Maggie to Connor to Wes; 160k; Sully's plastic horse on the dash, Avett CD), grandfather Frank's steel Hamilton field watch, left wrist, wound twenty turns (Tack held it a November weekend; Kelsey wound it Mar 23; Ruth Ann Apr 28). Carries *Vol. 1. For the record.* (entries *3/18.*, *5/7.*), the half-sheet signed *C.E.W. / Corrections*, the bootlace key to the risk manager's closet, Isaiah's tape strip *say something.* Voice: short declaratives, "Okay" in a dozen meanings, "sir/ma'am," lid sentences ("She was cold. That's what a sweatshirt is for."), deflection by procedure ("Watch check."), formal and contraction-free when angry, a refusal of either-or self-description ("Both of those are true"). He shouted once at a woman (Kelsey, Apr 19); "never" is retired. Tell: right hand to left wrist. Four girls behind him by his own count (Dani, Hannah, Kelsey, Ruth Ann; Immy and Gwen do not count); a quiet pile of owed disclosures to Caroline (Whitney's night, Immy, Piper's name, Dani's Sunday), and he believes (wrongly) that "Caroline minds and is letting him go anyway." He does not know: why she pulled back after Little 500, that she heard "backup boyfriend," Ruth Ann's endpaper, that Kelsey saw him on Kirkwood, the postcard's meaning, anything [SEALED] in leads §10. **S5:** works Jim's crew in boots ("You'll answer to me"), says "I'm in love with you" back to a woman who has a boyfriend, takes the practical-realities talk, is asked by Nora to be asked again, sleeps with Hannah most of the summer under her rule, keeps loose contact with Piper and Immy (the S6 fling candidates), and does not kiss Caroline. Facebook friending of Caroline waits until they date.
+
+**Caroline Eleanor Whitlock.** 19 (b. Feb 3, 1991). Lake Forest, IL, Green Bay Road; second of two; Kappa Rho (initiated Mar 6; Big Bitsy); Read Center with Ruth Ann; pre-business on paper, journalism in secret; runs the Fifth Paper anonymously (HOLD draft 11/23/09 held, unopened; last post *SUSPENDED THROUGH FALL 2010.*). Navy Saab 900 convertible (manual, canvas top; "Dreams" in the deck; both headlamps white since Jan 6, her own bulb; never "one yellow headlight"), black BlackBerry Bold, camel coat, Nonny's pearls, a black notebook, a 1943 Royal, the lavalier from Reid; now in Wes's gray LAMBDA NU sweatshirt (three letters on the chest), hands in the pocket as fists. Voice: the desk register in the third person (Statement, Received, Noted, Entered, Item, "the desk will hold the space," "The desk never closed"), British-precise ("rather," "I should like"), "Kincaid" aloud, "Wes" rationed (18 times in S4, once in E12, each load-bearing), goose-laugh honk, bites the inside of her left cheek, never a plain "I'm sorry" ("That was unkind of me"), almost never a direct question. Her admission: "Not yet" was never "no"; "I don't want to pretend with you anymore"; "I have been in love with you on the telephone ninety-five times, and every time I called it a desk"; "I'm not asking you for anything... No reply is requested." She holds "backup boyfriend" (heard Apr 26; told no one) and has not been told Ruth Ann ended it. Still with Reid; the Saab sat at the Zeta curb ~1:50 AM; Reid's *night care* text is unanswered. [SEALED] leads §10 in full: Frankie, Sean Halloran, "the Library," the sentence at fourteen, the K-Rho frame (*F. Whitlock*, 2004-05), P30 (the BlackBerry screen *L.*; "Bird? Did they feed you?"), Mrs. Carrow as Whitney Carrow; the lions postcard to *F. Whitlock*, signed *B.*, which Wes glimpsed address-side only. **S5:** Lake Forest from Sunday; an internship downtown four days a week; the Hallorans eleven minutes away; one off-the-record "other thing" she will be writing, which only Wes holds; Pohl's administration beat in August; the premiere talk (no breakup, no timetable, no kiss); several visits with Wes; non-sexual intimacy that escalates. Her interior is never narrated; the reader must see her behavior.
+
+---
+
+### THE FAMILIES
+
+**Jim Kincaid (Dr. James R., 53).** Orthopedic surgeon (Notre Dame, IU Med); Audi (Mellencamp on the stereo), BlackBerry (face-down means not on call), builds birdhouses ("I'd have built houses"). "Hm." "How's the grip?" "It's a description." His first text, "Proud of you." Told 1979 (he struck his own father; chart said "fall"; nobody held his watch). Heard Wes's IUPD plan and said "Do you want Feeney there." Money sits with Whitlock, Pruitt & Co. [SEALED: his statement, "a fund... holds land," Whitlock's debt]; a parcel of survey stakes north of the marina turn [SEALED]. **S5:** Wes's boss on the Noblesville clinic site; the fall schedule ("All of it"; Kelley waits, "Teach" unsaid) is the thing between them; a new-phone or truck question for a mid-range family only at Christmas or a birthday.
+
+**Ellen Kincaid (née Brennan, 51).** Carmel High English; green felt-tip pen; Odyssey minivan; cell in the key basket; "When a form asks, the answer is no" (reversed Apr 25: "You'll answer what he asks. All of what he asks."); "I want notice"; "Is she kind?"; "That spring," never the name. Half-suspected Hannah of being the cause of April 2008. Wrote to Ruth Ann; the pie plate is Ruth Ann's. Feeds Wes Saturday ("Then come home in two weeks and I'll feed you"). **S5:** Mother's Day Sun May 9; a Saturday meal; sets six or seven chairs; learns of Caroline only by inference.
+
+**Maggie (24).** Indianapolis, IU School of Medicine, Civic, group-text admin; said "that was wrong" aloud in 2008. **S5:** Indy-side rescue and sarcasm; a dinner or two; no new arc.
+
+**Connor (21).** Purdue senior (mechanical engineering), white F-150; "You good?"; "load-tested"; pulled Wes off Grant Mahler; knows Nov 14 ("Who's the girl." "Reid Halloran's girlfriend."). **S5:** around for a cookout or the garage; a brother's read of Caroline if she visits.
+
+**Nora Kincaid (16, minor).** Carmel High, rising senior (Class of 2011); former diver; darkroom, Pentax; purple marker; LG enV2 on Verizon (a Droid is the in-period upgrade, by birthday or Christmas, not before). "ok" / "that's MY ok." "It's a tax." Gave Caroline frame 19 as tax; answered Jan 3: "You. Not Mom... Don't say *sister*... ask me again in the summer." Keeps frame 22 and an unprinted frame of her parents "for leverage"; texted *that's MY ok. you can borrow it.* and, on Fri May 7, a family-and-summer text. She knows it was never Hannah, that Dani was kind, and that Kelsey is single (*Kelsey Arnett is now single.*). [SEALED] April 2008 was about a photo of her; she does not know that Wes knows what the photo was of in full, and what she carries is her own. **S5:** a full thread with her own summer life (job, darkroom, friends, driving, a first-summer-before-senior-year ache); Wes asks her again; she gets Caroline-as-girlfriend treatment in S6 not S5; keep every scene family-level and never sexual in framing.
+
+**Teddy Kincaid (11, minor).** Sixth grader (rising seventh), Little League catcher, box scores, DNP signs ("DID NOT PANIC"), "nought," a luck radio on the sill. Knows nothing of April 2008. Wrote *KELSY* on his arm; owed a dollar by Wes ("USA. A dollar."). Best-of-fifteen ping-pong rematch is still a running bit. **S5:** baseball season and summer ball; catching practice with Wes in the yard; asks where Kelsey went; innocent comic warmth only.
+
+**Denny Kincaid (49).** Jim's younger brother; ran the Lake Monroe marina; '96 Chevy S-10; Pendleton for a 1987 Mishawaka bar fight; no watch ("Mine's in years"); "Not since Reagan"; tenth chair at Christmas; Easter came; Tack and Denny met on Derby Day. **S5:** the marina in July, a boat day, a Denny story; Wes can use him as the uncle who stayed.
+
+**Frank Kincaid (1928-2004).** Grandfather; the Hamilton; the sill at Sample Street, South Bend; "He'd take that off and set it there. Before." [SEALED: he took the watch off before hitting anyone].
+
+**Meredith Whitlock (née Aldrich, 47).** Evansville-born; K-Rho chapter president 1984 by one vote (proxy); labelled garment bags; "a very quiet January"; ring-touch tell. [SEALED] leads §10 layer 6. **S5:** Lake Forest, scrutinizing the summer; sees Reid and his family as the plan; learns nothing from the page of Wes except the name "Kincaid."
+
+**Graham Whitlock (52).** Charming, unprotecting; tells Wes nothing; [SEALED] insolvent since Dec 2008, Big Tom's bridge loan and "June," a demand note, Diane Rasmussen. **S5:** Lake Forest dinners; the Kincaid-side letter from Jim's firm; leave the money sealed.
+
+**Nonny (Eleanor Whitlock, 81).** The coach house; "Things don't. People do."; "Did you *mail* something, Caroline?"; the only Whitlock who visits Frankie [SEALED]. **S5:** a Lake Forest conversation she is the ally of; never explains.
+
+**Frankie (Frances Whitlock, 24) [SEALED].** Pilsen, line cook, "Bird"; the West 18th Street back stair; the postcard. Never named on the user surface beyond "a sister." **S5:** sealed cutaways at most.
+
+**Big Tom, Kitty, Sean, Maeve Halloran.** Winnetka (Beaver Creek). **Big Tom** (58) carries Graham [SEALED: "June"]. **Kitty** (55) fastened the lavalier ("It sits very high"). **Sean Halloran** (26, '05; name usable on the page, ROLE [SEALED]): "Hey, kid"; "There's the little sister"; red jacket. **Maeve** (16, minor; lilac jacket, pink digital camera, "*Look* at them."; posted "CARE GOT LAVALIERED" Dec 26). **S5:** Lake Forest and Winnetka summer society; Sean at a dinner [SEALED role]; Maeve's camera; no sexual framing near Maeve.
+
+**Rick, Pam, Travis, Cody, Tyler, Lindsay, Mamaw Jean Arnett (Franklin, IN).** Rick (52; Arnett & Sons Heating & Air; "Tell him he's all right"; the porch at 14 degrees); Pam (office secretary; "Mostly. We're going to fix mostly."; "Whatever it was, I'm glad."; foil plate *WES -- SATURDAY -- YOU'RE THIN.*; flip phone; *Praying for you both.*); Travis (25, juco catcher; wife Amber; son Brody, 4; daughter Kenzie); Cody (deputy; "I ran the plates this time"); Tyler (20, Franklin College linebacker); Lindsay (22, A-D-Tau senior, graduated May 7; walked for her school; Buick; Peyton the beagle; "You're the one who's going to do this again."); Mamaw Jean ("There he is."; "The one with the newspaper"; "Leave it, honey. He may come."). **S5:** off the page unless the room earns a chance meeting; Brody's drawing sits in Wes's wallet; Lindsay's three PT envelopes are unopened.
+
+---
+
+### WES'S SIDE: THE WOMEN IN HIS LIFE
+
+**Kelsey Mae Arnett (girlfriend #2).** 18 (b. Jun 14, 1991); Franklin, IN; Franklin CHS '09; fifth of five; 5'9"; elementary ed ("Miss Arnett, room nine"); outside hitter, scars on each knee; A-D-Tau (initiated Mar 5; Big Tori); Teter Quad with Bree Novak; blue Razr (ringtone "Hey, Soul Sister"); contact name for Wes, "Scoreboard: Undefeated." Loud, bright, third-person game announcer, "bud," "mister," "rookie," "Scoreboard." Breakup 1 Mar 27, make-up Mar 29 on the lie; breakup 2 Apr 11, 8:40 AM ("You were there, Wes."); blocked him on Facebook and phone; the "backup boyfriend" speech Apr 19; saw him on Kirkwood Wed May 5 and said "Nothing. Come on." (he never knew). Her want: room nine and a house loud enough. FROZEN: bond 21, trust 11. **S5:** off the page except for a possible exterior cutaway (a camp, a Franklin church, her yellow scarf at Lambda Nu); crossings begin sophomore year, in person only; no contact.
+
+**Dani (Daniela) Castellano.** 18; Merrillville (the Region); father Ray (19 years at Gary Works, laid off Jan 2009), mother Denise, Gina (15), Sophia (7), Little Ray (12), Nonna; Briscoe 5th floor, roommate Jess, neighbor Kristen; Center Desk work-study under Ms. Okafor; red audit pen, peppermints, pink slips (DEC. 13. -- D.C.; HBD CARMEL. SIGN FOR IT.); prepaid Motorola Razr at ten cents a text; no car; mock trial; 21st Century Scholar. "Carmel," "ain't," "gotta," "Next." Never lies; omits on purpose. Three-layer anger at his girlfriends only. Two coffees on Palm Sunday, the bad almond-milk one, the furious night ("Go tell her."), the good coffee Thu May 6 ("Turns out I got two recipes. Don't make it a thing, Carmel."), "Sign out like a person," "Make 'em worth a dime." Anger 14, bond 12. She has coffee with Kelsey (Apr 22; content undecided). Does not know Whitney, Immy, Piper, the bench. **S5:** Merrillville until August; texts (each costs ten cents); a Region visit with Teo; a call when she hears about anything with Caroline; dates nobody until sophomore year; "Carmel" until the wedding.
+
+**Hannah Reyes.** 18; Carmel High '09; family home on Morse Reservoir, Noblesville (Andrés, Linda née Voss, Diego 15, Luis 12, Teddy's teammate); IU Nursing, Forest Quad B 714, roommate Tess; Little 500 infield EMT; EMT shifts from May 15; black Garmin Forerunner; 2001 Camry. Dated Wes three years (Oct 2006 to July 2009; she left him). Clinical, wry, vitals delivery ("That's the data," "Stay boring"); the Monday number rule ("One."); "You can love two people, Wes. You can only be in love with one." The summer rule (E11): "Only if we're both single. Talking counts as not single... And I'm not your recovery room." Learned nothing of the ending. **S5:** one of the three threads; Carmel, mostly; sleeps with Wes most of the summer after the practical-realities talk and while both are single; never gets back together; honest outlet; she pulls back for Caroline only.
+
+**Ruth Ann Yoder (also written Pruitt in the S4 summary header; Yoder is the canon surname).** 18; LaGrange County; raised Amish to fourteen, family now Mennonite (father Levi, a pallet shop; mother Miriam; brother Samuel, 3, d. Feb 2005 of Hib meningitis); nursing on scholarship; Read Center, Caroline's roommate; Tracfone, no car; blue ink; no contractions; counts everything (the call tally, her fear-of-Wes "amount"). "Member, non-voting" of the Wells table; "I would like to kiss you. I have decided."; the bench Wed May 5: "the fourth girl," unhurt ("It was eleven days, in fact."). She kept her endpaper: *Whether I mind.* / *C. -- Whether she does.* She will tell Caroline herself and has not found the sentence. Friends with Wes; the pie plate is hers. **S5:** LaGrange County; a letter or call; the tell-Caroline scene is hers to place; the summer anchor that Caroline learns the truth about Wes and Ruth Ann from the one person who counted.
+
+**Immy (Imogen) Daugherty.** 20; Madison, IN; sophomore in Lowell's seminar; all-caps texts; "the eleventh stands"; footnote 14; the Morrow; Brown County (Abe Martin Lodge, Apr 16-17: "There's somebody."). The only character who has inferred Caroline. Finals-week run-in: "Call if you're ever bored, Kincaid. I mean bored. I don't mean sad." **S5:** Madison all summer; July 4 open door; loose contact; fling candidate for S6; never a girlfriend; does not count in the "fourth girl."
+
+**Piper Stroud.** 18; Speedway, IN (father Mick, a crew chief; Nana Lou); Wright Quad, double with a roommate who lives at her boyfriend's; broadcast voice ("Stroud in the tower"); white-blond growing-out pixie, a chip in a front tooth ("structural"), a thin white scar through the left eyebrow; red DOUG letter jacket; a restrictor plate and a Folgers can marked PIT; flip phone (ringtone: a car going by very fast); Formspring *lambda can do whatever he wants*; "Roof rules." Wes said on her roof (Sat May 1): "I'm talking to somebody." Believes there is a Kappa Rho girl; calls Ruth Ann "the Amish one." **S5:** *Doug* texts first; the Indy 500 Sun May 30; Speedway; the other S6 fling candidate; Wes still owes her the name of the person he is talking to.
+
+**Whitney Blanton.** 18 (b. Louisville); Read Center other wing; Kelley finance; fourth-generation K-Rho legacy (mother Ginger lost 1984 to Meredith 41-40 by proxy); K-Rho pledge class president; "sugar"; her ledger as a notebook (*3/9.*, *4/17.* [SEALED planner], case *WAB* "That one's Daddy's. It's shy."); the family distributorship (Ashford-Blanton Distributing) secretly bankrupt [SEALED]. Slept with Wes at the formal (explicit; 18+): "I'm not cheating, sugar, I'm *arranging.*" Last line: "Have a good summer, Wes." **S5:** Louisville; a text or two; her off-and-on hookups with Wes begin from the formal and she holds the reveal (not Whitney Carrow; Whitney Blanton is not Mrs. Carrow). She does not trigger the first kiss or the first night.
+
+**Gwen Mallory (22; SPEA; Terre Haute; Denver-bound; contour-line tattoo).** One Dec 16 night; no numbers. Gone. **S5:** off the page.
+
+---
+
+### WES'S SIDE: ROOMMATE, FLOOR AND FRIENDS
+
+**Isaiah Booker.** 18; 6'2"; Warren Township, Indianapolis; Warren Central PG; secondary ed (math); walk-on (vasovagal on the tilt table Oct 22, cleared with restrictions; two minutes and a rebound vs Bryant; forty seconds on Senior Day); father Reggie (IndyGo, deacon), mother Yvette, sisters Imani and Joy; girlfriend/friend Simone (calls him "Booker"). "Don't narrate." "Give him the fact." Rebounding partner at 5:15 (SRSC). Left *behave.* and *say something.* in tape. **S5:** Bloomington all summer (Banneker tutoring June-July; a west-side sublet; Simone's car); rebounds every day at 5:15; texts in lowercase; the anchor of "say something."
+
+**Lincoln Zhou (Zhou Linkang).** 18; Wenzhou; Kelley; Nikon D90 ($600 owed to Jim at $40 a month; INSTALLMENT 3 OF 15 goes to Carmel in Wes's bag, installment 4 due Jun 1); two rice cookers; "Entered." "Exceeds." "I withdraw it." "load-bearing"; Wells table chair and "Ambassador" for Caroline; **House Statistician, Non-Member, For Life** (30-0); the rush question is in "the fall drawer" ("I would attend a house that asked twice."). **S5:** Bloomington summer (no trip home to Wenzhou on the page); invoices by text; his fall drawer waits for the room to have the house ask twice.
+
+**Brendan "Sully" Sullivan.** 19; Beverly (Chicago); Lambda Nu (initiated Jan 16); oxy from a knee, collapsed Dec 12, dry since Dec 28; one slip Feb 11; paid Juice $90; daily 5:15 text ("85" on May 8; next "86" Sun May 9); "Summer's long, Carmel." Most at risk over the summer. **S5:** Chicago; the count is a thread; his call or text arrives at a bad hour once.
+
+**Mateo "Teo" Villarreal.** 18; East Chicago; Lambda Nu (initiated Jan 16), house treasurer; silver Sienna; rule six ("NOTHING SAID IN THE VEHICLE IS SAID OUTSIDE THE VEHICLE"); laminated cards, "Switzerland." **S5:** the summer treasury number; a Region run with Dani.
+
+**Jason "Juice" Park, Tanner Hollis, Naveen Krishnamurthy.** Juice (Zeta; broke his clavicle Feb 15; "the Library" [SEALED]; tore Sully's page: "I'm not forgiving it. I'm just not selling to it."); Tanner (Evansville; Zeta pledge; was Strickland's eyes until Nov 4; back on Wes's Halo team); Naveen (Bloomington townie; MacBook Pro and Flip camera; Jordan Ave Confidential; holds "one source and a door"). **S5:** each gets a text or a chance meeting; Naveen is the likeliest early iPhone 4 buyer.
+
+**Tack (Lyle Tackett, 24).** Senior, Pikeville, KY (Iraq, 101st); Lambda Nu house manager; the bunker; Wes's Big since Nov 9; "Catcher," "Fact's ripe," "Watch check." / "On."; "Don't be a hero. Be a risk manager."; the bootlace key; graduates May 8. Pikeville a week, then Clarksville, TN: daughter Kaylee (4; pre-K in August), Brandi (a couch "like a lease"), a Montgomery County site-prep job; has not told the house. Calls Sundays. **S5:** Sunday calls; a visit later; best man [FWD]; "Uncle Wes."
+
+**Owen Renner and Julie Renner.** Owen (Batesville; ex-Zeta pledge XIV; BAC .31, three days ICU; quit Zeta; "I say it. Me... Nobody types me.") said it to the Dean himself; "See you in the fall." Julie (his mother): "August. Before." **S5:** a call in August, before Wes asks Owen; Owen texts.
+
+---
+
+### LAMBDA NU AND ZETA CHI
+
+**Colin Ambrose.** 21, senior (graduated); Gary; History, PhD-bound at Wisconsin in August; parents a librarian and a nurse; "Res angusta domi"; read Purvis's email off the back of his hand; gave Wes the Sheaffer: "I'm assigning it." **S5:** Madison after August; a text in July.
+
+**Brick (Kurt A. Brickman).** Mole until Nov 8, owned by Strickland since 2007; confessed Jan 11; "I sat. He stood."; comic warmth (onions, "It's the idea of onions"); "I didn't know she was your girlfriend's--" / "She's my friend, Brick." **S5:** a message or a Carmel drop-by.
+
+**Drew Lindquist.** President since Apr 18 (27-3); de-pledged Zeta fall 2007; Zionsville; "Rule one, nobody calls"; girlfriend Anneliese; first gavel May 7; front-door key. **S5:** runs the summer house calendar; holds Wes to risk plan.
+
+**Rhett Strand.** Social chair (Indian Hill, Cincinnati); coined "the Desk"; "the *Kappa seat*"; skips the K. **S5:** a quip by text.
+
+**Zeta Chi.** Suspended through fall 2010 (ruling Fri Apr 30). **Garrett Strickland** (graduated/gone; broken nose Nov 14; grudge retired at 20; [SEALED] bait at the bake table, the Columbus emails; signed the Nov 14 IUPD form Mar 8, then locked a paragraph away); **Hutch** (clipboard; *Mon. H's girl out 1:41*; boxed GARAGE May 1); **Cole Mahler** (Carmel '09; took Wes's hand at Mass; "see you in the fall"); **Jimmy Calloway** [SEALED: identity and role; went to IUPD alone Apr 22 and named Caroline]; **Trip Vandermeer III**; **Kit Osborne** (Reid's off-page affair). **S5:** Zeta alumni gossip; Cole and Jimmy only by text or chance.
+
+**Reid Thomas Halloran.** 20; junior (class of 2011); Winnetka; Loyola Academy '07; Zeta social chair and president-apparent; Kelley finance; black Range Rover Sport; a white iPhone; "Care," "Brother K," "pal," "big man," "Perception matters," "Happy wife, happy life," "Scoundrel's generous." Likes Wes genuinely; deleted a photograph Apr 14 [SEALED]; hugged Wes goodbye May 7 and said "I think I'm the after-party." Radar 8. [SEALED] leads §10.4 (the Library; Strickland's offers; Big Tom's "June" and his future marriage). **S5:** Winnetka; his father's office; Lake Forest weekends; a possible iPhone 4 (wealthy-family rule); he hears nothing of the porch.
+
+---
+
+### CAROLINE'S SIDE
+
+**Ruth Ann Yoder.** (See above.) **Bernie (Bernadette) Travers.** 19; Ferdinand, IN; Read Center across the hall; Hutton Honors poli-sci, full ride; fifth of seven; father's furniture plant closed; "Huh." as verdict; pays Caroline $40 a month; carried Mrs. Carrow's basket and found a warm BlackBerry (said nothing); heard "backup boyfriend" and did not say "Huh." **S5:** Ferdinand; a note under a roll of quarters; Caroline's most loyal friend.
+
+**Kasia Kowalczyk.** 18; Kokomo; Collins LLC, printmaking; Babcia died Nov 15; septum ring; secretly with Audra [WDK]; left a print tube on Caroline's desk. **S5:** Kokomo (Chrysler); prints in the mail.
+
+**Bitsy (Elizabeth) Hargrove.** K-Rho chapter president, Caroline's Big; "Seen" column. **Mrs. Dot Pemberton.** House mother (27 years); "Corners, dear."; "That was a hard spring." [SEALED context]. **Kit Osborne.** Omega Eta Chi president. **Mrs. Carrow.** National officer, 27, winter white [SEALED: Whitney Carrow, 2005 K-Rho president]. **S5:** off the page; Mrs. Carrow's reappearance is S6 or later.
+
+---
+
+### FACULTY, PRESS AND OTHERS
+
+**Dr. Lowell** (history seminar; "One question a term"; paper walked to Ballantine May 7). **Gretchen Pohl** (IDS editor; cut Caroline's inches; the administration beat in August; 600-word piece ran May 3). **Ms. Okafor** (Briscoe desk). **Dean Nakamura**. **Dale Purvis** (Phi Lambda Nu national). **Mr. Feeney** (family lawyer). **The IUPD detective** (unnamed; "Told you. Or not."; case 09-11-0147 declined). **Mr. Gerald Pike**, **Mrs. Fairbanks**. **Grant and Doug Mahler.** **Kyle Brandt** (Carmel '09). **Dr. Paul Hartsock** (not canon on the page).
+
+**Other on-page names added in S3-S4** (identity facts where established): Tori Halvorsen (Kelsey's Big), Bree Novak (Kelsey's roommate; Civic; album PCB 2K10), Shayna Briggs, Callie Duvall, Jordyn ("ture"), Hadley, Simone (Isaiah's friend; calls him Booker; Banneker fractions), Joanna, and **the graduate student (about 26; E. Sixth) [SEALED]**. These are fixtures only.
+
+---
+
+### S5 PERIOD AND TECHNOLOGY (CAST-LEVEL SUMMARY)
+
+Established devices and cars carry over: Wes iPhone 3GS (AT&T) and the silver 1999 Accord; Caroline BlackBerry Bold and the Saab; Dani prepaid Razr; Kelsey blue Razr; Nora enV2; Jim BlackBerry and Audi; Hannah 2001 Camry and Garmin; Reid white iPhone and Range Rover; Lincoln Nikon D90; Naveen MacBook Pro and Flip. Summer 2010 candidates (all by family means, logged in C24): iOS 4 (Mon Jun 21), iPhone 4 on sale Thu Jun 24 ($199 on a two-year AT&T contract; FaceTime is Wi-Fi only and iPhone-4-to-iPhone-4 only, so Wes and Caroline's channel stays voice), a Droid for Nora (Verizon), the BlackBerry Torch (Aug 12), the 500 on Sun May 30, midterm season for the banter thread. Facebook friending of Caroline waits until they date.
+
+---
+
+### WHO KNOWS WHAT AT THE START OF S5 (compact)
+
+- **Caroline knows:** the lie (paid), that Wes is in love with her, his Ruth Ann stretch (she was told by Ruth Ann and said "Good."), the kiss with Ruth Ann ("Noted."), Whitney's formal as Wes's date (the dance, "Moon River"), IUPD and the declination. **Not:** that Ruth Ann ended it Wed May 5; that Wes misread her pulling back; that he saw the postcard; Immy; Piper's name; Dani's Sunday; the Whitney night in room 417.
+- **Wes knows:** she is in love with him; she said it first; Reid was not mentioned; the sister exists (outline only; "We are not close" is her sentence, [SEALED: false]). **Not:** [SEALED] anything in leads §10; the postcard's meaning; that Kelsey saw him; the endpaper.
+- **Ruth Ann knows:** the endpaper, that Caroline minds (said aloud to Wes on the bench), that Caroline said "No" when asked if there was anything to know. She has not told Caroline.
+- **Reid knows:** nothing of the bench, the calls, or the porch. **Tack** reads the rest at a glance. **Hannah** knows "one. talking." and nothing after. **Dani** knows the lie was about Caroline and that IUPD was Apr 26; not the bench or Whitney.
+- **Public record at Lambda Nu:** the brothers have seen the Mar 9 hug, the tie, the chair, and the *WHITLOCK'S* tape; they tease at the level of ribbing only (the S6 BROTHERS' COMEDY rule); no one outside the house knows the calls.
+
+### SUMMER 2010 PRESSURE POINTS FOR THE ROOM
+
+1. **The practical-realities talk.** Caroline's own sentence for it is quoted in SERIES_CANON §1B ("I said I did not want to pretend with you. I meant it. Here is what that means, and what it does not."). Reid stays in the picture; no kiss; Wes allowed to see others; Caroline's hurt about it stays exterior.
+2. **Three threads in parallel.** Caroline (visits Carmel/Lake Forest; non-sexual intimacy escalates), Hannah (Mondays; the summer rule), Nora (the asking). Each scene folds in the standing threads (Lincoln's installments, Wells in the fall drawer, Caroline's IDS "other thing," the political banter in midterm season).
+3. **Dormant threads that must not stay silent.** The Fifth Paper (flag if silent after S5E02), Owen/Julie ("August. Before."), Sully's count, Tack's Sunday calls, Dani's dime, Piper's *Doug*, Immy's July 4 door, Ruth Ann's sentence for Caroline.
+4. **Contact list kept alive:** Isaiah, Ruth Ann, Lincoln, Sully, Dani, Teo, Tack, Juice, Tanner, Naveen, Owen, Piper, Immy (and Whitney's one-line goodbye); Lindsay is off the board.
+5. **Family:** Mother's Day, Jim's crew, Ellen's Saturday, Denny's marina, Connor and Maggie, Teddy's season, Nora's summer; Caroline is the object of Nora's tax.
+
+### ERRATA FLAGGED BY THE FRESH READS THAT AFFECT THE CAST
+
+- Caroline's Saab: both headlamps white since Jan 6. The pages that say "one yellow headlight" (hold card; the_step) are wrong and are corrected in the ledger.
+- Wes's phone is an iPhone 3GS (never "slider phone").
+- Drew is president, not treasurer; Teo is treasurer.
+- Ruth Ann's canon surname is Yoder (the S4 summary header's "Pruitt" is a slip).
+- Teddy is 11 on the page (the S4E11 "twelve-year-old" is a page slip); in 2010 he turns 12, birthday date unset.
+- The hand: Caroline's handwriting is small and slanted (the S1-S3 "upright" drift is void).
+- Kelsey's Hamilton winding (Tue Mar 23) and Ruth Ann's (Wed Apr 28) must stay distinguished; the E12 pronoun line "She had wound that watch on a Wednesday" should say Ruth Ann.
+- "Doug" is Piper's red jacket (DOUG), not a person; Doug Mahler is Cole's father (lawyer); keep the two apart in S5 texts.

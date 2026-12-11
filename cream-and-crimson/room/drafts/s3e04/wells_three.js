@@ -97,7 +97,7 @@ PART('wells_three', {
         blocks: [
           { t: 'p', text: "He took the pen. Kelsey had got up to see, and she leaned on his shoulder with her whole weight, as she leaned on everything, while he wrote **W.K.** in the box for the twenty-sixth, under the one for the twenty-first." },
           { t: 'p', text: "“That’s so official,” she said, by his ear. “You’re her *witness.*”" },
-          { t: 'p', text: "“On the card he is two letters,” Lincoln said. “I am a chair.”" },
+          { t: 'p', text: "“On the card he is two letters,” Lincoln said. “I remain a chair.”" },
           { t: 'p', text: "Caroline took the card back by its edge. It went into the handbook, and the handbook shut." }
         ] },
       { tag: 'Warm', text: "“Kelsey’s the better witness.”",

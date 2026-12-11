@@ -49,7 +49,7 @@ PART('hold', {
     { t: 'p', text: "She capped the pen, and shut the book on it, and put out the light." },
     { t: 'set', fx: { flag: { tallyClosed: true } } },
     { t: 'card', kind: 'location', text: "North Jordan Avenue" },
-    { t: 'p', text: "The Saab went up Jordan with its top up and its one yellow headlight. The BlackBerry lay on the passenger seat, where she had dropped it getting in." },
+    { t: 'p', text: "The Saab went up Jordan with its top up. The BlackBerry lay on the passenger seat, where she had dropped it getting in." },
     { t: 'p', text: "She did not pull into a drive. She brought the car to the far curb and stopped it there. Directly across the street a limestone house had one porch light burning." },
     { t: 'p', text: "The headlights went off. The engine stopped. She sat for the length of one breath with her hands on the wheel, in a gray sweatshirt that was not hers. Then she opened the door and got out, with nothing in her hands, and shut it behind her." },
     { t: 'p', text: "In the empty car, on the passenger seat, the BlackBerry lit." },

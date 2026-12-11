@@ -46,7 +46,7 @@ PART('the_pier', {
     { t: 'p', text: "He could see it. That was the thing that surprised him: how easily he could see it, the bleachers and the red pen and the porch with two chairs, and how little it frightened him. It did not feel like being asked for something. It felt like being shown a room in a house and told, *this one’s yours, if you want it,* and wanting it." },
     { t: 'p', text: "“What about you,” she said. “After. Besides the teaching.”" },
     { t: 'p', text: "“That’s most of it.”" },
-    { t: 'p', text: "“What about your notebook?” She bumped his shoulder with hers, softly, on the good side. “Your *class* book. *Vol. One.*” She said it with the period on it, the way it was written on the spine. “I don’t know what’s in it. You don’t have to tell me. A man needs a notebook. But I keep thinking, if there’s a *one,* there’s supposed to be a *two.* That’s just how numbers work.”" },
+    { t: 'p', text: "“What about your notebook?” She bumped his shoulder with hers, softly, on the good side. “Your *class* book. *Vol. One.*” She said it with the period on it, the way it was written on the first page. “I don’t know what’s in it. You don’t have to tell me. A man needs a notebook. But I keep thinking, if there’s a *one,* there’s supposed to be a *two.* That’s just how numbers work.”" },
     { t: 'p', text: "“Maybe.”" },
     { t: 'p', text: "“I don’t know what Volume Two would even be.” She thought about it seriously, frowning at the water. “I don’t. But you should *write* one.”" },
     { t: 'p', text: "He looked at her in his hood, at the side of her face lit yellow on one edge by the lamp behind them and dark on the other, frowning at the Gulf on his behalf." },

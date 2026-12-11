@@ -25,7 +25,7 @@ PART('krho_week', {
     { t: 'beat', text: "*KOWALCZYK — AWAY — LATER — LATER*" },
     { t: 'p', text: "Under the last line, in the round, untroubled hand of a senior, somebody had written: *Cute. Fill it in.*" },
     { t: 'p', text: "Caroline Whitlock came down the stairs at five past three by the clock over the door, in the camel coat, buttoned from the bottom up, with her bag on her shoulder. She came to the board and stopped in front of it, and took the grease pencil off its string, and held it a moment the way she held a pen over a form she had already read." },
-    { t: 'p', text: "She wrote in her own hand. It was the same hand that had gone down the pledge sheets all spring, small and upright and in no doubt about anything. Nobody would initial it now." },
+    { t: 'p', text: "She wrote in her own hand. It was the same hand that had gone down the pledge sheets all spring, small and slanted and in no doubt about anything. Nobody would initial it now." },
     { t: 'beat', text: "*WHITLOCK — KIRKWOOD — 3:15 —*" },
     { t: 'p', text: "The clock over the door said 3:05. She had written 3:15." },
     { t: 'p', text: "The pencil went to the last box, the one under TIME BACK, and stopped over it, a quarter of an inch from the paint." },
@@ -44,7 +44,7 @@ PART('krho_week', {
     { t: 'p', text: "Bernie, who was not stupid, said nothing back." },
     { t: 'p', text: "There was a mirror by the door, put there so that girls going out could see what was going out. Caroline stopped in front of it once. She did not look at her face. She looked at the collar of the camel coat. She turned the left point of it down a quarter of an inch with one finger, and looked at it again, and left it." },
     { t: 'p', text: "Then she went. The door shut behind her on its brass closer. Through the narrow glass beside it she went down the walk to Jordan Avenue at an ordinary pace and turned south, toward Kirkwood, and was gone." },
-    { t: 'p', text: "Bernie stood in the hall and looked at the board for a while: at the bright white stripe where ESCORT had been, and at the last line, in the small upright hand, which went WHITLOCK, and KIRKWOOD, and 3:15, and then went nowhere." },
+    { t: 'p', text: "Bernie stood in the hall and looked at the board for a while: at the bright white stripe where ESCORT had been, and at the last line, in the small slanted hand, which went WHITLOCK, and KIRKWOOD, and 3:15, and then went nowhere." },
     { t: 'p', text: "“Huh,” said Bernie, to the board." },
     { t: 'p', text: "She went upstairs. The pencil hung on its string. Nobody filled the box." }
   ],

@@ -78,7 +78,7 @@ PART('no_quorum', {
     { t: 'p', text: "Something came out with it." },
     { t: 'p', text: "It was a card. It turned over once in the air. He saw bronze go by, and green: two lions, each with a wreath round its neck. Then it lay on the table by his left elbow with the other side up." },
     { t: 'p', text: "He knew the card. On the second of January he had stood beside her in a museum shop while she turned a wire rack with one finger. She had taken that one, and paid for it in coins, and said *For a file* to the picture." },
-    { t: 'p', text: "It was not in a file. There was a stamp on it. It was addressed in her own upright hand, the hand that wrote the Items." },
+    { t: 'p', text: "It was not in a file. There was a stamp on it. It was addressed in her own slanted hand, the hand that wrote the Items." },
     { t: 'p', text: "***F. Whitlock***" },
     { t: 'p', text: "Under that were a number and a street that he did not have time for, and then ***Chicago, Illinois.*** On the left side there were four or five lines of writing, small and close. He did not read them. He would not have read them if he had been given an hour. At the foot of them, where a name goes, there was one letter and a period." },
     { t: 'p', text: "***B.***" },

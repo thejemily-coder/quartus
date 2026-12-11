@@ -33,7 +33,7 @@ PART('cold_open', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "fourteen.", time: 'Mon 5:15 AM' }
     ] },
-    { t: 'p', text: "Lower case. A period. No other word, ever. It had come every morning since a garage in Beverly, a little earlier each day as if the number were walking toward something and getting there sooner. Fourteen days ago a man had flushed an envelope down a toilet in his father’s house and then told one person. This was what he told now." },
+    { t: 'p', text: "Lower case. A period. No other word, ever. It had come every morning since a garage in Beverly, a number higher each day, as if it were walking toward something and getting there sooner. Fourteen days ago a man had flushed an envelope down a toilet in his father’s house and then told one person. This was what he told now." },
     { t: 'p', text: "Wes thumbed it back. There was nothing to decide. There never was." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'wes', text: "fourteen.", time: 'Mon 5:15 AM' }

@@ -3035,7 +3035,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“On the card he is two letters,” Lincoln said. “I am a chair.”"
+         "text": "“On the card he is two letters,” Lincoln said. “I remain a chair.”"
         },
         {
          "t": "p",
@@ -3888,7 +3888,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“That the brother’s brother?”"
+     "text": "“That somebody from home?”"
     },
     {
      "t": "p",
@@ -6876,7 +6876,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Drew wrote the check on the house account, in ink, and tore it out along the perforation as if it might bruise. Colin put it in the envelope, and licked the flap, and pressed it shut along its whole length with the side of his thumb. He put on his coat. He did not give the envelope to a pledge to carry. He put it in the inside pocket and buttoned the coat over it, and walked out of the dining room and through the front room and out the front door and down the walk himself, as far as the street, and stood there a minute with his hand flat on the coat; and the whole house stood at the front windows and watched him, eleven men and a contractor, as if he were carrying something across a river. The post office on Kirkwood opened at nine. He meant to be on its step when it did, so that it would be postmarked the day it was owed."
+     "text": "Drew wrote the check on the house account, in ink, and tore it out along the perforation as if it might bruise. Colin put it in the envelope, and licked the flap, and pressed it shut along its whole length with the side of his thumb. He put on his coat. He did not give the envelope to a pledge to carry. He put it in the inside pocket and buttoned the coat over it, and walked out of the dining room and through the front room and out the front door and down the walk himself, as far as the street, and stood there a minute with his hand flat on the coat; and the whole house stood at the front windows and watched him, eleven men and a contractor, as if he were carrying something across a river. The post office on Kirkwood had a machine in its lobby that dated a receipt at any hour. He meant to stand at it before midnight, so that it would be postmarked the day it was owed."
     },
     {
      "t": "set",
@@ -6999,7 +6999,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Teddy breathed out through his nose, the breath of a scorer who had entered a thing wrong in ink. “I *had* it Y. On my arm. For like four days.”"
+     "text": "Teddy breathed out through his nose, the breath of a scorer who had entered a thing wrong in ink. “I *had* it Y. On my arm. For like a week.”"
     },
     {
      "t": "p",

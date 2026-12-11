@@ -453,7 +453,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The hooks were where they always were, the iron row on its board by the door. Most of them were empty in the daytime. The mug that said LINCOLN was hung by its handle on the end one, where Tack had hung it last night for somebody to find."
+     "text": "The hooks were where they always were, the iron row on its board by the door. Most of them were empty in the daytime. The mug that said LINCOLN hung by its handle on the fourth one, where Tack had put it last night so Lincoln would see it coming in."
     },
     {
      "t": "p",
@@ -783,7 +783,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Every Wednesday since the first one, at two minutes to one, the guests had stood up. Caroline would lift her hand an inch and read the watch, and turn it face-out, and stand, and the other two would stand because she had, and they would go up the long aisle to the house on the hill, where there was a book by the door with a column for the time back. Lincoln had kept their minutes. It had once been nine. It had never been more than forty."
+     "text": "Every Wednesday since the first one, at two minutes to one, the guests had stood up. Caroline would lift her hand an inch and read the watch, and turn it face-out, and stand, and the other two would stand because she had, and they would go up the long aisle to the house on the hill, where there was a board by the door with a column for the time back. Lincoln had kept their minutes. It had once been nine. It had never been more than forty."
     },
     {
      "t": "p",
@@ -1123,7 +1123,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She wrote in her own hand. It was the same hand that had gone down the pledge sheets all spring, small and upright and in no doubt about anything. Nobody would initial it now."
+     "text": "She wrote in her own hand. It was the same hand that had gone down the pledge sheets all spring, small and slanted and in no doubt about anything. Nobody would initial it now."
     },
     {
      "t": "beat",
@@ -1199,7 +1199,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Bernie stood in the hall and looked at the board for a while: at the bright white stripe where ESCORT had been, and at the last line, in the small upright hand, which went WHITLOCK, and KIRKWOOD, and 3:15, and then went nowhere."
+     "text": "Bernie stood in the hall and looked at the board for a while: at the bright white stripe where ESCORT had been, and at the last line, in the small slanted hand, which went WHITLOCK, and KIRKWOOD, and 3:15, and then went nowhere."
     },
     {
      "t": "p",
@@ -1400,7 +1400,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“There’s a board at the house,” she said. “By the door. Name, destination, time out, time back. The pledge column had a box for the escort. It has been painted over since Saturday, in a white that does not match. The desk signed itself out at five past three. It wrote down a time out. It left the time back empty.” She turned the cup a quarter turn on the ledge, the way you would turn a valve. “Nobody has telephoned to ask.”"
+     "text": "“There’s a board at the house,” she said. “By the door. Name, destination, time out, time back. The pledge column had a box for the escort. It has been painted over since Sunday, in a white that does not match. The desk signed itself out at five past three. It wrote down a time out. It left the time back empty.” She turned the cup a quarter turn on the ledge, the way you would turn a valve. “Nobody has telephoned to ask.”"
     },
     {
      "t": "p",
@@ -1420,7 +1420,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“The desk has sat in the Union until one o’clock every Wednesday since September. It is very familiar with the Union. It would like to see the Union at two.”"
+     "text": "“The desk has sat in the Union until one o’clock every Wednesday since February. It is very familiar with the Union. It would like to see the Union at two.”"
     },
     {
      "t": "p",
@@ -6282,7 +6282,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had been saying goodbye to the house, and the house had been letting her. She had thanked Rhett for the evening, and Rhett had stood and bowed to her with the legal pad over his heart and told her the Desk had been worth a full point on the night, and she had said that the Desk did not accept points from a document it had not audited. She had found Teo, and Teo had apologized again for nothing, and she had told him he was the best host on Jordan Avenue, and he had gone pink and dropped a cornhole bag. The three pledges on the swing had stood up as she came past. “Ma’am.” She had looked at them, standing, all three, with their paper plates. “Gentlemen,” she had said, and they had not sat."
+     "text": "She had been saying goodbye to the house, and the house had been letting her. She had thanked Rhett for the evening, and Rhett had stood and bowed to her with the legal pad over his heart and told her the Desk had been worth a full point on the night, and she had said that the Desk did not accept points from a document it had not audited. She had found Teo, and Teo had apologized for nothing, and she had told him he was the best host on Jordan Avenue, and he had gone pink and dropped a cornhole bag. The three pledges on the swing had stood up as she came past. “Ma’am.” She had looked at them, standing, all three, with their paper plates. “Gentlemen,” she had said, and they had not sat."
     },
     {
      "t": "p",

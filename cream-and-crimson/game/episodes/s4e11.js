@@ -3977,7 +3977,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October. A week ago last night, on a dark path, she had asked him not to think one particular thing of her. Since Saturday nothing she had said to him could have been mistaken for it."
+     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October. A week ago Monday night, on a dark path, she had asked him not to think one particular thing of her. Since Saturday nothing she had said to him could have been mistaken for it."
     }
    ],
    "next": "whitlocks"
@@ -6434,7 +6434,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It is precisely what I asked her for. She cut it to six hundred, as predicted. She changed my lede. Her lede is better, and I do not intend to forgive her.” A breath that was nearly a laugh. “I said so. She said that if I disliked her lede I was welcome to beat hers in August. She did not look up to say it.”"
+     "text": "“It is precisely what I asked her for. She cut it to six hundred. She changed my lede. Her lede is better, and I do not intend to forgive her.” A breath that was nearly a laugh. “I said so. She said that if I disliked her lede I was welcome to beat hers in August. She did not look up to say it.”"
     },
     {
      "t": "p",

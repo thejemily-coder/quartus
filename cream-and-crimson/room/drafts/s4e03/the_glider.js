@@ -53,7 +53,7 @@ PART('the_glider', {
     { t: 'p', text: "“Larger.”" },
     { t: 'p', text: "She thought about it. “I find that honest,” said Ruth Ann, and turned back around, and opened the Coke, as if the question had been the only thing standing between her and it." },
     { t: 'card', kind: 'time', text: "8:10 PM" },
-    { t: 'p', text: "At ten past eight Kelsey slid off his knee and said she needed another Coke and so did he, which he did not, and took his hand and towed him in through the front hall to the kitchen. The kitchen was empty. The dishes were in the rack, Rhett’s appeal having failed, and the wall phone hung by the stove with its cord in a tangle that nobody had straightened since before break." },
+    { t: 'p', text: "At ten past eight Kelsey slid off his knee and said she needed another Coke and so did he, which he did not, and took his hand and towed him in through the front hall to the kitchen. The kitchen was empty. The dishes were in the rack, Rhett’s appeal having failed, and the wall phone hung by the pantry door with its cord in a long loop that had not gone back since before break." },
     { t: 'p', text: "She opened the refrigerator and stood in the light of it with her back to him, and did not take out a Coke." },
     { t: 'p', text: "“Can I ask you something,” she said to the refrigerator. Quietly, for her. The porch was twenty feet away through two doors, and the porch was laughing at something Rhett had said." },
     { t: 'p', text: "“Sure.”" },

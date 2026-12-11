@@ -19,7 +19,7 @@ PART('item_1157', {
     { t: 'p', text: "Out the window at the end of the hall it had started to snow. It was fine snow, and it came straight down." },
     { t: 'p', text: "He thought about a windshield. At twenty-five past six, on his way to the Accord, he had gone one minute out of his way, to the lot behind Read. The navy Saab was in its row with both lamps dark. He had lifted the driver’s wiper and left a sandwich bag under it. In the bag was a white wind-up kitchen timer with a dial that went to sixty, fifty cents out of the same thrift-store bin as the trophy. There was no note in the bag, and nothing on it. Anybody finding it would have thought it had dropped out of somebody’s groceries and been put where the owner would see it." },
     { t: 'p', text: "It was a practical item. The desk had been told that it would not wake itself, and a friend could not be in every parking lot." },
-    { t: 'p', text: "He did not know whether she had found it. It was under an inch of snow by now, or it was not." },
+    { t: 'p', text: "He did not know whether she had found it. It had been under the wiper in the cold since twenty-five past six." },
     { t: 'set', fx: { flag: { saabTimer: true } } },
     { t: 'p', text: "He took the phone out to look at the time and looked at Facebook instead. Somebody in a blazer had posted a link to it. It took a while to load in that hall. Then there was Reid Halloran at an upright piano on a sidewalk, small and a little blue, with white buckets going up a walk behind him hand to hand. He had the sound turned down to almost nothing, for the doors. What came through was a thread of a voice, and it was in tune. Four hundred views, said the page under it." },
     { t: 'phone', app: 'fb', owner: 'wes', items: [

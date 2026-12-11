@@ -48,7 +48,7 @@ PART('wednesday_table', {
     { t: 'p', text: "Caroline drank the first coffee. She asked Bree which floor the condo was on, and Bree said the third, with a balcony, and Caroline said a balcony was correct for a condo, as if there were a code." },
     { t: 'card', kind: 'time', text: "1:00 PM" },
     { t: 'p', text: "The clock on the far wall of the Commons went to one." },
-    { t: 'p', text: "Every Wednesday since the first one, at two minutes to one, the guests had stood up. Caroline would lift her hand an inch and read the watch, and turn it face-out, and stand, and the other two would stand because she had, and they would go up the long aisle to the house on the hill, where there was a book by the door with a column for the time back. Lincoln had kept their minutes. It had once been nine. It had never been more than forty." },
+    { t: 'p', text: "Every Wednesday since the first one, at two minutes to one, the guests had stood up. Caroline would lift her hand an inch and read the watch, and turn it face-out, and stand, and the other two would stand because she had, and they would go up the long aisle to the house on the hill, where there was a board by the door with a column for the time back. Lincoln had kept their minutes. It had once been nine. It had never been more than forty." },
     { t: 'p', text: "The clock went to one, and nobody stood up." },
     { t: 'p', text: "It took the table a second to notice, the way a room notices a noise has stopped. Lincoln had already uncapped his pen." },
     { t: 'p', text: "Bernie noticed last, because she was the one doing it. She looked at the clementine half peeled in her hands, and at the clock, and at her own legs under the table, which had not moved." },

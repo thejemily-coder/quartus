@@ -74,7 +74,7 @@ PART('proper_channels', {
     { t: 'p', text: "At four fifty-five she published it." },
     { t: 'set', fx: { flag: { fifthProcessPost: true, holdStillHeld: true } } },
     { t: 'p', text: "The screen thought about it and then said that it was done. She did not refresh it. She did not read it again in its finished type." },
-    { t: 'p', text: "The Range Rover was due at twenty to seven. She closed the laptop and squared it to the edge of the desk. She took the camel coat down off its hanger and laid it on the bed beside the pharmacology, and went to the closet, and came back with a dark green dress on its hanger and laid that beside the coat." },
+    { t: 'p', text: "The Range Rover was due at half past six. She closed the laptop and squared it to the edge of the desk. She took the camel coat down off its hanger and laid it on the bed beside the pharmacology, and went to the closet, and came back with a dark green dress on its hanger and laid that beside the coat." },
     { t: 'p', text: "On the dresser, in a shallow dish, lay a thin gold chain with two Greek letters on it. She looked at it. Then she picked it up by the clasp and put it on, without a mirror, and did the clasp at the back of her neck on the first try, as one does a thing one has done a great many times." }
   ],
   next: 'what_it_can_prove'

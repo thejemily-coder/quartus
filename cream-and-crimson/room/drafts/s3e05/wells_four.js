@@ -10,7 +10,7 @@ PART('wells_four', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "There were four of them at the table, which had never happened, and the table did not know what to do about it. The light hummed over the bound periodicals. The fourth chair still faced its wall, with three coats on it now. The camel one had not come off. The new chair had been carried in from the carrels by the person sitting in it." },
+    { t: 'p', text: "There were four of them at the table, which had happened once before, with a guest, and the table did not know what to do about it. The light hummed over the bound periodicals. The fourth chair still faced its wall, with three coats on it now. The camel one had not come off. The new chair had been carried in from the carrels by the person sitting in it." },
     { t: 'p', text: "“I have an examination in pharmacology on Thursday,” Ruth Ann had said, at nine exactly, setting the chair down a yard from anyone. “I find I study better beside a person who is being examined. I will not speak unless I have a question.”" },
     { t: 'p', text: "Lincoln had looked at her for a long moment, in the necktie, and then at his folder. It said **SESSION 4 (SPRING)**. Under it, in pencil, he added: *Guest, Yoder, R.A. Brought own chair.*" },
     { t: 'p', text: "“The quorum has an item before the agenda,” he said. “A rodent in Pennsylvania has ruled. Six more weeks. I looked for the appeal process. There is none. It is unsatisfactory.”" },

@@ -25,7 +25,7 @@ PART('cold_open', {
     { t: 'p', text: "Sully raised the Coke an inch and went on down the steps into the nice day." },
     { t: 'card', kind: 'location', text: "The front hall" },
     { t: 'p', text: "The front hall smelled of Pine-Sol, which meant Tack had been through it with a mop at some hour of the morning when the rest of the house was unconscious. You could tell how good a party had been by how hard the floor smelled the next day, and the floor smelled *excellent.*" },
-    { t: 'p', text: "The hooks were where they always were, the iron row on its board by the door. Most of them were empty in the daytime. The mug that said LINCOLN was hung by its handle on the end one, where Tack had hung it last night for somebody to find." },
+    { t: 'p', text: "The hooks were where they always were, the iron row on its board by the door. Most of them were empty in the daytime. The mug that said LINCOLN hung by its handle on the fourth one, where Tack had put it last night so Lincoln would see it coming in." },
     { t: 'p', text: "Her scarf was on its hook. The yellow one, the long one, right where she had left it when she had run out of here at eleven-thirty with Lindsay leaning on the horn, and she had been in bed at Teter before she thought, *My scarf,* and been too happy to care." },
     { t: 'p', text: "On the next hook was Wes’s coat." },
     { t: 'p', text: "She looked at it. It was a half second, maybe; the scarf on one hook and his coat on the hook beside it, the shoulders of it hanging down a little slack the way his coats always hung, as if they were tired." },

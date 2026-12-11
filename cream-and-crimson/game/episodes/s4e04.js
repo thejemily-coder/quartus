@@ -3595,7 +3595,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "That one came on its own, the way the cold came up out of the step through his jeans: a quarter to one in the morning, nine days ago, her voice from somewhere with snow in it, and the things they had said, which he did not let himself say over again, even to himself. *We were drunk. That’s what drunk is.* He had said that to her the next morning. It had been true."
+     "text": "That one came on its own, the way the cold came up out of the step through his jeans: twenty to one in the morning, nine days ago, her voice from somewhere with snow in it, and the things they had said, which he did not let himself say over again, even to himself. *We were drunk. That’s what drunk is.* He had told himself that on the balcony. It had been true."
     },
     {
      "t": "p",
