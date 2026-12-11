@@ -21,7 +21,7 @@ PART('contact_sheet', {
     { t: 'p', text: "There was one lamp on in the kitchen, the one that hung low over the table. Nora was under it." },
     { t: 'p', text: "She had the army jacket on over her pajamas, with the sleeves shoved up, and one bare foot on the rung of the next chair. In front of her lay a contact sheet, eight by ten, still curling at two corners from the line in the basement. She had a loupe on it and her eye to the loupe. There was a red grease pencil behind her ear and a can of Diet Coke gone warm at her elbow. Thirty-six frames of Connor’s day, in six strips. She had circled four." },
     { t: 'p', text: "She did not look up when he came in. She had never looked up when he came into a room. She moved the loupe along one frame and looked at that." },
-    { t: 'p', text: "Then she did look up. It was once, for about the length of an exposure. He saw her take it: the shirt he had left in at three o’clock, the hair, whatever his mouth was doing. He did not know what his mouth was doing. He had driven a hundred miles without checking." },
+    { t: 'p', text: "Then she did look up. It was once, for about the length of an exposure. He saw her take it: the shirt he had left in at three o’clock, the hair, whatever his mouth was doing. He did not know what his mouth was doing. He had driven sixty-five miles without checking." },
     { t: 'p', text: "“You left a graduation at three and came home at one with that face,” Nora said. “I’m just noting it.”" },
     { t: 'p', text: "She did not ask him anything. It was not a question, and she had not built it to become one. She had put it down on the table between them like a print, face up, for him to look at or not." },
     { t: 'choice', id: 's5e01c10_nora', style: 'dialogue', prompt: "*“I’m just noting it.”*", options: [
@@ -31,7 +31,7 @@ PART('contact_sheet', {
           { t: 'p', text: "“Go to bed, Nor.”" },
           { t: 'p', text: "It came out gentler than he had meant it to. He had not said that it was nothing. He had not said that he was tired, or that the traffic was bad on 65, or any of the six things a person says. She waited for one of them. She gave it exactly as long as it would have taken him to start." },
           { t: 'p', text: "He did not start." },
-          { t: 'p', text: "“I’m working,” said Nora, and put her eye back to the loupe." }
+          { t: 'p', text: "Nora put her eye back to the loupe." }
         ] },
       { tag: 'Truth', text: "“Print that one darker.”",
         fx: { flag: { s5e1Nora: 'darker', s5NoraSawFace: true }, log: "Sun May 16, about 1 AM, the kitchen. Nora noted my face. I told her to print that one darker." },
@@ -46,13 +46,13 @@ PART('contact_sheet', {
         blocks: [
           { t: 'p', text: "He did not say anything. He stood in the doorway in his socks and let her look. It was all he had to give her, and it was not nothing. For two years he had been able to hand his family a face that said *fine,* and she had told him at Thanksgiving that she knew it on sight. He did not hand it to her." },
           { t: 'p', text: "She waited exactly long enough to see that he was not going to." },
-          { t: 'p', text: "“Okay,” said Nora, to the contact sheet, and put her eye back to the loupe." }
+          { t: 'p', text: "Nora nodded once, to the contact sheet, and put her eye back to the loupe." }
         ] }
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
     { t: 'p', text: "That was all of it. She had noted it, and she let it go. She did not ask who, or where a person went from West Lafayette for ten hours. She did not guess. He knew she could have guessed. She moved the loupe one frame to the left and circled nothing." },
     { t: 'p', text: "There was a plate on the counter by the stove, under foil, with a strip of masking tape across the top. ***W.***, in green felt-tip." },
-    { t: 'p', text: "“Mom,” Nora said, without lifting her head. “Not me. I’d have charged you.”" },
+    { t: 'p', text: "Green felt-tip on the masking tape: his mother’s." },
     { t: 'p', text: "It was his dinner from the restaurant, boxed up and brought home and plated again as though it had been cooked here. He ate it standing up, cold, with a fork from the rack. He had not eaten since a paper cup of root beer on a picnic table, and he had not noticed until now." },
     { t: 'p', text: "He came and looked at the sheet over her shoulder. She let him. That was not nothing either." },
     { t: 'p', text: "It was the whole day in rows, the size of postage stamps, with the sprocket holes down both sides. The fountain on the engineering mall, with Teddy’s arm in it to the elbow. Connor in a gown that stopped well short of his shoes, hitting his cap on a doorframe. Their mother with a folding chair under each arm. Their father’s hand on Connor’s shoulder, from behind; you could not see either face, only the hand, and how flat it lay. She had circled that one twice." },
@@ -61,15 +61,15 @@ PART('contact_sheet', {
     { t: 'p', text: "He looked at it for a while. Nora looked at the frame beside it." },
     { t: 'p', text: "He rinsed the plate and stood it in the rack." },
     { t: 'p', text: "“Night, Nor.”" },
-    { t: 'p', text: "“Mm.”" },
+    { t: 'p', text: "Nora moved the loupe one frame along. That was good night." },
     { t: 'card', kind: 'time', text: "1:17 AM" },
     { t: 'p', text: "His old room had Connor’s weight bench in it now, and a box of his mother’s graded Gatsby essays on the desk. The bed was made up fresh, and the top sheet had been turned down. He had hung his shirt on the back of the desk chair with the pocket still holding what was in it. He was lying on top of the covers in the dark when the phone went, once, against the wood of the nightstand." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Home. Thank you for the river.", time: 'Sun 1:17 AM' }
     ] },
-    { t: 'p', text: "It was seventeen past midnight where she was. She had been given an hour at the state line and had spent it getting home. He lay with the screen lit over his face. He read six words until they stopped being words and became a garage in Lake Forest, and a car with its engine ticking, and a girl in the dark who had thought of something to thank him for. She had not signed it. She had not made it an item." },
+    { t: 'p', text: "It was seventeen past midnight where she was. She had been given an hour on the road north and had spent it getting home. He lay with the screen lit over his face. He read six words until they stopped being words and became a garage in Lake Forest, and a car with its engine ticking, and a girl in the dark who had thought of something to thank him for. She had not signed it. She had not made it an item." },
     { t: 'p', text: "He was nineteen, and it was the middle of the night, and he had a keyboard. He wrote three answers." },
-    { t: 'choice', id: 's5e01m13_home', style: 'phone', app: 'sms', thread: 'CORRECTIONS DESK', prompt: "*Which did he type first?*", options: [
+    { t: 'choice', id: 's5e01m13_home', style: 'phone', app: 'sms', thread: 'CORRECTIONS DESK', time: '1:19 AM', prompt: "*Which did he type first?*", options: [
       { tag: 'Too long', text: "The long one.", noSend: true,
         fx: { flag: { s5e1Home: 'long' }, log: "Sun May 16, 1:17 AM. She texted that she was home. I wrote three answers and sent none of them. The long one first." },
         blocks: [

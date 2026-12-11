@@ -19,7 +19,7 @@ PART('ohio', {
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Thu 11:49 PM' }
     ] },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "“Kincaid. I have bought a record.”" },
+    { t: 'p', text: "“Kincaid. I have bought an album. A disc, in fact.”" },
     { t: 'p', text: "No hello. She sounded as though she had been holding it since the afternoon and could not hold it a minute longer." },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“On Tuesday. In Evanston, in a shop that smelled of incense and something that was not incense, from a boy with a ring through his lip who called me *ma’am* and seemed to mean it. It came out that day. I have played it an unreasonable number of times in a parked car.”" },

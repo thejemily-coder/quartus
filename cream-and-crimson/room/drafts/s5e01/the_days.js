@@ -83,7 +83,7 @@ PART('the_days', {
     { t: 'p', text: "Simone honked, twice, in the background, a sound with a whole schedule in it. “That’s my ride,” Isaiah said. “Kincaid.” And he was gone, the way he always went, on a name." },
     { t: 'card', kind: 'time', text: "Tue 9:00 PM" },
     { t: 'p', text: "The house watched *LOST.* Ellen sat in the corner of the couch with her yellow legal pad and took notes, which nobody else in the family was allowed to read. Tonight’s hour went back, as far as Wes could tell, about two thousand years, by way of a mother nobody had known was in it. Ellen wrote steadily through all of it. Once she underlined something twice." },
-    { t: 'p', text: "At the end Ellen announced, from the pad, that there were two hours left: next Tuesday, and then a Sunday." },
+    { t: 'p', text: "At the end Ellen announced, from the pad, that there were two episodes left: next Tuesday, and then a Sunday." },
     { t: 'p', text: "“I don’t like *wait,*” said Teddy, from the floor, to the television. “*Wait* isn’t an answer. *Wait* is just an answer that’s late.”" },
     { t: 'p', text: "“Hm,” said Jim, from the good chair." },
     { t: 'p', text: "Wes, at the end of the couch with his phone face up on his knee, laughed out loud at that, much harder than it deserved, and his mother looked up from her legal pad and looked at him for a moment over her reading glasses, and wrote something else down, and did not show anybody what it was." },

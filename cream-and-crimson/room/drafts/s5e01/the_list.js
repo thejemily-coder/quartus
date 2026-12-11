@@ -32,7 +32,7 @@ PART('the_list', {
     { t: 'p', text: "His father did not open it. He weighed it in his hand a second and set it by his elbow. Then he took an index card from the drawer under the telephone and wrote on it standing, in block capitals, with the mechanical pencil he did his taxes with." },
     { t: 'p', text: "***RECEIVED. L. ZHOU. 3 OF 15. J.R.K. 5/8/10.***" },
     { t: 'p', text: "He handed it across. Wes opened *Vol. 1.* to the pocket inside the back cover and laid the card in it flat. Lincoln had said so that morning, with one finger in the air." },
-    { t: 'p', text: "“Mr. Zhou is well,” Wes said. “That’s the message. Word for word. He said to say it like that.”" },
+    { t: 'p', text: "“Installment three,” Wes said. “From Lincoln. He wants a receipt.”" },
     { t: 'p', text: "“Hm.”" },
     { t: 'p', text: "“And he’s relieved me for the summer. Four’s coming by mail, June first. He says it isn’t a demotion.”" },
     { t: 'p', text: "His father looked at the envelope by his elbow, and then at the magazine." },
@@ -60,7 +60,7 @@ PART('the_list', {
     { t: 'set', fx: { flag: { s5InstallmentThree: true } } },
     { t: 'card', kind: 'time', text: "11:40 PM" },
     { t: 'p', text: "He lay on the made bed in his old room with the window up and the phone on his chest." },
-    { t: 'p', text: "There would be no call tonight. She had slept ninety minutes, if the desk was to be believed, and then driven north to a house he had never seen, and tonight she would sleep properly for the first time in a week. He had not expected the phone to ring. He looked at it anyway. He read her text from 7:02 again, and then he did not read anything; he lay there and saw the roofline across Jordan going copper at the edges while she said it out loud, on a step, to his face." },
+    { t: 'p', text: "There would be no call tonight. She had slept ninety minutes, if the desk was to be believed, and then spent a Saturday emptying a room into a car. Tomorrow she would drive north to a house he had never seen, and tonight she would sleep properly for the first time in a week. He had not expected the phone to ring. He looked at it anyway. He read her text from 7:02 again, and then he did not read anything; he lay there and saw the roofline across Jordan going copper at the edges while she said it out loud, on a step, to his face." },
     { t: 'if', cond: "f.s5e1Watch === 'tonight'", then: [
       { t: 'p', text: "He unbuckled the Hamilton and wound it, twenty turns, the first night of the summer, and buckled it back on." }
     ] },

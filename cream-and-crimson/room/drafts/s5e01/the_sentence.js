@@ -28,7 +28,7 @@ PART('the_sentence', {
     { t: 'p', text: "Caroline went still. It was not much of a change; she was a still person. But one of her hands had begun to rise toward her hair, and it stopped where it was, a few inches from her side, and stayed there. Out in the corridor a father was arguing with a hand truck." },
     { t: 'p', text: "“Wednesday,” Caroline said." },
     { t: 'p', text: "“At two in the afternoon. After pharmacology.”" },
-    { t: 'p', text: "Caroline looked at the BlackBerry on the desk. It lay face up beside the pearl case, dark. It had rung out of this room at a minute to midnight on Wednesday, as it did on every night, and Ruth Ann had turned a page eight feet from it. Caroline looked at it for some time. Her lips moved, very slightly, as they did when she was checking another person’s figures. They went through Wednesday night. They went through Thursday. They got as far as this morning and stopped." },
+    { t: 'p', text: "Caroline looked at the BlackBerry on the desk. It lay face up beside the pearl case, dark. It had gone out of this room at a minute to midnight on Wednesday, in her hand, toward a stair, as it did on every night, and Ruth Ann had turned a page eight feet from it. Caroline looked at it for some time. Her lips moved, very slightly, as they did when she was checking another person’s figures. They went through Wednesday night. They went through Thursday. They got as far as this morning and stopped." },
     { t: 'p', text: "“Did he—” she said, and shut her mouth on the rest. “No. That is not yours to be asked.”" },
     { t: 'p', text: "“One part of it is mine to answer,” Ruth Ann said. “He let me finish. Most people do not.”" },
     { t: 'p', text: "The hand that had stopped in the air came down." },
@@ -88,10 +88,9 @@ PART('the_sentence', {
     { t: 'p', text: "The leaf went into the anatomy text, inside the front cover. The card went into the planner where the ribbon was. Then there was only the packing left, and they went back to it, each on her own side." },
     { t: 'p', text: "Caroline fastened the pearls. She wrapped the lamp in a bath towel. The last thing off the desk was the flat iron. She wound its cord twice round the handle and laid it in the open carton, beside the gray sweatshirt and not on it." },
     { t: 'p', text: "Ruth Ann, buckling the strap of her suitcase, watched it go in." },
-    { t: 'p', text: "“I never did learn whether it hurts.”" },
-    { t: 'p', text: "Caroline looked down at the thing in the box." },
-    { t: 'p', text: "“It does not.”" },
-    { t: 'p', text: "“Then it was only a sin,” said Ruth Ann, and drew the strap through." },
+    { t: 'p', text: "“You told me in September that it only hurts if one is careless,” Ruth Ann said, “and is only a sin if one is vain.”" },
+    { t: 'p', text: "Caroline looked down at the thing in the box. “I did.”" },
+    { t: 'p', text: "“I have watched you nine months. I have found you careless once, this week, and vain not at all,” said Ruth Ann, and drew the strap through." },
     { t: 'p', text: "Caroline laughed. It was not a large laugh, but it got the whole way out. She did not put her wrist up for it." }
   ],
   next: 'assembly_hall'

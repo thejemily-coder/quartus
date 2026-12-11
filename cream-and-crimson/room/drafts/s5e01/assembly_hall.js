@@ -88,19 +88,19 @@ PART('assembly_hall', {
     { t: 'p', text: "Wes took the rubber band off. It was a bottle of ink, squat and square-shouldered, with a paper label: SKRIP. Through the glass the ink was too dark to have a color. The pen it was for had signed the charter, and the transmittal, and a half-sheet on a porch at two in the morning that Colin did not know about." },
     { t: 'p', text: "“A pen is a promise to refill it,” Colin said. “That’s all. Don’t let it run dry in a drawer.”" },
     { t: 'p', text: "“Colin—”" },
-    { t: 'p', text: "But a woman in a yellow dress had seen the gown and said *there he is* in a voice that carried across the concourse, and a man behind her was holding up a camera, and two small girls in matching sandals were already running. Colin looked at them with an expression Wes had never seen on him in two years of chapter, and lifted the paperback in a sort of salute, and was gone into his family before Wes could find anything to say that was good enough." },
+    { t: 'p', text: "But a woman in a yellow dress had seen the gown and said *there he is* in a voice that carried across the concourse, and a man behind her was holding up a camera, and two small girls in matching sandals were already running. Colin looked at them with an expression Wes had never seen on him in a year of chapter, and lifted the paperback in a sort of salute, and was gone into his family before Wes could find anything to say that was good enough." },
     { t: 'p', text: "Wes put the ink in his pocket with the newspaper round it. It sat there, heavy for its size." },
     { t: 'p', text: "Lincoln Zhou was standing by himself against the concourse wall between a trash can and a fire extinguisher, as if he had chosen the one position in the building with a clear view of both exits. He was in a pressed white shirt buttoned to the collar and no tie. He was holding a commencement program that he had annotated. The margins of it were full, in pencil, very small: columns, a few ticks, what looked from three feet like the duration in seconds of every school’s standing." },
     { t: 'p', text: "“Counsel,” said Lincoln." },
     { t: 'p', text: "“You came.”" },
-    { t: 'p', text: "“I attend things that are owed.” He did not say to whom. He folded the program once along a crease he had clearly already made. “The College of Arts and Sciences stood for forty-one seconds. The School of Education for nineteen. I have no conclusion. I wished to have the figures.”" },
+    { t: 'p', text: "“I attend things that are owed.” He did not say to whom. He folded the program once along a crease he had clearly already made. “The College of Arts and Sciences stood for forty-one seconds. The Kelley School for nineteen. I have no conclusion. I wished to have the figures.”" },
     { t: 'p', text: "“I thought you left Friday. You had the rice cookers in a bag.”" },
     { t: 'p', text: "“I vacated Briscoe on Friday. I depart tomorrow. I arranged the interval.” Lincoln took a folded index card from his shirt pocket. “The Wells session is in recess until the fall. In the interval, there will be a telephone. Sundays. Nine o’clock in the evening, Eastern. Beginning the first Sunday in June, which is the sixth. A record will be kept. Not minutes. There is no quorum by telephone, so they are notes.” He held out the card. On it, in his capitals: *SUN. 9:00 PM EDT. FROM 6/6. NOTES.*" },
     { t: 'choice', id: 's5e01m3_lincoln', style: 'dialogue', prompt: "*The telephone schedule.*", options: [
       { tag: 'Accept', text: "“Sundays at nine.”",
         fx: { flag: { s5e1Lincoln: 'nine', s5LincolnSundays: true }, log: "Sat May 8, Assembly Hall. Lincoln set a telephone schedule for the summer: Sundays at nine from June 6. I accepted." },
         blocks: [
-          { t: 'p', text: "“Sundays at nine.” Wes took the card. “I’ll be there.”" },
+          { t: 'p', text: "“Sundays at nine.” Wes took the card. “I’ll have the phone.”" },
           { t: 'p', text: "“You will be in Carmel,” said Lincoln. “I will be elsewhere. The telephone will be there. That is the arrangement.” He watched the card go into Wes’s wallet. “Entered.”" }
         ] },
       { tag: 'Joke', text: "“Put me down for the minutes.”",

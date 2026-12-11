@@ -22,9 +22,9 @@ PART('taxi_cab', {
       { tag: 'Write it', text: "Write the date under it.",
         fx: { flag: { s5e1Vol1: 'write' }, log: "Sat May 15, the lot at Tapawingo. I wrote the date under 5/7., with Colin’s pen." },
         blocks: [
-          { t: 'p', text: "He uncapped the Sheaffer. It had been in her bag for eight days and she had written a summer with it an hour ago, and it was still warm from his pocket. He wrote under the other one, in the same size, with the same period at the end." },
+          { t: 'p', text: "He uncapped the Sheaffer. It had been in her bag for a week and she had written a summer with it an hour ago, and it was still warm from his pocket. He wrote under the other one, in the same size, with the same period at the end." },
           { t: 'p', text: "***5/15.***" },
-          { t: 'p', text: "Two dates, a week apart, and nothing else on the page. Anybody who opened it would learn nothing. He would never need to be told." }
+          { t: 'p', text: "Two dates, eight days apart, and nothing else on the page. Anybody who opened it would learn nothing. He would never need to be told." }
         ] },
       { tag: 'Leave it', text: "Leave the page as it is.",
         fx: { flag: { s5e1Vol1: 'leave' }, log: "Sat May 15, the lot at Tapawingo. I opened Vol. 1. to 5/7. and left the page as it was." },
@@ -33,14 +33,20 @@ PART('taxi_cab', {
         ] }
     ] },
     { t: 'p', text: "He shut the book and put it back. He did not take the napkin out. He put two fingers on his pocket and read it through the cotton, the four lines in her small slanted hand, the question mark at the bottom. He knew it already. He read it anyway." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'CONNOR', items: [
-      { from: 'connor', text: "covered. mom thinks its a study thing. dad said hm. sunday.", time: 'Sat 10:52 PM' }
+    { t: 'if', cond: "f.s5e1Cover === 'ellen'", then: [
+      { t: 'phone', app: 'sms', owner: 'wes', thread: 'CONNOR', items: [
+        { from: 'connor', text: "covered at the table. mom didnt ask. dad said hm. sunday.", time: 'Sat 10:52 PM' }
+      ] }
+    ], else: [
+      { t: 'phone', app: 'sms', owner: 'wes', thread: 'CONNOR', items: [
+        { from: 'connor', text: "covered. mom thinks its a study thing. dad said hm. sunday.", time: 'Sat 10:52 PM' }
+      ] }
     ] },
     { t: 'p', text: "He typed *thanks* and sent it, and Connor did not answer, because Connor never answered *thanks.* Then he started the car, and sat a long while longer with it running, and then he drove." },
     { t: 'card', kind: 'time', text: "11:45 PM" },
     { t: 'p', text: "Sixty-five south was empty and straight and black, with the lane lines coming up out of the dark one at a time. He had the iPhone on the seat beside him, wired into the cassette adapter, on shuffle, because he did not want to choose anything. It chose Vampire Weekend. ‘Taxi Cab.’ A harpsichord, or something that thought it was one, and a voice very close to the microphone. He let it play. He did not know what it was about and did not try to find out." },
     { t: 'p', text: "Somewhere south of the river, with the lights of the town gone out of the mirror, it arrived." },
-    { t: 'p', text: "It had been waiting for him to be alone. She wanted him. She had said so on a picnic table with her sunglasses off, twice, and once more because he asked. And she was going home tonight up the same road she had come down, to a house near a lake and another man’s summer, and she would be there in the morning, and in June, and she had not said when she would not be. Both of those were true. He had them both at once. Neither one cancelled the other, which was the thing about it he had not expected. He held the two of them for about forty miles, with his hands at ten and two, the way his father had taught him, and did not put either one down." },
+    { t: 'p', text: "It had been waiting for him to be alone. She wanted him. She had said so on a picnic table with her sunglasses off, twice, and once more because he asked. And she was going home tonight up the same road she had come down, to a house near a lake and another man’s summer, and she would be there in the morning, and in June, and she had not said when she would not be. He held the two of them for about forty miles, with his hands at ten and two, the way his father had taught him, and did not put either one down." },
     { t: 'p', text: "It hurt. He let it. He did not tell himself a story about it." },
     { t: 'p', text: "Then, the way things come to you on an interstate at night, something Lindsay Arnett had said into the trunk of a Buick on Smith Avenue, eight days ago, with a cap and gown hanging over the back seat. *You’re the one who’s going to do this again.* He had told her congratulations, and he had meant it, and she had laughed at the trunk. He tried her sentence now against what he had said on a bridge at sundown, that he would not sit by himself all summer and call it waiting. It did not fit as well as it had on Smith Avenue. It did not stop fitting altogether, either." },
     { t: 'choice', id: 's5e01m12_lindsay', style: 'action', prompt: "*Lindsay’s line, on I-65.*", options: [
@@ -61,7 +67,7 @@ PART('taxi_cab', {
         ] }
     ] },
     { t: 'p', text: "On a bench outside Read, on Wednesday the fifth, he had laughed before he said it, too high and a second too long, and told a kind girl that she was the fourth; he counted again now, on the interstate, out of habit, and then he made himself stop counting." },
-    { t: 'p', text: "There was one more thing, and it came and went. A postcard he had handed back picture side up across a library table, with one letter where a name goes, and a sentence from the bridge: *not mine alone to spend.* He did not know what the one had to do with the other. He did not know that it had anything. He let it go by like an exit sign." },
+    { t: 'p', text: "There was one more thing, and it came and went: a postcard he had handed back picture side up across a library table, with one letter where a name goes. He let it go by like an exit sign." },
     { t: 'p', text: "465 round the north side. Meridian. The Carmel exits, one after another, all of them his. The song had been over for an hour and the phone had gone on choosing things, and he had not heard any of them." },
     { t: 'p', text: "He came into the cul-de-sac at ten to one with his lights down. Every house on it was dark but one. In his parents’ house one light was burning, at the kitchen end." }
   ],

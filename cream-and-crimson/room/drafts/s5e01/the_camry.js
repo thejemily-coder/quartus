@@ -29,7 +29,7 @@ PART('the_camry', {
     { t: 'p', text: "It did not go round the circle and out again. It came in to the curb at the foot of the walk, and stopped, and the engine went off." },
     { t: 'p', text: "Hannah got out." },
     { t: 'p', text: "She was in navy uniform trousers and black boots and a gray T-shirt with *CARMEL FIRE* across the back, and her ponytail was coming out of its knot. That ponytail never came out. She had done eleven at night to seven in the morning in the back of a rig, and she had not been to bed. She came up the walk like someone whose feet had been right for eight hours and had just been told they could stop." },
-    { t: 'p', text: "He had been going to call her tomorrow. He had it planned for the afternoon, after a night’s sleep, in a clean shirt, with the three parts in their order. In all the time he had known her she had never once let him plan a thing." },
+    { t: 'p', text: "He had been going to call her this afternoon. He had it planned, after a night’s sleep, in a clean shirt, with the three parts in their order. In all the time he had known her she had never once let him plan a thing." },
     { t: 'p', text: "“You said a week,” Hannah said. “It’s been six days. I rounded.”" },
     { t: 'p', text: "She did not wait for an answer to that. She took his left wrist off his knee, below the watch, two fingers, without asking. She looked at nothing. She did not stop at fifteen seconds. She went the full thirty, which she only did when she did not like the first fifteen." },
     { t: 'p', text: "“Ninety-four. You’re sitting down.” She gave him his wrist back. “Okay.”" },
@@ -94,7 +94,7 @@ PART('the_camry', {
     { t: 'p', text: "He laughed. It was the first time since yesterday afternoon, and it surprised him, and she looked pleased with her work." },
     { t: 'p', text: "“Okay. Summer.” She sat up straight against the rail. She held up her left hand, with *11* on the heel of it in blue ballpoint, and went down the fingers like a checklist read off the wall of a rig." },
     { t: 'p', text: "“Same as April. Both single. Talking counts as not single. I’m not your recovery room. And you tell me. That’s the one.”" },
-    { t: 'p', text: "“And here’s what’s new since April. I’ve heard all of it. All of it you’re allowed to say, which I notice is most of it. I’m picking this anyway, with my eyes open, on four cups of firehouse coffee, and nobody talked me into it. I’m not waiting for anything either. Not for you to get over her. You won’t. Not for us. We don’t get back together. That’s still line one. This is you and me, at home, like it was at Christmas, because it’s good and it’s honest and I’d rather it was you than somebody I’d have to explain myself to. By the rule you’re single. She’s with somebody and you’re with nobody. I checked it while you were talking. The day either one of us isn’t, it stops. That day. Nobody’s sorry and nobody makes a speech.”" },
+    { t: 'p', text: "“And here’s what’s new since April. I’ve heard all of it. All of it you’re allowed to say, which I notice is most of it. I’m picking this anyway, with my eyes open, on four cups of firehouse coffee, and nobody talked me into it. I’m not waiting for anything either. Not for us. We don’t get back together. That’s still line one. This is you and me, at home, like it was at Christmas. By the rule you’re single. She’s with somebody and you’re with nobody. I checked it while you were talking. The day either one of us isn’t, it stops. That day. Nobody’s sorry and nobody makes a speech.”" },
     { t: 'p', text: "She put the hand down." },
     { t: 'p', text: "“Carmel only. I go back to Bloomington in August, and this doesn’t get in the car.”" },
     { t: 'choice', id: 's5e01c12_terms', style: 'dialogue', prompt: "*“And you tell me. That’s the one.”*", options: [
@@ -115,7 +115,7 @@ PART('the_camry', {
           { t: 'p', text: "“I’m sure I don’t want the other one.” She did not have to think about it. “Hearing it isn’t what keeps a person up. Guessing is. I can sleep on anything I’ve been told. I’ve slept on worse than you this week, and I did it in a chair.”" },
           { t: 'p', text: "She tipped her head back against the rail." },
           { t: 'p', text: "“That wasn’t an answer, by the way. I’m still waiting on yours.”" },
-          { t: 'p', text: "“Yes. Same as April. All five.”" },
+          { t: 'p', text: "“Yes. Same as April. All of it.”" },
           { t: 'p', text: "“Okay,” said Hannah." }
         ] },
       { tag: 'Tender', text: "“Okay.” Then add one thing: “You’re not a consolation.”",
@@ -144,9 +144,9 @@ PART('the_camry', {
     { t: 'p', text: "“Hm,” said Jim Kincaid. It was the long one, which was approval. He picked the *Star* up off the drive and shook the dew from its sleeve and carried it back up the walk and into the house. He had not looked at Wes. He had not asked what an EMT trainee in uniform was doing at his curb at half past seven on a Sunday. He did not ask that kind of thing. He knew what day the crew started." },
     { t: 'p', text: "The door shut." },
     { t: 'p', text: "“He likes me,” Hannah said. “It’s the boots.”" },
-    { t: 'p', text: "She took the phone out of her back pocket and thumbed it open on its hinge and shut again, once, without looking at it. She did that before she drove anywhere. Then she went down the walk and got into the Camry. The belt sang. She did not wave, and he did not expect her to. He watched the car all the way to the corner and round it. He had not always done that." },
+    { t: 'p', text: "She took the LG enV3 out of her back pocket and thumbed it open on its hinge and shut again, once, without looking at it. She did that before she drove anywhere. Then she went down the walk and got into the Camry. The belt sang. She did not wave, and he did not expect her to. He watched the car all the way to the corner and round it. He had not always done that." },
     { t: 'p', text: "He sat on a while with the cold coffee." },
-    { t: 'p', text: "He had told one person all of it, and she had weighed it and found that it was what he said it was. He felt lighter by about that much. It had changed nothing about a river. He wanted the girl who had driven north on River Road exactly as much as he had at half past ten last night, with her forehead against his. He knew now that he could say so out loud to somebody and still be let to finish his coffee." },
+    { t: 'p', text: "He had told one person all of it. It had changed nothing about a river. He wanted the girl who had driven north on River Road exactly as much as he had at half past ten last night, with her forehead against his. He finished the coffee. It was cold." },
     { t: 'card', kind: 'time', text: "7:58 AM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "stay boring. monday.", time: 'Sun 7:58 AM' }
@@ -155,6 +155,6 @@ PART('the_camry', {
     { t: 'p', text: "***MON 7:00. NOBLESVILLE. BOOTS.***" },
     { t: 'card', kind: 'act', text: "END OF EPISODE ONE." },
     { t: 'card', kind: 'act', text: "Next: “Boots.”" },
-    { t: 'end', summary: "Saturday a gown in a parking lot, and a house with one door. Sunday a schedule put down flat, both pages. Four calls, each one lighter and stranger than the last, and every hard sentence held for your face. Then a river, a picnic table, a bridge at sundown, and a napkin in a small slanted hand. Her forehead against yours, and two cars. A sister who noted your face and let it go. One word sent at half past one. And in the morning a car that came down the street and stopped." }
+    { t: 'end', summary: "Saturday a gown in a parking lot, and a house with one door. Sunday a schedule put down flat, both pages. Four calls, each one lighter than the last, and every hard sentence held for your face. Then a river, a picnic table, a bridge at sundown, and a napkin in a small slanted hand. Her forehead against yours, and two cars. A sister who noted your face and let it go. One word sent a little before half past one. And in the morning a car that came down the street and stopped." }
   ]
 });

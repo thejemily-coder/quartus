@@ -12,7 +12,7 @@ PART('two_closings', {
   pov: 'wes',
   heat: 2,
   blocks: [
-    { t: 'p', text: "Mother’s Day was over in every room but the kitchen, where his mother was putting the good dishes away in the order they lived in. Maggie had gone back to Indianapolis with a foil pan on the passenger seat. Connor had gone back to West Lafayette and taken the doorframe with him on the way out, nearly, and apologized to it again. Teddy was asleep with the radio on." },
+    { t: 'p', text: "Mother’s Day was over in every room but the kitchen, where his mother was putting the good dishes away in the order they lived in. Maggie had gone back to Indianapolis with a foil pan on the passenger seat. Connor had gone back to West Lafayette. Teddy was asleep with the radio on." },
     { t: 'p', text: "Wes had been on the back step since ten. Nobody had told him she would ring. Nobody had told him she would not. He had the phone on his knee, face up, and he had stopped pretending to himself that he was out there for the air." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sun 10:41 PM' }
@@ -48,7 +48,7 @@ PART('two_closings', {
         ] }
     ] },
     { t: 'p', text: "He asked her how it had been, the day, and she gave it to him in the voice she kept for the minutes of meetings she had not wanted to attend." },
-    { t: 'p', text: "“Lunch was held. It was held at one, for four persons, with lilies. My father carved, and announced the carving as he carves, stroke by stroke, like a man calling a horse race. My grandmother has ruled that Indiana agrees with me. There was no dissent. There was, I think, no opportunity for any.”" },
+    { t: 'p', text: "“Lunch was held. It was held at one, for four persons, with lilies. My father carved, and announced the carving as he carves, stroke by stroke, like a man calling a ball game. My grandmother has ruled that Indiana agrees with me. There was no dissent. There was, I think, no opportunity for any.”" },
     { t: 'p', text: "“And your room?”" },
     { t: 'p', text: "“My room has kept its wallpaper and its opinions.”" },
     { t: 'p', text: "He laughed out loud, on the step, at a quarter to eleven at night, and a light went on next door and then thought better of it." },
@@ -70,7 +70,7 @@ PART('two_closings', {
     { t: 'p', text: "“Until then,” said Caroline, “the desk proposes to be unbearable.”" },
     { t: 'p', text: "What he heard was that she was happy. He had heard her pleased, and amused, and once or twice he had heard her nearly kind to herself. He had never heard this. It came down the line from a car in a garage in Illinois like heat off a road. He let the sentence about Ruth Ann go back where it had come from. It would keep. It seemed to him tonight that everything would keep." },
     { t: 'p', text: "So she was unbearable, and he let her be. She wanted to know about the yard. He told her: a maple, a fence his father had put up badly in 1997 and defended ever since, and eleven birdhouses stacked by the shed, which were on his mother’s list for the week and had been on it, in one form or another, for three summers. She wanted to know whether his mother had a great many birds. He said she had a list. She said that the desk had found its people at last." },
-    { t: 'p', text: "Then for a little while neither of them said anything. It was not the old kind of quiet, where he waited to find out what it meant. There was nothing in it to find out. He could hear her breathing in a cold building two hundred and seventy miles away, and the leather creak once as she moved." },
+    { t: 'p', text: "Then for a little while neither of them said anything. It was not the old kind of quiet, where he waited to find out what it meant. There was nothing in it to find out. He could hear her breathing in a cold building two hundred and ten miles away, and the leather creak once as she moved." },
     { t: 'p', text: "“I have rung you to say nothing,” she said at last, and laughed, at herself, a short surprised laugh. “I have never in my life telephoned anybody to say nothing. I am finding it very restful. I may take it up.”" },
     { t: 'p', text: "“Kincaid?” That was the third way, a question, when the quiet came back and lasted. “Are you there?”" },
     { t: 'p', text: "“I’m here.”" },

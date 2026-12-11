@@ -428,7 +428,7 @@ HEADER({
   },
   "teddy": {
    "name": "Teddy Kincaid",
-   "role": "Brother · 11 · Carmel",
+   "role": "Brother · Carmel",
    "bio": "Youngest Kincaid. Knows every IU roster back to 1976, writes the important things on his forearm, and keeps every game on a clipboard ruled with a ruler, with a column for DISPUTES. Taught your father to text. Lost five-three in the driveway to a girl in boots and was in love by the second basket. Is playing the rest of the best of fifteen against her by himself, honestly, both sides, four games to three; you may not play game eight, because a catcher is biased toward the ball. Bet CANADA, lost, and paid his dollar flat on the carpet; says USA lost, and you owe *him* a dollar, and he has it in writing. Watched a whole afternoon and an overtime in the den for forty seconds: “tell isaiah forty seconds is a lot.” “tell him exactly.” On your birthday he called Isaiah’s phone, because yours was a birthday line and he did not trust it. “*You’re OLD.*” Then, finding Isaiah holding it, after a silence: “Forty seconds.” “Forty seconds.” “Okay. Okay. Bye.” Had Kelsey down for opening day, in pencil, spelled right. You told him. He took it standing up, like a called third strike. “Did you *do* something?” “Yeah.” “…Okay.” Answered the house line: “*DAD.* It’s Wes and it’s *something.*” Then, from the bottom of the stairs: “Is a detective a badge, or is it a different thing?” On Derby Day: *won 7-4. i caught all 6.* *dad says hm. it was a good hm*"
   },
   "colin": {

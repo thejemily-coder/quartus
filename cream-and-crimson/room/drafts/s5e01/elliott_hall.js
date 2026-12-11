@@ -84,13 +84,13 @@ PART('elliott_hall', {
     { t: 'p', text: "From the back seat of the van, through the open window, high and certain, with the ballpoint already moving: “*THAT’S FIVE.*”" },
     { t: 'card', kind: 'time', text: "2:41 PM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
-      { from: 'sully', text: "92.", time: 'Sat 2:41 PM' }
+      { from: 'sully', text: "92.", time: 'Sat 5:15 AM' }
     ] },
-    { t: 'p', text: "It came in at a red light on State Street, with the window down and the whole campus behind him and the street running down off the hill toward the river in front. He answered it before the light changed." },
+    { t: 'p', text: "It had come in at a quarter past five that morning, as it always did, and in the whole long day he had not answered it. He answered it at a red light on State Street, with the window down and the whole campus behind him and the street running down off the hill toward the river in front. He answered it before the light changed." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'wes', text: "92.", time: 'Sat 2:41 PM' }
     ] },
-    { t: 'p', text: "Ninety-two. Eight to go to a hundred. Sullivan was on the South Side of Chicago with his sisters and a job his uncle had found him, sending a number every day like a man putting a coin in a meter, and today the number had come in at the exact moment Wes was most likely to forget there was anybody else in the world. He did not forget. He sat at the light and was glad of it." },
+    { t: 'p', text: "Ninety-two. Eight to go to a hundred. Sullivan was on the South Side of Chicago with his sisters and a job his uncle had found him, sending a number every day like a man putting a coin in a meter, and today was the day Wes had been most likely to forget there was anybody else in the world. He had not forgotten. He sat at the light and was glad of it." },
     { t: 'p', text: "The Triple XXX was at the top of the hill, where it had been since before his father was born, a low building in orange and black stripes with a root-beer barrel painted on the sign. He pulled in. He bought two root beers to go. They came in paper cups with lids, in a paper bag, and the girl at the window put in a stack of napkins as thick as a paperback, as though she had heard where he was going and had an opinion about it." },
     { t: 'p', text: "He set the bag on the passenger seat and held it there with one hand at the first turn, so it would not tip." },
     { t: 'p', text: "Then, at ten minutes to three, he drove down the hill to the river, with the light coming off the water at the bottom of the street and the bag upright on the seat beside him." }

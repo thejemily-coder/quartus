@@ -22,7 +22,7 @@ PART('to_the_face', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Hi.”" },
     { t: 'p', text: "“I shall be at your river at three o’clock tomorrow. Your time. The desk has consulted a map.”" },
-    { t: 'p', text: "He had spent a day and a half not asking why she wanted the name of a town. He found that he had known since Thursday. He had kept it face down, like a card you are afraid to turn over in case it is the right one." },
+    { t: 'p', text: "He had spent a day not asking why she wanted the name of a town. He found that he had known since Thursday. He had kept it face down, like a card you are afraid to turn over in case it is the right one." },
     { t: 'p', text: "“You don’t have to drive two and a half hours,” he said." },
     { t: 'p', text: "“I do. I said to your face. I find I meant the whole face.” He could hear her smiling. It changed the vowels. “There is a park on the west bank, by a footbridge. It has a name I decline to attempt by telephone. I shall spell it for you instead.” She did, a letter at a time. “You will know it. It is the one with a river in it.”" },
     { t: 'p', text: "“I’ll find it.”" },

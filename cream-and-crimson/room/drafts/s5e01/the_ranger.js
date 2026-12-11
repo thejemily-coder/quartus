@@ -51,14 +51,16 @@ PART('the_ranger', {
         fx: { flag: { s5e1Tack: 'sundays', s5TackGraduated: true }, log: "Sat May 8, the Assembly Hall lot. Tack walked six parking spaces for Mamaw's camera. He said he wasn't saying goodbye, he was saying Sunday. I said Sundays." },
         blocks: [
           { t: 'p', text: "“Sundays,” Wes said. “I’ll have a report.”" },
-          { t: 'p', text: "“You’ll have a report,” Tack agreed. “And I’ll have a huh.” He considered the arrangement, and found it in order. “Don’t make it long. It’s long-distance.”" }
+          { t: 'p', text: "“You’ll have a report,” Tack agreed. “And I’ll have a huh.” He considered the arrangement, and found it in order. “Don’t make it long. It’s long-distance.”" },
+          { t: 'p', text: "Wes put out his hand." }
         ] },
       { tag: 'The line', text: "“I’ll come see the line.”",
         fx: { flag: { s5e1Tack: 'line', s5TackGraduated: true }, log: "Sat May 8, the Assembly Hall lot. Tack walked six parking spaces for Mamaw's camera. He said he wasn't saying goodbye, he was saying Sunday. I said I'd come see him in the line." },
         blocks: [
           { t: 'p', text: "“I’ll come see the line,” Wes said. “Some morning. I’ll stand on the sidewalk.”" },
           { t: 'p', text: "Tack looked at him for a moment as if Wes had said something in a language Tack had once spoken and had stopped expecting to hear." },
-          { t: 'p', text: "“It’s ten minutes to eight in the mornin’, in Tennessee,” he said. “You’d have to drive all night.” He spat, carefully, away from the truck, though there was nothing in his mouth. “Come in August. First week. I’ll be the one in the truck that’s been washed.”" }
+          { t: 'p', text: "“It’s ten minutes to eight in the mornin’, in Tennessee,” he said. “You’d have to drive all night.” He spat, carefully, away from the truck, though there was nothing in his mouth. “Come in August. First week. I’ll be the one in the truck that’s been washed.”" },
+          { t: 'p', text: "Wes put out his hand." }
         ] },
       { tag: 'Hand', text: "Say nothing. Put out your hand.",
         fx: { flag: { s5e1Tack: 'hand', s5TackGraduated: true }, log: "Sat May 8, the Assembly Hall lot. Tack walked six parking spaces for Mamaw's camera. He said he wasn't saying goodbye, he was saying Sunday. I didn't say anything. I put out my hand." },
