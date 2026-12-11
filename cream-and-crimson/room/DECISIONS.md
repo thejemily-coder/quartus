@@ -1913,3 +1913,11 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - **The ask (Thu lunch):** she asks Wes to stay at Lambda Nu Friday night until she can get over to him, because she owes him a sweatshirt. Wes: she can give it to him whenever, it's not a big deal. Caroline (desk register, user's content, not verbatim): the desk wishes to say goodbye for the summer to both its source and its chair (the *WHITLOCK'S* chair on the Lambda Nu porch); the sweatshirt is mostly pretextual, but it is also coming along because it is load-bearing. Wes says he'll be there, but half-heartedly: in his miserable state her words sound like nothing more than keeping up the friendship. **He is not paying attention the way he normally does, so he does not read her as well as usual** (a deliberate exception to his usual exact reading; the narration shows what he misses).
   - **Q12 adjusted:** the sweatshirt arrival is now pre-arranged (Thursday); she still comes late Friday night (~2 AM, after her own goodbyes) and the sweatshirt stays on her.
 - **Q13 ADJUSTED: REID'S GOODBYE IS SIGNIFICANTLY EARLIER FRIDAY EVENING,** and Caroline is NOT with him. She wants to be alone with Wes when she comes over.
+
+## DEVICE UPGRADES OVER TIME (user, before S5 planning)
+- Characters get new devices (phones, laptops, etc.) at plausible points, not constantly, by family means:
+  - **Wealthier families** (e.g. the Whitlocks on paper, the Hallorans, the North Shore set): newest devices more often, soon after release.
+  - **Mid-range families** (e.g. the Kincaids): the newest device on a birthday or at Christmas.
+  - **Poorer families:** keep older devices longer.
+- The room motivates each upgrade on the page (gift, broken phone, contract renewal), logs it in KNOWLEDGE_LEDGER C24 (Devices and cars), and never upgrades anyone off-period (check s5_period_notes.md and later period notes for release dates).
+- Supersedes the period-research brief's "do not change any established device"; that brief meant no silent or anachronistic changes.
