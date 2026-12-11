@@ -27,14 +27,14 @@ PART('cold_open', {
     { t: 'p', text: "“Since ten. It is a good bench. I had not sat on it in daylight.” She looked at the length of it, left and right. It was a six-foot bench. She was in the middle of it. She did not move over, and she did not tell him where to sit." },
     { t: 'choice', id: 's4e11m1_seat', style: 'action', options: [
       { tag: 'Near', text: "Sit a hand’s width from her.",
-        fx: { flag: { s4e11Seat: 'near' }, log: "Sun Apr 25, the bench at Read. I sat down next to Ruth Ann, a hand’s width off." },
+        fx: { log: "Sun Apr 25, the bench at Read. I sat down next to Ruth Ann, a hand’s width off." },
         blocks: [
           { t: 'p', text: "He sat down beside her and left a hand’s width of green slats between his leg and her skirt. It was what you would leave on a bus." },
           { t: 'p', text: "Ruth Ann looked down at the gap, and then at him." },
           { t: 'p', text: "“Yes,” she said. “That is what I would have chosen. I did not wish to choose it for you.”" }
         ] },
       { tag: 'Room', text: "Take the far end of the bench.",
-        fx: { flag: { s4e11Seat: 'far' }, log: "Sun Apr 25, the bench at Read. I took the far end. Ruth Ann had measured." },
+        fx: { log: "Sun Apr 25, the bench at Read. I took the far end. Ruth Ann had measured." },
         blocks: [
           { t: 'p', text: "He sat down at the far end, against the iron arm, with two feet of green slats between them. There were people on the walk. It seemed like the careful thing to do." },
           { t: 'p', text: "Ruth Ann looked at the two feet of slats for some time." },

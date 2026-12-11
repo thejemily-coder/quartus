@@ -18,7 +18,7 @@ PART('noted', {
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sun 11:52 PM' }
     ] },
     { t: 'p', text: "He had it before the first ring was over. Last night he had let it ring once all the way through while he looked at the name. He did not do that tonight." },
-    { t: 'p', text: "He had spent the day telling people. He had told a girl on a bench at eleven, and Tack in the afternoon, and at half past seven he had told a kitchen in Carmel with both his parents in it. Each of them had taken it differently and each had taken it well. This was the last one. He had left it for last without deciding to, the way you leave the stair you know best for when your hands are full." },
+    { t: 'p', text: "He had spent the day telling people. He had told a girl on a bench at eleven, and Tack after that, and at half past seven he had told a kitchen in Carmel with both his parents in it. Each of them had taken it differently and each had taken it well. This was the last one. He had left it for last without deciding to, the way you leave the stair you know best for when your hands are full." },
     { t: 'set', fx: { stat: { 'calls.count': 1, 'caroline.trust': 0 } } },
     { t: 'p', text: "“Hey.”" },
     { t: 'p', text: "“Kincaid. The desk is open.” Her voice was pleasant and unhurried. There was nothing wrong with any part of it. “It wishes to know whether your house has recovered from its bicycle race.”" },
@@ -82,7 +82,7 @@ PART('noted', {
     ] },
     { t: 'p', text: "Neither of them said anything about how quickly it had come. She went on being pleasant. That was the rest of the call." },
     { t: 'p', text: "“She is a very good person, Kincaid. I have lived a yard and a half from her since August and I have no corrections.”" },
-    { t: 'p', text: "It was true, and it was generous. It was also what one says when a landlord telephones about a tenant. He had heard her do a reference before, for Bernie, to a woman from a bakery. She had been warmer to the bakery." },
+    { t: 'p', text: "It was true, and it was generous. It was also what one says when a landlord telephones about a tenant. He had heard her be warmer about a semicolon." },
     { t: 'p', text: "He waited. There was a moment in which another sentence could have come, and he heard her decide there was not one." },
     { t: 'p', text: "“Wear the gray. Eat something first. Good night.”" },
     { t: 'p', text: "“Good night.”" },

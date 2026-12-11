@@ -1,0 +1,49 @@
+// S4E11 usual — "Its Hour" — TIER-1 (Wes/Caroline). CALL #91. The Lambda Nu porch, empty. Sun May 2, 12:05–12:11 AM.
+// The desk, at its hour. "Kincaid. Report the lake." He does; she receives it well. m13 s4e11m13_roofcall (mention the roof | don't):
+// she receives it pleasantly and asks NOTHING on the first; no name is said on either. "Seven. Correct." (her roll-call register).
+// Seven nights, every one correct; no "Wes" since Sunday, no Item since Tuesday, no call run long. "Not no hours, Kincaid."
+// NEVER: "Wes"; a question from her; the phrase; the Sunday word; "Good."; him naming the difference; a call back; Ruth Ann discussed;
+// the roof girl's name. Flags: sevenCorrect, s4e11RoofCall. Stats: calls.count +1 (-> 91).
+PART('usual', {
+  title: "Its Hour",
+  location: "North Jordan Avenue · the Lambda Nu porch",
+  time: 'Sun May 2, 2010 · 12:05 AM',
+  pov: 'wes',
+  heat: 1,
+  blocks: [
+    { t: 'p', text: "He had sat down on the top step of Lambda Nu’s porch, beside the glider with the tape on its arm. It was on the way, and he was not ready to be indoors. The house behind him was dark and mostly out. His nose was hot from the lake. His hands still smelled of a gutter." },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sun 12:05 AM' }
+    ] },
+    { t: 'set', fx: { stat: { 'calls.count': 1 }, flag: { sevenCorrect: true } } },
+    { t: 'p', text: "“Kincaid. Report the lake.”" },
+    { t: 'p', text: "He reported it. He gave her a dock and a cooler, and an uncle who had never worn a watch teaching a knot to Tack, slowly, twice. He gave her Tack with a rope in both hands and nowhere to put it. There had been a horse on a rail on a television in the rain, and Denny laughing at it with his whole chest." },
+    { t: 'p', text: "“I should like to have seen Mr. Tackett outranked by a cleat,” she said. She meant it. It was a good sentence and she gave it to him at the right moment." },
+    { t: 'choice', id: 's4e11m13_roofcall', style: 'dialogue', prompt: "*There was also a roof.*", options: [
+      { tag: 'Tell', text: "Mention the roof.",
+        fx: { flag: { s4e11RoofCall: 'told' }, log: "Sun May 2, call #91. I told her I went up on a roof after a gutter. She said of course I did, and asked nothing." },
+        blocks: [
+          { t: 'p', text: "“And on the way home there was a roof,” he said. “Sig Theta. They had a water-balloon launcher tied to a gutter, and the gutter was coming off. There was a girl standing in it. I went up.”" },
+          { t: 'p', text: "“Of course you did.”" },
+          { t: 'p', text: "She said it pleasantly, and nothing came after it. A week ago she would have had the girl’s name out of him in four questions and enjoyed every one. Tonight she did not ask which girl. In his shirt pocket there was a telephone with a new name in it, between *Dad* and *Drew*, and she did not know it was there." }
+        ] },
+      { tag: 'Leave it', text: "Leave the roof out.",
+        fx: { flag: { s4e11RoofCall: 'not' }, log: "Sun May 2, call #91. I reported the lake and left the roof out. She asked nothing." },
+        blocks: [
+          { t: 'p', text: "He left the roof where it was. It would have needed a girl’s name to explain, or the lack of one. She did not ask what else the day had had in it. A week ago she would have. In his shirt pocket there was a telephone with a new name in it, between *Dad* and *Drew*, and she did not know it was there." }
+        ] }
+    ] },
+    { t: 'p', text: "“That’s seven for seven this week,” he said. He had not known he was going to say it." },
+    { t: 'p', text: "“Seven. Correct.”" },
+    { t: 'p', text: "She said it as she would have confirmed a figure in a column. He had counted them on the walk up Jordan. There had been seven calls since a kiss by a bike rack. Every one of them had been hers to place, and she had not missed one. *Correct* was the word for all of them. She had been kind every day. She had told him to eat. She had taken the Saab on a Thursday. She had said her roommate’s name once, level." },
+    { t: 'p', text: "And she had not said *Wes* since Sunday. She had not filed an Item since Tuesday. Not once this week had she let a call run until one of them was laughing too hard to finish." },
+    { t: 'p', text: "“Finals begin Monday,” she said. “The desk will keep shorter hours.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“Not no hours, Kincaid.”" },
+    { t: 'p', text: "It was the nearest thing to the old voice he had heard in a week. It was over before he could answer it." },
+    { t: 'p', text: "“Good night.”" },
+    { t: 'p', text: "Six minutes. He put the phone away and stayed where he was, under her name on a strip of tape. Across the street a suspended house had every light on." },
+    { t: 'p', text: "By any count he knew how to keep, it had been a good week." }
+  ],
+  next: 'pencil'
+});
