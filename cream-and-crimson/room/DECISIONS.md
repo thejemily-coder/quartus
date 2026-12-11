@@ -1950,3 +1950,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   2. **Fourth of July, Carmel:** she comes down and meets the Kincaids properly.
   3. **Late July, the city:** Reid away.
   4. **Lollapalooza weekend (Aug 6-8), with friends:** the most charged.
+- **Q8 NORA'S ANSWER TO THE SUMMER ASK (user): YES, BUT SHE TELLS IT.** When Wes asks again this summer ("ask me again in the summer", Jan 3), she says he can say more, but the first person to hear the real story from the Kincaid side hears it from HER, someday, her way. She is done being a sealed thing other people carry for her.
+  - **That person will be CAROLINE, but not yet (FORWARD, S6 or S7).** Order: (1) Nora meets Wes's next girlfriend in Bloomington and says drily to Wes, in deliberate earshot of Caroline (sense, near-verbatim): "I'm not going to bother learning her name because Caroline is the only one who sticks around."; (2) more time with Caroline and the Kincaids; (3) then Nora tells Caroline herself. Room: Caroline already holds the outline of April 2008 from Wes; what Nora gives her is the story from Nora's side, in Nora's words. Sealed details stay sealed in the writers' files until then.
+  - **FORWARD (junior-year seasons):** Nora's independent relationship with Caroline when Nora is an IU freshman (fall 2011, Wes and Caroline's junior year) is a rich thread of its own.
+  - S5 on the page: the ask and her answer only; nothing sealed is told.
