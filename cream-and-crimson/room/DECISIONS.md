@@ -1929,3 +1929,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S5 PLANNING (user Q&A, after the S4 finale and the end-of-S4 fresh read)
 - **Q1 WES'S PHONE (user): KEEPS THE 3GS all summer.** Per the device rule (middle-income: upgrade at a birthday or Christmas), his upgrade waits for Christmas 2010. He takes the free iOS 4 update after Mon Jun 21, 2010 (synced through iTunes): folders and, for the first time, a home-screen wallpaper; what he picks is a small character beat. Caroline calls stay voice-only (her BlackBerry rules out FaceTime anyway).
+- **Q2 THE WEALTHIER SET'S DEVICES (user):**
+  - **Reid: iPhone 4** on launch week (Thu Jun 24, Winnetka). FaceTime is his new toy; almost nobody he knows can take a FaceTime call; the "holding it wrong" punchline is his.
+  - **Caroline: BlackBerry Torch** (on sale Thu Aug 12, 2010), before move-in. She DELIBERATELY does not get the iPhone 4: she doesn't want to end up FaceTiming Reid all the time or be pushed into sending him pictures, and Wes doesn't have one yet anyway. She will likely switch to an iPhone later, not yet. Writers: show the reason through what she says and does (e.g. her answer when Reid pushes the iPhone), not narrated interior; Wes may half-read it.
+  - **Piper and other well-off friends** pick up iPhone 4s over the summer as fits each family; they show up in the background by move-in. The room picks who and logs each in KNOWLEDGE_LEDGER C24.
