@@ -20,7 +20,7 @@ PART('watch_check', {
     { t: 'p', text: "Tack was on the top step with the Folgers can between his boots and a bag of seeds open on his knee. His own cap was a gray one today. He did not look up. He split a shell with his front teeth, worked it, and spat the hull into the can from three feet, which was the whole of his greeting and always had been." },
     { t: 'p', text: "Wes sat down two steps below him. He had done this once already today, on a bench, with somebody who listened with her hands folded. This was a different listener. He gave it to him in the fewest words he had." },
     { t: 'p', text: "“IUPD wants me tomorrow. Ten o’clock. The station on Seventeenth.” He looked at the yard. “It’s the stairs.”" },
-    { t: 'p', text: "Tack had known about the stairs since the morning after them. He had been on the Zeta porch while they happened, close enough to see all of it and too far to get to any of it. He took in the time and the place as a sergeant takes them, and filed them, and spat." },
+    { t: 'p', text: "Tack did not need the stairs explained. He had been on the Zeta porch while they happened, close enough to see all of it and too far to get to any of it. He took in the time and the place as a sergeant takes them, and filed them, and spat." },
     { t: 'p', text: "“Who’s the detective.”" },
     { t: 'p', text: "“Didn’t give a name. It’s on the card. I didn’t keep it.”" },
     { t: 'p', text: "“They do that.” Another shell. “You gonna tell it straight.”" },
