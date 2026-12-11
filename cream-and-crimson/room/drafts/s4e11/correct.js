@@ -1,7 +1,7 @@
 // S4E11 correct — "Calloway" — TIER-1 (Wes/Caroline). CALL #86. Briscoe 4N-12, Isaiah out at Banneker. Mon Apr 26, 11:55 PM – Tue 12:04 AM.
 // She asks properly for the morning, in order, and listens. He gives her Calloway (went in on his own, Thursday): "James." / "He has been
 // carrying my trays since September. I did not know he could carry anything else." She was named; nobody wrote her down. THE PUT-BACK
-// SENTENCE (Q4): "The desk heard something at dinner that it—" / "No. It was nothing. A remark about salad dressing." He does not press and
+// SENTENCE (Q4; nothing that tells him she heard anything): "The desk has dinner at—" / "No. Nothing. The tea was late." He does not press and
 // cannot decode it. "You did well today, Kincaid. I mean that without ornament." Nine minutes. No Item.
 // NEVER: the phrase; a decodable hint; "Wes"; Ruth Ann; the bench; "What did you hear?". Flags: calloTold. Stats: calls.count +1 (-> 86).
 PART('correct', {
@@ -25,7 +25,7 @@ PART('correct', {
     { t: 'p', text: "“That’s the part I didn’t know. Jimmy Calloway went in last Thursday. On his own. Nobody sent for him. The detective asked me who else was on the stairs, and I told him, and he didn’t write any of it down. He already had it.”" },
     { t: 'p', text: "The line was quiet." },
     { t: 'p', text: "“James,” she said. It was not said to him. Then: “He has been carrying my trays since September. I did not know he could carry anything else.”" },
-    { t: 'p', text: "It was the warmest sentence on the call, and it was about someone else. He was glad to hear it all the same." },
+    { t: 'p', text: "It was about someone else. He was glad to hear it all the same." },
     { t: 'if', cond: "f.s4e11Stairs === 'hospital'", then: [
       { t: 'p', text: "“You’re in it,” he said. “I told him the one thing you did. That you told Calloway to get him to a hospital. He said Jimmy had said that too, in nearly the same words. He didn’t write you down either.”" }
     ], else: [
@@ -33,10 +33,10 @@ PART('correct', {
     ] },
     { t: 'p', text: "“Then it is on a pad on Seventeenth Street in a policeman’s hand.” She said it dryly. “I have been in worse places.”" },
     { t: 'p', text: "It was nearly her own voice. He smiled at the radiator." },
-    { t: 'p', text: "“The desk heard something at dinner that it—”" },
+    { t: 'p', text: "“The desk has dinner at—”" },
     { t: 'p', text: "She stopped. It lasted one second. He could hear a room behind her, and a door somewhere in it." },
-    { t: 'p', text: "“No. It was nothing. A remark about salad dressing.”" },
-    { t: 'p', text: "He had heard a sentence get put back. He did not know what it had been. He turned it over once and found no edge on it. A week ago he had pressed her on a dark path, and she had begged. He was not going to press her this week about dinner. He filed it beside last night’s word, under things she had lately taken to finishing early." },
+    { t: 'p', text: "“No. Nothing. The tea was late.”" },
+    { t: 'p', text: "He had heard a sentence get put back. He did not know what it had been. He turned it over once and found no edge on it. A week ago he had pressed her on a dark path, and she had begged. He was not going to press her this week about tea. He filed it beside last night’s word, under things she had lately taken to finishing early." },
     { t: 'p', text: "“You did well today, Kincaid. I mean that without ornament. Good night.”" },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "Nine minutes. There had been no Item. He stayed on the floor a while with the phone on the carpet beside him and looked at the tie." }

@@ -36,8 +36,13 @@ PART('noted', {
     { t: 'p', text: "“Wes.” A breath. “Do you want someone with you.”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“It is your right. He told you so. I should like you to consider that he told you so for a reason.”" },
-    { t: 'p', text: "“I considered it. Tack’s offered to sit in the lot.”" },
-    { t: 'p', text: "“Mr. Tackett in a parking lot.” She thought about that. It seemed to help her. “Yes. Then you will say it in order.”" },
+    { t: 'if', cond: "f.tackTruck === true", then: [
+      { t: 'p', text: "“I considered it. Tack’s offered to sit in the lot.”" },
+      { t: 'p', text: "“Mr. Tackett in a parking lot.” She thought about that. It seemed to help her. “Yes. Then you will say it in order.”" }
+    ], else: [
+      { t: 'p', text: "“I considered it. Tack offered to sit in the lot. I told him I’d walk it.”" },
+      { t: 'p', text: "“Mr. Tackett, offering.” She thought about that. It seemed to help her. “Then you will walk it, and say it in order.”" }
+    ] },
     { t: 'p', text: "“He said half an hour,” Wes said. “I’ll be out by eleven.”" },
     { t: 'p', text: "“At eleven the desk has managerial accounting. It does not expect to learn anything tomorrow.” She let that stand a second. “It will want the morning afterward. At its hour, and in order.”" },
     { t: 'p', text: "“You’ll get it.”" },
@@ -51,7 +56,7 @@ PART('noted', {
     { t: 'p', text: "“Which.”" },
     { t: 'p', text: "“The gray. My dad’s.”" },
     { t: 'p', text: "“Yes. The gray. Not the navy.”" },
-    { t: 'p', text: "The navy had been to Indianapolis on a Saturday with another girl’s hand on its sleeve. Neither of them said so. She had asked like a clerk, and it was the most careful thing anybody had done for him all day." },
+    { t: 'p', text: "The navy had been to Indianapolis on a Saturday with another girl’s hand on its sleeve. Neither of them said so. She had asked like a clerk." },
     { t: 'p', text: "That left one thing. He had carried it since one o’clock that morning. She had it already. Ruth Ann had said so on the bench, as she would have reported a temperature: she had told Caroline before either of them slept, and Caroline had said one word. So this was not news. But he had told this telephone the truth since August, more nights than not, and he was on it now. It ought to come from him as well." },
     { t: 'choice', id: 's4e11c2_noted', style: 'dialogue', prompt: "*The other thing.*", options: [
       { tag: 'Plain', text: "“Ruth Ann kissed me. Saturday. I kissed her back.”",
@@ -72,7 +77,7 @@ PART('noted', {
     ] },
     { t: 'p', text: "“Noted.”" },
     { t: 'p', text: "It landed on top of his last syllable. There was no breath in front of it. It came ready-made, in the approving copy-desk voice, the one she kept for clean copy that needed nothing done to it." },
-    { t: 'p', text: "A word did not come that fast unless it had been waiting. He had known all day that she had the fact. He had not known she had the answer. He saw the order of it now. She had rung him at fourteen past one to say nothing in under two minutes, and he had thought that call was cool because of a yard of air on a bench. It had been cool. Ten minutes later a door had opened and she had been told. She had said a word to Ruth Ann’s face that he would only ever have secondhand. Sometime after that, in the dark or over breakfast or coming up the walk this morning with a paper bag, she had got this one ready for him. It had been set out all day like a tie on a chair." },
+    { t: 'p', text: "A word did not come that fast unless it had been waiting. He had known all day that she had the fact. He had not known she had the answer. It had been set out all day like a tie on a chair." },
     { t: 'p', text: "He did not ask what she had said last night. She did not say that she had known." },
     { t: 'if', cond: "f.s4e11Noted === 'know'", then: [
       { t: 'p', text: "“The desk is well served by its sources,” she said, pleasantly." }
@@ -84,12 +89,12 @@ PART('noted', {
     { t: 'p', text: "“She is a very good person, Kincaid. I have lived a yard and a half from her since August and I have no corrections.”" },
     { t: 'p', text: "It was true, and it was generous. It was also what one says when a landlord telephones about a tenant. He had heard her be warmer about a semicolon." },
     { t: 'p', text: "He waited. There was a moment in which another sentence could have come, and he heard her decide there was not one." },
-    { t: 'p', text: "“Wear the gray. Eat something first. Good night.”" },
+    { t: 'p', text: "“Wear the gray. Good night.”" },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "The line closed. Seventeen minutes." },
     { t: 'p', text: "He sat on the stair with the phone in his hand. He was having a good week. It was a day old and it was already a good week. He had sat on a bench in the sun beside somebody who knew whose name it was and had decided anyway. He had told four people the truth about tomorrow before any of them had to ask. He told himself so, and it was true." },
     { t: 'p', text: "The stairwell was very quiet. Two floors down a door closed." },
-    { t: 'p', text: "On Monday she had put her hand in his coat pocket on a dark path and had not been able to finish a sentence. That was six days ago. Tonight she had said his first name once, when she thought he might be in trouble, and not two minutes later she had said one word, perfectly, without a breath." },
+    { t: 'p', text: "On Monday she had put her hand in his coat pocket on a dark path and had not been able to finish a sentence. That was six days ago. Tonight she had said his first name once, when she thought he might be in trouble, and later in the same call she had said one word, perfectly, without a breath." },
     { t: 'p', text: "He went back down the hall and laid the gray tie over the chair." }
   ],
   next: 'seventeenth'

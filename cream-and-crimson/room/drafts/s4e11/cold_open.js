@@ -43,7 +43,7 @@ PART('cold_open', {
         ] }
     ] },
     { t: 'set', fx: { flag: { raBench: true } } },
-    { t: 'p', text: "Two girls with a laundry basket went by on the walk. A man was chaining up a bicycle at the far rack, slowly, with a hangover. Up close she smelled of soap. He looked at her mouth for about a second, because he was a person, and she caught him at it, and she did not look away." },
+    { t: 'p', text: "Two girls with a laundry basket went by on the walk. A man was chaining up a bicycle at the far rack, slowly, with a hangover. Up close she smelled of soap. He looked at her mouth for about a second, and she caught him at it, and she did not look away." },
     { t: 'p', text: "“I do not kiss on benches,” Ruth Ann said. “A bench is a public office.”" },
     { t: 'p', text: "A half second." },
     { t: 'p', text: "“I have thought of little else since one o’clock. I wished you to know that the two facts are not in conflict.”" },
@@ -54,7 +54,7 @@ PART('cold_open', {
     { t: 'p', text: "“So I gather.” She considered it, looking out over the bike racks. “I do not know what comes after it. I am told that something does, or that nothing does, and that one finds out by continuing.” She looked at him. “I would like to continue.”" },
     { t: 'p', text: "“So would I.”" },
     { t: 'p', text: "“Then that is the whole agenda. I thought it would take longer.”" },
-    { t: 'p', text: "He sat back against the slats. The sun was on his knees. He liked her. He had liked her since she asked him whether his watch was wound by hand, and now he liked her with his mouth as well, and neither thing had cancelled the other. And he was not doing the arithmetic. He had done it beside every girl since October: how long before the phone rang, and what her face would do when it did, and which true sentence he would hand her about it. There was none to do here. Ruth Ann knew whose name it was. He had said it to her under that lamp, and she had said she had decided anyway. He could not remember the last time he had sat on a bench with nothing to manage. It was a year, probably. He noticed that he was noticing it, and let that go too." },
+    { t: 'p', text: "He sat back against the slats. The sun was on his knees. He liked her. He had liked her since she asked him whether his watch was wound by hand, and now he liked her with his mouth as well, and neither thing had cancelled the other. And he was not doing the arithmetic. He had done it beside every girl since October: how long before the phone rang, and what her face would do when it did, and which true sentence he would hand her about it. There was none to do here. Ruth Ann knew whose name it was. He had said it to her under that lamp, and she had said she had decided anyway. He could not remember the last time he had sat on a bench with nothing to manage. It was a year, probably." },
     { t: 'p', text: "That was why he told her the next thing. She was sitting there. If he walked into a police station tomorrow and she heard it afterward from a hallway, she would be somebody he kept things from. He did not want her to be that." },
     { t: 'choice', id: 's4e11c1_bench', style: 'dialogue', options: [
       { tag: 'Plain', text: "“I have to go talk to the police tomorrow.”",
@@ -89,7 +89,6 @@ PART('cold_open', {
     { t: 'p', text: "“Will you tell them what you told me?”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“Then it is only a matter of saying it in order. You are good at order. I have seen your drawing.” She touched the corner of the paper sticking out of the book." },
-    { t: 'p', text: "A half second." },
     { t: 'p', text: "“I was afraid of you that morning. I would like it known that I am glad it is being asked about. A thing that is never asked about goes on being the size it was.”" },
     { t: 'p', text: "He had not told Tack yet, or his father, or the one other person. He had told her first because she was the one on the bench. It did not feel like an accident, now that it was done." },
     { t: 'set', fx: { stat: { 'ruthann.bond': 1 } } },

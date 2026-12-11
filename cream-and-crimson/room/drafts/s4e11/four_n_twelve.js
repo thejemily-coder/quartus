@@ -8,7 +8,7 @@
 // on one page, with a diagram."); her hand on him through his jeans. Nothing off below either waist. HER LINE, c8 s4e11c8_fence
 // (okay | side | hand): "That is the fence. I am not climbing it tonight..." He accepts on all; "You asked nothing twice."
 // After: m10 s4e11m10_wind (she winds | he winds, she counts): "Twenty."; "It is still one."; the phone lights once and he does not
-// pick it up: "That is her hour." / "She called early." / "Yes. She would."; one pin wrong. 12:36 to Read; the vestibule; "It was
+// pick it up: "That is about her hour." / "She called early." / "Yes. She would."; one pin wrong. 12:36 to Read; the vestibule; "It was
 // correct. I mean that in the larger sense." He walks back alone, happy; one clause for the hour.
 // NEVER: sex; nudity below the waist; "not yet"; "I love you"; "girlfriend"; Ruth Ann coy, giggling or frightened; Wes pressing or
 // sulking; the E12 line (HELD); Caroline beyond the phone; Dani; a comparison; the amount going to none. Her interior never.
@@ -32,7 +32,6 @@ PART('four_n_twelve', {
     { t: 'p', text: "He had put things away. He had put away a towel, a cereal bowl, the Sunday paper, and at one point, for no reason he could reconstruct, the stapler. The sheets were clean. Across the room Isaiah’s bed was made so that you could have bounced a quarter off it, and there was a strip of masking tape on Isaiah’s own lamp, facing Wes’s side. *don’t narrate.*" },
     { t: 'p', text: "Ruth Ann stood in the door and looked at all of it. She had looked at a beer the same way on Saturday night, before she drank it." },
     { t: 'p', text: "“I have until one,” she said. She had not come in yet. “I have never been in a man’s room after supper. I was once in a milk house with Mervin Bontrager for four minutes in November, and it was not instructive.”" },
-    { t: 'p', text: "A half second." },
     { t: 'p', text: "“I have made no list. I considered a list. I decided that I would rather find out, and tell you when I have found the edge of it. I will tell you plainly. You will not have to guess.”" },
     { t: 'p', text: "“Okay,” he said." },
     { t: 'p', text: "She came in, and he shut the door. She stepped out of the flat brown shoes and set them under his desk chair, heel to heel. She took off the cardigan and folded it in thirds and laid it on the seat. Under it she had on a dark blue dress with small buttons down the front to the waist. Her arms were bare to the elbow. He had never seen her arms." },
@@ -102,13 +101,12 @@ PART('four_n_twelve', {
     { t: 'p', text: "She put her hand on him. She did it flat, through the denim, on purpose, the way she had first put a hand on his chest. He breathed in through his teeth." },
     { t: 'p', text: "“Is that right?”" },
     { t: 'p', text: "“Harder. You won’t hurt— yeah. Like that.”" },
-    { t: 'p', text: "She pressed the heel of her hand down the length of him and back, slowly, and watched his face while she did it. She was curious, and did not pretend to be anything else. She did it again, and his hips came up off the bed into her hand without asking him." },
+    { t: 'p', text: "She pressed the heel of her hand down the length of him and back, slowly, and watched his face while she did it. She watched him as she had watched the lamp, and did not pretend otherwise. She did it again, and his hips came up off the bed into her hand without asking him." },
     { t: 'p', text: "“It does not dissemble,” Ruth Ann said. “I was told that it did not.”" },
     { t: 'p', text: "He laughed, and it broke in the middle, because she had done it a third time. He wanted her. It was specific. It was her hands, square and sure, and the sound she had not known she made, and a girl who came apart and then filed a report on it. He wanted the rest of the dress off and the cotton off, and her hand on him without the denim. He wanted all of it very much." },
     { t: 'p', text: "Her fingers went to his belt." },
     { t: 'p', text: "They found the buckle, and stopped. She looked at her own hand there for a moment, as you might look at a gate with your hand on the latch." },
     { t: 'p', text: "“That is the fence,” Ruth Ann said. “I am not climbing it tonight. I wished to see the field, and I have seen a great deal of it.”" },
-    { t: 'p', text: "A half second." },
     { t: 'p', text: "“I am not saying the fence is where the farm ends. I am saying it is where I am standing.”" },
     { t: 'choice', id: 's4e11c8_fence', style: 'dialogue', prompt: "*“I am saying it is where I am standing.”*", options: [
       { tag: 'Plain', text: "“Okay.”",
@@ -156,7 +154,7 @@ PART('four_n_twelve', {
     { t: 'p', text: "On the desk, his phone lit." },
     { t: 'p', text: "It did not ring. It buzzed once against the wood, among the pins, and threw a white square up onto the ceiling. It was twenty-six past twelve. He did not reach for it." },
     { t: 'p', text: "Ruth Ann had turned her head on his chest. She was looking at it. He saw her look." },
-    { t: 'p', text: "“That is her hour,” she said." },
+    { t: 'p', text: "“That is about her hour,” she said." },
     { t: 'p', text: "“That’s a text. Lincoln, probably. She called early. Before you got here.”" },
     { t: 'p', text: "A half second. It was not funny this time. It was only late." },
     { t: 'p', text: "“Yes,” said Ruth Ann. “She would.”" },

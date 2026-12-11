@@ -44,14 +44,14 @@ PART('whitlocks', {
     { t: 'p', text: "He folded it in thirds and put it in his inside pocket. Teo put both fists in the air. Drew, who had kept the books through the worst of it, put his face in his napkin for a moment and took it out again composed." },
     { t: 'set', fx: { flag: { nationalLetter: true } } },
     { t: 'p', text: "Colin did not sit down." },
-    { t: 'p', text: "“I have eleven days,” he said to the table. He said it lightly. He had decided, Wes understood, to say it in small pieces now, so that it would not have to be said in one large one. “I intend to spend them returning things. Books, mostly. Some of you have mine. You know who you are; you have them on your shelves holding up other books. And tonight I am returning the outgoing chair’s good opinion of this house, which I withheld from it in October, and which it has earned back in installments, with interest, and in full.”" },
+    { t: 'p', text: "“I have ten days,” he said to the table. He said it lightly. He had decided, Wes understood, to say it in small pieces now, so that it would not have to be said in one large one. “I intend to spend them returning things. Books, mostly. Some of you have mine. You know who you are; you have them on your shelves holding up other books. And tonight I am returning the outgoing chair’s good opinion of this house, which I withheld from it in October, and which it has earned back in installments, with interest, and in full.”" },
     { t: 'p', text: "He raised his water glass an inch. The table was very quiet." },
-    { t: 'choice', id: 's4e11m4_colin', style: 'dialogue', prompt: "*I have eleven days.*", options: [
-      { tag: 'Push back', text: "“You’re not gone yet.”",
-        fx: { flag: { colinGoodbye: 'notgone' }, log: "Wed Apr 28, house dinner. Colin started saying goodbye. I told him he's not gone yet." },
+    { t: 'choice', id: 's4e11m4_colin', style: 'dialogue', prompt: "*I have ten days.*", options: [
+      { tag: 'Push back', text: "“You’re still here.”",
+        fx: { flag: { colinGoodbye: 'notgone' }, log: "Wed Apr 28, house dinner. Colin started saying goodbye. I told him he's still here." },
         blocks: [
-          { t: 'p', text: "“You’re not gone yet,” Wes said." },
-          { t: 'p', text: "“No,” Colin agreed. “I am the opposite of gone. I am extremely present, and I have eleven days of opinions.” He looked down the table at him over the glasses, and something in his face eased. “Thank you, Kincaid. That was the correct objection. I shall overrule it in August.”" }
+          { t: 'p', text: "“You’re still here,” Wes said." },
+          { t: 'p', text: "“I am,” Colin agreed. “I am extremely present, and I have ten days of opinions.” He looked down the table at him over the glasses, and something in his face eased. “Thank you, Kincaid. That was the correct objection. I shall overrule it in August.”" }
         ] },
       { tag: 'Joke', text: "“Madison’s cold.”",
         fx: { flag: { colinGoodbye: 'madison' }, log: "Wed Apr 28, house dinner. Colin started saying goodbye. I told him Madison's cold." },
@@ -115,8 +115,7 @@ PART('whitlocks', {
     { t: 'p', text: "“Good night,” he said." },
     { t: 'p', text: "“Good night, Kincaid.”" },
     { t: 'p', text: "The line closed. Fifty-one seconds. He looked at the number on the screen until it went dark." },
-    { t: 'p', text: "He heard what it was. It took him the length of standing there to hear it, but he heard it. She had been told, in her own room, with a hairbrush in her hand, where her roommate would be at ten o’clock. And she had arranged it so that at ten minutes to one the phone would not ring in a room where it would have to be answered, or not answered, in front of somebody. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline." },
-    { t: 'p', text: "It was the most considerate thing anybody had done for him all week." },
+    { t: 'p', text: "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline." },
     { t: 'p', text: "The sheets were clean. The things were put away. He stood in the middle of the room with the phone in his hand for a good deal longer than the call had lasted. Then he put it face up on the desk." }
   ],
   next: 'four_n_twelve'

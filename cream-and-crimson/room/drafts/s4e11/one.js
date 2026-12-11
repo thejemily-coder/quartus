@@ -48,8 +48,8 @@ PART('one', {
     { t: 'p', text: "“It’s not dating,” he said." },
     { t: 'p', text: "“I know it’s not dating. I know the difference. I had it explained to me for an hour last week by a floor of nursing students with a whiteboard. Talking is the part where nobody’s promised anything and everybody’s already keeping track.”" },
     { t: 'set', fx: { stat: { 'hannah.bond': 1 } } },
-    { t: 'p', text: "He told her about the morning then, because she had not been one of the four, and she was the first after. He told it shorter than he had told it at ten. The station, the room, the recorder. The stairs, once through. The sentence at the end." },
-    { t: 'p', text: "Hannah had sat with a campus officer on Halloween night because she was the one who had called it in, and had been written up for half a beer for her trouble. She did not mention it. She did not need to. She only asked the thing she would have asked a patient." },
+    { t: 'p', text: "He told her about the morning then, because she had not been one of the four. He told it shorter than he had told it at ten. The station, the room, the recorder. The stairs, once through. The sentence at the end." },
+    { t: 'p', text: "Hannah had sat with a campus officer on Halloween night because she was the one who had called it in, and had been written up for half a beer for her trouble. She did not mention it. She only asked the thing she would have asked a patient." },
     { t: 'p', text: "“Did you say it straight?”" },
     { t: 'p', text: "“Yeah.”" },
     { t: 'p', text: "“All of it? Including the part you don’t like?”" },
@@ -72,7 +72,7 @@ PART('one', {
     { t: 'p', text: "“Okay,” he said again. “On the record.”" },
     { t: 'p', text: "“On the record.” The bus came back, or another one. “Eat a thing.”" },
     { t: 'p', text: "“I had a thing.”" },
-    { t: 'p', text: "“You had a coffee and a police station. Eat a thing.” And she hung up first, with *Okay,* the way she always did, like a nurse closing a chart." },
+    { t: 'p', text: "“You had a coffee and a police station. Eat a thing.” And she hung up first, with *Okay,* the way she always did." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "one. talking. counted, not graded. rules are on the record. monday.", time: 'Mon 5:02 PM' }
     ] },

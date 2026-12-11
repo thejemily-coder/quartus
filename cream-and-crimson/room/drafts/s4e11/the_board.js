@@ -82,7 +82,7 @@ PART('the_board', {
     { t: 'p', text: "“One more thing,” said his mother. “Tell Ruth Ann the pie plate is hers. It’s settled. She will write to decline, and I will not read it, and the remark stands.”" },
     { t: 'set', fx: { flag: { pyrexHers: true } } },
     { t: 'p', text: "“I’ll tell her.”" },
-    { t: 'p', text: "He did not tell his mother anything else about Ruth Ann. She did not ask. He could hear her not asking, the way you can hear somebody standing very still in the next room, and she let it stand. She had taught for twenty-four years. She knew when a page had not been written yet." },
+    { t: 'p', text: "He did not tell his mother anything else about Ruth Ann. She did not ask, and she let it stand. She had taught for twenty-four years. She knew when a page had not been written yet." },
     { t: 'p', text: "“Be good,” she said, and hung up the wall phone. His father said “Hm,” once, to nobody in particular, and the cordless went dead." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
       { from: 'nora', text: "mom is doing the dish towel thing. thirds. then thirds again. what did you do", time: 'Sun 7:52 PM' },

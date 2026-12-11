@@ -3,7 +3,7 @@
 // POHL'S VERDICT (Q6): read standing up; accepted; runs Monday in the finals issue, below the fold; the administration beat is hers in
 // August; cut to six hundred; her lede changed, and better. Hannah's four sentences (unnamed aloud); thanked properly. Banter (VERIFIED,
 // SurveyUSA Apr 29): the former senator 36, the former congressman 24, the state senator 18; four days. Then she says "Ruth Ann," level,
-// the first time since Sunday. "Wear something on your head. Good night, Kincaid."
+// the first time on a call this week. "Wear something on your head. Good night, Kincaid."
 // NEVER: "Wes"; the Fifth Paper's authorship aloud; Reid quoted at length; a candidate named; a result; Thursday's lunch; "Good.".
 // Flags: pohlVerdict, beatInAugust, pollFiled, saidHerName. Stats: calls.count +1 (-> 90).
 PART('six_hundred', {
@@ -22,14 +22,14 @@ PART('six_hundred', {
     { t: 'p', text: "He could hear the quiet a car makes round a voice, the closed doors and the leather. Under it, a long way off, there was a bass line and a number of men shouting the words to something." },
     { t: 'p', text: "“I heard at twenty to four,” he said. “Teo came up the stairs with it.”" },
     { t: 'p', text: "“The desk does not comment on a ruling in which it has an interest.”" },
-    { t: 'p', text: "She said it pleasantly, and that was all she said about it. She had an interest on both sides of that street. One was a boyfriend in a suspended house. The other was four words and a date on a website at two minutes past four. He was the only person alive who knew about the second. He did not say *we did that.* She did not say it either. She had never once taken credit for anything that paper had done, and he did not think she ever would." },
+    { t: 'p', text: "She said it pleasantly, and that was all she said about it. She had an interest on both sides of that street. One was a boyfriend in a suspended house. The other was three words and a year on a website at two minutes past four. Outside of her, hardly anybody knew about the second, and he was one of them. He did not say *we did that.* She did not say it either. She had never once taken credit for anything that paper had done, and he did not think she ever would." },
     { t: 'p', text: "“Pohl,” he said. “You filed Thursday. It’s Friday.”" },
     { t: 'p', text: "“I had wondered when the correspondent would ask.” There it was. It was dry and delighted, and for once she did not trouble to hide it. “Gretchen Pohl read it standing up, which I am told is her highest form of attention. She has accepted it. It runs Monday, in the finals issue, below the fold. The administration beat is mine in August.”" },
     { t: 'p', text: "“That’s the whole thing,” he said. “That’s what you asked her for.”" },
     { t: 'p', text: "“It is precisely what I asked her for. She cut it to six hundred, as predicted. She changed my lede. Her lede is better, and I do not intend to forgive her.” A breath that was nearly a laugh. “I said so. She said that if I disliked her lede I was welcome to beat hers in August. She did not look up to say it.”" },
     { t: 'p', text: "“What did it end up being? The piece.”" },
     { t: 'p', text: "“What Bryan Hall does on the Monday after the race. Who refers a student, and for what, and on what piece of paper. And that the paper has no line on it for the person who telephoned.” The car’s quiet held a second. “Your friend gave me four sentences. They are the four best sentences in it. She would not let me have her name and she was right.”" },
-    { t: 'p', text: "Hannah, in a ruined poncho, saying *Tell her to ask me herself.* So she had been asked, and by name." },
+    { t: 'p', text: "Hannah, in a ruined poncho, saying *Tell her to ask me herself.* He had known since Monday that she had. It was another thing to hear Caroline say what it had been worth." },
     { t: 'p', text: "“I thanked her,” Caroline said. “I should like you to know that I thanked her properly.”" },
     { t: 'p', text: "“I’m glad,” he said. “I mean about all of it. August. Below the fold. I’m really glad.”" },
     { t: 'p', text: "“I know that you are. I could hear it before you said it.”" },
@@ -41,11 +41,11 @@ PART('six_hundred', {
     { t: 'p', text: "“You have already voted. Your opinions are now purely decorative.” But she had let him take the other side, and had taken hers. For a minute and a half it was any Tuesday of the spring." },
     { t: 'p', text: "Then the week came back into her voice. He heard it come." },
     { t: 'p', text: "“I am going in. I am expected to be consoling. I am reasonably good at it.”" },
-    { t: 'p', text: "A pause. He could hear her not saying something. It had a shape now. He had heard it on Monday, about a salad dressing." },
+    { t: 'p', text: "A pause. He could hear her not saying something. It had a shape now. He had heard it on Monday, about the tea." },
     { t: 'p', text: "“Tomorrow you are on a lake,” she said." },
     { t: 'p', text: "“With Tack and Sully. My uncle.”" },
     { t: 'p', text: "“Yes. Ruth Ann said that you had asked whether she minded not being asked.”" },
-    { t: 'p', text: "She had said the name. It was the first time since Sunday. It came out exactly level, with the same weight on each syllable." },
+    { t: 'p', text: "She had said the name. It was the first time she had said it on the telephone all week. It came out exactly level, with the same weight on each syllable." },
     { t: 'p', text: "“She did not mind. She has a pathophysiology outline and regards a boat as a distraction.”" },
     { t: 'p', text: "“…Yeah.”" },
     { t: 'p', text: "“Wear something on your head. Good night, Kincaid.”" },

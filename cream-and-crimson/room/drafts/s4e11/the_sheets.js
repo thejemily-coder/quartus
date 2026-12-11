@@ -15,7 +15,7 @@ PART('the_sheets', {
   heat: 0,
   blocks: [
     { t: 'p', text: "One lamp, the one on Caroline’s desk. The laptop under it was shut, and a printed page lay on the lid, face down. Across the room, on the windowsill, the BlackBerry sat on its charger, as far from her bed as the cord would reach." },
-    { t: 'p', text: "Her own bed had been slept in, or lain in. The blanket was turned back and the pillow was dented." },
+    { t: 'p', text: "Her own bed was rumpled. The blanket was turned back and the pillow was dented." },
     { t: 'p', text: "Caroline Whitlock stood in a nightshirt and a cardigan, barefoot, on the other side of the room, beside Ruth Ann’s bed." },
     { t: 'p', text: "It was made. It was always made, with corners a hospital would have passed. Nobody had been in it tonight." },
     { t: 'p', text: "She bent and took the top sheet by its fold, in both hands, and drew it an inch toward the head. There was nothing to straighten. She smoothed the fold flat with the side of her hand, from the wall to the edge. She squared the pillow to the wall. Then she smoothed the fold a second time, the same way, more slowly." },
@@ -31,7 +31,7 @@ PART('the_sheets', {
     { t: 'p', text: "That was all of it. She asked nothing. She drew her feet up and lay down, and reached over and put out the desk lamp, and turned to the wall." },
     { t: 'p', text: "Ruth Ann undressed in the dark. Shoes were set down, one and then the other. Pins went onto the desk. She got into the bed that had been straightened for her." },
     { t: 'p', text: "After a while a small light came on under her blanket and made a tent of it." },
-    { t: 'p', text: "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard through a wall. The pen went to the end of the last row and stopped above the paper. It made no stroke. There had been none to hear." },
+    { t: 'p', text: "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard across a room. The pen went to the end of the last row and stopped above the paper. It made no stroke. There had been none to hear." },
     { t: 'p', text: "It moved down an inch, to clean paper. It wrote a heading, upright, as on a slate." },
     { t: 'p', text: "***C. — noticing.***" },
     { t: 'p', text: "Under the heading it made one stroke." },

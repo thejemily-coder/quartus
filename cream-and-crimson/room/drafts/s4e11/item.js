@@ -27,7 +27,7 @@ PART('item', {
       { tag: 'Hearing', text: "File the ten-hour hearing.",
         fx: { flag: { bantersBack: 'hearing' }, log: "Wed Apr 28, call #87. I filed the Senate hearing on the bank." },
         blocks: [
-          { t: 'p', text: "“The correspondent files the hearing,” he said. “Ten in the morning. A bank’s officers in a room with a Senate subcommittee. Somebody told me at nine-thirty tonight it was still going. The correspondent would like to know whether they let anybody eat.”" },
+          { t: 'p', text: "“The correspondent files the hearing,” he said. “Ten in the morning. A bank’s officers in a room with a Senate subcommittee. Somebody told me at eight-thirty tonight it was still going. The correspondent would like to know whether they let anybody eat.”" },
           { t: 'p', text: "“They did not let anybody eat. They let the chairman read.” He could hear her settle on a stair. “He had found a word in an email that one of their own people had written about one of their own products, and he read it back to the man, aloud, and then he read it back to the next man. The desk lost count. The word cannot be repeated on this line.”" },
           { t: 'p', text: "“It was that kind of word.”" },
           { t: 'p', text: "“It was exactly that kind of word. The desk has opinions about a chairman who reads a man his own mail. On the one hand it is theater. On the other hand, the man wrote it.” A small pause. “The desk finds that it is mostly on the other hand.”" }
@@ -63,7 +63,7 @@ PART('item', {
     { t: 'p', text: "“It was a good session,” Caroline said. It was pleasant. It was the door of it shut on its arm, quietly, the way the inner door at Read shut, without a sound until the very end. “I have a piece to finish. Good night, Kincaid.”" },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "Eighteen minutes. He lay with the phone on his chest." },
-    { t: 'p', text: "She knew what tomorrow was. She had been told it in their room, with a hairbrush in her hand. She had said nothing about it for eighteen minutes and neither had he, and they both knew which nothing it was. For most of the eighteen it had been almost exactly like October." }
+    { t: 'p', text: "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October." }
   ],
   next: 'whitlocks'
 });

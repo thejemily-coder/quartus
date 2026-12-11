@@ -1,7 +1,7 @@
 // S4E11 usual — "Its Hour" — TIER-1 (Wes/Caroline). CALL #91. The Lambda Nu porch, empty. Sun May 2, 12:05–12:11 AM.
 // The desk, at its hour. "Kincaid. Report the lake." He does; she receives it well. m13 s4e11m13_roofcall (mention the roof | don't):
 // she receives it pleasantly and asks NOTHING on the first; no name is said on either. "Seven. Correct." (her roll-call register).
-// Seven nights, every one correct; no "Wes" since Sunday, no Item since Tuesday, no call run long. "Not no hours, Kincaid."
+// Seven nights, every one correct; no "Wes" since Sunday, no call run long. Q12: he reads her silence as letting him go (interior only). "Not no hours, Kincaid."
 // NEVER: "Wes"; a question from her; the phrase; the Sunday word; "Good."; him naming the difference; a call back; Ruth Ann discussed;
 // the roof girl's name. Flags: sevenCorrect, s4e11RoofCall. Stats: calls.count +1 (-> 91).
 PART('usual', {
@@ -11,7 +11,7 @@ PART('usual', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "He had sat down on the top step of Lambda Nu’s porch, beside the glider with the tape on its arm. It was on the way, and he was not ready to be indoors. The house behind him was dark and mostly out. His nose was hot from the lake. His hands still smelled of a gutter." },
+    { t: 'p', text: "He had sat down on the top step of Lambda Nu’s porch, beside the folding chair with the tape across its back. It was on the way, and he was not ready to be indoors. The house behind him was dark and mostly out. His nose was red from a day of wind on the lake. His hands still smelled of a gutter." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sun 12:05 AM' }
     ] },
@@ -35,15 +35,16 @@ PART('usual', {
     ] },
     { t: 'p', text: "“That’s seven for seven this week,” he said. He had not known he was going to say it." },
     { t: 'p', text: "“Seven. Correct.”" },
-    { t: 'p', text: "She said it as she would have confirmed a figure in a column. He had counted them on the walk up Jordan. There had been seven calls since a kiss by a bike rack. Every one of them had been hers to place, and she had not missed one. *Correct* was the word for all of them. She had been kind every day. She had told him to eat. She had taken the Saab on a Thursday. She had said her roommate’s name once, level." },
-    { t: 'p', text: "And she had not said *Wes* since Sunday. She had not filed an Item since Tuesday. Not once this week had she let a call run until one of them was laughing too hard to finish." },
+    { t: 'p', text: "She said it as she would have confirmed a figure in a column. He had counted them on the walk up Jordan: seven calls this week, every one of them hers to place, and she had not missed one. *Correct* was the word for all of them." },
+    { t: 'p', text: "And she had not said *Wes* since Sunday. Not once this week had she let a call run on until one of them forgot the hour." },
     { t: 'p', text: "“Finals begin Monday,” she said. “The desk will keep shorter hours.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Not no hours, Kincaid.”" },
     { t: 'p', text: "It was the nearest thing to the old voice he had heard in a week. It was over before he could answer it." },
     { t: 'p', text: "“Good night.”" },
     { t: 'p', text: "Six minutes. He put the phone away and stayed where he was, under her name on a strip of tape. Across the street a suspended house had every light on." },
-    { t: 'p', text: "By any count he knew how to keep, it had been a good week." }
+    { t: 'p', text: "By any count he knew how to keep, it had been a good week." },
+    { t: 'p', text: "He had read her one way since Thursday. Sitting under the tape, he read her the other. A person who was upset said so, sooner or later, to somebody. She had said nothing. She had been kind every day and correct every night and had not asked him for a single thing. From the step it looked like a woman who had made up her mind: that he was Ruth Ann’s now, the way a thing becomes somebody’s once you stop asking after it, and that the desk would keep its hours and let him go. He did not know that. He knew what it looked like. It hurt in a place he had not planned for." }
   ],
   next: 'pencil'
 });

@@ -1,7 +1,7 @@
 // S4E11 tuesday_notice — "Advance Notice" — TIER-1 (Ruth Ann) — she picks the night — heat 3.
 // Tenth Street to Jordan; the Read Center, the side-door vestibule; then Briscoe 4N-12. Tue Apr 27, 10:22–11:40 PM. Wes, Ruth Ann; Isaiah.
 // The cushion in its bag between them. "I have been entered without inference." She picks WEDNESDAY and tells him in advance (Q10):
-// Mr. Booker asked on Monday (Indianapolis, his sister's concert, back Thursday noon; the ceiling); "so that you may put things away";
+// Mr. Booker asked on Monday (Indianapolis, his church's choir concert, back Thursday noon; the ceiling); "so that you may put things away";
 // she has TOLD Caroline ("Thank you for telling me."; the hairbrush; "a great many strokes"). Q1 relief, shown differently: the one
 // person he would have had to manage has been told by her, in a sentence. The vestibule: "This is not a bench."; her kiss, then
 // his; "That one was not for information." Isaiah 11:40: "Don't narrate. Change the sheets."; the tape *sheets.* on Wes's lamp.
@@ -21,7 +21,7 @@ PART('tuesday_notice', {
     { t: 'p', text: "“I saw. With a ruler. I thought that was handsome of him.”" },
     { t: 'p', text: "She walked on the curb side and he let her, since she had taken it before he could." },
     { t: 'p', text: "At the corner of Jordan she stopped under the light, though they had the signal, and turned to face him with the bag hanging square in front of her in both hands. It was the voice she used for a care plan." },
-    { t: 'p', text: "“I asked Mr. Booker on Monday whether he would be in his room on Wednesday night. He said that he would be in Indianapolis, for his sister’s concert, and would not be back until Thursday noon. Then he looked at the ceiling for some time.”" },
+    { t: 'p', text: "“I asked Mr. Booker on Monday whether he would be in his room on Wednesday night. He said that he would be in Indianapolis, for his church’s choir concert, and would not be back until Thursday noon. Then he looked at the ceiling for some time.”" },
     { t: 'p', text: "“You asked Isaiah.”" },
     { t: 'p', text: "“It is his room also. I would not arrange a thing in a man’s room behind him.” She went on at the same pace. “I would like to come to your room tomorrow at ten. I am telling you tonight so that you may put things away. I do not know what things. I assume that there are things.”" },
     { t: 'p', text: "The signal changed against them, and changed back. Nobody had ever given him twenty-four hours and a reason." },
@@ -29,7 +29,6 @@ PART('tuesday_notice', {
     { t: 'p', text: "It came out of him like a man who was glad, because he was." },
     { t: 'set', fx: { flag: { raNotice: true, isaiahAway: true } } },
     { t: 'p', text: "“There is one thing more, and then I have finished. I have told Caroline that I will be late tomorrow, and where I will be. I did not ask her whether I might. I told her, as I told her on Saturday. She said, ‘Thank you for telling me.’”" },
-    { t: 'p', text: "A half second." },
     { t: 'p', text: "“She was brushing her hair. She did not stop brushing it. I thought that was a good sign, and then I thought it was a great many strokes.”" },
     { t: 'set', fx: { flag: { raToldCaroline2: true } } },
     { t: 'p', text: "She looked at that for a moment, on the pavement between them, as at a figure that had come out one off. Then she turned and crossed, and he crossed with her." },

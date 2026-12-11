@@ -26,7 +26,7 @@ PART('session_fifteen', {
     { t: 'p', text: "“Arrivals,” he said, to the ledger. “Member Kincaid and Member Yoder, non-voting. Simultaneously. First instance in fifteen sessions. Prior frequency, zero.” The pencil moved. “Entered without inference.”" },
     { t: 'p', text: "He laid a ruler under the line, and drew a second line under it, and put the ruler away." },
     { t: 'p', text: "“The chair observes that a first instance is not a series.”" },
-    { t: 'p', text: "It was the kindest thing he could have done. Wes saw that it was, and saw that Lincoln had worked it out in advance, possibly on paper. Ruth Ann stood at the end of the table with the cushion against her chest." },
+    { t: 'p', text: "Wes saw that Lincoln had worked it out in advance, possibly on paper. Ruth Ann stood at the end of the table with the cushion against her chest." },
     { t: 'p', text: "“Thank you, Mr. Zhou,” she said. “I had wondered how it would be written.”" },
     { t: 'set', fx: { flag: { session15: true, raStatEvent: true } } },
     { t: 'p', text: "Caroline was there first. She was at her own place on the far side, with the Hobsbawm open and a legal pad squared beside it and her pen across the pad. She had watched them come up the stair. It was the stair where, two weeks ago, Ruth Ann had stood and watched Caroline’s face while Caroline watched his." },
@@ -36,7 +36,7 @@ PART('session_fifteen', {
     { t: 'p', text: "Ruth Ann went round the table and set her cushion on the chair at Lincoln’s left, where she had sat for three Tuesdays, and sat on it, and opened the pharmacology to her ribbon. She did not look at Caroline. She was finding her place. Wes took his own chair, at the corner, where it always was. Nothing at the table had moved an inch." },
     { t: 'p', text: "His phone had buzzed on the stair. He looked at it under the table as he sat." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'OWEN RENNER', items: [
-      { from: 'owen', text: "said it. me. cole's tomorrow.", time: '4:52 PM' }
+      { from: 'owen', text: "said it. me. cole's tomorrow.", time: '7:54 PM' }
     ] },
     { t: 'set', fx: { flag: { owenSpoke: true, hearingHeld: true } } },
     { t: 'if', cond: "(s['case.owen'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'case.owen': 1 } } } ] },
@@ -94,15 +94,15 @@ PART('session_fifteen', {
     { t: 'p', text: "“It’ll be minuted,” Wes said." },
     { t: 'p', text: "“By whom?” said Lincoln. “I would be the candidate.”" },
     { t: 'p', text: "Ruth Ann made a sound into the pharmacology. It was nearly a laugh, and it came half a second late, after the rest of them had heard it too." },
-    { t: 'p', text: "“And the last.” Lincoln looked out the dark window for a moment, at nothing, at the lights on Tenth. “Mr. Renner stood up today in a room with a Dean in it and spoke for himself. I had it from the third floor at five. Nobody typed him.” He looked back at the ledger. “I should like to stand in a line with a man like that. The chair observes for the record that it has not said yes.”" },
+    { t: 'p', text: "“And the last.” Lincoln looked out the dark window for a moment, at nothing, at the lights on Tenth. “Mr. Renner stood up today in a room with a Dean in it and spoke for himself. I had it from the third floor at five.” He looked back at the ledger. “I should like to stand in a line with a man like that. The chair observes for the record that it has not said yes.”" },
     { t: 'p', text: "He wrote one more line, and read it out." },
     { t: 'p', text: "“The item is removed from the table and referred to the fall.” He capped the pen. “That is a different drawer.”" },
-    { t: 'p', text: "Caroline did not look up from her book. But the old warmth got out through the one crack it was allowed this week, and he heard it get out." },
+    { t: 'p', text: "Caroline did not look up from her book." },
     { t: 'p', text: "“The Ambassador thinks,” she said, “that the candidate has just written his own bid.”" },
     { t: 'p', text: "Lincoln’s ears went faintly red. He did not enter it." },
     { t: 'if', cond: "(s['lincoln.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'lincoln.bond': 1 } } } ] },
     { t: 'p', text: "From the inside pocket of his blazer he took an envelope, square and white, addressed in block capitals: ***J. R. KINCAID, M.D. — INSTALLMENT 3 OF 15.*** He laid it in front of Wes with two fingers, as he might have laid down a trump." },
-    { t: 'p', text: "“Forty dollars. Due the first of May, which is Saturday. You will see your uncle on Saturday. He is a Kincaid; the note is payable to Dr. Kincaid; I have checked, and your uncle is not a doctor. You will see your father in eleven days. The chair requires a courier and a receipt.”" },
+    { t: 'p', text: "“Forty dollars. Due the first of May, which is Saturday. The note is payable to Dr. Kincaid; the chair has checked that no other Kincaid in your line is a doctor, in case the courier is tempted. You will see your father in eleven days. The chair requires a courier and a receipt.”" },
     { t: 'choice', id: 's4e11m7_courier', style: 'dialogue', prompt: "*INSTALLMENT 3 OF 15.*", options: [
       { tag: 'Accept', text: "“The courier accepts.”",
         fx: { flag: { installment3: 'accepts' }, log: "Tue Apr 27, Wells. Lincoln gave me installment three for Dad. The courier accepted." },
@@ -114,7 +114,7 @@ PART('session_fifteen', {
         fx: { flag: { installment3: 'commencement' }, log: "Tue Apr 27, Wells. Lincoln gave me installment three for Dad. I told him to hand it over himself at commencement, and carried it anyway." },
         blocks: [
           { t: 'p', text: "“Hand it to him yourself at commencement.”" },
-          { t: 'p', text: "“Commencement is for persons who are commencing,” Lincoln said, shocked. “On the eighth of May I will be in a statistics final, and then I will be in a lavatory. Neither is a place to collect a debt. Even in Wenzhou. Especially in Wenzhou.” He pushed the envelope one inch further across the table. “The courier is required.”" },
+          { t: 'p', text: "“Commencement is for persons who are commencing,” Lincoln said, shocked. “On the seventh of May I will be in a statistics final, and on the eighth I will be in a lavatory. Neither is a place to collect a debt. Even in Wenzhou. Especially in Wenzhou.” He pushed the envelope one inch further across the table. “The courier is required.”" },
           { t: 'p', text: "Wes took it." }
         ] }
     ] },

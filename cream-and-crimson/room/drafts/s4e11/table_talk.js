@@ -2,7 +2,7 @@
 // Mon Apr 26, 6:40–6:44 PM. Caroline, Bernie; Hadley and a sophomore (unnamed). Camera only; no interior for anyone.
 // Caroline at the sideboard pouring tea; Hadley's table passes "backup boyfriend" (the Tau said it on the Ed steps; "And now he's got
 // Yoder."). The tea does not waver; the pot squared on the trivet. Hadley sees her; Caroline, warmly: "Hadley. Is that the vinaigrette?
-// I couldn't find it." (feeds `correct`'s "A remark about salad dressing."). Bernie does NOT say "Huh."
+// I couldn't find it." (feeds `correct`'s put-back sentence). Bernie does NOT say "Huh."
 // NEVER: a line from Caroline about it; her leaving; a hand to her face; Bernie comforting; Hadley cruel; any thought; Reid.
 // Flags: backupReachedCaroline. Stats: none.
 PART('table_talk', {
@@ -24,7 +24,7 @@ PART('table_talk', {
     { t: 'p', text: "The stream of tea did not waver." },
     { t: 'p', text: "The cup filled to exactly where Caroline filled a cup, a finger’s width below the gilt. She set the pot down on its trivet. She squared the trivet to the edge of the sideboard, and then she squared the pot on the trivet, and took her fingers away. Her face was the composed one. It had been the composed one before the sentence started." },
     { t: 'p', text: "She turned round with the cup and saucer." },
-    { t: 'p', text: "Hadley saw her, and went the color of the tablecloth." },
+    { t: 'p', text: "Hadley saw her, and stopped chewing." },
     { t: 'p', text: "“Hadley,” Caroline said at once, warmly. “Is that the vinaigrette? I couldn’t find it.”" },
     { t: 'p', text: "It was handed up to her, a little fast, in its cut-glass cruet. “Thank you,” said Caroline, and smiled, and carried it with the tea to her own table. She sat down. She asked the girl beside her how the accounting exam had gone, and listened to the answer with her whole attention, and did not use the vinaigrette." },
     { t: 'p', text: "Hadley looked at her plate. The sophomore looked at Hadley." },
