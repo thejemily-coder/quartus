@@ -6,7 +6,7 @@
 // "So far I am not able. I should like you to notice that I did not say never."; "That one is not mine alone to spend." Nothing
 // sealed. BEAT 6: Ruth Ann told her Saturday morning, between two boxes; she has known all week; she will not ask what it means for
 // him; she pays the porch's debt (why she held the door shut: "I was being decent. I have seldom been so miserable in a good cause.").
-// He owns #94 (the first word of it; he let her fill the quiet) and that he had it backwards for thirteen days. trust +1.
+// He owns #94 (the first word of it; he let her fill the quiet) and that he read it right for thirteen days except the last line (she might stop paying). trust +1.
 // BEAT 7: c8 s5e01c8_alone (honest_hurt | quiet | steady) sets s5TalkRegister; every option: it hurts; he will not sit alone; he is
 // not moving on; what he said on the step is as true here. TOUCH #15: her hand over his on the rail. "I have not the standing to
 // ask, and I find I have not the stomach to hear. Do not tell me names." He promises. jealous +1. He does not ask about Reid.
@@ -85,13 +85,13 @@ PART('what_it_costs', {
     { t: 'p', text: "“I did. It was not a strong item.”" },
     { t: 'p', text: "“On the step I told you about a lie. That one wasn’t a lie. It was just me not saying it. I’m telling you it’s the same family.”" },
     { t: 'p', text: "“Why did you not say it?”" },
-    { t: 'p', text: "“Because I had it backwards.” He had not said this part to anybody. Tack had got the edge of it, on a fuel dock. “You said *noted.* Then you were correct with me, for thirteen days, and I read it straight. I thought you’d looked at the whole thing and decided to let me go. Nicely. I thought the porch was you doing it nicely. I sat there till six in the morning thinking that was the goodbye, and it was a good one. I nearly thanked you for it. Twice. It got as far as my teeth.”" },
+    { t: 'p', text: "“Because I thought I had it right.” He had not said this part to anybody. Tack had got the edge of it, on a fuel dock. “You said *noted.* Then you were correct with me, for thirteen days, and I could see what it cost you. I’m not blind. I could see it hurt. I thought you’d looked at the whole thing anyway and decided to let me go, because it was the decent thing, and that you were going to keep on deciding it. I thought the porch was you doing it nicely. I sat there till six in the morning thinking that was the goodbye, and it was a good one. I nearly thanked you for it. Twice. It got as far as my teeth.”" },
     { t: 'p', text: "She had turned on the bench. She was looking at him with her whole attention. It was not the look she had for a thing she had expected." },
-    { t: 'p', text: "“You thought that I did not mind.”" },
-    { t: 'p', text: "“I thought you were fine.”" },
-    { t: 'p', text: "“It was the worst acting of my life,” said Caroline, “and you believed it.”" },
-    { t: 'p', text: "“You’re very good at it.”" },
-    { t: 'p', text: "“I know. That is the trouble with me.” She said it without any pity for herself. She said it as she had once told him, on a porch, what she would be good at. “Thank you for the Wednesday. I had wondered what it was that I heard. I shall stop wondering.”" },
+    { t: 'p', text: "“You thought that I minded. And had decided anyway.”" },
+    { t: 'p', text: "“I thought it was costing you a great deal. I thought you’d decided it was worth paying.”" },
+    { t: 'p', text: "“It was,” said Caroline. “For thirteen days. You read every line of it but the last.”" },
+    { t: 'p', text: "“I didn’t know there was a last one.”" },
+    { t: 'p', text: "“Nor did I, for most of them.” She said it without any pity for herself. She said it as she had once told him, on a porch, what she would be good at. “Thank you for the Wednesday. I had wondered what it was that I heard. I shall stop wondering.”" },
     { t: 'set', fx: { stat: { 'caroline.trust': 1 } } },
     { t: 'card', kind: 'time', text: "8:30 PM" },
     { t: 'p', text: "They walked back the way they had come. The lamps on the bridge had not come on, and the sun was down in the trees past the far bank. The river had gone the color of the sky, and the whole length of it was orange and moving. There was nobody else on the bridge now. In the middle, where he had stopped before, he stopped again and put his hands on the rail. The iron was still warm." },

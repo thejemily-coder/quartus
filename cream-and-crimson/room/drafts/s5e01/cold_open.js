@@ -47,7 +47,7 @@ PART('cold_open', {
     { t: 'p', text: "She did not look back. He could tell that she was making herself not. It was in how straight she held her head getting in." },
     { t: 'p', text: "He sat on the step." },
     { t: 'p', text: "He was nineteen years old and he had not slept, and the street had its colors. The grass was green. A recycling bin at the curb was a blue he had never noticed. The copper had gone to plain gold and was coming down the front of the house across the way, a board at a time. He watched it do a whole window." },
-    { t: 'p', text: "He had been wrong for thirteen days, about all of it, in the one direction he had never thought to check." },
+    { t: 'p', text: "For thirteen days he had read every line of it right: what it was costing her, and that it hurt, and that she was paying it anyway. He had never thought to check whether she might stop." },
     { t: 'p', text: "And nothing had been promised. She had said so, in as many words, before she said anything else. He noticed that as you notice from behind the plate that it may rain in the seventh. He could not make himself care about the seventh." },
     { t: 'p', text: "He looked down to see what time it was, and the Hamilton told him, and that was when he remembered it. He wound it at night. Twenty turns, every night, wherever he was. Last night at the hour he had been on this porch learning what a key opened, and after that he had been sitting up straight, and the hour had gone by with a good many other things. He had missed one. The second hand was still going round. It had till about noon." },
     { t: 'choice', id: 's5e01m1_watch', style: 'action', prompt: "*The Hamilton. Nine hours late.*", options: [

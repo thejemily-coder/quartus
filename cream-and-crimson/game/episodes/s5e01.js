@@ -686,7 +686,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had been wrong for thirteen days, about all of it, in the one direction he had never thought to check."
+     "text": "For thirteen days he had read every line of it right: what it was costing her, and that it hurt, and that she was paying it anyway. He had never thought to check whether she might stop."
     },
     {
      "t": "p",
@@ -5966,7 +5966,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Because I had it backwards.” He had not said this part to anybody. Tack had got the edge of it, on a fuel dock. “You said *noted.* Then you were correct with me, for thirteen days, and I read it straight. I thought you’d looked at the whole thing and decided to let me go. Nicely. I thought the porch was you doing it nicely. I sat there till six in the morning thinking that was the goodbye, and it was a good one. I nearly thanked you for it. Twice. It got as far as my teeth.”"
+     "text": "“Because I thought I had it right.” He had not said this part to anybody. Tack had got the edge of it, on a fuel dock. “You said *noted.* Then you were correct with me, for thirteen days, and I could see what it cost you. I’m not blind. I could see it hurt. I thought you’d looked at the whole thing anyway and decided to let me go, because it was the decent thing, and that you were going to keep on deciding it. I thought the porch was you doing it nicely. I sat there till six in the morning thinking that was the goodbye, and it was a good one. I nearly thanked you for it. Twice. It got as far as my teeth.”"
     },
     {
      "t": "p",
@@ -5974,23 +5974,23 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“You thought that I did not mind.”"
+     "text": "“You thought that I minded. And had decided anyway.”"
     },
     {
      "t": "p",
-     "text": "“I thought you were fine.”"
+     "text": "“I thought it was costing you a great deal. I thought you’d decided it was worth paying.”"
     },
     {
      "t": "p",
-     "text": "“It was the worst acting of my life,” said Caroline, “and you believed it.”"
+     "text": "“It was,” said Caroline. “For thirteen days. You read every line of it but the last.”"
     },
     {
      "t": "p",
-     "text": "“You’re very good at it.”"
+     "text": "“I didn’t know there was a last one.”"
     },
     {
      "t": "p",
-     "text": "“I know. That is the trouble with me.” She said it without any pity for herself. She said it as she had once told him, on a porch, what she would be good at. “Thank you for the Wednesday. I had wondered what it was that I heard. I shall stop wondering.”"
+     "text": "“Nor did I, for most of them.” She said it without any pity for herself. She said it as she had once told him, on a porch, what she would be good at. “Thank you for the Wednesday. I had wondered what it was that I heard. I shall stop wondering.”"
     },
     {
      "t": "set",
