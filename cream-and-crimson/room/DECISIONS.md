@@ -2058,3 +2058,9 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - **Caroline turns the argument into sex** until Wes finally agrees (graphic, character-driven; both 18+; the secret era's fiery register).
   - **Afterward they BRAINSTORM how to end it** (the first of the creative, deliberate exits; darkly comic; it must not land on Caroline in her own house). Natalie remains a person the game sees.
   - Sequence then continues: Natalie's engineered exit -> Reid sees Wes single -> Reid supplies girl #2 of S7.
+- **REID'S GIRL: THE FIRST DATE (user; S7; GIST, NOT VERBATIM: stick to voices and characters):**
+  - When Wes agrees to the date Reid sets up, Caroline brings it up THAT NIGHT, immediately, as soon as they are alone or have semi-privacy, and lays out the problem. Gist: "What the hell are you doing? You can't date someone who knows Reid better than either one of us. The moment she suspects something, she's going to tell him."
+  - Wes realizes she's right, but DEMANDS to know what he should have done that wouldn't make Reid suspicious.
+  - She knows he's right too, so she snaps back. Gist: "Maybe, if you could keep it in your pants for more than five minutes, people wouldn't offer you women like hors d'oeuvres and find it suspicious for you to decline."
+  - After a few minutes. Gist: "Just be bad at it. Don't let it turn into anything."
+  - **The date:** Wes tries to be bad at it for a few minutes, but she is SWEET and he starts feeling awful, so he STARTS OVER, and they unfortunately HIT IT OFF. She doesn't sleep with him that night, but she wants a SECOND DATE, which thoroughly annoys Caroline that night. (Darkly comic; she is still a person the game sees: her side of the date in a cutaway.)
