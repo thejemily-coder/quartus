@@ -859,7 +859,7 @@ Most ledger corrections below are **branch contamination**: lines from non-canon
 
 ### S3E10
 - **Text errata:**
-  - **TE-1:** the call spot is **the third step of the four-five flight** on Briscoe's north stair. desk_open and midnight say "between three and four"; change both.
+  - **TE-1 (RULED after the review):** the call spot is **the first stair above the fourth-floor landing** (flight toward five), the penny against its riser (S2E03, S4E03). S3E10 cold_open was corrected from "third step".
   - **TE-2:** in hannah_tree the Morrow is a "paperback with a green spine". It is the 1935 Morrow **hardback**, blue cloth gone gray (Wes's paperback Caulaincourt went to Immy Dec 17). Fix the page.
   - **TE-3:** Wes's "Mr. Jenkins has no dignity left" contradicts Hannah. Change to "kept his dignity".
   - **TE-4:** on Mar 8 Caroline hears the radiator-bleed lesson as new, but she heard it on Mar 5. Change to "The desk has it, as it had it before."
