@@ -1,7 +1,7 @@
 // S4E11 seventeenth — "In Order" — SET PIECE — the IUPD interview. Briscoe 4N-12; the desk; the IUPD station on Seventeenth.
 // Mon Apr 26, 8:50 AM–12:05 PM. Wes; Isaiah; Dani (no lines); the detective† (unnamed; reading glasses on a cord); Tack (on m2 yes).
 // Isaiah works it out from the tie and the card: "Give him the fact. And then stop talkin'. You narrate when you're scared." (NOT "Don't
-// narrate": that bit is tuesday_notice's). Simone named in his line only. Sully 73 by text (5:15). Dani: one look, no word (daiLook).
+// narrate": that bit is tuesday_notice's). Simone named in his line only. Sully 73 by text (5:15). Dani: one look, no word (daniLook).
 // The detective: recorder named aloud; "You're not under arrest." October first, briefly (Oct 8; the Dean's tomorrow).
 // c3 s4e11c3_truth (order | hit | cole): the truth on all, EXACT TO S1E09 stairs_b (canon): Cole Mahler walked up by Hutch and Pratt;
 // Strickland's hand on his neck; "Bow to the man, Mahler."; Wes in the doorway took the Hamilton off and pocketed it (aired: "It is
@@ -32,11 +32,9 @@ PART('seventeenth', {
     { t: 'p', text: "He had not been one of the people told. Wes had not decided that. Isaiah had just been at the SRSC, and then asleep. He worked it out now from a tie and a card in about as long as it took to tie the right shoe." },
     { t: 'p', text: "“Give him the fact,” Isaiah said." },
     { t: 'p', text: "Wes looked at him in the mirror." },
-    { t: 'p', text: "“And then stop talkin’. You narrate when you’re scared.” He stood up and got his bag on his shoulder. “You did it to Coach in January. Coach asked you what time it was and you told him about your whole morning.”" },
-    { t: 'p', text: "“It was a long morning.”" },
-    { t: 'p', text: "“It was eleven-fifteen. That’s the whole answer.” At the door he stopped with his hand on the frame. “Banneker’s tonight. Simone’s drivin’. She honks at five-thirty whether a man’s ready or not. Come if you ain’t in jail.”" },
-    { t: 'p', text: "The door shut. Wes got the knot right on the fourth try, and put the card in his shirt pocket, and went down." },
-    { t: 'p', text: "Dani was on the desk. She had the nine-to-one on Mondays. She had handed him that card across this same counter two weeks ago and told him not to make that face. She looked up as he came off the stairs. She looked at the tie. She looked at the clock over the mailboxes, which said four minutes past nine. Then she looked back down at her binder and turned a page." },
+    { t: 'p', text: "“And then stop talkin’. You narrate when you’re scared.” He stood up and got his bag on his shoulder. “You did it in the Accord in October. I asked you one thing and got the whole drive.” At the door he stopped with his hand on the frame. “Banneker’s tonight. Simone’s drivin’. She honks at five-thirty whether a man’s ready or not. Come if you ain’t in jail.”" },
+    { t: 'p', text: "The door shut. Wes got the knot right on the fourth try, and put the card in his shirt pocket, and sat on the bed with his hands between his knees for twenty minutes, and went down." },
+    { t: 'p', text: "Dani was on the desk. She had the nine-to-one on Mondays. She had handed him that card across this same counter two weeks ago and told him not to make that face. She looked up as he came off the stairs. She looked at the tie. She looked at the clock over the mailboxes, which said twenty-five to ten. Then she looked back down at her binder and turned a page." },
     { t: 'set', fx: { flag: { daniLook: true } } },
     { t: 'p', text: "She did not say anything. He did not stop. That was the whole of it, and he carried it out the front doors with him like something handed over a counter." },
     { t: 'card', kind: 'time', text: "9:52 AM · SEVENTEENTH STREET" },
@@ -97,7 +95,7 @@ PART('seventeenth', {
     { t: 'p', text: "“Stopped by who.”" },
     { t: 'p', text: "“Somebody who was on the stairs.”" },
     { t: 'p', text: "The detective turned a page back on his pad, looked at something, and turned it forward again. “I’ve got that from another statement. Go on.”" },
-    { t: 'p', text: "So he went on. He walked out of the house. Jimmy Calloway put Strickland in his car and drove him to the hospital. It was thirteen minutes past one. He knew the minute because he had looked at the watch when he put it back on, on the sidewalk, with his hand shaking so that he could not do the buckle." },
+    { t: 'p', text: "So he went on. He walked out of the house and did not go back up the stairs. Jimmy Calloway put Strickland in his car and drove him to the hospital. Wes said it had been a little after one. The detective looked at the other page again and said, “One-thirteen,” and Wes said that sounded right, and it did." },
     { t: 'p', text: "Then he said the sentence. He had made it on the ceiling at a quarter to five, and taken it apart, and put it back together, and he meant every word of it." },
     { t: 'p', text: "“He was doing something he shouldn’t have been. That’s not why it’s all right. It isn’t all right. I’m telling you what order it happened in.”" },
     { t: 'p', text: "Then he stopped talking. Isaiah would have been proud of him. It was the hardest part." },
@@ -149,7 +147,7 @@ PART('seventeenth', {
       { t: 'p', text: "“Straight,” Wes said, across the lot, not loud." },
       { t: 'p', text: "Tack read it off his mouth. He nodded once and pulled out onto Seventeenth, and drove the limit." }
     ] },
-    { t: 'p', text: "There was a blue mailbox at the curb by the bicycle rack. His absentee ballot for the primary had been riding in his bag since last Tuesday, sealed and stamped and addressed to the clerk in Noblesville in his mother’s handwriting, because she had addressed it before she gave it to him. He took it out and put it in the box. It went down with the small tin sound that a vote makes. Isaiah watched him do it and did not ask." },
+    { t: 'p', text: "There was a blue mailbox at the curb by the bicycle rack. His absentee ballot for the primary had been riding in his bag since the Tuesday before last, sealed and stamped and addressed to the county clerk in Noblesville. He took it out and put it in the box. It went down with the small tin sound that a vote makes. Isaiah watched him do it and did not ask." },
     { t: 'set', fx: { flag: { ballotMailed: true } } },
     { t: 'p', text: "At noon he called the house from the sidewalk, as ordered." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'mom', items: [
