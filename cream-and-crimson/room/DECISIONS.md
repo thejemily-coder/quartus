@@ -1993,3 +1993,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S5E01 "COMMENCEMENT" QUESTIONS
 - Q1 (her cover for the Wabash drive, Sat May 15): Nothing; no one asks. Her mother is busy and Reid is in Cincinnati; she simply leaves Lake Forest and drives down. The ease of it unsettles her.
+- Q2 (Ruth Ann tells Caroline, Sat May 8 at Read, Ruth Ann's side): Grateful, then honest. Caroline thanks her and admits something true back (that she'd hoped, or that she's sorry it cost Ruth Ann). The two women leave as something closer to allies.
