@@ -49,15 +49,15 @@ PART('cold_open', {
     { t: 'p', text: "He was nineteen years old and he had not slept, and the street had its colors. The grass was green. A recycling bin at the curb was a blue he had never noticed. The copper had gone to plain gold and was coming down the front of the house across the way, a board at a time. He watched it do a whole window." },
     { t: 'p', text: "He had been wrong for thirteen days, about all of it, in the one direction he had never thought to check." },
     { t: 'p', text: "And nothing had been promised. She had said so, in as many words, before she said anything else. He noticed that as you notice from behind the plate that it may rain in the seventh. He could not make himself care about the seventh." },
-    { t: 'p', text: "He looked down to see what time it was, and the Hamilton told him, and that was when he remembered it. He wound it at night. Twenty turns, every night, wherever he was. Last night at the hour he had been on this porch learning what a key opened, and after that he had been sitting up straight, and the hour had gone by with a good many other things. It was the first winding he had missed since March. The second hand was still going round. It had till about noon." },
+    { t: 'p', text: "He looked down to see what time it was, and the Hamilton told him, and that was when he remembered it. He wound it at night. Twenty turns, every night, wherever he was. Last night at the hour he had been on this porch learning what a key opened, and after that he had been sitting up straight, and the hour had gone by with a good many other things. He had missed one. The second hand was still going round. It had till about noon." },
     { t: 'choice', id: 's5e01m1_watch', style: 'action', prompt: "*The Hamilton. Nine hours late.*", options: [
       { tag: 'Now', text: "Wind it now. Twenty turns, nine hours late.",
-        fx: { flag: { s5e1Watch: 'now' }, log: "Sat May 8, 6:20 AM, the top step. I’d missed the watch for the first time since October. I wound it there, nine hours late." },
+        fx: { flag: { s5e1Watch: 'now' }, log: "Sat May 8, 6:20 AM, the top step. I’d missed winding the watch. I wound it there, nine hours late." },
         blocks: [
           { t: 'p', text: "He took the crown between his thumb and his finger and wound it there, on the step, in the sun. He counted, because he always counted. He got to twenty and felt the spring come up firm against his thumb. It was nine hours late. He did not think his grandfather would have minded the reason." }
         ] },
       { tag: 'Tonight', text: "Leave it. Nights.",
-        fx: { flag: { s5e1Watch: 'tonight' }, log: "Sat May 8, 6:20 AM, the top step. I’d missed the watch for the first time since October. I left it for tonight. Nights." },
+        fx: { flag: { s5e1Watch: 'tonight' }, log: "Sat May 8, 6:20 AM, the top step. I’d missed winding the watch. I left it for tonight. Nights." },
         blocks: [
           { t: 'p', text: "He left it. Nights; that was the rule, and a rule did not move because he had been happy through it. He would wind it tonight in Carmel, in his own room, with the door shut. It would be the first one of the summer. He liked that this one would have a date on it." }
         ] }

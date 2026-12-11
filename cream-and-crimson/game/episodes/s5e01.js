@@ -694,7 +694,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He looked down to see what time it was, and the Hamilton told him, and that was when he remembered it. He wound it at night. Twenty turns, every night, wherever he was. Last night at the hour he had been on this porch learning what a key opened, and after that he had been sitting up straight, and the hour had gone by with a good many other things. It was the first winding he had missed since March. The second hand was still going round. It had till about noon."
+     "text": "He looked down to see what time it was, and the Hamilton told him, and that was when he remembered it. He wound it at night. Twenty turns, every night, wherever he was. Last night at the hour he had been on this porch learning what a key opened, and after that he had been sitting up straight, and the hour had gone by with a good many other things. He had missed one. The second hand was still going round. It had till about noon."
     },
     {
      "t": "choice",
@@ -709,7 +709,7 @@ CC.registerEpisode({
         "flag": {
          "s5e1Watch": "now"
         },
-        "log": "Sat May 8, 6:20 AM, the top step. I’d missed the watch for the first time since October. I wound it there, nine hours late."
+        "log": "Sat May 8, 6:20 AM, the top step. I’d missed winding the watch. I wound it there, nine hours late."
        },
        "blocks": [
         {
@@ -725,7 +725,7 @@ CC.registerEpisode({
         "flag": {
          "s5e1Watch": "tonight"
         },
-        "log": "Sat May 8, 6:20 AM, the top step. I’d missed the watch for the first time since October. I left it for tonight. Nights."
+        "log": "Sat May 8, 6:20 AM, the top step. I’d missed winding the watch. I left it for tonight. Nights."
        },
        "blocks": [
         {
@@ -5723,7 +5723,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had never said it. It had not been said in thirty-odd weeks, at a lunch table or on a telephone or on four late walks. It had not been said on a stair, and it had not been said on a step at first light, when he had said the other thing. There was a rule against asking her. She had written it herself in September, and numbered it. He had kept it so long that it had stopped feeling like a rule and felt like a floor. He had watched her at that table since September. He had watched what her face did when a certain name lit a telephone, and what it did a half second after, when it had been arranged. He had an opinion about that, and he had never said it aloud to anyone."
+     "text": "The first half of it she had said herself. A step in November, one in the morning, a dog asleep between them, and nobody's question: she had owed him one true thing, and she had looked at the street and given it to him unasked. *I’m not happy. That’s the whole item. Please don’t ask me the next one.* He had said he wouldn’t. He hadn’t. It had not been asked in twenty-four weeks, at a lunch table or on a telephone or on four late walks, on a stair, or on a step at first light, when he had said the other thing. There was a rule against it besides. She had written that one herself in September, and numbered it, and he had kept it so long it had stopped feeling like a rule and felt like a floor. But he had watched her at that table since September. He had watched what her face did when a certain name lit a telephone, and what it did a half second after, when it had been arranged. He knew what the next one was. He had an answer to it, his own, and he had never said it aloud to anyone."
     },
     {
      "t": "p",
@@ -5745,45 +5745,41 @@ CC.registerEpisode({
      "t": "choice",
      "id": "s5e01c7_reid",
      "style": "dialogue",
-     "prompt": "*The middle of the bridge. Thirty-odd weeks.*",
+     "prompt": "*The middle of the bridge. The next one.*",
      "options": [
       {
        "tag": "Gentle",
-       "text": "“I think you’re unhappy. With him. I’ve thought it since October.”",
+       "text": "“You told me in November you weren’t happy. I think it’s him.”",
        "fx": {
         "flag": {
          "s5e1ReidReading": "gentle"
         },
-        "log": "Sat May 15, the bridge. I told her I think she’s unhappy with him, that I’ve thought it since October, and that I never had the standing to say it."
+        "log": "Sat May 15, the bridge. In November she told me she wasn’t happy. I told her I think it’s him, and that I never had the standing to say so."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "“I think you’re unhappy,” he said. “With him.”"
+         "text": "“You told me on a step in November that you weren’t happy,” he said. “You asked me not to ask the next one, and I haven’t. I’m not asking it now.” He kept his voice down, as you do with something asleep. “I think it’s him.”"
         },
         {
          "t": "p",
-         "text": "He kept his voice down, as you do with something asleep."
-        },
-        {
-         "t": "p",
-         "text": "“I’ve thought it since October. I didn’t have the standing to say it. I’m not sure I’ve got it now. But you said we weren’t doing that anymore, the two of us, and I’ve been doing that one the longest.”"
+         "text": "“I didn’t have the standing to say that. I’m not sure I’ve got it now. But you said we weren’t doing that anymore, the two of us, and I’ve been doing that one the longest.”"
         }
        ]
       },
       {
        "tag": "Plain",
-       "text": "“I think you’re unhappy with him.”",
+       "text": "“I think it’s him.”",
        "fx": {
         "flag": {
          "s5e1ReidReading": "plain"
         },
-        "log": "Sat May 15, the bridge. I told her I think she’s unhappy with him. That sentence, and nothing after it."
+        "log": "Sat May 15, the bridge. She told me in November she wasn’t happy. I told her I think it’s him. That sentence, and nothing after it."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "“I think you’re unhappy with him.”"
+         "text": "“What you told me in November,” he said. “I think it’s him.”"
         },
         {
          "t": "p",
@@ -5793,17 +5789,17 @@ CC.registerEpisode({
       },
       {
        "tag": "Rule four",
-       "text": "“Rule four says I don’t ask. I’m not asking. I’m telling you what I think.”",
+       "text": "“I’m not asking the next one. I’m telling you what I think.”",
        "fx": {
         "flag": {
          "s5e1ReidReading": "rule4"
         },
-        "log": "Sat May 15, the bridge. I told her rule four says I don’t ask, and I wasn’t asking. I was telling her what I think: that she’s unhappy with him."
+        "log": "Sat May 15, the bridge. I told her I wasn’t asking the next one, by her rule or mine. I was telling her what I think: that it’s him."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "“Rule four says I don’t ask,” he said. “I’m not asking. I’m telling you what I think, and you don’t have to do anything with it.”"
+         "text": "“You asked me in November not to ask the next one,” he said. “And rule four says I don’t. I’m not asking. I’m telling you what I think, and you don’t have to do anything with it.”"
         },
         {
          "t": "p",
@@ -5811,15 +5807,15 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“I think you’re unhappy with him.”"
+         "text": "“I think it’s him.”"
         }
        ]
       },
       {
        "tag": "Ask",
-       "text": "“Are you happy with him?”",
+       "text": "“Is it him?”",
        "cond": "false",
-       "lockedHint": "Rule four."
+       "lockedHint": "The next one. Rule four."
       }
      ]
     },
@@ -5829,7 +5825,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did not say *no.* He had been braced for it. He knew what a room sounded like when she said no in it. She did not laugh it off, and she did not go behind the desk; there was no desk on the bridge to go behind. She did not say *yes* either. She turned away from him and put both hands on the rail, with the coat between her arms. She looked down the river to where it went round a bend into trees."
+     "text": "She did not say *no.* He had been braced for it. He knew what a room sounded like when she said no in it. She did not tell him she was happy after all; she had set the other thing down on a step in November, and she was not a person who went back for a true thing once it was set down. She did not laugh it off, and she did not go behind the desk; there was no desk on the bridge to go behind. She did not say *yes* either. She turned away from him and put both hands on the rail, with the coat between her arms. She looked down the river to where it went round a bend into trees."
     },
     {
      "t": "p",
@@ -5881,11 +5877,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“You haven’t said I’m right.”"
+     "text": "“You haven’t said it’s him.”"
     },
     {
      "t": "p",
-     "text": "“No. I have told you that there is an answer, and that I cannot afford it. That is every true thing I have on the subject. I should have liked to bring you more.” She took her hands off the rail and looked at the rust on them. “Come and look at this courthouse. I am told it has a hundred columns, and I do not believe it.”"
+     "text": "“No. I told you in November that I was not happy, and I have not taken it back. I have told you now that there is an answer to the next one, and that I cannot afford it. That is every true thing I have on the subject. I should have liked to bring you more.” She took her hands off the rail and looked at the rust on them. “Come and look at this courthouse. I am told it has a hundred columns, and I do not believe it.”"
     },
     {
      "t": "card",
@@ -7429,7 +7425,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I think she’s unhappy. I told her so. What she said back is hers.”"
+     "text": "“I told her what I think about him. Out loud, for once. What she said back is hers.”"
     },
     {
      "t": "p",

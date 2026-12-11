@@ -1,7 +1,8 @@
 // S5E01 what_it_costs — "Rule Four" — TIER-1 (Wes/Caroline). THE TALK, part two (bible 4.1 beats 5-7).
 // Sat May 15, 5:40-8:55 PM, Tapawingo Park, the John T. Myers pedestrian bridge, the courthouse square in Lafayette and back.
 // Heat 3. BEAT 5: mid-bridge, "Caroline." (his S5 #2) and the thing never said: c7 s5e01c7_reid (gentle | plain | rule4; greyed: the
-// question, "Rule four."). She neither denies nor confirms; an honest answer exists, it would cost a great deal and not only her;
+// question, "Rule four."). She told him on the S1E10 porch, unasked, "I'm not happy" (DECISIONS correction); what is new is
+// that he names the next one: Reid. She cannot deny the unhappiness and does not take it back; she does not confirm the Reid part; an honest answer exists, it would cost a great deal and not only her;
 // "So far I am not able. I should like you to notice that I did not say never."; "That one is not mine alone to spend." Nothing
 // sealed. BEAT 6: Ruth Ann told her Saturday morning, between two boxes; she has known all week; she will not ask what it means for
 // him; she pays the porch's debt (why she held the door shut: "I was being decent. I have seldom been so miserable in a good cause.").
@@ -21,36 +22,35 @@ PART('what_it_costs', {
     { t: 'p', text: "The bridge was for walking on. It had carried a road once, and the cars had been taken off it. It was wide and flat, with iron lamps down both sides and benches that nobody was using. It went over the river to Lafayette, and on the far bank a courthouse dome stood up out of the roofs like something on a cake. They went up onto it side by side. She had the coat over her arm again and the bag on her shoulder. There were two feet of planking between them, and she kept it there as she had kept it on the step." },
     { t: 'p', text: "The river went by underneath, slowly, the color of a paper bag. He looked at it through the rail as they went. He had not answered her. It was still in his chest, where she had put it, and it had not got any lighter for being walked." },
     { t: 'p', text: "There was another thing under it. It had been there a great deal longer than an afternoon." },
-    { t: 'p', text: "He had never said it. It had not been said in thirty-odd weeks, at a lunch table or on a telephone or on four late walks. It had not been said on a stair, and it had not been said on a step at first light, when he had said the other thing. There was a rule against asking her. She had written it herself in September, and numbered it. He had kept it so long that it had stopped feeling like a rule and felt like a floor. He had watched her at that table since September. He had watched what her face did when a certain name lit a telephone, and what it did a half second after, when it had been arranged. He had an opinion about that, and he had never said it aloud to anyone." },
+    { t: 'p', text: "The first half of it she had said herself. A step in November, one in the morning, a dog asleep between them, and nobody's question: she had owed him one true thing, and she had looked at the street and given it to him unasked. *I’m not happy. That’s the whole item. Please don’t ask me the next one.* He had said he wouldn’t. He hadn’t. It had not been asked in twenty-four weeks, at a lunch table or on a telephone or on four late walks, on a stair, or on a step at first light, when he had said the other thing. There was a rule against it besides. She had written that one herself in September, and numbered it, and he had kept it so long it had stopped feeling like a rule and felt like a floor. But he had watched her at that table since September. He had watched what her face did when a certain name lit a telephone, and what it did a half second after, when it had been arranged. He knew what the next one was. He had an answer to it, his own, and he had never said it aloud to anyone." },
     { t: 'p', text: "She had said, an hour ago, *not when it is the two of us.*" },
     { t: 'p', text: "He stopped in the middle of the bridge." },
     { t: 'p', text: "She went on two steps before she knew he was not there. He said, “Caroline.”" },
     { t: 'p', text: "She turned at it. He did not use it often, and she knew to the number how often." },
-    { t: 'choice', id: 's5e01c7_reid', style: 'dialogue', prompt: "*The middle of the bridge. Thirty-odd weeks.*", options: [
-      { tag: 'Gentle', text: "“I think you’re unhappy. With him. I’ve thought it since October.”",
-        fx: { flag: { s5e1ReidReading: 'gentle' }, log: "Sat May 15, the bridge. I told her I think she’s unhappy with him, that I’ve thought it since October, and that I never had the standing to say it." },
+    { t: 'choice', id: 's5e01c7_reid', style: 'dialogue', prompt: "*The middle of the bridge. The next one.*", options: [
+      { tag: 'Gentle', text: "“You told me in November you weren’t happy. I think it’s him.”",
+        fx: { flag: { s5e1ReidReading: 'gentle' }, log: "Sat May 15, the bridge. In November she told me she wasn’t happy. I told her I think it’s him, and that I never had the standing to say so." },
         blocks: [
-          { t: 'p', text: "“I think you’re unhappy,” he said. “With him.”" },
-          { t: 'p', text: "He kept his voice down, as you do with something asleep." },
-          { t: 'p', text: "“I’ve thought it since October. I didn’t have the standing to say it. I’m not sure I’ve got it now. But you said we weren’t doing that anymore, the two of us, and I’ve been doing that one the longest.”" }
+          { t: 'p', text: "“You told me on a step in November that you weren’t happy,” he said. “You asked me not to ask the next one, and I haven’t. I’m not asking it now.” He kept his voice down, as you do with something asleep. “I think it’s him.”" },
+          { t: 'p', text: "“I didn’t have the standing to say that. I’m not sure I’ve got it now. But you said we weren’t doing that anymore, the two of us, and I’ve been doing that one the longest.”" }
         ] },
-      { tag: 'Plain', text: "“I think you’re unhappy with him.”",
-        fx: { flag: { s5e1ReidReading: 'plain' }, log: "Sat May 15, the bridge. I told her I think she’s unhappy with him. That sentence, and nothing after it." },
+      { tag: 'Plain', text: "“I think it’s him.”",
+        fx: { flag: { s5e1ReidReading: 'plain' }, log: "Sat May 15, the bridge. She told me in November she wasn’t happy. I told her I think it’s him. That sentence, and nothing after it." },
         blocks: [
-          { t: 'p', text: "“I think you’re unhappy with him.”" },
+          { t: 'p', text: "“What you told me in November,” he said. “I think it’s him.”" },
           { t: 'p', text: "He said that, and he put nothing after it. There were three or four sentences that wanted to come along behind and soften the place where it landed. He kept his teeth shut on all of them." }
         ] },
-      { tag: 'Rule four', text: "“Rule four says I don’t ask. I’m not asking. I’m telling you what I think.”",
-        fx: { flag: { s5e1ReidReading: 'rule4' }, log: "Sat May 15, the bridge. I told her rule four says I don’t ask, and I wasn’t asking. I was telling her what I think: that she’s unhappy with him." },
+      { tag: 'Rule four', text: "“I’m not asking the next one. I’m telling you what I think.”",
+        fx: { flag: { s5e1ReidReading: 'rule4' }, log: "Sat May 15, the bridge. I told her I wasn’t asking the next one, by her rule or mine. I was telling her what I think: that it’s him." },
         blocks: [
-          { t: 'p', text: "“Rule four says I don’t ask,” he said. “I’m not asking. I’m telling you what I think, and you don’t have to do anything with it.”" },
+          { t: 'p', text: "“You asked me in November not to ask the next one,” he said. “And rule four says I don’t. I’m not asking. I’m telling you what I think, and you don’t have to do anything with it.”" },
           { t: 'p', text: "She was very still." },
-          { t: 'p', text: "“I think you’re unhappy with him.”" }
+          { t: 'p', text: "“I think it’s him.”" }
         ] },
-      { tag: 'Ask', text: "“Are you happy with him?”", cond: 'false', lockedHint: "Rule four." }
+      { tag: 'Ask', text: "“Is it him?”", cond: 'false', lockedHint: "The next one. Rule four." }
     ] },
     { t: 'p', text: "She did not say anything." },
-    { t: 'p', text: "She did not say *no.* He had been braced for it. He knew what a room sounded like when she said no in it. She did not laugh it off, and she did not go behind the desk; there was no desk on the bridge to go behind. She did not say *yes* either. She turned away from him and put both hands on the rail, with the coat between her arms. She looked down the river to where it went round a bend into trees." },
+    { t: 'p', text: "She did not say *no.* He had been braced for it. He knew what a room sounded like when she said no in it. She did not tell him she was happy after all; she had set the other thing down on a step in November, and she was not a person who went back for a true thing once it was set down. She did not laugh it off, and she did not go behind the desk; there was no desk on the bridge to go behind. She did not say *yes* either. She turned away from him and put both hands on the rail, with the coat between her arms. She looked down the river to where it went round a bend into trees." },
     { t: 'p', text: "It was a long time. A man went by behind them with a dog. The dog looked at Wes, and the man did not. Wes stood where he was and let it be as long as it was going to be." },
     { t: 'p', text: "“There is an honest answer to that,” she said at last, to the water." },
     { t: 'p', text: "“Okay.”" },
@@ -63,8 +63,8 @@ PART('what_it_costs', {
     { t: 'p', text: "He let it go. He had been letting things of hers go by since August, and today it was not fear that did it." },
     { t: 'p', text: "“You have not denied it,” he said." },
     { t: 'p', text: "“No.”" },
-    { t: 'p', text: "“You haven’t said I’m right.”" },
-    { t: 'p', text: "“No. I have told you that there is an answer, and that I cannot afford it. That is every true thing I have on the subject. I should have liked to bring you more.” She took her hands off the rail and looked at the rust on them. “Come and look at this courthouse. I am told it has a hundred columns, and I do not believe it.”" },
+    { t: 'p', text: "“You haven’t said it’s him.”" },
+    { t: 'p', text: "“No. I told you in November that I was not happy, and I have not taken it back. I have told you now that there is an answer to the next one, and that I cannot afford it. That is every true thing I have on the subject. I should have liked to bring you more.” She took her hands off the rail and looked at the rust on them. “Come and look at this courthouse. I am told it has a hundred columns, and I do not believe it.”" },
     { t: 'card', kind: 'time', text: "7:10 PM" },
     { t: 'p', text: "It had a good many. They did not count them. They walked round the square once, slowly, past a shut bank and a bar with its door propped open and a ball game going inside. She walked on the inside of the sidewalk and he walked on the curb. People went by who had never seen either of them before. He noticed what that did to her shoulders." },
     { t: 'p', text: "On the east side there was a bench facing the dome. She sat down on it. He sat down at the other end. The light had gone long and orange down the street behind them." },

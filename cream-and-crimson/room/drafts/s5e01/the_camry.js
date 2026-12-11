@@ -84,7 +84,7 @@ PART('the_camry', {
     { t: 'p', text: "She pulled one knee up and put her chin on it." },
     { t: 'p', text: "“One question. It’s not a girl question. Is she okay? Up there, where she’s staying?”" },
     { t: 'p', text: "He thought about a picnic table, and about what had been said across it in a low voice between five o’clock and sundown. None of it was his." },
-    { t: 'p', text: "“I think she’s unhappy. I told her so. What she said back is hers.”" },
+    { t: 'p', text: "“I told her what I think about him. Out loud, for once. What she said back is hers.”" },
     { t: 'p', text: "Hannah looked at him for some time." },
     { t: 'p', text: "“That’s the right answer,” she said. “I’m annoyed that it is.”" },
     { t: 'p', text: "“You’re not surprised. By any of it.”" },
