@@ -2051,3 +2051,10 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 7. **Caroline:** Piper is the only girlfriend who never competes with her (the two-finger salute; distance), which unsettles Caroline more than jealousy would.
 8. **Phone:** an iPhone 4 this summer (Mick does fine); log in C24.
 9. **After Wes:** she stays on the row, friendly-ish, never a villain; possibly an ally later.
+- **NATALIE: HOW IT GOES (user; confirms Natalie first in S7):**
+  - **Hookups first.** Wes and Natalie are already hooking up before it is a relationship. For Caroline that stage is annoying but not yet infuriating: she has to listen to the gossip in the house (as she will once the relationship arrives).
+  - **Reid's badgering** is what makes Wes put in the effort to ELEVATE it to a real relationship (the Reid cover). That is the extra dimension to why Caroline is pissed (cf. the S7 spat in CAROLINE ON GIRLFRIENDS #4 AND #5).
+  - **Nearly nightly fights.** Caroline hears about the relationship from Natalie directly, as "her sister" and "his bestie." Within a week or two Caroline wants him to END it. Wes pushes back because of the Reid cover. Caroline insists he find someone else, because she cannot tolerate hearing about what Wes does for another girl for one more day.
+  - **Caroline turns the argument into sex** until Wes finally agrees (graphic, character-driven; both 18+; the secret era's fiery register).
+  - **Afterward they BRAINSTORM how to end it** (the first of the creative, deliberate exits; darkly comic; it must not land on Caroline in her own house). Natalie remains a person the game sees.
+  - Sequence then continues: Natalie's engineered exit -> Reid sees Wes single -> Reid supplies girl #2 of S7.
