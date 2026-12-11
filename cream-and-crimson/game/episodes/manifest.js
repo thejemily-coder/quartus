@@ -43,5 +43,6 @@ CC.manifest([
   { id: 's4e09', season: 4, number: 9, title: 'The Weekend Before', airDate: '2010-04-16', file: 's4e09.js' },
   { id: 's4e10', season: 4, number: 10, title: 'Little Five', airDate: '2010-04-19', file: 's4e10.js' },
   { id: 's4e11', season: 4, number: 11, title: 'Hearing', airDate: '2010-04-25', file: 's4e11.js' },
-  { id: 's4e12', season: 4, number: 12, title: 'Not Yet', airDate: '2010-05-03', file: 's4e12.js' }
+  { id: 's4e12', season: 4, number: 12, title: 'Not Yet', airDate: '2010-05-03', file: 's4e12.js' },
+  { id: 's5e01', season: 5, number: 1, title: 'Commencement', airDate: '2010-05-08', file: 's5e01.js' }
 ]);

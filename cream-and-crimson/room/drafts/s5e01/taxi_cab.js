@@ -34,7 +34,7 @@ PART('taxi_cab', {
     ] },
     { t: 'p', text: "He shut the book and put it back. He did not take the napkin out. He put two fingers on his pocket and read it through the cotton, the four lines in her small slanted hand, the question mark at the bottom. He knew it already. He read it anyway." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CONNOR', items: [
-      { from: 'CONNOR', text: "covered. mom thinks its a study thing. dad said hm. sunday.", time: 'Sat 10:52 PM' }
+      { from: 'connor', text: "covered. mom thinks its a study thing. dad said hm. sunday.", time: 'Sat 10:52 PM' }
     ] },
     { t: 'p', text: "He typed *thanks* and sent it, and Connor did not answer, because Connor never answered *thanks.* Then he started the car, and sat a long while longer with it running, and then he drove." },
     { t: 'card', kind: 'time', text: "11:45 PM" },

@@ -76,6 +76,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid va
 .eprow .ad{display:block;font:italic 14px/1.3 var(--serif);color:var(--dim)}
 .eprow .st{font:500 12px/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
 .eprow .st.done{color:#8fbf97}
+.epseason{font:500 12px/1.3 var(--ui);letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding:18px 0 4px;border-bottom:1px solid var(--line)}
 textarea.code{width:100%;min-height:96px;resize:vertical;background:#0b0908;color:var(--cream);border:1px solid var(--line2);padding:12px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
 .err{color:var(--crimsonText);font:italic 15px/1.4 var(--serif);min-height:1.4em;margin:8px 0 0}
 
@@ -843,9 +844,10 @@ function backBtn(){ return `<div style="margin-top:22px"><button class="link" id
 function renderEpisodes(){
   const list = visibleManifest(); const nid = upNextId();
   const box = $('#tbody');
-  box.innerHTML = `<div class="panelbox">${list.length ? list.map(e=>{
+  box.innerHTML = `<div class="panelbox">${list.length ? list.map((e,i)=>{
     const done = state.completed.includes(e.id), next = e.id === nid;
-    return `<div class="eprow"><span class="no">${esc(epLabel(e))}</span><span><span class="nm">${esc(e.title||e.id)}</span><span class="ad">${esc(longDate(e.airDate))}${e.hidden ? ' · test episode' : ''}</span></span>
+    const sHead = (i === 0 || (list[i-1].season ?? 1) !== (e.season ?? 1)) && (e.season ?? 1) > 0 ? `<div class="epseason">Season ${esc(seasonWord(e.season ?? 1))}</div>` : '';
+    return `${sHead}<div class="eprow"><span class="no">${esc(epLabel(e))}</span><span><span class="nm">${esc(e.title||e.id)}</span><span class="ad">${esc(longDate(e.airDate))}${e.hidden ? ' · test episode' : ''}</span></span>
       ${done ? '<span class="st done">Watched</span>' : next ? `<button class="btn small primary" data-play="${esc(e.id)}">${state.current && state.current.ep===e.id ? 'Resume' : 'Play'}</button>` : '<span class="st">In the room</span>'}</div>`;
   }).join('') : '<p class="empty" style="padding:16px 0">No episodes have aired yet.</p>'}</div>${backBtn()}`;
   box.style.width = 'min(560px,100%)';
