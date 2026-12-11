@@ -53,7 +53,7 @@ PART('the_step', {
     { t: 'p', text: "She held it out to him by the far corner. He took it by the near one. Her fingers were three inches from his, and they came no nearer. He folded it in four along its old creases and put it back behind the license." },
     { t: 'set', fx: { flag: { halfSheetSigned: true } } },
     { t: 'p', text: "Then she got up out of the chair. She rested one hand flat on the strip across its back for a moment. She came back along the rail and sat down on the top step." },
-    { t: 'p', text: "It was the top step. He knew which step it was. On the ninth of March she had stood on it in a camel coat, with her gloves on, and had not gone down. She sat on it now, at the other end of it from him, with her knees together and the hem of the sweatshirt over them. There was a foot and a half of May between the sleeve of his own sweatshirt and his arm. It was never less than that, the whole night. He knew, because he never stopped knowing where it was." },
+    { t: 'p', text: "It was the top step. He knew which step it was. On the ninth of March she had stood on it in a camel coat, with her gloves on, and had not gone down. She sat on it now, at the other end of it from him, with her knees together and the hem of the sweatshirt over them. There was a foot and a half of May between the sleeve of the sweatshirt she wore and his arm. It was never less than that, the whole night. He knew, because he never stopped knowing where it was." },
     { t: 'choice', id: 's4e12c13_first', style: 'dialogue', prompt: "*The top step. A foot and a half of air.*", options: [
       { tag: 'Plain', text: "“You came.”",
         fx: { flag: { s4e12First: 'came' }, log: "Sat May 8, 2 AM, the porch. She came across Jordan in my sweatshirt. The first thing I said was that she came." },
@@ -86,7 +86,7 @@ PART('the_step', {
     { t: 'p', text: "“His mamaw. She’s at a motel on the bypass. She brought an aunt.”" },
     { t: 'p', text: "“Then within one week he has been outranked by a cleat and by a grandmother. The Army prepared him for neither.”" },
     { t: 'p', text: "“The cleat was worse. The cleat didn’t bring an aunt.”" },
-    { t: 'p', text: "From there she went to the chair, and from the chair to the machine that had named it. “The desk has a question of procedure. Who authorized the label maker? An instrument was acquired by a house that has a treasurer. It has since been used to deed me a seat and to give Mr. Zhou a title for life. The desk would like to know which line it came out of.”" },
+    { t: 'p', text: "From there she went to the chair, and from the chair to the machine that had named it. “The desk has a question of procedure. Who authorized the label maker? An instrument was acquired by a house that has a treasurer. It has since been used to deed me a seat and to label Mr. Zhou’s folders. The desk would like to know which line it came out of.”" },
     { t: 'p', text: "“It’s Rhett’s. He bought it himself. Drew’s never let him put it through the books.”" },
     { t: 'p', text: "“Then Mr. Strand has been issuing titles from a private press.” She was very pleased. “That is how every revolution has begun, and most of the bad novels.”" },
     { t: 'p', text: "“He tried to label Brick once.”" },
@@ -103,7 +103,7 @@ PART('the_step', {
     { t: 'p', text: "“What does a dog of that construction dream about?”" },
     { t: 'p', text: "“Stairs,” Wes said. “He dreams there’s only one.”" },
     { t: 'p', text: "That got the second one out of her. It was shorter, with the honk in it. She bent forward over her knees with her arms wrapped round them in the gray sleeves. He looked at the street, because it seemed the safest place to look." },
-    { t: 'p', text: "He told her that Lincoln had put the rush in the fall drawer, and had not opened the drawer, and had noted where it was. She said that she would give a good deal to see an inventory of Mr. Zhou’s drawers. She believed there was a drawer for the drawers. He said there was probably a key to that one in a third. She asked what Drew Lindquist actually thought about the Erie Canal. He said that nobody knew. Drew had held the floor on it for three years and had never been allowed to reach the end." },
+    { t: 'p', text: "He told her that Lincoln had put the rush in the fall drawer, and had not opened the drawer, and had noted where it was. She said that she would give a good deal to see an inventory of Mr. Zhou’s drawers. She believed there was a drawer for the drawers. He said there was probably a key to that one in a third. She asked whether Drew Lindquist had ever reached the end of a sentence about the Erie Canal; she had given him the last word on it a week ago Wednesday and still could not say what it was. He said nobody had, in three years." },
     { t: 'p', text: "“Then it is the one cliffhanger on this street,” she said." },
     { t: 'p', text: "Some time after that she turned on the step. She put her back against the post at her end and drew her feet up, and sat facing along the porch, toward him. Her shoes were on the step below, side by side, and he had not seen them come off. Her stockinged feet were on the boards between them. They were perhaps ten inches from his leg. She had rearranged the whole foot and a half without crossing it." },
     { t: 'p', text: "He kept his hands on his knees. He had caught for nine years. He knew how to hold still with something coming at him. It had never before taken this much of his attention." },
@@ -127,6 +127,7 @@ PART('the_step', {
     { t: 'p', text: "“The last one,” she said. “Whether I got it right.”" },
     { t: 'p', text: "He let that go by. It was not a night for asking her what she meant. He had decided that at three." },
     { t: 'p', text: "It was not cold. The sky over the roof across the street was still black. The streetlight at the corner had a moth on it. In four hours there had not been one car." },
+    { t: 'card', kind: 'time', text: "5:15 AM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "85.", time: 'Sat 5:15 AM' },
       { from: 'wes', text: "85.", time: 'Sat 5:15 AM' }
@@ -136,7 +137,7 @@ PART('the_step', {
     { t: 'p', text: "“Who’s awake?”" },
     { t: 'p', text: "“Sullivan. Eighty-five.”" },
     { t: 'p', text: "“Correct,” she said." },
-    { t: 'p', text: "Neither of them said anything for a little while after that. It was eighty-five days. A boy with a red buzz cut was awake on the fourth floor of Briscoe on the last morning of the year, counting them." },
+    { t: 'p', text: "Neither of them said anything for a little while after that. It was eighty-five days. A boy with a red buzz cut was awake in a bedroom in Beverly, on the South Side of Chicago, on the first morning of his summer, counting them." },
     { t: 'p', text: "At about half past five the street got its edges back. It was not light yet. It was the thing that comes before it. The curb came up out of the dark, and then the shape of the Saab, with its top up, and then the line of the roof across the way. The streetlight began to look as though it were trying too hard." },
     { t: 'p', text: "Nobody had come out of either house. Nothing had driven by. The sleeves of the sweatshirt had slid down over her hands some time ago, and she had let them stay." },
     { t: 'p', text: "He thought that there was perhaps an hour of it left. He meant to have all of it." }

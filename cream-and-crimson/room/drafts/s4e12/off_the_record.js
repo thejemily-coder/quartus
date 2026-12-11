@@ -68,10 +68,10 @@ PART('off_the_record', {
     { t: 'p', text: "“The desk is also in a position to announce its summer. It has been approved. I go home to Lake Forest on Sunday. There is an internship downtown, four days a week, of the kind that is arranged. And Mr. Halloran’s family are eleven minutes away, which has been presented to me as a feature.”" },
     { t: 'p', text: "“Eleven minutes,” he said." },
     { t: 'p', text: "“Measured with the lights in its favor.”" },
-    { t: 'p', text: "He did not ask whose internship it was, or who had arranged it, or who had done the presenting. Rule Four. Home was hers to bring to the table or not. She had brought exactly this much, in the voice of somebody reading the minutes of a meeting about herself, and she had put a full stop after each piece." },
+    { t: 'p', text: "He did not ask whose internship it was, or who had arranged it, or who had done the presenting. Home was hers to bring to the table or not. She had brought exactly this much, in the voice of somebody reading the minutes of a meeting about herself, and she had put a full stop after each piece." },
     { t: 'p', text: "Then the line was quiet in a way it had not been yet tonight. Not the held breath. Something more deliberate than that." },
     { t: 'p', text: "“Off the record, Kincaid.”" },
-    { t: 'p', text: "He sat up on the step. It was the oldest rule they had. It had been the first rule of the whole thing, before Rule Four, before the desk had a name: there were things she said on the record, and things she said off it, and the second kind did not leave the stair they were said on. Ever. He had never once broken it." },
+    { t: 'p', text: "He sat up on the step. It was the oldest rule they had. It had been the first rule of the whole thing, before any of the numbered ones, before the desk had a name: there were things she said on the record, and things she said off it, and the second kind did not leave the stair they were said on. Ever. He had never once broken it." },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“There is another thing I shall be writing this summer.”" },
     { t: 'p', text: "That was all of it. She did not say what, or for whom, or under what name, and she did not say anything after it to make it smaller. She let it sit on the line between them, and he understood without being told that she had said it to nobody else. Not her house, not her parents, not Pohl. Not the family eleven minutes away." },
@@ -87,7 +87,6 @@ PART('off_the_record', {
     { t: 'p', text: "The line stayed open. Two seconds; he counted them, because he always did. He could hear the room at Read around her, a drawer, a page. Then it closed." },
     { t: 'p', text: "Five minutes. Shorter hours, as advertised." },
     { t: 'p', text: "He sat on the third step with the phone on his knee and the newspaper in his pocket. She had a whole summer drawn up: a house on Sunday, a train downtown four days a week, a family eleven minutes off with the lights in its favor. It had been approved by people who approved things. Somewhere in it, at about this hour, there was a telephone call, and he supposed that was him. He was a call in it. It was a good call to be. He had been worse things in other people’s summers." },
-    { t: 'p', text: "And she had given him one line off the record. He turned that over and knew what it was. It was what you did with a good source: you trusted him with one true thing, so that he would stay a source. It was a kindness. It was a gracious woman deciding how the summer would go and making sure he knew he still had a place in it, at the hour she had chosen, five minutes long." },
     { t: 'p', text: "Downstairs somebody kicked the trash can out of the fire door and the door sighed shut. He went in." }
   ],
   next: 'no_quorum'

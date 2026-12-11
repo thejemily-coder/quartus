@@ -37,7 +37,7 @@ PART('the_bench', {
     { t: 'p', text: "“Last night was good,” Ruth Ann said. “I am not sorry for any part of it. I would like that entered first, ahead of the rest, so that it is not buried under it.”" },
     { t: 'p', text: "“It’s entered.”" },
     { t: 'p', text: "“Thank you.” She turned her head and looked at him directly, as she did when she had decided a thing. “I am stopping.”" },
-    { t: 'p', text: "A bicycle went by on the walk, ticking." },
+    { t: 'p', text: "A bicycle went by on the walk, ticking. At the far rack a girl in scrub pants was down on one knee, fighting a U-lock that had rusted shut over the winter." },
     { t: 'p', text: "“The talking. I am stopping it as of this bench. I looked for a gentler word this morning and there is not one, so I have used the plain one.”" },
     { t: 'p', text: "He heard it. It was perfectly clear. He sat in the sun with his hands on his knees." },
     { t: 'p', text: "“Okay,” he said. It was not an answer. It was a noise, to show he was still on the bench." },
@@ -60,7 +60,7 @@ PART('the_bench', {
       { tag: 'Look away', text: "Look at the bike racks.",
         fx: { flag: { s4e12Bench: 'racks' }, log: "Wed May 5, the bench at Read. Ruth Ann had a thing to say. I looked at the bike racks. She finished it." },
         blocks: [
-          { t: 'p', text: "He looked at the bike racks. A girl in scrub pants was down on one knee at the far one, fighting a U-lock that had rusted shut over the winter. She had been at it since before he sat down, and she was losing." },
+          { t: 'p', text: "He looked at the bike racks, at the girl and her lock. She had been at it since before he sat down, and she was losing." },
           { t: 'p', text: "“You may look at the bicycles,” Ruth Ann said. “I would, in your place. I am going to finish all the same.”" }
         ] }
     ] },
@@ -70,12 +70,12 @@ PART('the_bench', {
     { t: 'p', text: "“In all that time I did not once watch whether Caroline would mind. It did not occur to me that she was a party to it. I told her, and she said ‘Good,’ and I take a person at her word. I have told you that also.”" },
     { t: 'p', text: "“Last night I came home, and I saw it.”" },
     { t: 'p', text: "“Saw what?” he said. It got out before he could stop it." },
-    { t: 'p', text: "“I am not going to tell you. It was hers. She did not mean it to be seen, and I will not carry it out of that room.” A half second. “I will say that I did not have to look for it.”" },
+    { t: 'p', text: "“I am not going to tell you. It was hers. She did not mean it to be seen, and I will not carry it out of that room. I will say that I did not have to look for it.”" },
     { t: 'p', text: "“And once I had seen it, I could not find how I had missed it. It was as plain as the way the two of you look at each other. It had been that plain for eleven days. I lay awake and I went back over them, one at a time, and I counted.”" },
     { t: 'p', text: "The girl at the far rack got the lock open, and said a word, and looked round to see who had heard." },
     { t: 'p', text: "“It is eight,” said Ruth Ann. “I did not need eight. One would have done, if I had been looking in the right direction.”" },
     { t: 'p', text: "“Eight what?”" },
-    { t: 'p', text: "“Eight occasions. I have them written down, each with its name. I will not read them to you. Seven of them I watched happen, with these eyes, and took for something else.” A half second. “That is the part for which I have not forgiven myself. I expect to by Friday.”" },
+    { t: 'p', text: "“Eight occasions. I have them written down, each with its name. I will not read them to you. Seven of them I watched happen, with these eyes, and took for something else. That is the part for which I have not forgiven myself. I expect to by Friday.”" },
     { t: 'p', text: "“She minds, Wesley. I do not know what she means to do about minding it. I am not certain that she knows. That is hers as well. But I share a room with her, and I will not be the thing she is minding. I find that I do not wish to be that to anyone, even where I had every right.”" },
     { t: 'set', fx: { flag: { raEnded: 'may5' } } },
     { t: 'p', text: "He knew what could be heard across that room. He had been the other end of it. Ninety-three calls, by his own count, a few minutes before midnight. Since January she had sat through her share of them, eight feet from one end of the line, with a book and a pen. And it was never the number of calls." },
@@ -109,7 +109,7 @@ PART('the_bench', {
     { t: 'p', text: "“Four is more than a pattern requires,” she said. “Three would have established it.”" },
     { t: 'p', text: "Another." },
     { t: 'p', text: "“I would have liked to be told that there was a line. I would have brought a book for it.”" },
-    { t: 'p', text: "That one got him. It was a real laugh this time, short, and it hurt on the way out. She looked faintly pleased, as she had on this bench ten days ago, when she told him it was a public office. It still was one. She had ended a thing on it at two in the afternoon, sober, in front of a girl with a bicycle lock, and nobody passing would have known it from a conversation about kidneys." },
+    { t: 'p', text: "That one got him. It was a real laugh this time, short, and it hurt on the way out. She looked faintly pleased, as she had on this bench ten days ago. She had stopped a thing on it at two in the afternoon, sober, in front of a girl with a bicycle lock, and nobody passing would have known it from a conversation about kidneys." },
     { t: 'p', text: "“Are you okay?” he said." },
     { t: 'p', text: "“I am not hurt. I looked for that as well.” She considered. “I am a little sorry. I have measured it. It is about the size of a good week. It was eleven days, in fact. I am rounding down.”" },
     { t: 'p', text: "“It was a good week.”" },
@@ -141,7 +141,7 @@ PART('the_bench', {
     { t: 'p', text: "He took his phone out once. *82.* was still the last thing in it. He thought about who he would tell. Hannah, who had asked for a number every Monday and been given this week’s two days ago. Tack. Isaiah, who would be back in the room by now, asleep, with a whistle round his neck. He thought about a voice at four minutes to midnight, and that was as far as he got with that." },
     { t: 'p', text: "He put the phone back in his pocket. He did not text anyone." },
     { t: 'set', fx: { flag: { toldNobody: true } } },
-    { t: 'p', text: "The lamp over the bench was off, and looked small. After a while he got up and walked west, toward town, because it was the direction that had the fewest people in it who knew him." }
+    { t: 'p', text: "After a while he got up and walked west, toward town, because it was the direction that had the fewest people in it who knew him." }
   ],
   next: 'across_kirkwood'
 });

@@ -54,7 +54,7 @@ PART('four_north', {
     { t: 'set', fx: { stat: { 'tanner.bond': 1, 'teo.bond': 1 } } },
     { t: 'p', text: "They lost. Juice was very good and very calm about being very good. Somewhere in the middle of it Naveen held the Flip up and filmed them, the three of them on the couch in the blue light of the screen and Lincoln writing at the head of the table and Teo by the window with his empty box, for eleven seconds exactly; Wes could see him counting under his breath. Then he lowered it." },
     { t: 'p', text: "“Archive,” Naveen said. Then, to the laptop, to nobody in particular: “The thread’s parked, by the way. Not closed. Parked. I’ve got one source and a door. I’ve had one source and a door since September. I’ll have one source and a door in August.” He shut the lid. “Doors are patient. I’m learning from them.”" },
-    { t: 'p', text: "Nobody asked him what thread. Nobody asked anybody anything. That was the Wednesday Table on its last Thursday: five people and Wes in a dormitory lounge with two rice cookers ticking as they cooled, saying almost nothing, which in this company was the same as saying a great deal." },
+    { t: 'p', text: "Nobody asked him what thread. That was the Wednesday Table on its last Thursday: five people and Wes in a dormitory lounge with two rice cookers ticking as they cooled, saying almost nothing, which in this company was the same as saying a great deal." },
     { t: 'p', text: "Near eleven-thirty Lincoln closed the ledger on the pencil to keep the place." },
     { t: 'p', text: "“One item,” he said, not to the room. To Wes. “The tabled item. The item remains in the fall drawer. I have not opened the drawer. I have noted where it is.”" },
     { t: 'p', text: "“Okay.”" },

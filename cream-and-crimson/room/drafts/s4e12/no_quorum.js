@@ -21,7 +21,7 @@ PART('no_quorum', {
   pov: 'wes',
   heat: 2,
   blocks: [
-    { t: 'p', text: "It was the same table. It had the same four chairs and the same west windows, and the parking lot was going orange in them as it had every Tuesday since January. What it did not have was a necktie at the head of it. There was no folder from the label maker and no green ledger, and no three pencils sharpened to one length. A week ago tonight Lincoln had said *sine die* and shut the book with both hands. He had meant it. The chair at the head of the table was pushed in." },
+    { t: 'p', text: "It was the same table. It had the same four chairs and the same west windows, and the parking lot was bright in them, as it had been every Tuesday since the clocks went forward. What it did not have was a necktie at the head of it. There was no folder from the label maker and no green ledger, and no three pencils sharpened to one length. A week ago tonight Lincoln had said *sine die* and shut the book with both hands. He had meant it. The chair at the head of the table was pushed in." },
     { t: 'p', text: "Caroline was at her own place on the far side. She was first. In front of her were the Hobsbawm, a statistics text with a great many yellow flags standing out of it, a laptop with its lid up, and two paper cups of tea with the strings hanging down. One of the cups stood in front of his chair. She did not mention it, and neither did he." },
     { t: 'set', fx: { flag: { studyNight: true, noQuorum: true } } },
     { t: 'p', text: "“Kincaid. You will have noticed that we have no chair.”" },
@@ -58,7 +58,7 @@ PART('no_quorum', {
     { t: 'p', text: "“You don’t have anybody. It’s not your primary.”" },
     { t: 'p', text: "“I am an observer from a friendly power.”" },
     { t: 'p', text: "“You’re from Illinois.”" },
-    { t: 'p', text: "“Where we do not hold primaries, Kincaid. We hold arraignments, with bunting.” She pressed the key. “You voted a week ago Monday. By post. I was informed at the time. For whom?”" },
+    { t: 'p', text: "“Where we hold our primaries in February, Kincaid, when nobody is looking, and call the result a mandate.” She pressed the key. “You voted a week ago Monday. By post. I was informed at the time. For whom?”" },
     { t: 'p', text: "“It’s a secret ballot.”" },
     { t: 'p', text: "“It is a non-record. There has never been a safer room.”" },
     { t: 'p', text: "“The field.”" },
@@ -178,7 +178,7 @@ PART('no_quorum', {
     { t: 'p', text: "“You will be late, Kincaid.”" },
     { t: 'p', text: "She said it kindly. She said it at the exact minute a kind person would have picked, the one that left him time to walk and not have to run." },
     { t: 'p', text: "She was upset. He was surer of it than he had been across a tray on Thursday, and he had been sure then. And she was sending him anyway." },
-    { t: 'p', text: "He turned that over, and it came down where it had come down three nights ago, on the front step of the house, after her call. A woman who had not made up her mind would have kept him five minutes. She would have found one more county. She would have asked for the accounting. Nobody alive was better at keeping a person five minutes than she was; he had watched her do it to a room of thirty. Instead she had looked up the time for him. So it was decided. He was to go, and she would mind it somewhere he could not see, and be kind about it at 9:31." },
+    { t: 'p', text: "He turned that over, and it came down where it had come down three nights ago, on the front step of the house, after her call. A woman who had not made up her mind would have kept him five minutes. She would have found one more county. She would have asked for the accounting. Nobody alive was better at keeping a person five minutes than she was; he had watched her do it to a room of thirty. Instead she had looked up the time for him." },
     { t: 'p', text: "He was back at the first problem, the one Dani had handed him on a loading dock in December. *What was he supposed to do while she was with Reid?* He was no nearer an answer than he had been then. He did not have a question he could ask her, either. He had gone through all of them on Thursday." },
     { t: 'choice', id: 's4e12c3_leave', style: 'action', prompt: "*9:31. He says nothing about it.*", options: [
       { tag: 'Go', text: "Go on time.",

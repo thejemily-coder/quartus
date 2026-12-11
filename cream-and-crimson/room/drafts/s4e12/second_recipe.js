@@ -28,13 +28,13 @@ PART('second_recipe', {
     { t: 'p', text: "Wes did not say anything. That, too, was apparently the wrong answer, or the right one; Isaiah nodded once as if a number had come back that he had expected." },
     { t: 'p', text: "He did not ask. He had never in nine months asked Wes a question he could see Wes did not want, and he did not start on the second-to-last morning. He went back to his box. He packed a jar of peanut butter, a Bible with a cracked spine, and a framed photograph of a man in a 1986 practice shirt, wrapped in a T-shirt that said WARREN CENTRAL, and taped the flaps down, and wrote BOOKER — KEEP UPRIGHT on the side, though nothing in it had an upright." },
     { t: 'p', text: "Wes got down, finally, and stripped his bed. It did not take long. A fitted sheet his mother had bought, a flat one, a pillowcase. The mattress underneath was the blue vinyl kind every dorm in Indiana had, with a seam along the edge, and it looked like the room had looked in August before either of them had walked into it: like nobody." },
-    { t: 'p', text: "Isaiah came over with the roll. He tore off a strip about as long as his hand, took the marker out of his back pocket, uncapped it with his thumb, and wrote on the tape against his own thigh. Then he stuck it to the bare top bunk, at the head, right where a man’s face would be when he lay down, and smoothed it flat with two fingers like a deacon smoothing a hymnal open to the page." },
+    { t: 'p', text: "Isaiah came over with the roll. He tore off a strip about as long as his hand, took the marker out of his back pocket, uncapped it with his thumb, and wrote on the tape against his own thigh. Then he stuck it to the bare top bunk, at the head, right where a man’s face would be when he lay down, and smoothed it flat with two fingers the way you smooth a hymnal open to the page." },
     { t: 'p', text: "*say something.*" },
     { t: 'p', text: "Lowercase, his small hand, a period. Wes stood and looked at it." },
     { t: 'p', text: "“That’s for whoever gets the bunk in August,” Isaiah said. He capped the marker. “Real goodbye’s tomorrow. I ain’t doin’ it in front of a box.”" },
     { t: 'card', kind: 'location', text: "The front desk" },
     { t: 'p', text: "The lobby smelled of cardboard. Somebody had propped both front doors with recycling bins, and a father in a Purdue cap was walking a dolly in backwards over the sill, very slowly, explaining the physics of it to a daughter who was not listening. The mail slots behind the desk had gone to forwarding labels. The peppermint jar was nearly empty." },
-    { t: 'p', text: "Dani was on. She had the eight-to-noon all week; he had known that without meaning to know it, the way you know which stair creaks. She sat behind the counter with the guest binder open in front of her and a red pen, checking columns, her one hoop catching the light from the doors when she turned a page. She had seen him come through this lobby on Wednesday afternoon. He knew she had; he had felt it on the back of his neck. She had not looked up then. She did not look up now." },
+    { t: 'p', text: "Dani was on. She had the desk most of the day all week; he had known that without meaning to know it, the way you know which stair creaks. She sat behind the counter with the guest binder open in front of her and a red pen, checking columns, her one hoop catching the light from the doors when she turned a page. She had seen him come through this lobby on Wednesday evening. He knew she had; he had felt it on the back of his neck. She had not looked up then. She did not look up now." },
     { t: 'p', text: "There was a cup on the counter." },
     { t: 'p', text: "It stood on the near side of the binder, on his side of the glass, a paper cup with a cardboard sleeve and a lid on it, from Soma on Kirkwood, which was a twenty-minute walk from Briscoe and nowhere near anybody’s way to an eight o’clock desk shift. Steam came out of the little hole in the lid. Her own cup, a Briscoe cup of ice, stood on the far side of her, where it always stood." },
     { t: 'p', text: "He stopped." },
@@ -55,7 +55,7 @@ PART('second_recipe', {
         fx: { flag: { s4e12Coffee: 'thanks' }, log: "Thu May 6, the Briscoe desk. Dani set down a good coffee. I said thanks, Dani." },
         blocks: [
           { t: 'p', text: "“Thanks, Dani.”" },
-          { t: 'p', text: "She did not answer that. She had said her one thing and was not going to spend a second one on him. The red pen went down a column and made a tick and went on. He understood that it had been received, the way you understand that a letter has been received when it is not sent back." }
+          { t: 'p', text: "She did not answer that. She had said her one thing and was not going to spend a second one on him. The red pen went down a column and made a tick and went on. He understood that it had been received, the way you understand that a letter has been received when it is not sent back. He drank the coffee standing there, not quickly, and left the empty cup beside the binder." }
         ] },
       { tag: 'Go', text: "Lift it to her, once, and go.",
         fx: { flag: { s4e12Coffee: 'go' }, log: "Thu May 6, the Briscoe desk. Dani set down a good coffee. I lifted it to her and went." },
@@ -64,8 +64,8 @@ PART('second_recipe', {
           { t: 'p', text: "She did not look up. Behind him, as the door swung, he heard the red pen make one hard tick, as if a column somewhere had come out even." }
         ] }
     ] },
-    { t: 'p', text: "Outside it was a clear cool morning with the smell of cut grass from somewhere, and carts and fathers on every walk, and a girl crying cheerfully into a phone about a lamp. He stood on the steps in it with the cup. He had eaten one breakfast since Tuesday, and nothing a person in a white coat would have written down since, and he had not cared, and he still did not care, but the coffee was in him now, hot and right, and it was the first thing in two days that he had not had to carry anywhere." },
-    { t: 'p', text: "Nobody had asked him what was wrong. Isaiah had put two words on a mattress. Dani had walked twenty minutes in the wrong direction before her shift. That was what people did, he was finding out, when they could see a thing and had not been told it: they did one thing each, and they did it exactly, and then they let you go." }
+    { t: 'p', text: "Outside it was a clear cool morning with the smell of cut grass from somewhere, and carts and fathers on every walk, and a girl crying cheerfully into a phone about a lamp. He stood on the steps in it. He had eaten one breakfast since Tuesday, and nothing a person in a white coat would have written down since, and he had not cared, and he still did not care, but the coffee was in him now, hot and right, and it was the first thing in two days that he had not had to carry anywhere." },
+    { t: 'p', text: "Nobody had asked him what was wrong. Isaiah had put two words on a mattress. Dani had walked twenty minutes in the wrong direction before her shift." }
   ],
   next: 'under_the_clock'
 });

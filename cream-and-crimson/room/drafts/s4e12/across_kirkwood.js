@@ -12,7 +12,7 @@ PART('across_kirkwood', {
   pov: 'ensemble',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Kirkwood at a quarter to five on the Wednesday of finals week. The sun came straight down the street from the west, so that everybody walking toward campus walked with their eyes half shut. Under the limestone of the Gates a boy in a mortarboard he had not earned yet was being photographed by his mother, who kept telling him to look like he meant it." },
+    { t: 'p', text: "Kirkwood at a quarter to five on the Wednesday of finals week. The sun came straight down the street from the west, so that everybody walking away from campus walked with their eyes half shut. Under the limestone of the Gates a boy in a mortarboard he had not earned yet was being photographed by his mother, who kept telling him to look like he meant it." },
     { t: 'p', text: "The door of a shop on the south side swung open and two girls came out into the light." },
     { t: 'p', text: "Kelsey Arnett came first, because she was carrying the most. She had a flat of poster board against her chest, ten sheets, yellow and sky blue and white, and hooked over the same wrist a plastic bag of laminating sleeves that banged against her knee. Room nine’s wall came down on Friday, and she had decided it would come down in better shape than it went up. Her ponytail was through the back of a cap. She was talking." },
     { t: 'p', text: "Bree Novak came behind her with the receipt and the change and an expression of patience that had been earned." },

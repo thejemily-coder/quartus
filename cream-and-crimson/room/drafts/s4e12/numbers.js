@@ -22,7 +22,7 @@ PART('numbers', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The lockers in the basement of the Kelley building were the narrow gray kind, two high, with a vent at the top that let out the smell of whatever you had forgotten in October. His had a calculator manual in it, a dress shirt still on its hanger from a presentation in March, half a roll of antacids and a sweatshirt he had been looking for since spring break. He was standing in front of it with the door open and the notice in his hand, *Contents remaining will be discarded*, deciding whether the antacids counted as contents, when the phone went in his pocket." },
+    { t: 'p', text: "The lockers in the basement of the Kelley building were the narrow gray kind, two high, with a vent at the top that let out the smell of whatever you had forgotten in October. His had a calculator manual in it, a dress shirt still on its hanger from a presentation in March, half a roll of antacids and a rain jacket he had been looking for since spring break. He was standing in front of it with the door open and the notice in his hand, *Contents remaining will be discarded*, deciding whether the antacids counted as contents, when the phone went in his pocket." },
     { t: 'p', text: "Not a call. Three texts, close together, like somebody knocking." },
     { t: 'set', fx: { flag: { dougTexted: true } } },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
@@ -32,29 +32,29 @@ PART('numbers', {
     ] },
     { t: 'p', text: "He stood there with the locker open. She had said on a roof that she would, and that he would not, and that this was fine because she was a caller. It was the third of May. She had waited two days, which he suspected was a personal record." },
     { t: 'choice', id: 's4e12m4_doug', style: 'phone', app: 'sms', thread: 'Doug', prompt: "*Doug, of Speedway.*", options: [
-      { tag: 'Light', text: "tell doug i said hi", sms: "tell doug i said hi",
+      { tag: 'Light', text: "tell doug i said hi", sms: "tell doug i said hi", time: '3:12 PM',
         fx: { flag: { s4e12Doug: 'hi' }, log: "Mon May 3. Piper texted first, as Doug. I told her to tell Doug I said hi." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
             { from: 'Doug', text: "doug says hi back. doug is a jacket. doug is very loyal", time: '3:13 PM' }
           ] }
         ] },
-      { tag: 'Joke', text: "is the fire part of the plan", sms: "is the fire part of the plan",
+      { tag: 'Joke', text: "is the fire part of the plan", sms: "is the fire part of the plan", time: '3:12 PM',
         fx: { flag: { s4e12Doug: 'fire' }, log: "Mon May 3. Piper texted first, as Doug. I asked whether the fire was part of the plan." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
             { from: 'Doug', text: "fire is never part of the plan. fire is part of the MONTH. different thing lambda", time: '3:13 PM' }
           ] }
         ] },
-      { tag: 'Warm', text: "happy may, doug", sms: "happy may, doug",
+      { tag: 'Warm', text: "happy may, doug", sms: "happy may, doug", time: '3:12 PM',
         fx: { flag: { s4e12Doug: 'happy' }, log: "Mon May 3. Piper texted first, as Doug. I wished Doug a happy May." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-            { from: 'Doug', text: "HE TEXTED BACK. the month is going great already", time: '3:12 PM' }
+            { from: 'Doug', text: "HE TEXTED BACK. the month is going great already", time: '3:13 PM' }
           ] }
         ] }
     ] },
-    { t: 'p', text: "Nothing came after that. She did not ask him anything, or suggest anything, or want anything that he could see. It was a car going by very fast with the window down. He took the antacids and left the dress shirt for the university to discard, and found, going up the stairs into the light with the sweatshirt over his arm, that he had not been thinking about anything else for nearly two minutes." },
+    { t: 'p', text: "Nothing came after that. She did not ask him anything, or suggest anything, or want anything that he could see. It was a car going by very fast with the window down. He took the antacids and left the dress shirt for the university to discard, and found, going up the stairs into the light with the rain jacket over his arm, that he had not been thinking about anything else for nearly two minutes." },
     { t: 'card', kind: 'time', text: "4:30 PM" },
     { t: 'p', text: "He called her from the bench outside Briscoe, because it was Monday, and the number was due, and you did not text a number to Hannah Reyes in a week when you could hear it in your own voice; she would hear it anyway and charge you for the difference." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'hannah', items: [
@@ -92,7 +92,7 @@ PART('numbers', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "one. a week of it. home thursday. monday.", time: '4:41 PM' }
     ] },
-    { t: 'p', text: "He read it on the bench with the sweatshirt across his knees. *A week of it.* She had counted it the way she counted everything, without grading it, and filed it, and gone to be smart about a kidney. In three days she would be in a Camry on 37 with a laundry basket on the passenger seat, and in two weeks she would be in the back of an ambulance at three in the morning being called *kid,* and on every Monday in between there would be a text with a period at the end of it. That was the whole of what she had said about the summer. It was enough to make the summer seem like a place where things went on happening at their proper times." },
+    { t: 'p', text: "He read it on the bench with the rain jacket across his knees. *A week of it.* She had counted it the way she counted everything, without grading it, and filed it, and gone to be smart about a kidney. In three days she would be in a Camry on 37 with a laundry basket on the passenger seat, and in two weeks she would be in the back of an ambulance at three in the morning being called *kid,* and on every Monday in between there would be a text with a period at the end of it. That was the whole of what she had said about the summer. It was enough to make the summer seem like a place where things went on happening at their proper times." },
     { t: 'card', kind: 'time', text: "6:05 PM" },
     { t: 'p', text: "His father called at five past six, which meant he was between the hospital and the car, standing by the driver’s door in the doctors’ lot with the keys in his hand. Wes could tell the way you can tell a room by its echo. Jim Kincaid did not call from inside cars. He regarded a telephone in a moving vehicle as a fracture that had not happened yet." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Dad', items: [
@@ -140,7 +140,7 @@ PART('numbers', {
     { t: 'p', text: "Behind his father, faint, as if from inside a car with the window down, Wes heard his mother: *Ask him what he wants Saturday. Ask him, Jim. Don’t just—*" },
     { t: 'p', text: "“Your mother wants to know what you want to eat Saturday.”" },
     { t: 'p', text: "“Anything.”" },
-    { t: 'p', text: "“He says anything,” Jim reported, away from the phone, and Wes heard Ellen say something about *anything* that he did not catch, and his father say *Hm* to that as well, and then the line closed. Ninety seconds, about. He had not been asked how he was. In his father’s family that was a form of respect, and today, sitting on a bench outside a dormitory with a sweatshirt across his knees and a newspaper in his back pocket, he took it as one." }
+    { t: 'p', text: "“He says anything,” Jim reported, away from the phone, and Wes heard Ellen say something about *anything* that he did not catch, and his father say *Hm* to that as well, and then the line closed. Ninety seconds, about. He had not been asked how he was. In his father’s family that was a form of respect, and today, sitting on a bench outside a dormitory with a rain jacket across his knees and a newspaper in his back pocket, he took it as one." }
   ],
   next: 'off_the_record'
 });

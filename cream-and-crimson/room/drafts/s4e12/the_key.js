@@ -58,7 +58,7 @@ PART('the_key', {
     { t: 'p', text: "Then he said, without turning his head: “You still got that lace.”" },
     { t: 'p', text: "Wes put two fingers inside the collar of his T-shirt and drew it out. An old black bootlace, knotted in a loop, and on it a small brass padlock key, worn bright at the shoulders. He had worn it since the eighteenth of February. It had been warm from Tack’s pocket when he took it, on the corduroy couch in the bunker, and it was warm now from him." },
     { t: 'p', text: "Tack looked at it hanging there for a while." },
-    { t: 'p', text: "“Said at elections it’d go to who asked me for it last,” he said. “And I’d know.” He spat. “Then it went to who asked last.”" },
+    { t: 'p', text: "“Said at elections it’d go to whoever asked me for it last,” he said. He spat. “Said I’d know.” A seed. “Nobody asked.”" },
     { t: 'p', text: "“I never asked.”" },
     { t: 'p', text: "“That’s how I knew.”" },
     { t: 'p', text: "“Plywood door off the furnace. The one painted up to look like oak and don’t. Padlock on the hasp. That’s what it opens.” He nodded down through the boards. “Cot. Hot plate. I’m leavin’ the lamp.”" },
@@ -118,9 +118,9 @@ PART('the_key', {
     ] },
     { t: 'set', fx: { flag: { noraSummerText: true } } },
     { t: 'p', text: "He read the second line twice." },
-    { t: 'p', text: "He knew what that meant. She had told him once, on the third of January, a Sunday, and she had told him when, and she was not going to tell him twice. That was the whole of the message. The list of food was what you put on top of a thing so it would not blow away." },
+    { t: 'p', text: "He knew what that meant. She had told him once, on the third of January, a Sunday, and she had told him when, and she was not going to tell him twice." },
     { t: 'choice', id: 's4e12m13_nora', style: 'phone', app: 'sms', thread: 'nora', options: [
-      { tag: 'The title', text: "whats the title", sms: "whats the title", time: '11:22 PM',
+      { tag: 'The title', text: "whats the title", sms: "whats the title", time: 'Fri 11:22 PM',
         fx: { flag: { s4e12Nora: 'title' }, log: "Fri May 7, 11:20 PM. Nora texted. Mom has a list of food for when I'm home, and it's almost summer. I asked what the list is called." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
@@ -128,14 +128,14 @@ PART('the_key', {
             { from: 'nora', text: "theres a casserole on it that has a name and the name is yours", time: 'Fri 11:23 PM' }
           ] }
         ] },
-      { tag: 'I know', text: "i know.", sms: "i know.", time: '11:22 PM',
+      { tag: 'I know', text: "i know.", sms: "i know.", time: 'Fri 11:22 PM',
         fx: { flag: { s4e12Nora: 'know' }, log: "Fri May 7, 11:20 PM. Nora texted. Mom has a list of food for when I'm home, and it's almost summer. I told her I know." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'nora', text: "good. im not saying it twice", time: 'Fri 11:23 PM' }
           ] }
         ] },
-      { tag: 'Tell Mom', text: "tell mom thanks", sms: "tell mom thanks", time: '11:22 PM',
+      { tag: 'Tell Mom', text: "tell mom thanks", sms: "tell mom thanks", time: 'Fri 11:22 PM',
         fx: { flag: { s4e12Nora: 'tell' }, log: "Fri May 7, 11:20 PM. Nora texted. Mom has a list of food for when I'm home, and it's almost summer. I told her to tell Mom thanks." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
