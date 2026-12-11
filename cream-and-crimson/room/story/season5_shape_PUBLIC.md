@@ -8,7 +8,7 @@
 
 **The morning after the porch to move-in weekend. Saturday, May 8 to Saturday, August 28, 2010. Seven episodes.**
 
-On the last night of the year, she said she wouldn't pretend with him. Then it was morning, and it was summer.
+On the last night of the school year, she said she wouldn't pretend with him. Then it was morning, and it was summer.
 
 Wes Kincaid is nineteen, and he's home in Carmel with a pair of real boots and a job in a hole in the ground in Noblesville. Caroline Whitlock is in Lake Forest, with a desk downtown four days a week and a family eleven minutes from her boyfriend's. Between them are two hundred miles of I-65, a telephone, and a conversation she has promised to have in person.
 

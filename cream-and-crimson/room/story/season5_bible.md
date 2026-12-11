@@ -8,6 +8,8 @@ Season 5: **Summer 2010.** 7 episodes, **Sat May 8, 2010 (the morning after the 
 
 **Revision 2 (after three audits).** Q20 and Q21 placed visit by visit (§4.1A); the talk carries every NO MORE PRETENDING and S5 PREMIERE beat (§4.1); the partner calendar is rebuilt on Hannah's Mondays (§2.1); the Piper ramp has per-episode deltas (§5.3); §5.6 is rewritten against the s4e12_beats §3 choice index; the Sheaffer and the bootlace key are Wes's; the Fifth Paper stays suspended all summer; user beats never sit behind a stat gate (§5.3).
 
+**Revision 3 (user rulings Q23-Q25).** Geography, not Hannah, ends the summer arrangement; Aug 16 is a goodbye for the summer (§0.6, §2.1, §4.3, §7.6, §7.7). The ring-size call is cut from S5 (it waits for spring 2011); E7's friction is the fall-column call (§7.7, §5.4). The S6E1 dark-stretch night is a different girl, not Piper (§9). reid.radar held at 9 (§5.1).
+
 ---
 
 ## 0. Calls made in this bible (beyond the user's direction; all overridable)
