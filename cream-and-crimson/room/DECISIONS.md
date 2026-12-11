@@ -1926,3 +1926,6 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Done: review/s3e*/s4e*_fresh.md, season3_summary.md, season4_summary.md, SERIES_CANON revised (25,405 words), KNOWLEDGE_LEDGER corrections (PENDING-save blocks for S4E08-E11 reconciled to the real saves), cast_bible "CURRENT STATE AFTER S4", 95 text fixes across all 22 episodes (review/s34_text_errata.md), s5_period_notes.md.
 - RULING (showrunner, established version): Wes's Briscoe call step is the FIRST stair above the fourth-floor landing (flight up toward five), the penny against its riser (S2E03, S4E03). S3E10 cold_open fixed from "third step".
 - OPEN for S5 planning: Teddy's 2010 birthday (11 in fall 2009); the remaining open flags listed in SERIES_CANON §8 and the ledger's CORRECTIONS LOG #39.
+
+## S5 PLANNING (user Q&A, after the S4 finale and the end-of-S4 fresh read)
+- **Q1 WES'S PHONE (user): KEEPS THE 3GS all summer.** Per the device rule (middle-income: upgrade at a birthday or Christmas), his upgrade waits for Christmas 2010. He takes the free iOS 4 update after Mon Jun 21, 2010 (synced through iTunes): folders and, for the first time, a home-screen wallpaper; what he picks is a small character beat. Caroline calls stay voice-only (her BlackBerry rules out FaceTime anyway).
