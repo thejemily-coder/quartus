@@ -2987,7 +2987,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He said it all in one breath, grinning, and waited, with his tie blowing a little to one side."
+     "text": "“And hey. I’m not judging the methods.” He put a hand on his heart, solemn for very nearly a full second. “Hand to God, Brother K. Methods are your business. More power to you. It’s spring, you’re single, have a *time.* Just be careful about *where,* you know?” He dropped his voice, a man passing along a tip at a racetrack. “Perception. Like we talked about. Girls keep a map, man. All of them. Which porch, which night, whose car was out front at what hour. They will never once forget an address, and they cannot remember where they parked.” He laughed, delighted with that one, and pointed at Wes as if Wes had said it. “So. Pick your venues.”"
+    },
+    {
+     "t": "p",
+     "text": "He said all of it grinning, and waited, with his tie blowing a little to one side."
     },
     {
      "t": "choice",
@@ -3091,6 +3095,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "He had been on the telephone with Caroline Whitlock most nights since August. He had heard her on Senate primaries and on duck, on a woman in winter white, on Hobsbawm, on the comma, on why a man who reads a speech off cards should at least shuffle the cards first. He had heard her angry, and frightened, and once, on a path, unable to finish a sentence. He had never once heard her complain about who said what to whom in a hallway. Not once. She did not traffic in it. She would not pick it up off the floor. On Saturday night she had been handed the biggest piece of hallway news of her spring, about her own roommate, in her own room, and what she had said about it, as far as he could tell, was one word. Then on Sunday she had rung him at the usual hour and asked him which tie he was wearing to a police station."
+    },
+    {
+     "t": "p",
+     "text": "*Girls keep a map.* Reid said *girls* the way people say *traffic:* one thing, everywhere, that happened to you. Wes did not know a woman it fit."
     },
     {
      "t": "p",
