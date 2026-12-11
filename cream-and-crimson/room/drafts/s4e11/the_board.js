@@ -65,7 +65,7 @@ PART('the_board', {
     { t: 'p', text: "Then his mother." },
     { t: 'p', text: "Two springs ago she had sat at that same kitchen table with a form, and made a decision about it, and told him the rule she had made: when a form asks, the answer is no. She had kept to that rule for two years in the face of a great deal of paper. She did not mention it now. She did not have to do that either." },
     { t: 'p', text: "“You’ll answer what he asks,” Ellen said. “All of what he asks.”" },
-    { t: 'p', text: "A breath, through the receiver. He heard her decide not to say anything else about it, ever." },
+    { t: 'p', text: "A breath, through the receiver, and then the sound of a drawer being shut on the rest of it." },
     { t: 'p', text: "“And you will telephone this house at noon. Not a text. I teach until eleven-fifty. I will be in the English office with my coat on, and if that telephone has not rung by five past, I am getting in the van.”" },
     { t: 'p', text: "“Noon,” he said." },
     { t: 'p', text: "“Is a detective a badge,” said Teddy, from the bottom of the stairs, where he had plainly been the whole time, “or is it a different thing?”" },

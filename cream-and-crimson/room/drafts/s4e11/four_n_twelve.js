@@ -1,5 +1,5 @@
 // S4E11 four_n_twelve — "The Fence" — TIER-1 (Ruth Ann) — SET PIECE — her night — heat 4 [X-lite].
-// Briscoe, the front desk; 4N-12. Wed Apr 28, 9:58 PM – Thu Apr 29, 12:44 AM. Wes, Ruth Ann; Trevor at the desk.
+// Briscoe, the front desk; 4N-12. Wed Apr 28, 9:58 PM – Thu Apr 29, 12:50 AM. Wes, Ruth Ann; Trevor at the desk. Bottom bunk (Isaiah's) for the night; Wes's is the top.
 // The desk: *ALL GUESTS MUST BE SINGED IN.* ("I do not think I will be."); YODER, R. A.; *1:00* in the margin. The room: Isaiah's
 // tape *don't narrate.* Her terms at the threshold (Mervin Bontrager, the milk house, four minutes; no list; "I will tell you
 // plainly."). Shoes heel to heel; cardigan in thirds. c7 s4e11c7_lamp (on | off | "Yours."): on in all three by the end. The hair:
@@ -29,7 +29,7 @@ PART('four_n_twelve', {
     { t: 'p', text: "“There’s Out,” Trevor said. “You do Out when you’re out.”" },
     { t: 'p', text: "“I prefer to do it now.” She wrote *1:00* in the margin, small, outside the ruled column. “Good evening, Wesley. I am ready.”" },
     { t: 'card', kind: 'location', text: "4N-12" },
-    { t: 'p', text: "He had put things away. He had put away a towel, a cereal bowl, the Sunday paper, and at one point, for no reason he could reconstruct, the stapler. The sheets were clean. Across the room Isaiah’s bed was made so that you could have bounced a quarter off it, and there was a strip of masking tape on Isaiah’s own lamp, facing Wes’s side. *don’t narrate.*" },
+    { t: 'p', text: "He had put things away. He had put away a towel, a cereal bowl, the Sunday paper, and at one point, for no reason he could reconstruct, the stapler. The sheets on the bottom bunk were clean. It was Isaiah’s bunk, and Isaiah’s arrangement, because a top bunk with twenty-eight inches to the tile was no place to take anybody’s advice, and Wes had made it so that you could have bounced a quarter off it. There was a strip of masking tape on Isaiah’s own lamp, facing Wes’s side. *don’t narrate.*" },
     { t: 'p', text: "Ruth Ann stood in the door and looked at all of it. She had looked at a beer the same way on Saturday night, before she drank it." },
     { t: 'p', text: "“I have until one,” she said. She had not come in yet. “I have never been in a man’s room after supper. I was once in a milk house with Mervin Bontrager for four minutes in November, and it was not instructive.”" },
     { t: 'p', text: "“I have made no list. I considered a list. I decided that I would rather find out, and tell you when I have found the edge of it. I will tell you plainly. You will not have to guess.”" },
@@ -67,7 +67,7 @@ PART('four_n_twelve', {
     { t: 'p', text: "“It is eleven pins’ worth. I have just counted.”" },
     { t: 'p', text: "She came across the three feet of floor and kissed him standing. She used both hands for it this time, one flat on his chest and one at the back of his neck, and the second one was new. He got his hands into her hair at the small of her back. It was warm, like something left in the sun. She kissed him for a long time, with great attention, and then took her mouth away by one inch." },
     { t: 'p', text: "“I would like to sit.”" },
-    { t: 'p', text: "They sat on the edge of his bed. She kissed his mouth, and the place under his ear, and stopped to see what that did to him." },
+    { t: 'p', text: "They sat on the edge of the bottom bunk. She kissed his mouth, and the place under his ear, and stopped to see what that did to him." },
     { t: 'p', text: "“Now I would like you to lie back. I wish to see how it is arranged.”" },
     { t: 'p', text: "He lay back. She looked at his T-shirt until he understood, and he pulled it off over his head, and she folded it. Then she knelt up beside him with her hair hanging down and looked at him as he imagined she looked at a chart." },
     { t: 'p', text: "She put her palm on his chest and moved it, slowly, out to the shoulder and back. “Pectoralis major,” she said. “I have had it on two examinations. It was a drawing both times. It was not warm.” Her hand went down over his ribs, and his stomach, which jumped, and the line of hair below his navel, as far as the top button of his jeans. It rested there a moment and went back up. “Your heart is going at about a hundred and ten. I am not taking it. I can see it in your neck.”" },
@@ -165,7 +165,7 @@ PART('four_n_twelve', {
     { t: 'p', text: "In the vestibule she looked through both panes, both ways. Then she kissed him, once, short, with her hand on his chest." },
     { t: 'p', text: "“Good night, Wesley. It was correct.” She had her card in her hand. “I mean that in the larger sense.”" },
     { t: 'p', text: "She went in, and up." },
-    { t: 'p', text: "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour, and he noticed the hour anyway." }
+    { t: 'p', text: "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour. He noticed it go by anyway." }
   ],
   next: 'the_sheets'
 });

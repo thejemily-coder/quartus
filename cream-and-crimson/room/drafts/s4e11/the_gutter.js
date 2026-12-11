@@ -45,7 +45,7 @@ PART('the_gutter', {
     { t: 'p', text: "“Don’t,” she said. “Don’t tell me. Don’t you *dare* tell me. It is *so* much better if you don’t tell me.”" },
     { t: 'set', fx: { flag: { piperBoth: true } } },
     { t: 'p', text: "She waved a hand at the noise below them. “Come down the inside. There’s a keg in a bathtub on the second floor. It’s a terrible idea. Somebody’s going to fall in it. It might be me. You can manage the risk.”" },
-    { t: 'p', text: "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He had said on a dock that afternoon what he thought its owner had decided about him. It made no difference to where he meant to be standing when it rang. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof." },
+    { t: 'p', text: "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof." },
     { t: 'choice', id: 's4e11c13_roof', style: 'dialogue', prompt: "*There’s a keg in a bathtub.*", options: [
       { tag: 'Plain', text: "“I’m talking to somebody.”",
         fx: { flag: { s4e11Roof: 'talking' }, log: "Sat May 1, the Sig Theta roof. Piper asked me down to the party. I told her I'm talking to somebody." },
@@ -89,7 +89,7 @@ PART('the_gutter', {
     { t: 'p', text: "The lawn cheered without knowing what for. She went into her own party like a car going back out onto the track from the pits, and the porch took her, and the red jacket was gone." },
     { t: 'if', cond: "(s['piper.spark'] || 0) < 10", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
     { t: 'p', text: "He stood on a strange lawn under a gutter hanging by one screw, with his phone in his pocket. He took it out and looked. There it was, in among the D’s, somewhere between *Dad* and *Drew*, as if it had always been there: *Doug.*" },
-    { t: 'p', text: "He did not delete it. He did not call it. He put the phone back, and walked north." }
+    { t: 'p', text: "He did not delete it. He did not call it. He put the phone back, and walked back south." }
   ],
   next: 'usual'
 });

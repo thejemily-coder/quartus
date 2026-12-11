@@ -74,7 +74,7 @@ PART('second_tray', {
     { t: 'p', text: "“The desk will telephone. At its hour.”" },
     { t: 'p', text: "Its hour. On Wednesday it had come at twenty to ten, early. She was putting it back where it lived. He nodded." },
     { t: 'p', text: "She took both trays, his stacked on hers. She carried them across the room to the belt with her back straight, and went out through the doors into the sun, and did not look round. She never did." },
-    { t: 'p', text: "She had seen that it bothered him. She had fed him, and she had put the telephone back at its hour. What she had not done, the whole time they sat there, was ask him for one thing or tell him one. She was upset, and she was not going to say so, and she was not going to ask. He knew of only one kind of decision that looked like that from outside. He did not finish the thought." },
+    { t: 'p', text: "Afterward he turned it over. She had fed him and put the telephone back at its hour. What she had not done, all the time they sat there, was ask him for anything of her own, or tell him one thing about her week that she could not have told the whole table. Upset, and not going to say so, and not going to ask. He turned that over too, and did not like the side it landed on." },
     { t: 'if', cond: "f.s4e11Tray === 'stayed'", then: [
       { t: 'p', text: "He got to the lecture at twenty to two and took a seat on the aisle. He could not have said afterward what it had been about." }
     ], else: [

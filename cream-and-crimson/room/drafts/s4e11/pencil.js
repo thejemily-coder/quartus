@@ -16,7 +16,7 @@ PART('pencil', {
     { t: 'p', text: "One lamp. Two beds, a yard and a half apart." },
     { t: 'p', text: "Ruth Ann Yoder was asleep, braided, turned to the wall, an outline open face down on the blanket by her hip where it had slid out of her hand." },
     { t: 'p', text: "Caroline Whitlock sat on the edge of her bed with the BlackBerry in both hands. The screen still showed a call ended, six minutes and some seconds." },
-    { t: 'p', text: "She opened a blank message. Her thumbs went for some time. From across the room it was four lines, perhaps five, and none of it could be read." },
+    { t: 'p', text: "She opened a blank message. Her thumbs went for some time. It ran to four lines, perhaps five, and none of it could be read." },
     { t: 'p', text: "She read it through once. Then she held one key down until the field was white. She set the BlackBerry on the desk, face down. She did not look at it again." },
     { t: 'p', text: "She drew the planner out from under the Hobsbawm and opened it at the back, past the weeks, past the last of the dates, to a page that had none." },
     { t: 'p', text: "The folded legal sheet was there. Beside it, in pencil, a first name, which the light did not stay on long enough to read, and a telephone number. And beside those, a single capital and a period." },

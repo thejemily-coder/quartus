@@ -31,7 +31,7 @@ PART('the_sheets', {
     { t: 'p', text: "That was all of it. She asked nothing. She drew her feet up and lay down, and reached over and put out the desk lamp, and turned to the wall." },
     { t: 'p', text: "Ruth Ann undressed in the dark. Shoes were set down, one and then the other. Pins went onto the desk. She got into the bed that had been straightened for her." },
     { t: 'p', text: "After a while a small light came on under her blanket and made a tent of it." },
-    { t: 'p', text: "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard across a room. The pen went to the end of the last row and stopped above the paper. It made no stroke. There had been none to hear." },
+    { t: 'p', text: "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard across a room. The pen went to the end of the last row and stopped above the paper. It made no stroke. Tonight there had been no call at the hour to hear." },
     { t: 'p', text: "It moved down an inch, to clean paper. It wrote a heading, upright, as on a slate." },
     { t: 'p', text: "***C. — noticing.***" },
     { t: 'p', text: "Under the heading it made one stroke." },

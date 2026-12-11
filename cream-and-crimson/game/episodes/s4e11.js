@@ -1306,7 +1306,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "A breath, through the receiver. He heard her decide not to say anything else about it, ever."
+     "text": "A breath, through the receiver, and then the sound of a drawer being shut on the rest of it."
     },
     {
      "t": "p",
@@ -3969,7 +3969,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. The night before last Tuesday’s walk, on a dark path, she had asked him not to think one particular thing of her. Since Saturday she had not said one sentence to him that anybody could have thought it of. For most of the eighteen it had been almost exactly like October."
+     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October. A week ago last night, on a dark path, she had asked him not to think one particular thing of her. Since Saturday nothing she had said to him could have been mistaken for it."
     }
    ],
    "next": "whitlocks"
@@ -4315,7 +4315,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had changed the sheets at eight, as instructed by tape. He had put things away. He still did not know which things, so he had gone on putting them away until the room ran out. Isaiah’s side was already squared and empty, the duffel gone to Indianapolis."
+     "text": "He had changed the sheets on the bottom bunk at eight, as instructed by tape. He had put things away. He still did not know which things, so he had gone on putting them away until the room ran out. Isaiah’s side was already squared and empty, the duffel gone to Indianapolis."
     },
     {
      "t": "p",
@@ -4371,7 +4371,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline. It was a considerate thing to do, and he could not think of a reason for it that was good news. A person did not clear her own hour out of the road for something she meant to stand in front of. He was glad of ten o’clock all the same. That was true too."
+     "text": "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline. It was a considerate thing to do, and he could not think of a reason for it that was good news. A person did not clear her own hour for something she meant to stand in front of. He was glad of ten o’clock all the same."
     },
     {
      "t": "p",
@@ -4426,7 +4426,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had put things away. He had put away a towel, a cereal bowl, the Sunday paper, and at one point, for no reason he could reconstruct, the stapler. The sheets were clean. Across the room Isaiah’s bed was made so that you could have bounced a quarter off it, and there was a strip of masking tape on Isaiah’s own lamp, facing Wes’s side. *don’t narrate.*"
+     "text": "He had put things away. He had put away a towel, a cereal bowl, the Sunday paper, and at one point, for no reason he could reconstruct, the stapler. The sheets on the bottom bunk were clean. It was Isaiah’s bunk, and Isaiah’s arrangement, because a top bunk with twenty-eight inches to the tile was no place to take anybody’s advice, and Wes had made it so that you could have bounced a quarter off it. There was a strip of masking tape on Isaiah’s own lamp, facing Wes’s side. *don’t narrate.*"
     },
     {
      "t": "p",
@@ -4569,7 +4569,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They sat on the edge of his bed. She kissed his mouth, and the place under his ear, and stopped to see what that did to him."
+     "text": "They sat on the edge of the bottom bunk. She kissed his mouth, and the place under his ear, and stopped to see what that did to him."
     },
     {
      "t": "p",
@@ -4955,7 +4955,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour, and he noticed the hour anyway."
+     "text": "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour. He noticed it go by anyway."
     }
    ],
    "next": "the_sheets"
@@ -5041,7 +5041,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard across a room. The pen went to the end of the last row and stopped above the paper. It made no stroke. There had been none to hear."
+     "text": "Inside the tent was the anatomy text, open at the back endpaper. Blue ballpoint strokes ran down it in fives, row under row. They were the telephone calls she had heard across a room. The pen went to the end of the last row and stopped above the paper. It made no stroke. Tonight there had been no call at the hour to hear."
     },
     {
      "t": "p",
@@ -5323,7 +5323,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had seen that it bothered him. She had fed him, and she had put the telephone back at its hour. What she had not done, the whole time they sat there, was ask him for one thing or tell him one. She was upset, and she was not going to say so, and she was not going to ask. He knew of only one kind of decision that looked like that from outside. He did not finish the thought."
+     "text": "Afterward he turned it over. She had fed him and put the telephone back at its hour. What she had not done, all the time they sat there, was ask him for anything of her own, or tell him one thing about her week that she could not have told the whole table. Upset, and not going to say so, and not going to ask. He turned that over too, and did not like the side it landed on."
     },
     {
      "t": "if",
@@ -5776,7 +5776,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He kept walking. Lambda Nu’s porch went by on his own side, dark, the swing still, the porch light off. On the back of the folding chair at the end of the rail a strip of label tape caught the streetlight as he passed, white letters on black: *WHITLOCK’S.*"
+     "text": "He kept walking. Lambda Nu’s porch went by on his own side, dark, the swing still, the porch light off. On the back of the folding chair at the end of the rail a strip of white label tape caught the streetlight as he passed, black capitals on it: *WHITLOCK’S.*"
     },
     {
      "t": "p",
@@ -5846,7 +5846,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then, in the correct voice, with something under it he had not heard on this line since a dark path ten days ago:"
+     "text": "Then, in the correct voice, with something under it he had not heard on this line in ten days:"
     },
     {
      "t": "p",
@@ -5866,7 +5866,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He heard the arithmetic in it a moment late. *Two people.* She had counted the other walk as a standing thing, and arranged her own Thursdays round it."
+     "text": "He heard the arithmetic in it a moment late. *Two people.* She had counted the other walk as a standing thing."
     },
     {
      "t": "p",
@@ -6522,7 +6522,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. On Thursday there had been something to find; he had seen it across a tray. Tonight it was gone, or it had been put somewhere he could not get at. She had said the name level and sent him to a lake with something on his head. It sounded like a thing she had finished deciding. He was not relieved, and he could not see what right he had not to be."
+     "text": "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. Saying it had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find what he had seen across a tray on Thursday. It was gone, or put somewhere he could not get at. She had said it level and sent him to a lake with something on his head. It sounded finished. He stood there not knowing what to do with a thing that sounded finished."
     }
    ],
    "next": "the_knot"
@@ -7205,7 +7205,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes had not decided to say it. It was out over the water before he had."
+     "text": "Wes had not decided to say the rest. It was out over the water before he had."
     },
     {
      "t": "p",
@@ -7217,7 +7217,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“She hasn’t said anything. All week. That’s the point.” Wes kept his eyes on the lake. “She calls every night, same hour. Lunch Tuesday, lunch Thursday. She’s kind to me every day. There’s somebody I’ve been walking home, and she was told first, before anybody, and what she said was one word. Since then she’s been correct. If it mattered to her she’d say something. She’s a person who says things. I think she looked at it and decided I ought to go and have it. And she’s keeping the telephone on so I don’t feel dropped.”"
+     "text": "“She hasn’t said anything. All week. That’s the point.” Wes kept his eyes on the lake. “She calls every night. Wednesday she moved it out of my way, and Thursday she put it back. Lunch Tuesday, lunch Thursday. She’s kind. There’s a girl I’ve been walking home. The girl went and told her that same night, before I ever got the chance, and what came back was one word. Since then she’s been correct.”"
+    },
+    {
+     "t": "p",
+     "text": "Tack cracked a seed and did not say anything."
+    },
+    {
+     "t": "p",
+     "text": "“If it mattered to her she’d say something,” Wes said. “She’s a person who says things.” He stopped. “She’s keeping the telephone on so I don’t feel dropped. That’s what it is. I think she decided I ought to go and have it.”"
     },
     {
      "t": "p",
@@ -7225,7 +7233,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“And it’s been a good week,” Wes said. “That’s the part I can’t get straight. I like who I’m walking home. I’m not looking for a way out of that. I just didn’t know it would feel like this.”"
+     "text": "“And it’s been a good week,” Wes said. “That’s the part I can’t get straight. I like who I’m walking home. I’m not looking for a way out of that. It’s just that this other thing is sitting right next to it, and it doesn’t care.”"
     },
     {
      "t": "p",
@@ -7249,7 +7257,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Don’t change what I come out on this dock to say, neither.”"
+     "text": "“That don’t change what I come out on this dock to say,” Tack said."
     },
     {
      "t": "set",
@@ -7261,7 +7269,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“What you been doin’ all spring,” Tack said, “is handin’ it to people. Good women. I watched you. You set it in their hands and you said, hold this a minute while I go see about her. And they held it. And it was heavy, ’cause it’s heavy. And one at a time they set it down. One of ’em said so on a staircase. Loud. You told me.”"
+     "text": "“What you been doin’ all spring,” he went on, “is handin’ it to people. Good women. I watched you. You set it in their hands and you said, hold this a minute while I go see about her. And they held it. And it was heavy, ’cause it’s heavy. And one at a time they set it down. One of ’em said so on a staircase. Loud. You told me.”"
     },
     {
      "t": "p",
@@ -7338,7 +7346,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He buttoned it back in. It would go to Carmel on the ninth, by hand, as the chair required."
+     "text": "He buttoned it back in. It would go to Carmel on the eighth, by hand, as the chair required."
     },
     {
      "t": "p",
@@ -7624,7 +7632,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He had said on a dock that afternoon what he thought its owner had decided about him. It made no difference to where he meant to be standing when it rang. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof."
+     "text": "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof."
     },
     {
      "t": "choice",
@@ -7805,7 +7813,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not delete it. He did not call it. He put the phone back, and walked north."
+     "text": "He did not delete it. He did not call it. He put the phone back, and walked back south."
     }
    ],
    "next": "usual"
@@ -7819,7 +7827,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "He had sat down on the top step of Lambda Nu’s porch, beside the folding chair with the tape across its back. It was on the way, and he was not ready to be indoors. The house behind him was dark and mostly out. His nose was red from a day of wind on the lake. His hands still smelled of a gutter."
+     "text": "He had sat down on the top step of Lambda Nu’s porch, beside the folding chair with the tape across its back. It was a block and a half back the way he had come, and he was not ready to be indoors. The house behind him was dark and mostly out. His nose was red from a day of wind on the lake. His hands still smelled of a gutter."
     },
     {
      "t": "phone",
@@ -7915,11 +7923,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She said it as she would have confirmed a figure in a column. He had counted them on the walk up Jordan: seven calls this week, every one of them hers to place, and she had not missed one. *Correct* was the word for all of them."
+     "text": "She said it as she would have confirmed a figure in a column. He had counted them on the step before it rang, and this one made seven: every one of them hers to place, and she had not missed one. She called them *correct,* and he let it stand, though Tuesday’s had run eighteen minutes and Thursday’s had held a breath."
     },
     {
      "t": "p",
-     "text": "And she had not said *Wes* since Sunday. Not once this week had she let a call run on until one of them forgot the hour."
+     "text": "And she had not said *Wes* since Sunday. Not once since Tuesday’s eighteen minutes had she let a call run on until one of them forgot the hour."
     },
     {
      "t": "p",
@@ -7935,7 +7943,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was the nearest thing to the old voice he had heard in a week. It was over before he could answer it."
+     "text": "It was the nearest thing to the old voice since a minute and a half on Friday. It was over before he could answer it."
     },
     {
      "t": "p",
@@ -7959,7 +7967,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had said it aloud once, that afternoon, on a dock, to the one man who would not repeat it. Tack had called it a quiet, and said he was reading it. He read it again from the step, and it came out the same. Thursday stood. He had seen across a tray that she was upset, and he did not unsee it. What he had worked out since was what a person like her did with being upset. She decided, and then she was gracious about it: kind every day, correct every night, the hour kept, not one thing asked of him. So she had made up her mind. He was to go and have his good week and the weeks after it, with a girl she had no corrections for, and the desk would keep its hours so that nobody could say it had dropped him. None of it took anything off the bench at Read; that was a good thing, and it was still his. And tomorrow, a little after midnight, he would be wherever the telephone was. He did not know that. He knew what it looked like. It hurt in a place he had not planned for."
+     "text": "He had said it aloud once, on the dock, to the one man who would not repeat it. Tack had called it a quiet, and said he was reading it. He read it again from the step, and it came out the same. Thursday stood: he had seen across a tray that she was upset, and he did not unsee it. A woman like that did not come apart over a thing. She decided, and then she was gracious about it. None of it took anything off the bench at Read; that was a good thing, and it was still his. And tomorrow, a little after midnight, he would be wherever the telephone was. But she had made up her mind. He was to go and have his good week, and the weeks after it, with a girl she had no corrections for, and the desk would keep its hours so that nobody could say it had dropped him. He did not know that. He knew what it looked like. It hurt in a place he had not planned for."
     }
    ],
    "next": "pencil"
@@ -7985,7 +7993,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She opened a blank message. Her thumbs went for some time. From across the room it was four lines, perhaps five, and none of it could be read."
+     "text": "She opened a blank message. Her thumbs went for some time. It ran to four lines, perhaps five, and none of it could be read."
     },
     {
      "t": "p",

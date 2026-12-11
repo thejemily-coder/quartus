@@ -2,7 +2,7 @@
 // the beat header's "east" not used: no notice of change of venue was issued). Tue Apr 27, 7:55–10:20 PM. Wes, Caroline, Ruth Ann, Lincoln.
 // THE STATISTICAL EVENT: Wes and Ruth Ann up the west stair at once: "Arrivals... simultaneously. First instance in fifteen sessions...
 // Entered without inference." / "The chair observes that a first instance is not a series." / "Thank you, Mr. Zhou. I had wondered how
-// it would be written." Owen's 4:52 text under the table (*said it. me. cole's tomorrow.*). Ruth Ann on Lincoln's left, not beside Wes.
+// it would be written." Owen's 7:54 PM text under the table (*said it. me. cole's tomorrow.*). Ruth Ann on Lincoln's left, not beside Wes.
 // Season return ("fifteen of fifteen"; "absent from a ten o'clock class Monday. Reason not solicited."). PUBLICATIONS: *Tue 4/27. 5:31 PM.
 // "HEARD." Nine words.* ("The chair has no further information and seeks none."; Caroline turns a page; the HOLD untouched). Half-sheet:
 // the Senate hearing that began at ten (first Item since Saturday); she keeps it under the Hobsbawm. THE RUSH c6 s4e11c6_rush (numbers |

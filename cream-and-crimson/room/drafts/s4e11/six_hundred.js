@@ -51,7 +51,7 @@ PART('six_hundred', {
     { t: 'p', text: "“…Yeah.”" },
     { t: 'p', text: "“Wear something on your head. Good night, Kincaid.”" },
     { t: 'p', text: "The line closed. Fifteen minutes." },
-    { t: 'p', text: "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. On Thursday there had been something to find; he had seen it across a tray. Tonight it was gone, or it had been put somewhere he could not get at. She had said the name level and sent him to a lake with something on his head. It sounded like a thing she had finished deciding. He was not relieved, and he could not see what right he had not to be." }
+    { t: 'p', text: "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. Saying it had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find what he had seen across a tray on Thursday. It was gone, or put somewhere he could not get at. She had said it level and sent him to a lake with something on his head. It sounded finished. He stood there not knowing what to do with a thing that sounded finished." }
   ],
   next: 'the_knot'
 });
