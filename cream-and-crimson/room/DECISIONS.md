@@ -2021,3 +2021,8 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   W: "Could have gone without you mentioning his bed."
   C: "And I could go without you running through every sorority house on this street like it's your personal candy store, so I don't really want to hear it."
   Room notes: it calls back the S5 Wabash talk ("no timetable"; "I won't sit around"), so the talk's exact lines in the S5E01 ledger are the source to echo. Placement: when girlfriend #4 starts (S7), after the S6 finale. Caroline's "Kincaid"/"Wes" switch carries the turn, per WES & CAROLINE ROUNDS.
+
+## THE PRESSURES ON CAROLINE ENTER WES'S AWARENESS (user; S5 lightly, S6 more, CRUCIAL from S7 on)
+- The mysteries and pressures that push Caroline toward Reid against her wishes (Sean, Caroline's sister, her family's financial troubles, and anything else that does) must START ENTERING WES'S AWARENESS progressively, as they get closer, their bond deepens and she opens up.
+- Some of it surfaces in S5 and S6; it becomes MORE IMPORTANT once they are sleeping together (S7+), because there is a point at which Wes starts getting VERY UPSET that she is still with Reid. What he has learned by then is what makes that anger (and her inability to leave) legible to him and to the player.
+- Room: each season bible from S6 on carries a DISCLOSURE LADDER (what Wes learns, when, how: what she tells him, what he sees, what he works out) keyed to the relationship's depth; disclosure comes mostly from Caroline opening up, not from Wes investigating. The sealed solution stays sealed from the user (bibles, beats, leads §10); this ruling governs pacing of Wes's in-story knowledge only. KNOWLEDGE_LEDGER logs each step exactly.
