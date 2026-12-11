@@ -1954,3 +1954,10 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - **That person will be CAROLINE, but not yet (FORWARD, S6 or S7).** Order: (1) Nora meets Wes's next girlfriend in Bloomington and says drily to Wes, in deliberate earshot of Caroline (sense, near-verbatim): "I'm not going to bother learning her name because Caroline is the only one who sticks around."; (2) more time with Caroline and the Kincaids; (3) then Nora tells Caroline herself. Room: Caroline already holds the outline of April 2008 from Wes; what Nora gives her is the story from Nora's side, in Nora's words. Sealed details stay sealed in the writers' files until then.
   - **FORWARD (junior-year seasons):** Nora's independent relationship with Caroline when Nora is an IU freshman (fall 2011, Wes and Caroline's junior year) is a rich thread of its own.
   - S5 on the page: the ask and her answer only; nothing sealed is told.
+- **Q9 NORA'S OWN SUMMER (user): ALL FOUR, plus two notes.**
+  - **College visits, IU included:** Wes drives her to Bloomington for a visit to a nearly empty summer campus (his world, Jordan Avenue, the porch). Plants her eventual IU choice without settling it.
+  - **A photography job or course:** her work gets better and more her own; someone outside the family takes her seriously.
+  - **Her own friends and a crush:** a summer social life Wes only half sees (friends, someone she likes, a curfew argument). Age-appropriate; seen from a brother's distance; she is 16 (minor rule applies, no sexual framing).
+  - **Watching the Caroline visit:** the Fourth of July visit through Nora's lens (her camera; one exchange between the two of them); seed of the later Nora/Caroline thread.
+  - **(user) Nora gets more of the REAL Kelsey story than any other Kincaid** (what happened, and why it ended).
+  - **(user) Nora has already noticed how Caroline and Wes look at each other** (keep consistent with what the page has shown; check the ledger); this summer she may say something about it to Wes, dry and in her voice.
