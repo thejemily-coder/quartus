@@ -24,19 +24,19 @@ Season 5 is one long Midwestern summer: a race in May, a parade in June, the Fou
 
 **Wes and Caroline.** Four visits in one summer. How close can two people get while keeping one line?
 
-**Hannah.** She's home too. She has one rule. What is it?
+**Hannah.** She's home too, and Monday still exists. What does she see before he does?
 
-**Piper.** She texts first, she talks in a race announcer's voice, and she knows exactly what she is and isn't asking for. What's she asking for in August?
+**Piper.** She texts first, she talks in a race announcer's voice, and she knows exactly what she is and isn't asking for. How long can that last?
 
 **Immy.** She is on the river all summer, and she would rather argue. About what?
 
-**Nora.** Last spring she told him to ask again in the summer. He will. What will she say?
+**Nora.** In January she told him to ask again in the summer. He will. What will she say?
 
 **Jim.** He wants to see the fall schedule. All of it. What does he see?
 
 **Teddy.** He is about to turn twelve, and he has a presentation prepared. Will it work?
 
-**Tack.** He's gone home to Tennessee. Who calls whom on Sundays?
+**Tack.** He's gone to Tennessee. Who calls whom on Sundays?
 
 **The house.** Everyone scatters for the summer, and somebody still notices everything. Who's watching?
 
@@ -44,7 +44,7 @@ Season 5 is one long Midwestern summer: a race in May, a parade in June, the Fou
 
 ## The mystery
 
-The spring was about what gets seen. The summer is about what gets kept: in a camera, in a file, in a mailbox, in a box in a garage. The phones are getting smarter, and everyone is a little easier to find.
+The spring was about what gets seen. The summer is about what gets kept, and who is keeping it. The phones are getting smarter, and everyone is a little easier to find.
 
 You won't be told more than Wes knows. Sometimes you'll be shown a little more than he sees.
 
@@ -73,7 +73,7 @@ You won't be told more than Wes knows. Sometimes you'll be shown a little more t
 | Fri Jul 16 | A movie about dreams |
 | Fri Jul 23 - Sun Jul 25 | A weekend in the city, and the weather |
 | Fri Aug 6 - Sun Aug 8 | Lollapalooza |
-| Thu Aug 12 | A new phone that isn't the obvious one |
+| Thu Aug 12 | A new phone |
 | Sat Aug 14 | The Indiana State Fair |
 | Tue Aug 17 | A verdict in Chicago |
 | Sun Aug 22 | Move-in, third floor front |
@@ -87,13 +87,13 @@ The fall belongs to Season 6.
 
 | Ep | Title | Dates | Worlds |
 |---|---|---|---|
-| 1 | Commencement (long) | May 8-15 | Assembly Hall, the Kincaid table, a telephone, a riverbank in West Lafayette |
-| 2 | Boots | May 16-31 | A back step in Carmel, a job site in Noblesville, the Speedway, a garage roof |
+| 1 | Commencement (long) | May 8-15 | Assembly Hall, the Kincaid table, a telephone, West Lafayette |
+| 2 | Boots | May 16-31 | A dock on a reservoir, a job site in Noblesville, the Speedway, a garage roof |
 | 3 | Parade | Jun 1-13 | I-65 south with a sister, Jordan Avenue, a Wrigleyville futon, Michigan Avenue |
 | 4 | The Fourth | Jun 14-Jul 5 | A crew radio, a Father's Day table, a river town, the Kincaids' lawn and roof |
-| 5 | High Water | Jul 6-25 | Clarksville, Tennessee, a movie theater, a jazz bar, a city under water |
-| 6 | Grant Park | Jul 26-Aug 8 | Speedway, the Ohio River at night, Grant Park |
-| 7 | Move-In (long) | Aug 9-28 | The State Fair, a Carmel bedroom, a courthouse in Chicago, Lambda Nu, Jordan Avenue |
+| 5 | High Water | Jul 6-25 | Clarksville, Tennessee, a movie theater, the Ohio River at night, a jazz bar, a city under water |
+| 6 | Grant Park | Jul 26-Aug 8 | Speedway, a pickup court in Indianapolis, Grant Park |
+| 7 | Move-In (long) | Aug 9-28 | The State Fair, a Monday in Noblesville, a courthouse in Chicago, Lambda Nu, Jordan Avenue |
 
 ---
 
@@ -111,6 +111,6 @@ The romance is as frank and literary as before. There's a romantic scene every e
 2. **Boots.** Real boots, a back step, and the month of May at the Speedway.
 3. **Parade.** A sister on a campus tour, and two million people on Michigan Avenue.
 4. **The Fourth.** A birthday, a new phone, a river town, and fireworks over a cul-de-sac.
-5. **High Water.** A day in Tennessee, a spinning top, and a storm that floods the city.
-6. **Grant Park.** Old photographs, a river at night, and three days in the park.
-7. **Move-In.** A butter cow, a verdict, a new card, and a street in Bloomington the weekend everyone comes back.
+5. **High Water.** A day in Tennessee, a spinning top, a river at night, and a storm that floods the city.
+6. **Grant Park.** Old photographs, a pickup game, and three days in the park.
+7. **Move-In.** A butter cow, a verdict, and a street in Bloomington the weekend everyone comes back.

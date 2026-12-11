@@ -200,7 +200,7 @@ Iron Man 2 (May 7) https://www.boxofficemojo.com/calendar/2010-05-07 ; Robin Hoo
 
 ### E3. Elsewhere on the contact list
 - **Clarksville, TN (Tack):** recovering from the **May 1-2, 2010 Tennessee floods** (Nashville and Middle Tennessee) [UNVERIFIED this pass; check before use: if confirmed, site-prep and grading work after the flood is plausible demand for Tack's company]. Fort Campbell is next door.
-- **Madison, WI (Immy):** Big Ten college town in summer; Nebraska's move is local news there too. https://uwbadgers.com/news/2010/6/11/University_of_Nebraska_approved_to_join_Big_Ten_Conference
+- **Madison, Indiana (Immy, her hometown; an Ohio River town in Jefferson County):** summer river town; the Madison Regatta (hydroplane races) is its Fourth of July weekend event. (Corrected: an earlier draft placed Immy in Madison, Wisconsin; Colin is the one going to Madison, WI in August.)
 - **Merrillville / East Chicago (Dani, Teo):** the Region; Chicago TV, Chicago sports (the Blackhawks parade reaches them too), the South Shore Line, the mills; Dani's prepaid phone.
 - **Bloomington (Isaiah, summer):** quiet; summer sessions; townies reclaim Kirkwood; the IDS publishes on a summer schedule; Lake Monroe; Isaiah at the Banneker Community Center (canon). IU's fall 2010 classes and Welcome Week dates UNVERIFIED this pass (check before setting move-in day).
 
