@@ -3969,7 +3969,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. For most of the eighteen it had been almost exactly like October."
+     "text": "She knew what tomorrow was. She had said nothing about it for eighteen minutes, and neither had he. The night before last Tuesday’s walk, on a dark path, she had asked him not to think one particular thing of her. Since Saturday she had not said one sentence to him that anybody could have thought it of. For most of the eighteen it had been almost exactly like October."
     }
    ],
    "next": "whitlocks"
@@ -4371,7 +4371,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline."
+     "text": "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline. It was a considerate thing to do, and he could not think of a reason for it that was good news. A person did not clear her own hour out of the road for something she meant to stand in front of. He was glad of ten o’clock all the same. That was true too."
     },
     {
      "t": "p",
@@ -4955,7 +4955,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The phone had not rung at its hour for the first night since August, and he noticed the time anyway."
+     "text": "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour, and he noticed the hour anyway."
     }
    ],
    "next": "the_sheets"
@@ -5320,6 +5320,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "She took both trays, his stacked on hers. She carried them across the room to the belt with her back straight, and went out through the doors into the sun, and did not look round. She never did."
+    },
+    {
+     "t": "p",
+     "text": "She had seen that it bothered him. She had fed him, and she had put the telephone back at its hour. What she had not done, the whole time they sat there, was ask him for one thing or tell him one. She was upset, and she was not going to say so, and she was not going to ask. He knew of only one kind of decision that looked like that from outside. He did not finish the thought."
     },
     {
      "t": "if",
@@ -5859,6 +5863,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "It was very nearly an Item. He said, “Okay.”"
+    },
+    {
+     "t": "p",
+     "text": "He heard the arithmetic in it a moment late. *Two people.* She had counted the other walk as a standing thing, and arranged her own Thursdays round it."
     },
     {
      "t": "p",
@@ -6514,7 +6522,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. He did not know which of those two facts he was supposed to be relieved by."
+     "text": "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. On Thursday there had been something to find; he had seen it across a tray. Tonight it was gone, or it had been put somewhere he could not get at. She had said the name level and sent him to a lake with something on his head. It sounded like a thing she had finished deciding. He was not relieved, and he could not see what right he had not to be."
     }
    ],
    "next": "the_knot"
@@ -6528,7 +6536,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "Tack’s Ranger had a bench seat and a transmission with a personality, and they went south on 446 three across: Tack driving, in the blue Kentucky cap, with his left elbow out the window; Sully in the middle with his bad knee folded up against the dash and the Sox cap on backward; Wes on the door, with Lincoln’s envelope in his shirt pocket, buttoned in. Tack drove the limit. Cars stacked up behind them on the two-lane and went round on the straights, and Tack let every one of them go with a small nod, as though waving them through a gate."
+     "text": "Tack’s Ranger had a bench seat and a transmission with a personality, and they went south on 446 three across: Tack driving, in the gray cap, with his left elbow out the window; Sully in the middle with his bad knee folded up against the dash and the blue Kentucky cap on, a size too big, the brim pushed up with one finger; Wes on the door, with Lincoln’s envelope in his shirt pocket, buttoned in. Tack drove the limit. Cars stacked up behind them on the two-lane and went round on the straights, and Tack let every one of them go with a small nod, as though waving them through a gate."
     },
     {
      "t": "p",
@@ -7019,11 +7027,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then the band at the track started the song, and the crowd in Louisville started singing it in the rain, and Tack stood up off the bench and took his cap off."
+     "text": "Then the band at the track started the song, and the crowd in Louisville started singing it in the rain, and Tack stood up off the bench and took his cap off. Beside him, a second late, Sully took off the blue one, which was Tack’s, and Kentucky’s. Tack did not look."
     },
     {
      "t": "p",
-     "text": "He did not make anything of it. He stood at the rail of a plywood bar in Indiana with the cap against his chest, and his face did nothing at all. He was from Pike County, and it was his state’s song, and a dozen men in vacation hats went quiet one after another without knowing why. When it was done he put the cap back on and sat down."
+     "text": "He did not make anything of it. He stood at the rail of a plywood bar in Indiana with the gray cap against his chest, and his face did nothing at all. He was from Pike County, and it was his state’s song, and a dozen men in vacation hats went quiet one after another without knowing why. When it was done he put the cap back on and sat down."
     },
     {
      "t": "p",
@@ -7197,6 +7205,62 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "Wes had not decided to say it. It was out over the water before he had."
+    },
+    {
+     "t": "p",
+     "text": "“I think she’s done with it,” he said. “I think she’s let me go.”"
+    },
+    {
+     "t": "p",
+     "text": "Tack split a seed. “She say that.”"
+    },
+    {
+     "t": "p",
+     "text": "“She hasn’t said anything. All week. That’s the point.” Wes kept his eyes on the lake. “She calls every night, same hour. Lunch Tuesday, lunch Thursday. She’s kind to me every day. There’s somebody I’ve been walking home, and she was told first, before anybody, and what she said was one word. Since then she’s been correct. If it mattered to her she’d say something. She’s a person who says things. I think she looked at it and decided I ought to go and have it. And she’s keeping the telephone on so I don’t feel dropped.”"
+    },
+    {
+     "t": "p",
+     "text": "The shell went in the pocket."
+    },
+    {
+     "t": "p",
+     "text": "“And it’s been a good week,” Wes said. “That’s the part I can’t get straight. I like who I’m walking home. I’m not looking for a way out of that. I just didn’t know it would feel like this.”"
+    },
+    {
+     "t": "p",
+     "text": "Tack did not say anything for a long time. Down the dock a halyard was ticking against a mast. He ate one seed, and took his time over it."
+    },
+    {
+     "t": "p",
+     "text": "“You ask her?”"
+    },
+    {
+     "t": "p",
+     "text": "“No.”"
+    },
+    {
+     "t": "p",
+     "text": "“Then what you got’s a quiet,” Tack said. “And you’re readin’ it. Man can read a quiet whichever way he’s scared of.” He turned the bag over in his hand. “I ain’t on that phone. I don’t know what she’s done. I told you a long time back what kind it is, the kind you can’t even be sore at. Expensive kind. It ain’t got cheaper.”"
+    },
+    {
+     "t": "p",
+     "text": "He put the shell with the others."
+    },
+    {
+     "t": "p",
+     "text": "“Don’t change what I come out on this dock to say, neither.”"
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "limboVoiced": true
+      }
+     }
+    },
+    {
+     "t": "p",
      "text": "“What you been doin’ all spring,” Tack said, “is handin’ it to people. Good women. I watched you. You set it in their hands and you said, hold this a minute while I go see about her. And they held it. And it was heavy, ’cause it’s heavy. And one at a time they set it down. One of ’em said so on a staircase. Loud. You told me.”"
     },
     {
@@ -7344,7 +7408,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They went north three across, with the lake going flat and bright behind them in the side mirror. Tack drove the limit. Sully was asleep before they reached the causeway, with his cap down over his eyes and his good knee against Wes’s and his bad one against the dash, and he snored like a generator all the way back to Bloomington, and nobody woke him, and nobody turned the radio down."
+     "text": "They went north three across, with the lake going flat and bright behind them in the side mirror. Tack drove the limit. Sully was asleep before they reached the causeway, with the blue cap down over his eyes and his good knee against Wes’s and his bad one against the dash, and he snored like a generator all the way back to Bloomington, and nobody woke him, and nobody turned the radio down."
     }
    ],
    "next": "drawer"
@@ -7560,7 +7624,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof."
+     "text": "He thought about it for exactly as long as it took two names to arrive, and they came in the order he would not have chosen. A girl on a bench a week ago, with a pharmacology text shut on her knee, who had said she would like to continue, and he had said so too. And a telephone that was going to ring at its hour, a little after midnight, wherever he happened to be. He had said on a dock that afternoon what he thought its owner had decided about him. It made no difference to where he meant to be standing when it rang. He did not sort them. He did not try to. They were both there, and either one was reason enough, and together they were not a thing he could have explained on a roof."
     },
     {
      "t": "choice",
@@ -7879,6 +7943,14 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "“Good night,” he said."
+    },
+    {
+     "t": "p",
+     "text": "The line did not close. For two or three seconds he could hear the room at Read around her, and her in it. He waited. Nothing came. Then it closed."
+    },
+    {
+     "t": "p",
      "text": "Six minutes. He put the phone away and stayed where he was, under her name on a strip of tape. Across the street a suspended house had every light on."
     },
     {
@@ -7887,7 +7959,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had read her one way since Thursday. Sitting under the tape, he read her the other. A person who was upset said so, sooner or later, to somebody. She had said nothing. She had been kind every day and correct every night and had not asked him for a single thing. From the step it looked like a woman who had made up her mind: that he was Ruth Ann’s now, the way a thing becomes somebody’s once you stop asking after it, and that the desk would keep its hours and let him go. He did not know that. He knew what it looked like. It hurt in a place he had not planned for."
+     "text": "He had said it aloud once, that afternoon, on a dock, to the one man who would not repeat it. Tack had called it a quiet, and said he was reading it. He read it again from the step, and it came out the same. Thursday stood. He had seen across a tray that she was upset, and he did not unsee it. What he had worked out since was what a person like her did with being upset. She decided, and then she was gracious about it: kind every day, correct every night, the hour kept, not one thing asked of him. So she had made up her mind. He was to go and have his good week and the weeks after it, with a girl she had no corrections for, and the desk would keep its hours so that nobody could say it had dropped him. None of it took anything off the bench at Read; that was a good thing, and it was still his. And tomorrow, a little after midnight, he would be wherever the telephone was. He did not know that. He knew what it looked like. It hurt in a place he had not planned for."
     }
    ],
    "next": "pencil"
@@ -7909,7 +7981,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Caroline Whitlock set the BlackBerry down on the desk. She did not look at it again."
+     "text": "Caroline Whitlock sat on the edge of her bed with the BlackBerry in both hands. The screen still showed a call ended, six minutes and some seconds."
+    },
+    {
+     "t": "p",
+     "text": "She opened a blank message. Her thumbs went for some time. From across the room it was four lines, perhaps five, and none of it could be read."
+    },
+    {
+     "t": "p",
+     "text": "She read it through once. Then she held one key down until the field was white. She set the BlackBerry on the desk, face down. She did not look at it again."
     },
     {
      "t": "p",
@@ -7939,7 +8019,8 @@ CC.registerEpisode({
      "t": "set",
      "fx": {
       "flag": {
-       "plannerPencil": true
+       "plannerPencil": true,
+       "unsentItem": true
       }
      }
     },

@@ -1,7 +1,7 @@
 // S4E11 usual — "Its Hour" — TIER-1 (Wes/Caroline). CALL #91. The Lambda Nu porch, empty. Sun May 2, 12:05–12:11 AM.
 // The desk, at its hour. "Kincaid. Report the lake." He does; she receives it well. m13 s4e11m13_roofcall (mention the roof | don't):
 // she receives it pleasantly and asks NOTHING on the first; no name is said on either. "Seven. Correct." (her roll-call register).
-// Seven nights, every one correct; no "Wes" since Sunday, no call run long. Q12: he reads her silence as letting him go (interior only). "Not no hours, Kincaid."
+// Seven nights, every one correct; no "Wes" since Sunday, no call run long. Q12: step 5, settles; voiced only in the_knot; the line held open 2-3 seconds. "Not no hours, Kincaid."
 // NEVER: "Wes"; a question from her; the phrase; the Sunday word; "Good."; him naming the difference; a call back; Ruth Ann discussed;
 // the roof girl's name. Flags: sevenCorrect, s4e11RoofCall. Stats: calls.count +1 (-> 91).
 PART('usual', {
@@ -42,9 +42,11 @@ PART('usual', {
     { t: 'p', text: "“Not no hours, Kincaid.”" },
     { t: 'p', text: "It was the nearest thing to the old voice he had heard in a week. It was over before he could answer it." },
     { t: 'p', text: "“Good night.”" },
+    { t: 'p', text: "“Good night,” he said." },
+    { t: 'p', text: "The line did not close. For two or three seconds he could hear the room at Read around her, and her in it. He waited. Nothing came. Then it closed." },
     { t: 'p', text: "Six minutes. He put the phone away and stayed where he was, under her name on a strip of tape. Across the street a suspended house had every light on." },
     { t: 'p', text: "By any count he knew how to keep, it had been a good week." },
-    { t: 'p', text: "He had read her one way since Thursday. Sitting under the tape, he read her the other. A person who was upset said so, sooner or later, to somebody. She had said nothing. She had been kind every day and correct every night and had not asked him for a single thing. From the step it looked like a woman who had made up her mind: that he was Ruth Ann’s now, the way a thing becomes somebody’s once you stop asking after it, and that the desk would keep its hours and let him go. He did not know that. He knew what it looked like. It hurt in a place he had not planned for." }
+    { t: 'p', text: "He had said it aloud once, that afternoon, on a dock, to the one man who would not repeat it. Tack had called it a quiet, and said he was reading it. He read it again from the step, and it came out the same. Thursday stood. He had seen across a tray that she was upset, and he did not unsee it. What he had worked out since was what a person like her did with being upset. She decided, and then she was gracious about it: kind every day, correct every night, the hour kept, not one thing asked of him. So she had made up her mind. He was to go and have his good week and the weeks after it, with a girl she had no corrections for, and the desk would keep its hours so that nobody could say it had dropped him. None of it took anything off the bench at Read; that was a good thing, and it was still his. And tomorrow, a little after midnight, he would be wherever the telephone was. He did not know that. He knew what it looked like. It hurt in a place he had not planned for." }
   ],
   next: 'pencil'
 });

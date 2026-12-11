@@ -165,7 +165,7 @@ PART('four_n_twelve', {
     { t: 'p', text: "In the vestibule she looked through both panes, both ways. Then she kissed him, once, short, with her hand on his chest." },
     { t: 'p', text: "“Good night, Wesley. It was correct.” She had her card in her hand. “I mean that in the larger sense.”" },
     { t: 'p', text: "She went in, and up." },
-    { t: 'p', text: "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The phone had not rung at its hour for the first night since August, and he noticed the time anyway." }
+    { t: 'p', text: "He walked back up Jordan by himself. His shoulders stung where her nails had been. He was, as far as he could tell, happy. At ten to one he was passing the Zeta hedge. The call had come early tonight, so nothing was going to ring at its hour, and he noticed the hour anyway." }
   ],
   next: 'the_sheets'
 });

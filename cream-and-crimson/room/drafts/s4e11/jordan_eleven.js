@@ -123,6 +123,7 @@ PART('jordan_eleven', {
     { t: 'p', text: "“I shall take the Saab on Thursdays. Not because he said it. Because you will otherwise walk two people home and be late for your own bed.”" },
     { t: 'set', fx: { flag: { saabThursdays: true } } },
     { t: 'p', text: "It was very nearly an Item. He said, “Okay.”" },
+    { t: 'p', text: "He heard the arithmetic in it a moment late. *Two people.* She had counted the other walk as a standing thing, and arranged her own Thursdays round it." },
     { t: 'p', text: "“Good night, Kincaid.”" },
     { t: 'p', text: "The line closed. He sat on the floor with the phone on his knee and looked at the mark on his thumb until it was gone." }
   ],

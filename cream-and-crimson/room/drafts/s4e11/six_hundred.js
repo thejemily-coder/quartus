@@ -5,6 +5,7 @@
 // SurveyUSA Apr 29): the former senator 36, the former congressman 24, the state senator 18; four days. Then she says "Ruth Ann," level,
 // the first time on a call this week. "Wear something on your head. Good night, Kincaid."
 // NEVER: "Wes"; the Fifth Paper's authorship aloud; Reid quoted at length; a candidate named; a result; Thursday's lunch; "Good.".
+// Q12 step 4: it sounds finished; he is not relieved (interior only).
 // Flags: pohlVerdict, beatInAugust, pollFiled, saidHerName. Stats: calls.count +1 (-> 90).
 PART('six_hundred', {
   title: "Six Hundred",
@@ -50,7 +51,7 @@ PART('six_hundred', {
     { t: 'p', text: "“…Yeah.”" },
     { t: 'p', text: "“Wear something on your head. Good night, Kincaid.”" },
     { t: 'p', text: "The line closed. Fifteen minutes." },
-    { t: 'p', text: "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. He did not know which of those two facts he was supposed to be relieved by." }
+    { t: 'p', text: "He stood at the window with the phone against his chest. Down in the lot somebody was trying to parallel park a Jeep and getting it wrong. She had said the name. It had cost her nothing that a microphone could have found. He had been listening for a week with something better than a microphone, and tonight he could not find it either. On Thursday there had been something to find; he had seen it across a tray. Tonight it was gone, or it had been put somewhere he could not get at. She had said the name level and sent him to a lake with something on his head. It sounded like a thing she had finished deciding. He was not relieved, and he could not see what right he had not to be." }
   ],
   next: 'the_knot'
 });

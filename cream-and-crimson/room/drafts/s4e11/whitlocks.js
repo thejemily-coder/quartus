@@ -115,7 +115,7 @@ PART('whitlocks', {
     { t: 'p', text: "“Good night,” he said." },
     { t: 'p', text: "“Good night, Kincaid.”" },
     { t: 'p', text: "The line closed. Fifty-one seconds. He looked at the number on the screen until it went dark." },
-    { t: 'p', text: "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline." },
+    { t: 'p', text: "He heard what it was. She had been told where her roommate would be at ten o’clock. She had taken her own hour and moved it out of the way, and called to say so, and made it sound like a deadline. It was a considerate thing to do, and he could not think of a reason for it that was good news. A person did not clear her own hour out of the road for something she meant to stand in front of. He was glad of ten o’clock all the same. That was true too." },
     { t: 'p', text: "The sheets were clean. The things were put away. He stood in the middle of the room with the phone in his hand for a good deal longer than the call had lasted. Then he put it face up on the desk." }
   ],
   next: 'four_n_twelve'

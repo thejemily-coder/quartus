@@ -5,10 +5,11 @@
 // THE KNOT (per showrunner + usual.js): Denny teaches Tack the cleat hitch, slowly, twice ("outranked by a cleat"); Tack shows him the Campbell
 // rope knot back ("That ain't a boat knot."). "I'LL HOLD HIS" PAID: Tack takes Denny's bow line; Denny holds the beer; Denny laughs.
 // Sully/Denny (four modest lines): "I ain't swung at a man since Reagan." (his phrase re-pointed, knowingly); Mishawaka; the streak (told Teddy
-// at Christmas); "Then count. I ain't your mother." Derby on the bar TV: "My Old Kentucky Home" (Tack's cap off), Super Saver and Borel on the
+// at Christmas); "Then count. I ain't your mother." Derby on the bar TV: "My Old Kentucky Home" (Tack's gray cap off; Sully in the blue Kentucky cap), Super Saver and Borel on the
 // rail in the slop (no post time, no favorite, no other horse); Denny "Rail. Shortest way round."; "Home" off a pontoon radio after (title only).
 // m12 s4e11m12_derby (Lincoln's book). c12 s4e11c12_tack (temper / house / her): LAST ADVICE verbatim, same on all three. Ruth Ann and Caroline
-// unnamed. NEVER: Ruth Ann/Ellen; a drink for Sully; the key; "Don't be a hero"; the marina named; Bloomington's sky; Jordan told to Denny.
+// unnamed. NEVER: Ruth Ann/Ellen; a drink for Sully; the key; "Don't be a hero"; the marina named; Bloomington's sky; Jordan told to Denny; the misreading voiced twice; Tack ruling on her.
+// Q12: THE VOICING (once, to Tack, common text before the LAST ADVICE; no names); flag limboVoiced.
 // Flags: tackMetDenny, knotTaught, heldHisLine, sullySeventyEight, sinceReagan, tackLastAdvice, derbySaver, parcelStakes, s4e11Tack.
 // Stats: tack.bond +1; sully.bond +1; lot.odds +1 on Super Saver.
 PART('the_knot', {
@@ -18,7 +19,7 @@ PART('the_knot', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Tack’s Ranger had a bench seat and a transmission with a personality, and they went south on 446 three across: Tack driving, in the blue Kentucky cap, with his left elbow out the window; Sully in the middle with his bad knee folded up against the dash and the Sox cap on backward; Wes on the door, with Lincoln’s envelope in his shirt pocket, buttoned in. Tack drove the limit. Cars stacked up behind them on the two-lane and went round on the straights, and Tack let every one of them go with a small nod, as though waving them through a gate." },
+    { t: 'p', text: "Tack’s Ranger had a bench seat and a transmission with a personality, and they went south on 446 three across: Tack driving, in the gray cap, with his left elbow out the window; Sully in the middle with his bad knee folded up against the dash and the blue Kentucky cap on, a size too big, the brim pushed up with one finger; Wes on the door, with Lincoln’s envelope in his shirt pocket, buttoned in. Tack drove the limit. Cars stacked up behind them on the two-lane and went round on the straights, and Tack let every one of them go with a small nod, as though waving them through a gate." },
     { t: 'p', text: "The road dropped down through the trees and came out on the causeway, and all at once there was water on both sides of the truck, flat and brown-green and enormous, with the wind roughing it up in patches. The sky over the lake was low and the color of dishwater, and it spat and quit and spat again." },
     { t: 'p', text: "Sully looked out the windshield at it." },
     { t: 'p', text: "“Seventy-eight,” he said. To the windshield. To the lake, maybe. Not to either of them." },
@@ -128,8 +129,8 @@ PART('the_knot', {
     ] },
     { t: 'card', kind: 'time', text: "EARLY EVENING" },
     { t: 'p', text: "The television was bolted to the post over the bait cooler, an old tube set in a steel cage, and somebody had found NBC on it, mostly. Louisville was under rain. The track at Churchill Downs was soup. The men in the deck bar said so to each other knowledgeably, as though any of them had ever stood in it." },
-    { t: 'p', text: "Then the band at the track started the song, and the crowd in Louisville started singing it in the rain, and Tack stood up off the bench and took his cap off." },
-    { t: 'p', text: "He did not make anything of it. He stood at the rail of a plywood bar in Indiana with the cap against his chest, and his face did nothing at all. He was from Pike County, and it was his state’s song, and a dozen men in vacation hats went quiet one after another without knowing why. When it was done he put the cap back on and sat down." },
+    { t: 'p', text: "Then the band at the track started the song, and the crowd in Louisville started singing it in the rain, and Tack stood up off the bench and took his cap off. Beside him, a second late, Sully took off the blue one, which was Tack’s, and Kentucky’s. Tack did not look." },
+    { t: 'p', text: "He did not make anything of it. He stood at the rail of a plywood bar in Indiana with the gray cap against his chest, and his face did nothing at all. He was from Pike County, and it was his state’s song, and a dozen men in vacation hats went quiet one after another without knowing why. When it was done he put the cap back on and sat down." },
     { t: 'p', text: "Sully looked at Wes behind Tack’s back. Wes shook his head a quarter of an inch. Sully nodded, and did not do a bit." },
     { t: 'p', text: "They went off in the slop, twenty horses in a wall of brown spray, and for a while you could not tell any of them from any other. Then one of them came up the inside. It went to the rail as if there were nowhere else on the track and stayed there the whole way round, mud flying off it in sheets, and in the stretch it went away from them." },
     { t: 'p', text: "The man on the television was shouting *Super Saver* and *Calvin Borel*, and somebody at the end of the bar was shouting *Bo-rail*, and it was Borel’s third Derby in four years. The deck bar made the noise a deck bar makes, a dozen men with no money on it slapping the rail and the posts and each other." },
@@ -173,6 +174,19 @@ PART('the_knot', {
     { t: 'p', text: "He was quiet a minute. A boat went by, way out, towing nobody." },
     { t: 'p', text: "“I told you once, don’t carry it. Hold it or use it. That was about a thing in a truck, and I was right about that thing. This here’s a different animal. This one you don’t get to use. And nobody can hold it for you. I know which girl, Catcher. I been knowin’ since March. Kitchen phone rang at two in the mornin’, and I didn’t need tellin’ who.”" },
     { t: 'p', text: "He did not say her name. He was not going to say it on a dock." },
+    { t: 'p', text: "Wes had not decided to say it. It was out over the water before he had." },
+    { t: 'p', text: "“I think she’s done with it,” he said. “I think she’s let me go.”" },
+    { t: 'p', text: "Tack split a seed. “She say that.”" },
+    { t: 'p', text: "“She hasn’t said anything. All week. That’s the point.” Wes kept his eyes on the lake. “She calls every night, same hour. Lunch Tuesday, lunch Thursday. She’s kind to me every day. There’s somebody I’ve been walking home, and she was told first, before anybody, and what she said was one word. Since then she’s been correct. If it mattered to her she’d say something. She’s a person who says things. I think she looked at it and decided I ought to go and have it. And she’s keeping the telephone on so I don’t feel dropped.”" },
+    { t: 'p', text: "The shell went in the pocket." },
+    { t: 'p', text: "“And it’s been a good week,” Wes said. “That’s the part I can’t get straight. I like who I’m walking home. I’m not looking for a way out of that. I just didn’t know it would feel like this.”" },
+    { t: 'p', text: "Tack did not say anything for a long time. Down the dock a halyard was ticking against a mast. He ate one seed, and took his time over it." },
+    { t: 'p', text: "“You ask her?”" },
+    { t: 'p', text: "“No.”" },
+    { t: 'p', text: "“Then what you got’s a quiet,” Tack said. “And you’re readin’ it. Man can read a quiet whichever way he’s scared of.” He turned the bag over in his hand. “I ain’t on that phone. I don’t know what she’s done. I told you a long time back what kind it is, the kind you can’t even be sore at. Expensive kind. It ain’t got cheaper.”" },
+    { t: 'p', text: "He put the shell with the others." },
+    { t: 'p', text: "“Don’t change what I come out on this dock to say, neither.”" },
+    { t: 'set', fx: { flag: { limboVoiced: true } } },
     { t: 'p', text: "“What you been doin’ all spring,” Tack said, “is handin’ it to people. Good women. I watched you. You set it in their hands and you said, hold this a minute while I go see about her. And they held it. And it was heavy, ’cause it’s heavy. And one at a time they set it down. One of ’em said so on a staircase. Loud. You told me.”" },
     { t: 'p', text: "Wes did not say anything. The water slapped the pilings." },
     { t: 'p', text: "“You carry it or you set it down, Catcher. Them’s the two. Don’t hand it to nobody to hold. Not a nice girl. ’Specially not a nice girl.”" },
@@ -208,7 +222,7 @@ PART('the_knot', {
       { from: 'jim', text: "Hm.", time: 'Sat 6:51 PM' }
     ] },
     { t: 'p', text: "That was all. He put the phone away." },
-    { t: 'p', text: "They went north three across, with the lake going flat and bright behind them in the side mirror. Tack drove the limit. Sully was asleep before they reached the causeway, with his cap down over his eyes and his good knee against Wes’s and his bad one against the dash, and he snored like a generator all the way back to Bloomington, and nobody woke him, and nobody turned the radio down." }
+    { t: 'p', text: "They went north three across, with the lake going flat and bright behind them in the side mirror. Tack drove the limit. Sully was asleep before they reached the causeway, with the blue cap down over his eyes and his good knee against Wes’s and his bad one against the dash, and he snored like a generator all the way back to Bloomington, and nobody woke him, and nobody turned the radio down." }
   ],
   next: 'drawer'
 });
