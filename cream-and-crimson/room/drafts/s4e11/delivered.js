@@ -49,7 +49,7 @@ PART('delivered', {
         fx: { flag: { s4e11Ruling: 'owen' }, log: "Fri Apr 30. The ruling came up the stairs. I texted Owen. He said he'd see me in the fall." },
         blocks: [
           { t: 'p', text: "He did not go down. He sat on the edge of Colin’s stripped bed with his phone, and found the third floor of Briscoe in it, and wrote the shortest thing that was true." },
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'OWEN', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'OWEN RENNER', items: [
             { from: 'wes', text: "heard. you said it yourself.", time: 'Fri 3:44 PM' },
             { from: 'owen', text: "i did.", time: 'Fri 3:45 PM' },
             { from: 'owen', text: "see you in the fall.", time: 'Fri 3:45 PM' }

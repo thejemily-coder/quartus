@@ -35,8 +35,8 @@ PART('session_fifteen', {
     { t: 'p', text: "“Good evening, Caroline.”" },
     { t: 'p', text: "Ruth Ann went round the table and set her cushion on the chair at Lincoln’s left, where she had sat for three Tuesdays, and sat on it, and opened the pharmacology to her ribbon. She did not look at Caroline. She was finding her place. Wes took his own chair, at the corner, where it always was. Nothing at the table had moved an inch." },
     { t: 'p', text: "His phone had buzzed on the stair. He looked at it under the table as he sat." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Owen Renner', items: [
-      { from: 'Owen Renner', text: "said it. me. cole's tomorrow.", time: '4:52 PM' }
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'OWEN RENNER', items: [
+      { from: 'owen', text: "said it. me. cole's tomorrow.", time: '4:52 PM' }
     ] },
     { t: 'set', fx: { flag: { owenSpoke: true, hearingHeld: true } } },
     { t: 'if', cond: "(s['case.owen'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'case.owen': 1 } } } ] },

@@ -92,20 +92,20 @@ PART('the_knot', {
     { t: 'if', cond: "(s['sully.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'sully.bond': 1 } } } ] },
     { t: 'set', fx: { flag: { sinceReagan: true } } },
     { t: 'p', text: "His phone went in his pocket. It was Carmel, by way of a twelve-year-old." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'TEDDY', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'teddy', items: [
       { from: 'teddy', text: "won 7-4. i caught all 6. PB 0. threw out 1 at 2nd. DNP 6 for 6", time: 'Sat 5:11 PM' },
       { from: 'teddy', text: "dad says hm. it was a good hm", time: 'Sat 5:11 PM' }
     ] },
     { t: 'p', text: "Six innings. No passed balls. *Did not panic*, six for six. He sent back *proud of you bud.* The phone went again." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'LINCOLN', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
       { from: 'lincoln', text: "The book is open on a horse race. I am informed that it is regional. State your selection or abstain. — L.Z.", time: 'Sat 5:14 PM' }
     ] },
-    { t: 'choice', id: 's4e11m12_derby', style: 'phone', prompt: "*State your selection or abstain.*", options: [
+    { t: 'choice', id: 's4e11m12_derby', style: 'phone', app: 'sms', thread: 'Lincoln', prompt: "*State your selection or abstain.*", options: [
       { tag: 'Pick', text: "Super Saver.", sms: "Super Saver.", time: '5:16 PM',
         fx: { flag: { derbySaver: 'saver' }, log: "Sat May 1. Lincoln opened a book on the Derby. I took Super Saver." },
         blocks: [
           { t: 'p', text: "He did not know one horse from another. He knew that one had a name like a coupon, and that the jockey on it, according to the man in the vacation hat at the end of the bar, liked to go up the inside like he had a key to it. That seemed like enough." },
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'LINCOLN', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
             { from: 'lincoln', text: "Entered. The book notes that you have chosen a horse named for a discount. The book makes no comment.", time: 'Sat 5:17 PM' }
           ] }
         ] },
@@ -114,14 +114,14 @@ PART('the_knot', {
         blocks: [
           { t: 'p', text: "He leaned over on the bucket. “Lincoln wants a horse. What’ve you got.”" },
           { t: 'p', text: "Denny looked at him as if he had been asked which of his teeth he liked best. “I don’t bet horses. I never been to Louisville. I watch the rail.”" },
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'LINCOLN', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
             { from: 'lincoln', text: "Your uncle has no horse. Entered as an abstention by proxy. The book respects a man who watches the rail.", time: 'Sat 5:19 PM' }
           ] }
         ] },
       { tag: 'Abstain', text: "Abstain.", sms: "abstain. it's not my region.", time: '5:16 PM',
         fx: { flag: { derbySaver: 'abstain' }, log: "Sat May 1. Lincoln opened a book on the Derby. I abstained." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'LINCOLN', items: [
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
             { from: 'lincoln', text: "Entered. The book notes that the region is yours by the width of one river. The book will not press.", time: 'Sat 5:17 PM' }
           ] }
         ] }
@@ -139,7 +139,7 @@ PART('the_knot', {
     { t: 'p', text: "From Tack, about anything that had happened in Kentucky, that was an anthem." },
     { t: 'if', cond: "f.derbySaver === 'saver'", then: [
       { t: 'if', cond: "(s['lot.odds'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'lot.odds': 1 } } } ] },
-      { t: 'phone', app: 'sms', owner: 'wes', thread: 'LINCOLN', items: [
+      { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
         { from: 'lincoln', text: "The discount has won. The book is paying out to one member, who is you. You are owed four dollars and the respect of the chair. — L.Z.", time: 'Sat 6:23 PM' }
       ] }
     ] },
@@ -203,7 +203,7 @@ PART('the_knot', {
     { t: 'p', text: "“I know you got it. Come by.”" },
     { t: 'p', text: "Denny went back up the gravel wiping his hands on the rag, and did not wave, and did not go in either, until the trees had taken him." },
     { t: 'p', text: "The stakes went by again on the left, orange in the weeds. Wes got his phone out." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'DAD', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dad', items: [
       { from: 'wes', text: "orange. yes.", time: 'Sat 6:50 PM' },
       { from: 'jim', text: "Hm.", time: 'Sat 6:51 PM' }
     ] },
