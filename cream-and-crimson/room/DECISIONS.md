@@ -2276,3 +2276,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 ## S5E05 QUESTIONS (asked after the preliminary draft; E4 not yet played)
 - Q1 Tack's hard truth (tacks_porch, echo in state_line): Wes has let her decide his whole life without asking her one question. "A man who don't ask ain't patient. He's just lettin' her carry it by herself and callin' it manners." (as drafted)
 - Q2 Jim's Kelsey question (dawn_pour): "Did you do wrong by her?" Wes owns it plainly; Jim: "You don't get to fix it. You get to not do it twice." (as drafted)
+- Q3 Jim sees the July bill: E5, Saturday Jul 24, alone in the front hall while Wes is in Chicago. "Hm." (as drafted)
