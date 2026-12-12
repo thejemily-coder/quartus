@@ -2243,3 +2243,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Q3 Ellen's dry line about the bill: yes, one line on Jun 21 about nights being free after nine, never referred to again (as drafted; update, make_it_up).
 - Q4 Jim's one plain question about Kelsey: E5, in the truck on the way to a dawn pour (as drafted; nothing in E4).
 - Q5 Caroline with the Kincaids over the Fourth: formal and a little nervous; she wins them one at a time by paying attention; Ellen warm and watchful (as drafted; hamilton_county, speaker, main_street).
+- Q6 Jim as a client of Graham's firm: not in the open; Jim asks after her father and says nothing of money (as drafted).
