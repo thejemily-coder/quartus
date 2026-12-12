@@ -636,3 +636,11 @@ Each item below is a place where the digest got something wrong; the page govern
 ### Bible vs page
 - Hannah's fourth night is Jan 8 in Bloomington, not "Jan 4."
 - The bible's E8 clipboard-page payoff (`tanner:'used'`) does not appear on the canon page. Wes plays Halo with Tanner, and no copied page reaches him. Wes does **not** know about "Mon. H's girl out 1:41."
+
+
+## Moved from SERIES_CANON (S5E04 trim)
+
+**Timeline (SERIES_CANON §4, S2).**
+
+**S2 (2009-10).** **Dec 8 abeyance** (26-4); Dec 13 "I love you"; **Dec 14 the dock, Dani ends it**; **Dec 15 Caroline at Briscoe, "Not yet"**; Dec 17 Immy; Dec 20 first call; Hannah ~Dec 22, 26, 30, Jan 8; Dec 25 Mass; Jan 1 the Hour; **Sat Jan 2 Chicago**; Jan 5 reply mailed; Jan 6 call (43:07), "Yet."; **Fri Jan 8** Purvis, Dani's minute, Owen's yes.
+

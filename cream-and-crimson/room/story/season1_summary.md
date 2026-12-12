@@ -1060,3 +1060,11 @@ Rulings that bind this thread (bible 10.A):
 **New flags from the E10 fresh read.**
 - The Royal is both at Read and in Lake Forest. Decide whether she carried it home or there are two.
 - Wes's whereabouts from Wed 8:04 AM to Thu 9:30 AM are unstated.
+
+
+## Moved from SERIES_CANON (S5E04 trim)
+
+**Timeline (SERIES_CANON §4, S1).**
+
+**S1 (2009).** Aug 26 move-in; Aug 29 Wes and Dani; Oct 8-9 Pit Night; Oct 25 lot fight; Nov 8 the 3:02-4:31 call; Nov 9 Q9 "No"; **Sat Nov 14, 1:13 AM the stairs, one punch**; Nov 25 the porch; Nov 29 Hannah and Marcus end.
+
