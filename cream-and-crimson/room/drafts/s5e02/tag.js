@@ -16,12 +16,12 @@ PART('tag', {
       { from: 'wes', text: "109.", time: 'Tue 5:31 AM' }
     ] },
     { t: 'p', text: "By ten to eight the slab was already giving back the sun. He was on his knees on the mat of bar with a reel of tie wire on his belt, and the reel had started this week to sing. It was a thin, dry whir when he pulled a length off fast enough, and it had not done that in the first week, because in the first week nothing he did had been fast enough." },
-    { t: 'p', text: "Beto Salinas worked the next run over with his own reel. He did not look at Wes’s ties. For two weeks he had looked at every one, and cut out a third of them with a flick of his nippers and no comment. This morning he did not look. That was the review. There would not be another." },
-    { t: 'p', text: "The phone went in his shirt pocket at 7:52. He finished the tie he was on, with the wire between his teeth to hold the tail, and took it out." },
+    { t: 'p', text: "Beto Salinas worked the next run over with his own reel. He did not look at Wes’s ties. For two weeks he had looked at every one, and cut out a third of them with a flick of his nippers and no comment. At seven he had said “Doc,” and nodded at the run, and that had been the whole of the morning’s conversation. Then he did not look. That was the review. There would not be another." },
+    { t: 'p', text: "The phone buzzed in his shirt pocket at 7:52. He finished the tie he was on, with the wire between his teeth to hold the tail, and took it out." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "two. counted, not graded. mine's 7. don't ask. monday.", time: 'Tue 7:52 AM' }
     ] },
-    { t: 'p', text: "All summer the numbers had gone one way, from him to her, on Mondays. This was the first one she had sent him." },
+    { t: 'p', text: "Since January the numbers had gone one way, from him to her, on Mondays. This was the first one she had sent him." },
     { t: 'p', text: "Two. She had done his arithmetic for him, and she had counted herself in it." },
     { t: 'p', text: "He read the rest of it once and did as he was told. He did not ask." },
     { t: 'p', text: "He put the phone back in his shirt pocket, behind the napkin, and took the wire out of his teeth, and bent to the next tie. The reel sang." },
