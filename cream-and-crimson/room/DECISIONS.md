@@ -2236,3 +2236,6 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## PROCESS (user, after S5E03 published): PRE-AUDIT DRAFTING
 - The next episode's beats AND initial scene writing (everything before the audit: beats, writers, assembly) may run BEFORE the user plays the previous episode. That run writes on a PROVISIONAL path (the first-listed option of every pending choice) and lists every dependency in the beat sheet's "PROVISIONAL E<n> READS" table. The audit-and-fix run that follows the user's playthrough swaps in the real save (save_after_<prev>.md) and any new user directions or answers to the beat sheet's QUESTIONS FOR THE USER. Nothing is published until after audit and fix.
+
+## S5E04 QUESTIONS (user, on the preliminary beat sheet, before playing E3)
+- Q1 Ellen asks for the Kelsey story: Fri Jul 2, making up Maggie's room for the guest; Wes gives her the whole of it short of a name (as drafted; scene bed_corners, one line in hamilton_county).
