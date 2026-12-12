@@ -2195,3 +2195,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   7. **S9 (summer 2011):** stays in Bloomington as a TA in Jacobs' summer string program (students are kids: offstage, nowhere near anything sexual) and prepping a fall competition. NOT FOOLED FOR LONG: by early summer she knows there is someone, and from the recital who. **Ending (room pitch; user decides in S9 planning):** she ends it over position, not betrayal: "I don't play second chair." No name, exact, no scene.
   8. **Her side:** to her mother at 5 AM: "He sits on the floor and listens. Nobody does that." After: back to the practice room the same night; hurt, unshown, played. The strongest life of her own of any girlfriend; never a device.
 - **OPEN (S9):** where Wes spends summer 2011 (Jim's crew again, or Bloomington); decides whether Audrey is a drive or a walk away.
+
+## S5E02 AIRED; S5E03 "PARADE" ROUND (user answers)
+- User note on S5E02: high points were Piper, Hannah, and call #102 (Caroline unable to stop laughing). Keep those registers.
+- Q1 (the Cup cold open, Wed Jun 9): CAROLINE DOESN'T CARE ABOUT HOCKEY, BUT GETS CAUGHT UP. She has never cared about the Blackhawks; the scream comes from the moment (the whole city at once, the kitchen erupting), and she is a little embarrassed by it afterward. Not a secret fan; not a Halloran-world fan.
