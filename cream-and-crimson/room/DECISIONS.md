@@ -2245,3 +2245,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Q5 Caroline with the Kincaids over the Fourth: formal and a little nervous; she wins them one at a time by paying attention; Ellen warm and watchful (as drafted; hamilton_county, speaker, main_street).
 - Q6 Jim as a client of Graham's firm: not in the open; Jim asks after her father and says nothing of money (as drafted).
 - Q7 Who notices on the Fourth: only Nora and her camera; Jim looks at the sky; Ellen's noticing is never shown (as drafted; speaker, two_on_the_roof, frame_thirty_one).
+- Q8 Ellen after Caroline leaves: ONE QUESTION, and Wes has to answer it (CHANGE from the draft, which had nothing; the audit/fix pass writes it into main_street, Mon Jul 5; the question is about Caroline, not the telephone or the bill; no either-or narration).
