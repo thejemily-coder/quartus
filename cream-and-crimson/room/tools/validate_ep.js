@@ -59,10 +59,11 @@ const DEFAULT_MAJORS = {
   s5e01: 's5e01c1_morning,s5e01c2_tack,s5e01c3_declined,s5e01c4_cover,s5e01c5_opening,s5e01c6_timetable,s5e01c7_reid,s5e01c8_alone,s5e01c9_first,s5e01c10_nora,s5e01c11_tellhannah,s5e01c12_terms',
   s5e02: 's5e02c1_walt,s5e02c2_hundred,s5e02c3_isaiah,s5e02c4_sully,s5e02c5_where,s5e02c6_formspring,s5e02c7_truth,s5e02c8_curfew,s5e02c9_weekend,s5e02c10_stand,s5e02c11_roof,s5e02c12_speedway',
   s5e03: 's5e03c1_step,s5e03c2_ask,s5e03c3_hers,s5e03c4_kelsey,s5e03c5_north,s5e03c6_pack,s5e03c7_rhett,s5e03c8_surge,s5e03c9_building,s5e03c10_cheer,s5e03c11_rounds,s5e03c12_after,s5e03c13_first',
-  s5e04: 's5e04c1_note,s5e04c2_wallpaper,s5e04c3_lobby,s5e04c4_window,s5e04c5_line,s5e04c6_toast,s5e04c7_chicago,s5e04c8_fourth,s5e04c9_april,s5e04c10_teddy,s5e04c11_finale,s5e04c12_looks,s5e04c13_mail,s5e04c14_driveway'
+  s5e04: 's5e04c1_note,s5e04c2_wallpaper,s5e04c3_lobby,s5e04c4_window,s5e04c5_line,s5e04c6_toast,s5e04c7_chicago,s5e04c8_fourth,s5e04c9_april,s5e04c10_teddy,s5e04c11_finale,s5e04c12_looks,s5e04c13_mail,s5e04c14_driveway',
+  s5e05: 's5e05c1_decision,s5e05c2_kaylee,s5e05c3_truth,s5e05c4_key,s5e05c5_top,s5e05c6_breath,s5e05c7_dance,s5e05c8_storm,s5e05c9_heart,s5e05c10_landing,s5e05c11_buckets,s5e05c12_laps,s5e05c13_line'
 };
 // Earlier episodes written ahead of the player (no save yet): their first-listed options stand in (see --provisional).
-const PROVISIONAL_PRIOR = { s5e04: ['s5e03'] };
+const PROVISIONAL_PRIOR = { s5e04: ['s5e03'], s5e05: ['s5e04'] };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
 const EP = loadEp(file);
