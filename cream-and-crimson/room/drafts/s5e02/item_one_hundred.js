@@ -3,7 +3,7 @@
 // First voice since Tapawingo. c2 s5e02c2_hundred (Seconded | renew | "A hundred."). The careful call: she names the carefulness.
 // The rule for the telephone (hers). The pile in four sentences; "did your father say anything." Two closing times, once.
 // Close: "Good night—" breath "Wes." (her S5 #7). He winds the Hamilton off the sill, twenty turns.
-// NEVER: the river re-argued; a name; Reid; "to the face" spoken; "Not yet."; the gig; a second milestone joke; ninety-five explained.
+// NEVER: the river re-argued; a name; Reid; "to the face" spoken; the retired two-word deferral; the gig; a second milestone joke; ninety-five explained.
 // Flags: s5e2Hundred, s5Call100. fx: calls.count +1 (-> 100), caroline.bond +1, wes.want +1.
 PART('item_one_hundred', {
   title: "Item",

@@ -91,7 +91,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "A moth was working on the porch light. She wanted to know why he sounded like he was lying down, and he said he was sitting up, this was just what he sounded like now. He had spent a week on a lumber pile and four days tying wire. He could not make a fist before nine in the morning." },
     { t: 'p', text: "“Lambda has a *trade.*”" },
     { t: 'p', text: "“Lambda has a reel on his belt and ten bad ties in his pocket.”" },
-    { t: 'p', text: "“I don’t know what any of that is and I love it. Keep the belt.”" },
+    { t: 'p', text: "“I don’t know what any of that is and I’m keeping all of it. Keep the belt.”" },
     { t: 'p', text: "He asked how her eleven days had been, and she was back in the booth before he had finished asking." },
     { t: 'p', text: "“Eleven days of carrying coffee up a staircase to four men in headsets, Lambda. I know how every one of them takes it. One of them takes it *wrong.* Tuesday they let me read a sponsor tag. Not on the air. Off the air, into the real microphone, to hear how it sat.”" },
     { t: 'p', text: "“How’d it sit?”" },
