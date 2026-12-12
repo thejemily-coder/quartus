@@ -20,7 +20,7 @@ PART('the_500', {
   heat: 2,
   blocks: [
     { t: 'p', text: "Sixteenth Street at ten to six was already a river running one way. Every lawn was a parking lot and every lot had a sign, hand-lettered on the back of something else: *$15.* *$20 EZ OUT.* *PARK HERE GOD BLESS.* A man in a Colts jersey and bedroom slippers took Wes’s fifteen dollars, pointed the Accord at a gap between a conversion van and a birdbath, and said “Whoa” with his whole arm when the bumper was a foot from the birdbath." },
-    { t: 'p', text: "It was seventy-six degrees and the sun was not properly up. People were walking west in the street itself with coolers on their shoulders and folding chairs on their backs, and nobody was in a hurry, and all of them were going to the same place. He had lived twenty miles from this his whole life. He had only ever heard it on the radio in the garage, with his father sorting screws." },
+    { t: 'p', text: "It was warm already and the sun was not properly up. People were walking west in the street itself with coolers on their shoulders and folding chairs on their backs, and nobody was in a hurry, and all of them were going to the same place. He had lived twenty miles from this his whole life. He had only ever heard it on the radio in the garage, with his father sorting screws." },
     { t: 'p', text: "Across the street from the corner, on a square of grass in front of a white house, a small old woman sat in a lawn chair in a cash apron. Her sign said *$20 NO EXCEPTIONS.* She was waving a minivan up over her curb with two fingers, like a ramp agent bringing in a jet, and the minivan was doing exactly what it was told." },
     { t: 'p', text: "“That’s Nana Lou.” Piper was on the curb beside him; he had not seen her arrive. “Don’t make eye contact. She’ll charge you.”" },
     { t: 'p', text: "She had the red jacket tied round her waist by its cream sleeves, so that *DOUG* hung upside down across the backs of her legs. A scanner the size of a brick was clipped to her hip. A headset sat round her neck, and off the scanner ran a splitter with one loose earbud swinging on its wire. The bleached hair was jammed up under a team cap, plain black, a small stitched crest, the kind nobody sells. She had a white stripe of zinc across her nose already, and under it the grin with the chip in it." },
@@ -46,13 +46,13 @@ PART('the_500', {
     { t: 'p', text: "“That’s my dad.” She held the loose earbud out to him by its wire. “That’s him *happy.*”" },
     { t: 'p', text: "He put it in his right ear. The voice said *copy* and nothing else. A quarter of a mile away, across the grass and a road and the far side of a wall, there was a line of men in firesuits the size of matchheads, and one of them was hers." },
     { t: 'p', text: "“He doesn’t know you exist,” Piper said. “Which is the correct amount.”" },
-    { t: 'p', text: "The ceremony reached the infield in pieces, through speakers that had been bad since Eisenhower. A prayer, most of it wind. The anthem, and a quarter of a million people taking their hats off at slightly different times, and jets coming over low enough that Ricky woke up. Then a man’s big easy voice started *Back Home Again in Indiana,* and the whole place stood." },
+    { t: 'p', text: "The ceremony reached the infield in pieces, through speakers that had been bad since Eisenhower. A prayer, most of it wind. The anthem, and hats coming off at slightly different times all the way round the grounds, and jets coming over low enough that Ricky woke up. Then a man’s big easy voice started *Back Home Again in Indiana,* and the whole place stood." },
     { t: 'p', text: "Wes had not known they would stand. Nobody had told them to. Three hundred thousand people in ninety-degree heat got to their feet for a song about new-mown hay and a river, and a great many of them sang it, badly, and he found that he knew every word and had never once learned them. It was the Wabash in the song. He had stood on it two Saturdays ago. He let that be a fact and kept singing." },
     { t: 'p', text: "The balloons went up on the last line, thousands, all colors, out of a tent by the tower, and slid away east on the hot wind. Jo was crying. She was doing it with her jaw set, straight ahead, like somebody driving in rain." },
     { t: 'p', text: "“I’m not,” Jo said." },
     { t: 'p', text: "“Nobody said anything,” Ricky said." },
     { t: 'p', text: "“It’s the balloons. They’re bad for birds.”" },
-    { t: 'p', text: "Then the command came, an old woman’s voice gone to gravel through the speakers, and Piper said every word of it along with her without making a sound. Thirty-three engines caught. He felt it in the tailgate before he heard it. Up in the flag stand an old movie star in sunglasses was holding the green flag like a man who had been handed somebody’s baby, and Ricky said they would never get him down from there, they would have to send a truck." },
+    { t: 'p', text: "Then the command came, an old woman’s voice, slow and careful through the speakers, and Piper said every word of it along with her without making a sound. Thirty-three engines caught. He felt it in the tailgate before he heard it. Up in the flag stand an old movie star in sunglasses had the green flag in both hands, and Ricky said they would never get him down from there, they would have to send a truck." },
     { t: 'p', text: "Piper pulled the headset up over the cap and settled one cup on her right ear and left the other off. She looked at him. Her whole face had changed; it had gone still and bright, like a shop with the lights just switched on." },
     { t: 'p', text: "“Earbud in the right,” she said. “That’s the world. I’m the left.”" },
     { t: 'choice', id: 's5e02c10_stand', style: 'action', prompt: "*Three warm-up laps. Where does he want to be when they come round at speed?*", options: [
@@ -80,3 +80,91 @@ PART('the_500', {
           { t: 'p', text: "“*YEAH,*” Piper screamed, in no voice at all, six inches from him, and beat on the fender with her open hand." }
         ] }
     ] },
+    { t: 'p', text: "And then she was on the air." },
+    { t: 'p', text: "He had heard the booth voice for six weeks. He had heard it in a fountain and off a roof and out of a shopping cart, and he had taken it for what she did instead of talking. He had been wrong about that. This was the thing itself, and the rest had been her keeping it warm. She stood at his left shoulder with one hand flat on the headset and her mouth an inch from his ear and called the Indianapolis 500 for an audience of one, because from the infield you got a single slice of track and everything else was a sound that came around." },
+    { t: 'p', text: "“And they are *green* at Indianapolis. Pole car’s got them into One, he’s got the lane, don’t get attached, don’t get *attached*—there. *There.* Red car. Inside, down the back, he’s by him before they get to us, and here they come, Lambda, look left—red car leads. And that, folks, may be the last pass for the lead you see today.”" },
+    { t: 'p', text: "The red car went by him at the front of the string, low, the color of a fire engine. It was the first single car he had been able to see." },
+    { t: 'p', text: "Her head came up. Two fingers pressed the cup to her ear. “Yellow. Turn Two, somebody’s in the wall in Two, he’s out of the car—” and the lights along the fence went amber a full second after she had said it, and the field came round again at half the noise with a truck’s flashers ahead of it. They had not all come past once." },
+    { t: 'p', text: "“You had that before the lights.”" },
+    { t: 'p', text: "“I had it off the radio. Everybody with a radio had it.” But she was pleased." },
+    { t: 'p', text: "That was the first ten minutes. The next two hours were the long middle, and she called all of it. Jo fed them out of the cooler on a schedule. Ricky kept the lap chart on the inside of a pizza box in grease pencil. The thermometer zip-tied to the truck’s mirror went to ninety-five and stuck there, and the cars came round every forty seconds, and Wes drank one beer at noon by the clock on his phone and a second one at three, and water otherwise, because a girl with a scanner kept putting it in his hand." },
+    { t: 'p', text: "“Red car leads. Red car *still* leads, I’d love to have news for you, I don’t. He’s got four seconds and he’s not using them. Behind him it’s a fistfight in a phone booth.”" },
+    { t: 'p', text: "“Pit stops, here we go, everybody’s in, this is where you lose it, this is—*no.*” She grabbed his arm. “No no no. Pole car’s *stalled.* He’s stalled it in the box. They’re on the starter, they’re—oh, *honey.*” She groaned it, low, the way his mother groaned when Connor fumbled on television. “That’s twenty spots. That’s his day. A man does everything right for a month and then his left foot has an idea.”" },
+    { t: 'p', text: "“And I need you to look at the *back,* Lambda, because nobody on the fence is looking at the back. There’s a Brazilian in this race who got in last Sunday on the last row with about a minute left. He is not on the last row now. He is coming through this field like he left the stove on. That’s—eleven. That was eleven cars. I’m going to keep you posted on the stove.”" },
+    { t: 'p', text: "She kept him posted on the stove. She gave him the wind, which had gone round to the southwest and was getting under the cars in One. She gave him tire wear off the look of a right front going by at two-twenty, and was right, he gathered, about half the time, and said so each time she was wrong. In his right ear the radio men said *Franchitti* and *Castroneves* and *Wheldon* faintly, a long way off; in his left there were no names at all, only cars, and what they were up to." },
+    { t: 'p', text: "Once, near halfway, she turned the scanner back to the flat voice. It said a lap time and *box this lap.*" },
+    { t: 'p', text: "“The car you’ve never heard of,” Piper said, off the air for the length of one breath, “is a lap down. It has not hit anything. It’s *running,* which in this heat is a *résumé.*” She watched the pit wall across the grass a moment longer than the sentence needed. Then she switched back." },
+    { t: 'p', text: "He thought, somewhere in the third hour, with his shirt stuck to him and his ears gone soft at the edges, that it was the truest he had ever heard her sound. She was not being funny. She was funny the way a fast thing is loud. She was working, and she was good, and she was doing it for nobody, on her day off, in a field." },
+    { t: 'card', kind: 'time', text: "TEN TO GO" },
+    { t: 'p', text: "With ten to go everybody in Turn Three went to the fence, and they went too, all four of them, Ricky with the pizza box against his chest." },
+    { t: 'p', text: "“It’s fuel.” Her voice had dropped and got faster. “It’s all fuel now. Nobody can get there. Half of them have been in for a splash, the Brazilian’s been in, the stove is *out,* I’m sorry, I liked the stove. Red car has not stopped. Red car is *lifting,* Lambda, listen to him, listen when he comes by—hear that? He’s out of it early. He’s coasting into the corner. He’s saving it in a *thimble.*”" },
+    { t: 'p', text: "He heard it. The note of the red car dropped a beat before the others did, every lap, like a man taking his foot off a stair." },
+    { t: 'p', text: "“And the car behind him is *not* saving. Two seconds a lap. He was nine back, he’s five back. Do the math. Everybody do the math.” All along the fence people were doing it, out loud, on their fingers; a man beside Wes in a straw hat said “he ain’t got it, he ain’t got it” like a rosary. “Three to go. Two. White flag, he takes the white flag, the red car’s got one more lap in it or it doesn’t, and they’re down the back, here they come, he’s lifting, here’s the rest of them, there’s a car slow on the inside, he’s dry, he’s out of—”" },
+    { t: 'p', text: "It was in front of them. A slow car low in the short chute, and a fast one that came up on it with nowhere to go and went over the top of its wheel." },
+    { t: 'p', text: "The car went up. It went into the fence on the far side of the track, above the wall, sideways, and came apart along it, and what was left came down on its lid and slid." },
+    { t: 'p', text: "She stopped." },
+    { t: 'p', text: "There was no voice. For the first time since a girl had helped herself to his drink in April there was nothing at his left ear but her breath, and it was not going in. Her hand was flat on the middle of his chest, pressing, holding him back from a fence he had not taken a step toward. The whole turn had gone quiet in a ring around them, thousands of people with their hands on wire. Things were still coming down on the track." },
+    { t: 'p', text: "The scanner on her hip was saying things. The lights were amber. Around the bend, slowly, at the speed of a car in a parking lot, the red one came through the pieces under the yellow and went on toward the flag, and that was the race, and almost nobody in Turn Three watched it go." },
+    { t: 'p', text: "She had both hands on the headset now. Her eyes were shut. He kept still." },
+    { t: 'p', text: "“He’s moving.” It came out of her on a breath. “They said he’s moving. They said *awake.*” She opened her eyes and looked at Wes as if he might have a different channel. “They said awake.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "She breathed. Down the fence Jo had Ricky’s shirt in her fist and Ricky was letting her. Piper took her hand off Wes’s chest and looked at it, and then at the place on the track, where the trucks were." },
+    { t: 'p', text: "“I didn’t call it.” It was small, and it was not the booth. “That’s the job, Lambda. You call that too. You don’t get to go quiet.”" },
+    { t: 'p', text: "“You had the slow car before anybody on this fence did. You were saying it.”" },
+    { t: 'p', text: "“That’s not calling it. That’s knowing.” She said it without heat, a note to a file. He watched her put it there. Then she set the cup back on her ear and squared up to the track, and it was less than a minute, and it was a decision, and he could see it cost something and that she would have been insulted to hear so." },
+    { t: 'p', text: "“Checkered flag is out under caution at Indianapolis,” Piper said, a little hoarse, perfectly level. “The red car wins it on fumes. He led this thing most of the day and he won it at forty miles an hour. Safety crews are with the driver in Three, he is awake, he is talking to them. We’ll stay on that.”" },
+    { t: 'p', text: "She stayed on it until the ambulance had gone." },
+    { t: 'card', kind: 'time', text: "AFTER" },
+    { t: 'p', text: "A Scotsman drank the milk. They saw it on the big screen across the grass, a small man in red tipping a glass bottle down his own neck, and the infield gave it the cheer of people who had been in the sun for eleven hours. The flat voice on the scanner said *bring it in* and *good job, everybody,* in the same tone as a tire pressure. The car nobody had heard of was running at the finish." },
+    { t: 'p', text: "“That’s a speech,” Piper said. “From him that’s the Gettysburg Address.”" },
+    { t: 'p', text: "Jo and Ricky were a mess, in the quiet way, sitting on the ground against the truck’s back tire with a bag of ice between them. Piper got up on the tailgate. She had taken the headset off at last, and it had left a red bar across her hair and one white ear. Her feet swung. Her voice was down to a rasp." },
+    { t: 'p', text: "“You know that’s the first one I ever watched from in here,” she said. “As a civilian. I’ve been in the garage or on the wall or up a staircase with coffee since I was four.” She looked at the fence. “I hated it. I’m not doing it again. Next time I’m here I’m in the booth.”" },
+    { t: 'p', text: "There was no performance in it anywhere. He noticed because of how seldom that happened." },
+    { t: 'p', text: "“I’d listen,” Wes said." },
+    { t: 'p', text: "“You did listen. You’re the only ratings I’ve got.” She kicked his knee with the side of her shoe. “Help Jo with the cooler. It’s got your name on it.”" },
+    { t: 'card', kind: 'location', text: "SIXTEENTH STREET · 6:05 PM" },
+    { t: 'p', text: "There had been no signal all day; three hundred thousand telephones had seen to that. It came back at the curb on Sixteenth Street, with the crowd pouring east around them and Nana Lou’s lawn chair empty on her grass and her sign turned face down. The phone went off in his hand like a slot machine." },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
+      { from: 'SULLY', text: "107.", time: 'Sun 5:15 AM' }
+    ] },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
+      { from: 'mom', text: "this is TEDDY on moms phone. FINAL. Franchitti wins in 500 laps. Dad says it is 200 laps. it is called the 500. i am leaving it", time: 'Sun 4:31 PM' }
+    ] },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "Item. A Scotsman has won your race in a car the color of a fire engine. The desk listened to all of it on a kitchen radio and understood the word \"fuel.\" It is told that the young man in the fence is awake and speaking. It was glad of that. It was glad you were on the inside of the fence. No reply is requested.", time: 'Sun 4:52 PM' }
+    ] },
+    { t: 'p', text: "He read it standing still, and the crowd went round him like water round a post." },
+    { t: 'p', text: "A kitchen radio in Lake Forest. He could see the kitchen only as far as he had been told it: lilies, a table for four. She had sat in it for three hours on a Sunday afternoon and listened to cars go in a circle in Indiana, and had come away with one word." },
+    { t: 'if', cond: "has('s5RaceTold')", then: [
+      { t: 'p', text: "*On the inside of the fence.* She had known where he was. He had given it to her last night in one sentence with no name in it, and she had taken it whole and said she would listen, and then she had done it. She had heard the same silence he had heard, an hour north and a state over, and had known which side of it to put him on." }
+    ], else: [
+      { t: 'p', text: "*On the inside of the fence.* He had not told her where he would be today. Last night he had given her the heat and the wire and nothing about a Sunday. She had put him at the race anyway, the way you would put any boy from Hamilton County there on the last Sunday in May, and she had been right. He would say so on the next call, in one sentence, with no name in it." }
+    ] },
+    { t: 'p', text: "*No reply is requested.* She had said that to him once before, on a porch. He had replied then, too." },
+    { t: 'choice', id: 's5e02m12_item', style: 'phone', app: 'sms', thread: 'CORRECTIONS DESK', prompt: "*No reply is requested.*", options: [
+      { tag: 'Desk', text: "Received.", sms: "Received.", time: 'Sun 6:06 PM',
+        fx: { flag: { s5e2Item: 'received', s5RaceItem: true }, log: "Sun May 30. The desk filed an Item on the race and asked for no reply. I sent one word from the curb." },
+        blocks: [
+          { t: 'p', text: "One word, in her own house style. It said that the wire had come through and that somebody had been at the other end to take it. She would know what else it said." }
+        ] },
+      { tag: 'Warm', text: "You listened.", sms: "You listened.", time: 'Sun 6:06 PM',
+        fx: { flag: { s5e2Item: 'listened', s5RaceItem: true }, log: "Sun May 30. The desk filed an Item on the race and asked for no reply. I told her she listened." },
+        blocks: [
+          { t: 'p', text: "It was not a question, so there was nothing in it for her to answer. He wanted her to have it in writing all the same: that he knew what three hours at a kitchen radio was, from her." }
+        ] },
+      { tag: 'Truth', text: "The fence held.", sms: "The fence held.", time: 'Sun 6:06 PM',
+        fx: { flag: { s5e2Item: 'fence', s5RaceItem: true }, log: "Sun May 30. The desk filed an Item on the race and asked for no reply. I told her the fence held." },
+        blocks: [
+          { t: 'p', text: "It was the only fact he had that she did not. It had: he had watched it take a car and give it back. He sent her that, and left the rest for a telephone." }
+        ] }
+    ] },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
+      { from: 'wes', text: "107.", time: 'Sun 6:07 PM' }
+    ] },
+    { t: 'p', text: "When he looked up Piper was watching him. She had been watching him for the length of a text: a boy on a curb in Speedway, sunburned to the collar, reading a telephone with that face and saying nothing. She had the jacket over one shoulder and two waters by their necks. He did not put the phone away any faster than he would have." },
+    { t: 'p', text: "“Tower’s calling Lambda,” Piper said." },
+    { t: 'p', text: "It was not a question. She did not make it one. She held out a water until he took it, and drank half of the other in one go, and wiped her mouth on the back of her wrist." },
+    { t: 'p', text: "“Move your car to my street,” she said. “Not the driveway. The driveway’s a statement. I’m buying you a tenderloin the size of a hubcap, and then I’m going to show you where I keep the chairs.”" }
+  ],
+  next: 'roof_rules'
+});
