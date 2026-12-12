@@ -876,3 +876,21 @@ Season total ~225k.
 11. **Owed lines paid:** Cole, Julie, Colin, Denny, Drew, Teo, Isaiah (Father's Day table), Whitney (one flare, Jun 29), Connor, Dani, Sully (130, 140), Lincoln (installment 5), Tack (Clarksville set for Jul 10–11; **the hard truth is E5's**), the Dean's summer letter. Absent by design: Ruth Ann, Rhett, Owen, Bernie; Zeta owes a line in E5.
 12. **Stats out (max, on assumed baselines):** calls 116; caroline 34 / 32 / 32 / 24; want 22; hannah.bond 24; piper.spark 13, closer 4; immy.spark 4; fatherSon 23; nora.trust 20; isaiah 18; tack 24; lincoln 25; sully 25; dani 15; whitney.interest 14; reid.radar 8. Touches 32; hugs 3. `s5HannahNights` 3; `s5PiperNights` 3; `s5ImmyNights` 1; `s5PiperCalls` 2; `s5TeddySlide` 4; `s5WhitneyTexts` 2.
 13. **Open questions put to the user** (sheet §13): Ellen's ask (when, how much); the Hannah half-belief; Ellen's dry line; Jim's question E4 vs E5; Caroline with the Kincaids; whether the firm comes into the open; who notices what on the Fourth; whether Ellen speaks after.
+
+### S5.E5 notes (PRELIMINARY: written before the player's S5E04 save; first-listed E4 options assumed; see `s5e05_beats.md` §1.5)
+
+1. **Title check:** "High Water" agrees in the public shape, §7.5 and the E4 end card.
+2. **Night numbering:** E5 is Piper night 4 (Fri Jul 16), Hannah night 4 (Mon Jul 12), Immy night 2 (Sun Jul 18). §7.5's "night 3" labels are void; §7.6 Piper becomes night 5, §7.7 night 6. The visit buffer is void (Q8).
+3. **Nora's crush:** §7.5's "a lifeguard (Eli)" loses to S5E02 ruling 6. The boy at the Monon Center fence is the film-counter boy with the light meter, unnamed (assumed; user question open). "Drive." stands.
+4. **Sully day 150:** the forklift card was paid in E3. New item: a truck unloaded alone.
+5. **"The truck":** the site truck, no make or model; to be added to ledger C24.
+6. **The storm:** "O'Hare record daily rain" and "the Red Line platforms flood" are not usable as written. Usable: more than seven inches in places, a July record at Midway, the Eisenhower closed for hours, 3,000+ calls to 311, Red Line suspended 79th to 95th early Saturday. On the page the train is held and they walk.
+7. **The Green Mill** is a listening room: major 7 resolves on the sidewalk; no dance in any option.
+8. **Ruth Ann's line** is "He is kind and he is dull and I am allowed both, Wesley."
+9. **Tack's hard truth (draft; user question open):** "A man who don't ask ain't patient. He's just lettin' her carry it by herself and callin' it manners." `s5TackTruth` = ask / carry / quiet, each with its own closing sentence. Her name is never said.
+10. **Jim:** the one Kelsey question is "Did you do wrong by her?" in the site truck, Fri Jul 9, before a dawn pour (draft; user question open). The July bill: assumed E5, Sat Jul 24, exterior, "Hm." (`s5JimBill`; user question open). Ellen says nothing in E5.
+11. **Visit #3:** §4.1A row 3 kept to the letter. The one S5 "Not yet." is spent (`s5NotYetSaid`). No kiss. "That doesn't count." not reused; the night is entry three in the ledger of what counts ("Under the mark the water reached."). The napkin's *August: ?* is answered on a matchbook: *August: the park.* The landing call is Saturday 5:40 PM at the condo, after the power returns.
+12. **Lincoln:** Jul 18 covered by notice; Jul 25 is the one absence without notice. Voicemail: "I do not hold grudges. I hold minutes."
+13. **Sealed plants (2):** the graduate student's call; the Ontario exterior (name not on the page).
+14. **Stats out (max, on assumed baselines):** calls 123; caroline 35 / 33 / 34 / 25; want 23; hannah.bond 25; piper.spark 15, closer 5; immy.spark 6; tack 26; fatherSon 24; nora.trust 21; sully 26; lincoln 26; ruthann 23; reid.radar 8. Touches 39; hugs 3; late walks 5. Caroline's bond and Hannah's bond are at cap going into E6.
+15. **Open questions put to the user** (sheet §13): Tack's truth; Jim's question; when Jim sees the bill; the boy at the pool; whether Tack's truth enters the candle talk; how the Immy run ends; the Sunday laugh; the leave-taking.
