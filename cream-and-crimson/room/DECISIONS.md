@@ -2068,3 +2068,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 ## CORRECTION (user, after S5E01 published): WES NEVER THOUGHT CAROLINE WAS FINE
 - During the thirteen days of Ruth Ann's "talking" stretch (S4E11-E12), Wes did NOT think Caroline was fine or didn't mind. He thought it COST HER A GREAT DEAL and HURT, but that she had DECIDED TO LET HIM GO ANYWAY. (Consistent with S4E12 Q1 and Q12 THE LIMBO.)
 - S5E01 fixed: the bridge (what_it_costs) now has him say he could see what it cost her and that it hurt, and that he thought she'd decided it was worth paying; her answer: "It was. For thirteen days. You read every line of it but the last." The cold open now says he read every line right and never thought to check whether she might stop. Removed: "I thought you were fine." / "It was the worst acting of my life, and you believed it." / "He had been wrong for thirteen days, about all of it."
+
+## S5E01 AIRED; S5E02 "BOOTS" ROUND (user answers)
+- Note: E1 already put Hannah's telling and terms on the page (Sun May 16, 7:30 AM, the front step; "Same as April. And I tell you. Every time."), so the bible's E2 dock telling is VOID; E2 opens Mon May 17 with the boots. The arrangement starts Mon May 24 as planned.
+- Q1 (Jim on site): JIM TESTS HIM ON DAY ONE. He deliberately gives Wes the worst job the first week and watches without comment; respect has to be earned on the crew's terms, not as the boss's son.
