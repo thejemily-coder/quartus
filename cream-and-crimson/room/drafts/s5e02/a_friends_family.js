@@ -40,7 +40,7 @@ PART('a_friends_family', {
           { t: 'p', text: "“It’s up from nine.”" },
           { t: 'p', text: "“Then I retract the tone. From nine to thirty-three in a week is a landslide. Men have been sent to the Senate on less.” She considered. “And is it good work? I am not asking whether it is hard. You have told me that it is hard. I am asking the other thing.”" },
           { t: 'p', text: "“Yeah. It is. You tie a mat, and Tuesday they pour on it, and it’s under there for good. Nobody’s ever going to see it again. But it’s why the floor holds.”" },
-          { t: 'p', text: "“The desk knows something about work that nobody is to see.” It was dry, and it was fond, and she moved off it before he could look at it closely. “Thank you. That was a real Item. I shall think of a floor.”" },
+          { t: 'p', text: "“That is the best case for a floor that I have ever heard made.” It was dry, and it was fond. “Thank you. That was a real Item. I shall think of it on Tuesday, when I am standing on somebody else’s.”" },
           { t: 'p', text: "He had tomorrow in his mouth, and he let it stay there. It was a day off. It was his. She had not asked him to account for his days, and he found that he could keep one to himself without it turning into a lie. He was not sure she would have agreed. He noted that he was not sure." }
         ] },
       { tag: 'Tomorrow', text: "Tomorrow’s race: “A friend’s family has passes.”",
@@ -49,7 +49,7 @@ PART('a_friends_family', {
           { t: 'p', text: "“Item. I’m going to the race tomorrow.”" },
           { t: 'p', text: "“*The* race.”" },
           { t: 'p', text: "“The 500. A friend’s family has passes. I’m going down for the day.”" },
-          { t: 'p', text: "He had built it on the drive home on Thursday, and taken it apart, and built it again. It was thirteen words, and every one of them was true. It had no name in it. It had no *he* and no *she.* It was the same size and shape as a sentence she had carried in her own mouth all one Saturday morning, about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
+          { t: 'p', text: "He had built it on the slab on Friday, and taken it apart, and built it again. It was eleven words, and every one of them was true. It had no name in it. It had no *he* and no *she.* It was the same size and shape as a sentence she had carried in her own mouth all one Saturday morning, about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
           { t: 'p', text: "She took it whole. He heard her do it: one breath, no longer than any other." },
           { t: 'p', text: "“Then you will be in a crowd of three hundred thousand,” said Caroline, “and I shall know precisely where you are. It is a novel sensation.”" },
           { t: 'p', text: "“I’ve never been. Twenty miles from it my whole life. We always had it on the radio in the garage.”" },
@@ -64,7 +64,7 @@ PART('a_friends_family', {
           { t: 'p', text: "“Item. It was ninety on the slab by ten every morning. The bars get too hot to hold bare, and you can’t tie in thick gloves, so you tie fast. I’m at about one in three that hold.”" },
           { t: 'p', text: "“Up from one in eleven. The desk keeps your figures. That is a landslide, Kincaid.”" },
           { t: 'p', text: "“And I’m going to the race tomorrow. The 500. A friend’s family has passes. I’m going down for the day.”" },
-          { t: 'p', text: "He had put it second on purpose, so that it would be one more thing in a week and not an announcement. It was thirteen words and each of them was true. It had no name in it, and no *he* and no *she.* It was the same size and shape as a sentence she had once carried about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
+          { t: 'p', text: "He had put it second on purpose, so that it would be one more thing in a week and not an announcement. It was eleven words and each of them was true. It had no name in it, and no *he* and no *she.* It was the same size and shape as a sentence she had once carried about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
           { t: 'p', text: "She took it whole: one breath, no longer than any other." },
           { t: 'p', text: "“Then you will be in a crowd of three hundred thousand,” said Caroline, “and I shall know precisely where you are. It is a novel sensation.” A pause. “I shall listen to it. I gather one listens.”" },
           { t: 'p', text: "“One does. In a garage, usually.”" },
@@ -74,7 +74,7 @@ PART('a_friends_family', {
     { t: 'p', text: "The moths were at the porch light again. He watched one of them make the same mistake four times." },
     { t: 'p', text: "“I begin on Tuesday,” Caroline said." },
     { t: 'p', text: "“Downtown.”" },
-    { t: 'p', text: "“Downtown. A firm, on LaSalle Street, four days in the week, on the nineteenth floor. I have been issued a lanyard. It came by post, in advance, so that I should have the weekend to get used to my photograph.” She stopped. When she went on, the voice was the desk’s, and he had never heard the desk so close to bitter. “It was arranged. I did not apply. A telephone call was made in a study, by one gentleman to another, and a place was found. I shall be very good at it. I shall be early, and accurate, and I shall leave nothing on anybody’s chair. And at the end of August it will be entered as somebody else’s kindness.”" },
+    { t: 'p', text: "“Downtown. A firm, in the Loop, four days in the week. I have been issued a lanyard. It came by post, in advance, so that I should have the weekend to get used to my photograph.” She stopped. When she went on, the voice was the desk’s, and he had never heard the desk so close to bitter. “It was arranged. I did not apply. A telephone call was made, by one gentleman to another, and a place was found. I shall be very good at it. I shall be early, and accurate, and I shall leave nothing on anybody’s chair. And at the end of August it will be entered as somebody else’s kindness.”" },
     { t: 'p', text: "“It’ll still be you who was good at it.”" },
     { t: 'p', text: "“Yes. That is the part I should like to have minded less.” A breath. “I did not intend to say that. It is the telephone. One says things straight on it now and they come out with edges.”" },
     { t: 'p', text: "“I’ll take the edges.”" },
@@ -87,7 +87,11 @@ PART('a_friends_family', {
     { t: 'p', text: "“Nobody’s asked?”" },
     { t: 'p', text: "“Nobody reads my planner. It has been my one advantage since I was eleven.”" },
     { t: 'p', text: "Twelve days. He did not say the number. He put it with the other one, the hundred and three, where he kept the things that had her handwriting on them." },
-    { t: 'p', text: "“Go to bed,” she said. “You have a crowd in the morning, or a floor on Monday, and in either case you are not to be tired at it.”" },
+    { t: 'if', cond: "f.s5RaceTold === true", then: [
+      { t: 'p', text: "“Go to bed,” she said. “You have a crowd in the morning, and you are not to be tired at it.”" }
+    ], else: [
+      { t: 'p', text: "“Go to bed,” she said. “You have one day off in seven. You are to be idle at it properly.”" }
+    ] },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Good night, Wes.”" },
     { t: 'p', text: "There was no catch in it this time and no breath taken first. It was only what she said now." },
