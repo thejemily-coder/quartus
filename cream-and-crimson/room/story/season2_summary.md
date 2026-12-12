@@ -644,3 +644,8 @@ Each item below is a place where the digest got something wrong; the page govern
 
 **S2 (2009-10).** **Dec 8 abeyance** (26-4); Dec 13 "I love you"; **Dec 14 the dock, Dani ends it**; **Dec 15 Caroline at Briscoe, "Not yet"**; Dec 17 Immy; Dec 20 first call; Hannah ~Dec 22, 26, 30, Jan 8; Dec 25 Mass; Jan 1 the Hour; **Sat Jan 2 Chicago**; Jan 5 reply mailed; Jan 6 call (43:07), "Yet."; **Fri Jan 8** Purvis, Dani's minute, Owen's yes.
 
+## Moved from SERIES_CANON (S5E04 canon update)
+
+Verbatim text trimmed from SERIES_CANON.md at the S5E04 update (pointers left in place there).
+
+- **Arc.** S2: four nights (Dec 22, 26, 30, Jan 8); the blue flannel ("It's enrolled"). **The Carmel rule** (§5 #22; closed by her, E3 S3). S4: Apr 19 **"Four."** / "I know. I counted." / **"You can love two people, Wes. You can only be in love with one."**; **THE RULE (E11):** summer only if both single; talking counts as not single; not a recovery room; **E12:** "Monday still exists in June. I checked."
