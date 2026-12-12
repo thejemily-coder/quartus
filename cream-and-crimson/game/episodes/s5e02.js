@@ -3642,7 +3642,7 @@ CC.registerEpisode({
      "t": "set",
      "fx": {
       "flag": {
-       "s5TeddySlide": 2,
+       "s5TeddySlide2": true,
        "s5TackClarksville": true
       }
      }

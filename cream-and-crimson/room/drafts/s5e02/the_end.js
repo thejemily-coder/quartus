@@ -7,7 +7,7 @@
 // 11:31 Sully's last; 11:36 JUICE m7 s5e02m7_juice ("lincoln would have minuted this better"). Ellen drying one glass: page two; Q11.
 // Teddy's slide two: DELIVERED Thu May 20 (three_times reports it that way); the board still carries the orange notice, unerased.
 // NEVER: LOST spoilers beyond a church, a window, people moved; named drivers; Wes telling Ellen what "teach" would be; Caroline's name.
-// Flags s5e2Sully, s5SullyHundred, s5ConnorSunday, s5e2Connor, s5e2Juice, s5TackClarksville, s5TeddySlide 2. fx sully.bond +1 (cap 30).
+// Flags s5e2Sully, s5SullyHundred, s5ConnorSunday, s5e2Connor, s5e2Juice, s5TackClarksville, s5TeddySlide2 (renamed from s5TeddySlide=2: flag collision with S5E01's s5TeddySlide=1). fx sully.bond +1 (cap 30).
 PART('the_end', {
   title: "The End",
   location: "Carmel · the Kincaid house",
@@ -172,7 +172,7 @@ PART('the_end', {
     { t: 'p', text: "“I know.”" },
     { t: 'p', text: "“I know you know.” She put the glass in the cupboard, finally, among the others, where you could not tell it from them. “Go to bed. You’ve got wire.”" },
     { t: 'p', text: "On the way past the front hall he stopped at the board. His father’s black capitals had come down sometime in the week and nothing had replaced them. His mother’s green, *Odyssey — Teddy — 6:15 Tues.* Nora’s purple, small, in a corner. And Teddy’s orange, from last Tuesday, still up, still underlined twice: ***THURS. PART TWO: COST. ATTENDANCE MANDATORY.*** It had been delivered on Thursday. Teddy had declined to erase it on the grounds that the committee had not yet voted, and had added a line beneath, smaller, in the same orange: ***RESULTS PENDING.***" },
-    { t: 'set', fx: { flag: { s5TeddySlide: 2, s5TackClarksville: true } } },
+    { t: 'set', fx: { flag: { s5TeddySlide2: true, s5TackClarksville: true } } },
     { t: 'p', text: "Wes went up. The fourth stair said what it always said. Under his own door there was no light, and he went in and wound the watch in the dark, twenty turns, and lay down with the phone on his chest, and the last thing on it was a hundred, with a period after it." }
   ],
   next: 'franklin'
