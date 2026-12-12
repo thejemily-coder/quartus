@@ -76,13 +76,13 @@ CC.registerEpisode({
  },
  "previously": [
   "June. You tie steel in Noblesville from seven to three-thirty, and the telephone rings at ten to midnight.",
-  "You drove Nora to Bloomington and asked her again, on the porch. “Yes. … But you don’t tell it. I’ll tell it myself.”",
+  "You drove Nora to Bloomington and, on the porch, told her why you wanted it told. “Yes. … But you don’t tell it. I’ll tell it myself.”",
   "Hannah on Monday, Speedway on Tuesday, and a text to Hannah before work on Wednesday, because that is the rule.",
   "Two million people in the Loop, and she found you from behind. When the crowd moved you took her hand. You paid ten dollars for a red hat.",
-  "Dinner with Reid. “Listen to him, Care. A ‘couple of girls.’ Brother K!”",
-  "Dawn on the rocks at Montrose. “I want to. You ought to know it isn’t only you.” Then, in the lot: “That doesn’t count.”",
+  "A draw on West 18th, and the failed tie on the bar in the fortieth minute. Then dinner with Reid: “Listen to him, Care. A ‘couple of girls.’ Brother K!”",
+  "Dawn on the rocks at Montrose. “I want to. You ought to know it isn’t only you.” You said her name. Then, in the lot: “That doesn’t count.”",
   "There is a newspaper, a post-office box, and a name that is almost hers. Only you know it.",
-  "“You can read it first. Thursday. Nobody else.”"
+  "“You can read it first. Thursday. Nobody else.” You sent back one word: *thursday.*"
  ],
  "castIntro": [],
  "cast": {
@@ -305,7 +305,7 @@ CC.registerEpisode({
   "caroline": {
    "name": "Caroline Whitlock",
    "role": "Kappa Rho · Read Center · summer in Lake Forest",
-   "bio": "Caroline Eleanor, from Lake Forest, Illinois. Pearls, a camel coat, five newspapers, and the right word for everyone in the room. Reid Halloran’s girlfriend, lavaliered; he calls her “Care.” Writes briefs for the Indiana Daily Student, no byline, and runs a Corrections Desk of one, by telephone, from a stair or a car. Wears a gold lamb the size of a thumbnail, her mother’s pin. Nineteen since the third of February. Tied your tie in the east stair of Wells: “A full one is for men with something to prove.” In February, at ten to midnight, it broke a rule it had written about home: a hypothetical, and no questions, about a father, a firm on LaSalle Street, and a statement in writing. Initiation week took its telephone into a wicker basket. On the Thursday it rang the Lambda Nu kitchen at two in the morning from a pay telephone on Tenth Street, on a card with nineteen minutes left on it, having found the house in the directory under Fraternities: “**It would like the source to talk about nothing.**” You did Tack’s eggs, and the radiators. At the word *bleed* there was a sound on the line that could have been a laugh. “**Thank you. That was nothing. It was what was wanted.**” Initiated on Saturday. At 9:14 that night, signed, for the first time since the fall: “The desk is open. … It finds it has rather a lot to file. — C.” Its new handbook is nine pages shorter, and page fourteen, about where a member may be seen and with whom, is gone. “**It is not a sailor on leave.**” Told that Dani knows about the calls, and about court four: “**Thank you for filing it.**” At 11:58 on the eighth, with the second hand on the twelve: “**Item. The source is nineteen. The desk would like that entered.**” And to your thanks: “**The desk is not owed thanks for arithmetic.**” On the ninth it came in by the Lambda Nu front door for the first time, a gold badge three days old on its collar; ate one slice of Brick’s fanned pickle, “exactly as described”; told Kelsey your tie had been an offense; won Lindsay in ninety seconds; and gave you a reporter’s notebook in brown paper: *Vol. 1. For the record.* “It was a registered function.” In public: “Kincaid.” On the tenth the Wednesday Table made its guests members, and she raised her hand last, to the height of her shoulder; at one o’clock she did not stand up, and drank a second coffee. Had a free afternoon for the first time and asked you for a recommendation; spent it nowhere, through the Sample Gates and around, with a list in the black notebook: *1. Sit somewhere with a window. 2.* “The desk is still working on two.” Agreed to lunch every Tuesday and Thursday until somebody graduates (“**That is a long schedule, Kincaid.**”), at twelve-fifteen, in the Commons, at the table under the clock, which is too loud and four minutes fast; at the first one she was there before you, with your lunch on a second tray. To Reid, who offered to lend her out: “**The desk is not a library book.**” Came to Lambda Nu on the Thursday in a gray sweater and no collar, sank a cup so cleanly that Rhett named her the Desk, went pink from the ears down, and took the next cup: “**Thank you. The Desk is thirsty.**” Knows Ghent; regrets the boat. Was walked back to Read the long way, through Dunn Meadow: “**This was not a registered function, Kincaid. The desk came anyway.**” Plays cornhole underhand, flat, like a shark, and asked Kelsey for a rematch: “The desk would like to lose to someone worth losing to.” Will bring Ruth Ann to a girls’ night in Teter the Wednesday after break. Spring break: Lake Forest, then “elsewhere, with the Hallorans.” She did not say where. You did not ask. “Have a good break, Kincaid.” From a rest area on I-65, going north, while you went south: “**So it is the same road.**” The van listened. She asked you to tell Kelsey to drive carefully, then corrected it: “**Tell her *you* said so. It will mean more.**” Approved Teo’s rule six “**as a matter of procedure,**” and to “Rule four. Drive the limit.”: “**A witness is on file.**” From Lake Forest she reported what a hedge fund is (“**a very expensive way of saying *maybe***”), that she had seen all fourteen photographs (“**Bree is a documentarian. The desk respects a documentarian.**”), and, told Kelsey was practicing for the rematch: “**Tell Kelsey the desk is terrified.**” On the Monday she had had “an errand in the city,” and said nothing else about it; you asked nothing. She asked you to describe the Gulf at night, in detail, because the desk is landlocked, and at the end: “**Thank you for the Gulf, Kincaid.**” Then the mountains, with all of the Hallorans, at a house with its name on a carved sign; she does not hot tub. After midnight on St. Patrick’s, out in the snow after four glasses of something serious, she called you *Wes,* and asked the question the desk would never ask, and you told her the farthest thing you would say sober. “**I’ve thought about not stopping you.**” Then, plainly: “**We should stop.**” And you both laughed. In the morning, by text, she asked whether any corrections needed to be issued; your apology was “**received and declined. The correspondent’s behavior was incorrigible, and so was the desk’s.**” And, on its own line: “**I find that I cared for it.**” She called again on Friday from a boot room (thirty-one pairs; she is behind Sully), drinking water at intervals, privately very pleased about Butler, and asked whether Kelsey had found a net: “**Of course she did. … Good for her.**” On the last night: “**Did Kelsey come back pink?**” “Pinker.” “**Good. The desk is glad.**” “**The desk will see you Tuesday.**” “Under the clock.” Sunday, from the road: “**The desk is also northbound. It notes the coincidence and does not elaborate.**” On the Monday after break the desk walked to an 8:00 past the Lambda Nu porch at 7:41 (“This is not an invitation. It is a schedule.”): “We’re all right, Kincaid.” “We’re all right.” Sits in the glider at the end of the porch, which Rhett has named the Kappa seat. Reported the mountains, none of it interesting: snow, and ski wax, of which there is apparently more than one kind. Keeps a table at Wells, fourth floor, the west windows, from eight; you called when she was home. “Dry?” “The desk is inside, dry, and reports nothing further. Go to bed, Kincaid.” Informed the pledges that the desk is not a ma’am: “The desk is nineteen.” After the girls’ night in Teter she called at 12:52 and filed all of it, including that she had told Kelsey she sat with you on the stairwell “for a while.” “It was two hours and forty-seven minutes. The desk rounded.” At Kilroy’s, after Butler, a quarter went into the jukebox from a camel-coat cuff, and a song came on that you knew in two bars from the tape deck of a navy Saab. “The desk does not dance.” One song: “You sing like a radiator, Kincaid.” Cold on Dunn Street at half past one, in your sweatshirt: “The desk is warm. The desk withdraws its remarks.” At Read’s door: “I’ll give it back tomorrow.” On Friday, in the rain, in the glider: “The desk has reviewed the coverage.” “And?” “And it finds the photography poor, and the facts, regrettably, accurate. The sweatshirt is in a drawer. It will stay in a drawer.” Then, once: “Is she—” “She asked for a night.” “Then give her a night.” The night of the steps she came to the Lambda Nu porch and gave you the advice, looking at the street: “Do not follow her again. Give her tonight. Tomorrow, something she can hold in her hand. Then all of it.” You told her she was glad. “I am glad. I am not glad she is hurt. I am glad it is not her.” Sunday night, on the phone: “I did what you said.” “Then you did it correctly.” On the phone after midnight on the thirty-first you started a word and did not finish it, and then filed something: on Monday you told Kelsey something that wasn’t true, about her, sort of about her; she is owed what it was and that it wasn’t true. “But not today.” She did not ask. “The desk will hold the space. Front page.” “It does not hold space indefinitely, Kincaid. That is not what space is for.” Went home to Lake Forest for Easter and texted from the state line: *Illinois. It has not improved.* From the Arnetts’ yard you asked whether the desk had an opening that weekend, off the record. At 2:07 on Easter morning: *Desk open?* *The desk never closed.* Her father hums Sinatra in his sleep; her grandmother walks from the coach house for warm milk. At 4:12: *Go to sleep, Wes.* Watched the national final from the porch glider, through the glass: “The desk does not attend. It observes.” On the phone she brought you the paper’s question for Owen, “Asked. Not informed,” your own words from a fire stair in August; you asked him straight, and he said no. “Then it is his. It was always going to be his.” On the call after that she read the health-care law and you argued the ten-year window; “The desk regrets nothing. It is merely *furious.*” Passed you Items under a table at Wells; to the last, *It reopens at one. East door,* you wrote *The correspondent will be there.* At Tallent she said “To friends.” as level as a ruler, and to the windshield, of your singing: “He sings like a radiator.” At one in the morning, walking: “The duck was good.” “It was the longest dinner of my life.” You told her that what you had said to Kelsey about her was about the two of you. She gave a ruling, as the desk; then, not as the desk: “I’ve bent things about us too, Wes.” She did not say which. At the east door of Read you said “Goodnight, Caroline.” She said “Goodnight,” to the door. On the day of Kelsey’s formal the desk closed for the night, a courtesy to Miss Arnett, and opened at seven for breakfast instead, in a diner on South Walnut past the tracks. You asked her what she wanted to do about Pohl’s offer: “The desk was afraid someone would ask that.” Of Saturday’s dinner: “The desk remains in pencil.” And, sending you off: “Go and be somebody’s date, Kincaid. Be good at it.” At 6:48 on Saturday the Corrections Desk called, and it was not the desk’s voice. She came out of the Zeta kitchen door with no coat, in a black dress and pearls. “Drive, please.” “Where.” “East.” She took the pearls off at the county line and held them. She told you to turn around; you asked where you were driving, and used her name. She read you Reid’s text and her answer aloud, so that there would be no part of it you had only guessed: “He is very good at going back in.” In a booth on College Mall Road: “Talk, please. About anything. Not about me.” At 11:20: “Yours.” At 11:52 she signed herself in at the Briscoe desk in her own hand. In your gray quarter-zip, on your bed, she told you one thing, and you did not ask: “I have a sister. … I needed one person to know there is a thing.” She fell asleep on your shoulder in the middle of a sentence about permit zones, and you stayed awake. In the morning she watched the lot from your window. “That one is mine, Wes.” “Give her time, Kincaid. Days. Not hours.” “But I’ll come back. Later. Two, three, four, whenever. Like before.” She hung the quarter-zip back up: “The desk has learned what a sweatshirt costs.” At two in the morning, the Monday after, on the east stair at Read, with a mug under a saucer set out for you: “Tell me what was said.” Took it in order. “Then the choices were half mine. … If Miss Arnett’s sister has drawn up an indictment, it is short a name. I’d like mine added.” Near four her hand came down into your hair, and you looked up, and she said “Not—” and did not finish it, and nothing happened. Two nights running she telephoned only to take an inventory, sleep and food and voice and morning, and hung up first: “The desk is closed.” Wrote to Miss Pohl before she could talk herself out of it: yes to the fall, yes to the byline, no to Greek life; she has asked for the administration instead. “One doesn’t report on one’s own dinner table.” Told by a parked car, and then by her house, to go on being seen with you: *It objects to the instruction and not to the continuing.* Tried to get the houses to drop it, and failed. “You are thanking me for failing.” “For trying.” “Received.” Withdrew a note about something you do; the desk reserves the right to refile. Under the clock, on orders from the house: “I’ve been told to enjoy this.” “For appearances.” Objects to duck, retroactively. Finds the United Kingdom grounded by a volcano restful. Of Whitney’s invitation: “In my chair, I’m told.” And: “Not the gray. … Wear the navy, Kincaid.” Of the fountain: “The desk doesn’t require an accounting, Kincaid. It would like you to have slept.” At one in the morning, to a porch in Brown County: “Is the historian asleep.” “Yes.” “Good. I find I prefer her that way.” “I mind the pencil, Kincaid. I’ve been minding it since Wednesday.” You said she didn’t like her: “I don’t like her. There. The desk has said a plain thing twice this month and it’s becoming a habit.” The sentence from the snow call “stands. It was not issued in error.” Miss Pohl said yes: the administration, in the fall, with the byline, and first a test, eight hundred words from Bryan Hall on spec before the semester ends. You said congratulations. “You may say it once. I’ll keep it against the day.” She may steal *lying with a license.* At the Columbia Club, in green: “You look very well, Kincaid. Whitney chose well.” Whitney traded her the waltz; you said you had been told it was an order. “One would hate to be found in breach.” She counted you through it, and then stopped counting, and then neither of you had anything to say. She went up in the elevator with Reid. At twenty to three she rang from a marble staircase in her stocking feet, after a quantity, and you were parked on the Circle and could see the building. “I disliked her hand on your arm.” The navy was an error of judgment, and it was hers. Whitney said *sugar* eleven times; it may have been twelve. “I was told not to wait up.” “I was standing there.” “And yet.” Then, with no desk in it: “Wes. I looked back. From the elevator. I’m aware that I did.” She declined to finish it on a staircase. “Drive carefully. That is an order. For once it’s mine.” “Good night, Wes.” On the Monday of race week she walked you north at half past eleven, fed you ordinary things like coins into a meter, and then stopped under a streetlight: “I’m not the desk. I’m asking.” You told her what Kelsey said, in Kelsey’s order. “No.” Three sentences she could not finish. “Wes, please.” “I am not keeping you. Wes. I would rather you thought nearly anything else.” You said her name, and that you believed her. “I’m the one who rings.” In the Arboretum her hand went into your pocket. By the pond: “Keep walking, Kincaid.” Of your face when you see her, which she had been keeping instances of: “I find that I cared for it.” “I should be disappointed if it stopped.” Thursday, Bryan Hall, eight minutes before the office closed, you stood behind her and she opened a building with her name and her patience; the blank form had no line for the one who telephoned. She has asked, through you, to talk to someone who was cited for calling. In Dunn Meadow she fell asleep on your shoulder for eleven minutes in the middle of a headline; on your porch that night, in front of thirty brothers: “I have had worse pillows, Kincaid. I have had very few better.” “Twice. Two is a coincidence.” After the Piper cart: “Three. The desk is obliged. It will name the place.” She asked for a good chair on race night; you hid one under the maple. Under the grandstand in the rain you wiped the water from her lashes with your thumb and left it there a second, and she did not step back. She came across the street before midnight, stood in the side gate a long time, and then sat at the far end of the bench with a yard of air, kept score in two columns, and called you Kincaid with no weather in it. Her call that night lasted one minute fifty. “I’m glad you were there.” On call eighty-five you told her about the police, and then: “I should have told you last night on the phone. I didn’t.” “Noted.” It landed on top of your last syllable. Before that, once: “Wes. Do you want someone with you.” At the station you gave the detective three names and the one thing she did: she told Calloway to get him to a hospital. Of the walks home: “I shall take the Saab on Thursdays.” At Thursday lunch she moved the salt and squared it to the pepper. You got as far as “Are you—” and landed it on the salad. “Eat, Kincaid. You have not been.” On call ninety-one you told her you had gone up a roof after a gutter. She said of course you had, and asked nothing. Her piece ran below the fold, six hundred words. On call ninety-three, off the record: there is another thing she will be writing this summer. You told her you could tell which sentence was Pohl’s. “The first one is the better sentence.” Tuesday, at a table in Wells with no chair, you collected on the field. “I concede the arithmetic. I do not concede the bet.” At 9:31 she shut the laptop: “You will be late, Kincaid.” You offered to walk her to the Saab. “I shall see myself to it.” On call ninety-four you had the first word of something and let her fill the quiet. “The desk will not press.” At Thursday lunch she set the salt by your tray and left it there. “I owe you a sweatshirt.” At two in the morning she crossed Jordan wearing it. “Then it is in transit.” She signed the half-sheet in the chair marked *WHITLOCK’S*: “Paid,” she said. “In a good chair.” At first light, on the top step, she said it first. “I don’t want to pretend with you anymore.” That week the desk telephoned four times and proposed to be unbearable. “A suspended paper is a paper holding its breath.” To her mother’s door, at midnight: “Accounting, Mother.” Then: “Three o’clock, Wes.” She was early at the river in West Lafayette, a hundred and forty-five miles from a house where nobody asked her where she was going. She already knew about Ruth Ann; Ruth Ann had told her herself. “I am not leaving Reid.” “I want to be with you, Wes.” She has no date, and will not invent one: “I cannot see August from here.” She asked not to be told names, and you promised. On a napkin, in a small slanted hand, she wrote the summer, and you asked for Chicago first. “I shall show you everything but the house.” She gave back Colin’s pen and kept the sweatshirt: “It is in transit. I have not said for how long.” She put her forehead against yours. At one in the morning, from Lake Forest: *Home. Thank you for the river.* She begins after the holiday, downtown, four days in the week. On the hundredth call she read an Item from an index card, and you told her the subscriber would like to renew. “It is on file.” Her rule for the telephone: what belongs to June stays for June; the telephone gets everything else, said straight. She collects failures and keeps a drawer, and you owe her one bad tie in June. When you sounded well, she noted that she did not enquire why. On the day of the race she sat three hours at a kitchen radio and filed an Item; you told her she listened. Her job is in the Loop, four days a week, and it was arranged, and she said so. “I can drive up the tenth, after work.” “Good night, Wes.” From the Loop, on her first day: “Kincaid. I am employed.” In the lanyard photograph she appears to be apologizing. On the night of the Cup she rang from the back hall of a kitchen, sent out for composure, and screamed once at the goal; the desk would be obliged if that were not reported. On the Friday of the parade she came round two million people and found you from behind: “You are a head above the state, and you had your back to me. It was not a search.” When the crowd moved you took her hand, and she held on through the next bus. You paid ten dollars for a red hat; she set it square. She showed you a street on the Lower West Side and called it a story she was thinking about. She took the failed tie: “It will go in under June.” At dinner in Wicker Park she was Reid’s girlfriend, in pearls, with her chair against the wall. At dawn on the rocks at Montrose she said that a couple of girls had been worse than she expected, and that the rule should stand. “I want to. You ought to know it isn’t only you.” “I know.” Then she told you a name: *E. Reade,* of *The Lakefront Weekly,* a post-office box in the Loop, a hundred and fifty dollars, and nobody else knows. In the lot: “That doesn’t count.” From the car, on the way home: “You can read it first. Thursday. Nobody else.”"
+   "bio": "Caroline Eleanor, from Lake Forest, Illinois. Pearls, a camel coat, five newspapers, and the right word for everyone in the room. Reid Halloran’s girlfriend, lavaliered; he calls her “Care.” Writes briefs for the Indiana Daily Student, no byline, and runs a Corrections Desk of one, by telephone, from a stair or a car. Wears a gold lamb the size of a thumbnail, her mother’s pin. Nineteen since the third of February. Tied your tie in the east stair of Wells: “A full one is for men with something to prove.” In February, at ten to midnight, it broke a rule it had written about home: a hypothetical, and no questions, about a father, a firm on LaSalle Street, and a statement in writing. Initiation week took its telephone into a wicker basket. On the Thursday it rang the Lambda Nu kitchen at two in the morning from a pay telephone on Tenth Street, on a card with nineteen minutes left on it, having found the house in the directory under Fraternities: “**It would like the source to talk about nothing.**” You did Tack’s eggs, and the radiators. At the word *bleed* there was a sound on the line that could have been a laugh. “**Thank you. That was nothing. It was what was wanted.**” Initiated on Saturday. At 9:14 that night, signed, for the first time since the fall: “The desk is open. … It finds it has rather a lot to file. — C.” Its new handbook is nine pages shorter, and page fourteen, about where a member may be seen and with whom, is gone. “**It is not a sailor on leave.**” Told that Dani knows about the calls, and about court four: “**Thank you for filing it.**” At 11:58 on the eighth, with the second hand on the twelve: “**Item. The source is nineteen. The desk would like that entered.**” And to your thanks: “**The desk is not owed thanks for arithmetic.**” On the ninth it came in by the Lambda Nu front door for the first time, a gold badge three days old on its collar; ate one slice of Brick’s fanned pickle, “exactly as described”; told Kelsey your tie had been an offense; won Lindsay in ninety seconds; and gave you a reporter’s notebook in brown paper: *Vol. 1. For the record.* “It was a registered function.” In public: “Kincaid.” On the tenth the Wednesday Table made its guests members, and she raised her hand last, to the height of her shoulder; at one o’clock she did not stand up, and drank a second coffee. Had a free afternoon for the first time and asked you for a recommendation; spent it nowhere, through the Sample Gates and around, with a list in the black notebook: *1. Sit somewhere with a window. 2.* “The desk is still working on two.” Agreed to lunch every Tuesday and Thursday until somebody graduates (“**That is a long schedule, Kincaid.**”), at twelve-fifteen, in the Commons, at the table under the clock, which is too loud and four minutes fast; at the first one she was there before you, with your lunch on a second tray. To Reid, who offered to lend her out: “**The desk is not a library book.**” Came to Lambda Nu on the Thursday in a gray sweater and no collar, sank a cup so cleanly that Rhett named her the Desk, went pink from the ears down, and took the next cup: “**Thank you. The Desk is thirsty.**” Knows Ghent; regrets the boat. Was walked back to Read the long way, through Dunn Meadow: “**This was not a registered function, Kincaid. The desk came anyway.**” Plays cornhole underhand, flat, like a shark, and asked Kelsey for a rematch: “The desk would like to lose to someone worth losing to.” Will bring Ruth Ann to a girls’ night in Teter the Wednesday after break. Spring break: Lake Forest, then “elsewhere, with the Hallorans.” She did not say where. You did not ask. “Have a good break, Kincaid.” From a rest area on I-65, going north, while you went south: “**So it is the same road.**” The van listened. She asked you to tell Kelsey to drive carefully, then corrected it: “**Tell her *you* said so. It will mean more.**” Approved Teo’s rule six “**as a matter of procedure,**” and to “Rule four. Drive the limit.”: “**A witness is on file.**” From Lake Forest she reported what a hedge fund is (“**a very expensive way of saying *maybe***”), that she had seen all fourteen photographs (“**Bree is a documentarian. The desk respects a documentarian.**”), and, told Kelsey was practicing for the rematch: “**Tell Kelsey the desk is terrified.**” On the Monday she had had “an errand in the city,” and said nothing else about it; you asked nothing. She asked you to describe the Gulf at night, in detail, because the desk is landlocked, and at the end: “**Thank you for the Gulf, Kincaid.**” Then the mountains, with all of the Hallorans, at a house with its name on a carved sign; she does not hot tub. After midnight on St. Patrick’s, out in the snow after four glasses of something serious, she called you *Wes,* and asked the question the desk would never ask, and you told her the farthest thing you would say sober. “**I’ve thought about not stopping you.**” Then, plainly: “**We should stop.**” And you both laughed. In the morning, by text, she asked whether any corrections needed to be issued; your apology was “**received and declined. The correspondent’s behavior was incorrigible, and so was the desk’s.**” And, on its own line: “**I find that I cared for it.**” She called again on Friday from a boot room (thirty-one pairs; she is behind Sully), drinking water at intervals, privately very pleased about Butler, and asked whether Kelsey had found a net: “**Of course she did. … Good for her.**” On the last night: “**Did Kelsey come back pink?**” “Pinker.” “**Good. The desk is glad.**” “**The desk will see you Tuesday.**” “Under the clock.” Sunday, from the road: “**The desk is also northbound. It notes the coincidence and does not elaborate.**” On the Monday after break the desk walked to an 8:00 past the Lambda Nu porch at 7:41 (“This is not an invitation. It is a schedule.”): “We’re all right, Kincaid.” “We’re all right.” Sits in the glider at the end of the porch, which Rhett has named the Kappa seat. Reported the mountains, none of it interesting: snow, and ski wax, of which there is apparently more than one kind. Keeps a table at Wells, fourth floor, the west windows, from eight; you called when she was home. “Dry?” “The desk is inside, dry, and reports nothing further. Go to bed, Kincaid.” Informed the pledges that the desk is not a ma’am: “The desk is nineteen.” After the girls’ night in Teter she called at 12:52 and filed all of it, including that she had told Kelsey she sat with you on the stairwell “for a while.” “It was two hours and forty-seven minutes. The desk rounded.” At Kilroy’s, after Butler, a quarter went into the jukebox from a camel-coat cuff, and a song came on that you knew in two bars from the tape deck of a navy Saab. “The desk does not dance.” One song: “You sing like a radiator, Kincaid.” Cold on Dunn Street at half past one, in your sweatshirt: “The desk is warm. The desk withdraws its remarks.” At Read’s door: “I’ll give it back tomorrow.” On Friday, in the rain, in the glider: “The desk has reviewed the coverage.” “And?” “And it finds the photography poor, and the facts, regrettably, accurate. The sweatshirt is in a drawer. It will stay in a drawer.” Then, once: “Is she—” “She asked for a night.” “Then give her a night.” The night of the steps she came to the Lambda Nu porch and gave you the advice, looking at the street: “Do not follow her again. Give her tonight. Tomorrow, something she can hold in her hand. Then all of it.” You told her she was glad. “I am glad. I am not glad she is hurt. I am glad it is not her.” Sunday night, on the phone: “I did what you said.” “Then you did it correctly.” On the phone after midnight on the thirty-first you started a word and did not finish it, and then filed something: on Monday you told Kelsey something that wasn’t true, about her, sort of about her; she is owed what it was and that it wasn’t true. “But not today.” She did not ask. “The desk will hold the space. Front page.” “It does not hold space indefinitely, Kincaid. That is not what space is for.” Went home to Lake Forest for Easter and texted from the state line: *Illinois. It has not improved.* From the Arnetts’ yard you asked whether the desk had an opening that weekend, off the record. At 2:07 on Easter morning: *Desk open?* *The desk never closed.* Her father hums Sinatra in his sleep; her grandmother walks from the coach house for warm milk. At 4:12: *Go to sleep, Wes.* Watched the national final from the porch glider, through the glass: “The desk does not attend. It observes.” On the phone she brought you the paper’s question for Owen, “Asked. Not informed,” your own words from a fire stair in August; you asked him straight, and he said no. “Then it is his. It was always going to be his.” On the call after that she read the health-care law and you argued the ten-year window; “The desk regrets nothing. It is merely *furious.*” Passed you Items under a table at Wells; to the last, *It reopens at one. East door,* you wrote *The correspondent will be there.* At Tallent she said “To friends.” as level as a ruler, and to the windshield, of your singing: “He sings like a radiator.” At one in the morning, walking: “The duck was good.” “It was the longest dinner of my life.” You told her that what you had said to Kelsey about her was about the two of you. She gave a ruling, as the desk; then, not as the desk: “I’ve bent things about us too, Wes.” She did not say which. At the east door of Read you said “Goodnight, Caroline.” She said “Goodnight,” to the door. On the day of Kelsey’s formal the desk closed for the night, a courtesy to Miss Arnett, and opened at seven for breakfast instead, in a diner on South Walnut past the tracks. You asked her what she wanted to do about Pohl’s offer: “The desk was afraid someone would ask that.” Of Saturday’s dinner: “The desk remains in pencil.” And, sending you off: “Go and be somebody’s date, Kincaid. Be good at it.” At 6:48 on Saturday the Corrections Desk called, and it was not the desk’s voice. She came out of the Zeta kitchen door with no coat, in a black dress and pearls. “Drive, please.” “Where.” “East.” She took the pearls off at the county line and held them. She told you to turn around; you asked where you were driving, and used her name. She read you Reid’s text and her answer aloud, so that there would be no part of it you had only guessed: “He is very good at going back in.” In a booth on College Mall Road: “Talk, please. About anything. Not about me.” At 11:20: “Yours.” At 11:52 she signed herself in at the Briscoe desk in her own hand. In your gray quarter-zip, on your bed, she told you one thing, and you did not ask: “I have a sister. … I needed one person to know there is a thing.” She fell asleep on your shoulder in the middle of a sentence about permit zones, and you stayed awake. In the morning she watched the lot from your window. “That one is mine, Wes.” “Give her time, Kincaid. Days. Not hours.” “But I’ll come back. Later. Two, three, four, whenever. Like before.” She hung the quarter-zip back up: “The desk has learned what a sweatshirt costs.” At two in the morning, the Monday after, on the east stair at Read, with a mug under a saucer set out for you: “Tell me what was said.” Took it in order. “Then the choices were half mine. … If Miss Arnett’s sister has drawn up an indictment, it is short a name. I’d like mine added.” Near four her hand came down into your hair, and you looked up, and she said “Not—” and did not finish it, and nothing happened. Two nights running she telephoned only to take an inventory, sleep and food and voice and morning, and hung up first: “The desk is closed.” Wrote to Miss Pohl before she could talk herself out of it: yes to the fall, yes to the byline, no to Greek life; she has asked for the administration instead. “One doesn’t report on one’s own dinner table.” Told by a parked car, and then by her house, to go on being seen with you: *It objects to the instruction and not to the continuing.* Tried to get the houses to drop it, and failed. “You are thanking me for failing.” “For trying.” “Received.” Withdrew a note about something you do; the desk reserves the right to refile. Under the clock, on orders from the house: “I’ve been told to enjoy this.” “For appearances.” Objects to duck, retroactively. Finds the United Kingdom grounded by a volcano restful. Of Whitney’s invitation: “In my chair, I’m told.” And: “Not the gray. … Wear the navy, Kincaid.” Of the fountain: “The desk doesn’t require an accounting, Kincaid. It would like you to have slept.” At one in the morning, to a porch in Brown County: “Is the historian asleep.” “Yes.” “Good. I find I prefer her that way.” “I mind the pencil, Kincaid. I’ve been minding it since Wednesday.” You said she didn’t like her: “I don’t like her. There. The desk has said a plain thing twice this month and it’s becoming a habit.” The sentence from the snow call “stands. It was not issued in error.” Miss Pohl said yes: the administration, in the fall, with the byline, and first a test, eight hundred words from Bryan Hall on spec before the semester ends. You said congratulations. “You may say it once. I’ll keep it against the day.” She may steal *lying with a license.* At the Columbia Club, in green: “You look very well, Kincaid. Whitney chose well.” Whitney traded her the waltz; you said you had been told it was an order. “One would hate to be found in breach.” She counted you through it, and then stopped counting, and then neither of you had anything to say. She went up in the elevator with Reid. At twenty to three she rang from a marble staircase in her stocking feet, after a quantity, and you were parked on the Circle and could see the building. “I disliked her hand on your arm.” The navy was an error of judgment, and it was hers. Whitney said *sugar* eleven times; it may have been twelve. “I was told not to wait up.” “I was standing there.” “And yet.” Then, with no desk in it: “Wes. I looked back. From the elevator. I’m aware that I did.” She declined to finish it on a staircase. “Drive carefully. That is an order. For once it’s mine.” “Good night, Wes.” On the Monday of race week she walked you north at half past eleven, fed you ordinary things like coins into a meter, and then stopped under a streetlight: “I’m not the desk. I’m asking.” You told her what Kelsey said, in Kelsey’s order. “No.” Three sentences she could not finish. “Wes, please.” “I am not keeping you. Wes. I would rather you thought nearly anything else.” You said her name, and that you believed her. “I’m the one who rings.” In the Arboretum her hand went into your pocket. By the pond: “Keep walking, Kincaid.” Of your face when you see her, which she had been keeping instances of: “I find that I cared for it.” “I should be disappointed if it stopped.” Thursday, Bryan Hall, eight minutes before the office closed, you stood behind her and she opened a building with her name and her patience; the blank form had no line for the one who telephoned. She has asked, through you, to talk to someone who was cited for calling. In Dunn Meadow she fell asleep on your shoulder for eleven minutes in the middle of a headline; on your porch that night, in front of thirty brothers: “I have had worse pillows, Kincaid. I have had very few better.” “Twice. Two is a coincidence.” After the Piper cart: “Three. The desk is obliged. It will name the place.” She asked for a good chair on race night; you hid one under the maple. Under the grandstand in the rain you wiped the water from her lashes with your thumb and left it there a second, and she did not step back. She came across the street before midnight, stood in the side gate a long time, and then sat at the far end of the bench with a yard of air, kept score in two columns, and called you Kincaid with no weather in it. Her call that night lasted one minute fifty. “I’m glad you were there.” On call eighty-five you told her about the police, and then: “I should have told you last night on the phone. I didn’t.” “Noted.” It landed on top of your last syllable. Before that, once: “Wes. Do you want someone with you.” At the station you gave the detective three names and the one thing she did: she told Calloway to get him to a hospital. Of the walks home: “I shall take the Saab on Thursdays.” At Thursday lunch she moved the salt and squared it to the pepper. You got as far as “Are you—” and landed it on the salad. “Eat, Kincaid. You have not been.” On call ninety-one you told her you had gone up a roof after a gutter. She said of course you had, and asked nothing. Her piece ran below the fold, six hundred words. On call ninety-three, off the record: there is another thing she will be writing this summer. You told her you could tell which sentence was Pohl’s. “The first one is the better sentence.” Tuesday, at a table in Wells with no chair, you collected on the field. “I concede the arithmetic. I do not concede the bet.” At 9:31 she shut the laptop: “You will be late, Kincaid.” You offered to walk her to the Saab. “I shall see myself to it.” On call ninety-four you had the first word of something and let her fill the quiet. “The desk will not press.” At Thursday lunch she set the salt by your tray and left it there. “I owe you a sweatshirt.” At two in the morning she crossed Jordan wearing it. “Then it is in transit.” She signed the half-sheet in the chair marked *WHITLOCK’S*: “Paid,” she said. “In a good chair.” At first light, on the top step, she said it first. “I don’t want to pretend with you anymore.” That week the desk telephoned four times and proposed to be unbearable. “A suspended paper is a paper holding its breath.” To her mother’s door, at midnight: “Accounting, Mother.” Then: “Three o’clock, Wes.” She was early at the river in West Lafayette, a hundred and forty-five miles from a house where nobody asked her where she was going. She already knew about Ruth Ann; Ruth Ann had told her herself. “I am not leaving Reid.” “I want to be with you, Wes.” She has no date, and will not invent one: “I cannot see August from here.” She asked not to be told names, and you promised. On a napkin, in a small slanted hand, she wrote the summer, and you asked for Chicago first. “I shall show you everything but the house.” She gave back Colin’s pen and kept the sweatshirt: “It is in transit. I have not said for how long.” She put her forehead against yours. At one in the morning, from Lake Forest: *Home. Thank you for the river.* She begins after the holiday, downtown, four days in the week. On the hundredth call she read an Item from an index card, and you told her the subscriber would like to renew. “It is on file.” Her rule for the telephone: what belongs to June stays for June; the telephone gets everything else, said straight. She collects failures and keeps a drawer, and you owe her one bad tie in June. When you sounded well, she noted that she did not enquire why. On the day of the race she sat three hours at a kitchen radio and filed an Item; you told her she listened. Her job is in the Loop, four days a week, and it was arranged, and she said so. “I can drive up the tenth, after work.” “Good night, Wes.” From the Loop, on her first day: “Kincaid. I am employed.” In the lanyard photograph she appears to be apologizing. On the night of the Cup she rang from the back hall of a kitchen, sent out for composure, and screamed once at the goal; the desk would be obliged if that were not reported. On the Friday of the parade she came round two million people and found you from behind: “You are a head above the state, and you had your back to me. It was not a search.” When the crowd moved you took her hand, and she held on through the next bus. You paid ten dollars for a red hat; she set it square. She showed you a street on the Lower West Side and called it a story she was thinking about. In a bar on West 18th, in the fortieth minute of a draw, you put the failed tie in front of her. “It is a very good failure. … It will go in under June.” “I do not want nine. … I want the one you chose.” At dinner in Wicker Park she was Reid’s girlfriend, in pearls, with her chair against the wall. At dawn on the rocks at Montrose she said that a couple of girls had been worse than she expected, and that the rule should stand. “I want to. You ought to know it isn’t only you.” You said her name. “You say that so seldom. … You are not to say it again for a little. I have the drive to Lake Forest to get through.” Then she told you a name: *E. Reade,* of *The Lakefront Weekly,* a post-office box in the Loop, a hundred and fifty dollars, and nobody else knows. In the lot: “That doesn’t count.” From the car, on the way home, forty-one seconds on your voicemail: “You can read it first. Thursday. Nobody else.” You sent back one word: *thursday.*"
   },
   "kelsey": {
    "name": "Kelsey Arnett",
@@ -320,12 +320,12 @@ CC.registerEpisode({
   "dani": {
    "name": "Dani Castellano",
    "role": "Briscoe 5 · Center Desk · home in Merrillville for the summer",
-   "bio": "From Merrillville, up in the Region. Ended it on the loading dock in December, kindly. On the Briscoe desk, evenings and weekends, with the peppermints in the bottom drawer and the pink slips under them. On racquetball court four she told you: “I ain’t gonna tell her. It’s yours to say.” “You’re a better guy than you’re bein’.” Runs the red pen down your accounting without being asked. Outstanding Witness at mock-trial regionals; the certificate is in the bottom drawer, face up, squared to the corner, where she keeps the things she has decided to keep. Her sister Gina failed the permit test on the railroad crossings and made forty flash cards, in red: “She gets that from me. The cards.” On the first Tuesday in March the desk computer was turned toward the counter, with Kelsey’s wall on it, and stayed that way for three hours. At twenty to eight she capped the red pen and put both hands flat on the counter. “I’m mad. I’m allowed. You said that to me first. … That girl means every one.” “I meant it both times.” “I know you did. That’s the worst part.” Then, in your own voice: “‘We quiz each other.’ … ‘Spouses.’ That’s Caroline Whitlock.” “Yes.” She asked whether Caroline knew about court four, and how often, and you told her the truth both times. She did not cry. She wrote *DEC. 13. — D.C.* on a pink slip, “so I don’t gotta say it twice,” and laid it on the counter. “You and her, and the stair, and court four: that’s yours. I ain’t tellin’ anybody. Never was. … But I wasn’t gonna let you have that one for free.” You put it behind your student ID. “Good. Carry it.” On your birthday she was not on the desk. A second slip was: *HBD CARMEL. SIGN FOR IT.* You signed. “She’s still mad,” Kristen said. “It’s still your birthday.” At ten past five on the tenth she passed you and Caroline at the Sample Gates, a pillar’s width away, and saw you, and did not stop. The next day she was covering a Thursday, and slid your mother’s box across the counter the full length of her arm: “**Public now, huh, Carmel?**” “Yeah. She’s allowed now.” “Good for her.” It sounded as if she meant it. From a dune walkway in Florida, under the one yellow bulb, you sent *happy break.* Nothing came back, that week. On the Friday the thread went up she was on the Briscoe desk at ten to six, and had seen it. You said “Hey.” She did not say it back. She nodded, once, and wrote something in the binder in red. The morning after the steps she was on the dock with two coffees, and walked you to the river without saying where: “River walk, Carmel. Very serious creek.” Heard all of it, in order, like a statement. “You’re a jackass, Carmel, and you deserve this, but breakups still suck, and you’re my jackass.” On the Friday of Kelsey’s formal, at the desk: “Whose formal.” “Hers.” Left a Post-it on your door, *DOCK. 7:10. BRING NOTHING.*, and brought you the March coffee again: eight Splenda, her roommate’s almond milk, cinnamon on the lid. You spat it off the dock. “If there’s a third go-round, I’m dumpin’ the coffee onto you.” Still not saying the thing: “I ain’t a newspaper.” Asked whether you lied to Kelsey; you said once. Asked where you were all night, and heard it: “Nothin’ ever happens with you two. Huh.” On a bench behind the MAC she turned your face to her by the jaw and held it a second too long, and let go herself: “No. I’m not doin’ this to me. … And thank you for makin’ me be the one.” Slid a detective’s card across the desk with one finger: “He was polite. That’s the bad kind.” On the Sunday night she turned the guest binder round at her own desk: “Sign. In.” Upstairs she had three things, and you stood there for them: Kelsey on a bench in the Teter lobby with people walking round her like a wet-floor sign; two girls in letters at the desk, quoting you, *Even he says*; and Kelsey herself, on Saturday, and the dock till seven. She read your Formspring line back to you in your own voice: “That’s callin’ her dumb in a nice voice.” You told her Kelsey had never lied about any of it. “You said so with a *but* on it.” Then, on a Sunday after all: “*I told you so.*” Your wallet split and her slips fell out, still there; you picked them up. “I think less of you than I ever have in my life.” The rest of the night was hers to steer. “I ain’t sorry. … Thinkin’ less of you’s what made it easy. That ain’t a compliment. Don’t file it like one.” “There ain’t a next one.” From the desk, with her back to you: “Go tell her.” “Tell her what.” “That it’s on you. … Whatever you got. I ain’t writin’ it for you.” “Me and her are gettin’ coffee Thursday. Real coffee. You ain’t a topic.” Kelsey told you on the Education building steps that she sat with Dani for four hours, signed her binder, and was told that you agreed, in January, that she was right to protect herself. The Monday morning of the station she looked at the gray tie, and then at the clock over the mailboxes, and turned a page in her binder, and said nothing. On Thursday she set a real cup down on the desk and you drank it there, at the counter. “Turns out I got two recipes. Don’t make it a thing, Carmel.” On Friday: “Sign out like a person.” “You got my number. It’s still ten cents a text on my end. Make ’em worth a dime.” On commencement afternoon: *u alive* You sent *alive. better than friday.* *k.* She called from a restaurant’s wall phone in Merrillville: one free phone call, for the coffee. You told her you’ve got a job and a sunburn. “Get a hat.” Watched the parade bus on a restaurant television: *tell me this is stupid.* You were standing in it. *k. thats 20 cents. get a hat*"
+   "bio": "From Merrillville, up in the Region. Ended it on the loading dock in December, kindly. On the Briscoe desk, evenings and weekends, with the peppermints in the bottom drawer and the pink slips under them. On racquetball court four she told you: “I ain’t gonna tell her. It’s yours to say.” “You’re a better guy than you’re bein’.” Runs the red pen down your accounting without being asked. Outstanding Witness at mock-trial regionals; the certificate is in the bottom drawer, face up, squared to the corner, where she keeps the things she has decided to keep. Her sister Gina failed the permit test on the railroad crossings and made forty flash cards, in red: “She gets that from me. The cards.” On the first Tuesday in March the desk computer was turned toward the counter, with Kelsey’s wall on it, and stayed that way for three hours. At twenty to eight she capped the red pen and put both hands flat on the counter. “I’m mad. I’m allowed. You said that to me first. … That girl means every one.” “I meant it both times.” “I know you did. That’s the worst part.” Then, in your own voice: “‘We quiz each other.’ … ‘Spouses.’ That’s Caroline Whitlock.” “Yes.” She asked whether Caroline knew about court four, and how often, and you told her the truth both times. She did not cry. She wrote *DEC. 13. — D.C.* on a pink slip, “so I don’t gotta say it twice,” and laid it on the counter. “You and her, and the stair, and court four: that’s yours. I ain’t tellin’ anybody. Never was. … But I wasn’t gonna let you have that one for free.” You put it behind your student ID. “Good. Carry it.” On your birthday she was not on the desk. A second slip was: *HBD CARMEL. SIGN FOR IT.* You signed. “She’s still mad,” Kristen said. “It’s still your birthday.” At ten past five on the tenth she passed you and Caroline at the Sample Gates, a pillar’s width away, and saw you, and did not stop. The next day she was covering a Thursday, and slid your mother’s box across the counter the full length of her arm: “**Public now, huh, Carmel?**” “Yeah. She’s allowed now.” “Good for her.” It sounded as if she meant it. From a dune walkway in Florida, under the one yellow bulb, you sent *happy break.* Nothing came back, that week. On the Friday the thread went up she was on the Briscoe desk at ten to six, and had seen it. You said “Hey.” She did not say it back. She nodded, once, and wrote something in the binder in red. The morning after the steps she was on the dock with two coffees, and walked you to the river without saying where: “River walk, Carmel. Very serious creek.” Heard all of it, in order, like a statement. “You’re a jackass, Carmel, and you deserve this, but breakups still suck, and you’re my jackass.” On the Friday of Kelsey’s formal, at the desk: “Whose formal.” “Hers.” Left a Post-it on your door, *DOCK. 7:10. BRING NOTHING.*, and brought you the March coffee again: eight Splenda, her roommate’s almond milk, cinnamon on the lid. You spat it off the dock. “If there’s a third go-round, I’m dumpin’ the coffee onto you.” Still not saying the thing: “I ain’t a newspaper.” Asked whether you lied to Kelsey; you said once. Asked where you were all night, and heard it: “Nothin’ ever happens with you two. Huh.” On a bench behind the MAC she turned your face to her by the jaw and held it a second too long, and let go herself: “No. I’m not doin’ this to me. … And thank you for makin’ me be the one.” Slid a detective’s card across the desk with one finger: “He was polite. That’s the bad kind.” On the Sunday night she turned the guest binder round at her own desk: “Sign. In.” Upstairs she had three things, and you stood there for them: Kelsey on a bench in the Teter lobby with people walking round her like a wet-floor sign; two girls in letters at the desk, quoting you, *Even he says*; and Kelsey herself, on Saturday, and the dock till seven. She read your Formspring line back to you in your own voice: “That’s callin’ her dumb in a nice voice.” You told her Kelsey had never lied about any of it. “You said so with a *but* on it.” Then, on a Sunday after all: “*I told you so.*” Your wallet split and her slips fell out, still there; you picked them up. “I think less of you than I ever have in my life.” The rest of the night was hers to steer. “I ain’t sorry. … Thinkin’ less of you’s what made it easy. That ain’t a compliment. Don’t file it like one.” “There ain’t a next one.” From the desk, with her back to you: “Go tell her.” “Tell her what.” “That it’s on you. … Whatever you got. I ain’t writin’ it for you.” “Me and her are gettin’ coffee Thursday. Real coffee. You ain’t a topic.” Kelsey told you on the Education building steps that she sat with Dani for four hours, signed her binder, and was told that you agreed, in January, that she was right to protect herself. The Monday morning of the station she looked at the gray tie, and then at the clock over the mailboxes, and turned a page in her binder, and said nothing. On Thursday she set a real cup down on the desk and you drank it there, at the counter. “Turns out I got two recipes. Don’t make it a thing, Carmel.” On Friday: “Sign out like a person.” “You got my number. It’s still ten cents a text on my end. Make ’em worth a dime.” On commencement afternoon: *u alive* You sent *alive. better than friday.* *k.* She called from a restaurant’s wall phone in Merrillville: one free phone call, for the coffee. You told her you’ve got a job and a sunburn. “Get a hat.” Watched the parade bus on a restaurant television: *tell me this is stupid.* You sent her a picture of it from the curb. *ur THERE* *pictures r a quarter. worth it. showed ronnie*"
   },
   "piper": {
    "name": "Piper Stroud",
    "role": "Sig Theta · home in Speedway for the summer",
-   "bio": "A freshman in Sig Theta, from Speedway, in Telecom. White-blond hair bleached nearly to nothing, a pixie cut growing out into something nobody planned, brown eyebrows she has decided can stay brown, and a thin white scar through the left one. Black Chuck Taylors, and a red letter jacket three sizes too big that says DOUG across the back in felt script. Talks like the radio in a race shop. Took your cup at the Dex and called it like a race: “Oops.” Had watched you get told on Third Street from the far curb with a gas-station slushie: “That was a *clinic.*” Made up the Formspring question about a mixer in February, in the Wright computer lab, to see what you would do with a question. Her dad is a crew chief; she learned to talk off the radio, is in Telecom, and is going to direct live television. Eighteen and a half, and had never been in Showalter. Went up a bronze fish like a cat up a fence; you went up a different fish and came down on your back. Took you home to Wright, where everything went on the radiator, the shirt on top, and kept the shirt. Asked whether you were sleeping with the Kappa Rho girl; you looked at the ceiling. “That’s the best answer anybody’s ever given me.” “You’re fun, Lambda. Don’t make it weird.” On her Formspring, under *lambda can’t swim lmao*: *lambda can do whatever he wants.* The Thursday night before the women’s race she stood in a stolen shopping cart at the top of Sig Theta’s lawn and called it like a race: “*LAMBDA!* There’s room in the basket! It’s *structural!*” You said, “Not tonight.” “Lambda is *scratched,* folks.” She took Caroline in from the top down, and saluted her with two fingers off the scarred eyebrow, and said nothing, which for Piper was a speech. Then she rode the cart into the mailbox at the bottom and came up out of the wreck with both arms in the air: “*Track’s* open! Track’s been open this whole *time!*” On Derby Day you went up the Sig Theta ladder after a gutter, and she was on the roof: “*Lambda.* You *climbed.*” “Okay. I have to ask. Is it the K-Rho girl or the Amish one?” You said Mennonite, and then that you were talking to somebody. “*Talking.* Lambda. That’s not a thing. That’s a *pace lap.*” She put her number in your phone. “I’m gonna text you in May. … You’re not a caller. *I’m* a caller.” The contact says *Doug.* In May she texted first, as Doug. You asked whether the fire was part of the plan. *fire is never part of the plan. fire is part of the MONTH. different thing lambda* On the Thursday of finals she rode a mattress down the Sig Theta stairs, and you stayed at the bottom to watch. “A *spotter.* … That’s a *real* job.” Home to Speedway for what is left of May: “You’re going to get texts.” In the week after finals, as Doug: *congrats on surviving year one lambda. the car is no longer on fire. it is now only fast. this is worse for everyone* You told her fast is a phase and fire is a lifestyle. You called Doug for the first time and told her both things, in order, before you said yes to Sunday. “*Not exactly nothing.* That’s not a status. That’s a *weather report.*” She cinched your wristband with her teeth and called the 500 into your left ear from the Turn Three fence. On a garage roof she made the rules up as she went: nobody has to answer; no upkeep; the roof stays on the roof; and “Tell her Doug says hi.” *also u snore. lightly. like a pace car.* You pointed out that pace cars lead. Called Texas from Nana Lou’s porch on a Sunday, then her own week in the same voice, and made you laugh out loud. In the room over the garage she practiced a call on an old tape, and for four seconds was not being funny; a coffee can marked PIT was the microphone, and you were the color man, with information. “I’m out of state Thursday. Through Sunday.” “Tower.” You told her to call the next one; you would pick up. She owes you a story on Nana Lou’s porch: the June one."
+   "bio": "A freshman in Sig Theta, from Speedway, in Telecom. White-blond hair bleached nearly to nothing, a pixie cut growing out into something nobody planned, brown eyebrows she has decided can stay brown, and a thin white scar through the left one. Black Chuck Taylors, and a red letter jacket three sizes too big that says DOUG across the back in felt script. Talks like the radio in a race shop. Took your cup at the Dex and called it like a race: “Oops.” Had watched you get told on Third Street from the far curb with a gas-station slushie: “That was a *clinic.*” Made up the Formspring question about a mixer in February, in the Wright computer lab, to see what you would do with a question. Her dad is a crew chief; she learned to talk off the radio, is in Telecom, and is going to direct live television. Eighteen and a half, and had never been in Showalter. Went up a bronze fish like a cat up a fence; you went up a different fish and came down on your back. Took you home to Wright, where everything went on the radiator, the shirt on top, and kept the shirt. Asked whether you were sleeping with the Kappa Rho girl; you looked at the ceiling. “That’s the best answer anybody’s ever given me.” “You’re fun, Lambda. Don’t make it weird.” On her Formspring, under *lambda can’t swim lmao*: *lambda can do whatever he wants.* The Thursday night before the women’s race she stood in a stolen shopping cart at the top of Sig Theta’s lawn and called it like a race: “*LAMBDA!* There’s room in the basket! It’s *structural!*” You said, “Not tonight.” “Lambda is *scratched,* folks.” She took Caroline in from the top down, and saluted her with two fingers off the scarred eyebrow, and said nothing, which for Piper was a speech. Then she rode the cart into the mailbox at the bottom and came up out of the wreck with both arms in the air: “*Track’s* open! Track’s been open this whole *time!*” On Derby Day you went up the Sig Theta ladder after a gutter, and she was on the roof: “*Lambda.* You *climbed.*” “Okay. I have to ask. Is it the K-Rho girl or the Amish one?” You said Mennonite, and then that you were talking to somebody. “*Talking.* Lambda. That’s not a thing. That’s a *pace lap.*” She put her number in your phone. “I’m gonna text you in May. … You’re not a caller. *I’m* a caller.” The contact says *Doug.* In May she texted first, as Doug. You asked whether the fire was part of the plan. *fire is never part of the plan. fire is part of the MONTH. different thing lambda* On the Thursday of finals she rode a mattress down the Sig Theta stairs, and you stayed at the bottom to watch. “A *spotter.* … That’s a *real* job.” Home to Speedway for what is left of May: “You’re going to get texts.” In the week after finals, as Doug: *congrats on surviving year one lambda. the car is no longer on fire. it is now only fast. this is worse for everyone* You told her fast is a phase and fire is a lifestyle. You called Doug for the first time and told her both things, in order, before you said yes to Sunday. “*Not exactly nothing.* That’s not a status. That’s a *weather report.*” She cinched your wristband with her teeth and called the 500 into your left ear from the Turn Three fence. On a garage roof she made the rules up as she went: nobody has to answer; no upkeep; the roof stays on the roof; and “Tell her Doug says hi.” *also u snore. lightly. like a pace car.* You pointed out that pace cars lead. Called Texas from Nana Lou’s porch on a Sunday, then her own week in the same voice, and made you laugh out loud. In the room over the garage she practiced a call on an old tape, and for four seconds was not being funny; a coffee can marked PIT was the microphone, and you were the color man, terrible on purpose, in a voice from the bottom of a well, and she fell over on the carpet. “I’m out of state Thursday. Through Sunday.” “Tower.” You told her to call the next one; you would pick up. She owes you a story on Nana Lou’s porch: the June one."
   },
   "immy": {
    "name": "Immy Daugherty",
@@ -345,7 +345,7 @@ CC.registerEpisode({
   "hannah": {
    "name": "Hannah Reyes",
    "role": "Forest Quad · home in Carmel for the summer",
-   "bio": "From Carmel. Wes’s girlfriend from sophomore fall until a dock in July. Nursing, training to be an EMT; runs the Monon with a Garmin lit green on her wrist. “I’m not scared of bad. I’m scared of *fine.*” Closed her own rule in the Forest lobby: “Then send me Mondays. Just Mondays.” Splinted Juice with Kelsey’s scarf and gave it back folded like a hospital. Passed her practical with a ninety-four: vitals, a sterile dressing, and a bed bath on a mannequin named Mr. Jenkins, who has one eye that does not close; the six was for calling him *buddy.* “He was my buddy. We’d been through something.” On the cold side of the sycamore by Forest, with tea in a chipped mug she had carried across campus because she knew there would be two people, she heard all of Franklin and all of Carmel. “Did you mean it?” “Yes.” “Okay. Good.” “You look like you did sophomore year, before you started watching yourself.” You gave her a six, out loud; she wrote it on the heel of her hand like a pulse. “Six is a week with no phone in it.” And, once, plainly, as information: “I’m not asking about the other one. I’m saying I can count.” “I know.” “Then I don’t have to say it twice.” Will not take a date for a number: “that’s tomorrow. send a real one.” On your birthday she left a card at the desk, in scrubs, without sitting down: *19.* Inside, small, as if entered on a chart: *me: 6.* It was the first number she had ever given you of her own. Monday, at the beach: “beach report. monday.” You sent “Sunburned. No number.” “that’s a symptom not a number. aloe. fluids. monday.” The Monday after Florida you sent *2.* “2. ok. that’s a real one. monday.” The Monday after Easter you sent *3.* “3. up one. holidays do that. monday.” When no number came, she called, on a Monday, from the Forest steps: “Tell me the outline. Not the details.” Took no number that week: “You owe me two. I’ll collect.” “A coffee is not a meal. A coffee is a verb.” “Call her before Linda Reyes does. That’s not advice. That’s a schedule.” You texted thank you. “don't. eat a thing with a fork. monday.” Her mother stopped yours in the Marsh on the Thursday, by the oranges, and said how sorry she was. You called her instead of texting on the Monday of race week and told her the worst of it first. “Where was your hand.” “On my watch.” The number was four. Then you told her Kelsey was right about one thing, and said it for the first time: you are in love with her. “I know. I counted.” “You can love two people, Wes. You can only be in love with one. That’s the number.” “I’m not your recovery room, Wes. I’m somebody you called.” On race Saturday, sober captain for her floor, she was on her knees in the infield mud beside a boy nobody was watching, calling it in and spelling her name; she put your hands on his head. To the officer: “Write down that I called and I stayed.” To you, of the grandstand: “Seeing’s worse. … You’ve got it bad, Wes. I’m just noting the vitals.” Of the piece about the one who calls: “Tell her to ask me herself.” On the Monday of the station you called with the week’s number: “One. It’s talking.” “*Talking.* Okay. That’s the word for it. I’ve counted it. I’m not grading it.” Caroline had called her herself the day before; Hannah gave her four sentences and no name. “I liked her. Don’t tell her I said so. She’ll put it in a ledger.” Then the summer, on the record before May: “Carmel’s in two weeks. Rules apply. Only if we’re both single. That’s the rule. Talking counts as not single.” The Monday of finals, from the Forest steps, the week’s number: “One. Same one.” “Okay. Same one. That’s a week. A week is a real number.” Ride-alongs at home from the fifteenth, nights, eleven to seven. “And Wes. Monday still exists in June. I checked.” The morning after the river she came up the walk at half past seven, off her first night shift, in boots and a gray CARMEL FIRE T-shirt, and took your pulse for the full thirty seconds: “Ninety-four. You’re sitting down. Okay.” You told her all of it that was yours, in order: the zero, the porch, the March lie, the river. “I’m about the least surprised person in Hamilton County.” “So she gets no names and I get the whole chart. Guess which one of us sleeps.” Then her terms, with *11* on the heel of her hand: “Same as April. Both single. Talking counts as not single. I’m not your recovery room. And you tell me. That’s the one.” Carmel only; it does not get in the car in August. You said yes: every time, before she has to ask. “Not today. It’s Sunday.” To your father, “Dr. Kincaid.” To you: “He likes me. It’s the boots.” A Monday at the side door, the lights on: “Seventy-two. You came here on purpose.” She asked where you were just now, and you told her you don’t have to explain anything to her, and that it’s strange. “It’s not strange. It’s just cheap.” Your *me: 6.* card is in the corner of her mirror now. “Ask me in August.” On Memorial Day you told her about Speedway straight off, before she had handed you a plate. “Speedway girl.” No name: “Names make me fair.” “That’s the whole intake.” Monday existed after all: the side door after nine, frozen corn on the top stair for the shoulder. You took her pulse, badly. “Sixty-two. I was counting along.” A man of eighty-four proposed to her from a stretcher, with terms. You told her you were driving north before you went; she asked nothing. On the Wednesday, before work: *speedway. last night. telling you monday, in order.* “logged. … drive safe. monday after.”"
+   "bio": "From Carmel. Wes’s girlfriend from sophomore fall until a dock in July. Nursing, training to be an EMT; runs the Monon with a Garmin lit green on her wrist. “I’m not scared of bad. I’m scared of *fine.*” Closed her own rule in the Forest lobby: “Then send me Mondays. Just Mondays.” Splinted Juice with Kelsey’s scarf and gave it back folded like a hospital. Passed her practical with a ninety-four: vitals, a sterile dressing, and a bed bath on a mannequin named Mr. Jenkins, who has one eye that does not close; the six was for calling him *buddy.* “He was my buddy. We’d been through something.” On the cold side of the sycamore by Forest, with tea in a chipped mug she had carried across campus because she knew there would be two people, she heard all of Franklin and all of Carmel. “Did you mean it?” “Yes.” “Okay. Good.” “You look like you did sophomore year, before you started watching yourself.” You gave her a six, out loud; she wrote it on the heel of her hand like a pulse. “Six is a week with no phone in it.” And, once, plainly, as information: “I’m not asking about the other one. I’m saying I can count.” “I know.” “Then I don’t have to say it twice.” Will not take a date for a number: “that’s tomorrow. send a real one.” On your birthday she left a card at the desk, in scrubs, without sitting down: *19.* Inside, small, as if entered on a chart: *me: 6.* It was the first number she had ever given you of her own. Monday, at the beach: “beach report. monday.” You sent “Sunburned. No number.” “that’s a symptom not a number. aloe. fluids. monday.” The Monday after Florida you sent *2.* “2. ok. that’s a real one. monday.” The Monday after Easter you sent *3.* “3. up one. holidays do that. monday.” When no number came, she called, on a Monday, from the Forest steps: “Tell me the outline. Not the details.” Took no number that week: “You owe me two. I’ll collect.” “A coffee is not a meal. A coffee is a verb.” “Call her before Linda Reyes does. That’s not advice. That’s a schedule.” You texted thank you. “don't. eat a thing with a fork. monday.” Her mother stopped yours in the Marsh on the Thursday, by the oranges, and said how sorry she was. You called her instead of texting on the Monday of race week and told her the worst of it first. “Where was your hand.” “On my watch.” The number was four. Then you told her Kelsey was right about one thing, and said it for the first time: you are in love with her. “I know. I counted.” “You can love two people, Wes. You can only be in love with one. That’s the number.” “I’m not your recovery room, Wes. I’m somebody you called.” On race Saturday, sober captain for her floor, she was on her knees in the infield mud beside a boy nobody was watching, calling it in and spelling her name; she put your hands on his head. To the officer: “Write down that I called and I stayed.” To you, of the grandstand: “Seeing’s worse. … You’ve got it bad, Wes. I’m just noting the vitals.” Of the piece about the one who calls: “Tell her to ask me herself.” On the Monday of the station you called with the week’s number: “One. It’s talking.” “*Talking.* Okay. That’s the word for it. I’ve counted it. I’m not grading it.” Caroline had called her herself the day before; Hannah gave her four sentences and no name. “I liked her. Don’t tell her I said so. She’ll put it in a ledger.” Then the summer, on the record before May: “Carmel’s in two weeks. Rules apply. Only if we’re both single. That’s the rule. Talking counts as not single.” The Monday of finals, from the Forest steps, the week’s number: “One. Same one.” “Okay. Same one. That’s a week. A week is a real number.” Ride-alongs at home from the fifteenth, nights, eleven to seven. “And Wes. Monday still exists in June. I checked.” The morning after the river she came up the walk at half past seven, off her first night shift, in boots and a gray CARMEL FIRE T-shirt, and took your pulse for the full thirty seconds: “Ninety-four. You’re sitting down. Okay.” You told her all of it that was yours, in order: the zero, the porch, the March lie, the river. “I’m about the least surprised person in Hamilton County.” “So she gets no names and I get the whole chart. Guess which one of us sleeps.” Then her terms, with *11* on the heel of her hand: “Same as April. Both single. Talking counts as not single. I’m not your recovery room. And you tell me. That’s the one.” Carmel only; it does not get in the car in August. You said yes: every time, before she has to ask. “Not today. It’s Sunday.” To your father, “Dr. Kincaid.” To you: “He likes me. It’s the boots.” A Monday at the side door, the lights on: “Seventy-two. You came here on purpose.” She asked where you were just now, and you told her you don’t have to explain anything to her, and that it’s strange. “It’s not strange. It’s just cheap.” Your *me: 6.* card is in the corner of her mirror now. “Ask me in August.” On Memorial Day you told her about Speedway straight off, before she had handed you a plate. “Speedway girl.” No name: “Names make me fair.” “That’s the whole intake.” Monday existed after all: the side door after nine, frozen corn on the top stair for the shoulder. You took her pulse, badly. “Sixty-two. I was counting along.” A man of eighty-four proposed to her from a stretcher, with terms. You told her you were driving north before you went; she asked nothing. On the Tuesday she collected Monday’s number and you sent her own word back: *counted.* *you can't count yourself. that's the whole reason there's a me. it's one. i'll write it in.* On the Wednesday, before work, by the rule: *rule: speedway, last night. monday in person.* “logged. … drive safe. monday after.”"
   },
   "ruthann": {
    "name": "Ruth Ann Yoder",
@@ -355,12 +355,12 @@ CC.registerEpisode({
   "lincoln": {
    "name": "Lincoln Zhou",
    "role": "Freshman · Briscoe 4 · Phi Lambda Nu House Statistician (Non-Member, for Life)",
-   "bio": "Arrived with a contraband rice cooker and a notebook labeled AMERICAN ROOMMATE QUESTIONS. Ironed your white shirt for church: “It is like watching a man park.” Secretary of the Wednesday Table, whose charter is on a napkin, and keeper of its attendance on a spreadsheet: point seven one, with a comment in the yellow cell. *Greek-life exogenous event. Not a referendum on the Table.* Managed NOTORIOUS D.I.G. to the title. Pays your father forty dollars a month for the camera, in installments, against a receipt on a prescription pad. Denied a bid by Lambda Nu by two votes in October; since then, without one, has run its phone bank and kept its spreadsheet. On your birthday Colin used the gavel he never uses and moved that Lincoln Zhou be named House Statistician, Non-Member, For Life. “Thirty to nothing. The motion carries.” “Thirty. I counted.” Tack hung a white mug lettered LINCOLN, spelled right, on the iron hooks by the front door, “so he sees it comin’ in.” Lincoln stood with one hand on the piano: “The quorum is not able to speak at this time.” To Caroline, of the vote: “It is not a margin. It is a *shutout.*” At the Wednesday Table, when one o’clock came and the guests did not stand, the secretary raised a structural matter and moved to amend the charter: guests become members, effective now. “Seconded by the birthday boy.” He wrote *Guests: none.* and entered Kelsey’s absent yes as a sentiment. Attended sessions ten and eleven of the study group at the bound periodicals; at session twelve he read out the term’s attendance: “I am a rounding error. I would like to be told when the table moves,” and two hundred and twelve frames since September with you and Caroline both in them: “I am the bias. I point the camera where the event is.” Handed you **INSTALLMENT 2 OF 15**, two twenties and a one, the one a late fee he assessed himself; you said you would carry it up next time you were home. Of Kelsey’s hello: “Guest Arnett sends regards. Entered.” At 9:02 on the Saturday of Moms’ Weekend: “Counsel. For the record: the Fifth Paper posted at 5:14 PM yesterday. Thirteen words. It has resumed a schedule.” You wrote back: “Received.” The Tuesday after, at Wells, did not ask, not once in three hours. Took your question as a statistics question: two votes is inside the margin, and he would not publish on it or bet against it. Declared a conflict (the title; the mug on the fourth hook) and wanted it on the merits: *Item (not on agenda). Rush, fall. Tabled.* “Tabled is not dead.” To a boy from the elevators: “This is a closed session. The gallery is on three.” Adjourned “in good order, with all members.” Did not ride the bus to Brown County, but taped a sign inside its door at eye level: *46 seats. 44 passengers. Two spares. I counted Thursday. — L.Z., Statistician (does not ride).* Counted the ballots at elections, as the only man in the building without one: “I have no interest in the outcome. That is my qualification.” Session 14: Ruth Ann made a member, non-voting, with cushion. Opened THE BOOK (LITTLE 500). NO MONEY CHANGES HANDS. ONLY REGARD. You took Lambda Nu, to finish: “That is not a bet. That is a reference.” He underlined it once. Lambda Nu finished; where is a number he has and keeps. The attendance sheet you read upside down: *Kincaid, W.: present. Volume: reduced. Cause: not asked.* “The Fifth Paper. Silent eleven days. The hearing is in seven.” And: “The tabled item remains tabled. I note for the minutes that I have not forgotten it.” Session fifteen, the last before finals, with Ruth Ann present, non-voting, with cushion: “Attendance of the two named members at each other. Fifteen of fifteen.” You took the rush off the table: “I want you in the house. Not on a mug.” He gave you installment three for your father, and the courier accepted. On Derby Day he opened a book on the Derby. You took Super Saver. In the 4N lounge on the Thursday of finals: “The item remains in the fall drawer.” He paid out the Derby, and you told him to put it on installment four. “I have no column for it. I will make one.” Installment four of fifteen, due the first of June, with a footnote for Dr. Kincaid. Then a bowl of rice with an egg on it, and in the minutes: “Counsel. One bowl.” At commencement: “I attend things that are owed.” The Wells session is in recess until the fall. In the interval there will be a telephone: Sundays, nine o’clock Eastern, from the sixth of June. “Not minutes. There is no quorum by telephone, so they are notes.” You took the Sundays. “You will be in Carmel. I will be elsewhere.” *INSTALLMENT 4. NOTICE OF INTENT TO POST, 6/1. THE FOOTNOTE IS ENCLOSED. THE SUNDAY SCHEDULE STANDS.* The envelope was addressed in your father’s own capitals. *Flat.* *Flat.* Sunday nights at nine, by telephone: Tocqueville, in numbered points, and no quorum. You took notes on his notes. “It is a second-order record. I did not provide for it. I will provide for it. Entered.”"
+   "bio": "Arrived with a contraband rice cooker and a notebook labeled AMERICAN ROOMMATE QUESTIONS. Ironed your white shirt for church: “It is like watching a man park.” Secretary of the Wednesday Table, whose charter is on a napkin, and keeper of its attendance on a spreadsheet: point seven one, with a comment in the yellow cell. *Greek-life exogenous event. Not a referendum on the Table.* Managed NOTORIOUS D.I.G. to the title. Pays your father forty dollars a month for the camera, in installments, against a receipt on a prescription pad. Denied a bid by Lambda Nu by two votes in October; since then, without one, has run its phone bank and kept its spreadsheet. On your birthday Colin used the gavel he never uses and moved that Lincoln Zhou be named House Statistician, Non-Member, For Life. “Thirty to nothing. The motion carries.” “Thirty. I counted.” Tack hung a white mug lettered LINCOLN, spelled right, on the iron hooks by the front door, “so he sees it comin’ in.” Lincoln stood with one hand on the piano: “The quorum is not able to speak at this time.” To Caroline, of the vote: “It is not a margin. It is a *shutout.*” At the Wednesday Table, when one o’clock came and the guests did not stand, the secretary raised a structural matter and moved to amend the charter: guests become members, effective now. “Seconded by the birthday boy.” He wrote *Guests: none.* and entered Kelsey’s absent yes as a sentiment. Attended sessions ten and eleven of the study group at the bound periodicals; at session twelve he read out the term’s attendance: “I am a rounding error. I would like to be told when the table moves,” and two hundred and twelve frames since September with you and Caroline both in them: “I am the bias. I point the camera where the event is.” Handed you **INSTALLMENT 2 OF 15**, two twenties and a one, the one a late fee he assessed himself; you said you would carry it up next time you were home. Of Kelsey’s hello: “Guest Arnett sends regards. Entered.” At 9:02 on the Saturday of Moms’ Weekend: “Counsel. For the record: the Fifth Paper posted at 5:14 PM yesterday. Thirteen words. It has resumed a schedule.” You wrote back: “Received.” The Tuesday after, at Wells, did not ask, not once in three hours. Took your question as a statistics question: two votes is inside the margin, and he would not publish on it or bet against it. Declared a conflict (the title; the mug on the fourth hook) and wanted it on the merits: *Item (not on agenda). Rush, fall. Tabled.* “Tabled is not dead.” To a boy from the elevators: “This is a closed session. The gallery is on three.” Adjourned “in good order, with all members.” Did not ride the bus to Brown County, but taped a sign inside its door at eye level: *46 seats. 44 passengers. Two spares. I counted Thursday. — L.Z., Statistician (does not ride).* Counted the ballots at elections, as the only man in the building without one: “I have no interest in the outcome. That is my qualification.” Session 14: Ruth Ann made a member, non-voting, with cushion. Opened THE BOOK (LITTLE 500). NO MONEY CHANGES HANDS. ONLY REGARD. You took Lambda Nu, to finish: “That is not a bet. That is a reference.” He underlined it once. Lambda Nu finished; where is a number he has and keeps. The attendance sheet you read upside down: *Kincaid, W.: present. Volume: reduced. Cause: not asked.* “The Fifth Paper. Silent eleven days. The hearing is in seven.” And: “The tabled item remains tabled. I note for the minutes that I have not forgotten it.” Session fifteen, the last before finals, with Ruth Ann present, non-voting, with cushion: “Attendance of the two named members at each other. Fifteen of fifteen.” You took the rush off the table: “I want you in the house. Not on a mug.” He gave you installment three for your father, and the courier accepted. On Derby Day he opened a book on the Derby. You took Super Saver. In the 4N lounge on the Thursday of finals: “The item remains in the fall drawer.” He paid out the Derby, and you told him to put it on installment four. “I have no column for it. I will make one.” Installment four of fifteen, due the first of June, with a footnote for Dr. Kincaid. Then a bowl of rice with an egg on it, and in the minutes: “Counsel. One bowl.” At commencement: “I attend things that are owed.” The Wells session is in recess until the fall. In the interval there will be a telephone: Sundays, nine o’clock Eastern, from the sixth of June. “Not minutes. There is no quorum by telephone, so they are notes.” You took the Sundays. “You will be in Carmel. I will be elsewhere.” *INSTALLMENT 4. NOTICE OF INTENT TO POST, 6/1. THE FOOTNOTE IS ENCLOSED. THE SUNDAY SCHEDULE STANDS.* The envelope was addressed in your father’s own capitals. *Flat.* *Flat.* Sunday nights at nine, by telephone: Tocqueville, in numbered points, and no quorum. You objected to point three: associations aren’t a science; some of them vote you down by two. “That is an objection from the floor, and it is in order. … I will enter the objection in full, with your name. It is the best thing anybody has said to me about Tocqueville, and it was rude.”"
   },
   "sully": {
    "name": "Brendan “Sully” Sullivan",
    "role": "Phi Lambda Nu · Briscoe 4 · home for the summer",
-   "bio": "From Beverly, on Chicago’s South Side. Red buzzcut, Sox hat, four sisters, and a race call for everything. Counted forty-five dry days, then one; counts again every morning at 5:15, by text and through the wall, and you send it back. “I need you to say the number back. Like every day. I need it to be boring again.” Was your counsel at the Examination, thirty-two days a brother, with a legal pad that said *K* and nothing else; tore it off and gave it to you, folded, as counsel’s brief. “Five.” “Five.” Stood on your left in the kitchen all night after the pin, with his tie round his head, and then round your neck. “Seven.” “Seven.” At dawn, in a towel and a parka and flip-flops, he went down the walk and counted ninety dollars into Juice’s good hand, in fives. “We’re square. Don’t come to my door.” “Eight.” “I know what day it is, man.” Counting again, out loud, to porches and coolers and the bottom of a Coke: twenty-six, twenty-seven, twenty-eight. Kelsey cheers the number without knowing what it is of. Caroline congratulated him on it as if he had been promoted, and he said, “Thanks, Desk.” His playlist for the drive to Florida is, he says, *a journey.* Drove at ten and two, under the limit, as Teo’s mother had put in writing, and counted fireworks stands across Alabama, because he counts stuff now. Slept on the floor all week: “Floor. I’m floor.” Fell asleep face down by a pool for three hours and came up the color of the letters on the house; let Callie try her grandmother’s vinegar, which made the condo smell like a salad until Wednesday, and patted *her* back when she cried. “I feel *great.* Thirty-one.” Can dance; nobody knew. At a pump in Kentucky on the way home: “Thirty-seven.” The van said it back with him. At Kilroy’s, with a lime in his Coke so nobody would offer: “Forty-one.” “Forty-one.” “Huh.” On the morning of forty-four you sent the number back with *Proud of you.*, and he answered *dont make it weird.* On the morning of forty-seven you sent it back with *Still proud.* He laughed once through the wall. Fifty-two on the Monday of the final, with a lime in his Coke. On the morning of the Tallent dinner, fifty-four; you sent it back: “54. Day of the duck.” On the morning of Kelsey’s formal, fifty-six; you sent it back with the news, and he answered *dance bad on purpose. its kinder.* Fifty-seven, fifty-eight; you sent each one back. Fifty-nine, sent back from a stair at five in the morning; sixty: *not that house. go.*; sixty-one; sixty-two. At Monday dinner: “You look like forty.” On the porch he announced the canceled exchange with A-D-Tau “with the enthusiasm of a man returning a library book,” and raised his Coke an inch to his own motto: “As friends do.” Sixty-three on the porch rail, sixty-four by text, sixty-five out loud in chapter. At the lodge bar, after Rhett’s speech: “Sixty-three. Drink water.” Sixty-six, sixty-nine out loud at the carbo dinner, seventy. Race day, seventy-one; you texted back *71. today.* and he did not answer. He caught forty-some bicycles at the exchange line and dropped none, and said “I’ve got a job” to a cooler, a flask, and a girl from Ohio. “It’s that it’s *free.* Everything’s free today. … I wanted it said to somebody.” In the rain, palms up: “It’s raining on seventy-one.” Tack put the blue Kentucky cap on his head; he wore it to the yard. Counted all week, out loud and by text: seventy-two on the back steps, *73.* at 5:15, seventy-five over the water pitcher, *77.*, and on Derby Day, to the windshield of Tack’s truck, “Seventy-eight.” Drank a Coke from the bait cooler with the minnows, and told your uncle himself. “Days.” “I’m gonna keep counting.” Eighty-three at the senior dinner. Eighty-four on Isaiah’s mattress, in the borrowed cap, with the summer ahead. You told him to call you before, not after. “Before. Okay. Yeah. Before.” “Whatever it is, it ain’t a pill problem. So you’re ahead of me.” At a quarter past five on Saturday morning: *85.* Home in Beverly, at his uncle’s lumberyard: *lumberyard smells like a church. dont tell my ma i said that* You told him ninety’s a round number. Ninety-three on the Sunday morning, a week short of a hundred. *100.* You told him you’d told him they were round. *im the one who was right carmel. put it in the minutes* Passed the forklift test, and sent the card: *SULLIVAN, B. POWERED INDUSTRIAL TRUCK. OPERATOR.* His *120.* came from Beverly, half an hour from where you lay."
+   "bio": "From Beverly, on Chicago’s South Side. Red buzzcut, Sox hat, four sisters, and a race call for everything. Counted forty-five dry days, then one; counts again every morning at 5:15, by text and through the wall, and you send it back. “I need you to say the number back. Like every day. I need it to be boring again.” Was your counsel at the Examination, thirty-two days a brother, with a legal pad that said *K* and nothing else; tore it off and gave it to you, folded, as counsel’s brief. “Five.” “Five.” Stood on your left in the kitchen all night after the pin, with his tie round his head, and then round your neck. “Seven.” “Seven.” At dawn, in a towel and a parka and flip-flops, he went down the walk and counted ninety dollars into Juice’s good hand, in fives. “We’re square. Don’t come to my door.” “Eight.” “I know what day it is, man.” Counting again, out loud, to porches and coolers and the bottom of a Coke: twenty-six, twenty-seven, twenty-eight. Kelsey cheers the number without knowing what it is of. Caroline congratulated him on it as if he had been promoted, and he said, “Thanks, Desk.” His playlist for the drive to Florida is, he says, *a journey.* Drove at ten and two, under the limit, as Teo’s mother had put in writing, and counted fireworks stands across Alabama, because he counts stuff now. Slept on the floor all week: “Floor. I’m floor.” Fell asleep face down by a pool for three hours and came up the color of the letters on the house; let Callie try her grandmother’s vinegar, which made the condo smell like a salad until Wednesday, and patted *her* back when she cried. “I feel *great.* Thirty-one.” Can dance; nobody knew. At a pump in Kentucky on the way home: “Thirty-seven.” The van said it back with him. At Kilroy’s, with a lime in his Coke so nobody would offer: “Forty-one.” “Forty-one.” “Huh.” On the morning of forty-four you sent the number back with *Proud of you.*, and he answered *dont make it weird.* On the morning of forty-seven you sent it back with *Still proud.* He laughed once through the wall. Fifty-two on the Monday of the final, with a lime in his Coke. On the morning of the Tallent dinner, fifty-four; you sent it back: “54. Day of the duck.” On the morning of Kelsey’s formal, fifty-six; you sent it back with the news, and he answered *dance bad on purpose. its kinder.* Fifty-seven, fifty-eight; you sent each one back. Fifty-nine, sent back from a stair at five in the morning; sixty: *not that house. go.*; sixty-one; sixty-two. At Monday dinner: “You look like forty.” On the porch he announced the canceled exchange with A-D-Tau “with the enthusiasm of a man returning a library book,” and raised his Coke an inch to his own motto: “As friends do.” Sixty-three on the porch rail, sixty-four by text, sixty-five out loud in chapter. At the lodge bar, after Rhett’s speech: “Sixty-three. Drink water.” Sixty-six, sixty-nine out loud at the carbo dinner, seventy. Race day, seventy-one; you texted back *71. today.* and he did not answer. He caught forty-some bicycles at the exchange line and dropped none, and said “I’ve got a job” to a cooler, a flask, and a girl from Ohio. “It’s that it’s *free.* Everything’s free today. … I wanted it said to somebody.” In the rain, palms up: “It’s raining on seventy-one.” Tack put the blue Kentucky cap on his head; he wore it to the yard. Counted all week, out loud and by text: seventy-two on the back steps, *73.* at 5:15, seventy-five over the water pitcher, *77.*, and on Derby Day, to the windshield of Tack’s truck, “Seventy-eight.” Drank a Coke from the bait cooler with the minnows, and told your uncle himself. “Days.” “I’m gonna keep counting.” Eighty-three at the senior dinner. Eighty-four on Isaiah’s mattress, in the borrowed cap, with the summer ahead. You told him to call you before, not after. “Before. Okay. Yeah. Before.” “Whatever it is, it ain’t a pill problem. So you’re ahead of me.” At a quarter past five on Saturday morning: *85.* Home in Beverly, at his uncle’s lumberyard: *lumberyard smells like a church. dont tell my ma i said that* You told him ninety’s a round number. Ninety-three on the Sunday morning, a week short of a hundred. *100.* You told him you’d told him they were round. *im the one who was right carmel. put it in the minutes* Passed the forklift test, and sent the card: *SULLIVAN, B. POWERED INDUSTRIAL TRUCK. OPERATOR.* His *120.* came from Beverly, and you sent it back: *120. beverly's half an hour from here.* *ur in CHICAGO* *dont tell me why. yard till 6 then my sisters got me. next time carmel. 120*"
   },
   "teo": {
    "name": "Teo Villarreal",
@@ -410,7 +410,7 @@ CC.registerEpisode({
   "nora": {
    "name": "Nora Kincaid",
    "role": "Sister · 16 · Carmel",
-   "bio": "Deadpan, scorched, and never without a camera; shoots Tri-X in the darkroom their father plumbed and prints everything a stop darker on purpose: “People remember things lighter than they were.” Is a vault, and a vault is not free. Wrote *ASKED. (NOT DONE.)* on the board in purple, and under it *SUMMER.* After dinner with Kelsey, in purple, very small, under the green: *ok.* On your birthday, from the third stair, a minute apart: “ok.” “happy birthday.” You sent “thanks nor.” Later, which was a reply, and from Nora a great deal: “teddy says ur old.” Commented on Bree’s album, under a photograph of Kelsey on your back at the water: “why is kelsey better than you at the beach too.” You answered “She’s great.” “ok. she can stay.” Showed you Bree’s album on the den computer, and watched the tags go: “Huh. She’s fast.” Then *Kelsey Arnett is now single.* “She can’t stay, then.” “That’s not me agreeing with anybody. I liked her better than you at the beach.” “So did I.” The night before the station: *mom is doing the dish towel thing. thirds. then thirds again. what did you do* You told her: something in November, the police tomorrow, it’s ok. *ok.* *that’s MY ok. you can borrow it* At 11:20 on a Friday night: mom made a list of food for when you are home, and the list has a title; also it is almost summer. You asked what the title was. *its underlined. twice. thats all youre getting* Shot thirty-six of Connor and thirty-six of whatever happens. At one in the morning, from the third stair: “You left a graduation at three and came home at one with that face. I’m just noting it.” On the contact sheet, you told her to print one darker. The towel is along the bottom of the basement door again. Dale Merriman gave her a used Nikon (“The Pentax is for when it counts”). A boy at the film counter finished a sentence and she let him. She came in at twelve-forty; you slid her the plate and lost anyway. “I’m not telling you his name. It’s mine.” On the first Saturday in June you drove her to Bloomington for the tour, and she photographed the guide’s sandals and a father asking a question. On the porch on Jordan Avenue you stood on the step with her, and she took one frame of the top step and the door, nobody on either. You asked her again, plainly. “Yes. … But you don’t tell it. I’ll tell it myself.” On the road home she gave you three things a girl from Franklin had told her, and asked you one question you did not answer."
+   "bio": "Deadpan, scorched, and never without a camera; shoots Tri-X in the darkroom their father plumbed and prints everything a stop darker on purpose: “People remember things lighter than they were.” Is a vault, and a vault is not free. Wrote *ASKED. (NOT DONE.)* on the board in purple, and under it *SUMMER.* After dinner with Kelsey, in purple, very small, under the green: *ok.* On your birthday, from the third stair, a minute apart: “ok.” “happy birthday.” You sent “thanks nor.” Later, which was a reply, and from Nora a great deal: “teddy says ur old.” Commented on Bree’s album, under a photograph of Kelsey on your back at the water: “why is kelsey better than you at the beach too.” You answered “She’s great.” “ok. she can stay.” Showed you Bree’s album on the den computer, and watched the tags go: “Huh. She’s fast.” Then *Kelsey Arnett is now single.* “She can’t stay, then.” “That’s not me agreeing with anybody. I liked her better than you at the beach.” “So did I.” The night before the station: *mom is doing the dish towel thing. thirds. then thirds again. what did you do* You told her: something in November, the police tomorrow, it’s ok. *ok.* *that’s MY ok. you can borrow it* At 11:20 on a Friday night: mom made a list of food for when you are home, and the list has a title; also it is almost summer. You asked what the title was. *its underlined. twice. thats all youre getting* Shot thirty-six of Connor and thirty-six of whatever happens. At one in the morning, from the third stair: “You left a graduation at three and came home at one with that face. I’m just noting it.” On the contact sheet, you told her to print one darker. The towel is along the bottom of the basement door again. Dale Merriman gave her a used Nikon (“The Pentax is for when it counts”). A boy at the film counter finished a sentence and she let him. She came in at twelve-forty; you slid her the plate and lost anyway. “I’m not telling you his name. It’s mine.” On the first Saturday in June you drove her to Bloomington for the tour, and she photographed the guide’s sandals and a father asking a question. On the porch on Jordan Avenue you stood on the step with her, and she took one frame of the top step and the door, nobody on either. You asked her again, by telling her why you wanted it told. “Yes. … But you don’t tell it. I’ll tell it myself.” You told her it was hers. On the road home she gave you three things a girl from Franklin had told her; you did not ask for more, and told her what you had done. In Columbus she went up Connor’s outside stairs with the Nikon while you stayed at the curb, and came back with one frame and an opinion: a refrigerator with only a mustard in it, “like it’s in a museum.”"
   },
   "teddy": {
    "name": "Teddy Kincaid",
@@ -529,7 +529,7 @@ CC.registerEpisode({
   "connor": {
    "name": "Connor Kincaid",
    "role": "Brother · Purdue, Class of 2010 · Columbus in June",
-   "bio": "The oldest. Hits his head on doorframes and apologizes to them. Graduated in West Lafayette on the fifteenth, with his mother running the chairs; starts in Columbus, the Indiana one, in June. Knows there is somebody on a staircase, from November, and that she is with somebody. On graduation night he covered for you at the table, and you asked him to ask you on Sunday. On the Sunday he’d promised, you told him: she’s with somebody, she wants it anyway, that’s where it is. He did not ask a second question. He left for Columbus a week early. Columbus since the seventh of June: two rooms up an outside staircase, a mattress on the floor with hospital corners, a drafting lamp clamped to a card table. Hit his head on the kitchen doorframe and apologized to it. Showed you where the plunger goes."
+   "bio": "The oldest. Hits his head on doorframes and apologizes to them. Graduated in West Lafayette on the fifteenth, with his mother running the chairs; starts in Columbus, the Indiana one, in June. Knows there is somebody on a staircase, from November, and that she is with somebody. On graduation night he covered for you at the table, and you asked him to ask you on Sunday. On the Sunday he’d promised, you told him: she’s with somebody, she wants it anyway, that’s where it is. He did not ask a second question. He left for Columbus a week early. Columbus since the seventh of June: two rooms up an outside staircase. You stayed at the curb; Nora went up with her camera and came down with a photograph and an opinion about his mustard. “It’s a good mustard.” Caught his shoulder on the outside rail going back up. “Sorry,” he told the rail."
   },
   "juice": {
    "name": "Jason “Juice” Park",
@@ -620,7 +620,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "He had read it at noon, on Garland’s tailgate, with a sandwich he did not start until he was done. It had gone up on the paper’s site that morning. Nobody on the crew had asked what he was looking at, and he had not shown it to anybody. He had read it through three times and put the phone back in his shirt."
+     "text": "He had read it at noon, on Garland’s tailgate, with a sandwich he did not start until he was done. It had gone up on the paper’s site that morning. He had read it through three times and put the phone back in his shirt."
     },
     {
      "t": "p",
@@ -667,7 +667,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“I am. You sent one word on Sunday. It was the right one.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”"
+         "text": "“I am. You sent me one word on Sunday, and you put a full stop after it. It is Thursday.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”"
         }
        ],
        "else": [
@@ -876,8 +876,20 @@ CC.registerEpisode({
      "text": "“It’s good,” he said. “All of it. I read it three times before I ate.”"
     },
     {
-     "t": "p",
-     "text": "She did not answer that at once. He heard her breathe in, and let it go, and he thought of another breath, on a recording, that he had been given by accident and was never going to mention. When she spoke it was the desk again, and brisk."
+     "t": "if",
+     "cond": "f.s5e3First === 'again'",
+     "then": [
+      {
+       "t": "p",
+       "text": "She did not answer that at once. He heard her breathe in, and let it go, and he thought of another breath, on a recording, that he had been given by accident and was never going to mention. When she spoke it was the desk again, and brisk."
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "She did not answer that at once. He heard her breathe in, and let it go. When she spoke it was the desk again, and brisk."
+      }
+     ]
     },
     {
      "t": "p",
@@ -964,7 +976,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“Rule,” she said, round the banana. “Go.”"
+         "text": "“Rule,” she said, round the banana. “Monday in person. It’s Monday. Go.”"
         }
        ],
        "else": [
@@ -1104,7 +1116,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "That was the whole of it. Nobody said what the Saturday was for. His father had not mentioned it since the seventh, and was at the hospital this morning, and would not come out to look. A day had been lent, and here was the day going back, a half of one, at a corner of a wing in Noblesville. Nobody needed to write it down."
+     "text": "Nobody said what the Saturday was for. His father had not mentioned it since the seventh. A day had been lent, and here was half of one going back, at a corner of a wing in Noblesville."
     },
     {
      "t": "p",
@@ -1144,7 +1156,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He said it to the clipboard, the way he said most of what mattered. It was a report and it was something else, and Wes took it the way you take a tool somebody holds out to you without looking: by the handle, and without making a thing of it."
+     "text": "He said it to the clipboard, the way he said most of what mattered. Wes took it the way you take a tool somebody holds out without looking: by the handle, and without making a thing of it."
     },
     {
      "t": "if",
@@ -1170,7 +1182,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Home by five to twelve. Boots on the mat in the mudroom. The shower as hot as it went, and then as cold. He was on the road at twenty to one with his hair still wet, west on 465 in the Saturday traffic, and Speedway was forty minutes if nobody did anything stupid at the Michigan Road exit. Nobody did. He was on a porch on 16th Street before two."
+     "text": "Home by five to twelve. The shower as hot as it went, and then as cold. He was on the road at twenty to one with his hair still wet, and Speedway was forty minutes if nobody did anything stupid at the Michigan Road exit. Nobody did. He was on a porch on 16th Street before two."
     },
     {
      "t": "card",
@@ -1179,7 +1191,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The house was empty. Jim was on rounds. Nora was at Merriman’s, ten to four, in purple on the board. Teddy was at the batting cages with his team. The kitchen had the refrigerator in it, and the clock over the stove, and a wren outside with an opinion."
+     "text": "The house was empty. Jim was on rounds. Nora was at Merriman’s, ten to four, in purple on the board. Teddy was at the batting cages with his team."
     },
     {
      "t": "p",
@@ -1195,11 +1207,19 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The pen stopped at nothing. It marked nothing."
+     "text": "On the third page there was a different one. It was a Noblesville number, and it had been on the list inside the cabinet door by the telephone, in her own green, since her son’s sophomore year of high school: *HANNAH R.* A Monday. Four minutes."
     },
     {
      "t": "p",
-     "text": "She turned to the last page, and then back to the first. She wrote the check. She did not put the bill in the accordion file with the paid ones. She opened the desk’s shallow drawer, laid the pages in it, squared them with two fingers against the front of the drawer, and closed it."
+     "text": "The pen went on down. It came to that number five times in six pages. Four of the five were Mondays. None of them ran past six minutes. Above each one and below it there was the 847, in three figures."
+    },
+    {
+     "t": "p",
+     "text": "She turned back a page, and forward again. The pen stopped at nothing. It marked nothing."
+    },
+    {
+     "t": "p",
+     "text": "She wrote the check. She did not put the bill in the accordion file with the paid ones. She opened the desk’s shallow drawer, laid the pages in it, squared them with two fingers against the front of the drawer, and closed it."
     },
     {
      "t": "p",
@@ -1225,7 +1245,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "It was a white house with green awnings and a porch the width of it, and a mailbox on a post that somebody had painted checkered a long time ago and touched up since. The glider hung on its dry chain. A fan on a chair turned its face slowly from one end of the porch to the other, and Piper sat in the path of it in cutoffs and a team shirt with the sleeves cut off, her bare feet up on the rail, holding a sweating glass against her collarbone."
+     "text": "It was a white house with green awnings and a porch the width of it, and a mailbox on a post somebody had painted checkered. The glider hung on its dry chain. Piper sat in the path of a porch fan in cutoffs and a team shirt with the sleeves cut off, her bare feet up on the rail, holding a sweating glass against her collarbone."
     },
     {
      "t": "p",
@@ -1245,7 +1265,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "After that she did not say anything. The fan went by. A truck went by on Sixteenth with a mower on a trailer. She drank her lemonade and watched the street, and the glider kept its slow time, and it was some minutes before he understood what was strange about the afternoon. Nobody was calling it. He had never been ten minutes in her company without a broadcast. She had not noticed that she had stopped."
+     "text": "After that she did not say anything. The fan went by. She drank her lemonade and watched the street, and the glider kept its slow time, and it was some minutes before he understood what was strange about the afternoon. Nobody was calling it. He had never been ten minutes in her company without a broadcast. She had not noticed that she had stopped."
     },
     {
      "t": "p",
@@ -1257,7 +1277,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "She turned her head and looked at him with real affection. “The worst color man in the Midwest,” she said, “and he opens with a *fact.* Who got to you?”"
+       "text": "She turned her head and looked at him with real affection. “The worst color man in the Midwest,” she said. “Last time he did it in a voice from the bottom of a well. Today he comes out with a *fact,* in his own. Who got to you?”"
       }
      ],
      "else": [
@@ -1293,7 +1313,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“That’s June,” Piper said. “It came Wednesday. Nana Lou took the lead at the mailbox, like every year, and stood it up against the sugar bowl, like every year, and it’s been leaning on the sugar bowl for three days looking at me.” She turned it over and back. “I told you I owed you a story. This is the story. Every year, after May’s over, a card comes.”"
+     "text": "“That’s June,” Piper said. “It came Wednesday. Nana Lou stood it up against the sugar bowl, like every year, and it’s been leaning on the sugar bowl for three days looking at me.” She turned it over and back. “I told you I owed you a story. This is the story. Every year, after May’s over, a card comes.”"
     },
     {
      "t": "p",
@@ -1321,7 +1341,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I kept the voice,” she said flatly. “That’s the rest of it. Renee went, and the stopwatches went, and there was this sound that used to be in the house and wasn’t. So I did it. In the garage. I did the laps out loud off the television, the way she did, because it was what was left. I was doing it for about a year before my dad came out and told me I was half a second early.” She put the envelope down on her knee. “So that’s where the voice comes from. Don’t make it weird.”"
+     "text": "“I kept the voice,” she said flatly. “That’s the rest of it. Renee went, and the stopwatches went, and there was this sound that used to be in the house and wasn’t. So I did it. In the garage. I did the laps out loud off the television, the way she did, because it was what was left. I was doing it for about a year before my dad came out and told me I was half a second early. So that’s where the voice comes from. Don’t make it weird.”"
     },
     {
      "t": "choice",
@@ -1389,7 +1409,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She watched him a moment longer, openly, as she would have watched a car come through inspection. He had not told her he was sorry. He had not touched her arm, or lowered his voice."
+     "text": "She watched him a moment longer, openly, as she would have watched a car come through inspection. He had not told her he was sorry."
     },
     {
      "t": "p",
@@ -1409,7 +1429,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“No idea. Last time she said that, it was a hair dryer.” She took the check inside and he heard the lid of the sugar bowl. When she came back she was wiping her hands on her cutoffs. “That goes under the bowl. Nana Lou finds it Sunday and says *well, I never,* and puts it on the gas bill. That’s been a clean exchange for eleven years.” She pulled him up off the glider by his wrist. “I’m starving. I drive. You don’t touch the radio.”"
+     "text": "“No idea. Last time she said that, it was a hair dryer.” She took the check inside and he heard the lid of the sugar bowl. “That goes under the bowl. Nana Lou finds it Sunday and says *well, I never,* and puts it on the gas bill. That’s been a clean exchange for eleven years.” She pulled him up off the glider by his wrist. “I’m starving. I drive. You don’t touch the radio.”"
     },
     {
      "t": "set",
@@ -1429,7 +1449,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The silver hatchback had a new parking pass on the cracked dash and a burned disc from the station with *JUNE* on it in marker. They ate tenderloins the size of hubcaps off a tray hooked on her window, with the evening coming down orange over the roof of the drive-in. She played him one song three times, a Swedish girl called Robyn, “Dancing on My Own,” and conducted the drums on the steering wheel with a pickle. He reached for the volume once. She slapped his hand without looking."
+     "text": "The silver hatchback had a burned disc from the station with *JUNE* on it in marker. They ate tenderloins the size of hubcaps off a tray hooked on her window. She played him one song three times, a Swedish girl called Robyn, “Dancing on My Own,” and conducted the drums on the steering wheel with a pickle. He reached for the volume once. She slapped his hand without looking."
     },
     {
      "t": "p",
@@ -1518,15 +1538,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Who made it stop?”"
-    },
-    {
-     "t": "p",
-     "text": "“Doesn’t matter. No fault. It’s a porch.”"
-    },
-    {
-     "t": "p",
-     "text": "He kept it going for twenty-five minutes. They talked about nothing whatever: the drive-in’s onion rings, a man on her street who washed his truck in the dark. At half past twelve she yawned until her jaw cracked, and put her bare foot down on the boards, and the glider stopped."
+     "text": "He kept it going for twenty-five minutes. At half past twelve she yawned until her jaw cracked, and put her bare foot down on the boards, and the glider stopped."
     },
     {
      "t": "p",
@@ -1588,7 +1600,7 @@ CC.registerEpisode({
        "else": [
         {
          "t": "p",
-         "text": "“You picked up. That’s a contract,” Piper said. “Iowa. Ninety seconds.”"
+         "text": "“You picked up. That’s a contract,” Piper said. “Binding. Iowa. Ninety seconds.”"
         }
        ]
       }
@@ -1678,7 +1690,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Okay. She’s got ham out. Tower’s clear.” She hung up first. She always did. He sat a moment with the phone in his hand, and then pulled the cord and finished the stripe."
+     "text": "“Okay. She’s got ham out. Tower’s clear.” She hung up first. She always did. He pulled the cord and finished the stripe."
     }
    ],
    "next": "fathers_day"
@@ -1710,7 +1722,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“Nora told you about the mustard,” Connor said. “It’s not a museum. It’s a refrigerator. She left out the mattress. It’s on the floor. Hospital corners.” He ate. “I’ve decided it’s a design.”"
+         "text": "“It’s not a museum,” Connor said, before Wes had asked anything. “It’s a refrigerator. There’s a mustard in it because a mustard is what I’ve bought so far.” Wes had only seen the curb, so he got the rest across the toaster: two rooms, a drafting lamp clamped to a card table, a window that looked at another window, a mattress on the floor. “Hospital corners,” Connor said. Wes did not need to see them to know whose they were. “I’ve decided it’s a design.” Somewhere upstairs there was a photograph of the whole thing that neither of them had been shown."
         }
        ],
        "else": [
@@ -1774,7 +1786,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Isaiah came down off the Bloomington bus with a garment bag over his shoulder and his church shoes in a grocery sack. He had been at Banneker all week, nine to three, and under his own rebounds at the SRSC at five-fifteen every morning before that, and he looked like a man who had spent five days explaining fractions to people who had not asked."
+     "text": "Isaiah came down off the Bloomington bus with a garment bag over his shoulder and his church shoes in a grocery sack. He had been at Banneker all week, nine to three, and he looked like a man who had spent five days explaining fractions to people who had not asked."
     },
     {
      "t": "p",
@@ -1798,7 +1810,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Ten years old. Arms folded. ‘I did it, Mr. Booker. That’s the part you grade.’” He looked out at the east side going by, the tire shops and the churches in old storefronts and a man selling peaches off a tailgate. “I couldn’t argue with her. I wrote it on the board. Now I got thirty kids who won’t show work, and they all cite her.”"
+     "text": "“Ten years old. Arms folded. ‘I did it, Mr. Booker. That’s the part you grade.’” “I couldn’t argue with her. I wrote it on the board. Now I got thirty kids who won’t show work, and they all cite her.”"
     },
     {
      "t": "card",
@@ -1839,7 +1851,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Dinner went the way of a table that has done this before. The aunt wanted to know where Wes went to church and accepted the answer provisionally. Joy asked him what seven times eight was, very fast, and when he said fifty-six she looked at her brother as if Isaiah had coached him. Reggie asked what he did all summer, and Wes said he tied rebar on a slab in Noblesville."
+     "text": "Dinner went the way of a table that has done this before. Joy asked him what seven times eight was, very fast, and when he said fifty-six she looked at her brother as if Isaiah had coached him. Reggie asked what he did all summer, and Wes said he tied rebar on a slab in Noblesville."
     },
     {
      "t": "p",
@@ -2140,7 +2152,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“Before the notes. You contested point three, two weeks ago. I have reviewed it. It stands. Your objection also stands, beside it, which is untidy and which I have permitted.”"
+       "text": "“Before the notes. Point three, which you contested from the floor two weeks ago. I have reviewed it. Association remains the mother of the sciences. It stands. Your objection also stands, beside it, in full, with your name, which is untidy and which I have permitted. I have not yet been voted down by two. I am watching for it.”"
       }
      ],
      "else": [
@@ -2287,7 +2299,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Teo replied all, from East Chicago, eleven minutes later, with one word: *Amen.* Teo wore a crucifix and kept the summer treasury number on a card, and he had never in Wes’s hearing wasted a word on a Dean. He did not appear to think he had wasted one now."
+     "text": "Teo replied all, from East Chicago, eleven minutes later, with one word: *Amen.* Teo had never in Wes’s hearing wasted a word on a Dean, and did not appear to think he had wasted one now."
     },
     {
      "t": "p",
@@ -2308,7 +2320,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes printed it on the family Dell in the den, four pages and the seal, and stapled it in the corner, and did not read it yet. The seal was the university’s, a little blurred by the printer. It looked like what it was, which was a building telling a house how to behave in August. He put it in his work shirt’s pocket, folded in thirds, where a thing goes when you mean to read it to somebody."
+     "text": "Wes printed it on the family Dell in the den, four pages and the seal, and stapled it in the corner, and did not read it yet. It looked like what it was, which was a building telling a house how to behave in August. He put it in his work shirt’s pocket, folded in thirds, where a thing goes when you mean to read it to somebody."
     },
     {
      "t": "set",
@@ -2346,7 +2358,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At supper he went and looked between the corn and the pork chops, and came back, and sat, and said, “Nine,” in the voice of a man reading a thermometer to a family that was not going to like it. Nora said that if he got up again she would eat his corn. He got up again. She ate one row of it, precisely, and gave the rest back."
+     "text": "At supper he went and looked between the corn and the pork chops, and came back, and sat, and said, “Nine.” Nora said that if he got up again she would eat his corn. He got up again. She ate one row of it, precisely, and gave the rest back."
     },
     {
      "t": "p",
@@ -2362,7 +2374,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At twenty to nine the bar filled all at once, the way a thing does when it has been pretending, and the phone went dark, and showed an apple, and thought, and came back. It was the same phone. It was a little slower than when it had gone in, like a man back from a long weekend who had not got the hang of standing up yet. Teddy pronounced it a success and went to bed under protest, on the grounds that it was summer."
+     "text": "At twenty to nine the bar filled all at once, the way a thing does when it has been pretending, and the phone went dark, and showed an apple, and thought, and came back. It was the same phone. It was a little slower than when it had gone in, like a man back from a long weekend who had not got the hang of standing up yet. Teddy went to bed under protest, on the grounds that it was summer."
     },
     {
      "t": "p",
@@ -2919,15 +2931,36 @@ CC.registerEpisode({
        },
        "blocks": [
         {
-         "t": "phone",
-         "app": "sms",
-         "owner": "wes",
-         "thread": "hannah",
-         "items": [
+         "t": "if",
+         "cond": "f.s5e3Number === 'counted'",
+         "then": [
           {
-           "from": "hannah",
-           "text": "short isn't a number. short was the order, though, so i'll take it. nights till july now. keep your hands taped.",
-           "time": "Tue 7:55 AM"
+           "t": "phone",
+           "app": "sms",
+           "owner": "wes",
+           "thread": "hannah",
+           "items": [
+            {
+             "from": "hannah",
+             "text": "short isn't a number. and that's twice you've sent me my own word. short was the order, though, so i'll take it. nights till july now. keep your hands taped.",
+             "time": "Tue 7:55 AM"
+            }
+           ]
+          }
+         ],
+         "else": [
+          {
+           "t": "phone",
+           "app": "sms",
+           "owner": "wes",
+           "thread": "hannah",
+           "items": [
+            {
+             "from": "hannah",
+             "text": "short isn't a number. short was the order, though, so i'll take it. nights till july now. keep your hands taped.",
+             "time": "Tue 7:55 AM"
+            }
+           ]
           }
          ]
         }
@@ -2968,7 +3001,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "Since Chicago, Sully had been putting a line after the number, as if the half hour Wes had once been from Beverly had loosened something. This morning there was no line. Just the number, in the dark, which was how it had started."
+       "text": "Since the morning Wes had been half an hour from Beverly, and Sully had told him not to say why, and *next time carmel,* the thread had carried a little more than numbers: the yard, a sister, a forklift that had looked at him funny. This morning there was only the number, in the dark, the way it had started."
       }
      ],
      "else": [
@@ -3117,7 +3150,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Chuy squatted with his elbows on his knees. Garland sat on his tailgate at the foot of the pile with his bologna on its wax paper and said he did not know one thing about it and was for us. A plumber nobody knew had come over from the other trailer and stood with his hands on his hips at the edge of the group, and nobody asked who he was. They had had one called back for offside in the first half. They had hit the post. The radio said *noventa*, and then something about *descuento*, and Beto translated it for nobody: “Extra. Couple minutes. That’s it.”"
+     "text": "Chuy squatted with his elbows on his knees. Garland sat on his tailgate at the foot of the pile with his bologna on its wax paper and said he did not know one thing about it and was for us. A plumber nobody knew had come over from the other trailer and stood with his hands on his hips at the edge of the group, and nobody asked who he was. The radio said *noventa*, and then something about *descuento*, and Beto translated it for nobody: “Extra. Couple minutes. That’s it.”"
     },
     {
      "t": "p",
@@ -3385,10 +3418,6 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Hendersons’ sprinkler came round and hit the fence and went away."
-    },
-    {
-     "t": "p",
      "text": "“What does one bring,” said Caroline, “to a mother? In Lake Forest one sends flowers ahead, and the flowers arrive before one does and are the guest. I do not think that is how it is done in Hamilton County.”"
     },
     {
@@ -3562,7 +3591,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had the Wimbledon box score copied out by hand on a sheet of notebook paper, which he had folded into his shirt pocket and unfolded at the table twice. The men’s match that had started on Tuesday had ended this morning. The fifth set had finished seventy games to sixty-eight. “Seventy,” Teddy said, to the table at large, the way other people said a prayer. “It took three days. It’s the best box score I have ever seen. It’s the best box score anybody’s ever seen.”"
+     "text": "He had the Wimbledon box score copied out by hand on a sheet of notebook paper, folded into his shirt pocket. The men’s match that had started on Tuesday had ended this morning. The fifth set had finished seventy games to sixty-eight. “Seventy,” Teddy said, to the table at large, the way other people said a prayer. “It took three days. It’s the best box score I have ever seen. It’s the best box score anybody’s ever seen.”"
     },
     {
      "t": "p",
@@ -3702,7 +3731,7 @@ CC.registerEpisode({
        "else": [
         {
          "t": "p",
-         "text": "“It’s mine,” Wes said. “I paid ten dollars for it on Michigan Avenue. It stays on the hook.”"
+         "text": "“It’s mine,” Wes said. “I paid a man ten dollars for it on a curb in Chicago. It stays on the hook.”"
         },
         {
          "t": "p",
@@ -3754,7 +3783,7 @@ CC.registerEpisode({
        "else": [
         {
          "t": "p",
-         "text": "The first bullet said ***1. RETURNED FROM COMMITTEE: COST. THE NEW ONE CAME OUT TODAY. THE OLD ONES ARE CHEAPER TODAY. THE COMMITTEE CAN CHECK.*** Teddy tapped it with the yardstick and looked at Wes, who had invented the committee two weeks ago on the back of a handout and signed it. “That answers the committee,” Teddy said."
+         "text": "The first bullet said ***1. RETURNED FROM COMMITTEE: COST. THE NEW ONE CAME OUT TODAY. THE OLD ONES ARE CHEAPER TODAY. THE COMMITTEE CAN CHECK.*** Teddy tapped it with the yardstick and looked at Wes, whose signature was on the back of a handout from the seventh, under *COST IS STILL A PROBLEM,* in pencil. The committee had been Teddy’s idea. The signature was Wes’s. “That answers the committee,” Teddy said."
         }
        ]
       }
@@ -3940,7 +3969,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "The kitchen behind him still smelled of the birthday: hamburgers, by order, and a cake from a box with twelve candles and one to grow on, which Teddy had blown out in two breaths and called a technicality. On the refrigerator, in orange marker, underlined with a ruler, there was a new line that had gone up at bedtime: ***13 = 365 DAYS.*** It was not a complaint. It was a schedule. The house was asleep under it."
+     "text": "The kitchen behind him still smelled of the birthday: sloppy joes, by order, and a cake in the shape of home plate, whose twelve candles Teddy had blown out in two breaths and called a technicality. On the refrigerator the new sheet hung level under its tape. It was not a complaint. It was a schedule. The house was asleep under it."
     },
     {
      "t": "phone",
@@ -3976,7 +4005,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Then I shall begin.” She settled; he heard a pillow being put behind something. “There is a new telephone. You will have heard. It went on sale this morning, and it can show you the face of the person you are speaking to, provided that person has one of the same telephones, and provided you are both standing in somebody’s wireless at the time. Those are the conditions. They are not printed on the box in any size I could find. And while you look at the other person, you appear yourself, in a small square in the corner, which I gather is the part everybody actually watches.”"
+     "text": "“Then I shall begin.” She settled; he heard a pillow being put behind something. “There is a new telephone. You will have heard. It went on sale this morning, and it can show you the face of the person you are speaking to, provided that person has one of the same telephones, and provided you are both standing in somebody’s wireless at the time. And while you look at the other person, you appear yourself, in a small square in the corner, which I gather is the part everybody actually watches.”"
     },
     {
      "t": "p",
@@ -3996,7 +4025,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He laughed then, because it was funny, and because she had done him so well, and kindly. There was nothing in her voice against him. There never was. That was one of the things Wes had learned to hear."
+     "text": "He laughed then, because it was funny, and because she had done him so well, and kindly. There was nothing in her voice against him."
     },
     {
      "t": "p",
@@ -4028,7 +4057,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Hendersons’ sprinkler came round and ticked along the fence and went away again. He sat on the step with the phone against his ear, the old phone, the one that had got slower on Monday, and heard the third part a second time without her saying it. He did not say anything about it. He thought she had not meant him to, and he thought she had meant him to hear it, and he thought both of those were true."
+     "text": "He sat on the step with the phone against his ear, the old phone, the one that had got slower on Monday, and heard the third part a second time without her saying it. He did not say anything about it. He thought she had not meant him to, and he thought she had meant him to hear it, and he thought both of those were true."
     },
     {
      "t": "set",
@@ -4168,11 +4197,11 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "It was two hours south, the last forty minutes of it downhill. The road came off the tableland through a cut in the limestone and let him out in a town that had been built for steamboats and had seen no reason to change. Brick storefronts, iron balconies, a main street as wide as a parade. At the foot of every cross street was the river, brown and enormous and going somewhere, with Kentucky standing up green on the far side of it."
+     "text": "It was two hours south, the last forty minutes of it downhill. The road came off the tableland through a cut in the limestone and let him out in a town that had been built for steamboats and had seen no reason to change. At the foot of every cross street was the river, brown and enormous and going somewhere, with Kentucky standing up green on the far side of it."
     },
     {
      "t": "p",
-     "text": "They were hammering the waterfront together. Men were bolting bleachers along the bank and running snow fence, and a crane was setting a judges’ stand on a barge. The Regatta was a week off. He had been told about it at length on the second of June and had not believed in it until now."
+     "text": "They were hammering the waterfront together: bleachers along the bank, snow fence, and a crane was setting a judges’ stand on a barge. The Regatta was a week off. He had been told about it at length on the second of June and had not believed in it until now."
     },
     {
      "t": "p",
@@ -4228,7 +4257,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Immy studied him over the glasses for about as long as it takes to check a date. “I asked for a yes or a no,” she said. “I have a yes. I didn’t ask for an inventory. Inventories are for estates, and no one’s died.” She took the pencil out of her hair and put it back in the same place. “You’ve disclosed. It’s in the apparatus. I’ve no follow-up. Sit down, you’re standing in front of Kentucky.”"
+     "text": "Immy studied him over the glasses for about as long as it takes to check a date. “I asked for a yes or a no,” she said. “I have a yes. I didn’t ask for an inventory. Inventories are for estates, and no one’s died.” “You’ve disclosed. It’s in the apparatus. I’ve no follow-up. Sit down, you’re standing in front of Kentucky.”"
     },
     {
      "t": "p",
@@ -4260,7 +4289,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It went on like that until the sun got down into the trees on the Kentucky side. She was better at it than he was, and she was enjoying herself enormously, and at some point she unfolded the map across both their knees. It was a county sheet, soft at the folds, with the state line gone over in red pencil. The line did not run down the middle of the river. It ran along the Indiana bank."
+     "text": "It went on like that until the sun got down into the trees on the Kentucky side. At some point she unfolded the map across both their knees. It was a county sheet, soft at the folds, with the state line gone over in red pencil. The line did not run down the middle of the river. It ran along the Indiana bank."
     },
     {
      "t": "p",
@@ -4534,10 +4563,6 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes leaned on the fender. It was easy to listen to Reid. It always had been, and it did not get easier to say so to himself."
-    },
-    {
-     "t": "p",
      "text": "“Okay, but here’s the thing. Here’s my weekend. I have dropped two calls since Friday, and both times I was just standing there, holding it, like a person holds a phone. And then they put it in the paper, somebody emailed Steve Jobs about it, and Jobs wrote him back, and you know what he said? Just avoid holding it that way.” A pause, for the room he was not in. “So it turns out I’m holding it wrong, Brother K. My whole life. Twenty-some years of holding things wrong and now I have it in writing from Apple.”"
     },
     {
@@ -4566,7 +4591,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Perfect. That’s exactly what she needs. A cul-de-sac.” He said it as a thing he was glad to know about her, and had decided was a compliment to everybody. “I’ve got the Taste with the office all week. Turkey legs in Grant Park with the Brians. One of the Brians is going to eat a turkey leg in a tie, and I’m going to get it on video, and nobody’s going to be able to watch it but me.”"
+     "text": "“Perfect. That’s exactly what she needs. A cul-de-sac.” He said it as a thing he was glad to know about her, and had decided was a compliment to everybody. “I’ve got the Taste with the office all week. Turkey legs in Grant Park with the Brians.”"
     },
     {
      "t": "p",
@@ -4628,7 +4653,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then the notes, which were on the reading and took thirty-one minutes, and were good, and which Wes heard out under the green lamp in the den with the window open and the cicadas going in the trees across the circle."
+     "text": "Then the notes, which were on the reading and took thirty-one minutes, and were good, and which Wes heard out under the green lamp in the den."
     }
    ],
    "next": "river_girl"
@@ -4755,7 +4780,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had read these statements twice before: once in the garage in December, by the pull-chain bulb, and once at the bench at Easter. Both times his father had said one sentence about it and put it in the deep drawer. Wes came and stood by the desk. Through the window the Hendersons’ yard was going blue, and somewhere on the cul-de-sac a boy was hitting a tennis ball against a garage door, over and over, the way you do in the last of the light."
+     "text": "He had read these statements twice before: once in the garage in December, by the pull-chain bulb, and once at the bench at Easter. Both times his father had said one sentence about it and put it in the deep drawer. Wes came and stood by the desk. Somewhere on the cul-de-sac a boy was hitting a tennis ball against a garage door, over and over, the way you do in the last of the light."
     },
     {
      "t": "p",
@@ -4771,7 +4796,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "His father did not put words on a table by accident. He was a man who had been choosing which word to cut with for thirty years. He had said *accounting,* and he had said it next to that page, and now he was waiting."
+     "text": "His father did not put words on a table by accident. He had said *accounting,* and he had said it next to that page, and now he was waiting."
     },
     {
      "t": "p",
@@ -4787,7 +4812,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "His father waited. He took the glasses down out of his hair and folded them and set them on the blotter beside his own hand, without looking at them, and waited some more. He did not prompt. He did not look at the page with the history on it. He looked at his son, and the tennis ball went against the garage door down the street, and against it, and against it, and he waited longer than Wes had ever seen him wait for anything that was not an X-ray coming up on a screen."
+     "text": "His father waited. He took the glasses down out of his hair and folded them and set them on the blotter beside his own hand, without looking at them, and waited some more. He did not prompt. He looked at his son, and the tennis ball went against the garage door down the street, and against it, and against it, and he waited longer than Wes had ever seen him wait for anything that was not an X-ray coming up on a screen."
     },
     {
      "t": "choice",
@@ -4980,7 +5005,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He read it at the water cooler at twenty to four, with his gloves under his arm and the back of his shirt gone dark to the belt. The slab threw the heat back up at you by then; the air over it bent like the air over a grill. It was the second text from Louisville since May. The first had wanted something boring from Indiana, and he had given her a week of scraping concrete off a board."
+     "text": "He read it at the water cooler at twenty to four, with his gloves under his arm and the back of his shirt gone dark to the belt. It was the second text from Louisville since May. The first had wanted something boring from Indiana, and he had given her a week of scraping concrete off a board."
     },
     {
      "t": "p",
@@ -5100,7 +5125,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The radio on Chuy’s cooler played the new Eminem after lunch, the one with Rihanna singing the part in between, “Love the Way You Lie.” Garland listened to all of it from under the column forms with a tie-wire reel whining on his belt, and when it was done he said it was a song about two people who ought to have their keys taken off them. Chuy turned it up anyway, and Beto, two columns over, mouthed every word of the part in between and would have denied it under oath. It was ninety-four at two o’clock by the bank sign on Conner Street, and the water jug on Walt’s tailgate had gone warm as tea, and nobody said anything else about the song, because nobody had the breath."
+     "text": "The radio on Chuy’s cooler played the new Eminem after lunch, the one with Rihanna singing the part in between, “Love the Way You Lie.” Garland listened to all of it from under the column forms with a tie-wire reel whining on his belt, and when it was done he said it was a song about two people who ought to have their keys taken off them. Chuy turned it up anyway, and Beto, two columns over, mouthed every word of the part in between and would have denied it under oath. It was ninety-four at two o’clock by the bank sign on Conner Street, and nobody said anything else about the song, because nobody had the breath."
     },
     {
      "t": "phone",
@@ -5135,7 +5160,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Lincoln had sent his at five past eight, from wherever Lincoln was this summer, before most people had found their shoes. Julie Renner had waited until four, the end of a day at the casket company, and written it the way she wrote everything, as if it were going in a column. Neither one asked him for anything. Owen’s text from June was still in the phone, unanswered, which was how Julie wanted it until August. She had a column for him. He was in it."
+     "text": "Lincoln had sent his at five past eight, before most people had found their shoes. Julie Renner had waited until four, the end of a day at the casket company, and written it the way she wrote everything, as if it were going in a column. Neither one asked him for anything. Owen’s text from June was still in the phone, unanswered, which was how Julie wanted it until August. She had a column for him. He was in it."
     },
     {
      "t": "set",
@@ -5171,7 +5196,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He was already up. It was still dark in the kitchen, and the coffeemaker was ticking, and the number had come from wherever Sully was keeping his days this summer, at the hour he kept it, from a boy who was awake on purpose. A hundred and forty. Ten more was a Monday."
+     "text": "He was already up. It was still dark in the kitchen, and the coffeemaker was ticking, and the number had come at the hour Sully kept it, from a boy who was awake on purpose. A hundred and forty. Ten more was a Monday."
     },
     {
      "t": "p",
@@ -5258,7 +5283,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was about the people behind the booths. Not the crowd; the crowd was in every other paper in the city. It was about the second, smaller city in back of the counters, where it was a hundred and ten degrees and everything ran off a generator."
+     "text": "It was about the people behind the booths, not the crowd; the crowd was in every other paper in the city."
     },
     {
      "t": "p",
@@ -5374,7 +5399,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I thought not.” She sounded pleased, the way she did when the facts came out on her side. “I have been practicing on ours. There are four, behind the kitchen. On Tuesday evening the man who does the lawn found me on the second one in my stockings and said good evening as though he found me there every night of the week. I am told it is progress. I am told it by nobody, but I am told it.”"
+     "text": "“I thought not.” She sounded pleased, the way she did when the facts came out on her side. “I have been practicing on ours. There are four, behind the kitchen. On Tuesday evening the man who does the lawn found me on the second one in my stockings and said good evening as though he found me there every night of the week.”"
     },
     {
      "t": "p",
@@ -5412,7 +5437,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He took the far side. The periodic table was still on the wall with its three elements circled, for reasons nobody had ever been told. Through the window the swing set stood in the long light, put in properly, never taken down. The sheet went on over the corners with that small elastic snap, and she ran her hand down her side of it, flat, the way she smoothed an essay before she marked it."
+     "text": "He took the far side. The periodic table was still on the wall with its three elements circled. Through the window the swing set stood in the long light, put in properly, never taken down. The sheet went on over the corners with that small elastic snap, and she ran her hand down her side of it, flat, the way she smoothed an essay before she marked it."
     },
     {
      "t": "p",
@@ -5424,7 +5449,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I’ll ask the one I’ve been carrying first, so it’s out of the room. Linda Reyes stopped me by the oranges, and I have half believed something ever since. Was it Hannah?”"
+     "text": "“I’ll ask the one I’ve been carrying first, so it’s out of the room. Linda Reyes stopped me by the oranges in April. You have been seen with her daughter since, by me among others, and two mothers can count. I half believed it. Lately a good deal less than half. I would still rather be told than work it out. Was it Hannah?”"
     },
     {
      "t": "p",
@@ -5440,7 +5465,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was true, and she heard that it was. She nodded once, and picked up a pillow, and put it under her chin to get the case on, the way she had done it every Saturday of his life, and waited with her chin on it."
+     "text": "It was true, and she heard that it was. She nodded once, the nod she gave an answer she had already worked in the margin, and asked for no other name. She picked up a pillow, and put it under her chin to get the case on, the way she had done it every Saturday of his life, and waited with her chin on it."
     },
     {
      "t": "if",
@@ -5448,7 +5473,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "He had told it once already this month, start to finish, in a car on 37 with the engine running. He knew how long it was now. He knew, too, which part of it would not be put down in this room, on this bed, tonight."
+       "text": "He had told it once already this summer, start to finish, to Nora, at the wheel on 37, and she had not even asked him for it. He knew how long it was now. He knew, too, which part of it would not be put down in this room, on this bed, tonight."
       }
      ],
      "else": [
@@ -5563,7 +5588,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not have anything to say to that. He could see the clipboard without going down the hall: Teddy at the counter on an April Sunday in his shin guards with the mask pushed up on his head, *She said she would. I wrote her down,* and then the mask coming down over his face for five throws into the pitch-back, hard. Teddy had not asked how to take it down. Teddy had not asked anything."
+     "text": "He did not have anything to say to that. He could see the clipboard without going down the hall: Teddy at the counter on an April Sunday with the mask pushed up on his head, *She said she would. I wrote her down,* and then the mask coming down. Teddy had not asked how to take it down. Teddy had not asked anything."
     },
     {
      "t": "p",
@@ -5618,6 +5643,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“Hello.”"
+    },
+    {
+     "t": "p",
+     "text": "Then he saw her wrist. The cardigan’s cuff had ridden back where she held the tin, and hooked through the band of her small gold watch, and bent closed, there was a twist of black tie-wire. It had gone wrong at the second twist; he could see the place from where he stood. It belonged in a drawer, under June. She had taken it out of the drawer to come here. She saw him see it. She did not look down, and she did not explain, and he did not ask."
     },
     {
      "t": "p",
@@ -5713,7 +5742,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "His father was in the back yard with the kettle grill tipped on its side, brushing last year out of it onto a newspaper. A bag of charcoal and a split of hickory stood by the garage door for tomorrow. He straightened when the screen door went. He wiped his right hand down his trouser leg, twice, and held it out."
+     "text": "His father was in the back yard with the kettle grill tipped on its side, brushing last year out of it onto a newspaper. He straightened when the screen door went. He wiped his right hand down his trouser leg, twice, and held it out."
     },
     {
      "t": "p",
@@ -5968,7 +5997,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I check other people’s math in Columbus. It’s a start.” He shook her hand and let it go. He looked over her head at his brother for about as long as it takes to read a gauge. He did not say anything. He lifted the mug an inch, to nobody, and went to find his shoes."
+     "text": "“I check other people’s math in Columbus. It’s a start.” He shook her hand and let it go. He looked over her head at his brother for about as long as it takes to read a gauge. He lifted the mug an inch, to nobody, and went to find his shoes."
     },
     {
      "t": "card",
@@ -5989,7 +6018,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Teddy asked whether there were roundabouts in Illinois, and was told there were not, and that Illinois did not know what it was missing; his mother said that was the kindest thing anyone had said about the mayor all year. Then for a minute there was only the sound of corn."
+     "text": "Then for a minute there was only the sound of corn."
     },
     {
      "t": "p",
@@ -6109,7 +6138,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Okay.” She got up, with the camera and the glass. At the screen door she looked back at the grass where Caroline had been standing. She did not say anything about it. She went in, and somewhere over the Hendersons’ the first bottle rocket of the weekend went up, early, and came to nothing."
+     "text": "“Okay.” She got up, with the camera and the glass. At the screen door she looked back at the grass where Caroline had been standing. She did not say anything about it. She went in."
     }
    ],
    "next": "low_things"
@@ -6281,7 +6310,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The yard smelled of hickory and cut grass. Somebody on the next street had been setting off firecrackers since ten, one at a time, like a man testing a pen. Connor had carried the picnic table out from the fence and put two card tables on the end of it, and his mother had laid a bedsheet down the whole length, with a brick on each corner."
+     "text": "The yard smelled of hickory and cut grass. Connor had carried the picnic table out from the fence and put two card tables on the end of it, and his mother had laid a bedsheet down the whole length, with a brick on each corner."
     },
     {
      "t": "p",
@@ -6301,7 +6330,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He stood there. He had the tongs for a minute and a half, by the Hamilton, over eight pork chops and a row of bratwurst that he was not to touch. It was the second time in the history of the house that anybody but his father had held them. Connor, from a lawn chair, said that he had been twenty-one, and that it had been thirty seconds, and that there had been supervision. Teddy wrote something on his wrist. Caroline watched the whole of it from the end of the table with her hands folded, as she might have watched a man sworn in."
+     "text": "He stood there. He had the tongs for a minute and a half, by the Hamilton, over eight pork chops and a row of bratwurst that he was not to touch. It was the second time in the history of the house that anybody but his father had held them. Teddy wrote something on his wrist. Caroline watched the whole of it from the end of the table with her hands folded, as she might have watched a man sworn in."
     },
     {
      "t": "p",
@@ -6393,7 +6422,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Look at this. I call my girlfriend and I get a whole family. This is the best phone call I’ve had all week.” He was shouting a little over his own crowd, and entirely happy; you could hear the sunburn. “Mrs. Kincaid. Ma’am. I owe you a thank-you and an apology. The apology is I had your son up here in June and fed him nothing but small plates. The thank-you is you’ve got Care for the Fourth, and she’s going to come home having eaten actual food at an actual table. And I hear there’s a pie with my name on it, and I want you to know I intend to deserve it.”"
+     "text": "“Look at this. I call my girlfriend and I get a whole family.” He was shouting a little over his own crowd, and entirely happy; you could hear the sunburn. “Mrs. Kincaid. Ma’am. I owe you a thank-you and an apology. The apology is I had your son up here in June and fed him nothing but small plates. The thank-you is you’ve got Care for the Fourth, and she’s going to come home having eaten actual food at an actual table. And I hear there’s a pie with my name on it, and I want you to know I intend to deserve it.”"
     },
     {
      "t": "p",
@@ -6402,14 +6431,6 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "“There are two on the sill, Reid,” she said. “One of them is yours. Whether it gets as far as Illinois is between you and the driver.”"
-    },
-    {
-     "t": "p",
-     "text": "“It’ll get there! Care’s never eaten anything in a car in her life!”"
-    },
-    {
-     "t": "p",
-     "text": "“That is accurate,” said Caroline, to the table."
     },
     {
      "t": "p",
@@ -6612,7 +6633,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "By ten to nine the whole cul-de-sac was out on its lawns. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle as if the pavement were a stage. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all. It had been ninety-one at four o’clock and the grass had not got over it."
+     "text": "By ten to nine the whole cul-de-sac was out on its lawns. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all."
     },
     {
      "t": "p",
@@ -6696,7 +6717,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The roof was a low one, two shallow slopes of gray shingle, and it had been in the sun since six in the morning. The heat came up through it like the top of a stove an hour after supper. He showed her where the vent was. They went up the slope on hands and feet and sat down a yard below the ridge, facing south, with the yard and the circle behind them and the dark tops of the trees in front."
+     "text": "The roof was a low one, two shallow slopes of gray shingle, and it had been in the sun since six in the morning. The heat came up through it like the top of a stove an hour after supper. He showed her where the vent was. They went up the slope on hands and feet and sat down a yard below the ridge, facing south."
     },
     {
      "t": "p",
@@ -6736,7 +6757,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The big ones had started in earnest to the south. There was a red one, round. Then a gold one that hung and came down in strings, and he said, “Willow,” and she said, “Thank you.” Each thump got to them late, and went on into the houses behind. Between them, small and near, there was the cul-de-sac: a whistle, a crackle, Mr. Henderson’s flashlight going over a label."
+     "text": "The big ones had started in earnest to the south. There was a red one, round. Then a gold one that hung and came down in strings, and he said, “Willow,” and she said, “Thank you.” Each thump got to them late, and went on into the houses behind."
     },
     {
      "t": "p",
@@ -6805,7 +6826,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“You said my name, on the rocks. Say it again. As you said it there.”"
+         "text": "“On the rocks you said my name,” she said, “and I told you that you were not to say it again for a little. It has been three weeks. I have no drive to get through tonight. Say it. As you said it there.”"
         },
         {
          "t": "p",
@@ -6813,7 +6834,11 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“Yes. Like that.” She breathed in. “Now I am going to show you a thing.”"
+         "text": "It was not much above the noise, and it went into her hair. She was quiet for about the length of it, as she had been on the rocks."
+        },
+        {
+         "t": "p",
+         "text": "“Yes. Like that.” Her breath went in. “I have that one counted. Now I am going to show you what it does.”"
         }
        ],
        "else": [
@@ -6851,7 +6876,7 @@ CC.registerEpisode({
        "else": [
         {
          "t": "p",
-         "text": "It was the hand he had gone and got on Washington Street. She was the one who came and got it now."
+         "text": "On Washington Street he had gone down the length of her arm and got her hand. Now she had come and got his, the same way, by feel."
         }
        ]
       }
@@ -6859,7 +6884,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She carried it up. She turned it over, and opened it, and laid it palm down at the base of her throat, in the open collar of the white shirt, where the two bones met. Then she put her own hand flat on top of his and held it there."
+     "text": "She carried it up. She turned it over, and opened it, and laid it palm down at the base of her throat, in the open collar of the white shirt, where the two bones met. Then she put her own hand flat on top of his and held it there. It was her left. The twist of wire on her watchband came down across his knuckles, the bad place in it, the second twist, and lay there."
     },
     {
      "t": "p",
@@ -6938,8 +6963,20 @@ CC.registerEpisode({
        },
        "blocks": [
         {
-         "t": "p",
-         "text": "“Caroline,” he said."
+         "t": "if",
+         "cond": "f.s5e3After === 'caroline'",
+         "then": [
+          {
+           "t": "p",
+           "text": "“Caroline,” he said. Nobody had asked him for this one."
+          }
+         ],
+         "else": [
+          {
+           "t": "p",
+           "text": "“Caroline,” he said."
+          }
+         ]
         },
         {
          "t": "p",
@@ -7003,7 +7040,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Below them the chairs were being folded. He heard his mother say *Theodore, bed,* and the screen door, twice. Mr. Henderson was hosing down his driveway. After a while the yard was quiet, and the only light in it was the one over the back porch, which somebody had left on."
+     "text": "Below them the chairs were being folded. He heard his mother say *Theodore, bed,* and the screen door, twice. After a while the yard was quiet, and the only light in it was the one over the back porch, which somebody had left on."
     },
     {
      "t": "card",
@@ -7049,8 +7086,20 @@ CC.registerEpisode({
        "cond": "f.s5e4Finale === 'caroline'",
        "then": [
         {
-         "t": "p",
-         "text": "“You said my name on your father’s roof,” said Caroline. “I heard it over a great deal of gunpowder.”"
+         "t": "if",
+         "cond": "f.s5e3After === 'caroline'",
+         "then": [
+          {
+           "t": "p",
+           "text": "“You said my name twice on your father’s roof,” said Caroline. “I asked for one of them. I heard the other over a great deal of gunpowder.”"
+          }
+         ],
+         "else": [
+          {
+           "t": "p",
+           "text": "“You said my name on your father’s roof,” said Caroline. “I heard it over a great deal of gunpowder.”"
+          }
+         ]
         }
        ],
        "else": [
@@ -7231,7 +7280,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Nora came through at a quarter to eight with the D40 on its strap and a piece of toast in her mouth. She took the toast out to say, “Merriman’s. Eight to ten. Everybody in the county’s got a roll from last night,” and put it back, and went out the front. A horn went once in the street: Tamsin’s."
+     "text": "Nora came through at a quarter to eight with the D40 on its strap and a piece of toast in her mouth. She took the toast out to say, “Merriman’s. Eight to ten. Everybody in the county’s got a roll from last night,” and put it back, and went out the front."
     },
     {
      "t": "p",
@@ -7334,7 +7383,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "On West 18th Street, in June, she had slowed at a green door, and he had looked at her instead of at the door. He looked at her now, as far as the corner, and then the corner had her."
+       "text": "On West 18th Street, in June, she had gone at half her speed past a front door she never turned her head to, and he had looked at her and not at the building. He looked at her now, as far as the corner, and then the corner had her."
       }
      ],
      "else": [
@@ -7346,7 +7395,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He did not know what it was. He did not ask himself. There was a rule about that, and it had turned out to reach a great many places: a street in Chicago, a building, and now a mailbox in Hamilton County. Behind him his mother rinsed the two cups, and set them upside down on the rack, and said nothing at all."
+     "text": "He did not know what it was. There was a rule about that, and it had turned out to reach a street in Chicago, and now a mailbox in Hamilton County. Behind him his mother rinsed the two cups and set them upside down on the rack."
     },
     {
      "t": "card",
@@ -7355,7 +7404,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Main Street was shut for the holiday. The bank on the corner had its blinds down and a paper sign in the door. The flags were still up on the lampposts, and there were paper cups in the planters, and a lawn chair folded against a bench where somebody had meant to come back for it."
+     "text": "Main Street was shut for the holiday. The bank on the corner had its blinds down and a paper sign in the door. The flags were still up on the lampposts."
     },
     {
      "t": "p",
@@ -7363,7 +7412,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She kept her hand on the lid for a second after. Only a second."
+     "text": "She kept her hand on the lid for a second after."
     },
     {
      "t": "p",
@@ -7375,7 +7424,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She looked at the screen. A girl at a mailbox, outside a shut bank, on a Monday. Nora looked at it for about as long as she looked at anything, and did not delete it, and took the key out of her teeth. When she looked up again the sidewalk across the way was empty, and the coffees were getting cold, and she went in."
+     "text": "She looked at the screen. A girl at a mailbox, outside a shut bank, on a Monday. Nora looked at it for about as long as she looked at anything, and did not delete it, and took the key out of her teeth. When she looked up again the sidewalk across the way was empty, and she went in."
     },
     {
      "t": "set",
@@ -7392,7 +7441,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "His mother had boxed the second pie. It sat on the counter in a white bakery box she had been keeping since Easter for exactly nothing, tied across both ways with kitchen string, the bow on top done the way she did the bows on Christmas presents, with the ends cut on the slant."
+     "text": "His mother had boxed the second pie. It sat on the counter in a white bakery box she had been keeping since Easter for exactly nothing, tied across both ways with kitchen string, the ends of the bow cut on the slant."
     },
     {
      "t": "p",
@@ -7420,7 +7469,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The driveway at twenty past ten. The Saab sat where it had sat since Saturday, nose to the garage. Connor’s truck was behind it at the curb, loaded for Columbus, the Purdue flag limp on the antenna. The family stood about on the concrete the way they stood for photographs, in no order, which was its own order."
+     "text": "The driveway at twenty past ten. Connor’s truck was at the curb behind the Saab, loaded for Columbus. The family stood about on the concrete the way they stood for photographs, in no order."
     },
     {
      "t": "p",
@@ -7492,7 +7541,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They stood a yard apart on his father’s concrete with the car door open between them and did not touch. He had known that they would not. Everyone he was related to was standing within thirty feet, and the morning was very bright, and there was nothing to be done about any of it, and he found that he did not want anything done; he wanted to look at her for as long as the door was open, and he did."
+     "text": "They stood a yard apart on his father’s concrete with the car door open between them and did not touch. He had known that they would not. Everyone he was related to was standing within thirty feet. He found that he did not want anything done about it; he wanted to look at her for as long as the door was open, and he did."
     },
     {
      "t": "choice",
@@ -7584,7 +7633,39 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his mother went in, and the rest of them went after her, and he stood there a while longer with his hands in his pockets, looking at a stretch of road that did not have anything on it."
+     "text": "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his father went in, and the others after him, and Connor’s truck started at the curb."
+    },
+    {
+     "t": "p",
+     "text": "His mother did not go in. She stood beside him with a dish towel over her shoulder and looked where he was looking, at a stretch of road that did not have anything on it."
+    },
+    {
+     "t": "p",
+     "text": "“How long?” she said."
+    },
+    {
+     "t": "p",
+     "text": "She did not say how long what. She had taught English for twenty-four years, and she did not leave a thing out of a sentence by accident."
+    },
+    {
+     "t": "p",
+     "text": "“Since the fire escape,” he said."
+    },
+    {
+     "t": "p",
+     "text": "His mother waited, as she waited for a boy to finish a sentence he had started well."
+    },
+    {
+     "t": "p",
+     "text": "“At the Zeta house. The night you moved me in. There’s a steel stair off the back of it. She’d gone out there at ten forty-six; she told me the time. She was sitting on a wax jacket, in August, with her shoes off. I went out and sat down on the steps, and we talked for two hours.” He kept his eyes on the road. “That’s how long.”"
+    },
+    {
+     "t": "p",
+     "text": "She had been in Bloomington that day herself, with a clipboard, and had driven home hours before any of it. She did not say so. She did not ask what a fire escape had to do with anything, or what had been said on one. She took the towel off her shoulder and folded it in half, and in half again."
+    },
+    {
+     "t": "p",
+     "text": "“Bring the chairs in off the lawn,” she said, and went up the walk and in."
     },
     {
      "t": "card",
@@ -7603,18 +7684,8 @@ CC.registerEpisode({
      "items": [
       {
        "from": "Doug",
-       "text": "PROGRAMMING NOTE. the glen. road course. everybody turns right for once and the booth is unsettled",
-       "time": "Sun 12:58 PM"
-      },
-      {
-       "from": "Doug",
-       "text": "power on pole. power leads lap 1. power leads lap 2. this is going to be a very long afternoon for anybody who isn't power",
+       "text": "the glen. power on pole. power leads lap 1. power leads lap 2. this is going to be a very long afternoon for anybody who isn't power",
        "time": "Sun 1:09 PM"
-      },
-      {
-       "from": "Doug",
-       "text": "no sunday call. the tower's got the fourth off. doug doesn't",
-       "time": "Sun 2:20 PM"
       },
       {
        "from": "Doug",
@@ -7653,7 +7724,7 @@ CC.registerEpisode({
        "items": [
         {
          "from": "dani",
-         "text": "send another pic, the bus one was good. happy 4th. the region set half of broadway on fire. not the restaurant. yet",
+         "text": "send another picture. ronnie still talks about the bus. ill eat the quarter. happy 4th. the region set half of broadway on fire. not the restaurant. yet",
          "time": "Sun 10:41 PM"
         }
        ]
@@ -7748,15 +7819,36 @@ CC.registerEpisode({
        },
        "blocks": [
         {
-         "t": "phone",
-         "app": "sms",
-         "owner": "wes",
-         "thread": "Dani (5)",
-         "items": [
+         "t": "if",
+         "cond": "f.s5DaniParade === 'photo'",
+         "then": [
           {
-           "from": "dani",
-           "text": "ok now im hungry. thats another dime. worth it",
-           "time": "Mon 9:15 PM"
+           "t": "phone",
+           "app": "sms",
+           "owner": "wes",
+           "thread": "Dani (5)",
+           "items": [
+            {
+             "from": "dani",
+             "text": "ok now im hungry. thats 2 quarters this summer. worth it",
+             "time": "Mon 9:15 PM"
+            }
+           ]
+          }
+         ],
+         "else": [
+          {
+           "t": "phone",
+           "app": "sms",
+           "owner": "wes",
+           "thread": "Dani (5)",
+           "items": [
+            {
+             "from": "dani",
+             "text": "ok now im hungry. thats another dime. worth it",
+             "time": "Mon 9:15 PM"
+            }
+           ]
           }
          ]
         }

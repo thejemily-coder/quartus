@@ -1,13 +1,13 @@
 // S5E04 donovan — Group E — cap 1,000. Tue Jun 22, 5:15 AM (Sully, in passing); Wed Jun 23, 6:10 AM the Kincaid kitchen;
 // 11:25-11:55 AM EDT a dirt pile at the Noblesville clinic site.
-// SULLY *130.* (count checked: 120 Sat Jun 12 -> 130 Tue Jun 22). PROVISIONAL E3 READ §1.5 #19 (ONE if-block, marked): f.s5SullyOneTwenty
-//   (number | beverly | monday) colors the reply-rhythm line. Provisional = number. m8 s5e04m8_sully (number | forklift | weekend)
+// SULLY *130.* (count checked: 120 Sat Jun 12 -> 130 Tue Jun 22). E3 READ §1.5 #19 (ONE if-block): f.s5SullyOneTwenty
+//   (number | beverly | monday) colors the reply-rhythm line. Canon = beverly (Sully: "dont tell me why... next time carmel. 120"). m8 s5e04m8_sully (number | forklift | weekend)
 //   -> s5SullyOneThirty; sully +1 on the first two (cap 30). 150 is Mon Jul 12 (Sully says so on one road).
 // BREAKFAST: Jim over the *Star*: McChrystal summoned over the magazine profile (V: relieved that afternoon; not stated here). One sentence, to nobody.
 // THE PILE: lunch called early; Beto's phone on an upturned bucket, a matchbook picture that freezes; the radio on the cooler in Spanish a few
 //   seconds ahead (discrepancy 12: no app, no carrier). 0-0 into stoppage time; a draw puts the US out (England led Slovenia). The radio screams
 //   first; the matchbook catches up: Donovan, 91st minute, following in a save (V). Beto, Chuy, Garland, Wes, a plumber nobody knows.
-//   PROVISIONAL E3 READ §1.5 #6 (ONE if-block, marked): f.s5e3Cheer (feet | sit | tie). Provisional = feet ("the second time in eleven days").
+//   E3 READ §1.5 #6 (ONE if-block): f.s5e3Cheer (feet | sit | tie). Canon = tie: NO clause (he gave her the tie in the fortieth minute).
 //   Walt, from the truck, the season's one named heat line: "It's June and it's already August. Drink something." Not "Son."
 // THE BRISCOE 4 THREAD (the floor's existing thread): Juice, Tanner, Naveen, one line each; Isaiah from Banneker; Wes sends one.
 // NEVER: a named app or carrier; a heat record; Caroline; "Doc, your Christmas" (spent); Garland's spent lines.
@@ -22,9 +22,9 @@ PART('donovan', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "130.", time: 'Tue 5:15 AM' }
     ] },
-    // PROVISIONAL E3 (§1.5 #19): f.s5SullyOneTwenty. Provisional = 'number'.
+    // E3 READ (§1.5 #19): f.s5SullyOneTwenty. Canon = 'beverly'.
     { t: 'if', cond: "f.s5SullyOneTwenty === 'beverly'", then: [
-      { t: 'p', text: "Since Chicago, Sully had been putting a line after the number, as if the half hour Wes had once been from Beverly had loosened something. This morning there was no line. Just the number, in the dark, which was how it had started." }
+      { t: 'p', text: "Since the morning Wes had been half an hour from Beverly, and Sully had told him not to say why, and *next time carmel,* the thread had carried a little more than numbers: the yard, a sister, a forklift that had looked at him funny. This morning there was only the number, in the dark, the way it had started." }
     ], else: [
       { t: 'if', cond: "f.s5SullyOneTwenty === 'monday'", then: [
         { t: 'p', text: "He had sent the hundred and twentieth two days late, from the truck, and Sully had answered it *ok* and said nothing else about it, which from Sully was a remark. This one he had in his hand at five-fifteen, on time." }
@@ -61,10 +61,10 @@ PART('donovan', {
     { t: 'card', kind: 'time', text: "11:25 AM" },
     { t: 'p', text: "Walt called lunch early because nobody was working anyway. It was ninety-one degrees on the slab at half past eleven, and the United States was nil-nil with Algeria in Pretoria, and if it stayed nil-nil the United States was going home. Everybody on the site seemed to know this, including men who had said in May that soccer was a thing for kids in shin guards." },
     { t: 'p', text: "They watched it on the dirt pile at the back of the lot, because that was where the signal was. Beto had his phone propped against a thermos on an upturned bucket, and on it, in a picture the size of a matchbook, small green men ran back and forth and froze and ran again. On the cooler beside it a radio was playing the same game in Spanish, a few seconds ahead of the picture, so that every time the man on the radio drew in his breath they all leaned toward the matchbook to see what he had seen." },
-    { t: 'p', text: "Chuy squatted with his elbows on his knees. Garland sat on his tailgate at the foot of the pile with his bologna on its wax paper and said he did not know one thing about it and was for us. A plumber nobody knew had come over from the other trailer and stood with his hands on his hips at the edge of the group, and nobody asked who he was. They had had one called back for offside in the first half. They had hit the post. The radio said *noventa*, and then something about *descuento*, and Beto translated it for nobody: “Extra. Couple minutes. That’s it.”" },
+    { t: 'p', text: "Chuy squatted with his elbows on his knees. Garland sat on his tailgate at the foot of the pile with his bologna on its wax paper and said he did not know one thing about it and was for us. A plumber nobody knew had come over from the other trailer and stood with his hands on his hips at the edge of the group, and nobody asked who he was. The radio said *noventa*, and then something about *descuento*, and Beto translated it for nobody: “Extra. Couple minutes. That’s it.”" },
     { t: 'p', text: "The radio screamed first." },
     { t: 'p', text: "It was one long word, and it went on, and Beto was up off his heels before the picture had done anything at all. For three seconds they were all yelling at a phone on which nothing had happened. Then the matchbook caught up: a run up the middle, a cross, the keeper getting a hand to the first one, and Donovan, who had been running the whole way behind it, arriving on the ball and putting it in." },
-    // PROVISIONAL E3 (§1.5 #6): f.s5e3Cheer. Provisional = 'feet'.
+    // E3 READ (§1.5 #6): f.s5e3Cheer. Canon = 'tie' (no clause; the else-branch).
     { t: 'if', cond: "f.s5e3Cheer === 'feet'", then: [
       { t: 'p', text: "Wes was on his feet on a dirt pile with three men he worked with and one he did not, the second time in eleven days he had been on his feet for this, yelling, with Chuy hanging on his neck." }
     ], else: [

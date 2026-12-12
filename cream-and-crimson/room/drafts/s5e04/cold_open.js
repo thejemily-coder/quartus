@@ -4,7 +4,8 @@
 // coined here; he never says it); c1 s5e04c1_note (paragraph | word | name); SHE IGNORES IT; the four rules of the desk; Thursdays.
 // E. Reade's prose on the page: 3 excerpts, ~100 words total (cap 120). Honors: the cab radio's two million (estimate + a sentence
 // about estimating; NOT "Somebody stood on a roof and multiplied"); the man crying in a jersey; nothing about a red hat; no buses.
-// PROVISIONAL E3 (§1.5 #1): her first line after hello, keyed on s5e3First (again | save | text): ONE if-block, marked below.
+// E3 READ (§1.5 #1): her first line after hello, keyed on s5e3First (again | save | text); canon = text ("thursday." from the Remington pump).
+// The breath on the recording is heard only on 'again'; the late beat branches on it.
 // NEVER: the whole piece; anyone in the house hearing; Reid; "Not yet."; the $150; her interior; a promise beyond "Sixteen days."
 // Flags: s5ReadeRitual 1, s5e4Note. fx: caroline.trust +1; calls.count +3 (#109 Sun Jun 13 off page, #110 Tue Jun 15, #111 tonight).
 // Her "Wes": 1 (close). Touches: none.
@@ -15,7 +16,7 @@ PART('cold_open', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "He had read it at noon, on Garland’s tailgate, with a sandwich he did not start until he was done. It had gone up on the paper’s site that morning. Nobody on the crew had asked what he was looking at, and he had not shown it to anybody. He had read it through three times and put the phone back in his shirt." },
+    { t: 'p', text: "He had read it at noon, on Garland’s tailgate, with a sandwich he did not start until he was done. It had gone up on the paper’s site that morning. He had read it through three times and put the phone back in his shirt." },
     { t: 'p', text: "Now it was open on the laptop, on his knees, on the back step. *The Lakefront Weekly* had a gray masthead and an advertisement for a futon store. Under the headline it said ***E. READE***, in small capitals, and nothing else about her." },
     { t: 'p', text: "She had rung on Sunday night, from Lake Forest, to learn that he was home. She had rung on Tuesday. Neither time had she said one word about it. Tonight the phone went at two minutes to ten, which was nearly two hours early." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
@@ -23,12 +24,12 @@ PART('cold_open', {
     ] },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“You’re early.”" },
-    // PROVISIONAL E3 (§1.5 #1): s5e3First. One if-block; swap on the real save.
+    // E3 READ (§1.5 #1): s5e3First. Canon = 'text'.
     { t: 'if', cond: "f.s5e3First === 'save'", then: [
       { t: 'p', text: "“I am. You saved the recording. Mr. Strand would say filed.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”" }
     ], else: [
       { t: 'if', cond: "f.s5e3First === 'text'", then: [
-        { t: 'p', text: "“I am. You sent one word on Sunday. It was the right one.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”" }
+        { t: 'p', text: "“I am. You sent me one word on Sunday, and you put a full stop after it. It is Thursday.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”" }
       ], else: [
         { t: 'p', text: "“I am. You did not answer the recording. I took that for obedience.” Behind her voice there was canvas, and something ticking. “I am in the car. It is not going anywhere. It is in my own drive with the lamps off, because it is the one room in this house that locks.”" }
       ] }
@@ -82,7 +83,11 @@ PART('cold_open', {
     { t: 'p', text: "“Every time.”" },
     { t: 'p', text: "“Thursdays. When there is one.” The signal went on. “You were good at the man in the jersey. You slowed down for him. I had not told you to.”" },
     { t: 'p', text: "“It’s good,” he said. “All of it. I read it three times before I ate.”" },
-    { t: 'p', text: "She did not answer that at once. He heard her breathe in, and let it go, and he thought of another breath, on a recording, that he had been given by accident and was never going to mention. When she spoke it was the desk again, and brisk." },
+    { t: 'if', cond: "f.s5e3First === 'again'", then: [
+      { t: 'p', text: "She did not answer that at once. He heard her breathe in, and let it go, and he thought of another breath, on a recording, that he had been given by accident and was never going to mention. When she spoke it was the desk again, and brisk." }
+    ], else: [
+      { t: 'p', text: "She did not answer that at once. He heard her breathe in, and let it go. When she spoke it was the desk again, and brisk." }
+    ] },
     { t: 'p', text: "“You have a slab at seven. Shut the machine. I am going to sit here a little longer and then go in and be asked where I have been.” A click; the ticking stopped. “Sixteen days.”" },
     { t: 'p', text: "“Sixteen days.”" },
     { t: 'p', text: "“Wes.”" },

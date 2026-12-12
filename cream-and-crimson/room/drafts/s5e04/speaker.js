@@ -9,7 +9,7 @@
 // c10 VARIANT (s5e4Teddy): how Teddy refers to her on the call (one if-block).
 // Needle-drops: Springsteen catalog, UNNAMED track (the garage radio); Mellencamp, "Small Town" (named once).
 // NEVER: anyone guessing; her interior; the paper's name in Reid's mouth; "holding it wrong"; "Listen to him, Care."; "a couple of
-//   girls"; Sean; Hannah's name; a touch (touches stay 27). Flags: s5SpeakerCall. No stat fx. Her "Wes": 0.
+//   girls"; Sean; Hannah's name; a touch (touches stay 27); any remark on the wire on her watchband (the tie: hamilton_county, roof). Flags: s5SpeakerCall. No stat fx. Her "Wes": 0.
 PART('speaker', {
   title: "More Ice",
   location: "Carmel · the Kincaids’ back yard",
@@ -18,12 +18,12 @@ PART('speaker', {
   heat: 1,
   blocks: [
     { t: 'p', text: "His father lit the grill at noon exactly, as he did everything on a schedule nobody had ever seen written down. The radio was in the open garage door, on the workbench, between two birdhouses. It was tuned to a station that on a holiday morning played one man from New Jersey and nobody else, song after song, with a saxophone in most of them. His father did not hum. He turned things with the long tongs at intervals of his own." },
-    { t: 'p', text: "The yard smelled of hickory and cut grass. Somebody on the next street had been setting off firecrackers since ten, one at a time, like a man testing a pen. Connor had carried the picnic table out from the fence and put two card tables on the end of it, and his mother had laid a bedsheet down the whole length, with a brick on each corner." },
+    { t: 'p', text: "The yard smelled of hickory and cut grass. Connor had carried the picnic table out from the fence and put two card tables on the end of it, and his mother had laid a bedsheet down the whole length, with a brick on each corner." },
     { t: 'p', text: "Caroline had been given a job. It was the potato salad. She came down the back steps with the bowl in both arms, in a white shirt with the sleeves turned back twice, no cardigan; she had given it up at about eleven, and said nothing about that either. She set the bowl on the sheet and squared it. His mother, behind her with the deviled eggs, said, “Anywhere’s fine, honey,” and Caroline moved it an inch back the other way, to show that she had heard." },
     { t: 'p', text: "“Wesley,” said his father." },
     { t: 'p', text: "He went over. His father held out the tongs, handle first." },
     { t: 'p', text: "“I’m getting the platter. Don’t turn anything. Don’t press on anything. Stand here.”" },
-    { t: 'p', text: "He stood there. He had the tongs for a minute and a half, by the Hamilton, over eight pork chops and a row of bratwurst that he was not to touch. It was the second time in the history of the house that anybody but his father had held them. Connor, from a lawn chair, said that he had been twenty-one, and that it had been thirty seconds, and that there had been supervision. Teddy wrote something on his wrist. Caroline watched the whole of it from the end of the table with her hands folded, as she might have watched a man sworn in." },
+    { t: 'p', text: "He stood there. He had the tongs for a minute and a half, by the Hamilton, over eight pork chops and a row of bratwurst that he was not to touch. It was the second time in the history of the house that anybody but his father had held them. Teddy wrote something on his wrist. Caroline watched the whole of it from the end of the table with her hands folded, as she might have watched a man sworn in." },
     { t: 'p', text: "His father came back with the platter and took the tongs out of his hand without a word, and turned one chop a quarter turn, to put things right." },
     { t: 'p', text: "They sat down at one. There were the chops and the brats and corn again, and the potato salad, and the eggs, and a bowl of the Hendersons’ tomatoes. On the kitchen windowsill, over the sink, two sugar cream pies were cooling side by side with a dish towel under them. One was for the table. The other was spoken for." },
     // c2 VARIANT (s5Wallpaper): one sentence. The phone is in the drawer; Caroline does not see it.
@@ -50,11 +50,9 @@ PART('speaker', {
     { t: 'p', text: "Caroline set the corn down. She did it without hurry. “You are on speaker, Reid. You are on a table in Carmel, Indiana, with seven people at it. The bird is theirs.”" },
     { t: 'p', text: "“No! Is that the Kincaids? Is that the whole—Dr. Kincaid! Mrs. Kincaid! *Brother K!*”" },
     { t: 'p', text: "“Hey, Reid,” Wes said." },
-    { t: 'p', text: "“Look at this. I call my girlfriend and I get a whole family. This is the best phone call I’ve had all week.” He was shouting a little over his own crowd, and entirely happy; you could hear the sunburn. “Mrs. Kincaid. Ma’am. I owe you a thank-you and an apology. The apology is I had your son up here in June and fed him nothing but small plates. The thank-you is you’ve got Care for the Fourth, and she’s going to come home having eaten actual food at an actual table. And I hear there’s a pie with my name on it, and I want you to know I intend to deserve it.”" },
+    { t: 'p', text: "“Look at this. I call my girlfriend and I get a whole family.” He was shouting a little over his own crowd, and entirely happy; you could hear the sunburn. “Mrs. Kincaid. Ma’am. I owe you a thank-you and an apology. The apology is I had your son up here in June and fed him nothing but small plates. The thank-you is you’ve got Care for the Fourth, and she’s going to come home having eaten actual food at an actual table. And I hear there’s a pie with my name on it, and I want you to know I intend to deserve it.”" },
     { t: 'p', text: "His mother had her chin on her hand. She was looking at the telephone as she looked at a boy who had turned in a good paper a day late." },
     { t: 'p', text: "“There are two on the sill, Reid,” she said. “One of them is yours. Whether it gets as far as Illinois is between you and the driver.”" },
-    { t: 'p', text: "“It’ll get there! Care’s never eaten anything in a car in her life!”" },
-    { t: 'p', text: "“That is accurate,” said Caroline, to the table." },
     { t: 'p', text: "Teddy had stood up. He had his hands flat on the bedsheet, either side of the BlackBerry, and he addressed it from about eight inches." },
     { t: 'p', text: "“Mr. Halloran. This is Theodore Kincaid. I’m the brother. You’re my Exhibit A.”" },
     { t: 'p', text: "“I’m your *what?*”" },

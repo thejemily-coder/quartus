@@ -14,7 +14,7 @@
 // SPENT, not reused: "That's a good deal of reading for an accountant."; "You know the daughter."; "Maybe don't put it all in one place.";
 // "It reads fine. That's what bothers me."; "Not yet." (absent from every mouth).
 // NEVER: "teach" aloud; Kelsey (Jim does not ask in E4); the bill; the parcel explained; survey stakes; Graham's name; Ellen speaking of it later.
-// PROVISIONAL E3 READS: none.
+// E3 READS: none.
 // Flags: s5JimAlmost (1), s5ParcelLine [S], s5EllenSawAlmost, s5e4Line.
 PART('the_statement', {
   title: "The Statement",
@@ -25,15 +25,15 @@ PART('the_statement', {
   blocks: [
     { t: 'p', text: "“Wes,” his father said from the den, at twenty to nine, in the voice that wanted a man in a room and did not say why." },
     { t: 'p', text: "The green glass lamp was on and nothing else. His father sat at the desk with his reading glasses pushed up into his hair and the month’s envelope from Whitlock, Pruitt & Co. slit along the top, its pages laid flat on the blotter in order. At his elbow, under the lamp, squared to the edge of the desk, was the second page of Wes’s fall schedule. It had been there since Mother’s Day. Nobody had moved it. Nobody had mentioned it. From the doorway Wes could read the word ***HISTORY*** on it upside down." },
-    { t: 'p', text: "He had read these statements twice before: once in the garage in December, by the pull-chain bulb, and once at the bench at Easter. Both times his father had said one sentence about it and put it in the deep drawer. Wes came and stood by the desk. Through the window the Hendersons’ yard was going blue, and somewhere on the cul-de-sac a boy was hitting a tennis ball against a garage door, over and over, the way you do in the last of the light." },
+    { t: 'p', text: "He had read these statements twice before: once in the garage in December, by the pull-chain bulb, and once at the bench at Easter. Both times his father had said one sentence about it and put it in the deep drawer. Wes came and stood by the desk. Somewhere on the cul-de-sac a boy was hitting a tennis ball against a garage door, over and over, the way you do in the last of the light." },
     { t: 'p', text: "His father turned the top page round on the blotter so that it faced Wes, and put one finger under a line near the bottom. It was a line that had not been there at Easter. Wes would have remembered it. He remembered everything on those pages; that was what he was for, in this room." },
     { t: 'p', text: "“Read me that line,” his father said, “accounting student.”" },
     { t: 'p', text: "The finger did not move. Six inches from it, under the lamp, the page that said ***HISTORY*** did not move either." },
-    { t: 'p', text: "His father did not put words on a table by accident. He was a man who had been choosing which word to cut with for thirty years. He had said *accounting,* and he had said it next to that page, and now he was waiting." },
+    { t: 'p', text: "His father did not put words on a table by accident. He had said *accounting,* and he had said it next to that page, and now he was waiting." },
     { t: 'p', text: "Wes opened his mouth." },
     { t: 'p', text: "What was in it was seven words long and had been in there since May. *I’m not, really. I want to teach.* It was right there. It was behind his teeth. He could feel the shape of it, the way you feel a stair in the dark before your foot comes down." },
     { t: 'p', text: "He had meant to say it at a table, in the light, the way his father liked things said: in order, not decorated. He had meant to say it after the summer had said something first. Six weeks of wire. Walt telling his father he was early. A tin of mink oil on a bench with no note. He had wanted to come to this desk with all of that already on it, so that the sentence would be the last thing set down and not the first. It was not August. It was a Tuesday in June, and if he said it now it would be said sideways, to a statement from Chicago, because he had been handed one word he could not stand to answer to." },
-    { t: 'p', text: "His father waited. He took the glasses down out of his hair and folded them and set them on the blotter beside his own hand, without looking at them, and waited some more. He did not prompt. He did not look at the page with the history on it. He looked at his son, and the tennis ball went against the garage door down the street, and against it, and against it, and he waited longer than Wes had ever seen him wait for anything that was not an X-ray coming up on a screen." },
+    { t: 'p', text: "His father waited. He took the glasses down out of his hair and folded them and set them on the blotter beside his own hand, without looking at them, and waited some more. He did not prompt. He looked at his son, and the tennis ball went against the garage door down the street, and against it, and against it, and he waited longer than Wes had ever seen him wait for anything that was not an X-ray coming up on a screen." },
     { t: 'choice', id: 's5e04c5_line', style: 'dialogue', prompt: "*It did not come out. Something else did.*", options: [
       { tag: 'As printed', text: "Read the line exactly as printed.",
         fx: { flag: { s5e4Line: 'exact', s5JimAlmost: 1 }, log: "Tue Jun 29. Dad asked me to read a line on the Whitlock statement. I read it exactly as printed." },

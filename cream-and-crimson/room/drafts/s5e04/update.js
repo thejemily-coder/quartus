@@ -10,7 +10,7 @@
 //   Neighbors' c2 variants (one_question, hamilton_county, speaker): watch on a windowsill / a hole in Noblesville at sunrise / an empty porch off a letter / as it came.
 // 10:15 PM Hannah, verbatim: "monday's nearly over. you've got forty minutes of it." He drives (seam: one_question opens at 10:40 at the side door).
 // NEVER: Ellen saying more; Wes asking her what she means; multitasking explained; an iPhone 4 in anyone's hand.
-// PROVISIONAL E3 READS: none.
+// E3 READS: none. (The bill itself is read in make_it_up's exterior, Sat Jun 19, incl. the Hannah contrast; this scene carries only her one dry line.)
 // Flags: s5iOS4, s5CrewFolder, s5Wallpaper, s5EllenDryLine.
 PART('update', {
   title: "Update",
@@ -23,11 +23,11 @@ PART('update', {
     { t: 'p', text: "Teddy took up a position on the arm of the couch." },
     { t: 'p', text: "“Four percent,” Teddy reported, at a quarter to five." },
     { t: 'p', text: "“Four percent,” Teddy reported, at five." },
-    { t: 'p', text: "At supper he went and looked between the corn and the pork chops, and came back, and sat, and said, “Nine,” in the voice of a man reading a thermometer to a family that was not going to like it. Nora said that if he got up again she would eat his corn. He got up again. She ate one row of it, precisely, and gave the rest back." },
+    { t: 'p', text: "At supper he went and looked between the corn and the pork chops, and came back, and sat, and said, “Nine.” Nora said that if he got up again she would eat his corn. He got up again. She ate one row of it, precisely, and gave the rest back." },
     { t: 'p', text: "After supper their father came through the den on his way to the garage and stopped behind the chair, and looked at the bar on the screen for about as long as he looked at most things." },
     { t: 'p', text: "“Hm,” he said, and went out." },
     { t: 'p', text: "Teddy made a mark on his forearm without looking down." },
-    { t: 'p', text: "At twenty to nine the bar filled all at once, the way a thing does when it has been pretending, and the phone went dark, and showed an apple, and thought, and came back. It was the same phone. It was a little slower than when it had gone in, like a man back from a long weekend who had not got the hang of standing up yet. Teddy pronounced it a success and went to bed under protest, on the grounds that it was summer." },
+    { t: 'p', text: "At twenty to nine the bar filled all at once, the way a thing does when it has been pretending, and the phone went dark, and showed an apple, and thought, and came back. It was the same phone. It was a little slower than when it had gone in, like a man back from a long weekend who had not got the hang of standing up yet. Teddy went to bed under protest, on the grounds that it was summer." },
     { t: 'p', text: "He held his thumb on the clock until everything on the screen began to shiver, which was new, and dragged the clock onto the weather. The phone made a little box with both of them in it and offered him a name for it: *Utilities.*" },
     { t: 'p', text: "He took that out. He put in the calculator, and the compass, and the clock with the alarm that went at 5:40, and the level, which agreed with Walt’s real one to within the width of the bubble. Those were the things he used on the slab. He typed ***CREW*** in capitals, the way it would have been stenciled on a toolbox, and pressed the button, and the box closed and sat on the screen with the others." },
     { t: 'p', text: "He left everything else exactly where it was." },

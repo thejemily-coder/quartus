@@ -6,8 +6,11 @@
 //   in two_on_the_roof; seam to main_street): audit = "Audit Lady"; name = "Caroline"; witness = "Witness".
 // c9 VARIANT (s5e4April whole | what | sentence): ONE line of Ellen's to Wes, at the foot of the stairs, out of Caroline's hearing.
 // THE ONE NORA/CAROLINE EXCHANGE, verbatim: "Is that a tax?" / "That's a receipt." (D40 screen; Nora keeps the frame).
-// PROVISIONAL E3 (§1.5 #7) + c2 VARIANT: Nora's one line to Wes about her porch print: keyed on s5e3Step (show | walk/car) and
-//   s5Wallpaper (porch | other). One if-block, marked below.
+// E3 READ (§1.5 #7; REAL save: s5e3Step = show) + c2 VARIANT: Nora's one line to Wes about her porch print: keyed on s5e3Step
+//   (show | walk/car) and s5Wallpaper (porch | other). One if-block.
+// THE TIE (DECISIONS, audit-run): she WEARS the failed tie all weekend, ONE placement: hooked through the band of her small gold
+//   watch (left wrist; ledger: s1e10) and bent closed. Arrival beat here; only Wes notices; no dialogue; nobody in the house remarks;
+//   Jim is not shown seeing it (he shakes her RIGHT hand). The one later glance is in two_on_the_roof (the wire across his knuckles).
 // LEDGER NOTE (deviation from the sheet): the sheet says Ellen "met this girl once, in a stadium concourse, in October". The page
 //   (s1e06 concourse; ledger Part A, Ellen "does NOT know ... Caroline") has only Nora and Teddy there. Written as Ellen's first
 //   meeting, stated by nobody. Teddy DID meet her (Oct 16, Assembly Hall: "Is accounting hard?"; the two A's): one knowing line.
@@ -28,6 +31,7 @@ PART('hamilton_county', {
     { t: 'p', text: "“They’re roundabouts. The mayor likes them.”" },
     { t: 'p', text: "“I know what they are. I had not known that a place could be so pleased with one idea.” She stopped an arm’s length off, with the tin between them. There was a crease across the front of her skirt from four hours of seat. “Hello.”" },
     { t: 'p', text: "“Hello.”" },
+    { t: 'p', text: "Then he saw her wrist. The cardigan’s cuff had ridden back where she held the tin, and hooked through the band of her small gold watch, and bent closed, there was a twist of black tie-wire. It had gone wrong at the second twist; he could see the place from where he stood. It belonged in a drawer, under June. She had taken it out of the drawer to come here. She saw him see it. She did not look down, and she did not explain, and he did not ask." },
     { t: 'p', text: "That was all of it. He did not touch her. In the dining-room window there was the top half of a boy and the top third of a yardstick. A curtain upstairs had been open a minute ago and was not now. Three weeks back, on a rock, she had sat with her arm against his from the shoulder down; here they stood on his father’s concrete with a pie tin’s width of July between them, and both of them kept to it." },
     { t: 'p', text: "The storm door opened. His mother came down the walk drying her hands on a dish towel. She put the towel over her shoulder for the last three steps." },
     { t: 'p', text: "“Caroline. I’m Ellen Kincaid. You found us.”" },
@@ -54,7 +58,7 @@ PART('hamilton_county', {
       ] }
     ] },
     { t: 'p', text: "He took the bag up. He set it inside the door of Maggie’s room, on the floor, and did not go in. Caroline was at the window, hitting it at the top." },
-    { t: 'p', text: "His father was in the back yard with the kettle grill tipped on its side, brushing last year out of it onto a newspaper. A bag of charcoal and a split of hickory stood by the garage door for tomorrow. He straightened when the screen door went. He wiped his right hand down his trouser leg, twice, and held it out." },
+    { t: 'p', text: "His father was in the back yard with the kettle grill tipped on its side, brushing last year out of it onto a newspaper. He straightened when the screen door went. He wiped his right hand down his trouser leg, twice, and held it out." },
     { t: 'p', text: "“Miss Whitlock.”" },
     { t: 'p', text: "“Dr. Kincaid. How do you do.”" },
     { t: 'p', text: "It was a surgeon’s handshake, dry and brief, with the grip measured. “You made good time. Sixty-five was clear?”" },
@@ -119,12 +123,12 @@ PART('hamilton_county', {
     { t: 'p', text: "Connor came off the counter then. He was six foot four and he had to come down some to do it. He had his half-smile on, the one that stopped at one corner. He put out his hand." },
     { t: 'p', text: "“Connor.”" },
     { t: 'p', text: "“Caroline. I am told that you build things in Columbus.”" },
-    { t: 'p', text: "“I check other people’s math in Columbus. It’s a start.” He shook her hand and let it go. He looked over her head at his brother for about as long as it takes to read a gauge. He did not say anything. He lifted the mug an inch, to nobody, and went to find his shoes." },
+    { t: 'p', text: "“I check other people’s math in Columbus. It’s a start.” He shook her hand and let it go. He looked over her head at his brother for about as long as it takes to read a gauge. He lifted the mug an inch, to nobody, and went to find his shoes." },
     { t: 'card', kind: 'time', text: "6:00 PM" },
     { t: 'p', text: "The leaf was in the table. There were eight chairs and seven people. Maggie’s was the empty one, by the window, with a place laid at it anyway, because that was the rule. Nora read her sister’s text aloud off her phone without expression: *on call till monday. save me pie. tell the guest the window sticks.*" },
     { t: 'p', text: "“I have been told,” said Caroline. “One hits it at the top.”" },
     { t: 'p', text: "There was corn, a dozen ears, that Wes had shucked on the back step. There were tomatoes from the Hendersons, sliced, with salt, and a chicken, and the thing out of the tin on a plate of its own. His mother’s rules had been in force for twenty-four years and were not explained to guests: you took what was passed and you passed what you had taken, and nobody reached. Caroline had them by the second dish. She thanked his mother for the corn and Connor for the butter. She thanked Nora for the salt, and Nora looked at her a moment before she let go of it." },
-    { t: 'p', text: "Teddy asked whether there were roundabouts in Illinois, and was told there were not, and that Illinois did not know what it was missing; his mother said that was the kindest thing anyone had said about the mayor all year. Then for a minute there was only the sound of corn." },
+    { t: 'p', text: "Then for a minute there was only the sound of corn." },
     { t: 'p', text: "“Dr. Kincaid.” Caroline had put her fork down. “May I ask you a thing about your work? I have always heard that a bone is stronger where it has been broken. Is that true?”" },
     { t: 'p', text: "The table went quiet in a way she could not have known was unusual. His father finished what he was chewing." },
     { t: 'p', text: "“No. People like to say so. For a few weeks the callus is thicker than what was there, and then the body takes it back down to what it needs. It ends up about as strong as it was, if it was set right.”" },
@@ -141,7 +145,7 @@ PART('hamilton_county', {
     { t: 'p', text: "She took the camera back, and looked at the screen once herself, and switched it off. She did not delete it. Caroline did not ask her to. Caroline said, “I see,” and unfolded her arms, and went up the two steps past him into the kitchen to find where the glasses lived. Her skirt went by his knee." },
     { t: 'set', fx: { stat: { 'nora.trust': 1 }, flag: { s5NoraReceipt: true } } },
     { t: 'p', text: "He sat down a step above his sister. He handed her the second tea. She took it." },
-    // PROVISIONAL E3 (§1.5 #7: s5e3Step) + c2 VARIANT (s5Wallpaper). One if-block; swap on the real save.
+    // E3 READ (§1.5 #7: s5e3Step; real save: show) + c2 VARIANT (s5Wallpaper). One if-block.
     { t: 'if', cond: "f.s5Wallpaper === 'porch'", then: [
       { t: 'if', cond: "f.s5e3Step === 'show'", then: [
         { t: 'p', text: "“I saw your phone,” Nora said, to the yard. “The porch. That’s the one off the letter. I printed mine Thursday.” She drank some tea. “You were standing next to me. You still don’t get to see it.”" }
@@ -156,7 +160,7 @@ PART('hamilton_county', {
       ] }
     ] },
     { t: 'p', text: "“Okay.”" },
-    { t: 'p', text: "“Okay.” She got up, with the camera and the glass. At the screen door she looked back at the grass where Caroline had been standing. She did not say anything about it. She went in, and somewhere over the Hendersons’ the first bottle rocket of the weekend went up, early, and came to nothing." }
+    { t: 'p', text: "“Okay.” She got up, with the camera and the glass. At the screen door she looked back at the grass where Caroline had been standing. She did not say anything about it. She went in." }
   ],
   next: 'low_things'
 });

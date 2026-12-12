@@ -1,9 +1,13 @@
 // S5E04 main_street — "Main Street" — TIER-1 (Wes/Caroline) — [S]. Mon Jul 5, 2010, 7:40-10:20 AM EDT; then 9:10 PM. The kitchen; Main Street, Carmel
 // (EXTERIOR, Wes absent, <=250 words); the driveway; then the drawer and the back step (Monday night <=300 words).
-// Caroline EXTERIOR ONLY. Ellen EXTERIOR ONLY (says nothing about the weekend; Q8 assumed a). Nora EXTERIOR ONLY (the frame means nothing; never stated).
+// Caroline EXTERIOR ONLY. Nora EXTERIOR ONLY (the frame means nothing; never stated). Ellen EXTERIOR ONLY.
+// Q8 (DECISIONS, audit-run; FIXED, not a choice): in the driveway, after the Saab has gone and the others have gone in, Ellen asks ONE question:
+//   "How long?" He answers truthfully and specifically: since the fire escape at the Zeta house, the night they moved him in (Wed Aug 26, 2009;
+//   s1e01: she came out at ten forty-six, sitting on the wax jacket, shoes off; two hours). Ellen does not know what the fire escape is and does not
+//   ask; she says nothing more of substance ("Bring the chairs in off the lawn."). Not the telephone, not the bill; no feeling named.
 // c13 s5e04c13_mail (drop | walk | point): on every option she thanks him and goes herself, on foot: "It is a thing I post." trust +1 on the third only
 //   (choice index; §0.1 "he lets her post it"). He does not see what it is; does not ask (rule four reaches a mailbox).
-// PROVISIONAL E3 (§1.5 #5): one interior clause keyed on s5e3Building (look | her), ONE if-block, marked below.
+// E3 READ (§1.5 #5; REAL save: s5e3Building = her): one interior clause keyed on s5e3Building (look | her), ONE if-block.
 // [S] PLANT 2 of 2: the card into the blue box outside a shut bank, picture side in; Nora's single D40 frame (s5PostcardFrame). Never explained.
 // The pie (seam: speaker, two on the sill, one spoken for; line_cooks, Wes said he would tell his mother): Ellen's box and kitchen string,
 //   "For the young man who asked. Nobody north of Kokomo has had a proper one." (s5PieForReid).
@@ -11,10 +15,11 @@
 //   Ellen's brief hug; Nora's two fingers off the camera; Connor's half-smile. WES AND CAROLINE DO NOT TOUCH (hugs stay 3; touches stay 32).
 //   c14 s5e04c14_driveway (weeks | belt | thanks). Her last word "Wes." The Saab takes the cul-de-sac the right way round.
 // Monday night: the phone out of the drawer (in it since Saturday noon, by his own hand); Doug's Watkins Glen (V: Power won from pole), Immy's
-//   all-caps Regatta (V: the hometown boat won), Dani's ten-cent Fourth text (PROVISIONAL E3 §1.5 #20, keyed on s5DaniParade: ONE if-block).
+//   all-caps Regatta (V: the hometown boat won), Dani's ten-cent Fourth text (E3 READ §1.5 #20, keyed on s5DaniParade; REAL save: photo -> she asks for another picture; pictures are a quarter).
 //   m13 s5e04m13_dime (dime | pie (dani.bond +1) | k). He answers Doug in one line. Nobody tonight. The step is empty; he sits on it.
 // SPENT (not used): "Tower."; "Make it worth a dime, Carmel."; "Drive carefully. Wear the hat."; "The family's asked for privacy".
-// NEVER: Wes seeing the card's face or address; Nora understanding the frame; Caroline explaining; a hug or kiss; Ellen on the weekend; a partner tonight.
+// NEVER: Wes seeing the card's face or address; Nora understanding the frame; Caroline explaining; a hug or kiss; Ellen saying more than her one
+//   question; the tie (its two beats are hamilton_county's and the roof's); a partner tonight.
 // Flags: s5PostcardFrame [S], s5PieForReid, s5e4Mail, s5e4Driveway, s5DaniFourth (new; m13 record, zero-hit checked). Her "Wes": 1 (driveway).
 PART('main_street', {
   title: "Main Street",
@@ -27,7 +32,7 @@ PART('main_street', {
     { t: 'p', text: "“Good morning,” said Caroline." },
     { t: 'p', text: "“Morning.”" },
     { t: 'p', text: "She had something in her left hand, flat on the table under her palm, about the size of a postcard. The picture side was down. She did not move it and did not hide it, and he did not look at it longer than he would have looked at a napkin." },
-    { t: 'p', text: "Nora came through at a quarter to eight with the D40 on its strap and a piece of toast in her mouth. She took the toast out to say, “Merriman’s. Eight to ten. Everybody in the county’s got a roll from last night,” and put it back, and went out the front. A horn went once in the street: Tamsin’s." },
+    { t: 'p', text: "Nora came through at a quarter to eight with the D40 on its strap and a piece of toast in her mouth. She took the toast out to say, “Merriman’s. Eight to ten. Everybody in the county’s got a roll from last night,” and put it back, and went out the front." },
     { t: 'p', text: "Caroline finished her coffee. She stood, and carried the cup to the sink, and his mother took it from her without a word, which was a thing his mother did not do for guests on the third day." },
     { t: 'p', text: "“Where,” said Caroline, “does one post a thing, in this town?”" },
     { t: 'choice', id: 's5e04c13_mail', style: 'dialogue', prompt: "*“Where does one post a thing, in this town?”*", options: [
@@ -54,29 +59,29 @@ PART('main_street', {
         ] }
     ] },
     { t: 'p', text: "She went out the front door with the card held flat against her side, in a blue shirt with the sleeves turned back, and down the walk, and left at the end of the street without looking back at the house, because she knew the way now." },
-    // PROVISIONAL E3 (§1.5 #5): s5e3Building. One if-block; swap on the real save.
+    // E3 READ (§1.5 #5): s5e3Building (real save: her).
     { t: 'if', cond: "f.s5e3Building === 'her'", then: [
-      { t: 'p', text: "On West 18th Street, in June, she had slowed at a green door, and he had looked at her instead of at the door. He looked at her now, as far as the corner, and then the corner had her." }
+      { t: 'p', text: "On West 18th Street, in June, she had gone at half her speed past a front door she never turned her head to, and he had looked at her and not at the building. He looked at her now, as far as the corner, and then the corner had her." }
     ], else: [
       { t: 'p', text: "On West 18th Street, in June, she had slowed at a green door, and he had looked where she looked, once, at a window with a plant in it, and learned nothing he could use. He did not look where she was going now. He looked at the corner after she had gone round it." }
     ] },
-    { t: 'p', text: "He did not know what it was. He did not ask himself. There was a rule about that, and it had turned out to reach a great many places: a street in Chicago, a building, and now a mailbox in Hamilton County. Behind him his mother rinsed the two cups, and set them upside down on the rack, and said nothing at all." },
+    { t: 'p', text: "He did not know what it was. There was a rule about that, and it had turned out to reach a street in Chicago, and now a mailbox in Hamilton County. Behind him his mother rinsed the two cups and set them upside down on the rack." },
     { t: 'card', kind: 'time', text: "MAIN STREET · 8:05 AM" },
-    { t: 'p', text: "Main Street was shut for the holiday. The bank on the corner had its blinds down and a paper sign in the door. The flags were still up on the lampposts, and there were paper cups in the planters, and a lawn chair folded against a bench where somebody had meant to come back for it." },
+    { t: 'p', text: "Main Street was shut for the holiday. The bank on the corner had its blinds down and a paper sign in the door. The flags were still up on the lampposts." },
     { t: 'p', text: "The blue box stood on the curb outside the bank. A girl in a blue shirt came up the sidewalk to it at a walk, not hurrying, with a card in her hand. She stopped. She turned the card over and read the side with the writing on it, once, all the way down. Then she opened the slot and let it go." },
-    { t: 'p', text: "She kept her hand on the lid for a second after. Only a second." },
+    { t: 'p', text: "She kept her hand on the lid for a second after." },
     { t: 'p', text: "Across the street, outside Merriman’s, Nora Kincaid had two coffees in a cardboard tray for Dale and the studio key in her teeth. She set the tray on a newspaper box. The D40 was up before she had decided anything about it." },
     { t: 'p', text: "One frame. The shutter made its small sound." },
-    { t: 'p', text: "She looked at the screen. A girl at a mailbox, outside a shut bank, on a Monday. Nora looked at it for about as long as she looked at anything, and did not delete it, and took the key out of her teeth. When she looked up again the sidewalk across the way was empty, and the coffees were getting cold, and she went in." },
+    { t: 'p', text: "She looked at the screen. A girl at a mailbox, outside a shut bank, on a Monday. Nora looked at it for about as long as she looked at anything, and did not delete it, and took the key out of her teeth. When she looked up again the sidewalk across the way was empty, and she went in." },
     { t: 'set', fx: { flag: { s5PostcardFrame: true } } },
     { t: 'card', kind: 'time', text: "10:10 AM" },
-    { t: 'p', text: "His mother had boxed the second pie. It sat on the counter in a white bakery box she had been keeping since Easter for exactly nothing, tied across both ways with kitchen string, the bow on top done the way she did the bows on Christmas presents, with the ends cut on the slant." },
+    { t: 'p', text: "His mother had boxed the second pie. It sat on the counter in a white bakery box she had been keeping since Easter for exactly nothing, tied across both ways with kitchen string, the ends of the bow cut on the slant." },
     { t: 'p', text: "She held it out to Caroline in both hands." },
     { t: 'p', text: "“For the young man who asked,” said his mother. “Nobody north of Kokomo has had a proper one.”" },
     { t: 'p', text: "Caroline took it in both hands, level, as she had carried the tin up the walk on Saturday, and looked at the bow and then at his mother." },
     { t: 'p', text: "“I shall deliver it myself, Mrs. Kincaid,” she said, “and report.” She said it the way another person would have said *thank you,* and it was plainly the larger word." },
     { t: 'set', fx: { flag: { s5PieForReid: true } } },
-    { t: 'p', text: "The driveway at twenty past ten. The Saab sat where it had sat since Saturday, nose to the garage. Connor’s truck was behind it at the curb, loaded for Columbus, the Purdue flag limp on the antenna. The family stood about on the concrete the way they stood for photographs, in no order, which was its own order." },
+    { t: 'p', text: "The driveway at twenty past ten. Connor’s truck was at the curb behind the Saab, loaded for Columbus. The family stood about on the concrete the way they stood for photographs, in no order." },
     { t: 'p', text: "His father shook her hand. “Miss Whitlock.”" },
     { t: 'p', text: "“Dr. Kincaid. Thank you for the ladder.”" },
     { t: 'p', text: "“Hm,” said his father, and somewhere behind him Teddy made a mark on his own wrist." },
@@ -96,7 +101,7 @@ PART('main_street', {
     { t: 'p', text: "His mother hugged her. It was brief, and it was on purpose, one arm round the shoulders and the other hand flat between the shoulder blades for a count of two, the way she hugged the girls from her senior class on the last day. She let go first. She did not say anything." },
     { t: 'p', text: "Nora was on the porch rail with her heels hooked on the spindles. She had come in from Merriman’s at five past ten and said nothing about it. She lifted two fingers off the side of the camera, and put them back." },
     { t: 'p', text: "Then there was nobody left but him." },
-    { t: 'p', text: "They stood a yard apart on his father’s concrete with the car door open between them and did not touch. He had known that they would not. Everyone he was related to was standing within thirty feet, and the morning was very bright, and there was nothing to be done about any of it, and he found that he did not want anything done; he wanted to look at her for as long as the door was open, and he did." },
+    { t: 'p', text: "They stood a yard apart on his father’s concrete with the car door open between them and did not touch. He had known that they would not. Everyone he was related to was standing within thirty feet. He found that he did not want anything done about it; he wanted to look at her for as long as the door was open, and he did." },
     { t: 'choice', id: 's5e04c14_driveway', style: 'dialogue', prompt: "*The door is open. She is waiting for him to say it.*", options: [
       { tag: 'Plain', text: "“Three weeks.”",
         fx: { flag: { s5e4Driveway: 'weeks' }, log: "Mon Jul 5, the driveway. The last thing I said to her before she drove off was three weeks." },
@@ -122,23 +127,29 @@ PART('main_street', {
     ] },
     { t: 'p', text: "She got in. She put her sunglasses on, and the window down, and looked up at him through it." },
     { t: 'p', text: "“Wes.”" },
-    { t: 'p', text: "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his mother went in, and the rest of them went after her, and he stood there a while longer with his hands in his pockets, looking at a stretch of road that did not have anything on it." },
+    { t: 'p', text: "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his father went in, and the others after him, and Connor’s truck started at the curb." },
+    { t: 'p', text: "His mother did not go in. She stood beside him with a dish towel over her shoulder and looked where he was looking, at a stretch of road that did not have anything on it." },
+    { t: 'p', text: "“How long?” she said." },
+    { t: 'p', text: "She did not say how long what. She had taught English for twenty-four years, and she did not leave a thing out of a sentence by accident." },
+    { t: 'p', text: "“Since the fire escape,” he said." },
+    { t: 'p', text: "His mother waited, as she waited for a boy to finish a sentence he had started well." },
+    { t: 'p', text: "“At the Zeta house. The night you moved me in. There’s a steel stair off the back of it. She’d gone out there at ten forty-six; she told me the time. She was sitting on a wax jacket, in August, with her shoes off. I went out and sat down on the steps, and we talked for two hours.” He kept his eyes on the road. “That’s how long.”" },
+    { t: 'p', text: "She had been in Bloomington that day herself, with a clipboard, and had driven home hours before any of it. She did not say so. She did not ask what a fire escape had to do with anything, or what had been said on one. She took the towel off her shoulder and folded it in half, and in half again." },
+    { t: 'p', text: "“Bring the chairs in off the lawn,” she said, and went up the walk and in." },
     { t: 'card', kind: 'time', text: "9:10 PM" },
     { t: 'p', text: "He had left the phone in the drawer all afternoon. He had not decided to. At ten past nine he opened the drawer for a dish towel, and it was there where he had put it on Saturday at noon. It had eleven percent left and a great deal on it." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-      { from: 'Doug', text: "PROGRAMMING NOTE. the glen. road course. everybody turns right for once and the booth is unsettled", time: 'Sun 12:58 PM' },
-      { from: 'Doug', text: "power on pole. power leads lap 1. power leads lap 2. this is going to be a very long afternoon for anybody who isn't power", time: 'Sun 1:09 PM' },
-      { from: 'Doug', text: "no sunday call. the tower's got the fourth off. doug doesn't", time: 'Sun 2:20 PM' },
+      { from: 'Doug', text: "the glen. power on pole. power leads lap 1. power leads lap 2. this is going to be a very long afternoon for anybody who isn't power", time: 'Sun 1:09 PM' },
       { from: 'Doug', text: "checkers. power. pole to flag. nana lou scored it a 6 for drama. doug out", time: 'Sun 3:31 PM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'IMMY (FOOTNOTES)', items: [
       { from: 'immy', text: "THE TOWN BOAT WON. THIS PROVES NOTHING ABOUT RIVERS.", time: 'Sun 6:47 PM' },
       { from: 'immy', text: "IT PROVES SOMETHING ABOUT MADISON. I'LL ALLOW IT.", time: 'Sun 6:48 PM' }
     ] },
-    // PROVISIONAL E3 (§1.5 #20): s5DaniParade (dime | photo | later). One if-block; swap on the real save.
+    // E3 READ (§1.5 #20): s5DaniParade (real save: photo; E3: "pictures r a quarter. worth it. showed ronnie").
     { t: 'if', cond: "f.s5DaniParade === 'photo'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
-        { from: 'dani', text: "send another pic, the bus one was good. happy 4th. the region set half of broadway on fire. not the restaurant. yet", time: 'Sun 10:41 PM' }
+        { from: 'dani', text: "send another picture. ronnie still talks about the bus. ill eat the quarter. happy 4th. the region set half of broadway on fire. not the restaurant. yet", time: 'Sun 10:41 PM' }
       ] }
     ], else: [
       { t: 'if', cond: "f.s5DaniParade === 'later'", then: [
@@ -162,8 +173,14 @@ PART('main_street', {
       { tag: 'Pie', text: "Send her a picture of the last slice of pie.", sms: "[photo: the last slice of sugar cream pie, under foil, on a plate]", time: 'Mon 9:14 PM',
         fx: { stat: { 'dani.bond': 1 }, flag: { s5DaniFourth: 'pie' }, log: "Mon Jul 5. Dani's ten-cent Fourth text, a day late. I sent her a picture of the last slice of my mom's pie." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
-            { from: 'dani', text: "ok now im hungry. thats another dime. worth it", time: 'Mon 9:15 PM' }
+          { t: 'if', cond: "f.s5DaniParade === 'photo'", then: [
+            { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
+              { from: 'dani', text: "ok now im hungry. thats 2 quarters this summer. worth it", time: 'Mon 9:15 PM' }
+            ] }
+          ], else: [
+            { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
+              { from: 'dani', text: "ok now im hungry. thats another dime. worth it", time: 'Mon 9:15 PM' }
+            ] }
           ] }
         ] },
       { tag: 'k.', text: "k.", sms: "k.", time: 'Mon 9:14 PM',

@@ -10,10 +10,14 @@
 // Jim, verbatim: "Two on the roof, no more." Nora in the yard with the Pentax on a fence post (what she got is NOT said: seam to
 // frame_thirty_one = two shapes under one burst, her head down on his chest). The show is the cul-de-sac's own plus something
 // larger over the trees to the south, UNNAMED (discrepancy 11).
-// PROVISIONAL E3 (§1.5 #2): s5e3After (know | still | caroline): one line of hers before the pulse. ONE if-block, marked.
-// PROVISIONAL E3 (§1.5 #3): s5e3Surge (hand | arm | let): one sentence when her hand finds his. ONE if-block, marked.
+// E3 READ (§1.5 #2; REAL save: s5e3After = caroline): her line before the pulse. On 'caroline' she lifts Montrose's embargo ("You are
+//   not to say it again for a little. I have the drive to Lake Forest to get through.") and asks for her name as he said it there; he
+//   says it (his S5 "Caroline" 4 in -> 5; 6 if c11 = caroline, where the option and the ladder line know it is the second). ONE if-block.
+// E3 READ (§1.5 #3; REAL save: s5e3Surge = hand): one sentence when her hand finds his. ONE if-block.
+// THE TIE: the ONE later glance of the weekend (arrival beat is hamilton_county's): the wire on her watchband across his knuckles when
+//   she holds his hand to her throat. No dialogue. Nobody else sees. Not mentioned again (main_street has none).
 // c11 s5e04c11_finale (still | caroline | rule) -> s5e4Finale; colors her first words at the foot of the ladder (one if-block).
-//   His "Caroline" counter +1 on the 'caroline' option (and +1 more inside the PROVISIONAL 'caroline' read, per the swap table).
+//   His "Caroline" counter +1 on the 'caroline' option (and +1 inside the s5e3After 'caroline' read, per the swap table).
 // c10 VARIANT (s5e4Teddy): Teddy's form of address at the ladder (one if-block).
 // CODA: NORA'S ONE DRY REMARK, one sentence, to Wes alone (nora.trust >= 14 register: drier and kinder). c12 s5e04c12_looks
 //   (know | bad | nothing) -> s5e4Looks. "ok." once, with the period.
@@ -28,7 +32,7 @@ PART('two_on_the_roof', {
   pov: 'wes',
   heat: 4,
   blocks: [
-    { t: 'p', text: "By ten to nine the whole cul-de-sac was out on its lawns. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle as if the pavement were a stage. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all. It had been ninety-one at four o’clock and the grass had not got over it." },
+    { t: 'p', text: "By ten to nine the whole cul-de-sac was out on its lawns. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all." },
     { t: 'p', text: "The show was the Hendersons’. It always was. Mr. Henderson stood in the middle of his driveway in shorts and black socks, with a lit punk in one hand and a coffee can of sand at his feet. He had a cardboard box from a tent on the highway and he took things out of it one at a time, read the label by flashlight, and set them on a board. He did not rush. A fountain went up, green and then white, about as high as the gutters, and every yard said *ohh* to be polite." },
     { t: 'p', text: "Caroline was in a lawn chair. She had been shown how it unfolded and had sat down in it with care, and now she had her ankles crossed and a paper cup of lemonade, and she applauded Mr. Henderson’s fountain with two fingers against her wrist." },
     { t: 'p', text: "Then something went off to the south, a long way beyond the trees. It was a white one, wide, with the sound arriving a good three seconds behind it. Somebody over there had a budget. You could see the top third of it over the Dalys’ maples and nothing else." },
@@ -51,7 +55,7 @@ PART('two_on_the_roof', {
     ] },
     { t: 'p', text: "“Thank you. I shall avoid both.” She stepped out of her shoes and left them side by side in the grass." },
     { t: 'p', text: "Wes went up first and knelt at the top to steady the rails. She came after him, barefoot, in a skirt, one rung at a time, with her eyes on her own hands. His father stood at the bottom with his weight on the ladder and his face turned up to the sky over the Hendersons’, and kept it there the whole time she climbed, like a man with a professional interest in the weather." },
-    { t: 'p', text: "The roof was a low one, two shallow slopes of gray shingle, and it had been in the sun since six in the morning. The heat came up through it like the top of a stove an hour after supper. He showed her where the vent was. They went up the slope on hands and feet and sat down a yard below the ridge, facing south, with the yard and the circle behind them and the dark tops of the trees in front." },
+    { t: 'p', text: "The roof was a low one, two shallow slopes of gray shingle, and it had been in the sun since six in the morning. The heat came up through it like the top of a stove an hour after supper. He showed her where the vent was. They went up the slope on hands and feet and sat down a yard below the ridge, facing south." },
     { t: 'p', text: "Down in the grass Nora had the Pentax out. She had set it on top of the corner fence post, on her folded army jacket, with a cable running from it to her hand. She was bent to the back of it. He could not tell from there what it was pointed at. He did not wave." },
     { t: 'p', text: "“Your father looked at the sky,” Caroline said." },
     { t: 'p', text: "“He does that.”" },
@@ -61,7 +65,7 @@ PART('two_on_the_roof', {
     { t: 'p', text: "“You know their names.”" },
     { t: 'p', text: "“Teddy knows their names. I know those two.”" },
     { t: 'p', text: "“Then you will call me the willows,” said Caroline, “and I shall take the rest on trust.”" },
-    { t: 'p', text: "The big ones had started in earnest to the south. There was a red one, round. Then a gold one that hung and came down in strings, and he said, “Willow,” and she said, “Thank you.” Each thump got to them late, and went on into the houses behind. Between them, small and near, there was the cul-de-sac: a whistle, a crackle, Mr. Henderson’s flashlight going over a label." },
+    { t: 'p', text: "The big ones had started in earnest to the south. There was a red one, round. Then a gold one that hung and came down in strings, and he said, “Willow,” and she said, “Thank you.” Each thump got to them late, and went on into the houses behind." },
     { t: 'p', text: "She watched three of them sitting up. Then she lay back." },
     { t: 'p', text: "She did it as she had sat down on the step, in one motion, having decided beforehand. She lay back on the warm shingles; and she did not lie back beside him. She turned a little as she came down and put her head on his chest, under the collarbone, on the left side, and her hair went across his shirt, and the whole weight of her head was there." },
     { t: 'p', text: "He had been propped on his elbows. He lay down flat so that she would have something level." },
@@ -73,30 +77,31 @@ PART('two_on_the_roof', {
     { t: 'p', text: "“Wes.”" },
     { t: 'p', text: "It was low, under the noise. He felt it in his chest before he heard it." },
     { t: 'p', text: "“Yeah.”" },
-    // PROVISIONAL E3 (§1.5 #2): s5e3After. One if-block; swap on the real save.
+    // E3 READ (§1.5 #2): s5e3After (real save: caroline).
     { t: 'if', cond: "f.s5e3After === 'still'", then: [
       { t: 'p', text: "“You said nothing, on the rocks. You may say nothing again. I am going to show you a thing, and I should prefer not to be answered.”" }
     ], else: [
       { t: 'if', cond: "f.s5e3After === 'caroline'", then: [
-        { t: 'p', text: "“You said my name, on the rocks. Say it again. As you said it there.”" },
+        { t: 'p', text: "“On the rocks you said my name,” she said, “and I told you that you were not to say it again for a little. It has been three weeks. I have no drive to get through tonight. Say it. As you said it there.”" },
         { t: 'p', text: "“Caroline.”" },
-        { t: 'p', text: "“Yes. Like that.” She breathed in. “Now I am going to show you a thing.”" }
+        { t: 'p', text: "It was not much above the noise, and it went into her hair. She was quiet for about the length of it, as she had been on the rocks." },
+        { t: 'p', text: "“Yes. Like that.” Her breath went in. “I have that one counted. Now I am going to show you what it does.”" }
       ], else: [
         { t: 'p', text: "“You said you knew. On the rocks. I should like you to know it again. I am going to show you a thing.”" }
       ] }
     ] },
     { t: 'p', text: "She did not lift her head. Her hand came up from somewhere at her side and felt across his shirt for his other hand, the right one, lying on the shingles, and found it, and took hold of it by the wrist." },
-    // PROVISIONAL E3 (§1.5 #3): s5e3Surge. One if-block; swap on the real save.
+    // E3 READ (§1.5 #3): s5e3Surge (real save: hand).
     { t: 'if', cond: "f.s5e3Surge === 'arm'", then: [
       { t: 'p', text: "In June she had taken his arm in a crowd. Now she took the hand at the end of it." }
     ], else: [
       { t: 'if', cond: "f.s5e3Surge === 'let'", then: [
         { t: 'p', text: "It was the hand that had let go of her on Washington Street, and been found again. She had found it again." }
       ], else: [
-        { t: 'p', text: "It was the hand he had gone and got on Washington Street. She was the one who came and got it now." }
+        { t: 'p', text: "On Washington Street he had gone down the length of her arm and got her hand. Now she had come and got his, the same way, by feel." }
       ] }
     ] },
-    { t: 'p', text: "She carried it up. She turned it over, and opened it, and laid it palm down at the base of her throat, in the open collar of the white shirt, where the two bones met. Then she put her own hand flat on top of his and held it there." },
+    { t: 'p', text: "She carried it up. She turned it over, and opened it, and laid it palm down at the base of her throat, in the open collar of the white shirt, where the two bones met. Then she put her own hand flat on top of his and held it there. It was her left. The twist of wire on her watchband came down across his knuckles, the bad place in it, the second twist, and lay there." },
     { t: 'p', text: "“My heart is going like a fool. You can feel it. Yes. It’s you.”" },
     { t: 'p', text: "He could feel it. It was right under the heel of his hand, in the soft place, and it was going very fast; it was going like something small that had been run a long way. Her skin was hot there and a little damp. He could feel her swallow. He could feel the breath come up under his fingers each time, and not get all the way to the top before the next one started." },
     { t: 'p', text: "The big show stopped. It was between one thing and the next; the south went dark, and the cul-de-sac was changing a fuse. For the space of perhaps ten seconds there was no noise anywhere but crickets and a child being told to sit down." },
@@ -115,7 +120,11 @@ PART('two_on_the_roof', {
       { tag: 'Her name', text: "“Caroline.”",
         fx: { stat: { 'wes.want': 1, 'caroline.tension': 1 }, flag: { s5e4Finale: 'caroline' }, log: "Sun Jul 4, the garage roof. She put my hand on her throat and told me what her heart was doing, and that it was me. When the finale started I said her name." },
         blocks: [
-          { t: 'p', text: "“Caroline,” he said." },
+          { t: 'if', cond: "f.s5e3After === 'caroline'", then: [
+            { t: 'p', text: "“Caroline,” he said. Nobody had asked him for this one." }
+          ], else: [
+            { t: 'p', text: "“Caroline,” he said." }
+          ] },
           { t: 'p', text: "He did not know whether she could hear it. He felt her hear it. The pulse jumped under his hand, once, like a thing that had been spoken to; she shut her eyes, and all that light went over her face without her." },
           { t: 'p', text: "“Yes,” she said. He got it through his ribs, not his ears. “I am here. Do not say anything else. I could not stand it.”" }
         ] },
@@ -132,7 +141,7 @@ PART('two_on_the_roof', {
     { t: 'p', text: "“I have been to a great many of these,” she said, some time after. Her voice had come most of the way back. “There is a club, and a lake, and one is handed a blanket with the name of the club on it. One sits in a row. I have never before been able to feel the roof.”" },
     { t: 'p', text: "“That’s the shingles.”" },
     { t: 'p', text: "“I know what it is, Kincaid. I was not asking.”" },
-    { t: 'p', text: "Below them the chairs were being folded. He heard his mother say *Theodore, bed,* and the screen door, twice. Mr. Henderson was hosing down his driveway. After a while the yard was quiet, and the only light in it was the one over the back porch, which somebody had left on." },
+    { t: 'p', text: "Below them the chairs were being folded. He heard his mother say *Theodore, bed,* and the screen door, twice. After a while the yard was quiet, and the only light in it was the one over the back porch, which somebody had left on." },
     { t: 'card', kind: 'time', text: "10:50 PM" },
     { t: 'p', text: "“I shall have to go down,” said Caroline at last, “or I shall be found here in the morning, and your brother will enter it.”" },
     { t: 'p', text: "He went first. The ladder was where his father had left it, and his father was not. He went down six rungs and stopped, and stood on the seventh with a hand on each rail, to hold it steady and to be under her if she came off." },
@@ -145,7 +154,11 @@ PART('two_on_the_roof', {
       { t: 'p', text: "“You said nothing for the whole of a finale,” said Caroline. “I have never been so thoroughly answered.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Finale === 'caroline'", then: [
-        { t: 'p', text: "“You said my name on your father’s roof,” said Caroline. “I heard it over a great deal of gunpowder.”" }
+        { t: 'if', cond: "f.s5e3After === 'caroline'", then: [
+          { t: 'p', text: "“You said my name twice on your father’s roof,” said Caroline. “I asked for one of them. I heard the other over a great deal of gunpowder.”" }
+        ], else: [
+          { t: 'p', text: "“You said my name on your father’s roof,” said Caroline. “I heard it over a great deal of gunpowder.”" }
+        ] }
       ], else: [
         { t: 'p', text: "“‘He never said how close,’” said Caroline. “I shall remember that you argue from the text.”" }
       ] }

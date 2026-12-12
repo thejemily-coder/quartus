@@ -7,7 +7,8 @@
 // c7 s5e04c7_chicago (more | both | august) -> s5e4Chicago; s5HannahChicagoQ. ONE question; the narration marks the second, put down.
 // The sex: forty minutes of a Monday; tired, direct, kind; six words; condom (his wallet); nothing new, which is the point.
 // She sleeps ninety seconds against him and wakes annoyed. m7 s5e04m7_number (his | hers | short), Tue 7:52 AM.
-// PROVISIONAL E3 READS: none (§1.5 #14, #15: her Chicago question is new on every road; Tuesday's text does not quote Jun 8's).
+// E3 READS: §1.5 #14 none (her Chicago question is new on every road). §1.5 #15: canon m9 = counted (Jun 8 he sent her own word back);
+//   on m7 'short' ("short. counted.") her reply notes it is the second time (one if-block).
 // Flags: s5HannahNight3 (boolean; s5HannahNights already exists on the canon save: validate_ep.js FLAG COLLISION; E3 convention),
 //   s5HannahToldPiper3, s5HannahChicagoQ, s5e4Chicago. fx: hannah.bond +1 (23 -> 24; cap 25).
 // SPENT, not reused: "Where were you just now?"; "Okay." as her initialing word; the Buick; the pulse; logged; verified at the scene.
@@ -101,8 +102,14 @@ PART('one_question', {
       { tag: 'Short', text: "short. counted.", sms: "short. counted.", time: 'Tue 7:53 AM',
         fx: { flag: { s5e4Number: 'short' }, log: "Tue Jun 22. Hannah collected Monday's number. I sent: short. counted." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "short isn't a number. short was the order, though, so i'll take it. nights till july now. keep your hands taped.", time: 'Tue 7:55 AM' }
+          { t: 'if', cond: "f.s5e3Number === 'counted'", then: [
+            { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
+              { from: 'hannah', text: "short isn't a number. and that's twice you've sent me my own word. short was the order, though, so i'll take it. nights till july now. keep your hands taped.", time: 'Tue 7:55 AM' }
+            ] }
+          ], else: [
+            { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
+              { from: 'hannah', text: "short isn't a number. short was the order, though, so i'll take it. nights till july now. keep your hands taped.", time: 'Tue 7:55 AM' }
+            ] }
           ] }
         ] }
     ] },

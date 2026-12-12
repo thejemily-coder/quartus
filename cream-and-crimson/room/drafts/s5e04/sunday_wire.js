@@ -2,8 +2,8 @@
 // 1. TACK, 7:30 PM, a truck in Tennessee. "Report." It is Father's Day and Tack is a father: Kaylee's card (the dozer). The Walgreens is poured
 //    (E3: "They pour Tuesday"). He SETS THE DATE: Sat-Sun Jul 10-11; Kaylee's splash pad. "I got a thing to say to you, Catcher, and it don't go
 //    on a phone." m4 s5e04m4_tenth (there | phone | kaylee) -> s5TackDateSet. tack +1 on any (cap 30). The hard truth is E5's: NOT here.
-// 2. LINCOLN, 9:00 PM, the sublet on East Tenth. Notes. PROVISIONAL E3 READ §1.5 #16 (ONE if-block, marked): f.s5e3Notes (notes | argue | tenth);
-//    provisional = notes. The Cup and the parade AS DATA: the overtime goal nobody saw go in; two million and its denominator (Lincoln disputes).
+// 2. LINCOLN, 9:00 PM, the sublet on East Tenth. Notes. E3 READ §1.5 #16 (ONE if-block): f.s5e3Notes (notes | argue | tenth);
+//    canon = argue (Jun 6: "Associations aren't a science. Some of them vote you down by two." Entered "in full, with your name"). The Cup and the parade AS DATA: the overtime goal nobody saw go in; two million and its denominator (Lincoln disputes).
 //    "Somebody stood on a roof and multiplied" is Caroline's: NOT lent. The fall drawer (Lincoln's, S4E12: "I have not opened the drawer.
 //    I have noted where it is."). m5 s5e04m5_drawer (open | phone | cup) -> s5e4Drawer. lincoln +1 on any (cap 30). Installment five by post the first.
 // 3. TUE JUN 22. Drew forwards the Dean of Students' summer letter to chapter presidents ("Risk, this is yours. I'm at a lake."); Teo replies-all
@@ -58,9 +58,9 @@ PART('sunday_wire', {
       { from: 'Lincoln', text: "Lincoln · incoming call", time: 'Sun 9:00 PM' }
     ] },
     { t: 'p', text: "“Counsel. There is no quorum by telephone. These are notes.”" },
-    // PROVISIONAL E3 (§1.5 #16): f.s5e3Notes. Provisional = 'notes'.
+    // E3 READ (§1.5 #16): f.s5e3Notes. Canon = 'argue'.
     { t: 'if', cond: "f.s5e3Notes === 'argue'", then: [
-      { t: 'p', text: "“Before the notes. You contested point three, two weeks ago. I have reviewed it. It stands. Your objection also stands, beside it, which is untidy and which I have permitted.”" }
+      { t: 'p', text: "“Before the notes. Point three, which you contested from the floor two weeks ago. I have reviewed it. Association remains the mother of the sciences. It stands. Your objection also stands, beside it, in full, with your name, which is untidy and which I have permitted. I have not yet been voted down by two. I am watching for it.”" }
     ], else: [
       { t: 'if', cond: "f.s5e3Notes === 'tenth'", then: [
         { t: 'p', text: "“Before the notes. You inspected my building, two weeks ago, from four blocks off. I can report that it has not moved. I check.”" }
@@ -99,12 +99,12 @@ PART('sunday_wire', {
     { t: 'p', text: "Drew forwarded it from his phone to the executive list, which still had Colin on it because nobody had had the heart: the Dean of Students’ summer letter to chapter presidents, four pages, a PDF with a seal on it. Drew’s whole cover note was one line." },
     { t: 'p', text: "It came through on the 3GS at the edge of the slab at ten past four, while Chuy was coiling the last of the hose, and Wes read the subject line, which was long and began *IMPORTANT:*, and the cover note, which was not." },
     { t: 'p', text: "*Risk, this is yours. I’m at a lake.*" },
-    { t: 'p', text: "Teo replied all, from East Chicago, eleven minutes later, with one word: *Amen.* Teo wore a crucifix and kept the summer treasury number on a card, and he had never in Wes’s hearing wasted a word on a Dean. He did not appear to think he had wasted one now." },
+    { t: 'p', text: "Teo replied all, from East Chicago, eleven minutes later, with one word: *Amen.* Teo had never in Wes’s hearing wasted a word on a Dean, and did not appear to think he had wasted one now." },
     { t: 'p', text: "Colin did not reply all. Colin texted, from Gary, in full sentences, with the punctuation in." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Colin Ambrose', items: [
       { from: 'colin', text: "Read section twelve before you answer anyone. Then answer them in its voice, not theirs. That is all the advice I have left in me until August.", time: 'Tue 4:31 PM' }
     ] },
-    { t: 'p', text: "Wes printed it on the family Dell in the den, four pages and the seal, and stapled it in the corner, and did not read it yet. The seal was the university’s, a little blurred by the printer. It looked like what it was, which was a building telling a house how to behave in August. He put it in his work shirt’s pocket, folded in thirds, where a thing goes when you mean to read it to somebody." },
+    { t: 'p', text: "Wes printed it on the family Dell in the den, four pages and the seal, and stapled it in the corner, and did not read it yet. It looked like what it was, which was a building telling a house how to behave in August. He put it in his work shirt’s pocket, folded in thirds, where a thing goes when you mean to read it to somebody." },
     { t: 'set', fx: { flag: { s5DeanLetter: true } } }
   ],
   next: 'update'

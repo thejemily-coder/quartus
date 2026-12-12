@@ -6,8 +6,10 @@
 // April; LEDGER: Linda STOPPED her, she did not ring). "No." / "It wasn't Hannah." True.
 // c9 s5e04c9_april (whole | what | sentence) -> s5e4April; s5EllenKelseyAsk. True to what Wes believes; FREE OF CAROLINE: no name, no
 // "a friend of mine"; in the fullest he says "somebody else" and stops. Ellen does not ask who. hamilton_county's c9 line follows.
-// PROVISIONAL E3 (§1.5 #9): s5WesKelseyTold (Nora, SR 37). ONE if-block, marked below: told -> he has said it once already this
-// month; unset -> Ellen is the first Kincaid to hear it.
+// Q2 ADDENDUM: the bill (make_it_up) is BEHIND her Hannah question and is never mentioned: she says only that she believes it less than
+// half now and that two mothers can count; his true "no" gets the nod for an answer already worked in the margin. No other name.
+// E3 READ (§1.5 #9): s5WesKelseyTold (REAL save: true; told Nora on SR 37, Jun 5, unasked). ONE if-block: set -> he has told it once
+// already this summer; unset -> Ellen is the first Kincaid to hear it.
 // Ellen's ONE TRUE THING ABOUT KELSEY. DEVIATION: the sheet's "scarf still on the hook" has no Kincaid-house source (the yellow scarf's
 // hook was Wes's own, at school, and Kelsey took it back on Mar 10). Replaced with a canon-grounded equivalent that keeps the shape
 // ("leaving it there until someone asks"): Teddy's clipboard with her name in pencil, spelled right (S4E09), still on his wall.
@@ -25,17 +27,17 @@ PART('bed_corners', {
   blocks: [
     { t: 'p', text: "The house was empty in the way it was hardly ever empty. His father was at the hospital. Nora was out with Tamsin. Teddy had been driven to the cages with forty dollars in quarters and instructions not to come home until his elbow hurt. The leaf for the table leaned in the hall in its flannel, and in Maggie’s old room his mother had the white chenille off the bed and folded over the chair, and a fitted sheet in her hands, still creased in squares from the closet." },
     { t: 'p', text: "“Take the far side,” she said." },
-    { t: 'p', text: "He took the far side. The periodic table was still on the wall with its three elements circled, for reasons nobody had ever been told. Through the window the swing set stood in the long light, put in properly, never taken down. The sheet went on over the corners with that small elastic snap, and she ran her hand down her side of it, flat, the way she smoothed an essay before she marked it." },
+    { t: 'p', text: "He took the far side. The periodic table was still on the wall with its three elements circled. Through the window the swing set stood in the long light, put in properly, never taken down. The sheet went on over the corners with that small elastic snap, and she ran her hand down her side of it, flat, the way she smoothed an essay before she marked it." },
     { t: 'p', text: "“In April,” she said, “you gave me three sentences in that kitchen. I took them. You looked like a boy who could carry three and not a fourth, so I didn’t hand you one.” She shook out the top sheet, and it went up between them like a sail and came down. “I wrote to Pam Arnett. She wrote me back a very kind letter that told me nothing at all, which is what I would have written. I asked you in April whether you were all right, and you didn’t answer. I’d like the rest now. I’m not in a hurry. I have two pillowcases.”" },
     { t: 'p', text: "She tucked the foot of the top sheet. She did not look up from it." },
-    { t: 'p', text: "“I’ll ask the one I’ve been carrying first, so it’s out of the room. Linda Reyes stopped me by the oranges, and I have half believed something ever since. Was it Hannah?”" },
+    { t: 'p', text: "“I’ll ask the one I’ve been carrying first, so it’s out of the room. Linda Reyes stopped me by the oranges in April. You have been seen with her daughter since, by me among others, and two mothers can count. I half believed it. Lately a good deal less than half. I would still rather be told than work it out. Was it Hannah?”" },
     { t: 'p', text: "“No,” he said." },
     { t: 'p', text: "She looked up then." },
     { t: 'p', text: "“It wasn’t Hannah.”" },
-    { t: 'p', text: "It was true, and she heard that it was. She nodded once, and picked up a pillow, and put it under her chin to get the case on, the way she had done it every Saturday of his life, and waited with her chin on it." },
-    // PROVISIONAL E3 (§1.5 #9): s5WesKelseyTold. Swap on the real save.
+    { t: 'p', text: "It was true, and she heard that it was. She nodded once, the nod she gave an answer she had already worked in the margin, and asked for no other name. She picked up a pillow, and put it under her chin to get the case on, the way she had done it every Saturday of his life, and waited with her chin on it." },
+    // E3 READ (§1.5 #9): s5WesKelseyTold (real save: true).
     { t: 'if', cond: "has('s5WesKelseyTold')", then: [
-      { t: 'p', text: "He had told it once already this month, start to finish, in a car on 37 with the engine running. He knew how long it was now. He knew, too, which part of it would not be put down in this room, on this bed, tonight." }
+      { t: 'p', text: "He had told it once already this summer, start to finish, to Nora, at the wheel on 37, and she had not even asked him for it. He knew how long it was now. He knew, too, which part of it would not be put down in this room, on this bed, tonight." }
     ], else: [
       { t: 'p', text: "He had never told it start to finish to anybody. He did not know how long it was. He knew which part of it would not be put down in this room, on this bed, tonight." }
     ] },
@@ -67,7 +69,7 @@ PART('bed_corners', {
     { t: 'p', text: "“Are you all right?” she said. “That one I’m asking twice.”" },
     { t: 'p', text: "“Better than April,” he said. “Not done.”" },
     { t: 'p', text: "“That’ll do for July.” She plumped the pillow with the side of her fist. “I’ll tell you one thing about her, and then I’m finished. Teddy still has her name on his clipboard. On the nail by his window, in pencil. Spelled right. I have not told him to take it down, and I am not going to. When he wants it down, he’ll ask me how, and I’ll show him.”" },
-    { t: 'p', text: "He did not have anything to say to that. He could see the clipboard without going down the hall: Teddy at the counter on an April Sunday in his shin guards with the mask pushed up on his head, *She said she would. I wrote her down,* and then the mask coming down over his face for five throws into the pitch-back, hard. Teddy had not asked how to take it down. Teddy had not asked anything." },
+    { t: 'p', text: "He did not have anything to say to that. He could see the clipboard without going down the hall: Teddy at the counter on an April Sunday with the mask pushed up on his head, *She said she would. I wrote her down,* and then the mask coming down. Teddy had not asked how to take it down. Teddy had not asked anything." },
     { t: 'p', text: "He held the corner of the blanket so she could fold the top sheet back over it. They put the white chenille on last, between them, and smoothed it flat over the bed where the coats had lain in a row one Sunday in February, more coats than hooks. He did not say so. Neither did she." },
     { t: 'p', text: "“Now.” She came round to his side of the bed. “Our guest is here at two. You will be a good host. You will carry the bag up and set it inside the door and come out again. You will not hover. And you will learn to do this properly, because Connor is the only one of you who ever listened.” She took the loose end of the sheet at the foot, lifted it into a triangle, laid it on the mattress, tucked the hanging part tight under, and let the triangle down over it, flat, a clean forty-five degrees. “Hospital corners. Your turn.”" },
     { t: 'p', text: "He did the other one. It was not as good as hers. She looked at it, and did not redo it, which in that house was a kind of grade." },

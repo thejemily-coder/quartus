@@ -2,7 +2,7 @@
 // Mon Jun 28, 2010, 6:25 PM. The Reyes side door, Noblesville. She goes in at seven. About forty-four hours after Madison; her next night is July.
 // m11 s5e04m11_river (place | school | order) -> s5HannahToldImmy. VERBATIM: "Okay. River girl." (built on May 31's "Speedway girl."; Wes does not remark).
 // She looks at him for the length of a pulse check, picks up her bag and goes to work. That is the scene.
-// PROVISIONAL E3 READS: none.
+// E3 READS: none.
 // Flags: s5HannahToldImmy, s5HannahRiverGirl.
 // NEVER: a night; a third question about anything; a grade; a joke about staffing (spent Jun 9); a name; Caroline; Piper.
 PART('river_girl', {

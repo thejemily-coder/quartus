@@ -1,9 +1,11 @@
-# S5E04 "THE FOURTH": BEAT SHEET (SEALED) — PRELIMINARY
+# S5E04 "THE FOURTH": BEAT SHEET (SEALED) — FINAL PATH
 
 **SEALED. Never shown to the user. Writers, showrunner, auditors and the continuity editor only.**
 Covers Mon Jun 14 – Mon Jul 5, 2010 (cold open Thu Jun 17; road stinger Tue Jul 6, 6:50 AM). Format follows `s5e03_beats.md`.
 
-**PRELIMINARY RUN (DECISIONS "PROCESS: PRE-AUDIT DRAFTING").** The player has NOT played S5E03. Canon runs through E2 (`save_after_s5e02.md`). E3 is written here on a **PROVISIONAL PATH = the first-listed option of every S5E03 choice** (the same path the S5E03 ledger block logged). It is written plainly, with no hedging. Every place E4 leans on an E3 choice or stat is in **§1.5 PROVISIONAL E3 READS**; writers keep each one in ONE identifiable paragraph or if-block. The audit-and-fix run swaps in `save_after_s5e03.md` and the user's answers to §13.
+**FINAL PATH (revised after the player played S5E03; canon `save_after_s5e03.md`).** The paragraph below records how the sheet was first drafted; §1.5 now carries the REAL E3 value per row, and §13 records the user's answers.
+
+*Original note:* **PRELIMINARY RUN (DECISIONS "PROCESS: PRE-AUDIT DRAFTING").** The player has NOT played S5E03. Canon runs through E2 (`save_after_s5e02.md`). E3 is written here on a **PROVISIONAL PATH = the first-listed option of every S5E03 choice** (the same path the S5E03 ledger block logged). It is written plainly, with no hedging. Every place E4 leans on an E3 choice or stat is in **§1.5 PROVISIONAL E3 READS**; writers keep each one in ONE identifiable paragraph or if-block. The audit-and-fix run swaps in `save_after_s5e03.md` and the user's answers to §13.
 
 **TITLE CHECK: PASS.** `season5_shape_PUBLIC.md` lists E4 as "The Fourth" (Jun 14-Jul 5; worlds "A crew radio, a Father's Day table, a river town, the Kincaids' lawn and roof"; one-liner "A birthday, a new phone, a river town, and fireworks over a cul-de-sac."). The S5E03 end card reads `Next: “The Fourth.”`. The bible's §7.4 title is the same. No sealed working title is used anywhere a player can see. End card for E4: `END OF EPISODE FOUR.` / `Next: “High Water.”`
 
@@ -54,9 +56,11 @@ Covers Mon Jun 14 – Mon Jul 5, 2010 (cold open Thu Jun 17; road stinger Tue Ju
 
 **Canon through E2 (`save_after_s5e02.md`):** `s5FsChoice` = delete; `s5NoNames` set; Hannah told straight off (May 31, "Speedway girl."; "Names make me fair"); Piper told "In order. Plain."; `s5TeddySlide` 2; Connor told "She's with somebody. She said she wants it anyway."
 
-**PROVISIONAL E3 (first-listed options; §1.5 lists every read):** the scream answered with silence; Immy argued with; Ruth Ann told "I'm nervous."; he walked Nora up the steps and showed her the step; asked plainly; "It's yours."; asked "What else did she say?" and then gave Nora his own account; went up to Connor's apartment; told Hannah "north" before; "Call the next one. I'll pick up."; notes on Lincoln's notes; ruled on slide three ("Responsibility's proven. Cost is still a problem."); *one.*; color straight; *speedway. last night. telling you monday, in order.*; packed the tie only; told Rhett the truth; took her hand in the surge; paid for the hat; *120.* answered with a number; looked where she looked on West 18th; on his feet at the equalizer; "a couple of girls" said to Reid's face, easily; "I know."; Dani's text answered worth a dime; the voicemail played twice and not answered.
+**REAL E3 (`save_after_s5e03.md`):** the scream: "I heard nothing."; lanyard: the photo; Immy argued with; Ruth Ann told "I'm nervous."; Nora let go up to Connor's apartment (photograph and an opinion; Wes at the curb); walked Nora up and showed her the step; asked by telling her why; "It's yours."; did not ask for more, told Nora what he did (`s5WesKelseyTold`); told Hannah "north" before; "Call the next one. I'll pick up."; argued point three; ruled on slide three; *counted.*; terrible color man on purpose; *rule: speedway, last night. monday in person.*; packed the tie and Nora's CD; told Rhett the truth; took her hand in the surge; paid for the hat; *120. beverly's half an hour from here.* ("next time carmel"); looked at her, not the building; gave her the tie mid-match; "a couple of girls" to Reid's face; "Caroline." on the rocks; Dani sent a photo of the bus; the voicemail answered with one word: *thursday.*
 
-**Stats in (assumed; canon E2 plus E3 provisional maxima):** calls 108. caroline bond 32 / trust 30 / tension 30 / jealous 24. wes.want 21, belief 4, temper 4, exposure 21. hannah.bond 23. piper.spark 12, closer 2. immy.spark 1. fatherSon 21. nora.trust 18. isaiah 17. tack 23. lincoln 24. sully 24. colin 17. teo 14. owen.trust 14. dani.bond 14 (anger 14). ruthann.bond 22. whitney.interest 13. reid.radar 8. Touches 24; hugs 3; late walks 4; her S5 "Wes" 19; his S5 "Caroline" 3. `s5HannahNights` 2, `s5PiperNights` 2, `s5PiperCalls` 1, `s5Visits` 1, `s5TeddySlide` 3, `s5WhitneyTexts` 1, `s5ImmyNights` unset (0).
+*Superseded draft line:* **PROVISIONAL E3 (first-listed options):** the scream answered with silence; Immy argued with; Ruth Ann told "I'm nervous."; he walked Nora up the steps and showed her the step; asked plainly; "It's yours."; asked "What else did she say?" and then gave Nora his own account; went up to Connor's apartment; told Hannah "north" before; "Call the next one. I'll pick up."; notes on Lincoln's notes; ruled on slide three ("Responsibility's proven. Cost is still a problem."); *one.*; color straight; *speedway. last night. telling you monday, in order.*; packed the tie only; told Rhett the truth; took her hand in the surge; paid for the hat; *120.* answered with a number; looked where she looked on West 18th; on his feet at the equalizer; "a couple of girls" said to Reid's face, easily; "I know."; Dani's text answered worth a dime; the voicemail played twice and not answered.
+
+**Stats in (REAL, save_after_s5e03; the draft's assumed values held except dani.bond 15 and his S5 "Caroline" 4):** calls 108. caroline bond 32 / trust 30 / tension 30 / jealous 24. wes.want 21, belief 4, temper 4, exposure 21. hannah.bond 23. piper.spark 12, closer 2. immy.spark 1. fatherSon 21. nora.trust 18. isaiah 17. tack 23. lincoln 24. sully 24. colin 17. teo 14. owen.trust 14. dani.bond 15 (anger 14). ruthann.bond 22. whitney.interest 13. reid.radar 8. Touches 24; hugs 3; late walks 4; her S5 "Wes" 19; his S5 "Caroline" 4 (5 after the roof read; 6 if c11 is "Caroline."). `s5HannahNights` 2, `s5PiperNights` 2, `s5PiperCalls` 1, `s5Visits` 1, `s5TeddySlide` 3, `s5WhitneyTexts` 1, `s5ImmyNights` unset (0).
 
 ---
 
@@ -68,7 +72,7 @@ era:{phone:'iphone3gs', social:'fb2010'},
 start:'cold_open'
 ```
 
-**PREVIOUSLY (8 lines, spoiler-free, mostly E3; PROVISIONAL: lines 2, 4 and 6 follow the first-listed E3 options and are rechecked against the real save):**
+**PREVIOUSLY (8 lines, spoiler-free, mostly E3; FINAL: the header carries the real-path versions: line 2 "told her why you wanted it told", line 5 adds the tie on the bar in the fortieth minute, line 6 "You said her name.", line 8 adds "You sent back one word: *thursday.*"):**
 1. June. Wes ties steel in Noblesville from seven to three-thirty, and the telephone rings at ten to midnight.
 2. He drove his sister to Bloomington and asked her again. Nora said yes. "But you don't tell it. I'll tell it myself."
 3. Hannah on Monday, Speedway on Tuesday, and a text before work on Wednesday, because that is the rule.
@@ -100,12 +104,12 @@ S5 caps: caroline bond/trust/tension 35; jealous 30; lincoln/tack/sully/exposure
 | tack | 23 | 24 | sunday_wire +1 |
 | lincoln | 24 | 25 | sunday_wire +1 |
 | sully | 24 | 25 | donovan +1 (two options of m8) |
-| dani.bond | 14 | 15 | main_street +1 (one option of m13) |
+| dani.bond | 15 | 16 | main_street +1 (one option of m13) |
 | whitney.interest | 13 | 14 | last_of_june +1 |
 | reid.radar | 8 | 8 | HELD |
 | exposure | 21 | 21 | none |
 | touches / hugs / late walks | 24 / 3 / 4 | 32 / 3 / 4 | itemized in low_things, two_on_the_roof |
-| her "Wes" / his "Caroline" | 19 / 3 | about 27 / 4 | "Caroline" +1 on one option of c11 |
+| her "Wes" / his "Caroline" | 19 / 4 | about 27 / 5-6 | roof read +1 (row 2, she asks for it); +1 more on c11's "Caroline." |
 
 ---
 
@@ -119,35 +123,35 @@ S5 caps: caroline bond/trust/tension 35; jealous 30; lincoln/tack/sully/exposure
 - **THE KINCAIDS ASK** bends §7.4: Ellen's reading of the bill (exterior), her one dry line, and her Kelsey ask are new E4 beats. The Kelsey ask takes bible major 9's slot; "how he tells Hannah about Immy" becomes a minor.
 - **Whitney** flares once (Tue Jun 29), by text, four days before the visit. It is teasing and nothing else.
 
-## §1.5 PROVISIONAL E3 READS (swap table for the audit-and-fix run)
+## §1.5 E3 READS (FINAL: real values from save_after_s5e03.md)
 
 Each row is one paragraph or one `if` block in the named scene. "No read" rows are listed so the auditor can confirm nothing leaks.
 
-| # | E3 flag / stat | Provisional reading used | E4 scene and beat | Under each other option |
+| # | E3 flag / stat | REAL E3 value (canon) and the E4 text on it | E4 scene and beat (as first drafted on the provisional value) | Under each other option |
 |---|---|---|---|---|
-| 1 | `s5e3First` (c13, voicemail) | **again**: played twice, not answered | cold_open, her first line after hello: "You did not answer the recording. I took that for obedience." | *save*: "You saved it. Mr. Strand would say filed." / *text*: "You sent one word. It was the right one." |
-| 2 | `s5e3After` (c12) | **know** ("I know.") | two_on_the_roof, one line of hers before the pulse: "You said you knew. On the rocks. I should like you to know it again." | *still* (said nothing): "You said nothing, on the rocks. You may say nothing again." / *caroline*: she asks for her name the way he said it there; his "Caroline" counter is 4 in, 5 out |
-| 3 | `s5e3Surge` (c8 ★) | **hand** | two_on_the_roof, one clause when her hand finds his: the hand he went and got on Washington Street | *arm*: the arm she took / *let*: the hand that let go and was found again |
-| 4 | `s5e3Rounds` (c11 ★) | **reid** (easily, to his face) | NO READ in E4. Reid does not raise it. jealous 24 on every option | none |
-| 5 | `s5e3Building` (c9) | **look** | main_street, one interior clause as she walks off with the card: he had looked where she looked once, and learned nothing | *her*: he had looked at her instead / greyed option cannot be taken |
-| 6 | `s5e3Cheer` (c10) | **feet** | donovan, one clause: the second time in eleven days he was on his feet for it | *sit*: this time he does not stay sitting / *tie*: no clause |
-| 7 | `s5e3Step` (c1) | **show** (he stood on the step with her) | hamilton_county, Nora's one line about her print: "You were standing next to me. You still don't get to see it." | *walk*, *car*: "You weren't even up there. You don't get to see it." |
-| 8 | `s5e3Ask` (c2 ★), `s5e3Hers` (c3) | **plain**; "It's yours." | NO READ. Nora's yes and its condition are fixed on every option. Nobody mentions the ask in E4 | none |
-| 9 | `s5e3KelseyAsk` (c4), `s5WesKelseyTold` | **ask**, then he gave Nora his account | bed_corners, one sentence: he has said this once already this month, to Nora, in the car | *told*: same sentence / *touch*: if `s5WesKelseyTold` is unset on that road, the sentence is cut and Ellen is the first Kincaid to hear it from him |
-| 10 | `s5ConnorColumbus` (m5) | **up** (saw the apartment) | fathers_day, Kincaid breakfast, one Connor line about the mattress | *curb*, *nora*: Connor describes it to him instead |
-| 11 | `s5PiperCalls` reply (m6) | **next** ("Call the next one. I'll pick up.") | june_story coda, her opener: "You picked up. That's a contract." | *calling*: "Still missing my calling. Still working on it." / *laugh*: "Lambda. Laugh on the count." |
-| 12 | `s5e3Color`/m10 | **straight** | june_story, one line: her color man "with information" | *terrible*: "the worst color man in the Midwest" / *quiet*: "dead air" |
-| 13 | m11 `s5HannahToldPiper2` wording | ***speedway. last night. telling you monday, in order.*** | the_fourteenth, her first line: "In order. You wrote it down, so go." | *aloud*: "You said out loud. So." / *rule*: "Rule. Go." |
-| 14 | `s5e3NorthWhen` (c5) | **before** | NO READ. Her one Chicago question is new on every road | none |
-| 15 | m9 number | ***one.*** | NO READ. Tuesday's number text does not quote Jun 8's | none |
-| 16 | m7 Lincoln | **notes** on his notes | sunday_wire, one Lincoln line ("You annotated me in June. I have kept the annotations.") | *argue*: "You contested point three. It stands." / *tenth*: "You inspected my building. It is still flat." |
-| 17 | m8 slide three | **rule** ("Split decision. Part two goes back to committee.") | twelve, slide four's first bullet answers the committee | *defer*: it answers Mom / *four*: he hands Wes the slide "in writing, as requested" |
-| 18 | `s5RedHat` (m12) | **his** (he paid ten dollars) | twelve, one clause when Teddy asks for the hat | *hers*: "She bought it." "Who's she." / *split*: "It's half mine." |
-| 19 | m13 Sully; sully 24 | **number** | donovan, *130.* thread shape (numbers both ways) | *beverly*, *monday*: sully in is 24 or 23; the reply rhythm line changes |
-| 20 | m14 Dani; dani.bond 14 | **dime** | main_street (Monday night), her Fourth text's first words | *photo*: dani.bond 15 in; she asks for another picture / *later*: she bills him for the delay |
-| 21 | m3 Immy; immy.spark 1 | **argue** | river_house, her first line on the porch resumes the argument he lost | *concede*: "You folded in June. Unfold." / *notbored*: "Still not bored?" |
-| 22 | m1 scream, m2 lanyard, m4 Ruth Ann, c6 pack, c7 Rhett | first-listed | NO READ in E4 (Ruth Ann and Rhett are off the page; the nine ties and the scream are not mentioned) | none |
-| 23 | Stats | bond 32, trust 30, tension 30, jealous 24, want 21, nora.trust 18, fatherSon 21 | every E4 register threshold is cleared on every E3 road (nora.trust ≥ 17, fatherSon 21) | recompute §0.1 "In" column only |
+| 1 | `s5e3First` (c13, voicemail) | **text** (one word: *thursday.*): "You sent me one word on Sunday, and you put a full stop after it. It is Thursday." The breath-on-the-recording beat is on `again` only | cold_open, her first line after hello: "You did not answer the recording. I took that for obedience." | *save*: "You saved it. Mr. Strand would say filed." / *text*: "You sent one word. It was the right one." |
+| 2 | `s5e3After` (c12) | **caroline**: she lifts the Montrose embargo ("Say it. As you said it there."), he says "Caroline.", "I have that one counted. Now I am going to show you what it does."; counter 4 in, 5 after; c11's "Caroline." knows it is the second | two_on_the_roof, one line of hers before the pulse: "You said you knew. On the rocks. I should like you to know it again." | *still* (said nothing): "You said nothing, on the rocks. You may say nothing again." / *caroline*: she asks for her name the way he said it there; his "Caroline" counter is 4 in, 5 out |
+| 3 | `s5e3Surge` (c8 ★) | **hand** (matches): rewritten so it does not echo Montrose: he went down her arm and got her hand on Washington Street; she has come and got his the same way | two_on_the_roof, one clause when her hand finds his: the hand he went and got on Washington Street | *arm*: the arm she took / *let*: the hand that let go and was found again |
+| 4 | `s5e3Rounds` (c11 ★) | **reid** (matches) | NO READ in E4. Reid does not raise it. jealous 24 on every option | none |
+| 5 | `s5e3Building` (c9) | **her**: he looked at her, not the building, on West 18th | main_street, one interior clause as she walks off with the card: he had looked where she looked once, and learned nothing | *her*: he had looked at her instead / greyed option cannot be taken |
+| 6 | `s5e3Cheer` (c10) | **tie**: no clause in donovan | donovan, one clause: the second time in eleven days he was on his feet for it | *sit*: this time he does not stay sitting / *tie*: no clause |
+| 7 | `s5e3Step` (c1) | **show** (matches) | hamilton_county, Nora's one line about her print: "You were standing next to me. You still don't get to see it." | *walk*, *car*: "You weren't even up there. You don't get to see it." |
+| 8 | `s5e3Ask` (c2 ★), `s5e3Hers` (c3) | **why**; "It's yours." (no read) | NO READ. Nora's yes and its condition are fixed on every option. Nobody mentions the ask in E4 | none |
+| 9 | `s5e3KelseyAsk` (c4), `s5WesKelseyTold` | **told** (`s5WesKelseyTold` true): "once already this summer, to Nora, at the wheel on 37, unasked" | bed_corners, one sentence: he has said this once already this month, to Nora, in the car | *told*: same sentence / *touch*: if `s5WesKelseyTold` is unset on that road, the sentence is cut and Ellen is the first Kincaid to hear it from him |
+| 10 | `s5ConnorColumbus` (m5) | **nora**: Connor describes it (the mustard, two rooms, lamp, window, hospital corners); Nora's photograph unseen by both brothers | fathers_day, Kincaid breakfast, one Connor line about the mattress | *curb*, *nora*: Connor describes it to him instead |
+| 11 | `s5PiperCalls` reply (m6) | **next** (matches): "You picked up. That's a contract. Binding." | june_story coda, her opener: "You picked up. That's a contract." | *calling*: "Still missing my calling. Still working on it." / *laugh*: "Lambda. Laugh on the count." |
+| 12 | `s5e3Color`/m10 | **terrible**: "The worst color man in the Midwest… a voice from the bottom of a well… Who got to you?" | june_story, one line: her color man "with information" | *terrible*: "the worst color man in the Midwest" / *quiet*: "dead air" |
+| 13 | m11 `s5HannahToldPiper2` wording | **rule**: "Rule. Monday in person. It's Monday. Go." | the_fourteenth, her first line: "In order. You wrote it down, so go." | *aloud*: "You said out loud. So." / *rule*: "Rule. Go." |
+| 14 | `s5e3NorthWhen` (c5) | **before** (matches) | NO READ. Her one Chicago question is new on every road | none |
+| 15 | m9 number | ***counted.*** (no read; one_question's m7 "short. counted." option notes it is the second time) | NO READ. Tuesday's number text does not quote Jun 8's | none |
+| 16 | m7 Lincoln | **argue**: the point-three objection "stands, beside it, in full, with your name" | sunday_wire, one Lincoln line ("You annotated me in June. I have kept the annotations.") | *argue*: "You contested point three. It stands." / *tenth*: "You inspected my building. It is still flat." |
+| 17 | m8 slide three | **rule** (matches): the committee was Teddy's; the signature Wes's | twelve, slide four's first bullet answers the committee | *defer*: it answers Mom / *four*: he hands Wes the slide "in writing, as requested" |
+| 18 | `s5RedHat` (m12) | **his** (matches): "on a curb in Chicago"; hat on the hook by the back door | twelve, one clause when Teddy asks for the hat | *hers*: "She bought it." "Who's she." / *split*: "It's half mine." |
+| 19 | m13 Sully; sully 24 | **beverly** (sully 24): since "next time carmel" the thread carries a few more words; *130.* bare this morning | donovan, *130.* thread shape (numbers both ways) | *beverly*, *monday*: sully in is 24 or 23; the reply rhythm line changes |
+| 20 | m14 Dani; dani.bond 14 | **photo** (dani.bond 15): her Fourth text asks for another picture; "2 quarters this summer" on the pie photo | main_street (Monday night), her Fourth text's first words | *photo*: dani.bond 15 in; she asks for another picture / *later*: she bills him for the delay |
+| 21 | m3 Immy; immy.spark 1 | **argue** (matches): "custody arrangement" verified as his exact line | river_house, her first line on the porch resumes the argument he lost | *concede*: "You folded in June. Unfold." / *notbored*: "Still not bored?" |
+| 22 | m1 scream, m2 lanyard, m4 Ruth Ann, c6 pack, c7 Rhett | REAL: m1 "I heard nothing.", m2 photo, m4 nervous, c6 cd (the tie went regardless), c7 truth; still no read | NO READ in E4 (Ruth Ann and Rhett are off the page; the nine ties and the scream are not mentioned) | none |
+| 23 | Stats | REAL: bond 32, trust 30, tension 30, jealous 24, want 21, nora.trust 18, fatherSon 21, hannah 23, piper 12/2, immy 1, dani 15, sully 24, lincoln 24, isaiah 17 (all verified) | every E4 register threshold is cleared on every E3 road (nora.trust ≥ 17, fatherSon 21) | recompute §0.1 "In" column only |
 
 ---
 
@@ -856,4 +860,12 @@ These are the user's to decide. Each lists the option ASSUMED in this preliminar
 - (c) One question, and he has to answer it.
 - Scenes: `main_street` (Monday night).
 
-*End of sheet. SEALED. PRELIMINARY: to be audited against `save_after_s5e03.md` and the answers to §13.*
+### §13 ANSWERS AND AUDIT-RUN DIRECTIONS (DECISIONS "S5E04 QUESTIONS" and "S5E04 AUDIT-RUN QUESTIONS"; binding)
+- **Q1 (a)** Fri Jul 2, Maggie's room; the whole of it short of a name. **Q3 (a)** the one dry line Jun 21. **Q4 (a)** Jim's Kelsey question is E5. **Q5 (a)**. **Q6 (a)** Jim asks after her father, nothing of money. **Q7 (a)** only Nora and her camera; Jim looks at the sky.
+- **Q2 (a) + addendum:** the bill is behind it. In the Sat Jun 19 exterior (`make_it_up`, where the bill is read; `update` keeps only the dry line) Ellen also finds Hannah's number (*HANNAH R.* on her own list inside the cabinet door): five entries in six pages, four of them Mondays, none over six minutes, against pages of the 847. Exterior only; nothing said. In `bed_corners` his true "No. / It wasn't Hannah." matches what she has counted. Ellen never mentions the bill to Wes.
+- **Q8 (c), CHANGED:** `main_street`, Mon Jul 5, driveway after the Saab: Ellen asks "How long?" He answers: "Since the fire escape." The Zeta house, move-in night, the steel stair, ten forty-six, the wax jacket, two hours (checked against s1e01). She does not ask what the fire escape is; "Bring the chairs in off the lawn." No feeling named; nothing about the telephone or the bill. Supersedes this scene's "NEVER: Ellen saying anything about the weekend". Hand-off to E5 carries it.
+- **THE TIE:** Caroline wears the failed tie all weekend, hooked through the band of her small gold watch on the left wrist, unexplained. Two beats only: arrival (`hamilton_county`, he sees it when her cuff rides back; Jim shakes her right hand) and the roof (the wire across his knuckles). Nobody remarks; no dialogue.
+- **"A couple of girls":** Caroline never touches it in E4. **Nora:** quietly allied with Caroline; behaviour only; her one remark is about the photograph. **Immy night 1:** the argument continues into bed; fun, competitive, explicit.
+- **Length:** canon path at or under ~36.8k; new material paid for by cuts inside existing scenes.
+
+*End of sheet. SEALED. FINAL PATH (revised to save_after_s5e03.md and the §13 answers).*

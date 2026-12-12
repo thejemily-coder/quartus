@@ -28,7 +28,6 @@ PART('holding_it', {
     { t: 'p', text: "“It says you *can’t,* bro.” Reid was outdoors somewhere with a lawn mower going two yards over and a great deal of Lake Michigan breeze in the microphone. “I just tried you on the video. It thinks about it for a second, like it’s really going to try, and then it says *Wes Kincaid is not available for FaceTime.* Like you’re in a meeting. Get with it.”" },
     { t: 'p', text: "“I’m under a hood.”" },
     { t: 'p', text: "“You’d be under a hood *on my phone.* That’s the point. Listen, it’s unbelievable. You hold it up, and there’s the guy, the whole guy, live, and there’s you in a little box in the corner, like a rearview mirror. I keep looking at the rearview mirror. I look terrible in it. I’ve got a sunburn I can see from both sides now.”" },
-    { t: 'p', text: "Wes leaned on the fender. It was easy to listen to Reid. It always had been, and it did not get easier to say so to himself." },
     { t: 'p', text: "“Okay, but here’s the thing. Here’s my weekend. I have dropped two calls since Friday, and both times I was just standing there, holding it, like a person holds a phone. And then they put it in the paper, somebody emailed Steve Jobs about it, and Jobs wrote him back, and you know what he said? Just avoid holding it that way.” A pause, for the room he was not in. “So it turns out I’m holding it wrong, Brother K. My whole life. Twenty-some years of holding things wrong and now I have it in writing from Apple.”" },
     { t: 'p', text: "He laughed at it, the big cracked one, pleased with himself, and the mower two yards over took it and went on." },
     { t: 'p', text: "“That’s good,” Wes said, because it was." },
@@ -36,7 +35,7 @@ PART('holding_it', {
     { t: 'p', text: "“That’s the plan.”" },
     { t: 'p', text: "“I think it’s great. I mean it. She could use a real one, man. Her house on the Fourth is a garden committee in hats and her dad explaining fireworks to people who didn’t ask. Yours is going to have, what. A grill.”" },
     { t: 'p', text: "“A grill. A cul-de-sac. My little brother.”" },
-    { t: 'p', text: "“Perfect. That’s exactly what she needs. A cul-de-sac.” He said it as a thing he was glad to know about her, and had decided was a compliment to everybody. “I’ve got the Taste with the office all week. Turkey legs in Grant Park with the Brians. One of the Brians is going to eat a turkey leg in a tie, and I’m going to get it on video, and nobody’s going to be able to watch it but me.”" },
+    { t: 'p', text: "“Perfect. That’s exactly what she needs. A cul-de-sac.” He said it as a thing he was glad to know about her, and had decided was a compliment to everybody. “I’ve got the Taste with the office all week. Turkey legs in Grant Park with the Brians.”" },
     { t: 'p', text: "He did not ask what Wes had done with his Saturday. He did not ask about anything. He had a new telephone and a joke he liked, and a mother somewhere in the house behind him whom he had not yet pointed the front camera at, and he said so." },
     { t: 'p', text: "“I’m going to go find my mom and take her picture from the wrong side. She’s going to hate it. Get the phone, Brother K. Get with it.”" },
     { t: 'p', text: "“I’ll think about it.”" },
@@ -50,7 +49,7 @@ PART('holding_it', {
     { t: 'p', text: "“Counsel. Before the notes, one item of business. The envelope goes Thursday. The first. Installment five, and a footnote, which is shorter than the last footnote, because I have learned.”" },
     { t: 'p', text: "“He’ll have the card ready.”" },
     { t: 'p', text: "“He will receive the envelope first,” said Lincoln. “Then the card. That is the order. I would not want it otherwise.”" },
-    { t: 'p', text: "Then the notes, which were on the reading and took thirty-one minutes, and were good, and which Wes heard out under the green lamp in the den with the window open and the cicadas going in the trees across the circle." }
+    { t: 'p', text: "Then the notes, which were on the reading and took thirty-one minutes, and were good, and which Wes heard out under the green lamp in the den." }
   ],
   next: 'river_girl'
 });

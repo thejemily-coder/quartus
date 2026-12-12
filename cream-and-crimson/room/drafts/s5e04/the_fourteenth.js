@@ -1,9 +1,9 @@
 // S5E04 the_fourteenth — TIER-1 (Hannah; non-sexual). Cap 700. Stamp: THREE DAYS EARLIER (the cold open is Thu Jun 17).
 // Mon Jun 14, 2010, 6:20 PM. The Reyes side door, Noblesville; the Camry nose out. A TELLING, NOT A NIGHT (she is on nights).
 // The 72-hour rule's second half: the Jun 9 text told her; this is the saying of it, standing. No name, no detail. She asks nothing about north.
-// PROVISIONAL E3 READ §1.5 #13 (ONE if-block, marked below): her first line keys to f.s5e3Told (order | aloud | rule). Provisional = order.
+// E3 READ §1.5 #13 (ONE if-block): her first line keys to f.s5e3Told (order | aloud | rule). Canon = rule ("rule: speedway, last night. monday in person.").
 // m1 s5e04m1_order (order | one | long) -> s5HannahDoor14. Her receiving word is NEW: "Countersigned." (not "logged", not "okay").
-// Callbacks used (per §4.5): "Tell them you were found." (Wes to Beto: "I was found."; no owner named); *in order* quoted back; "Monday exists." once.
+// Callbacks used (per §4.5): "Tell them you were found." (Wes to Beto: "I was found."; no owner named); his Jun 9 text quoted back (canon: "monday in person"); "Monday exists." once.
 // SPENT, not reused: logged; Speedway girl; Names make me fair; drive safe. monday after.; the knuckles to his jaw (here: the Camry's roof).
 // NEVER: sex; a kiss; who is north; Caroline's name; Piper's name; nostalgia; her brothers.
 PART('the_fourteenth', {
@@ -20,12 +20,12 @@ PART('the_fourteenth', {
     { t: 'p', text: "Beto turned that over. It appeared to satisfy him in every particular. “Doc,” he said, and got up off the cooler. That was the whole exchange, and it got about the slab by lunch." },
     { t: 'card', kind: 'time', text: "6:20 PM · Morse Reservoir" },
     { t: 'p', text: "The Camry stood in the drive with its nose out. Hannah was in the side doorway in her uniform trousers and the gray shirt, with her hair wet down her back and half a banana in her hand, eating on her feet like a horse. Her bag was on the step. She went in at seven." },
-    // PROVISIONAL E3 READ §1.5 #13 — keyed to the wording of his Wed Jun 9 text (s5e3Told). Provisional path: 'order'.
+    // E3 READ §1.5 #13 — keyed to the wording of his Wed Jun 9 text (s5e3Told). Canon: 'rule'.
     { t: 'if', cond: "f.s5e3Told === 'aloud'", then: [
       { t: 'p', text: "“You said out loud,” she said, round the banana. “So.”" }
     ], else: [
       { t: 'if', cond: "f.s5e3Told === 'rule'", then: [
-        { t: 'p', text: "“Rule,” she said, round the banana. “Go.”" }
+        { t: 'p', text: "“Rule,” she said, round the banana. “Monday in person. It’s Monday. Go.”" }
       ], else: [
         { t: 'p', text: "“In order,” she said, round the banana. “You wrote it down, so go.”" }
       ] }

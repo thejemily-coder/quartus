@@ -3,8 +3,9 @@
 // unnamed, leaving it). m9 s5e04m9_line (calls | christmas | rebar) -> s5ReidLineText. Thread "(847) 555-0142" (Reid's number is unsaved in Wes's phone).
 // Teddy is twelve (born Jun 24, 1998; first statement of his age this season). Supper his order. "California Gurls" twice over Nora's objection.
 // Isner d. Mahut, 70-68 in the fifth, over three days (M: only the final-set score printed). m10 s5e04m10_card (box | pending | iou).
-// Connor telephones from Columbus. The red hat: Teddy wants it; not given. PROVISIONAL E3 (§1.5 #18, s5RedHat) in ONE if-chain.
-// Slide four ***PART FOUR: PRECEDENT*** with the yardstick. PROVISIONAL E3 (§1.5 #17, s5e3Slide): first bullet, ONE if-chain.
+// Connor telephones from Columbus. The red hat: Teddy wants it; not given. E3 READ (§1.5 #18, s5RedHat) in ONE if-chain; canon = his (he paid the vendor ten dollars).
+// Slide four ***PART FOUR: PRECEDENT*** with the yardstick. E3 READ (§1.5 #17, s5e3Slide): first bullet, ONE if-chain;
+//   canon = rule (Mon Jun 7: "Responsibility's proven. Cost is still a problem." Wes signed it; Teddy: "Part two goes back to committee.").
 // Exhibit: Wes's laptop, Reid Halloran tagged in a photo from the line, the new phone held up. Teddy, verbatim: "A grown man in Winnetka got one
 // *the day I turned twelve.*" c3 s5e04c3_lobby (side | abstain | parents) -> s5e4Lobby; he loses on all three.
 // The ruling, one sentence each: thirteen or high school, whichever the calendar reaches first; not before. LEDGER RECONCILE: S5E01 Jim said
@@ -55,7 +56,7 @@ PART('twelve', {
     { t: 'card', kind: 'time', text: "6:00 PM · CARMEL" },
     { t: 'p', text: "Teddy was twelve." },
     { t: 'p', text: "He had been twelve since he woke up, and had informed everybody he met, including the mailman and a Henderson. Supper was his order, submitted in writing a week ago: sloppy joes, corn, and a cake in the shape of home plate, which was a pentagon, which he had pointed out to their mother was geometry. The music was his order too. Katy Perry, twice, on the kitchen radio, back to back. Nora entered an objection. Teddy overruled it. It was his birthday, and he was, for one day a year, the court." },
-    { t: 'p', text: "He had the Wimbledon box score copied out by hand on a sheet of notebook paper, which he had folded into his shirt pocket and unfolded at the table twice. The men’s match that had started on Tuesday had ended this morning. The fifth set had finished seventy games to sixty-eight. “Seventy,” Teddy said, to the table at large, the way other people said a prayer. “It took three days. It’s the best box score I have ever seen. It’s the best box score anybody’s ever seen.”" },
+    { t: 'p', text: "He had the Wimbledon box score copied out by hand on a sheet of notebook paper, folded into his shirt pocket. The men’s match that had started on Tuesday had ended this morning. The fifth set had finished seventy games to sixty-eight. “Seventy,” Teddy said, to the table at large, the way other people said a prayer. “It took three days. It’s the best box score I have ever seen. It’s the best box score anybody’s ever seen.”" },
     { t: 'p', text: "“Hm,” said their father, who had heard the end of it on the radio in the car and appeared to agree." },
     { t: 'p', text: "Teddy made a mark on his forearm with the pen from the box score." },
     { t: 'p', text: "There were cards beside his plate. Wes’s was on top, because Wes had written it on the tailgate at lunch with Garland reading over his shoulder." },
@@ -84,7 +85,7 @@ PART('twelve', {
     { t: 'p', text: "Connor called at seven from Columbus, and their mother put him on speaker in the middle of the table among the plates. “Twelve, Ted,” Connor said, from somewhere with a television on. “That’s the year I got tall. Watch the doorframes. They don’t warn you.” There was a pause, and a distant thump, and Connor said, “Sorry,” to something in Columbus, and Teddy laughed so hard he had to put his fork down." },
     { t: 'p', text: "After cake Teddy went out to the mudroom and came back and stood in the kitchen door, and did not say anything, which was how you knew he was about to. He was looking at the hook by the back door. On the hook was a red hat with an Indian head on the front, where it had hung since Wes came home from Chicago." },
     { t: 'p', text: "“That hat,” said Teddy. “It would look good on a twelve-year-old.”" },
-    // PROVISIONAL E3 (§1.5 #18: s5RedHat). ONE if-chain; swap on the real save. Teddy is not given the hat on any value.
+    // E3 READ (§1.5 #18: s5RedHat). Canon = 'his' (else-branch). Teddy is not given the hat on any value.
     { t: 'if', cond: "f.s5RedHat === 'hers'", then: [
       { t: 'p', text: "“She bought it,” Wes said. “It stays on the hook.”" },
       { t: 'p', text: "“Who’s she?”" },
@@ -95,7 +96,7 @@ PART('twelve', {
         { t: 'p', text: "“Which half?”" },
         { t: 'p', text: "“The half you can’t have.” Teddy looked at the hat a while longer, as though it could be divided along a line if someone would only find the line, and let it go." }
       ], else: [
-        { t: 'p', text: "“It’s mine,” Wes said. “I paid ten dollars for it on Michigan Avenue. It stays on the hook.”" },
+        { t: 'p', text: "“It’s mine,” Wes said. “I paid a man ten dollars for it on a curb in Chicago. It stays on the hook.”" },
         { t: 'p', text: "“You could buy another one.”" },
         { t: 'p', text: "“Not here.” Teddy looked at the hat a while longer, the way he looked at a pitch that had been called a strike and was not one, and let it go." }
       ] }
@@ -103,7 +104,7 @@ PART('twelve', {
     { t: 'p', text: "He let it go because he had a bigger case. The board in the front hall had said so since Monday, in orange, underlined twice with a ruler: ***THURS. PART FOUR: PRECEDENT. ATTENDANCE MANDATORY. (BIRTHDAY.)***" },
     { t: 'p', text: "They attended. Nora ran her laptop to the big television in the den without being asked. Teddy had the yardstick from Menards and a fresh handout for each chair. He was in his birthday shirt. He clicked." },
     { t: 'p', text: "***PART FOUR: PRECEDENT.***" },
-    // PROVISIONAL E3 (§1.5 #17: s5e3Slide). Slide four's first bullet answers what slide three's ruling left open. ONE if-chain; swap on the real save.
+    // E3 READ (§1.5 #17: s5e3Slide). Slide four's first bullet answers what slide three's ruling left open. Canon = 'rule' (else-branch).
     { t: 'if', cond: "f.s5e3Slide === 'defer'", then: [
       { t: 'p', text: "The first bullet said ***1. TO THE COURT OF APPEALS (MOM): THIS IS AN APPEAL.*** Teddy tapped it with the yardstick and looked at the doorway, where their mother stood with a dish towel, as she had stood two weeks ago when appeals were closed." },
       { t: 'p', text: "“So it is,” said their mother. She did not leave this time. She leaned on the frame." }
@@ -111,7 +112,7 @@ PART('twelve', {
       { t: 'if', cond: "f.s5e3Slide === 'four'", then: [
         { t: 'p', text: "Before he clicked again he crossed the den and put a printed copy of the slide into Wes’s hands, stapled, warm. “In writing,” Teddy said, “as requested.” The first bullet said ***1. THIS SLIDE WAS PROVIDED IN ADVANCE (SEE W.K.).*** Wes had asked for it. He had it. He felt the weight of having asked." }
       ], else: [
-        { t: 'p', text: "The first bullet said ***1. RETURNED FROM COMMITTEE: COST. THE NEW ONE CAME OUT TODAY. THE OLD ONES ARE CHEAPER TODAY. THE COMMITTEE CAN CHECK.*** Teddy tapped it with the yardstick and looked at Wes, who had invented the committee two weeks ago on the back of a handout and signed it. “That answers the committee,” Teddy said." }
+        { t: 'p', text: "The first bullet said ***1. RETURNED FROM COMMITTEE: COST. THE NEW ONE CAME OUT TODAY. THE OLD ONES ARE CHEAPER TODAY. THE COMMITTEE CAN CHECK.*** Teddy tapped it with the yardstick and looked at Wes, whose signature was on the back of a handout from the seventh, under *COST IS STILL A PROBLEM,* in pencil. The committee had been Teddy’s idea. The signature was Wes’s. “That answers the committee,” Teddy said." }
       ] }
     ] },
     { t: 'p', text: "Then he clicked, and the den filled with Reid Halloran." },

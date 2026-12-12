@@ -55,7 +55,6 @@ PART('the_post', {
     { t: 'p', text: "“Pohl is August. I have two hundred and forty words. I dislike forty more of them than I did on the sixth, which I count as progress, since they are new ones. There is a sentence about the student fee that may be true and is certainly dull. I shall have to decide which matters more.”" },
     { t: 'p', text: "“True.”" },
     { t: 'p', text: "“You would say that. You tie steel.” Paper: the heavier page, the ribbon. “The planner has Saturday the third in ink. I have never written anything in that planner in ink that was not a funeral.”" },
-    { t: 'p', text: "The Hendersons’ sprinkler came round and hit the fence and went away." },
     { t: 'p', text: "“What does one bring,” said Caroline, “to a mother? In Lake Forest one sends flowers ahead, and the flowers arrive before one does and are the guest. I do not think that is how it is done in Hamilton County.”" },
     { t: 'p', text: "“You can’t come empty-handed,” he said. “And whatever you bring, she’ll say you shouldn’t have.”" },
     { t: 'p', text: "“That is not an answer. That is the whole of the Midwest in a sentence.”" },

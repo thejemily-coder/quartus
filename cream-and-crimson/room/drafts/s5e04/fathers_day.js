@@ -5,7 +5,8 @@
 // Connor's first weekend home from Columbus (F-150, Purdue flag). Teddy's card with the Hm tally. Denny's call at eight, the garage door down
 // (beat sheet said "as he does every Father's Day": NOT used, Denny was estranged until Dec 2009; the page says only that he called).
 // Wes's present: a tin of mink oil, sticker on, seal unbroken, no card (answers Jim's May 21 tin; nobody says so). "Hm." Teddy marks it.
-// PROVISIONAL E3 READ §1.5 #10 (ONE if-block, marked): f.s5ConnorColumbus (up | curb | nora). Provisional = up.
+// E3 READ §1.5 #10 (ONE if-block): f.s5ConnorColumbus (up | curb | nora). Canon = nora (Wes stayed on the curb; Nora went up, shot four
+//   frames, came down with one photograph and an opinion: a refrigerator with only a mustard in it, "like it's in a museum").
 // Isaiah: "Step and a river." held; the map gets "Rocks." He asks nothing more. The vasovagal MANAGED: he sits before it gets him; Yvette
 // moves the water and the pickle dish six inches with her eyes shut; nobody stops praying. "You sat." / "Yes, sir." / "That's the whole skill."
 // Reggie (ledger: Reginald, "Wesley", the 8 for twenty years; cut 1986, which Isaiah knows and Reggie believes he does not: NOT touched).
@@ -22,12 +23,12 @@ PART('fathers_day', {
   heat: 0,
   blocks: [
     { t: 'p', text: "Connor’s F-150 was in the drive at eight with the Purdue flag still on its antenna and the bugs of I-65 on the windshield. It was his first weekend home from Columbus. He was folded over a bowl of cereal at the kitchen table, and he had already said “Sorry” to the pantry door." },
-    // PROVISIONAL E3 (§1.5 #10): f.s5ConnorColumbus. Provisional = 'up'.
+    // E3 READ (§1.5 #10): f.s5ConnorColumbus. Canon = 'nora'.
     { t: 'if', cond: "f.s5ConnorColumbus === 'up'", then: [
       { t: 'p', text: "“Mattress is still on the floor,” he told Wes, before Wes had asked anything. “I’ve decided it’s a design. You saw it. You’re my witness.” Wes had seen it: hospital corners, which were their father’s. He said he would testify." }
     ], else: [
       { t: 'if', cond: "f.s5ConnorColumbus === 'nora'", then: [
-        { t: 'p', text: "“Nora told you about the mustard,” Connor said. “It’s not a museum. It’s a refrigerator. She left out the mattress. It’s on the floor. Hospital corners.” He ate. “I’ve decided it’s a design.”" }
+        { t: 'p', text: "“It’s not a museum,” Connor said, before Wes had asked anything. “It’s a refrigerator. There’s a mustard in it because a mustard is what I’ve bought so far.” Wes had only seen the curb, so he got the rest across the toaster: two rooms, a drafting lamp clamped to a card table, a window that looked at another window, a mattress on the floor. “Hospital corners,” Connor said. Wes did not need to see them to know whose they were. “I’ve decided it’s a design.” Somewhere upstairs there was a photograph of the whole thing that neither of them had been shown." }
       ], else: [
         { t: 'p', text: "Since Wes had only seen the curb, Connor described the apartment to him across the toaster: two rooms, a drafting lamp clamped to a card table, a window that looked at another window, a mattress on the floor with hospital corners. “I’ve decided it’s a design,” he said." }
       ] }
@@ -42,13 +43,13 @@ PART('fathers_day', {
     { t: 'p', text: "“Hm,” he said." },
     { t: 'p', text: "Teddy uncapped the orange marker and made a mark on his own forearm without looking up, which was how you knew it counted." },
     { t: 'card', kind: 'location', text: "Indianapolis · the Greyhound, Illinois Street · 11:40 AM" },
-    { t: 'p', text: "Isaiah came down off the Bloomington bus with a garment bag over his shoulder and his church shoes in a grocery sack. He had been at Banneker all week, nine to three, and under his own rebounds at the SRSC at five-fifteen every morning before that, and he looked like a man who had spent five days explaining fractions to people who had not asked." },
+    { t: 'p', text: "Isaiah came down off the Bloomington bus with a garment bag over his shoulder and his church shoes in a grocery sack. He had been at Banneker all week, nine to three, and he looked like a man who had spent five days explaining fractions to people who had not asked." },
     { t: 'p', text: "“Booker.”" },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "They were out on Washington Street before he said anything else. Then, to the windshield: “I got a step and a river. Anything new on the map?”" },
     { t: 'p', text: "Wes drove a block on it. “Rocks.”" },
     { t: 'p', text: "Isaiah nodded slowly, as if rocks were a reasonable thing for a map to have acquired in June, and asked nothing more. He told Wes instead about a girl at Banneker who had found a third of nine with a box of crayons and then refused, on principle, to say how." },
-    { t: 'p', text: "“Ten years old. Arms folded. ‘I did it, Mr. Booker. That’s the part you grade.’” He looked out at the east side going by, the tire shops and the churches in old storefronts and a man selling peaches off a tailgate. “I couldn’t argue with her. I wrote it on the board. Now I got thirty kids who won’t show work, and they all cite her.”" },
+    { t: 'p', text: "“Ten years old. Arms folded. ‘I did it, Mr. Booker. That’s the part you grade.’” “I couldn’t argue with her. I wrote it on the board. Now I got thirty kids who won’t show work, and they all cite her.”" },
     { t: 'card', kind: 'location', text: "Warren Township · the Bookers’ dining room" },
     { t: 'p', text: "The dining room was warm in the way of rooms where the oven has been on since six. Deacon Reginald Booker stood at the head of the table in a white shirt with the folds still in it from the package, a man who had driven the 8 down Washington Street for twenty years and had the shoulders of every one of them. Mrs. Booker stood at the foot. There was an aunt in a hat she had not taken off, and Imani, and Joy, who was watching Wes as if he might be on a test. The table had a ham on it, and greens, and macaroni in a pan the size of a window, and a relish tray with a cut-glass pickle dish in the middle that had plainly been somebody’s grandmother’s." },
     { t: 'p', text: "The grace was said standing, and it was long. Reggie thanked God for the food and for the hands, and then went out from the table by stages, like a route: the farmers, the men at the plant, the women who drove the 19, the doctors." },
@@ -58,7 +59,7 @@ PART('fathers_day', {
     { t: 'p', text: "“You sat.”" },
     { t: 'p', text: "“Yes, sir.”" },
     { t: 'p', text: "“That’s the whole skill.” And he put the end piece on Isaiah’s plate, which was, Wes understood from the aunt’s face, *the* piece." },
-    { t: 'p', text: "Dinner went the way of a table that has done this before. The aunt wanted to know where Wes went to church and accepted the answer provisionally. Joy asked him what seven times eight was, very fast, and when he said fifty-six she looked at her brother as if Isaiah had coached him. Reggie asked what he did all summer, and Wes said he tied rebar on a slab in Noblesville." },
+    { t: 'p', text: "Dinner went the way of a table that has done this before. Joy asked him what seven times eight was, very fast, and when he said fifty-six she looked at her brother as if Isaiah had coached him. Reggie asked what he did all summer, and Wes said he tied rebar on a slab in Noblesville." },
     { t: 'p', text: "“Steel,” said Reggie, and seemed pleased. “Steel’s honest. It’s there or it ain’t. You can’t talk steel into a building.” He pointed his knife at Isaiah. “That one could talk a bus into a garage. Gets it from his mother.” And Mrs. Booker said, “Reggie, what,” in the voice of a woman who had said it for twenty-five years and meant to say it for twenty-five more." },
     { t: 'p', text: "Over the sweet potato pie Reggie laid his fork down square. “Wesley. The guest gets a word at this table. That’s the rule. My father’s rule.” He waited. Everybody waited, Joy hardest." },
     { t: 'choice', id: 's5e04c6_toast', style: 'dialogue', prompt: "*The guest gets a word.*", options: [
