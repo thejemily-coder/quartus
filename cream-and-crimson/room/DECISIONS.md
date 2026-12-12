@@ -2241,3 +2241,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Q1 Ellen asks for the Kelsey story: Fri Jul 2, making up Maggie's room for the guest; Wes gives her the whole of it short of a name (as drafted; scene bed_corners, one line in hamilton_county).
 - Q2 Ellen's Hannah half-belief: she asks outright; he says no, truthfully, and gives no other name (as drafted; bed_corners).
 - Q3 Ellen's dry line about the bill: yes, one line on Jun 21 about nights being free after nine, never referred to again (as drafted; update, make_it_up).
+- Q4 Jim's one plain question about Kelsey: E5, in the truck on the way to a dawn pour (as drafted; nothing in E4).
