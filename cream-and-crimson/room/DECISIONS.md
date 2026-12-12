@@ -2272,3 +2272,6 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Each is OCCASIONALLY at a party or event AS HIS FRIEND (Lambda Nu parties, a game, a birthday, the Union, a study night), on her own terms, with her own people.
 - These appearances MAY lead directly to one of their occasional hookups, but need not; most do not. All hookups stay within existing rules: Hannah's both-single rule (and she still pulls back only for Caroline); Dani's one S6 night after Piper (the only Dani night in S6 unless the user adds more); the sophomore CHEATING RULE (nobody but Caroline during a girlfriend).
 - Room: keep their knowledge exact (what each knows of Caroline, the secret era stays sealed from Dani until its later timing; Hannah sees clearly and says so only when asked); give them their own threads (Hannah's nursing/EMT life; Dani's mock trial and her coffee tradition) so they are people, not satellites; each season's beat sheets list their campus appearances in THREAD MAINTENANCE.
+
+## S5E05 QUESTIONS (asked after the preliminary draft; E4 not yet played)
+- Q1 Tack's hard truth (tacks_porch, echo in state_line): Wes has let her decide his whole life without asking her one question. "A man who don't ask ain't patient. He's just lettin' her carry it by herself and callin' it manners." (as drafted)
