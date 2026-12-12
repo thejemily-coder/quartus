@@ -58,8 +58,11 @@ const DEFAULT_MAJORS = {
   s4e12: 's4e12c1_declined,s4e12c2_postcard,s4e12c3_leave,s4e12c4_line,s4e12c5_bench,s4e12c6_fourth,s4e12c7_cant,s4e12c8_friday,s4e12c9_lindsay,s4e12c10_reid,s4e12c11_key,s4e12c12_vol1,s4e12c13_first,s4e12c14_answer',
   s5e01: 's5e01c1_morning,s5e01c2_tack,s5e01c3_declined,s5e01c4_cover,s5e01c5_opening,s5e01c6_timetable,s5e01c7_reid,s5e01c8_alone,s5e01c9_first,s5e01c10_nora,s5e01c11_tellhannah,s5e01c12_terms',
   s5e02: 's5e02c1_walt,s5e02c2_hundred,s5e02c3_isaiah,s5e02c4_sully,s5e02c5_where,s5e02c6_formspring,s5e02c7_truth,s5e02c8_curfew,s5e02c9_weekend,s5e02c10_stand,s5e02c11_roof,s5e02c12_speedway',
-  s5e03: 's5e03c1_step,s5e03c2_ask,s5e03c3_hers,s5e03c4_kelsey,s5e03c5_north,s5e03c6_pack,s5e03c7_rhett,s5e03c8_surge,s5e03c9_building,s5e03c10_cheer,s5e03c11_rounds,s5e03c12_after,s5e03c13_first'
+  s5e03: 's5e03c1_step,s5e03c2_ask,s5e03c3_hers,s5e03c4_kelsey,s5e03c5_north,s5e03c6_pack,s5e03c7_rhett,s5e03c8_surge,s5e03c9_building,s5e03c10_cheer,s5e03c11_rounds,s5e03c12_after,s5e03c13_first',
+  s5e04: 's5e04c1_note,s5e04c2_wallpaper,s5e04c3_lobby,s5e04c4_window,s5e04c5_line,s5e04c6_toast,s5e04c7_chicago,s5e04c8_fourth,s5e04c9_april,s5e04c10_teddy,s5e04c11_finale,s5e04c12_looks,s5e04c13_mail,s5e04c14_driveway'
 };
+// Earlier episodes written ahead of the player (no save yet): their first-listed options stand in (see --provisional).
+const PROVISIONAL_PRIOR = { s5e04: ['s5e03'] };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
 const EP = loadEp(file);
@@ -264,9 +267,13 @@ let seed = 12345; const rng = () => (seed = (seed * 1103515245 + 12345) % 214748
 let canon = null; const canonFiles = [];
 if (PRIOR.length) {
   const given = optVal('save') ? optVal('save').split(',') : null;
-  const files = given || PRIOR.map(pe => path.join(__dirname, '../story/save_after_' + pe.id + '.md'));
+  // PROVISIONAL (DECISIONS "PROCESS: PRE-AUDIT DRAFTING"): an earlier episode the player has not played yet has no save; with
+  // --provisional=<id>[,...] (or PROVISIONAL_PRIOR below) its path is the FIRST-LISTED option of every choice in it, until its save exists.
+  const provIds = new Set((optVal('provisional') ? optVal('provisional').split(',') : PROVISIONAL_PRIOR[EP.id] || []).filter(id => PRIOR.some(pe => pe.id === id) && !fs.existsSync(path.join(__dirname, '../story/save_after_' + id + '.md'))));
+  const files = given || PRIOR.filter(pe => !provIds.has(pe.id)).map(pe => path.join(__dirname, '../story/save_after_' + pe.id + '.md'));
   if (files.every(f => fs.existsSync(f))) {
     canon = {};
+    for (const pe of PRIOR.filter(pe => provIds.has(pe.id))) { canonFiles.push(pe.id + ' PROVISIONAL (first-listed)'); (function fl(arr) { for (const b of arr || []) { if (!b) continue; if (b.t === 'if') { fl(b.then); fl(b.else); } if (b.t === 'choice') { canon[b.id] = 0; (b.options || []).forEach(o => fl(o.blocks)); } } })([].concat(...Object.values(pe.scenes).map(x => x.blocks || []))); }
     const known = new Set(Object.keys(priorChoices));
     for (const sf of files) {
       const txt = fs.readFileSync(sf, 'utf8'); canonFiles.push(path.basename(sf));
