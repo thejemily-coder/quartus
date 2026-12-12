@@ -136,30 +136,30 @@ PART('the_end', {
     ] },
     { t: 'p', text: "The credits went up with nothing on the screen but an empty beach and wreckage. His mother sat very still with the cork in her hand. His father said “Hm,” a long one, and Teddy marked it, and held up his arm. “That’s nine.”" },
     { t: 'p', text: "At 11:36 the phone went again, and it was not Sully. It was the first text Wes had had from Briscoe Fourth North since the floor had emptied out into a parking lot on the eighth." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Juice', items: [
-      { from: 'Juice', text: "a CHURCH. six years. six years of my life. i took notes. i had a spreadsheet of the numbers. the numbers are never explained. the window has every religion on it like a food court. my mother asked me what happened and i could not tell her and she does not even watch it. probability i rewatch it: zero. probability i rewatch it tonight: high. lincoln would have minuted this better", time: 'Sun 11:36 PM' }
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'juice', items: [
+      { from: 'juice', text: "a CHURCH. six years. six years of my life. i took notes. i had a spreadsheet of the numbers. the numbers are never explained. the window has every religion on it like a food court. my mother asked me what happened and i could not tell her and she does not even watch it. probability i rewatch it: zero. probability i rewatch it tonight: high. lincoln would have minuted this better", time: 'Sun 11:36 PM' }
     ] },
-    { t: 'choice', id: 's5e02m7_juice', style: 'phone', app: 'sms', thread: 'Juice', prompt: "*lincoln would have minuted this better*", options: [
+    { t: 'choice', id: 's5e02m7_juice', style: 'phone', app: 'sms', thread: 'juice', prompt: "*lincoln would have minuted this better*", options: [
       { tag: 'Agree', text: "lincoln would have voted it down", sms: "lincoln would have voted it down", time: 'Sun 11:38 PM',
         fx: { flag: { s5e2Juice: 'lincoln' }, log: "Sun May 23, 11:36 PM. Juice was furious about the end of LOST. I said Lincoln would have voted it down." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Juice', items: [
-            { from: 'Juice', text: "two votes. it would have been two votes. thats the lincoln number", time: 'Sun 11:39 PM' }
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'juice', items: [
+            { from: 'juice', text: "two votes. it would have been two votes. thats the lincoln number", time: 'Sun 11:39 PM' }
           ] }
         ] },
       { tag: 'Ellen', text: "my mom said oh. thats all she said. she had a legal pad", sms: "my mom said oh. thats all she said. she had a legal pad", time: 'Sun 11:38 PM',
         fx: { flag: { s5e2Juice: 'ellen' }, log: "Sun May 23, 11:36 PM. Juice was furious about the end of LOST. I told him my mom said oh, and that she had a legal pad." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Juice', items: [
-            { from: 'Juice', text: "your mom is a professional. i respect the legal pad. oh is the correct review", time: 'Sun 11:39 PM' }
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'juice', items: [
+            { from: 'juice', text: "your mom is a professional. i respect the legal pad. oh is the correct review", time: 'Sun 11:39 PM' }
           ] }
         ] },
       { tag: 'Tease', text: "you took notes?", sms: "you took notes?", time: 'Sun 11:38 PM',
         fx: { flag: { s5e2Juice: 'notes' }, log: "Sun May 23, 11:36 PM. Juice was furious about the end of LOST. I asked if he took notes." },
         blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'Juice', items: [
-            { from: 'Juice', text: "SIX YEARS of notes. color coded. i am pre med. i am going to throw them in the white river", time: 'Sun 11:39 PM' },
-            { from: 'Juice', text: "i am not going to throw them in the white river", time: 'Sun 11:40 PM' }
+          { t: 'phone', app: 'sms', owner: 'wes', thread: 'juice', items: [
+            { from: 'juice', text: "SIX YEARS of notes. color coded. i am pre med. i am going to throw them in the white river", time: 'Sun 11:39 PM' },
+            { from: 'juice', text: "i am not going to throw them in the white river", time: 'Sun 11:40 PM' }
           ] }
         ] }
     ] },
