@@ -8,7 +8,7 @@
 // no dollar figure, no dates, no "girl in pearls". Writes the check; the bill into the desk's shallow drawer, squared; not the paid file. Fills the kettle.
 // Jim does not see it. Wes does not know any of it [WDK].
 // Q2 ADDENDUM (DECISIONS): going down the bill she ALSO finds Hannah's number, which she knows (on the list inside the cabinet door, her own
-// green): five entries in six pages, four of them Mondays, none over six minutes, against the 847 in three figures. Shown, never said. The bill
+// green): five entries in six pages, four of them Mondays, none over six minutes, against the 847 in two figures. Shown, never said. The bill
 // stays her own; the Jun 21 dry line (update) is her only remark; bed_corners' Hannah question has this behind it and never mentions it.
 // E3 READS: none.
 // Flags: s5HalfSaturday, s5EllenBillRead.
@@ -39,9 +39,9 @@ PART('make_it_up', {
     { t: 'p', text: "The house was empty. Jim was on rounds. Nora was at Merriman’s, ten to four, in purple on the board. Teddy was at the batting cages with his team." },
     { t: 'p', text: "Ellen sat at the kitchen desk with the checkbook open and the green felt-tip uncapped. The weekend stack was where it had been for twelve days. She took the thick envelope off the top of it, the AT&T one, and slit it with the side of her thumb." },
     { t: 'p', text: "Pages. Several. She laid them flat and took them in order." },
-    { t: 'p', text: "The pen went down the column the way it went down an essay, a quarter inch above the paper. One number beginning 847. The next line, the same number. A night later, the same number. The minutes column ran to two figures, and, more often than not, to three." },
-    { t: 'p', text: "On the third page there was a different one. It was a Noblesville number, and it had been on the list inside the cabinet door by the telephone, in her own green, since her son’s sophomore year of high school: *HANNAH R.* A Monday. Four minutes." },
-    { t: 'p', text: "The pen went on down. It came to that number five times in six pages. Four of the five were Mondays. None of them ran past six minutes. Above each one and below it there was the 847, in three figures." },
+    { t: 'p', text: "The pen went down the column the way it went down an essay, a quarter inch above the paper. One number beginning 847. Two lines on, the same number. Then a night later. Every one of them after eleven at night, and the minutes column ran to two figures." },
+    { t: 'p', text: "On the third page there was a different one. It was a Noblesville number, and it had been on the list inside the cabinet door by the telephone, in her own green, since her son was sixteen: *HANNAH R.* A Monday. Four minutes." },
+    { t: 'p', text: "The pen went on down. It came to that number five times in six pages. Four of the five were Mondays. None of them ran past six minutes. Above each one and below it there was the 847, in two figures." },
     { t: 'p', text: "She turned back a page, and forward again. The pen stopped at nothing. It marked nothing." },
     { t: 'p', text: "She wrote the check. She did not put the bill in the accordion file with the paid ones. She opened the desk’s shallow drawer, laid the pages in it, squared them with two fingers against the front of the drawer, and closed it." },
     { t: 'p', text: "Then she got up and filled the kettle at the sink. On the painted board over it, face up, where it spent his working days, her son’s watch was keeping time for nobody." },

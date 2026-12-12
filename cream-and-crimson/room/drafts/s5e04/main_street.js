@@ -130,11 +130,11 @@ PART('main_street', {
     { t: 'p', text: "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his father went in, and the others after him, and Connor’s truck started at the curb." },
     { t: 'p', text: "His mother did not go in. She stood beside him with a dish towel over her shoulder and looked where he was looking, at a stretch of road that did not have anything on it." },
     { t: 'p', text: "“How long?” she said." },
-    { t: 'p', text: "She did not say how long what. She had taught English for twenty-four years, and she did not leave a thing out of a sentence by accident." },
+    { t: 'p', text: "She did not say how long what. His mother had taught English for twenty-four years; if a word was missing from one of her sentences, it was missing on purpose." },
     { t: 'p', text: "“Since the fire escape,” he said." },
     { t: 'p', text: "His mother waited, as she waited for a boy to finish a sentence he had started well." },
     { t: 'p', text: "“At the Zeta house. The night you moved me in. There’s a steel stair off the back of it. She’d gone out there at ten forty-six; she told me the time. She was sitting on a wax jacket, in August, with her shoes off. I went out and sat down on the steps, and we talked for two hours.” He kept his eyes on the road. “That’s how long.”" },
-    { t: 'p', text: "She had been in Bloomington that day herself, with a clipboard, and had driven home hours before any of it. She did not say so. She did not ask what a fire escape had to do with anything, or what had been said on one. She took the towel off her shoulder and folded it in half, and in half again." },
+    { t: 'p', text: "His mother had been in Bloomington that day herself, with a clipboard, and had driven home hours before any of it. If she was thinking of that, she did not say so. She did not ask what a fire escape had to do with anything, or what had been said on one. She took the towel off her shoulder and folded it in half, and in half again." },
     { t: 'p', text: "“Bring the chairs in off the lawn,” she said, and went up the walk and in." },
     { t: 'card', kind: 'time', text: "9:10 PM" },
     { t: 'p', text: "He had left the phone in the drawer all afternoon. He had not decided to. At ten past nine he opened the drawer for a dish towel, and it was there where he had put it on Saturday at noon. It had eleven percent left and a great deal on it." },
@@ -193,7 +193,7 @@ PART('main_street', {
       { from: 'wes', text: "lambda was off the air. caught the whole race on a thirty-hour delay. good call", time: 'Mon 9:17 PM' }
     ] },
     { t: 'p', text: "He did not answer Immy. He did not go anywhere. He went out the back with the phone in his shirt pocket and the screen door held so it would not bang." },
-    { t: 'p', text: "The step was empty. There was a bottle rocket stick in the grass at the foot of it, and the Hendersons’ sprinkler was ticking along the fence, and it looked the way it had looked every night since May, except that he knew now exactly how much of it she took up. He sat down on his side of it and did not move over." }
+    { t: 'p', text: "The step was empty. There was a bottle rocket stick in the grass at the foot of it, and the Hendersons’ sprinkler was ticking along the fence, and it looked the way it had looked every night since May. He sat down on his side of it and did not move over." }
   ],
   next: 'frame_thirty_one'
 });

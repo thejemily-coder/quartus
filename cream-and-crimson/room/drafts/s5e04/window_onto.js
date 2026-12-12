@@ -37,7 +37,7 @@ PART('window_onto', {
     { t: 'p', text: "“You will want to know why,” said Caroline. “You will not ask. So I shall tell you, once, and then it is filed.”" },
     { t: 'p', text: "He waited." },
     { t: 'p', text: "“He would like my face on his telephone whenever he likes. And then there would be the asking for pictures.” A short space. “And you haven’t one, so it would only ever be a window onto one person.”" },
-    { t: 'p', text: "He sat on the step with the phone against his ear, the old phone, the one that had got slower on Monday, and heard the third part a second time without her saying it. He did not say anything about it. He thought she had not meant him to, and he thought she had meant him to hear it, and he thought both of those were true." },
+    { t: 'p', text: "He sat on the step with the phone against his ear, the old phone, the one that had got slower on Monday, and heard the third part a second time without her saying it. He did not say anything about it. He put the old phone to his other ear." },
     { t: 'set', fx: { flag: { s5CaroReason: true } } },
     { t: 'choice', id: 's5e04c4_window', style: 'dialogue', prompt: "*“...it would only ever be a window onto one person.”*", options: [
       { tag: 'Self', text: "“Mine learned folders on Monday. It’s not ready for faces.”",

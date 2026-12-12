@@ -28,11 +28,11 @@
 PART('two_on_the_roof', {
   title: "Two on the Roof",
   location: "Carmel · the Kincaids’ lawn and garage roof",
-  time: 'Sun Jul 4, 2010 · 8:50 PM EDT',
+  time: 'Sun Jul 4, 2010 · 9:25 PM EDT',
   pov: 'wes',
   heat: 4,
   blocks: [
-    { t: 'p', text: "By ten to nine the whole cul-de-sac was out on its lawns. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all." },
+    { t: 'p', text: "By twenty-five past nine the whole cul-de-sac was out on its lawns, in the last of the light. There were chairs in every yard, the folding kind with the webbing, set out in rows facing the circle. The Kincaids had six and a cooler. His mother had lit two citronella buckets and put one at each end of the row, and the smoke from them went straight up; there was no air moving at all." },
     { t: 'p', text: "The show was the Hendersons’. It always was. Mr. Henderson stood in the middle of his driveway in shorts and black socks, with a lit punk in one hand and a coffee can of sand at his feet. He had a cardboard box from a tent on the highway and he took things out of it one at a time, read the label by flashlight, and set them on a board. He did not rush. A fountain went up, green and then white, about as high as the gutters, and every yard said *ohh* to be polite." },
     { t: 'p', text: "Caroline was in a lawn chair. She had been shown how it unfolded and had sat down in it with care, and now she had her ankles crossed and a paper cup of lemonade, and she applauded Mr. Henderson’s fountain with two fingers against her wrist." },
     { t: 'p', text: "Then something went off to the south, a long way beyond the trees. It was a white one, wide, with the sound arriving a good three seconds behind it. Somebody over there had a budget. You could see the top third of it over the Dalys’ maples and nothing else." },

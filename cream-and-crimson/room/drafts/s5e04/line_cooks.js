@@ -30,7 +30,7 @@ PART('line_cooks', {
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“I read it.”" },
     { t: 'p', text: "“I know you read it. Read.”" },
-    { t: 'p', text: "He had the laptop open on his knees already, the screen turned from the kitchen window. The kitchen was dark. Upstairs Teddy’s fan was going. He read it to her the way he had the first one, in his own voice, which had not got any more like a newspaper’s in a fortnight." },
+    { t: 'p', text: "He had the laptop open on his knees already, the screen turned from the kitchen window. The kitchen was dark. Upstairs Teddy’s fan was going. He read it to her the way he had the first one, in his own voice, which had not got any more like a newspaper’s in two weeks." },
     { t: 'p', text: "It was about the people behind the booths, not the crowd; the crowd was in every other paper in the city." },
     { t: 'p', text: "*“Behind the counters at the Taste there is a town of about four hundred people. It has no name and no mayor. It has a generator, a hose, and a woman from Cicero who knows where everything is.”*" },
     { t: 'p', text: "He read on. There was a boy of seventeen who had burned his forearm on Friday and was proud of it by Sunday. There was a pierogi stand run by three sisters who did not speak to one another and did not need to. There was a man with tongs. He came to the sentence and read it slower without meaning to." },
@@ -39,7 +39,16 @@ PART('line_cooks', {
     { t: 'p', text: "“Note.”" },
     { t: 'p', text: "“The man with the tongs. You call him a gentleman twice.”" },
     { t: 'p', text: "“Once is a description. Twice is a policy. It stays.”" },
-    { t: 'p', text: "That was all of it. A fortnight ago it had taken a turn signal’s worth of ticking. Tonight he had given it and she had thrown it out in the time it took the Hendersons’ sprinkler to cross one fence post. He heard her hear it too." },
+    { t: 'if', cond: "f.s5e4Note === 'paragraph'", then: [
+      { t: 'p', text: "“Your first note was a paragraph. This one is a word. You are getting smaller as you get better, which is the right direction.”" }
+    ], else: [
+      { t: 'if', cond: "f.s5e4Note === 'word'", then: [
+        { t: 'p', text: "“Your first note was a word, and this one is a word. I begin to suspect you of a policy.”" }
+      ], else: [
+        { t: 'p', text: "“Your first was a wish. This is a note. I have entered that you can do both.”" }
+      ] }
+    ] },
+    { t: 'p', text: "That was all of it. Two weeks ago it had taken a turn signal’s worth of ticking. Tonight he had given it and she had thrown it out in about the time it takes to turn a page. He heard her hear it too." },
     { t: 'p', text: "“We are getting quick,” said Caroline." },
     { t: 'p', text: "“Is that bad?”" },
     { t: 'p', text: "“It is efficient. I am not sure that it is anything else yet. I shall let you know.” Then, in a different voice, lower, not the desk’s: “You slowed down. At the ice.”" },

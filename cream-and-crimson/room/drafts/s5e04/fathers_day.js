@@ -22,10 +22,11 @@ PART('fathers_day', {
   pov: 'wes',
   heat: 0,
   blocks: [
+    { t: 'card', kind: 'time', text: "EARLIER · SUNDAY · 8:00 AM" },
     { t: 'p', text: "Connor’s F-150 was in the drive at eight with the Purdue flag still on its antenna and the bugs of I-65 on the windshield. It was his first weekend home from Columbus. He was folded over a bowl of cereal at the kitchen table, and he had already said “Sorry” to the pantry door." },
     // E3 READ (§1.5 #10): f.s5ConnorColumbus. Canon = 'nora'.
     { t: 'if', cond: "f.s5ConnorColumbus === 'up'", then: [
-      { t: 'p', text: "“Mattress is still on the floor,” he told Wes, before Wes had asked anything. “I’ve decided it’s a design. You saw it. You’re my witness.” Wes had seen it: hospital corners, which were their father’s. He said he would testify." }
+      { t: 'p', text: "“Mattress is still on the floor,” he told Wes, before Wes had asked anything. “I’ve decided it’s a design. You saw it. You’re my witness.” Wes had seen it: hospital corners, which were their mother’s. He said he would testify." }
     ], else: [
       { t: 'if', cond: "f.s5ConnorColumbus === 'nora'", then: [
         { t: 'p', text: "“It’s not a museum,” Connor said, before Wes had asked anything. “It’s a refrigerator. There’s a mustard in it because a mustard is what I’ve bought so far.” Wes had only seen the curb, so he got the rest across the toaster: two rooms, a drafting lamp clamped to a card table, a window that looked at another window, a mattress on the floor. “Hospital corners,” Connor said. Wes did not need to see them to know whose they were. “I’ve decided it’s a design.” Somewhere upstairs there was a photograph of the whole thing that neither of them had been shown." }
@@ -87,7 +88,7 @@ PART('fathers_day', {
     { t: 'p', text: "At five Mrs. Booker sent him off with a plate under foil and a strip of masking tape across it in her square hand: ***DR. KINCAID.*** “You tell him it’s from Yvette Booker,” she said, “and you tell him the beans are not from a can.” Isaiah walked him to the curb and shut the car door on him himself." },
     { t: 'p', text: "“Rocks,” he said through the window, and went back in." },
     { t: 'card', kind: 'location', text: "Carmel · the Kincaid kitchen · 5:40 PM" },
-    { t: 'p', text: "The radio in the garage was saying Kanaan had won it at Iowa with ten laps left. His father came in from it wiping his hands, and saw the plate, and read the tape." },
+    { t: 'p', text: "The radio in the garage was still going over Iowa: Kanaan had won it with ten laps left. His father came in from it wiping his hands, and saw the plate, and read the tape." },
     { t: 'p', text: "“Isaiah’s mother,” Wes said. “The beans aren’t from a can. I was told to say that.”" },
     { t: 'p', text: "Jim took a fork out of the drawer and peeled the foil back and ate another man’s Father’s Day dinner standing at the counter, which was not a thing he did. He ate all of it. Then he rinsed the plate and dried it and set it on the counter by the door to go back, with the masking tape folded on top, so it would not get lost." },
     { t: 'p', text: "“It’s good,” he said." }

@@ -46,8 +46,8 @@ PART('holding_it', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Lincoln', items: [
       { from: 'Lincoln', text: "Lincoln · incoming call", time: 'Sun 9:00 PM' }
     ] },
-    { t: 'p', text: "“Counsel. Before the notes, one item of business. The envelope goes Thursday. The first. Installment five, and a footnote, which is shorter than the last footnote, because I have learned.”" },
-    { t: 'p', text: "“He’ll have the card ready.”" },
+    { t: 'p', text: "“Counsel. Before the notes, one item of business. The footnote in five is shorter than the last footnote, because I have learned. You may tell your father it is not a hint.”" },
+    { t: 'p', text: "“Your father will have the card ready.”" },
     { t: 'p', text: "“He will receive the envelope first,” said Lincoln. “Then the card. That is the order. I would not want it otherwise.”" },
     { t: 'p', text: "Then the notes, which were on the reading and took thirty-one minutes, and were good, and which Wes heard out under the green lamp in the den." }
   ],

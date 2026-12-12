@@ -18,9 +18,9 @@ PART('last_of_june', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'card', kind: 'time', text: "TUESDAY, JUNE 29 · 3:05 PM" },
+    { t: 'card', kind: 'time', text: "EARLIER · TUESDAY, JUNE 29 · 3:05 PM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
-      { from: 'Whitney Blanton', text: "it is a hundred and one on the porch and mama is having the pool house painted a color she calls oyster. i have seen an oyster. has indiana produced anything interesting yet, sugar, or should i stop asking", time: 'Tue 3:05 PM' }
+      { from: 'Whitney Blanton', text: "it is ninety-eight on the porch and mama is having the pool house painted a color she calls oyster. i have seen an oyster. has indiana produced anything interesting yet, sugar, or should i stop asking", time: 'Tue 3:05 PM' }
     ] },
     { t: 'p', text: "He read it at the water cooler at twenty to four, with his gloves under his arm and the back of his shirt gone dark to the belt. It was the second text from Louisville since May. The first had wanted something boring from Indiana, and he had given her a week of scraping concrete off a board." },
     { t: 'p', text: "This one asked for nothing either. It was a girl on a porch in a hot city with a glass of something going warm beside her, tapping on the window to see if anything inside it moved. He had seen her do it in a ballroom, to a whole table. She did it well. She had never once pretended it was anything else." },
@@ -39,11 +39,11 @@ PART('last_of_june', {
             { from: 'Whitney Blanton', text: "be still my heart", time: 'Tue 3:42 PM' }
           ] }
         ] },
-      { tag: 'Morning', text: "Leave it till morning. Then answer it.", sms: "Sunrise over a slab in Noblesville. That’s the most interesting thing in the state.", time: 'Wed 6:04 AM',
-        fx: { flag: { s5e4Sugar: 'morning' }, log: "Tue Jun 29. Whitney asked if Indiana had produced anything interesting. I answered at six the next morning: sunrise over a slab." },
+      { tag: 'Morning', text: "Leave it till morning. Then answer it.", sms: "Sunrise over a slab in Noblesville. That’s the most interesting thing in the state.", time: 'Wed 6:24 AM',
+        fx: { flag: { s5e4Sugar: 'morning' }, log: "Tue Jun 29. Whitney asked if Indiana had produced anything interesting. I answered at half past six the next morning: sunrise over a slab." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
-            { from: 'Whitney Blanton', text: "you waited all night to tell me that. i am keeping it", time: 'Wed 6:09 AM' }
+            { from: 'Whitney Blanton', text: "you waited all night to tell me that. i am keeping it", time: 'Wed 6:29 AM' }
           ] }
         ] }
     ] },
@@ -52,7 +52,7 @@ PART('last_of_june', {
     { t: 'card', kind: 'time', text: "THURSDAY, JULY 1" },
     { t: 'p', text: "The radio on Chuy’s cooler played the new Eminem after lunch, the one with Rihanna singing the part in between, “Love the Way You Lie.” Garland listened to all of it from under the column forms with a tie-wire reel whining on his belt, and when it was done he said it was a song about two people who ought to have their keys taken off them. Chuy turned it up anyway, and Beto, two columns over, mouthed every word of the part in between and would have denied it under oath. It was ninety-four at two o’clock by the bank sign on Conner Street, and nobody said anything else about the song, because nobody had the breath." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Lincoln', items: [
-      { from: 'Lincoln', text: "INSTALLMENT 5 OF 15. POSTED 7/1, 8:02 AM, FIRST CLASS. ONE THIRD OF THE PRINCIPAL IS NOW RETIRED. I NOTE IT FOR THE MINUTES, WHICH DO NOT EXIST UNTIL AUGUST.", time: 'Thu 8:05 AM' }
+      { from: 'Lincoln', text: "INSTALLMENT 5 OF 15. POSTED 7/1, 8:02 AM, FIRST CLASS. I NOTE IT FOR THE MINUTES, WHICH DO NOT EXIST UNTIL AUGUST.", time: 'Thu 8:05 AM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Julie Renner', items: [
       { from: 'Julie Renner', text: "July 1. August is next. Before still stands. J.R.", time: 'Thu 4:12 PM' },

@@ -90,7 +90,7 @@ HEADER({
   "Two million people in the Loop, and she found you from behind. When the crowd moved you took her hand. You paid ten dollars for a red hat.",
   "A draw on West 18th, and the failed tie on the bar in the fortieth minute. Then dinner with Reid: “Listen to him, Care. A ‘couple of girls.’ Brother K!”",
   "Dawn on the rocks at Montrose. “I want to. You ought to know it isn’t only you.” You said her name. Then, in the lot: “That doesn’t count.”",
-  "There is a newspaper, a post-office box, and a name that is almost hers. Only you know it.",
+  "There is a newspaper, a post-office box, and a name that is not hers. Only you know it.",
   "“You can read it first. Thursday. Nobody else.” You sent back one word: *thursday.*"
  ],
  "castIntro": [],

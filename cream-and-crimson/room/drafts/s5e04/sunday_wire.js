@@ -11,7 +11,7 @@
 //    The letter's TEXT is not quoted (the_post reads it).
 // SPENT, not reused: "Noted."; "Flat."; "Huh." is Tack's standing form (fine); "Sunday, Catcher." (standing close).
 // NEVER: the hard truth; the rush ask; the Dean's letter's text; Caroline; Chicago's company.
-// Flags: s5TackDateSet, s5e4Drawer, s5DeanLetter.
+// Flags: s5TackDateSet, s5e4Drawer, s5DeanLetter (the Tue 4:10 PM Dean-letter block now lives in donovan, for chronology).
 PART('sunday_wire', {
   title: "Sunday Wire",
   location: "Carmel · the back step; the den",
@@ -94,18 +94,7 @@ PART('sunday_wire', {
         ] }
     ] },
     { t: 'if', cond: "(s['lincoln.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'lincoln.bond': 1 } } } ] },
-    { t: 'p', text: "“Installment five goes by post on the first. The notes are concluded. I am going to put the telephone down.” He did, at nine-forty-four, which he would have entered." },
-    { t: 'card', kind: 'time', text: "TUESDAY · 4:10 PM" },
-    { t: 'p', text: "Drew forwarded it from his phone to the executive list, which still had Colin on it because nobody had had the heart: the Dean of Students’ summer letter to chapter presidents, four pages, a PDF with a seal on it. Drew’s whole cover note was one line." },
-    { t: 'p', text: "It came through on the 3GS at the edge of the slab at ten past four, while Chuy was coiling the last of the hose, and Wes read the subject line, which was long and began *IMPORTANT:*, and the cover note, which was not." },
-    { t: 'p', text: "*Risk, this is yours. I’m at a lake.*" },
-    { t: 'p', text: "Teo replied all, from East Chicago, eleven minutes later, with one word: *Amen.* Teo had never in Wes’s hearing wasted a word on a Dean, and did not appear to think he had wasted one now." },
-    { t: 'p', text: "Colin did not reply all. Colin texted, from Gary, in full sentences, with the punctuation in." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Colin Ambrose', items: [
-      { from: 'colin', text: "Read section twelve before you answer anyone. Then answer them in its voice, not theirs. That is all the advice I have left in me until August.", time: 'Tue 4:31 PM' }
-    ] },
-    { t: 'p', text: "Wes printed it on the family Dell in the den, four pages and the seal, and stapled it in the corner, and did not read it yet. It looked like what it was, which was a building telling a house how to behave in August. He put it in his work shirt’s pocket, folded in thirds, where a thing goes when you mean to read it to somebody." },
-    { t: 'set', fx: { flag: { s5DeanLetter: true } } }
+    { t: 'p', text: "“Installment five goes by post on the first. The notes are concluded. I am going to put the telephone down.” He did, at nine-forty-four, which he would have entered." }
   ],
   next: 'update'
 });

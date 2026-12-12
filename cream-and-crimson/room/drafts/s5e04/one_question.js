@@ -33,12 +33,16 @@ PART('one_question', {
       { t: 'p', text: "“That’s your watch,” Hannah said. “You’ve got the watch on your arm, and now you’ve got a picture of the watch in your pocket. In case of what?” She handed it back. “No, I like it. It’s redundant. Redundant’s how you keep people alive.”" }
     ], else: [
       { t: 'if', cond: "f.s5Wallpaper === 'hole'", then: [
-        { t: 'p', text: "“It’s a hole,” Hannah said. “It’s the site.” “It’s a hole in good light.” She turned the phone sideways and back. “You get a whole telephone to put anything on, and you put work. Okay. I’d have put the rig.”" }
+        { t: 'p', text: "“It’s a hole,” Hannah said." },
+        { t: 'p', text: "“It’s the site.”" },
+        { t: 'p', text: "“It’s a hole in good light.” She turned the phone sideways and back. “You get a whole telephone to put anything on, and you put work. Okay. I’d have put the rig.”" }
       ], else: [
         { t: 'if', cond: "f.s5Wallpaper === 'porch'", then: [
-          { t: 'p', text: "“I’ve been on that porch,” Hannah said. “In November. It was louder.” She looked at it a second longer, at the steps and the door and nobody on either, and handed it back without telling him what she thought of that. He was fairly sure she thought something." }
+          { t: 'p', text: "“I’ve heard that porch,” Hannah said. “It was louder.” She looked at it a second longer, at the steps and the door and nobody on either, and handed it back without telling him what she thought of that. He was fairly sure she thought something." }
         ], else: [
-          { t: 'p', text: "“It’s raindrops,” Hannah said. “It came like that.” “You had all night and a new thing, and you left it how it came.” She handed it back. “That’s the most you sentence I’ve said all week, and I didn’t even have to try.”" }
+          { t: 'p', text: "“It’s raindrops,” Hannah said." },
+          { t: 'p', text: "“It came like that.”" },
+          { t: 'p', text: "“You had all night and a new thing, and you left it how it came.” She handed it back. “That’s the most *you* thing I’ve seen all week, and I didn’t even have to try.”" }
         ] }
       ] }
     ] },
@@ -73,7 +77,7 @@ PART('one_question', {
     { t: 'p', text: "He went slowly. It was what she had asked for, and it was all he had, after ten hours of steel. He moved in her deep and unhurried with his weight on his forearms and his face against her neck, where her hair was still damp from the shower and smelled of the green soap they kept at the station. She was warm and slick and easy round him. Her hands came down and settled flat on his back and stayed there. Nothing was tried. It was the plainest thing they did, on a couch that had lost a leg to it in December, and they knew every inch of how it went. He had not understood until this summer that there was a luxury in that." },
     { t: 'p', text: "“Little more,” she said, some time in. “There. Don’t speed up.”" },
     { t: 'p', text: "He did not speed up. She worked a hand down between them and touched herself, in no hurry either, and he felt it gather in her by degrees, in her thighs first and then deep where she held him. She came with a long shaking breath and her mouth open against his shoulder, loudly at the end, since there was nobody home. Her nails went into his back. He followed her in a few strokes, pressed all the way into her, and stayed." },
-    { t: 'p', text: "He dealt with the condom and lay back down, and she turned in against his side with her head under his chin and one leg across him. Then she was asleep. It happened between two breaths, like a light going off. Her whole weight came onto him. He lay very still under the humming tubes with her hair in his mouth, and watched the clock on the cable box, because he knew she would ask." },
+    { t: 'p', text: "He dealt with the condom and lay back down, and she turned in against his side with her head under his chin and one leg across him. Then she was asleep. It happened between two breaths, like a monitor going to standby. Her whole weight came onto him. He lay very still under the humming tubes with her hair in his mouth, and watched the clock on the cable box, because he knew she would ask." },
     { t: 'p', text: "She woke with a jerk. “How long?”" },
     { t: 'p', text: "“Ninety seconds.”" },
     { t: 'p', text: "“*Ninety*—” She pushed up on her elbow and glared at him, creased down one cheek, outraged. “I don’t do that. I’ve stayed awake through a four-hour extrication. That doesn’t go in anything. That was not charted.”" },

@@ -5,7 +5,7 @@
 // m6 s5e04m6_nights: Ellen's ONE dry line, the only thing she says to him about the bill all season: "Nights are free after nine. I looked it up.
 //   Somebody in this house ought to be getting the benefit." She does not ask what number; does not say she read anything; goes upstairs. Options:
 //   "Yes, ma'am." / "I looked that up before I started." / nothing (he saves the backup). Her response on all three is non-verbal. s5EllenDryLine.
-// c2 ★ s5e04c2_wallpaper: hamilton (photographed now, on the kitchen sill) / hole (taken at 6:50 this morning) / porch (the photo on the chapter's June
+// c2 ★ s5e04c2_wallpaper: hamilton (photographed now, on the kitchen sill) / hole (taken at 6:20 this morning) / porch (the photo on the chapter's June
 //   mailing; discrepancy 8: NOT Nora's print, no dusk) / default. One sentence: he has no photograph of Caroline he would use. No hint (hidden).
 //   Neighbors' c2 variants (one_question, hamilton_county, speaker): watch on a windowsill / a hole in Noblesville at sunrise / an empty porch off a letter / as it came.
 // 10:15 PM Hannah, verbatim: "monday's nearly over. you've got forty minutes of it." He drives (seam: one_question opens at 10:40 at the side door).
@@ -26,10 +26,9 @@ PART('update', {
     { t: 'p', text: "At supper he went and looked between the corn and the pork chops, and came back, and sat, and said, “Nine.” Nora said that if he got up again she would eat his corn. He got up again. She ate one row of it, precisely, and gave the rest back." },
     { t: 'p', text: "After supper their father came through the den on his way to the garage and stopped behind the chair, and looked at the bar on the screen for about as long as he looked at most things." },
     { t: 'p', text: "“Hm,” he said, and went out." },
-    { t: 'p', text: "Teddy made a mark on his forearm without looking down." },
     { t: 'p', text: "At twenty to nine the bar filled all at once, the way a thing does when it has been pretending, and the phone went dark, and showed an apple, and thought, and came back. It was the same phone. It was a little slower than when it had gone in, like a man back from a long weekend who had not got the hang of standing up yet. Teddy went to bed under protest, on the grounds that it was summer." },
     { t: 'p', text: "He held his thumb on the clock until everything on the screen began to shiver, which was new, and dragged the clock onto the weather. The phone made a little box with both of them in it and offered him a name for it: *Utilities.*" },
-    { t: 'p', text: "He took that out. He put in the calculator, and the compass, and the clock with the alarm that went at 5:40, and the level, which agreed with Walt’s real one to within the width of the bubble. Those were the things he used on the slab. He typed ***CREW*** in capitals, the way it would have been stenciled on a toolbox, and pressed the button, and the box closed and sat on the screen with the others." },
+    { t: 'p', text: "He took that out. He put in the calculator, and the compass, and the clock with the alarm that went at 5:40, and the free bubble level he had put on it in April for the slab, which agreed with Walt’s real one to within the width of the bubble. Those were the things he used on the slab. He typed ***CREW*** in capitals, the way it would have been stenciled on a toolbox, and pressed the button, and the box closed and sat on the screen with the others." },
     { t: 'p', text: "He left everything else exactly where it was." },
     { t: 'set', fx: { flag: { s5iOS4: true, s5CrewFolder: true } } },
     { t: 'p', text: "His mother came through from the laundry room with a basket of towels on her hip. She stopped behind his chair. He could see her in the dark of the monitor’s edge, the basket, the green felt-tip behind her ear, looking at the phone in his hand and not at the screen." },
@@ -67,7 +66,7 @@ PART('update', {
       { tag: 'The hole', text: "The site at sunrise, from this morning.",
         fx: { flag: { s5Wallpaper: 'hole' }, log: "Mon Jun 21. My first wallpaper: the hole in Noblesville at sunrise." },
         blocks: [
-          { t: 'p', text: "He had taken it at ten to seven from the steps of the trailer, for no reason he could have given Garland: the dig at the north end where the next wing would go, the chain-link, the stack of mats, and the sun coming up red and enormous behind all of it, as if it were somebody’s job." },
+          { t: 'p', text: "He had taken it at twenty past six from the steps of the trailer, before the crew was in, for no reason he could have given Garland: the dig at the north end where the next wing would go, the chain-link, the stack of mats, and the sun coming up red and enormous behind all of it, as if it were somebody’s job." },
           { t: 'p', text: "He set it. A hole in Noblesville, with his whole telephone standing on top of it. It looked right. It looked like where he was." }
         ] },
       { tag: 'The porch', text: "The porch, off the chapter’s June letter.",

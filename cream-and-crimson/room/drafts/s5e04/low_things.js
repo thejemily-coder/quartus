@@ -15,7 +15,7 @@ PART('low_things', {
   blocks: [
     { t: 'p', text: "The house went to bed in its usual order: Teddy under protest, his father at ten with the journal, his mother last. She left the light on over the stove and said good night to both of them from the doorway without stopping in it. Connor was in the den with a ball game." },
     { t: 'p', text: "He went out the back with the screen door held so it would not bang. Caroline came out after him. She had left her shoes inside, by his boots, and her cardigan on the back of a kitchen chair." },
-    { t: 'p', text: "She looked at the step. It was three planks wide, with a coffee can of his father’s nails at one end. She had had it by telephone since the middle of May, an hour at a time, and had never seen it." },
+    { t: 'p', text: "She looked at the step. It was three planks wide, with a coffee can of his father’s nails at one end. She had had it by telephone since the middle of May, in the dark, at midnight, and had never seen it." },
     { t: 'p', text: "“It is smaller than it sounds,” she said." },
     { t: 'p', text: "She sat down on it. She did it in one motion, as a person does a thing she has done in a mirror. He sat beside her. There was room for a foot of air between them and she did not leave it; her shoulder came against his arm at once, bare, and stayed, as if that had been settled somewhere on the drive." },
     { t: 'p', text: "The yard was dark down to the fence. There were crickets, a great many of them. Three streets over somebody let off a string of bottle rockets a day early, and a dog said what it thought. Then, next door, a cough, and a long hiss." },
