@@ -2244,3 +2244,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Q4 Jim's one plain question about Kelsey: E5, in the truck on the way to a dawn pour (as drafted; nothing in E4).
 - Q5 Caroline with the Kincaids over the Fourth: formal and a little nervous; she wins them one at a time by paying attention; Ellen warm and watchful (as drafted; hamilton_county, speaker, main_street).
 - Q6 Jim as a client of Graham's firm: not in the open; Jim asks after her father and says nothing of money (as drafted).
+- Q7 Who notices on the Fourth: only Nora and her camera; Jim looks at the sky; Ellen's noticing is never shown (as drafted; speaker, two_on_the_roof, frame_thirty_one).
