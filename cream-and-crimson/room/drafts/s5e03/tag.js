@@ -14,9 +14,9 @@ PART('tag', {
   blocks: [
     { t: 'card', kind: 'time', text: "THE NIGHT BEFORE" },
     { t: 'p', text: "At five to midnight Rhett Strand’s door stood open a hand’s width, and the window unit behind it went on idling like a truck at a light." },
-    { t: 'p', text: "He sat on the edge of a Northwestern boy’s bed in the silk robe with his phone in both hands. Through the gap and down the hall, in the front room, Kincaid was asleep on the futon on his back with his feet off the end, his own phone face down on his chest. It had been told a quarter to five. Nobody visiting anybody sets an alarm for a quarter to five. On the milk crate beside him, where he would not forget it, a red hat." },
+    { t: 'p', text: "He sat on the edge of a Northwestern boy’s bed in the silk robe with his phone in both hands. Through the gap and down the hall, in the front room, Kincaid was asleep on the futon on his back with his feet off the end, his own phone face down on his chest. He had said he would be up at a quarter to five. Nobody visiting anybody gets up at a quarter to five. On the milk crate beside him, where he would not forget it, a red hat." },
     { t: 'p', text: "Rhett had a thread open. ***REID HALLORAN.*** He typed with one thumb, in the rhinestone case, and it sat there in the box, not sent." },
-    { t: 'p', text: "*Kincaid's up here. With the Desk.*" },
+    { t: 'p', text: "*Kincaid isn't up here to see me.*" },
     { t: 'p', text: "He looked at it for a long time. Then he raised his chin, very slightly, the way he did when there was a straw to hold up for a microphone." },
     { t: 'p', text: "“This is Rhett Strand,” he told the room, not loudly. “The correspondent has the story. The correspondent is going to sit on it.”" },
     { t: 'p', text: "He deleted it one letter at a time, backwards, the period first and the K last." },
@@ -24,6 +24,6 @@ PART('tag', {
     { t: 'set', fx: { flag: { s5RhettDeleted: true } } },
     { t: 'card', kind: 'act', text: "END OF EPISODE THREE." },
     { t: 'card', kind: 'act', text: "Next: “The Fourth.”" },
-    { t: 'end', summary: "A scream from a kitchen four hours north, and a little embarrassment after. A sister on a summer-empty porch who took one picture and said yes. Three things a girl from Franklin once said, kept since spring. A race called from a porch, and then a whole week. A Monday after all, and a Tuesday with a coffee can for a microphone. A Friday your father gave you without asking why. Two million people on Michigan Avenue, and one hand through your arm. A red hat. A draw on West 18th Street. A dinner where you gave a number instead of a name. And dawn on the rocks, and a thing that didn’t count." }
+    { t: 'end', summary: "A scream from a kitchen four hours north, and a little embarrassment after. A sister on a summer-empty porch who took one picture and said yes. Three things a girl from Franklin once said, kept since spring. A race called from a porch, and then a whole week. A Monday after all, and a Tuesday with a coffee can for a microphone. A Friday your father gave you without asking why. Two million people in the Loop, and one hand through your arm. A red hat. A draw on West 18th Street. A dinner where you gave a number instead of a name. And dawn on the rocks, and a thing that didn’t count." }
   ]
 });

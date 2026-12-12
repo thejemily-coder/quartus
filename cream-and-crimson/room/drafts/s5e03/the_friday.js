@@ -19,7 +19,7 @@ PART('the_friday', {
   heat: 0,
   blocks: [
     { t: 'p', text: "The trucks had been promised for noon and came at two, so at ten past four the whole crew was still on the east wing, and the pour was still going, and the air over the slab shook with the heat coming off it. Walt had said nobody went home till it was floated. Nobody had argued. You did not argue with a pour. It did not care what time it was." },
-    { t: 'p', text: "His father’s Audi was on the shoulder. His father was at the crew truck in the old black oiled boots, reading the schedule taped inside the door, which was the site copy. The other copy, page two of Wes’s own, was still on the desk at home under the lamp, squared to the edge. Nobody had mentioned that one either." },
+    { t: 'p', text: "His father’s Audi was on the shoulder. His father was at the crew truck in the old black oiled boots, reading the schedule taped inside the door, which was the site copy. The other copy, page two of Wes’s own, was still on the desk at home under the lamp, squared to the edge, where his mother had told him it was. His father had never mentioned it." },
     { t: 'p', text: "Wes went over with his gloves in his hand. Nobody was at the truck but his father, which on a site meant his father and Walt, who was ten feet off coiling an extension cord over his elbow in long, exact loops." },
     { t: 'p', text: "“I need Friday,” Wes said. “The eleventh. If I can have it.”" },
     { t: 'p', text: "He did not say what for. He had thought about what he would say if he was asked, all the way across the gravel, and had nothing ready, and found when he got there that he was not going to be asked." },
@@ -73,7 +73,7 @@ PART('the_friday', {
     { t: 'card', kind: 'time', text: "7:45 PM" },
     { t: 'p', text: "He did the pans, because nobody had asked him to and that was how you did them in that house. His mother was at the kitchen desk behind him with the checkbook open and the green felt-tip, and the week’s envelopes fanned out at her elbow: the electric, the water, the Visa, the gas company." },
     { t: 'p', text: "He watched her in the window over the sink, the way you see a room in a window at night, backwards and lit." },
-    { t: 'p', text: "She picked up the AT&T one. It was thicker than the others. Thicker than it usually was; he could see that from the sink. She turned it over once, and held it a second flat on her palm, as if she were weighing a letter at the post office, and then she put it on the other stack, the one for the weekend, unopened, and squared the stack, and wrote the Visa." },
+    { t: 'p', text: "She picked up the AT&T one. It was the thick one; he could see that from the sink. She turned it over once, and held it a second flat on her palm, as if she were weighing a letter at the post office, and then she put it on the other stack, the one for the weekend, unopened, and squared the stack, and wrote the Visa." },
     { t: 'p', text: "Teddy’s handout lay on the counter beside the weekend stack, turned to the appendix, which was slide two again, for the record. All capitals." },
     { t: 'p', text: "Nobody said anything. His mother capped the pen. He rinsed the last pan and stood it in the rack to drain." },
     { t: 'set', fx: { flag: { s5EllenBillSeed: true } } },

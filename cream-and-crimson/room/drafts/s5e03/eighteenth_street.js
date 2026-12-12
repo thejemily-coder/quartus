@@ -20,7 +20,7 @@ PART('eighteenth_street', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "120.", time: 'Sat 5:15 AM' }
     ] },
-    { t: 'p', text: "The futon had a bar across the middle of it and he had slept on both sides of the bar. The window unit was running in the other room. A hundred and twenty. It had come from a bedroom in Beverly, twenty minutes south of where he lay, and it was the first one he had ever got in the same time zone it was sent from." },
+    { t: 'p', text: "The futon had a bar across the middle of it and he had slept on both sides of the bar. The window unit was running in the other room. A hundred and twenty. It had come from a bedroom in Beverly, half an hour south of where he lay, and it was the first one all summer that had come from his own time zone." },
     { t: 'choice', id: 's5e03m13_sully', style: 'phone', app: 'sms', thread: 'SULLY', prompt: "*120.*", options: [
       { tag: 'The number', text: "120.", sms: "120.", time: 'Sat 5:16 AM',
         fx: { stat: { 'sully.bond': 1 }, flag: { s5SullyOneTwenty: 'number' }, log: "Sat Jun 12, 5:15 AM. Sully's hundred and twenty. I sent the number back." },
@@ -30,14 +30,14 @@ PART('eighteenth_street', {
           ] },
           { t: 'p', text: "He did not say where he was sending it from. A number did not need an address." }
         ] },
-      { tag: 'Close', text: "120. beverly's twenty minutes from here.", sms: "120. beverly's twenty minutes from here.", time: 'Sat 5:16 AM',
-        fx: { stat: { 'sully.bond': 1 }, flag: { s5SullyOneTwenty: 'beverly' }, log: "Sat Jun 12, 5:15 AM. Sully's hundred and twenty. I sent it back and told him I was twenty minutes away." },
+      { tag: 'Close', text: "120. beverly's half an hour from here.", sms: "120. beverly's half an hour from here.", time: 'Sat 5:16 AM',
+        fx: { stat: { 'sully.bond': 1 }, flag: { s5SullyOneTwenty: 'beverly' }, log: "Sat Jun 12, 5:15 AM. Sully's hundred and twenty. I sent it back and told him I was half an hour away." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
             { from: 'sully', text: "ur in CHICAGO", time: 'Sat 5:17 AM' },
             { from: 'sully', text: "dont tell me why. yard till 6 then my sisters got me. next time carmel. 120", time: 'Sat 5:18 AM' }
           ] },
-          { t: 'p', text: "Next time. Neither of them was going to cross the twenty minutes this weekend, and both of them knew it at seventeen past five." }
+          { t: 'p', text: "Next time. Neither of them was going to cross the half hour this weekend, and both of them knew it at seventeen past five." }
         ] },
       { tag: 'Monday', text: "Leave it till Monday.", noSend: true,
         fx: { flag: { s5SullyOneTwenty: 'monday' }, log: "Sat Jun 12, 5:15 AM. Sully's hundred and twenty. I didn’t answer it from Chicago." },
@@ -53,11 +53,11 @@ PART('eighteenth_street', {
     ], else: [
       { t: 'p', text: "Rhett had the cup halfway to his mouth. It stopped there. “Miss Whitlock.”" }
     ] },
-    { t: 'p', text: "That was all. He was a man with a line for everything, and Wes waited for it with one hand on the door, and it did not come. Rhett had been standing in Dunn Meadow, in the first fall, when Reid Halloran walked up to this girl. He knew whose she was. He watched the Saab pull out with his cup where he had left it, and he did not call anything after it." },
+    { t: 'p', text: "That was all. He was a man with a line for everything, and Wes waited for it with one hand on the door, and it did not come. Rhett knew whose she was. He watched the Saab pull out with his cup where he had left it, and he did not call anything after it." },
     { t: 'set', fx: { flag: { s5RhettSaw: true } } },
     { t: 'p', text: "“Mr. Strand saw me,” Caroline said, at the first light." },
     { t: 'p', text: "“He did.”" },
-    { t: 'p', text: "“He said two words. I have known him since October and I have never heard him stop at two. I find it a good deal more alarming than a speech.” She changed gear. “How is the futon?”" },
+    { t: 'p', text: "“He said two words. I have known him all year and I have never heard him stop at two. I find it a good deal more alarming than a speech.” She changed gear. “How is the futon?”" },
     { t: 'p', text: "“It’s got a bar in it.”" },
     { t: 'p', text: "“They do. It is how one knows one is a guest.”" },
     { t: 'p', text: "She drove south for a long time, by streets and not the expressway, with the top up in that heat and no remark about it. She parked on West 18th Street, and came round the car, and took his arm." },
@@ -82,7 +82,7 @@ PART('eighteenth_street', {
         ] },
       { tag: 'Ask', text: "“Ask.”", cond: "false", lockedHint: "Rule four." }
     ] },
-    { t: 'p', text: "Rule four was about Reid. Nobody had ever said that it reached as far as a street. He kept it anyway; he did not think she had put the line where she had put it by accident." },
+    { t: 'p', text: "Rule four was about Reid, and about home. Nobody had ever said that it reached as far as a street. He kept it anyway; he did not think she had put the line where she had put it by accident." },
     { t: 'p', text: "Her pace came back. “There is a bakery at the corner,” she said. “I am told it is serious.”" },
     { t: 'p', text: "It was. She went along the glass case with a tray and tongs as she went along a line of type, and bought him a pink sugared roll the size of his fist, and put it in his hand on the sidewalk." },
     { t: 'p', text: "“That is a concha. You are to finish it. I am not carrying half of one down a public street.”" },
@@ -125,7 +125,7 @@ PART('eighteenth_street', {
     { t: 'p', text: "“I do not want nine. Nine is a collection. I want the one you chose.” She looked at him. “How did you choose it?”" },
     { t: 'p', text: "“It’s the one that came closest.”" },
     { t: 'p', text: "“Yes,” said Caroline. “I thought that it might be.”" },
-    { t: 'p', text: "The second half was long and hot, and nothing went in. England hit the post and the bar groaned for them out of fairness. The man on the next stool taught Caroline a word for the referee. She asked him to spell it, and wrote it down, and he watched her do it with real respect." },
+    { t: 'p', text: "The second half was long and hot, and nothing went in. Altidore’s shot came back off the post and the bar groaned for him, all of it at once. The man on the next stool taught Caroline a word for the referee. She asked him to spell it, and wrote it down, and he watched her do it with real respect." },
     { t: 'p', text: "It ended level, one and one. The bar took it philosophically and ordered food." },
     { t: 'p', text: "“A draw,” said Caroline, getting down off her stool. “It is the only honest result I have seen all week.”" },
     { t: 'p', text: "“You watched the room,” Wes said, on the sidewalk. “The whole game.”" },

@@ -18,7 +18,7 @@ PART('the_porch', {
   blocks: [
     { t: 'p', text: "The guide was a junior named Brooke who walked backwards for forty minutes in wedge sandals and never once looked behind her. Wes watched for it the whole way. A curb, a bicycle, a squirrel with ambitions: she felt each of them coming through the back of her head and stepped around it, talking, a little laminated map held up like a hymnal." },
     { t: 'p', text: "“And on your left, the Sample Gates. Tradition says—”" },
-    { t: 'p', text: "There were eleven families on the tour. Fathers in golf shirts with the questions, mothers with the water bottles, and the kids themselves, sixteen and seventeen, trailing along at the back pretending not to be on a tour. Nora trailed farthest. She had the D40 out and was shooting everything the tour was not about: Brooke’s wedge sandals going backwards over brick, a limestone corner on Franklin Hall where three different centuries of initials had been scratched and sanded off and scratched again, a boy asleep on a bench outside the library with a calculus book open on his chest like a tent." },
+    { t: 'p', text: "There were four families on the tour; in June the Saturday tours ran thin. Fathers in golf shirts with the questions, mothers with the water bottles, and the kids themselves, sixteen and seventeen, trailing along at the back pretending not to be on a tour. Nora trailed farthest. She had the D40 out and was shooting everything the tour was not about: Brooke’s wedge sandals going backwards over brick, a limestone corner on Franklin Hall where three different centuries of initials had been scratched and sanded off and scratched again, a boy asleep on a bench outside the library with a calculus book open on his chest like a tent." },
     { t: 'p', text: "Wes walked beside a father who wanted to know about the four-year graduation rate and heard his own campus explained to him as a brochure. Showalter Fountain was a place to meet friends. Dunn Meadow was a place to relax between classes. The limestone was quarried locally. All of it true, and none of it what had happened here." },
     { t: 'p', text: "Nora did not ask a single question. At the end, when Brooke asked if there were any questions, Nora took a picture of the father asking one." },
     { t: 'p', text: "They walked back to the Accord and he drove up Jordan." },
@@ -31,7 +31,7 @@ PART('the_porch', {
     ] },
     { t: 'set', fx: { flag: { s5OwenLine: true } } },
     { t: 'p', text: "He looked up at the porch, which had nobody on it, and back at the phone. He did not answer. There was an August for that, and a call to Batesville that had been promised to come before it." },
-    { t: 'p', text: "Nora had not moved. She sat with the Pentax in her lap and looked at the house through the windshield the way she looked at a print in the tray, waiting for it to finish coming up. In February, on the third stair, she had asked him whether the girl he had brought home knew. *The lot. Not why.* It was the same answer, now, for the person he wanted to ask about. He had kept it the same on purpose." },
+    { t: 'p', text: "Nora had not moved. She sat with the Pentax in her lap and looked at the house through the windshield the way she looked at a contact sheet under the loupe, not yet choosing. In February, on the third stair, she had asked him whether the girl he had brought home knew. *The lot. Not why.* It was the same answer, now, for the person he wanted to ask about. He had kept it the same on purpose." },
     { t: 'p', text: "“This is it,” Nora said." },
     { t: 'p', text: "It was not a question, but he answered it anyway." },
     { t: 'choice', id: 's5e03c1_step', style: 'action', prompt: "*She wants to see where.*", options: [
@@ -41,7 +41,7 @@ PART('the_porch', {
           { t: 'p', text: "He got out. She came round the car with the Pentax and stood on the front walk a long time, the way she had stood in front of Dale’s light table, and then she followed him up." },
           { t: 'p', text: "He stopped on the top step and put his hand flat on the rail where the paint had worn through to the wood." },
           { t: 'p', text: "“Here,” he said. He did not know how to say the rest of it, so he said it the short way. “Most of this year happened on this step, Nor. Somebody sat right there at dawn a month ago with a yard of air between us, and I didn’t move, and it was the best hour I had.”" },
-          { t: 'p', text: "Nora looked at the step a long time. Then she looked at him, the same length of time exactly, as if to be fair to both of them." }
+          { t: 'p', text: "Nora looked at the step for a while. Then she looked at him, the same length of time exactly, as if to be fair to both of them." }
         ] },
       { tag: 'From the walk', text: "Tell her from the walk. Let her go up alone.",
         fx: { stat: { 'nora.trust': 1 }, flag: { s5e3Step: 'walk' }, log: "Sat Jun 5, Jordan Avenue. Told Nora from the front walk and let her go up the porch alone." },
@@ -65,7 +65,7 @@ PART('the_porch', {
     { t: 'set', fx: { flag: { s5NoraPorchPhoto: true } } },
     { t: 'p', text: "She came and sat on the top step. After a while he sat too, one step down, so he was looking at the street and she was looking at the back of his head." },
     { t: 'p', text: "Down the block a sprinkler started up in somebody’s side yard, the only thing on Jordan Avenue keeping a schedule. The ticket stirred in the bicycle’s spokes." },
-    { t: 'p', text: "He had asked her once before. The third of January, a Sunday, because she had said people were nicer on Sundays. She had heard him out and told him not to say *sister* and to ask again in the summer. In May she had texted him that it was almost summer; then, when he came home, she had told him it was not summer yet, she had finals, she would say when. Nora did not let anybody else decide when a season had started." },
+    { t: 'p', text: "He had asked once before, in January. She had told him not to say *sister*, and to ask again in the summer. Nora did not let anybody else decide when a season had started." },
     { t: 'p', text: "“Okay,” Nora said. “I’ve seen it.”" },
     { t: 'choice', id: 's5e03c2_ask', style: 'dialogue', prompt: "*She told him to ask again in the summer. It is June, on the steps of the place.*", options: [
       { tag: 'Plainly', text: "Ask it plainly, once.",
@@ -119,7 +119,7 @@ PART('the_porch', {
         ] }
     ] },
     { t: 'p', text: "“ok,” Nora said, out loud, the way she wrote it on the board in purple, and he heard the period at the end of it as clearly as if she had set it down with a pen. Not the airy one from the film counter. The old one. Flat and final and filed." },
-    { t: 'p', text: "They sat a while longer. Neither of them was in a hurry to be the one who stood up. A boy went by on a skateboard, saw two people on a fraternity porch in June, and decided not to have an opinion about it. Nora took the lens cap of the D40 out of her pocket and put it back in, twice, which was as close as she came to fidgeting." },
+    { t: 'p', text: "They sat a while longer. Neither of them was in a hurry to be the one who stood up. A boy went by on a skateboard, saw two people on a fraternity porch in June, and decided not to have an opinion about it. Nora took the lens cap of the D40 out of the bag and put it back in, twice, which was as close as she came to fidgeting." },
     { t: 'p', text: "“The couch is terrible,” she said finally." },
     { t: 'p', text: "“The couch is new. Somebody left it in May.”" },
     { t: 'p', text: "“That’s what I mean. It’s already the worst thing here, and it’s only been a month.” She stood up and brushed off the back of her jeans. “Feed me.”" },

@@ -21,7 +21,7 @@ PART('parade', {
     { t: 'p', text: "“Observe, Kincaid. Strand has ridden this train for three weeks beside people who would not meet his eye. Today they have painted their young.” He nodded gravely to the child. The child nodded back. “Strand is to be released at ten, darling, with the rest of the Loop, like doves. Until then he is expected to sit at a desk and pretend to open the mail.”" },
     { t: 'p', text: "At his stop he stepped out backward and pointed up the stairs with the lanyard, at all of it." },
     { t: 'p', text: "“The city is that way. You will be fine. You are tall, and you are from a place with one of everything.”" },
-    { t: 'p', text: "Wes came up at Lake into a heat that had a hand in it. It was not ten o’clock and it was past eighty and wet, and the air between the buildings was full of paper. People were emptying it out of office windows twenty floors up, shredded, by the wastebasket, and it came down slowly through the sun and lay in everybody’s hair. He had been in this city for one day in his life, in January, in a coat. He did not know one street of it from another. Every street he could see was full to the walls." },
+    { t: 'p', text: "Wes came up at Lake into a heat that had a hand in it. It was not ten o’clock and it was past eighty and wet, and the air between the buildings was full of paper. People were emptying it out of office windows twenty floors up, shredded, by the wastebasket, and it came down slowly through the sun and lay in everybody’s hair. He had been in this city once, for a day, in winter. He did not know one street of it from another. Every street he could see was full to the walls." },
     { t: 'p', text: "He got as far as Washington, to a corner by the plaza with the big rusted Picasso in it, and stopped there because the crowd did. They were ten deep at the curb. There were boys up the light poles and a policeman telling them, without much hope, to come down." },
     { t: 'p', text: "She had not said where to stand. She had said she would find him. He thought that was a nice thing to say on a telephone and no way to run a morning, and he worked it out. A firm in the Loop meant LaSalle Street, or near it. LaSalle was west. A person let out of a building over there at ten would have to come along Washington at him, on this side, because the other side was barricades. So he put his back against a lamp post and faced west, and used the six inches he had on most of Illinois, and watched." },
     { t: 'p', text: "He watched for twenty minutes. Ten thousand faces came up Washington Street at him and he looked at every one of them he could. A dark head at about the right height, turning: a woman of forty, with a flag. A girl in sunglasses with her chin up, which was right, and a boyfriend, which was not. Linen, a pale dress, behind three men in sweaters; the men parted and it was somebody’s grandmother. Twice he was sure, at a distance, from a walk. Both times the walk came closer and belonged to a stranger. He had not known how many people held themselves a little like her until he needed one of them to be her." },
@@ -59,14 +59,14 @@ PART('parade', {
           { t: 'p', text: "He kept her arm. He shut his elbow on it against his ribs, and turned, and put his back to the weight." },
           { t: 'p', text: "It came into him across the shoulders, a few hundred people’s worth, and he had spent four weeks carrying steel for exactly this and had not known it. He set his feet. It leaned, and he leaned back, and it found somewhere else to go. Inside the space he had made there was room for one person, with her shoulder against his chest, and her notebook held up out of the way, and her face about four inches under his." },
           { t: 'p', text: "She had not dropped the pencil." },
-          { t: 'p', text: "“You are load-bearing,” Caroline said, to his shirt. “I had been told.”" },
+          { t: 'p', text: "“You are load-bearing,” Caroline said, to his shirt. “I had worked that out without being told.”" },
           { t: 'p', text: "The corner settled. He did not turn round again as soon as he could have. She did not suggest it." }
         ] },
       { tag: 'Trust', text: "Let go. She found him once.",
         fx: { stat: { 'caroline.tension': 1, 'caroline.bond': 1 }, flag: { s5e3Surge: 'let' }, log: "Fri Jun 11, Washington Street. She found me in two million people. When the crowd surged I let go and trusted her to do it again. She did." },
         blocks: [
           { t: 'p', text: "He let go. He opened his elbow, because to hold on was to pull her arm one way while the crowd took the rest of her another, and she had found him once in this already without any help from him." },
-          { t: 'p', text: "The crowd took her. It closed over the place where she had been like water over a dropped stone. He stood still and let it go round him, and looked, and there was paper in the air and a thousand people his eye slid off. He gave it ten seconds, and twenty. At thirty he found that trust was a thing you could feel in your stomach." },
+          { t: 'p', text: "The crowd took her. It closed over the place where she had been like water over a dropped stone. He stood still and let it go round him, and looked, and there was paper in the air and a thousand people his eye slid off. He gave it ten seconds, and twenty. At thirty he found he had stopped breathing." },
           { t: 'p', text: "“Caroline,” he said. He said it once, into all that noise, not loudly, and nobody heard it but him." },
           { t: 'p', text: "A hand came through the crook of his other arm, the right one, and settled." },
           { t: 'p', text: "“Twice in one morning,” she said. “You are not difficult.” She was a little out of breath, and there was more paper on her than before. She did not take the hand away again for an hour." }
@@ -99,7 +99,7 @@ PART('parade', {
     { t: 'p', text: "She stepped back as far as the crowd let her, and considered him as you consider a picture you have just hung." },
     { t: 'p', text: "“It will do,” she said. “You look like everybody else. I had not thought it could be managed.”" },
     { t: 'p', text: "He wore it the rest of the day." },
-    { t: 'p', text: "His phone went in his pocket, and again. The first was Nora’s number, and was not Nora. *this is TEDDY on noras phone. NEBRASKA is joining the BIG TEN. that makes 12. it is still going to be called the big ten. i have looked into it and nobody is doing anything.* He showed it to Caroline. She read it through her sunglasses with great attention." },
+    { t: 'p', text: "His phone went in his pocket, and again. The first was Nora’s number, and was not Nora. *this is TEDDY on noras phone. NEBRASKA IS GOING TO JOIN THE BIG TEN today. the regents vote. that will make 12. it is still going to be called the big ten. i have looked into it and nobody is doing anything.* He showed it to Caroline. She read it through her sunglasses with great attention." },
     { t: 'p', text: "“Your brother has found the flaw in the Midwest,” she said. “Tell him the desk is with him.”" },
     { t: 'p', text: "The second was a 219 number he had by heart, and a prepaid Razr, at ten cents a text." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
@@ -121,7 +121,7 @@ PART('parade', {
           { t: 'p', text: "He had taken one, over his head, like everyone else on the corner. It had the bus in it, small, and the Cup, smaller, and the back of a sleeping child. He sent it." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
             { from: 'dani', text: "ur THERE", time: 'Fri 11:56 AM' },
-            { from: 'dani', text: "pictures r a quarter carmel. worth it. showed ronnie", time: 'Fri 11:57 AM' }
+            { from: 'dani', text: "pictures r a quarter. worth it. showed ronnie", time: 'Fri 11:57 AM' }
           ] }
         ] },
       { tag: 'Later', text: "Leave it for tonight.", noSend: true,
@@ -141,9 +141,9 @@ PART('parade', {
         { t: 'p', text: "He had let her go once that day. He did not do it on a staircase. At the top there was a platform, and room, and he did not take the hand away as fast as he could have." }
       ] }
     ] },
-    { t: 'p', text: "She took him three stops north over the river, away from all of it, to a square of old trees across from a library, and chose a bench in it as a person chooses a pew. They had it for most of two hours. The paper was still coming out of her hair. He took a piece off her shoulder and she watched him do it." },
-    { t: 'p', text: "She wanted the crew. She wanted it in order. “Who is in charge of you?”" },
-    { t: 'p', text: "“Walt. He’s built like a mailbox. He says one word at a time.”" },
+    { t: 'p', text: "She took him north over the river, away from all of it, to a square of old trees across from a library, and chose a bench in it as a person chooses a pew. They had it for most of two hours. The paper was still coming out of her hair. He took a piece off her shoulder and she watched him do it." },
+    { t: 'p', text: "She asked for the crew, in order. “Mr. Walt first. I have had him at one remove for weeks and do not know what he looks like.”" },
+    { t: 'p', text: "“Built like a mailbox. He says one word at a time.”" },
     { t: 'p', text: "“Which word?”" },
     { t: 'p', text: "“*Son.*”" },
     { t: 'p', text: "“And what does it mean?”" },
@@ -152,11 +152,9 @@ PART('parade', {
     { t: 'p', text: "“It holds the steel where it’s supposed to be. You tie every crossing, so nothing moves when they pour. Then the concrete sets, and the concrete holds it. After that the wire doesn’t do anything. It’s just in there.”" },
     { t: 'p', text: "“For how long?”" },
     { t: 'p', text: "“For good.”" },
-    { t: 'p', text: "She thought about that with her head a little on one side. “It keeps a thing where it ought to be until something stronger arrives, and is then never thanked. I know several women like it.” She looked at his wrists, where the marks were, and then not at them. “And your sister saw her college.”" },
-    { t: 'p', text: "“She saw our porch. She took one picture all day, and that was it. She stood in the street about ten minutes first.”" },
-    { t: 'p', text: "“One.”" },
-    { t: 'p', text: "“One.”" },
-    { t: 'p', text: "“Then she knew what she had come for.” That was all she asked about it, and it was all he gave her. He had a good deal more from that Saturday, and none of it was his to hand over on a bench." },
+    { t: 'p', text: "She thought about that with her head a little on one side. “It keeps a thing where it ought to be until something stronger arrives, and is then never thanked. I know several women like it.” She looked at his wrists, where the marks were, and then not at them. “And your sister. You gave me one photograph on Sunday and not one other fact.”" },
+    { t: 'p', text: "“She said one word to my mother about the whole day. *Big.*”" },
+    { t: 'p', text: "“That is a review.” That was all she asked about it, and it was all he gave her. He had a good deal more from that Saturday, and none of it was his to hand over on a bench." },
     { t: 'p', text: "Toward five she said the other thing. She said it levelly, to the trees." },
     { t: 'p', text: "“Reid was on a rooftop today, with clients. I state it as a fact of whereabouts. He has been told that you are in town to see Mr. Strand; I made sure that it was true before I said it. Dinner tomorrow is at eight, in Wicker Park. It was not my idea.”" },
     { t: 'p', text: "He did not ask whose it was. That was rule four, and he had kept it since May, and it had not got any lighter. “Okay,” he said." },

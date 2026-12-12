@@ -22,7 +22,7 @@ PART('brother_k', {
     { t: 'set', fx: { flag: { s5ReidDinner: true } } },
     { t: 'p', text: "It was a narrow place with the tables too close together and the menu on a chalkboard. Reid was already there, at the back, and so was the bread, and a bottle, and three plates of something small that he had ordered for the table before the table existed." },
     { t: 'p', text: "He was up before Wes was halfway down the room. He came round the chairs with his hand out, and the hand turned into both arms, as it did. It was the whole hug, with the two thumps between the shoulder blades. Then he held Wes off by the shoulders to look at him." },
-    { t: 'p', text: "“Brother K!” He had about half his voice. The rest was on a rooftop on Michigan Avenue, where he had stood with his father’s clients for two days shouting at buses. “Look at this. Look at the *hat.* One parade and he’s converted. And the forearms—Care, did I call it? I called it in May. Popeye. I said you’d have to have an opinion.”" },
+    { t: 'p', text: "“Brother K!” He had about half his voice. The rest was on a rooftop on Michigan Avenue, where he had stood all Friday with his father’s clients shouting at buses. “Look at this. Look at the *hat.* One parade and he’s converted. And the forearms—Care, did I call it? I called it in May. Popeye. I said you’d have to have an opinion.”" },
     { t: 'p', text: "Caroline was in the chair against the wall, in a dark dress, with the pearls on. She looked at his forearms for exactly as long as she had been asked to." },
     { t: 'p', text: "“They appear to be attached,” she said. “Good evening, Mr. Kincaid.”" },
     { t: 'p', text: "“Sit, sit. I love this. Strand’s got him on a futon, Care rounds him up for the parade, and I get him for dinner. That’s a weekend.” Reid dropped into his chair and pushed the bread across. He was sunburned across the nose and entirely happy. “Two million people and she finds the one guy from Carmel. Eat that. It’s the thing they do.”" },
@@ -69,7 +69,7 @@ PART('brother_k', {
     { t: 'p', text: "“Oh, come *on.* That’s— no. That’s garbage.” He looked at Caroline, and he was angry for her too. “That’s your *roommate,* Care. They ran your roommate off a good guy with a photo album.” Back to Wes. He reached over the plates and took hold of his arm above the wrist, and kept it. “That is a rotten reason to lose a nice girl. Those girls ought to be ashamed of themselves. I’m sorry, man. I mean it. You didn’t have that coming.”" },
     { t: 'p', text: "“Thanks,” Wes said. It was hard to say, and it was meant." },
     { t: 'p', text: "“Ruth Ann does not do things for vague reasons,” said Caroline." },
-    { t: 'p', text: "She said it to the bread basket, quite pleasantly, and left it there. Wes heard it. It went into him like a pin. Two people at that table knew why Ruth Ann Yoder had stopped, and Reid was not one of them." },
+    { t: 'p', text: "She said it to the bread basket, quite pleasantly, and left it there. Wes heard it. It went into him like a pin." },
     { t: 'p', text: "“That’s what I’m saying,” said Reid, who had heard a compliment. “Serious girl.” He let go of the arm and picked up his glass, and over the rim of it the mischief came back into his eyes. He leaned his chair onto its back legs. He chuckled, low, like a man opening a drawer he was not supposed to." },
     { t: 'p', text: "“Okay. But it’s been a month. And I *know* you. You have never been single for longer than a long weekend in your life.” He pointed with the glass. “So which is it? You still making the rounds? Or are you zeroing in on somebody?”" },
     { t: 'p', text: "Wes did not answer right away." },
@@ -100,8 +100,8 @@ PART('brother_k', {
     { t: 'p', text: "Reid’s chair came down on all four legs. He laughed with what voice he had left, a big cracked warm laugh, and hit the table with the flat of his hand so that the forks jumped. He turned to her to share it. He was proud as a brother." },
     { t: 'p', text: "“Listen to him, Care. A ‘couple of girls.’ Brother K!”" },
     { t: 'p', text: "He did not ask who they were. He was too pleased. He had got exactly the answer he had hoped for about a man he liked, and he wanted nothing added to it." },
-    { t: 'p', text: "“Don’t tell me. I don’t want names. I want to *imagine* it.” He wiped his eyes with the heel of his hand. “I’m going to think about this in a conference room on Monday and it is going to get me to lunch.”" },
-    { t: 'p', text: "Wes smiled, because that was what the face was for. He understood that he had just been given something to carry, and that Reid would hand it to him again, with love, every time they met." },
+    { t: 'p', text: "He wiped his eyes with the heel of his hand. “I’m going to think about this in a conference room on Monday and it is going to get me to lunch.”" },
+    { t: 'p', text: "Wes smiled, because that was what the face was for. He had just been given something to carry, and Reid would hand it to him again, with love, every time they met." },
     { t: 'p', text: "Caroline had her water glass in her hand. Wes saw her put it down. She put it down very exactly, on the wet ring it had come from, and took her fingers off it one at a time." },
     { t: 'p', text: "“Mr. Kincaid has always been thorough,” she said, lightly, to Reid." },
     { t: 'p', text: "Reid roared. His hand had come to rest along the back of her chair; it was there for the rest of the night. She asked him something about the rooftop, and he told her, and she laughed in the right place. She did not look at Wes through the whole of the next course. It was a small place, with three people at the table, and she managed it without once seeming to." },
@@ -124,7 +124,7 @@ PART('brother_k', {
       { from: 'wes', text: "Yes.", time: 'Sat 11:41 PM' }
     ] },
     { t: 'p', text: "He had not been leaving early. He was now." },
-    { t: 'p', text: "She would have sent it from her own room, with the house asleep and the Range Rover gone back to Winnetka. Nothing had been said in front of Reid. Nothing was going to be. He set the alarm for a quarter to five, and put the hat on the milk crate where he would not forget it, and lay looking at somebody else’s ceiling." }
+    { t: 'p', text: "She would have sent it from her own room, with the house asleep and the Range Rover gone home. Nothing had been said in front of Reid. Nothing was going to be. He set the alarm for a quarter to five, and put the hat on the milk crate where he would not forget it, and lay looking at somebody else’s ceiling." }
   ],
   next: 'montrose'
 });

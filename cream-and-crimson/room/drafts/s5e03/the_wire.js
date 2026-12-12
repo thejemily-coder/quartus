@@ -67,7 +67,7 @@ PART('the_wire', {
     { t: 'p', text: "They went on about rivers for twenty minutes. She had a position on levees and a position on the Corps of Engineers and a position on a bridge to Kentucky that she had walked across at fourteen in order to be, briefly, a foreign national. Then it was the Fourth of July, which in Madison involved a regatta and boats that went a hundred and fifty miles an hour on the river, and which in Carmel, he admitted, involved a parade with a great many lawn tractors in it." },
     { t: 'p', text: "“Lawn tractors,” she said, with deep satisfaction. “I rest my case. I don’t even need to make it. You made it for me, with a *tractor.*”" },
     { t: 'p', text: "Then she stopped in the middle of the next sentence." },
-    { t: 'p', text: "“You’re not sad,” she said. “I said I’d ask. I’m asking.”" },
+    { t: 'p', text: "“You’re not sad,” she said. “I told you I didn’t mean sad. I’m checking anyway.”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“Good. That was the only question. The rest was rivers.” The screen door again. “Same time when I have another one, Kincaid. I always have another one.”" },
     { t: 'p', text: "She hung up. He sat on the step with the phone warm in his hand and found that he was smiling at the Hendersons’ maple, which had not done anything." },
@@ -115,8 +115,9 @@ PART('the_wire', {
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Fri 11:50 PM' }
     ] },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "Friday she gave him the week like a bound volume. Four days of the lanyard, done, and four mornings on the six-fifty-two. She had learned that the third car from the front was the quiet one, by sitting in the second and being made to hear a man’s whole opinion of the Cubs’ bullpen, and had moved. She had been given a desk, and a lamp that did not work, and a great deal of paper to put in an order that somebody else had already decided on." },
-    { t: 'p', text: "“The quiet car has rules,” she said. “Nobody wrote them. Everybody keeps them. It is the best-governed place in Illinois.”" },
+    { t: 'p', text: "“Four days of the lanyard,” she said. “Done. I have a desk, and a lamp that does not work, and a great deal of paper to put in an order somebody else decided on.”" },
+    { t: 'p', text: "“And the train?”" },
+    { t: 'p', text: "“The third car from the front is the quiet one. I learned it by sitting in the second and being given a man’s whole opinion of the Cubs’ bullpen. I moved.” A pause. “The quiet car has rules. “Nobody wrote them. Everybody keeps them. It is the best-governed place in Illinois.”" },
     { t: 'p', text: "He told her he was taking Nora to Bloomington in the morning, for the tour." },
     { t: 'p', text: "She was quiet a second. Then: “Report the porch.”" },
     { t: 'p', text: "He said he would. She said his name, and that was the end of it." }

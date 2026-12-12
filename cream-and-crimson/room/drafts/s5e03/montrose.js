@@ -21,7 +21,7 @@ PART('montrose', {
   blocks: [
     { t: 'p', text: "The Saab was already in the harbor lot, three spaces down from where he put the Accord. Its hood was warm. He had his bag in the trunk and two coffees from a gas station on Irving Park, and he carried them out past the boats, across the grass, to where the land stopped." },
     { t: 'p', text: "The rocks went down to the lake in steps, big squared blocks of limestone, pale, each one the size of a kitchen table. The sky was gray going to pink along the water, and the sun was a bright place in it that had not quite come clear. The wind was straight off the lake and it was cold. Away to the south the whole skyline stood up out of the haze with its lights still on, and nobody in it awake." },
-    { t: 'p', text: "She was there first. She sat on a block two steps down, in a cardigan, with her back as straight as it had been against a restaurant wall eight hours ago, and her shoes set side by side on the stone next to her. There was nobody else but a man with a fishing rod, a long way up, and a woman throwing something for a dog." },
+    { t: 'p', text: "She was there first. She sat on a block two steps down, in a cardigan, with her back as straight as it had been against a restaurant wall nine hours ago, and her shoes set side by side on the stone next to her. There was nobody else but a man with a fishing rod, a long way up, and a woman throwing something for a dog." },
     { t: 'p', text: "He came down and sat on the next block over, and reached across the gap, and put a coffee by her shoes. She looked at it. She did not look at him yet." },
     { t: 'if', cond: "f.s5e3Rounds === 'reid'", then: [
       { t: 'p', text: "“You said it to him very easily,” said Caroline." }
@@ -52,7 +52,7 @@ PART('montrose', {
     { t: 'p', text: "“It stands.”" },
     { t: 'p', text: "“Thank you.” Something went out of her shoulders that had been in them since the fish. “That was a very good answer. I had a great many replies ready, and not one for that.”" },
     { t: 'set', fx: { stat: { 'caroline.trust': 1 }, flag: { s5RocksOwned: true } } },
-    { t: 'p', text: "They sat with it. The fisherman cast. Out past the harbor mouth a sailboat was going by under an engine, with nobody on deck. He had four hours of road ahead of him and he did not want one mile of it." },
+    { t: 'p', text: "They sat with it. The fisherman cast. Out past the harbor mouth a sailboat was going by under an engine, with nobody on deck. He had three and a half hours of road ahead of him and he did not want one mile of it." },
     { t: 'p', text: "“Say the middle part again,” he said." },
     { t: 'p', text: "He had said it once before, on a picnic table by a river, and she had told him then she would say it as often as he liked. He had not asked since. She did not pretend not to know which part." },
     { t: 'p', text: "“I want to be with you.” It came as promptly as a thing kept by the door. “It has not altered. You are very frugal; that is twice in a month.” She pulled the cardigan across her. “There is a part that I left out of it in May. It did not seem a thing to say to a man in his good shoes.”" },
@@ -98,7 +98,7 @@ PART('montrose', {
     { t: 'p', text: "He heard it stop. He was that close. It caught on the way in and simply was not there, for one second, two; her lips had come a little apart, where his fingers had been. Her eyes were on his mouth, and then they were not." },
     { t: 'p', text: "Then she laughed. It was one short breath of a laugh, at herself, with her eyes shut." },
     { t: 'p', text: "“Well,” said Caroline. “There it is. I could not have told you more plainly with a diagram.”" },
-    { t: 'p', text: "She did not move away. Her face was a hand’s width from his and she left it there. He could feel her breathing now, a little quicker than the cold accounted for, and see where the sun had got into her eyelashes. They stayed that way a long time, long enough for the sailboat to go out of sight. It had everything in it that a kiss has. Neither of them said why it was not one. They both knew, and for once it did not need to be gone over." },
+    { t: 'p', text: "She did not move away. Her face was a hand’s width from his and she left it there. He could feel her breathing now, a little quicker than the cold accounted for, and see where the sun had got into her eyelashes. They stayed that way a long time, long enough for the sailboat to go out of sight. It had everything in it that a kiss has." },
     { t: 'set', fx: { stat: { 'caroline.tension': 1 } } },
     { t: 'p', text: "After a while she put her head back and looked at the sky, which had gone blue while they were not attending to it." },
     { t: 'p', text: "“What shall you tell them? On Monday. The man with the reel, and the one who says *Son.*”" },
@@ -130,7 +130,7 @@ PART('montrose', {
     { t: 'p', text: "Then she stepped back the half step the door allowed. She was very level. There was color in her face up to the eyes." },
     { t: 'p', text: "“That doesn’t count,” said Caroline." },
     { t: 'p', text: "“Doesn’t count.”" },
-    { t: 'p', text: "She was smiling. She had not arranged it; it had got out. He found that he was too, and that neither of them was going to do a thing about it. She had said in May that they were finished pretending in private. He had not known that it would look like this, two people grinning at each other over a car door about something that had not happened." },
+    { t: 'p', text: "She was smiling. It did not look arranged. He found that he was too, and that neither of them was going to do a thing about it. She had said in May that they were finished pretending in private. He had not known that it would look like this, two people grinning at each other over a car door about something that had not happened." },
     { t: 'set', fx: { flag: { s5DoesntCount: true } } },
     { t: 'p', text: "“Drive carefully,” she said. “Wear the hat. You are still pink on the one side.” She put her hand on the top of the door, and took it off again. “Wes.”" },
     { t: 'p', text: "That was all of it. She did not hug him. She walked the three spaces to the Saab with her hair down her back, and stood beside it, and did not get in." },

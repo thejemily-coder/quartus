@@ -25,7 +25,7 @@ PART('cold_open', {
     { t: 'p', text: "“My father, who is narrating. He has explained the offside rule twice since seven o’clock, and they were not the same rule. Reid, on a stool, with two men from his father’s office, both of whom appear to be called Brian. And my mother, who is on her feet. She does not watch television on her feet, Kincaid. I have never seen it done.” A breath. “I am told that the next goal ends it. Is that true, or is that my father?”" },
     { t: 'p', text: "“It’s true. Next one wins.”" },
     { t: 'p', text: "“Then I cannot think why they do not begin there.”" },
-    { t: 'p', text: "Through the screen a man in orange went in alone, and the goalie in white got a leg on it. Wes saw it stopped. He had counted to four when a kitchen in Lake Forest groaned down the telephone, all at once, like a floor taking weight." },
+    { t: 'p', text: "Through the screen a man in orange got a stick on a loose puck at the side of the net, and the goalie in white got a leg on it. Wes saw it stopped. He had counted to four when a kitchen in Lake Forest groaned down the telephone, all at once, like a floor taking weight." },
     { t: 'p', text: "“Something has been prevented,” said Caroline. “One of the Brians has put his tie in his mouth.”" },
     { t: 'p', text: "“It got saved. I saw it a while ago.”" },
     { t: 'p', text: "The line considered that." },
@@ -52,7 +52,7 @@ PART('cold_open', {
       { tag: 'Quiet', text: "Say nothing.",
         fx: { flag: { s5CupCall: 'nothing' }, log: "Wed Jun 9. She rang early from a back hall in Lake Forest, in overtime. When the kitchen went up she screamed. I said nothing about it." },
         blocks: [
-          { t: 'p', text: "He said nothing. He looked at the yard, and the Hendersons’ maple, and kept his mouth shut on it." },
+          { t: 'p', text: "He said nothing. He looked at the dark yard and kept his mouth shut on it." },
           { t: 'p', text: "She let four seconds go by. He knew whose they were." },
           { t: 'p', text: "“Thank you,” said Caroline." }
         ] },

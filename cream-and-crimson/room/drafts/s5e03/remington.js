@@ -1,4 +1,4 @@
-// S5E03 remington — "Remington" — ROAD STINGER — TIER-1 (Wes/Caroline). Sun Jun 13, 2010, about noon CDT.
+// S5E03 remington — "Remington" — ROAD STINGER — TIER-1 (Wes/Caroline). Sun Jun 13, 2010, about 9:20 AM CDT.
 // I-65 south, the Remington exit, a gas station under the turbines. Seam 8: byline particulars as montrose gives them
 // (E. Reade; files tomorrow; runs Thursday); the red hat on the passenger seat.
 // Visual voicemail 0:41 from CORRECTIONS DESK; road in it (the Saab). Gist: she has reread it; there is a paragraph she dislikes
@@ -8,7 +8,7 @@
 PART('remington', {
   title: "Remington",
   location: "I-65 south · the Remington exit",
-  time: 'Sun Jun 13, 2010 · 12:04 PM CDT',
+  time: 'Sun Jun 13, 2010 · 9:20 AM CDT',
   pov: 'wes',
   heat: 1,
   blocks: [
@@ -16,7 +16,7 @@ PART('remington', {
     { t: 'p', text: "At the Remington exit he pulled off for gas because the needle said to. Past the station’s grain elevator, in the fields on every side, the turbines stood in their squares of corn and turned. There was no wind on the ground at all. Up there, somehow, there was." },
     { t: 'p', text: "He put the nozzle in and leaned on the car and took the phone out from under the hat." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'CORRECTIONS DESK', text: "Voicemail · 0:41", time: 'Sun 10:52 AM' }
+      { from: 'CORRECTIONS DESK', text: "Voicemail · 0:41", time: 'Sun 7:12 AM' }
     ] },
     { t: 'p', text: "He did not have to read the name. He pressed it, and the pump clicked over the gallons beside him." },
     { t: 'p', text: "It began with road. Canvas, and wind getting under it, and the engine of a car that was older than either of them, in fourth. She was holding the BlackBerry too close." },
@@ -43,9 +43,9 @@ PART('remington', {
         fx: { stat: { 'caroline.trust': 1 }, flag: { s5Voicemail: true, s5e3First: 'text' }, log: "Sun Jun 13, Remington. Her voicemail was waiting: forty-one seconds. I sent back one word: thursday." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-            { from: 'wes', text: "thursday.", time: 'Sun 12:07 PM' }
+            { from: 'wes', text: "thursday.", time: 'Sun 9:23 AM' }
           ] },
-          { t: 'p', text: "It went. Nothing came back, and nothing was meant to. She was in a car somewhere north of him with both hands on the wheel, and the word would be there when she stopped." }
+          { t: 'p', text: "It went. Nothing came back, and nothing was meant to. She was somewhere north of him by now, at a kitchen table or a desk, and the word would be there when she looked." }
         ] }
     ] },
     { t: 'p', text: "He paid inside and came back out and put the hat on the passenger seat, crown up, where she could have seen it if she had been there." },

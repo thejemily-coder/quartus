@@ -22,7 +22,7 @@ PART('monday_exists', {
   pov: 'wes',
   heat: 5,
   blocks: [
-    { t: 'p', text: "The gravel at Morse Reservoir was still warm at twenty past nine. The yellow bulb was on at the end of the dock and the Camry stood in the drive, nose out, by itself. Her mother was on nights. Her father was closing the pharmacy and then had cards, which ran till one. Her brothers were at their cousins’ in Fort Wayne for the week. Every window in the house was dark but the two at ground level." },
+    { t: 'p', text: "The gravel at Morse Reservoir was still warm at twenty past nine. The yellow bulb was on at the end of the dock and the Camry stood in the drive, nose out, by itself. Her mother was on nights. Her father was closing the pharmacy and then had cards, which ran till one. Every window in the house was dark but the two at ground level." },
     { t: 'p', text: "The side door was off the latch. He let himself in and sat down on the step inside it, and had both boots unlaced and standing heels to the wall before it came to him that nobody had said anything. Three weeks ago the laces had taken him two minutes. His hands had come along since." },
     { t: 'p', text: "“Down here,” Hannah called. “Bring the corn.”" },
     { t: 'p', text: "There was a bag of frozen corn on the top stair, sweating onto a dish towel. He brought the corn." },
@@ -46,18 +46,13 @@ PART('monday_exists', {
     { t: 'p', text: "“That I’d have to see the Buick. And there’s a resident at Riverview who can’t find a vein with both hands and a map. Friday I’m standing there holding the bag while she digs, and I’m the kid, I don’t get to talk. So I said, *huh, look at that one,* like I’d seen a bird.”" },
     { t: 'p', text: "“Did she get it?”" },
     { t: 'p', text: "“She got the bird. You?”" },
-    { t: 'p', text: "“Wire. I’m fast enough now that nobody watches. And I took Nora down to Bloomington Saturday, for the tour.”" },
-    { t: 'p', text: "“The one where they walk backwards.”" },
-    { t: 'p', text: "“She took a picture of the guide’s shoes.”" },
-    { t: 'p', text: "“Did she like it?”" },
-    { t: 'p', text: "“My mom asked her how it was. She said, *Big.*”" },
-    { t: 'p', text: "“She liked it.” Hannah said it without having to think. “If she hadn’t, she’d have said nothing and gone downstairs. *Big* is Nora for sign me up.”" },
+    { t: 'p', text: "“Wire. I’m fast enough now that nobody watches.”" },
     { t: 'choice', id: 's5e03c5_north', style: 'dialogue', prompt: "*Thursday was hers to have. There were three places in the night to put it.*", options: [
       { tag: 'Before', text: "Tell her now, before anything. “I’m driving north Thursday.”",
         fx: { stat: { 'hannah.bond': 1 }, flag: { s5e3NorthWhen: 'before', s5HannahNorth: true, s5HannahNight2: true }, log: "Mon Jun 7, the Reyes basement. I told Hannah before anything else: north Thursday after work, back Sunday. She asked nothing." },
         blocks: [
           { t: 'p', text: "“I’m driving north Thursday,” he said, to the back of her neck, with his hand still on the shoulder. “After work. Back Sunday.”" },
-          { t: 'p', text: "She nodded once. She did not ask where north stopped, or what was in it. “Sixty-five’s all trucks on a Thursday night. Don’t sit behind one. I’m on nights the fourteenth, so come by before I go in.” That was the whole of it. He felt it go into the chart and the chart close." }
+          { t: 'p', text: "She nodded once. She did not ask whether it was the Chicago one. She had had that in the chart since the dock. “Sixty-five’s all trucks on a Thursday night. Don’t sit behind one. I’m on nights the fourteenth, so come by before I go in.” That was the whole of it. He felt it go into the chart and the chart close." }
         ] },
       { tag: 'After', text: "Keep leaning on the shoulder. Tell her after.",
         fx: { stat: { 'hannah.bond': 1 }, flag: { s5e3NorthWhen: 'after', s5HannahNorth: true, s5HannahNight2: true }, log: "Mon Jun 7, the Reyes basement. I told Hannah afterward: north Thursday after work, back Sunday. She asked nothing." },
@@ -84,7 +79,7 @@ PART('monday_exists', {
     { t: 'p', text: "He knelt up. She lay there getting her breath, flushed to the breastbone, looking at him with enormous satisfaction. He was hard enough that it ached." },
     { t: 'p', text: "“I want your mouth on me,” Wes said." },
     { t: 'p', text: "He heard it out in the room. He had never said a sentence like it to her. He had hardly said one to anybody; he took what was offered and was grateful, and had always called that manners. Her eyebrows went up and stayed there." },
-    { t: 'p', text: "“Okay.” She said it like signing for a delivery. Then she sat up, carefully, and the grin came, one side first. “Look at that. He asked. You stand there being polite till somebody assigns you something. Stand up. I’m not kneeling, I’ve got a shoulder.”" },
+    { t: 'p', text: "“Okay.” She said it like a woman initialing a chart. Then she sat up, carefully, and the grin came, one side first. “Look at that. He asked. You stand there being polite till somebody assigns you something. Stand up. I’m not kneeling, I’ve got a shoulder.”" },
     { t: 'p', text: "He stood in front of her. She sat on the edge of the cushion with her right arm in her lap, and took his cock in her left hand and looked up the length of him once. Then she took him into her mouth, slowly, a long way, her tongue flat along the underside of him. She did it as she did everything, thoroughly and with attention, watching his face to see what worked. When she found what worked she did that. Her hand closed round the base of him and moved with her mouth. He put his fingers in her hair, on the good side, and she made a sound of agreement round him that he felt in his knees." },
     { t: 'p', text: "“Hannah—”" },
     { t: 'p', text: "She let him slide out of her mouth, wet, and held him still in her fist. “No. That’s not where this one ends. Get the thing.”" },
@@ -105,7 +100,7 @@ PART('monday_exists', {
     { t: 'p', text: "After he had dealt with the condom she turned over, slowly, bad shoulder up, and put herself against him with her head on his chest. Her ear was over his heart. She lay very still there, and her breathing went shallow and even for what he judged to be thirty seconds; she did thirty when she meant it. She did not tell him she was counting, and she did not give him the number. He knew, and he let her have it." },
     { t: 'if', cond: "f.s5e3NorthWhen === 'after'", then: [
       { t: 'p', text: "“I’m driving north Thursday,” he said, to the top of her head. “After work. Back Sunday.”" },
-      { t: 'p', text: "“Okay,” Hannah said, to the ceiling. She did not ask where north stopped, or what was in it. “Eat before you drive. Not during, I’ve seen during. I’m on nights the fourteenth. Come find me before I go in.” Then she put her ear back where it had been." }
+      { t: 'p', text: "“Okay,” Hannah said, to the ceiling. She did not ask whether it was the Chicago one. She had had that in the chart since the dock. “Eat before you drive. Not during, I’ve seen during. I’m on nights the fourteenth. Come find me before I go in.” Then she put her ear back where it had been." }
     ] },
     { t: 'p', text: "“Your shoulder,” he said, some time later." },
     { t: 'p', text: "“Better than the corn. Don’t let it go to your head, the corn was frozen.”" },
@@ -113,7 +108,7 @@ PART('monday_exists', {
     { t: 'p', text: "She walked him up in his blue flannel, which lived on a hook by the laundry room and which she had put on bad arm first. He sat on the step and did his boots. The bulb over the side door had its moths." },
     { t: 'if', cond: "f.s5e3NorthWhen === 'door'", then: [
       { t: 'p', text: "“I’m driving north Thursday,” he said, with a lace in each hand. “After work. Back Sunday.”" },
-      { t: 'p', text: "She was leaning in the frame. She looked past him at the bulb for the space of a breath, and answered it there. “Sunday night that road’s full of people who’ve been on a lake all day. Leave early.” She did not ask where north stopped, or what was in it. “I’m on nights the fourteenth. Come by before I go in.”" }
+      { t: 'p', text: "She was leaning in the frame. She looked past him at the bulb for the space of a breath, and answered it there. “Sunday night that road’s full of people who’ve been on a lake all day. Leave early.” She did not ask whether it was the Chicago one. She had had that in the chart since the dock. “I’m on nights the fourteenth. Come by before I go in.”" }
     ] },
     { t: 'p', text: "“Go home,” Hannah said. “You’ve got wire at seven, and I’ve got a refrigerator in Cicero who’s going to fall again.” She touched two knuckles to the side of his jaw, as you would knock on a door you knew, and shut the door on the moths." },
     { t: 'card', kind: 'time', text: "TUESDAY · 7:52 AM · the site" },
