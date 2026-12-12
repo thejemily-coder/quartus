@@ -14,7 +14,7 @@ PART('a_friends_family', {
   pov: 'wes',
   heat: 2,
   blocks: [
-    { t: 'p', text: "Behind him, through the screen, his sister’s print lay on a dish towel on the kitchen table with a saucer on each corner. It had been there since one o’clock that morning. The Hendersons’ sprinkler, at night, lit from underneath, every drop a wire. Nobody had been allowed to move it and nobody had tried." },
+    { t: 'p', text: "Behind him, through the screen, his sister’s print lay on a dish towel on the kitchen table with a saucer on each corner. It had been there since one o’clock that morning. Nobody had been allowed to move it and nobody had tried." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sat 11:48 PM' }
     ] },
@@ -28,17 +28,17 @@ PART('a_friends_family', {
     { t: 'p', text: "“The House has voted to stop requiring people to lie as a condition of being shot at. The desk approves. It observes that the motion took seventeen years to carry, and would have fitted on an index card. And it is to wait on a study, due in December, of whether the troops will mind. Nobody, I notice, commissioned a study before asking them to lie.”" },
     { t: 'p', text: "He thought of a man on a dozer in Clarksville, with a daughter who had named it." },
     { t: 'p', text: "“Tack served under it. The whole time he was in.”" },
-    { t: 'p', text: "“What does Mr. Tackett say?”" },
+    { t: 'p', text: "“What does your Mr. Tackett say?”" },
     { t: 'p', text: "“He’d say *Huh.*”" },
-    { t: 'p', text: "“Yes. I have heard him say it. One wants it translated, and then one sees that it has already ruled.” She moved the phone. “Now. I have been talking since I rang. Item, please, from the correspondent. His week.”" },
+    { t: 'p', text: "“Yes. You have quoted him. One wants it translated, and then one sees that it has already ruled.” She moved the phone. “Now. I have been talking since I rang. Item, please, from the correspondent. His week.”" },
     { t: 'choice', id: 's5e02c9_weekend', style: 'dialogue', prompt: "*She asked for his week as an Item. Tomorrow was part of it.*", options: [
       { tag: 'The week', text: "Give her the heat and the wire.",
         fx: { stat: { 'caroline.trust': 1 }, flag: { s5e2Weekend: 'heat' }, log: "Sat May 29, call #103. She asked for my week. I gave her the heat and the wire." },
         blocks: [
-          { t: 'p', text: "“Item. It was ninety on the slab by ten every morning and it didn’t let up. The bars get too hot to hold bare. You can’t tie in thick gloves, so you tie fast. I’m at about one in three that I don’t have to cut out and do over.”" },
-          { t: 'p', text: "“That is thirty-three percent.”" },
+          { t: 'p', text: "“Item. It was ninety on the slab by ten every morning and it didn’t let up. The bars get too hot to hold bare. You can’t tie in thick gloves, so you tie fast. I’m at about two in three that I don’t have to cut out and do over.”" },
+          { t: 'p', text: "“That is sixty-six percent.”" },
           { t: 'p', text: "“It’s up from nine.”" },
-          { t: 'p', text: "“Then I retract the tone. From nine to thirty-three in a week is a landslide. Men have been sent to the Senate on less.” She considered. “And is it good work? I am not asking whether it is hard. You have told me that it is hard. I am asking the other thing.”" },
+          { t: 'p', text: "“Then I retract the tone. From nine to sixty-six in a week is a landslide. Men have been sent to the Senate on less.” She considered. “And is it good work? I am not asking whether it is hard. You have told me that it is hard. I am asking the other thing.”" },
           { t: 'p', text: "“Yeah. It is. You tie a mat, and Tuesday they pour on it, and it’s under there for good. Nobody’s ever going to see it again. But it’s why the floor holds.”" },
           { t: 'p', text: "“That is the best case for a floor that I have ever heard made.” It was dry, and it was fond. “Thank you. That was a real Item. I shall think of it on Tuesday, when I am standing on somebody else’s.”" },
           { t: 'p', text: "He had tomorrow in his mouth, and he let it stay there. It was a day off. It was his. She had not asked him to account for his days, and he found that he could keep one to himself without it turning into a lie. He was not sure she would have agreed. He noted that he was not sure." }
@@ -52,7 +52,7 @@ PART('a_friends_family', {
           { t: 'p', text: "He had built it on the slab on Friday, and taken it apart, and built it again. It was eleven words, and every one of them was true. It had no name in it. It had no *he* and no *she.* It was the same size and shape as a sentence she had carried in her own mouth all one Saturday morning, about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
           { t: 'p', text: "She took it whole. He heard her do it: one breath, no longer than any other." },
           { t: 'p', text: "“Then you will be in a crowd of three hundred thousand,” said Caroline, “and I shall know precisely where you are. It is a novel sensation.”" },
-          { t: 'p', text: "“I’ve never been. Twenty miles from it my whole life. We always had it on the radio in the garage.”" },
+          { t: 'p', text: "“I’ve never been. Twenty-five miles from it my whole life. We always had it on the radio in the garage.”" },
           { t: 'p', text: "A pause." },
           { t: 'p', text: "“I shall listen to it,” she said. “I gather one listens.”" },
           { t: 'p', text: "“One does.”" },
@@ -61,7 +61,7 @@ PART('a_friends_family', {
       { tag: 'Both', text: "The heat and the wire. Then tomorrow.",
         fx: { stat: { 'caroline.trust': 1 }, flag: { s5e2Weekend: 'both', s5RaceTold: true }, log: "Sat May 29, call #103. I gave her the week on the slab, and then tomorrow: the 500, a friend's family's passes. No name. No lie." },
         blocks: [
-          { t: 'p', text: "“Item. It was ninety on the slab by ten every morning. The bars get too hot to hold bare, and you can’t tie in thick gloves, so you tie fast. I’m at about one in three that hold.”" },
+          { t: 'p', text: "“Item. It was ninety on the slab by ten every morning. The bars get too hot to hold bare, and you can’t tie in thick gloves, so you tie fast. I’m at about two in three that hold.”" },
           { t: 'p', text: "“Up from one in eleven. The desk keeps your figures. That is a landslide, Kincaid.”" },
           { t: 'p', text: "“And I’m going to the race tomorrow. The 500. A friend’s family has passes. I’m going down for the day.”" },
           { t: 'p', text: "He had put it second on purpose, so that it would be one more thing in a week and not an announcement. It was eleven words and each of them was true. It had no name in it, and no *he* and no *she.* It was the same size and shape as a sentence she had once carried about a friend’s brother, in case anybody asked. He did not think she missed that. She did not remark on it." },
@@ -94,7 +94,7 @@ PART('a_friends_family', {
     ] },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Good night, Wes.”" },
-    { t: 'p', text: "There was no catch in it this time and no breath taken first. It was only what she said now." },
+    { t: 'p', text: "It was only what she said now." },
     { t: 'p', text: "“Night.”" }
   ],
   next: 'the_500'

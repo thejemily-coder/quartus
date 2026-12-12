@@ -10,7 +10,7 @@ PART('pace_car', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The north leg of 465 at two in the morning belonged to trucks. He had the windows down and the radio off and the Accord at sixty-two, and the air that came through the car was the first cool thing that had touched him since Saturday. The phone was on the passenger seat. His boots were on the floor under it; he was driving in his socks." },
+    { t: 'p', text: "He had sat in the Accord at her curb a long while before he turned the key. The north leg of 465 at two in the morning belonged to trucks. He had the windows down and the radio off and the Accord at sixty-two, and the air that came through the car was the first cool thing that had touched him since Saturday. The phone was on the passenger seat. His boots were on the floor under it; he was driving in his socks." },
     { t: 'p', text: "The seat lit up as he came down the ramp at Meridian. He read it at the red light at the bottom, with nobody behind him for a mile." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
       { from: 'Doug', text: "roof rules: what happens on the roof stays on the roof. also u snore. lightly. like a pace car.", time: 'Mon 2:11 AM' }
@@ -35,7 +35,7 @@ PART('pace_car', {
         ] }
     ] },
     { t: 'p', text: "The cul-de-sac was dark from end to end. The keypad took its four numbers. He stood the boots on the mudroom bench where they had started, two weeks ago, with a note on them." },
-    { t: 'p', text: "The hall board had a new line. Under his father’s capitals, in purple, slanting uphill:" },
+    { t: 'p', text: "The hall board had a new line. In the corner where his father’s capitals had been, in purple, slanting uphill:" },
     { t: 'beat', text: "*N. — ASLEEP. LEGALLY.*" },
     { t: 'p', text: "He unbuckled the Hamilton in the dark and wound it by feel, twenty turns, and buckled it back on. It was Memorial Day. He had to tell somebody something by supper, and he would rather it were by lunch." }
   ],

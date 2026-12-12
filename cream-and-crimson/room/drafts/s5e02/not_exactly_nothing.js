@@ -42,7 +42,7 @@ PART('not_exactly_nothing', {
       { tag: 'Truth', text: "In order. Plain.",
         fx: { stat: { 'piper.spark': 1, 'piper.closer': 1 }, flag: { s5e2PiperTruth: 'order', s5PiperTold: true }, log: "Thu May 27. I called Doug for the first time and told her both things, in order, before I said yes to Sunday." },
         blocks: [
-          { t: 'p', text: "“One. I’m sleeping with an ex. We’re transparent with each other about everything. That includes that we’re not getting back together. She said it first, and I said it back, and nobody’s waiting for it to change.”" },
+          { t: 'p', text: "“One. I’m sleeping with an ex. We’re transparent with each other about everything. That includes that we’re not getting back together. Neither of us is waiting for it to change.”" },
           { t: 'p', text: "“Copy.” Small, quick, a pencil going." },
           { t: 'p', text: "“Two. There’s someone else.” He looked at the Hendersons’ sprinkler head, which was down for the night. “She’s not exactly nothing. But she’s not really anything right now either.”" }
         ] },
@@ -75,7 +75,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "“There’s not really anything going on there. That part’s just true. But she’s a person who’s relevant, if you and I are going to have this conversation. So she’s in it.”" },
     { t: 'p', text: "“She’s in it.”" },
     { t: 'p', text: "“She’s in it.”" },
-    { t: 'p', text: "The laugh ran down. For about half a second there was nobody in the booth at all. He could hear her breathe, and a dog a long way behind her, and he had the idea that she was looking at something that was not in the garage. He did not know what. She did not tell him. She did not ask him one thing." },
+    { t: 'p', text: "The laugh ran down. For about half a second there was nobody in the booth at all. He could hear her breathe, and a dog a long way behind her, and he had the idea that she was looking at something that was not in the garage. She did not ask him one thing." },
     { t: 'p', text: "“Okay,” Piper said. “That’s an answer. That’s the first one you ever gave me. You went oh-for-two in the spring, I kept the box score.”" },
     { t: 'p', text: "“I know you did.”" },
     { t: 'p', text: "“The ceiling one I liked. I told you so at the time. The roof one I let slide, because you’d just talked me off a gutter and it seemed rude.”" },
@@ -88,7 +88,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "“I know you can. That’s why there’s a cooler. I don’t Sharpie a cooler on a maybe.”" },
     { t: 'p', text: "“When did you Sharpie it?”" },
     { t: 'p', text: "“That’s a roof question,” Piper said, with dignity, “and we are not on a roof.”" },
-    { t: 'p', text: "A moth was working on the porch light. She wanted to know why he sounded like he was lying down, and he said he was sitting up, this was just what he sounded like now. He had spent a week on a lumber pile and four days tying wire. He could not make a fist before nine in the morning." },
+    { t: 'p', text: "She wanted to know why he sounded like he was lying down, and he said he was sitting up, this was just what he sounded like now. He had spent a week on a lumber pile and four days tying wire." },
     { t: 'p', text: "“Lambda has a *trade.*”" },
     { t: 'p', text: "“Lambda has a reel on his belt and ten bad ties in his pocket.”" },
     { t: 'p', text: "“I don’t know what any of that is and I’m keeping all of it. Keep the belt.”" },
@@ -97,8 +97,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "“How’d it sit?”" },
     { t: 'p', text: "“A man who’s had a headset on for forty years took his glasses off and told me I talk too fast.” A beat. “And then he said, do it again.”" },
     { t: 'p', text: "“That’s good.”" },
-    { t: 'p', text: "“That’s the best thing that’s ever happened to me, and I had to go stand in a stairwell about it.” She went on without a seam. “You know I had a shift? In the spring. WIUX, Sunday mornings, two to six. Nobody’s up. That’s the point, you can’t hurt anybody. They sent me to a women’s tennis match once and it rained, and I called a rain delay for forty minutes. Forty minutes of a tarp. Nothing happening. A guy with a squeegee.” She sounded fond of him. “Which is the whole job. Anybody can call a pass.”" },
-    { t: 'p', text: "He thought that was probably true of more than radio, and kept it to himself." },
+    { t: 'p', text: "“That’s the best thing that’s ever happened to me, and I had to go stand in a stairwell about it.” She went on without a seam. “I called a rain delay once for WIUX. Forty minutes of a tarp and a guy with a squeegee. Anybody can call a pass.”" },
     { t: 'p', text: "“*Logistics,*” Piper said, and the back row got it again. “Sixteenth and Georgetown. The corner. Six in the morning, and I mean six, the gates go at six and after that it’s a migration. Park on a lawn. Pay the lawn. Bring nothing glass. Wear real shoes, it’s an infield, and wear a shirt you do not love.”" },
     { t: 'p', text: "“What happens to the shirt?”" },
     { t: 'p', text: "“*May* happens to the shirt.”" },
@@ -106,7 +105,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "“Say the other thing.”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“He said *yes,* folks.” Quietly, for her, almost to herself; he had the impression of a fist going up in a dark garage with nobody there to see it. “Lambda is *entered.* Get some sleep. Hydrate. Doug’s clear.”" },
-    { t: 'p', text: "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told two people the truth in two weeks, in two different directions, and neither of them had asked him for anything he did not have. He was not used to it. He thought he could get used to it." },
+    { t: 'p', text: "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told two people the truth in two weeks, in two different directions, and neither of them had asked him for anything he did not have." },
     { t: 'p', text: "Inside, his mother had left the light on over the stove. He went in and found a shirt he did not love." }
   ],
   next: 'twelve_forty'

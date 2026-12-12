@@ -48,7 +48,7 @@ PART('franklin', {
     { t: 'p', text: "Her volleyball kneepads, the left one split at the seam. A string of Christmas lights balled up like yarn. And the shoebox, with *STUBS* across the lid in marker." },
     { t: 'p', text: "She sat down on the floor with it in her lap and took the lid off." },
     { t: 'p', text: "She took out one stub. She held it by its edges, the way you hold a photograph, and looked at it for a little while. Her face did not do anything." },
-    { t: 'p', text: "She put it back where it had been, in its place among the others. She put the lid on. She stood on the desk chair, which rolled, and she said “*Whoa.* Thank you,” to it, and put the shoebox on the closet shelf, up high, at the back, behind the winter blankets, where a thing goes that you are keeping and not using." },
+    { t: 'p', text: "She put it back where it had been, in its place among the others. She put the lid on. She stood on the desk chair, which rolled, and she said “*Whoa.* Thank you,” to it, and put the shoebox on the closet shelf, up high, at the back, behind the winter blankets." },
     { t: 'p', text: "Under the bed her laptop was zipped in its bag. It had been zipped in its bag since the seventh." },
     { t: 'p', text: "Her phone buzzed on the quilt. It was the blue Razr. She flipped it open." },
     { t: 'phone', app: 'sms', owner: 'kelsey', thread: 'Tori', items: [

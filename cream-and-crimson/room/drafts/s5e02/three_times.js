@@ -44,17 +44,18 @@ PART('three_times', {
     { t: 'p', text: "“Wes, you must not, I am in a *house*—” She had her hand over her mouth. He could hear the hand. He could hear a bed, and a pillow being put to some use. “There are people. There are *ancestors.*”" },
     { t: 'p', text: "“Caroline.”" },
     { t: 'p', text: "He had not planned it. It was simply what was in his mouth when he was that pleased with her: the name, the three plain syllables, laughing. She made a noise as though he had pushed her off a dock." },
-    { t: 'p', text: "It took her most of a minute to come back. He sat and listened to her do it, the long shaky breaths, one last small honk that got out late, like a guest who had not heard the party was over. For the whole of that minute there was nothing under it. He checked, because he had got in the habit of checking. There was no river in it, and no date that could not be given. There were two people and a chart with an arrow on it." },
+    { t: 'p', text: "It took her most of a minute to come back. He sat and listened to her do it, the long shaky breaths, one last small honk that got out late, like a guest who had not heard the party was over. For the whole of that minute there was nothing under it. There were two people and a chart with an arrow on it." },
     { t: 'p', text: "When she spoke again it was quiet, and she said it as a plain use of the thing." },
     { t: 'p', text: "“Wes. Thank you. I had not laughed since a river.”" },
     { t: 'set', fx: { stat: { 'caroline.tension': 1 } } },
     { t: 'p', text: "He did not answer that at once. It had gone into him somewhere low, under the ribs." },
-    { t: 'p', text: "“That is three,” Caroline said. She had heard the count herself; of course she had. “In one telephone call. I shall have to ration.”" },
+    { t: 'p', text: "“That is three times I have said your name in ten minutes,” Caroline said. “I shall have to ration.”" },
     { t: 'p', text: "“Don’t ration on my account.”" },
     { t: 'p', text: "“It is not on your account. It is on mine. I have a fixed supply of composure and I am in a house.” She blew her nose, briskly. He was fairly sure nobody else alive had heard her do it. “Now. I have had post. Three pieces. You may have them in order of weight.”" },
     { t: 'p', text: "“Lightest first.”" },
     { t: 'p', text: "“Kasia. A photograph, sent to my telephone, of an empty lifeguard’s chair at what I take to be a municipal pool. And under it one word: *employed.* That is the whole letter. I have never seen so much dread got into a chair.”" },
-    { t: 'p', text: "“Kokomo will drown politely, in order of arrival, while she draws it. Next. Pohl has written again, and it is more than a word this time. I am to have six hundred words on the trustees by August. The August meeting is the one at which they vote the fee.” A page turned. “She has given me a body with nine heads and asked for its opinion.”" },
+    { t: 'p', text: "“Kokomo will drown politely, in order of arrival, while she draws it.”" },
+    { t: 'p', text: "“Next,” she said. “Pohl has written again, and it is more than a word this time. I am to have six hundred words on the trustees by August. The August meeting is the one at which they vote the fee.” A page turned. “She has given me a body with nine heads and asked for its opinion.”" },
     { t: 'p', text: "“Can you get a door open?”" },
     { t: 'p', text: "“I can get a minute book open. It is the same thing with better hinges. And the third.” She slowed down. “The other thing has acquired a deadline. That is the whole of what the desk will say. It is very pleased, I may tell you, to have something it will not say that is not sad.”" },
     { t: 'p', text: "He did not know what the other thing was. He had not known on the eleventh, when it was being arranged. He knew what her voice did when she mentioned it, which was to stand up a little straighter, and he found that was enough to be glad about." },
@@ -74,9 +75,9 @@ PART('three_times', {
     { t: 'p', text: "“Yes. I can hear that you did.”" },
     { t: 'p', text: "A second of line noise. Two hundred and ten miles of it, the faint sea-sound a telephone makes when nobody is talking. He did not fill it. It was hers." },
     { t: 'p', text: "“I have not told you the end of the hedge,” said Caroline." },
-    { t: 'p', text: "She was funny inside the same breath. He noticed how fast. She did the gardener, who was a Mr. Hobbs and had been told; she did the card to Maine, which had gone through three drafts in committee and now began, *Dear Sylvia, You will think us very interfering.* Every voice was right, and every line landed, and he laughed at each one because each one was good. He could not have said what it cost her. He could hear only that she paid it without slowing down." },
+    { t: 'p', text: "She was funny inside the same breath. She did the gardener, who was a Mr. Hobbs and had been told; she did the card to Maine, which had gone through three drafts in committee and now began, *Dear Sylvia, You will think us very interfering.* Every voice was right, and he laughed at each one. He could not have said what it cost her. He could hear only that she paid it without slowing down." },
     { t: 'p', text: "“Go and be rested at someone’s steel,” she said, when the hedge was finished. “The desk is closed.”" },
-    { t: 'p', text: "The line went. No name on the end of it. She had spent three in ten minutes, and she was a girl who rationed." }
+    { t: 'p', text: "The line went. No name on the end of it." }
   ],
   next: 'anonymous'
 });

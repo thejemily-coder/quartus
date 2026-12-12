@@ -19,7 +19,7 @@ PART('promoted_to_wire', {
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "He had it on the first ring. His hand closed now." },
     { t: 'p', text: "“Kincaid.”" },
-    { t: 'p', text: "It was warm, and it had its sleeves rolled. It was a desk again. On Monday they had handed each other every sentence with two hands. Tonight she simply said his name and waited for him to be amusing, and he heard that it was easier, and heard her hear it." },
+    { t: 'p', text: "It was warm, and it had its sleeves rolled. It was a desk again. On Monday they had handed each other every sentence with two hands. Tonight she simply said his name and waited for him to be amusing." },
     { t: 'p', text: "“Hi.”" },
     { t: 'p', text: "“The desk is open and has nothing whatever of its own. It will take yours. Item, please. From the field.”" },
     { t: 'p', text: "“Item. I’m off the pile.”" },
@@ -37,7 +37,7 @@ PART('promoted_to_wire', {
     { t: 'p', text: "He took one out of the pocket and looked at it under the light. It was the size of a wishbone and had gone wrong at the second twist. He put it back with the others. It was spoken for." },
     { t: 'p', text: "“Now,” said Caroline. “Tuesday. You will have been waiting.”" },
     { t: 'p', text: "“I was on a pile.”" },
-    { t: 'p', text: "“You were on a pile with a radio. Do not be modest; it is beneath a man who has been promoted. In Pennsylvania a senator of thirty years’ standing changed his party last spring in order to keep his seat, and on Tuesday the party he changed to declined to keep him. The desk regards that as a correction. It was run rather late, on an inside page, but it was run. And Kentucky has nominated an eye doctor who does not care for the government he is asking to join.”" },
+    { t: 'p', text: "“You were on a pile with a radio. Do not be modest; it is beneath a man who has been promoted. In Pennsylvania a senator of nearly thirty years’ standing changed his party last spring in order to keep his seat, and on Tuesday the party he changed to declined to keep him. The desk regards that as a correction. It was run rather late, on an inside page, but it was run. And Kentucky has nominated an eye doctor who does not care for the government he is asking to join.”" },
     { t: 'p', text: "“So the field did all right this week.”" },
     { t: 'p', text: "A short silence, in which she decided how much of that to allow." },
     { t: 'p', text: "“The field is having a year,” she said. “I concede the year. You are not to gloat. You are to file.”" },
@@ -58,12 +58,12 @@ PART('promoted_to_wire', {
     { t: 'p', text: "“Nothing.”" },
     { t: 'p', text: "He waited for the rest of the sentence. It was always a setup. *Nothing* was a word she used to clear a space before she put something elaborate in it." },
     { t: 'p', text: "“I mean it as a report,” Caroline said. “I have nothing to do until June. I am not employed, I am not enrolled, and I am not wanted on the committee, which has gone on to hedges. I have read the paper through to the shipping news by nine each morning. Today I went down to the lake twice to look at it.” A beat. “It was there both times.”" },
-    { t: 'p', text: "He laughed, and then he heard what was under it, and stopped. A month ago she would have dressed that. She would have made it an Item and given it a headline and stood well back. Tonight she had put it down bare, a girl with a long day and no use for it, and had let him see that it was bare. It was a small thing to be trusted with. He found that it sat in his chest about where the wire sat in his pocket." },
+    { t: 'p', text: "He laughed, and then he heard what was under it, and stopped. A month ago she would have made it an Item and stood well back. He found that it sat in his chest about where the wire sat in his pocket." },
     { t: 'p', text: "“That sounds like a long day.”" },
     { t: 'p', text: "“It was eleven hours and I was present for every one. I should not have said so on a telephone a month ago. I should have told you that the desk was resting between editions.” She sounded surprised, and not displeased. “I find that it costs nothing to say. One wonders what one was economizing for.”" },
     { t: 'p', text: "“I’ve got Isaiah tomorrow. He’s coming up on the bus. We’re going to find a court.”" },
     { t: 'p', text: "“Then give him my regards. He will not know what to do with them; give them anyway.” He heard her stand up. “And go to bed. You have a Saturday.”" },
-    { t: 'p', text: "The line went. There was no name on the end of it, old or new. He noticed that, and noticed that he did not mind it, which was new too. He sat on the step with the oiled boots and ten failures, one of them promised, and the moth got to the top of the screen and started down again." }
+    { t: 'p', text: "The line went. There was no name on the end of it, old or new. He sat on the step with the oiled boots and ten failures, one of them promised, and the moth got to the top of the screen and started down again." }
   ],
   next: 'greyhound'
 });
