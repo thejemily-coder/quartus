@@ -56,7 +56,8 @@ const DEFAULT_MAJORS = {
   s4e10: 's4e10c1_first,s4e10c2_tried,s4e10c3_lie,s4e10c4_shout,s4e10c5_lindsay,s4e10c6_hannah,s4e10c7_tell,s4e10c8_believe,s4e10c9_face,s4e10c10_nap,s4e10c11_rain,s4e10c12_gate,s4e10c13_kiss',
   s4e11: 's4e11c1_bench,s4e11c2_noted,s4e11c3_truth,s4e11c4_stairs,s4e11c5_reid,s4e11c6_rush,s4e11c7_lamp,s4e11c8_fence,s4e11c9_tray,s4e11c10_bait,s4e11c11_ruling,s4e11c12_tack,s4e11c13_roof',
   s4e12: 's4e12c1_declined,s4e12c2_postcard,s4e12c3_leave,s4e12c4_line,s4e12c5_bench,s4e12c6_fourth,s4e12c7_cant,s4e12c8_friday,s4e12c9_lindsay,s4e12c10_reid,s4e12c11_key,s4e12c12_vol1,s4e12c13_first,s4e12c14_answer',
-  s5e01: 's5e01c1_morning,s5e01c2_tack,s5e01c3_declined,s5e01c4_cover,s5e01c5_opening,s5e01c6_timetable,s5e01c7_reid,s5e01c8_alone,s5e01c9_first,s5e01c10_nora,s5e01c11_tellhannah,s5e01c12_terms'
+  s5e01: 's5e01c1_morning,s5e01c2_tack,s5e01c3_declined,s5e01c4_cover,s5e01c5_opening,s5e01c6_timetable,s5e01c7_reid,s5e01c8_alone,s5e01c9_first,s5e01c10_nora,s5e01c11_tellhannah,s5e01c12_terms',
+  s5e02: 's5e02c1_walt,s5e02c2_hundred,s5e02c3_isaiah,s5e02c4_sully,s5e02c5_where,s5e02c6_formspring,s5e02c7_truth,s5e02c8_curfew,s5e02c9_weekend,s5e02c10_stand,s5e02c11_roof,s5e02c12_speedway'
 };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
