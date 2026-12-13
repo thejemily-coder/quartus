@@ -2385,3 +2385,8 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - Story consequences: Piper's public account makes Wes "the guy who cheated on Piper Doyle". That feeds the rumor cadence, Reid's lovable-scoundrel talk in front of Caroline, and Caroline's "after he hurts Piper too, he isn't going to date people anymore" (CAROLINE ON GIRLFRIENDS #4 AND #5).
   - Piper knows the truth and keeps it. Ledger rule: from the break-up on, she must never act as if she believes her own random-girl story.
   - The marks mean Caroline and Wes are physical while he is dating Piper: on the page he IS cheating. Timing against SOPHOMORE YEAR SHAPE: see the next entry.
+
+## PIPER: TIMING OF THE END (user answer; refines the entry above)
+- KISS ERA (S6). Piper lasts into the S6 kiss era. What ends it is a single HICKEY from making out with Caroline (no sex). Wes forgets it's there, and Piper sees it. The bite marks and scratches in the entry above are DROPPED for Piper: they belong to the secret era (S7+), after Piper.
+- Piper ends it before the S6 finale. Wes is single at the finale, so his first night with Caroline is not cheating on anyone. SOPHOMORE YEAR SHAPE stands: S6 is the kiss era, the secret era begins in S7, and after Piper Wes stays single (situationships only) until Reid's pressure brings girlfriends #4 and #5.
+- On the page, while dating Piper, Wes is kissing Caroline. That is cheating, and Piper's public story names it as cheating ("serves him right"). The S6 bible must place Piper's start, the warning, her time to think, the kiss-era overlap and the hickey so that the warning comes BEFORE any kissing with Caroline, and so that Caroline's S6E1 first kiss and Courtney's night fit around it.
