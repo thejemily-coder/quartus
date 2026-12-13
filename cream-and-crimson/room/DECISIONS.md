@@ -2442,3 +2442,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E01-6 Sunday:** as planned: the ladder into the Zeta house, Caroline stays in the hall ("Another time."); the cookout, where she is on Wes's arm until Reid arrives and then switches back (Rhett: "And she's back to Friday.").
 - **S6E01-7 B-story:** keep all six beats (Kelley, the rush card, Wells COUNSEL 1 with "customary", Sully 200, Owen's ask, Maggie's "Are you?"). The user allows the premiere to run longer than usual if needed (above the 34k target; past the ~36k ceiling if it must).
 - **S6E01-8 Matchbook:** before the kiss, on the turn onto Rockport Road; back into her bag, not the glove box; nobody speaks of it.
+- **B6 Finale words:** "You. All of it." kept, as her answer to his question on the last night of S6.
