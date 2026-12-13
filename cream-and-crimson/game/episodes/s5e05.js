@@ -4536,8 +4536,20 @@ CC.registerEpisode({
      "text": "“That’s not on the table,” Wes said."
     },
     {
-     "t": "p",
-     "text": "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”"
+     "t": "if",
+     "cond": "f.s5e4Fourth === 'other'",
+     "then": [
+      {
+       "t": "p",
+       "text": "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and asked for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”"
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”"
+      }
+     ]
     },
     {
      "t": "p",

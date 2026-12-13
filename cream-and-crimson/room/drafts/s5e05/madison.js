@@ -11,7 +11,7 @@
 // m10 s5e05m10_gulf (hold | concede) -> s5e5Gulf; immy.spark +1 on hold. The well was capped Thu Jul 15 (V); pressure test still running;
 //   Exxon Valdez 1989 and Ixtoc 1979 as her footnotes; dispersant "nearly two million gallons" (M, kept round).
 // VERBATIM, SPENT HERE: "How's your Chicago thing." / "That's not on the table." / "I didn't ask you to put it on the table. I said I can
-//   see the table." She has INFERRED it (the byline in May, no name said; a Skyway receipt in his car; "company" on the Fourth). He confirms
+//   see the table." She has INFERRED it (the byline in May, no name said; a Skyway receipt in his car; the Fourth turned down). He confirms
 //   nothing. She does not ask a second time.
 // [X]: upstairs, the window open on the river, hair still wet. Direct, unsentimental; she laughs at the wrong moment and makes it the right one.
 // THE LAST TIME, AND NEITHER SAYS SO: no goodbye, no "see you", no plan, no promise of August. She is awake to see him go (in June she slept).
@@ -90,7 +90,11 @@ PART('madison', {
     { t: 'p', text: "“You’d know something about that, though,” Immy said. “Calling a thing finished because it’s stopped leaking where people can see.” She did not look round. “How’s your Chicago thing.”" },
     { t: 'p', text: "The towboat’s wake arrived at the ramp, late, three small waves one after another." },
     { t: 'p', text: "“That’s not on the table,” Wes said." },
-    { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" },
+    { t: 'if', cond: "f.s5e4Fourth === 'other'", then: [
+      { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and asked for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" }
+    ], else: [
+      { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" }
+    ] },
     { t: 'p', text: "He did not say anything. It was not a silence she could have mistaken for a yes or a no. He had got good at those this summer, and he did not like how good." },
     { t: 'p', text: "She let it stand. She did not ask a second time, then or ever. For about a minute the air between them on the ramp was a degree sharper than the river had been, and they both sat in it, dripping." },
     { t: 'p', text: "“That’s the first time you’ve ever refused me a source,” she said." },

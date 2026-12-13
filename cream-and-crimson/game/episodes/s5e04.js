@@ -4507,8 +4507,20 @@ CC.registerEpisode({
      ]
     },
     {
-     "t": "p",
-     "text": "She did not ask who the company was. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand."
+     "t": "if",
+     "cond": "f.s5e4Fourth === 'other'",
+     "then": [
+      {
+       "t": "p",
+       "text": "She did not ask what was wrong with that one. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand."
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "She did not ask who the company was. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand."
+      }
+     ]
     },
     {
      "t": "p",

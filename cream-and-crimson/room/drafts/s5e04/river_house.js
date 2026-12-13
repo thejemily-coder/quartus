@@ -98,7 +98,11 @@ PART('river_house', {
           { t: 'p', text: "“I may. I don’t take requests. I’ll ask when I’ve got another argument ready, and it’ll be on my calendar and not yours.” She did not sound put out. She sounded like a woman entering a date." }
         ] }
     ] },
-    { t: 'p', text: "She did not ask who the company was. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand." },
+    { t: 'if', cond: "f.s5e4Fourth === 'other'", then: [
+      { t: 'p', text: "She did not ask what was wrong with that one. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand." }
+    ], else: [
+      { t: 'p', text: "She did not ask who the company was. She took her glasses off and set them on the Caulaincourt, on his chest, as if he were a nightstand." }
+    ] },
     { t: 'p', text: "“The river’s there all summer, Kincaid,” Immy said, and put her cold feet on his shins." },
     { t: 'card', kind: 'time', text: "SUNDAY · 6:15 AM" },
     { t: 'p', text: "He woke in gray light to an engine he could feel in the bedstead. A towboat was coming up the river past the window, pushing fifteen barges of coal lashed three abreast, so slowly that it seemed to be the bank that moved. Immy was asleep on her face with one arm off the bed and her hand lying open on the first book in the row. They had got to the *again* a little after midnight. She had been as good as her word." },
