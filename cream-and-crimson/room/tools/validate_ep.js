@@ -318,7 +318,7 @@ for (const cid of (optVal('fork') || '').split(',').filter(Boolean)) {
 }
 const combos = forks.reduce((acc, f) => acc.flatMap(c => Array.from({ length: f.n }, (_, k) => Object.assign({}, c, { [f.id]: k }))), [{}]);
 const report = [];
-/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12; S4 romance 30, others 25, wes.want +/-20; S5 see capFor) ---------- */
+/* ---------- meter caps (DECISIONS: S1 0-10; S2 romance caroline./dani./hannah. 20, others 15, wes.want +/-8; S3 romance 30, others 20, wes.want +/-12; S4 romance 30, others 25, wes.want +/-20; S5, S6 see capFor) ---------- */
 const SEASON = EP.season ?? 1, capHits = new Set();
 function capFor(k) {
   if (k === 'wes.asks' || k === 'otr.played') return null; // counts, not meters
@@ -329,6 +329,20 @@ function capFor(k) {
   if (SEASON === 3 && ['caroline.paid', 'kelsey.ledger', 'calls.count', 'backWay', 'pastIt', 'cameBack'].includes(k)) return null;
   if (k === 'wes.politics') return [-10, 10];
   if (k === 'wes.temperFloor') return [0, 5];
+  // S6 (DECISIONS S6 PLANNING Q13, Q15): caroline bond/trust/tension 45, caroline.jealous 40, wes.want +/-35, wes.exposure 40,
+  // piper.spark 30, piper.closer 20, hannah.bond/fatherSon/nora.trust/tack.bond/sully.bond/lincoln.bond 35, reid.radar 15,
+  // wes.belief +/-10, others 30.
+  if (SEASON >= 6 || /^s6/.test(String(EP.id || ''))) {
+    if (k === 'wes.belief') return [-10, 10];
+    if (k === 'wes.want') return [-35, 35];
+    if (k === 'reid.radar') return [-Infinity, 15];
+    if (/^caroline\.(bond|tension|trust)$/.test(k)) return [-Infinity, 45];
+    if (k === 'caroline.jealous' || k === 'wes.exposure') return [-Infinity, 40];
+    if (k === 'piper.spark') return [-Infinity, 30];
+    if (k === 'piper.closer') return [-Infinity, 20];
+    if (/^(hannah\.bond|fatherSon|nora\.trust|tack\.bond|sully\.bond|lincoln\.bond)$/.test(k)) return [-Infinity, 35];
+    return [-Infinity, 30];
+  }
   // S5 (season5_bible.md §5.1; DECISIONS S5 Q22): caroline bond/trust/tension 35, caroline.jealous 30, wes.want +/-25,
   // wes.belief +/-10, lincoln/tack/sully/exposure 30, piper.spark 20, piper.closer + immy.spark 10, reid.radar stays 9, others 25.
   if (SEASON >= 5) {
