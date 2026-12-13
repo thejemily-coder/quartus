@@ -22,7 +22,7 @@ PART('cold_open', {
   blocks: [
     { t: 'card', kind: 'time', text: "MONDAY, AUGUST 9 · 6:40 AM" },
     { t: 'p', text: "No truck was coming until Wednesday, so Monday started at a civilized seven, and Wes was early. He sat on the tailgate of the crew pickup in a lot of red clay and survey paint on the north side of Carmel, on three hours of sleep and the last of a gas-station coffee, with the phone face up on his knee." },
-    { t: 'p', text: "He had read it in the driveway at ten to three. It had not changed." },
+    { t: 'p', text: "He had read it in the driveway a little before four. It had not changed." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'ΛΝ SUMMER', items: [
       { from: 'Strand', text: "the Desk’s a summer thing.", time: 'Mon 2:48 AM' },
       { from: 'Drew', text: "reserved seating", time: 'Mon 6:02 AM' },

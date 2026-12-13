@@ -748,7 +748,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had read it in the driveway at ten to three. It had not changed."
+     "text": "He had read it in the driveway a little before four. It had not changed."
     },
     {
      "t": "phone",

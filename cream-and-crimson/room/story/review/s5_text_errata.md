@@ -99,3 +99,5 @@ Sources: review/s5e06_fresh.md and s5e07_fresh.md, section 4; verified against g
 | E9 | the_kerb | — | — | Discarded. Not a contradiction (the woman goes unnamed; naming Kelsey is optional and a room call). |
 
 No SEALED material is quoted here. No minor is placed near sexual framing (Teddy's edit is one word in his game note).
+
+- S5E07 cold_open (applied by the showrunner after stage B): "He had read it in the driveway at ten to three." -> "...a little before four." Why: S5E06 has him at Lafayette at 2:50 AM; Carmel is about an hour on.
