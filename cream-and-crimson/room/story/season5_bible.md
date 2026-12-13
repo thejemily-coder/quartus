@@ -913,3 +913,21 @@ Season total ~225k.
 14. **Stats out (max, on assumed baselines):** calls 129; caroline 35 / 34 / 35 (tension now at cap) / jealous 28; want 24; reid.radar 7; piper.spark 16, closer 7; hannah 25; sully 27; lincoln 27; isaiah 19; nora.trust 22; teo 15; exposure 23; fatherSon 24. Touches 47; hugs 3; late walks 6; `s5Visits` 4. **E7's fall-column call cannot pay tension +1; pay trust +1.**
 15. **Flagged absent:** Whitney (E7 must), Lindsay, Immy (by design). The Fri Aug 6 crew day is made up later; Sat Aug 14 is the Fair (E7 to resolve).
 16. **Open questions put to the user** (sheet §13): Caroline's Friday words; who the Lolla girl is; how far Friday goes with her; the hill's option set; the watch truth's option set; Rhett at the gate; what Hannah may be told on the road; Nora and "the lifeguard"; plus confirmation of the Colts-day move and the Kagan correction.
+
+### S5.E7 notes (PRELIMINARY: written before S5E06 was played; provisional E6 path = option 0 of every E6 choice; see s5e07_beats.md §1.5)
+
+1. **Title check: pass.** Public shape, §7.7 and E6's end card all say "Move-In". Finale: `seasonFinale: true`; card `END OF SEASON FIVE.`; no "Next:" card; no stinger or tag.
+2. **Night numbering.** §7.7's "Piper night 5 / Hannah night 5" is void (E6 paid both). Fair Sat Aug 14 = Piper night 6; Mon Aug 16 = Hannah night 6 (last in Carmel); Wed Aug 25 = Piper night 7. Gate on per-event flags, never on the int counters.
+3. **Superseded by DECISIONS S5E07 Q1-Q7:** the Midway "third non-answer" (now an honest answer: roof rules carry, he will tell her if it changes; "Okay."); "does not answer Piper before the Saab" (he answers; one night); "no Whitney hookup in S5" and §9's Whitney sequencing (one night, Mon Aug 23 assumed, Lambda Nu house, no function, unseen, "discreetly, not often"). Order: Whitney, then Piper, then three clear days before the crossing.
+4. **No butter cow in Indiana.** The fair has a cheese sculpture (2010's unveiled Aug 11; one source). Ruled as Nana Lou's family name for it, owned by Piper at the Fair; the real object on the page is cheese. Open with the user (beats §13 Q1); the public one-liner keeps "a butter cow" as her word unless the user chooses otherwise.
+5. **Period rulings.** Giant Slide unverified: off the page. Grandstand Aug 14 is Keith Urban, over the fence, no titles. IndyCar is off on Aug 14-15, so Mick is at a friend's dirt-track night and is heard, not met. Robert Blagojevich's outcome stays off the page. Places from Aug 18; Torch from Aug 12; Cee Lo from Aug 19.
+6. **"me: 6." dated.** Written Mar 9 (S3E10), still true May 24; Jun 1's 7 was the first amendment. Tuesday's speech says so in one clause.
+7. **Crew calendar.** Fri Aug 20 last full day; Sat Aug 21 make-up half day ("Make it the twenty-first."); move Sun Aug 22 (Accord plus Ellen's Odyssey; Lake Monroe; the kerb).
+8. **Wells group.** Tuesdays stand (ledger), first meeting Tue Aug 31; §7.7's "first Wednesday" is void. Lincoln names a date for the drawer: the first day of classes.
+9. **Stats.** caroline bond and tension are at cap on the provisional path: the column fight pays tension only if below 35; the Sunday fix pays trust +1. Calls end at 138 (#130-#138). fatherSon 25; piper 18 / 8; want 25. All guarded.
+10. **Sealed budget 2:** the HOLD draft (Fri Aug 27, Lake Forest, title bar only); the stakes (Sun Aug 22, Denny's cove). Graham's signing exterior is dropped and carried to S6. Whitney's window look and the Lexus passing the porch are camera-only character beats, not plants; no planner.
+11. **Whose text.** *Back Aug 22. Are you?* is Whitney's, arriving Fri Aug 20; Wes's answer is a wording minor; her fixed reply sets Monday and the back stair.
+12. **Unsettled in canon, kept off the page:** Caroline's 2010-11 address (the Saab stops at the far kerb; beats §13 Q6). Whitney's exact age (18 or older; no line says nineteen).
+13. **New flags** (collision check clean): beats §5. `s5JimAlmost` 1 → 2.
+14. **Open with the user** (beats §13): the cow; Whitney's night; where Piper's night is; whether Hannah is still told; how much of Whitney's planning the camera shows; Caroline's address; Mick and Nana Lou; Jim's line at the kerb.
+15. **Trailer conflict** between the step text and the session's attribution rule: the session's rule governs, as in the E4-E6 notes.
