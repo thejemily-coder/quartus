@@ -2433,3 +2433,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **B2 Owen's bid:** Owen asks Wes Wed Sep 1 (Ballantine steps, daylight, once); "I'll think about it." The bid comes after fall rush, Mon Sep 27, the same porch night as Lincoln's ("Unanimous. I counted."). They accept together.
 - **B3 Finale night:** Tue Nov 23, 2010. Reid goes north Sun Nov 21; Wes and Caroline stay for Tuesday classes; recess runs from after the last Tuesday class (inferred, accepted).
 - **B4 Drafted lines kept:** Tack (Homecoming roof): "Catcher, I seen her look at you. You're just hidin' it from him. That's not the same as hidin'." Caroline before the condom question: "You said done dating." / "Dating." / "I know the word I'm using." Writers may adjust rhythm around them only.
+- **B5 Piper girlfriend stretch:** about three weeks, from Homecoming weekend (mid-Oct) to early November, when she ends it.
