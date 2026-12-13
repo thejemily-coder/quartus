@@ -40,6 +40,8 @@ PART('one_ten', {
     { t: 'p', text: "There were things he did not ask, and they stood in a row. He did not ask how the car had been. He did not ask if she was all right, in a house with a pendulum in it. He did not ask what she was going to do. He looked at them, one after another, as he might have looked at tools he had been told not to pick up. He said what he had instead." },
     { t: 'p', text: "“I’m on a floor. Strand has a drain.”" },
     { t: 'p', text: "“I have a canopy. It was put up when I was nine and nobody has had the courage to take it down. It is ridiculous.” She let her breath go. “I should rather have the drain.”" },
+    { t: 'p', text: "“Sully went home on the train. A hundred and seventy-five, done.”" },
+    { t: 'p', text: "“Then the day had one sound result in it. Tell him that the desk counted along.” A board creaked somewhere in her house, and she waited it out. “He gave you his lemonade to hold. I saw that. I thought it the kindest thing done on that blanket all afternoon, and I include my own manners.”" },
     { t: 'p', text: "A cab went by, slowly, with its light on, and found nobody. He turned his hand over so that the numerals were against his knee." },
     { t: 'p', text: "“I had a good night,” he said. “I’m having a better one tomorrow.”" },
     { t: 'p', text: "He had not meant it as anything but true. The line went quiet. The pendulum went on in its hall, and for the length of five or six strokes there was no desk on the other end, and no Whitlock, and nobody who had sat on the far side of a blanket all afternoon. There was a girl under a canopy, not saying anything." },

@@ -11,7 +11,7 @@
 //   picture a second time in every version.
 // The one "north" logistic of the episode is here. She does not ask what is north. The Fair is E7's (night 6); this is only the filing.
 // NEVER: a love-word; "what is this" (E7); where north is; Mick below while anything happens; Hannah, Caroline by name or shape.
-// Flags: s5PiperNights 5, s5PiperNight5. fx: piper.spark +1 (15 -> 16; cap 20), piper.closer +1 (6 -> 7; cap 10).
+// Flags: s5PiperNight5 (the running counter s5PiperNights was dropped: flag collision with S5E02). fx: piper.spark +1 (15 -> 16; cap 20), piper.closer +1 (6 -> 7; cap 10).
 PART('a_quiet_one', {
   title: "A Quiet One",
   location: "Speedway · the room over the garage",
@@ -39,7 +39,7 @@ PART('a_quiet_one', {
     { t: 'p', text: "He did not say anything. It was the first time in five nights that she had touched it." },
     { t: 'p', text: "“Lambda,” she said." },
     { t: 'p', text: "She said it low, against his jaw, and there was no booth in it at all. He had always heard it as a joke with his name somewhere underneath. Said like that, it was simply what she called him. He kissed her. Her legs closed round the backs of his and she began to come again, slowly, from a long way down, with her forehead pushed into his shoulder and her fingers spread on his spine. He felt it take her in a long tightening and a shake. She breathed out in pieces. He let go then himself and came deep in her with her arms locked round him, and neither of them had said a number." },
-    { t: 'set', fx: { stat: { 'piper.spark': 1, 'piper.closer': 1 }, flag: { s5PiperNights: 5, s5PiperNight5: true } } },
+    { t: 'set', fx: { stat: { 'piper.spark': 1, 'piper.closer': 1 }, flag: { s5PiperNight5: true } } },
     { t: 'p', text: "He dealt with the condom and lay down again. He did not wait for her to get up this time. She had not got up two weeks ago, on a quilt in front of her father’s fan, and he had spent that night watching for it. Tonight she turned on her side and put her head on his arm above the watch and one knee over his thigh, and stayed." },
     { t: 'p', text: "The fan turned. The curtain filled and emptied. Up through the floorboards came the garage, as it did every night once the room cooled: oil and rubber and cold iron, and something sweet that was brake cleaner. He had come to like it." },
     { t: 'p', text: "He thought once about what he ought to be thinking about, and found that he was thinking about a woman’s thumb, and a second hand, and nothing north of Sixteenth Street. He let that be the case." },

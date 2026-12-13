@@ -39,7 +39,7 @@ PART('southbound', {
     ] },
     { t: 'p', text: "Nothing came back. In Speedway it was the middle of the night, and a black telephone was lying face down somewhere, not ringing. That was all right. She would call the race when she was up, and it would take her ninety seconds, and she would hang up first." },
     { t: 'p', text: "There was one other person. She was on shift tonight, in the back of a truck somewhere in Hamilton County, and she was owed a number." },
-    { t: 'choice', id: 's5e06c12_hannah', style: 'phone', prompt: "*I-65 south. 1:40 AM by the Hamilton. Hannah is on shift, and she asked for the after.*", options: [
+    { t: 'choice', id: 's5e06c12_hannah', style: 'phone', app: 'sms', thread: 'hannah', prompt: "*I-65 south. 1:40 AM by the Hamilton. Hannah is on shift, and she asked for the after.*", options: [
       { tag: 'Call', text: "Ring her between runs.", noSend: true,
         fx: { flag: { s5e6Road: 'call' }, log: "Mon Aug 9, a pump at Remington. I rang Hannah on shift and gave her the after, in two sentences." },
         blocks: [

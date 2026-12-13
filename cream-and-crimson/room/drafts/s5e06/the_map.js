@@ -14,7 +14,7 @@
 //   packed." Neither says what it means. "August's not over." answers the card (me: 6. / "Ask me in August.", S5E02).
 // Tue 7:50 AM, hers: "two. and you were asleep before me, which is a first. monday."
 // NEVER: "Piper" (she has "Speedway"); Caroline's name; the promise; the meaning of six; an ending; hannah.bond fx (cap 25).
-// Flags: s5e6Quiet, s5e6Map, s5HannahNights 5, s5HannahNight5, s5HannahMap.
+// Flags: s5e6Quiet, s5e6Map, s5HannahNight5 (s5HannahNights dropped: collision), s5HannahMap.
 PART('the_map', {
   title: "The Map",
   location: "Noblesville · the Reyes side door and basement",
@@ -73,7 +73,7 @@ PART('the_map', {
     { t: 'p', text: "“One,” Hannah told the ceiling. “Get up here.”" },
     { t: 'p', text: "The condom was in his wallet and the wallet was in his jeans. She took it out of his fingers and put it on him with her mouth set. Then she turned him by the hips and sat him down where she had been, and climbed over him and sank down on him, all the way, with her knees on the cushion and her arms round his neck. Her calves held this time. The Garmin was cold against the back of his neck. His own watch was somewhere at the small of her back." },
     { t: 'p', text: "They knew where each other’s shoulders went. She rode him steadily, close, breast to chest, breathing into the side of his face. He got a hand down between them where she wanted it. There was nothing to find out and neither of them was looking. It was two friends, and plain appetite, and a house with no one in it. She came the second time harder than the first, with her teeth in the muscle of his shoulder and her whole body shut on him. He held her down on him by the hips and let go himself. She stayed where she was while it went through him, and patted the back of his head twice, as she might have checked a dressing." },
-    { t: 'set', fx: { flag: { s5HannahNights: 5, s5HannahNight5: true } } },
+    { t: 'set', fx: { flag: { s5HannahNight5: true } } },
     { t: 'p', text: "Afterward she lay on her back the length of the sectional with her feet in his lap and the soft shirt back on and nothing else." },
     { t: 'p', text: "“Sixteen hours yesterday,” she told the ceiling. “A lady in Westfield called us for her husband, and met us in the drive to say he was fine now, but could we look at the dog. We looked at the dog. The dog was also fine.” She flexed her toes against his leg. “That was the high point. This is second.”" },
     { t: 'p', text: "He looked down the room. The treadmill. The mirror over it. And against the wall under the mirror, two moving boxes, new, still flat, with a tape gun sitting on top of them." },

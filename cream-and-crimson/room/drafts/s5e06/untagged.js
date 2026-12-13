@@ -10,7 +10,7 @@
 //    "I am going to remember what this weighs."
 // b6 Kasia never raises the camera; Rhett puts two pictures side by side.  b7 the scatter; "The fountain side."; the phone rings (-> before).
 // Touches: T40, T41 (-> 41). No kiss on the cheek. "Kincaid" from her: once, as a joke ("Mr. Kincaid of Indiana"). Reid: never named ("I am unaccompanied.").
-// fx: wes.exposure +1 (guarded at 30). Flags: s5KasiaAlbum, s5Visit4, s5Visits 4.
+// fx: wes.exposure +1 (guarded at 30). Flags: s5KasiaAlbum, s5Visit4 (s5Visits dropped: collision).
 PART('untagged', {
   title: "Untagged",
   location: "Chicago · Sheffield Avenue, then Grant Park",
@@ -40,7 +40,7 @@ PART('untagged', {
     { t: 'p', text: "Then she walked straight up to him. She did it in front of four Lambda Nu brothers and a nurse from Hammond and her own friend, at noon, and she did not go round anybody. She took his hand, the right one. It was to get through the gate; the crowd was thick there, and a person might have needed one. They went through. On the far side there was room for forty people to walk abreast, and she did not give it back." },
     { t: 'p', text: "“Good morning, Wes.”" },
     { t: 'p', text: "“Morning.”" },
-    { t: 'set', fx: { flag: { s5Visit4: true, s5Visits: 4 } } },
+    { t: 'set', fx: { flag: { s5Visit4: true } } },
     { t: 'p', text: "The others took it each in his own way. Kasia looked at the sky, which was empty. Teo looked at the exit. Sully grinned at his shoes. Yesenia put her mouth to Teo’s ear, very pleased, and did not get it quiet enough. “Oh. They’re *friends* friends.”" },
     { t: 'p', text: "Rhett had stopped walking. He stood with his coffee held a little out to the side." },
     { t: 'p', text: "“Miss Whitlock. Strand had not understood that you came in two editions.”" },

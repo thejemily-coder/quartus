@@ -60,10 +60,13 @@ const DEFAULT_MAJORS = {
   s5e02: 's5e02c1_walt,s5e02c2_hundred,s5e02c3_isaiah,s5e02c4_sully,s5e02c5_where,s5e02c6_formspring,s5e02c7_truth,s5e02c8_curfew,s5e02c9_weekend,s5e02c10_stand,s5e02c11_roof,s5e02c12_speedway',
   s5e03: 's5e03c1_step,s5e03c2_ask,s5e03c3_hers,s5e03c4_kelsey,s5e03c5_north,s5e03c6_pack,s5e03c7_rhett,s5e03c8_surge,s5e03c9_building,s5e03c10_cheer,s5e03c11_rounds,s5e03c12_after,s5e03c13_first',
   s5e04: 's5e04c1_note,s5e04c2_wallpaper,s5e04c3_lobby,s5e04c4_window,s5e04c5_line,s5e04c6_toast,s5e04c7_chicago,s5e04c8_fourth,s5e04c9_april,s5e04c10_teddy,s5e04c11_finale,s5e04c12_looks,s5e04c13_mail,s5e04c14_driveway',
-  s5e05: 's5e05c1_decision,s5e05c2_kaylee,s5e05c3_truth,s5e05c4_key,s5e05c5_top,s5e05c6_breath,s5e05c7_dance,s5e05c8_storm,s5e05c9_heart,s5e05c10_landing,s5e05c11_buckets,s5e05c12_laps,s5e05c13_line'
+  s5e05: 's5e05c1_decision,s5e05c2_kaylee,s5e05c3_truth,s5e05c4_key,s5e05c5_top,s5e05c6_breath,s5e05c7_dance,s5e05c8_storm,s5e05c9_heart,s5e05c10_landing,s5e05c11_buckets,s5e05c12_laps,s5e05c13_line',
+  s5e06: 's5e06c1_found,s5e06c2_timing,s5e06c3_watch,s5e06c4_isaiah,s5e06c5_quiet,s5e06c6_stand,s5e06c7_before,s5e06c8_hands,s5e06c9_after,s5e06c10_sunday,s5e06c11_gate,s5e06c12_hannah'
 };
 // Earlier episodes written ahead of the player (no save yet): their first-listed options stand in (see --provisional).
-const PROVISIONAL_PRIOR = { s5e04: ['s5e03'], s5e05: ['s5e04'] };
+// A provisional episode's stand-in is the first VISIBLE option of each choice (an option-0 gated off by its cond is skipped, as a player would).
+const FIRST_VISIBLE = '\u0000first-visible';
+const PROVISIONAL_PRIOR = { s5e04: ['s5e03'], s5e05: ['s5e04'], s5e06: ['s5e05'] };
 const SIMS = +(pos[2] || 400);
 const loadEp = f => { let e; vm.runInNewContext(fs.readFileSync(f, 'utf8'), { CC: { registerEpisode: x => e = x } }); return e; };
 const EP = loadEp(file);
@@ -238,7 +241,7 @@ function simulate(forced, rng, st0, ep) {
           if (!vis.length) break;
           let pick;
           const fv = forced[b.id];
-          if (fv !== undefined) { pick = typeof fv === 'number' ? vis.find(x => x.k === fv) : vis.find(x => String(x.o.tag || '').toLowerCase() === String(fv).toLowerCase());
+          if (fv !== undefined) { pick = fv === FIRST_VISIBLE ? vis[0] : typeof fv === 'number' ? vis.find(x => x.k === fv) : vis.find(x => String(x.o.tag || '').toLowerCase() === String(fv).toLowerCase());
             if (!pick) { run.err = `forced option ${b.id}#${fv} not visible`; run.forcedHidden = true; break outer; } }
           else pick = vis[Math.floor(rng() * vis.length)];
           if (run.choices.some(c => c.id === b.id)) run.err = run.err || `choice id ${b.id} encountered twice on one path`;
@@ -274,7 +277,7 @@ if (PRIOR.length) {
   const files = given || PRIOR.filter(pe => !provIds.has(pe.id)).map(pe => path.join(__dirname, '../story/save_after_' + pe.id + '.md'));
   if (files.every(f => fs.existsSync(f))) {
     canon = {};
-    for (const pe of PRIOR.filter(pe => provIds.has(pe.id))) { canonFiles.push(pe.id + ' PROVISIONAL (first-listed)'); (function fl(arr) { for (const b of arr || []) { if (!b) continue; if (b.t === 'if') { fl(b.then); fl(b.else); } if (b.t === 'choice') { canon[b.id] = 0; (b.options || []).forEach(o => fl(o.blocks)); } } })([].concat(...Object.values(pe.scenes).map(x => x.blocks || []))); }
+    for (const pe of PRIOR.filter(pe => provIds.has(pe.id))) { canonFiles.push(pe.id + ' PROVISIONAL (first-listed)'); (function fl(arr) { for (const b of arr || []) { if (!b) continue; if (b.t === 'if') { fl(b.then); fl(b.else); } if (b.t === 'choice') { canon[b.id] = FIRST_VISIBLE; (b.options || []).forEach(o => fl(o.blocks)); } } })([].concat(...Object.values(pe.scenes).map(x => x.blocks || []))); }
     const known = new Set(Object.keys(priorChoices));
     for (const sf of files) {
       const txt = fs.readFileSync(sf, 'utf8'); canonFiles.push(path.basename(sf));
