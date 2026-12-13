@@ -11,7 +11,7 @@ PART('hm', {
   pov: 'ensemble',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Jim Kincaid came in from the yard at a quarter past eight with grass on his shoes and wiped them twice on the mat. Upstairs the shower was running. The house was otherwise empty of anybody awake." },
+    { t: 'p', text: "Jim Kincaid came in from the yard at a quarter past eight with grass on his shoes and wiped them twice on the mat. Upstairs the shower was running. The house was otherwise quiet." },
     { t: 'p', text: "Friday’s mail was on the hall table under the lamp. He sorted it standing, as he did on Saturdays: the water; the *Journal of Bone and Joint Surgery* in its plastic sleeve; a catalog he put straight into the basket; and the wireless statement, addressed to him, as it had been since there had been such a thing. It was thicker than it used to be." },
     { t: 'p', text: "He opened it with his pocketknife, because it had his name on it, and he opened what had his name on it. He was not looking for anything. He turned the pages the way he turned a chart." },
     { t: 'p', text: "Page four was his son’s line." },

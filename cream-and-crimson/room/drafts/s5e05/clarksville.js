@@ -1,5 +1,5 @@
 // S5E05 clarksville — cap 2,100. Sat Jul 10, 2010. Carmel 4:40 AM EDT -> Clarksville, Tennessee 8:30 AM CDT; the day until 5 PM CDT.
-// Kaylee (4): FAMILY FRAMING ONLY. Brandi does not speak (a car at the kerb, a hand out the window); everything about her is as Tack tells it.
+// Kaylee (4): FAMILY FRAMING ONLY. Brandi does not speak (a car at the curb, a hand out the window); everything about her is as Tack tells it.
 // E4 R1 (ONE if-block): Tack's first line keys to f.s5TackDateSet (there | phone | kaylee). Canon (real save) = there.
 // c2 s5e05c2_kaylee (dozer | chalk | hat) -> s5e5Kaylee. m2 s5e05m2_splash (in | bench) -> s5e5Splash. tack.bond +1 fixed (guarded at cap 30).
 // Route (checked): I-65 to Bowling Green, the two-lane west through Russellville and Guthrie, under I-24 into Clarksville. Central time from
@@ -37,9 +37,9 @@ PART('clarksville', {
     { t: 'p', text: "“You stopped.”" },
     { t: 'p', text: "“Once.”" },
     { t: 'p', text: "“Huh.” He moved over six inches on the step, which was the welcome, and held the coffee out. It was the same coffee. It could have patched a road." },
-    { t: 'p', text: "The Ranger was nosed in at the kerb with a ratchet strap still coiled in the bed. On the dash, against the glass, stood a piece of folded construction paper that a month of Tennessee sun had taken from orange to the color of a peach. He could read it through the windshield. ***DADDY AND THE DOZER.*** He had heard it described on a telephone, on Father’s Day, and had pictured it larger." },
+    { t: 'p', text: "The Ranger was nosed in at the curb with a ratchet strap still coiled in the bed. On the dash, against the glass, stood a piece of folded construction paper that a month of Tennessee sun had taken from orange to the color of a peach. He could read it through the windshield. ***DADDY AND THE DOZER.*** He had heard it described on a telephone, on Father’s Day, and had pictured it larger." },
     { t: 'p', text: "“It slides,” Tack said, seeing where he was looking. “Every left turn. I put it back.”" },
-    { t: 'p', text: "At nine a white Cavalier pulled up to the kerb and stood there running. A rear door opened. A hand came out of the driver’s window, flat, and lifted once at the two of them, and that was all he saw of Brandi all day. She was due at work. The door shut and the car went on." },
+    { t: 'p', text: "At nine a white Cavalier pulled up to the curb and stood there running. A rear door opened. A hand came out of the driver’s window, flat, and lifted once at the two of them, and that was all he saw of Brandi all day. She was due at work. The door shut and the car went on." },
     { t: 'p', text: "What it had left on the walk was four years old and wore a backpack wider than her back. She had Tack’s jaw, set level, and she did not run to anybody. She came up the walk at her own speed and stopped in front of Wes and inspected him from the boots up." },
     { t: 'p', text: "“Are you the dozer man?”" },
     { t: 'p', text: "“I told her you work in the dirt,” Tack said. “She’s made up her mind about what that is.”" },
@@ -122,7 +122,7 @@ PART('clarksville', {
     { t: 'p', text: "“This is the job,” Tack said, low, with his mouth hardly open. “Rest’s lumber.” A while went by. “I said that about a house once.”" },
     { t: 'p', text: "“I was there.”" },
     { t: 'p', text: "“I know you was. I’m sayin’ I hear myself.” He looked up into the oak. “Her mama’s raisin’ her right. She’s just doin’ it tired. On her feet all day at a bakery, and then this one, and then me turnin’ up in May with a diploma like it was a paycheck.” He breathed out through his nose. “I’d be tired of me too.”" },
-    { t: 'p', text: "At five the Cavalier came back to the same place at the kerb. There was a booster seat, and a buckle that Tack did and then tested, as he tested everything. Before she would be lifted in, Kaylee stood on the kerb and looked up at Wes, squinting, a contractor at the end of a walk-through." },
+    { t: 'p', text: "At five the Cavalier came back to the same place at the curb. There was a booster seat, and a buckle that Tack did and then tested, as he tested everything. Before she would be lifted in, Kaylee stood on the curb and looked up at Wes, squinting, a contractor at the end of a walk-through." },
     { t: 'p', text: "“You can come back,” she said. “Bring the steel. I want to see it before it goes in.”" },
     { t: 'p', text: "“Yes, ma’am.”" },
     { t: 'p', text: "She waved out the back window with her whole arm, at both of them and then, on reflection, at the truck." },

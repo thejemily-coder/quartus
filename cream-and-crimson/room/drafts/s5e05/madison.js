@@ -17,7 +17,7 @@
 // THE LAST TIME, AND NEITHER SAYS SO: no goodbye, no "see you", no plan, no promise of August. She is awake to see him go (in June she slept).
 // The 1937 brass tack (fourth stair): he looks at it on the way up and on the way down. She does not re-tell it.
 // NEVER: Caroline's name from either; a goodbye; a fight that ends it; "I'm not a stop." re-said; "The river's there all summer, Kincaid." re-said.
-// Flags: s5ImmyNights 2, s5e5Gulf, s5PiperCalls 4. fx: immy.spark +1 fixed; +1 on hold (cap 10).
+// Flags: s5ImmyNight2 (boolean; the s5ImmyNights counter is not advanced, as with E3/E4 night counters), s5e5Gulf, s5PiperCalls 4. fx: immy.spark +1 fixed; +1 on hold (cap 10).
 PART('madison', {
   title: "The Table",
   location: "Madison, Indiana · the Ohio at night",
@@ -90,7 +90,7 @@ PART('madison', {
     { t: 'p', text: "“You’d know something about that, though,” Immy said. “Calling a thing finished because it’s stopped leaking where people can see.” She did not look round. “How’s your Chicago thing.”" },
     { t: 'p', text: "The towboat’s wake arrived at the ramp, late, three small waves one after another." },
     { t: 'p', text: "“That’s not on the table,” Wes said." },
-    { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I read a newspaper in May. I was turned down for a national holiday in June. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it noted that the document exists.”" },
+    { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" },
     { t: 'p', text: "He did not say anything. It was not a silence she could have mistaken for a yes or a no. He had got good at those this summer, and he did not like how good." },
     { t: 'p', text: "She let it stand. She did not ask a second time, then or ever. For about a minute the air between them on the ramp was a degree sharper than the river had been, and they both sat in it, dripping." },
     { t: 'p', text: "“That’s the first time you’ve ever refused me a source,” she said." },
@@ -119,7 +119,7 @@ PART('madison', {
     { t: 'p', text: "“Drive careful, Kincaid,” Immy said. “They pour at dawn, or whatever it is you people do.”" },
     { t: 'p', text: "“Six-thirty.”" },
     { t: 'p', text: "“Barbaric.” She tapped the roof of the car once, not twice, and stepped back onto the curb." },
-    { t: 'p', text: "That was all of it. In June she had told him where the river would be. She did not tell him tonight, and he did not ask, and neither of them named a day. He had the engine running before he understood that nothing was missing from it. She had argued with him in a river and laughed in a bed and got up to see him off, and it was whole, like a paper that has been turned in." },
+    { t: 'p', text: "That was all of it. In June she had told him where the river would be. She did not tell him tonight, and he did not ask, and neither of them named a day. He had the engine running before he noticed." },
     { t: 'p', text: "In the mirror she stood under the streetlight with her arms folded until the fog took the corner. He climbed out of the valley in the dark. The cup holder had a receipt in it, with a date. He left it where it was. He was on the site at twenty past six, with river in his hair, and tied steel until three." }
   ],
   next: 'vital_sign'

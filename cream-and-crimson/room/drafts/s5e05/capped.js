@@ -1,4 +1,5 @@
-// S5E05 capped — "Capped" — TIER-1 (Wes/Caroline, by phone). CALLS #120 (Tue Jul 13, 11:50 PM; max 300 words) and #121 (Thu Jul 15, 9:55 PM EDT).
+// S5E05 capped — "Capped" — TIER-1 (Wes/Caroline, by phone). CALL #121 (Thu Jul 15, 9:55 PM EDT). (AUDIT: call #120, Tue Jul 13 11:50 PM,
+//   now closes drive.js, so the scene clock does not run backward after lambda_lunch; its text is unchanged.)
 // The Kincaids' back step. (#119, Sun Jul 11, is sunday_catcher's.)
 // #120: small. Her internship's supply closet; his pour cured without a crack; she hates the second sentence of the Pilsen draft; he tells her
 //   that is the one doing the work.
@@ -15,26 +16,11 @@
 PART('capped', {
   title: "Capped",
   location: "Carmel · the Kincaids’ back step",
-  time: 'Tue Jul 13, 2010 · 11:50 PM EDT',
+  time: 'Thu Jul 15, 2010 · 6:30 PM EDT',
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "Tuesday’s call was a small one, and he had come to like the small ones best. She had learned that day that her firm kept its supply closet locked and its client files out on a credenza. When she remarked on it, a man had told her that pens walked. “I have been four days a week on that floor since June,” said Caroline, “and tonight I know what it is afraid of.”" },
-    { t: 'p', text: "He told her that Friday’s slab had come out from under its blankets without a crack in it. Walt had walked the length of it and found nothing to say, and had said so." },
-    { t: 'p', text: "“I have gone back to the Pilsen one,” she said. “It is filed and cannot be helped. I hate the second sentence.”" },
-    { t: 'p', text: "“Read it.”" },
-    { t: 'p', text: "“You are not to have it before Thursday. Those are the rules.”" },
-    { t: 'p', text: "“You brought it up.”" },
-    { t: 'p', text: "There was a breath. Then she said it fast, like someone showing a cut finger: *“It is not a street that has been discovered, and it keeps a close eye on the people who think that they have.”*" },
-    { t: 'p', text: "“That’s the one doing the work.”" },
-    { t: 'p', text: "“It has an opinion in it.”" },
-    { t: 'p', text: "“It’s got the whole thing in it. The rest of them are standing on it.”" },
-    { t: 'p', text: "“You have not read the rest of them.”" },
-    { t: 'p', text: "“I will Thursday.”" },
-    { t: 'p', text: "“Then I shall go on hating it until Thursday,” said Caroline, “and we shall see which of us is right. Good night, Kincaid.”" },
-    { t: 'card', kind: 'time', text: "THURSDAY, JULY 15" },
-    { t: 'p', text: "On Thursday the well was capped. It came over the kitchen radio at supper, between the weather and the ball scores: for the first time since April there was no oil going into the Gulf of Mexico. His father said, “Hm,” and salted his corn. Teddy asked how you put a cap on a hole in the bottom of an ocean. There was a surgeon at the table, and a woman who had taught English for twenty-four years, and a man who tied steel, and not one of them could tell him." },
+    { t: 'p', text: "On Thursday the well was capped. It came over the kitchen radio at supper, between the weather and the ball scores: for the first time since April there was no oil going into the Gulf of Mexico. His father salted his corn. Teddy asked how you put a cap on a hole in the bottom of an ocean. There was a surgeon at the table, and a woman who had taught English for twenty-four years, and a man who tied steel, and not one of them could tell him." },
     { t: 'p', text: "At twenty to ten he was on the step with the laptop on his knees. The piece had been up since a minute past midnight. He had read it on Garland’s tailgate at lunch, and he read it again now under the small capitals, ***E. READE.***" },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Thu 9:55 PM' }

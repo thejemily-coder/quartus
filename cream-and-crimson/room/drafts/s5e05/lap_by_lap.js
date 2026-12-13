@@ -9,7 +9,7 @@
 //   (guarded at 30).
 // m12 s5e05m12_leave (window | door | list) -> s5e5Leave. No hug in any. In every option: her palm flat on his chest through the car window,
 //   where it was (T39); "Twelve days." / "Is that a promise?" / "It is a festival. One buys a ticket."
-// THE PROMISE (high_water, Fri night) is NOT raised again by either, here or anywhere in the weekend. At the kerb his "Is that a promise?"
+// THE PROMISE (high_water, Fri night) is NOT raised again by either, here or anywhere in the weekend. At the curb his "Is that a promise?"
 //   is the sheet's line; he hears the word after it is out; she carries it in one look and answers as written.
 // NEVER: who Doug is; her asking; him lying; "Good."; a kiss on the cheek; the Bloomington promise spoken of; "Not yet."
 // Flags: s5e5Laps, s5e5Leave, s5BrickyardTexts.
@@ -37,8 +37,8 @@ PART('lap_by_lap', {
     ] },
     { t: 'p', text: "He laughed out loud." },
     { t: 'p', text: "He did not mean to. It came up out of him in one piece, from the stomach, the way the sock had in June, and he got his hand over it too late. It was the capitals. It was Nana Lou, who scored anthems, sitting in a grandstand full of a word and saying she did not know it. He could not have explained it to anyone in this room. There was nobody in this room he could explain it to." },
-    { t: 'choice', id: 's5e05c12_laps', style: 'phone', app: 'sms', thread: 'Doug', prompt: "*Lap 140. She’s calling it for one listener.*", time: '2:52 PM', options: [
-      { tag: 'Copy', text: "Answer now.", sms: "lambda copies", time: '2:52 PM',
+    { t: 'choice', id: 's5e05c12_laps', style: 'phone', app: 'sms', thread: 'Doug', prompt: "*Lap 140. She’s calling it for one listener.*", time: 'Sun 2:52 PM', options: [
+      { tag: 'Copy', text: "Answer now.", sms: "lambda copies", time: 'Sun 2:52 PM',
         fx: { flag: { s5e5Laps: 'copy', s5BrickyardTexts: true }, log: "Sun Jul 25, the flat. Speedway sent me the Brickyard lap by lap. At lap 140 I laughed out loud and answered right then." } },
       { tag: 'Checkers', text: "Answer once, at the flag.", noSend: true,
         fx: { flag: { s5e5Laps: 'checkers', s5BrickyardTexts: true }, log: "Sun Jul 25, the flat. Speedway sent me the Brickyard lap by lap. At lap 140 I laughed out loud. I saved my answer for the flag." } },
@@ -83,7 +83,7 @@ PART('lap_by_lap', {
           { t: 'p', text: "“It is pending,” said Caroline. “Some things are filed by date and some by weight. This is under review for both. You will be informed on Tuesday.”" }
         ] }
     ] },
-    { t: 'p', text: "Then she unfolded her arms and leaned down to the open window and put her right hand through it, and laid her palm flat on his chest, over the shirt, exactly where it had been on Friday night, and held it there." },
+    { t: 'p', text: "Then she unfolded her arms and leaned down to the open window and put her right hand through it, and laid her palm flat on his chest, over the shirt, exactly where it had been in the night, and held it there." },
     { t: 'p', text: "It was the length of one breath. His. He felt the whole of it go out under her hand." },
     { t: 'p', text: "She took it away and stood up straight on the curb." },
     { t: 'p', text: "“Twelve days,” said Caroline." },

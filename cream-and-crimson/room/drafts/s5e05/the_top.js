@@ -56,7 +56,7 @@ PART('the_top', {
     { t: 'p', text: "She was as good as that. She talked through all five trailers, with scoring, and when the screen went dark she shut her mouth and put her feet up on the rail and did not open it again for two and a half hours. He had not known she could. The score came up through the floor and the seat frames, brass and something lower than brass, so that he had it in his back teeth. In the dark beside him she was a profile with a straw in it." },
     { t: 'p', text: "She did not talk, but she could not sit still for it either. When a hotel corridor rolled over and two men fought along its ceiling, her head went over with it, slowly, to the shoulder, and came back. When a city folded up into the sky she said nothing and put four pieces of popcorn in her mouth at once. He watched about a third of the picture off her face. It was a good print." },
     { t: 'p', text: "About two hours in, a white van went off a bridge, backward, very slowly, and went on going off it. She took hold of his forearm with one hand and kept the hold." },
-    { t: 'p', text: "Then a man came home. He walked through a house to a kitchen table and spun a small brass top on it, and somebody called to him from the yard, and he turned and went. The camera stayed with the top. It ran true. It ran for a long time. It gave one small shiver, the kind a wheel gives before it—" },
+    { t: 'p', text: "Then a man came home. He walked through a house to a dining table and spun a small metal top on it, and somebody called to him from the yard, and he turned and went. The camera stayed with the top. It ran true. It ran for a long time. It gave one small shiver, the kind a wheel gives before it—" },
     { t: 'p', text: "Black." },
     { t: 'p', text: "Four hundred people made one noise. It was a groan with a laugh on the end of it, and a man near the front said “*No,*” quite sincerely. The lights came up on Piper sitting bolt upright with both hands in the air, like an official who has seen it and cannot find the flag." },
     { t: 'card', kind: 'time', text: "12:31 AM · the lot" },
@@ -112,11 +112,11 @@ PART('the_top', {
     { t: 'set', fx: { stat: { 'piper.spark': 2, 'piper.closer': 1 }, flag: { s5PiperNight4: true } } },
     { t: 'p', text: "He lay beside her on the quilt and waited for her to get up." },
     { t: 'p', text: "She always got up. In May she had been asleep inside a minute, but in June she had been on her feet at once both times, eating cereal on the floor, stripping a bed. She was a person who went for water. He lay there and she did not go for it. She stayed on her back where she was with one leg left across both of his, and one arm over her eyes, and the fan turned its face from the couch to the wall and back." },
-    { t: 'p', text: "It came to him that he had not been counting anything. No laps. Not the hour, or the days until any other day. He could not have said how long they had been on the floor. He looked for the number out of habit, and there was no number, and nothing in him went looking for one." },
+    { t: 'p', text: "It came to him that he had not been counting anything. No laps. Not the hour, or the days until any other day. He could not have said how long they had been on the floor. He looked for the number out of habit, and there was no number." },
     { t: 'p', text: "“Lambda,” Piper said, from under her arm. “The top’s still spinning.”" },
     { t: 'p', text: "“I know.”" },
     { t: 'p', text: "“Okay.”" },
-    { t: 'p', text: "It was not the okay from the parking lot. That one had been a door held open. This one she said more quietly, and he did not think it was to him." },
+    { t: 'p', text: "It was not the okay from the parking lot. This one she said more quietly, and he did not think it was to him." },
     { t: 'p', text: "After a while she spoke again, in the plain voice, which he had now heard for longer at a stretch than he ever had." },
     { t: 'p', text: "“He leaves that fan on. He’s in Canada. He got on a plane Wednesday, and before he went he put a fan in a window for Friday.” She lifted the arm an inch and looked at it, turning in its cage. “He won’t say three words in a row to me till October. That’s him talking, right there. That’s a paragraph.”" },
     { t: 'p', text: "“It’s a good fan.”" },
@@ -131,7 +131,7 @@ PART('the_top', {
       { from: 'wes', text: "speedway, friday. fourth time. monday, to be countersigned.", time: 'Sat 10:05 AM' },
       { from: 'hannah', text: "site. 3. i'm bringing ice.", time: 'Sat 10:20 AM' }
     ] },
-    { t: 'p', text: "He read it and put the phone in the cup holder. She had not asked him anything either. It was a different kind of not asking from Speedway’s, and he knew both kinds by now. He had been told on a porch in Tennessee that there was a third kind, and that it was his." }
+    { t: 'p', text: "He read it and put the phone in the cup holder. She had not asked him anything either. It was a different kind of not asking from Speedway’s, and he knew both kinds by now." }
   ],
   next: 'this_one'
 });

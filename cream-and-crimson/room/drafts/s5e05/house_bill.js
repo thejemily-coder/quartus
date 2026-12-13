@@ -1,4 +1,7 @@
-// S5E05 house_bill — cap 700. Group C. Tue Jul 20 supper – Wed Jul 21, 6:10 AM, 2010. The Kincaid kitchen.
+// S5E05 house_bill — cap 700. Group C. Tue Jul 20 supper – Thu Jul 22, 5:30 PM, 2010. The Kincaid kitchen.
+// AUDIT (chronology): CALL #122 (Tue Jul 20, 11:50 PM, the back step; Caroline by phone; calls.count +1; written for eve.js, moved here;
+//   Jim's "Hm" exchange cut) sits between supper and Wednesday breakfast. Ruth Ann's Thu Jul 22 5:30 PM postcard (from three_questions;
+//   s5e5ThirdQ read; ruthann.bond +1 clamped at 25; s5RuthAnnLetter) closes the scene.
 // V: Judiciary Committee sent Kagan to the floor Tue Jul 20, 13–6, one Republican (Lindsey Graham) voting yes. Dodd-Frank signed Wed Jul 21 (the Star that morning: "today").
 // Page count kept as the paper's figure ("twenty-three hundred pages, the paper said"); audit may soften to "a couple of thousand pages" (beat sheet M).
 // Jim's new line (same man as "count your fingers"): "Any law you can't lift, somebody's hiding in." m11 s5e05m11_bill (ask | count | eat) -> s5e5DoddFrank.
@@ -15,7 +18,7 @@ PART('house_bill', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Tuesday supper was pork chops and the radio low on the counter, and somebody in Washington had sent a judge on to the whole Senate, thirteen to six." },
+    { t: 'p', text: "Tuesday supper was pork chops and the radio low on the counter, and somebody in Washington had sent a Supreme Court nominee on to the whole Senate, thirteen to six." },
     { t: 'p', text: "“One Republican,” their mother said, without looking up from her plate. “Graham.”" },
     { t: 'p', text: "“Hm,” said their father." },
     { t: 'p', text: "“Thirteen to six is a rout,” Teddy said. He had the yardstick across his lap under the table, where it was not supposed to be. “That’s a mercy-rule score. In Little League they’d have called it in the fourth.”" },
@@ -24,7 +27,7 @@ PART('house_bill', {
     { t: 'p', text: "Wes’s phone went on the counter at a quarter to seven. Connor, on speaker, from a parking lot in Columbus: “Dad. The lease. The lawn clause. Does *maintain* mean mow, or does it mean *own a mower?*”" },
     { t: 'p', text: "“Mow,” their father said. “Buy nothing.”" },
     { t: 'p', text: "“Copy. Love you guys. Bye.” Eleven seconds. Teddy timed it on the stove clock and said so." },
-    { t: 'p', text: "Their mother passed the potatoes. She said nothing about anything, and it was a perfectly ordinary nothing, the kind that came with butter. Out in the front hall, on the board, where anybody coming in the door saw it first, a number sat in a purple box. Nobody at the table looked toward the hall." },
+    { t: 'p', text: "Their mother passed the potatoes. She said nothing about the telephone, and it was a perfectly ordinary nothing, the kind that came with butter. Out in the front hall, on the board, where anybody coming in the door saw it first, a number sat in a purple box. Nobody at the table looked toward the hall." },
     // E4 R19 — Dani's ten-cent text keys to s5DaniFourth (dime | pie | k). Canon: 'pie'.
     { t: 'if', cond: "f.s5DaniFourth === 'pie'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
@@ -42,6 +45,24 @@ PART('house_bill', {
       ] }
     ] },
     { t: 'p', text: "He read it under the table with the phone against his knee, which was not allowed either, and put it away. He would answer after the dishes, at a dime’s length, which was the only length Dani allowed." },
+    { t: 'card', kind: 'time', text: "11:50 PM · the back step" },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "On Tuesday the committee sent Kagan to the floor, and she had it out before he could raise it." },
+    { t: 'p', text: "“Thirteen to six,” said Caroline. “One man crossed an aisle and it is being described as courage. It is arithmetic.”" },
+    { t: 'p', text: "“My mother said his name at supper like he’d turned a paper in early.”" },
+    { t: 'p', text: "“He has turned in the only paper. She will be confirmed next month by the same people, on the same sum, and I have no quarrel with her at all. I object to its being reported as suspense.”" },
+    { t: 'p', text: "“You’d have run it on page four.”" },
+    { t: 'p', text: "“I should have run it as a box score. Your brother would have filed it.”" },
+    { t: 'p', text: "“Your mother grades,” she said, pleased. “I knew it the night I was afraid to salt her potatoes. Then the Senate may proceed. Now the wire. You have had a week, and I have had nothing but a credenza. Items.”" },
+    { t: 'p', text: "He had them. He had been saving them since Sunday, as a man saves up change for a toll." },
+    { t: 'p', text: "“Isaiah. A nine-year-old at Banneker’s renamed him Coach Zero, and he’s quit correcting it. His last day’s the thirtieth.”" },
+    { t: 'p', text: "“Next.”" },
+    { t: 'p', text: "“Drew’s summer letter. One of the cartons that went out of Zeta in May, the ones marked GARAGE, is back in their chapter room, and nobody over there will say who carried it in. Drew figures Strickland. Drew figures Strickland for the weather.”" },
+    { t: 'p', text: "She let that one go by without a word. He heard her let it." },
+    { t: 'p', text: "“Kasia put her three-day pass on Facebook. A picture of the actual pass. Eleven exclamation points; I counted. Simone’s sublet her room to a cellist, so Isaiah is learning what a mute is. And Bernie wrote under Kasia’s picture. She wants to know if you’re alive. Socially.”" },
+    { t: 'p', text: "It was the only one of the five that she answered." },
+    { t: 'p', text: "“Tell nobody anything,” said Caroline. “It is working.”" },
+    { t: 'p', text: "He did not ask what was working. He had an idea. She had been ten weeks in Lake Forest, and he could not have named one thing that anybody had seen her do there." },
     { t: 'card', kind: 'time', text: "WEDNESDAY · 6:10 AM" },
     { t: 'p', text: "The heat was already standing in the yard at six, waiting on the patio like a man with an appointment. His father ate breakfast the way he operated, early and in silence and finished, with his reading glasses pushed up into his hair. The *Star* was folded into quarters beside his plate, to the bill the President was going to sign that day: the banks, the whole of it, twenty-three hundred pages, the paper said." },
     { t: 'p', text: "He tapped the number with one finger." },
@@ -85,6 +106,25 @@ PART('house_bill', {
         { t: 'p', text: "At the bottom, smaller: ***COUNSEL: W.K.*** Nobody had asked him. He had been retained." }
       ] }
     ] }
+,
+    { t: 'card', kind: 'time', text: "THURSDAY · 5:30 PM · the front hall" },
+    { t: 'p', text: "A postcard, on the hall table, picture side up: a hayfield in LaGrange County that somebody had paid good money to print. On the back, the same blue, very small, to fit:" },
+    { t: 'p', text: "*1. He does. He waits to be certain I have finished, which takes him longer than it takes me.*" },
+    { t: 'p', text: "*2. He says so. Slowly. Once, so far, about a fence post.*" },
+    { t: 'if', cond: "f.s5e5ThirdQ === 'slow'", then: [
+      { t: 'p', text: "*3. Mine. I walk fast. He has had to learn, and he has.*" }
+    ], else: [
+      { t: 'if', cond: "f.s5e5ThirdQ === 'laugh'", then: [
+        { t: 'p', text: "*3. Not always. When he cannot tell, he asks. I find I do not mind being asked.*" }
+      ], else: [
+        { t: 'p', text: "*3. He drives an old woman of the congregation to Goshen on Tuesdays for her dialysis. She has never once thanked him. I do not believe he has noticed.*" }
+      ] }
+    ] },
+    { t: 'p', text: "And under that, squeezed against the bottom edge where the card ran out:" },
+    { t: 'p', text: "*He is kind and he is dull and I am allowed both, Wesley.*" },
+    { t: 'p', text: "He laughed out loud in the front hall, alone, at *dull.* Then he read the line again, because it was a perfect sentence and he wanted to watch it work twice, and he stood the card up on his desk against the lamp, hayfield out, where he would see it in the mornings." },
+    { t: 'if', cond: "(s['ruthann.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'ruthann.bond': 1 } } } ] },
+    { t: 'set', fx: { flag: { s5RuthAnnLetter: true } } }
   ],
   next: 'eve'
 });

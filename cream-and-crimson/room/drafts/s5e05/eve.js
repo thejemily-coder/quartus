@@ -1,4 +1,6 @@
-// S5E05 eve — "Eve" — TIER-1 (Wes/Caroline, by phone). CALLS #122 (Tue Jul 20, 11:50 PM) and #123 (Thu Jul 22, 9:50 PM EDT). The back step.
+// S5E05 eve — "Eve" — TIER-1 (Wes/Caroline, by phone). CALL #123 (Thu Jul 22, 9:50 PM EDT). The back step. (AUDIT: call #122, Tue Jul 20,
+//   now sits inside house_bill.js between Tuesday supper and Wednesday breakfast, so the scene clock runs forward; text kept, Jim's "Hm"
+//   exchange cut. The R2 'thanks' line here no longer repeats cold_open's driveway payoff.)
 // #122: Kagan (V: Judiciary Committee, Tue Jul 20, 13–6, one Republican yes). Her line verbatim: "Thirteen to six. One man crossed an aisle
 //   and it is being described as courage. It is arithmetic." His is about what Ellen said (political banter paid).
 // THE WIRE, as items, one line each (owed threads): Isaiah's Banneker kids ("Coach Zero"; last day the 30th); Zeta/Strickland (Drew's summer
@@ -9,34 +11,14 @@
 //   said unasked; she does not say why; he does not ask. "Bring a jacket. They're saying rain." / "How much?" / "They never say."
 // NEVER: Ontario named by Caroline (or by the narration: nothing on the E4 page gives Wes that weekend); Sean; "three days"; "Not yet.";
 //   Reid by name or pronoun; his "Caroline". Her "Wes": 1 (the close).
-// fx: calls.count +2 (-> 123). Touches: none.
+// fx: calls.count +1 here (+1 in house_bill; -> 123). Touches: none.
 PART('eve', {
   title: "Eve",
   location: "Carmel · the Kincaids’ back step",
-  time: 'Tue Jul 20, 2010 · 11:50 PM EDT',
+  time: 'Thu Jul 22, 2010 · 9:50 PM EDT',
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "On Tuesday the committee sent Kagan to the floor, and she had it out before he could raise it." },
-    { t: 'p', text: "“Thirteen to six,” said Caroline. “One man crossed an aisle and it is being described as courage. It is arithmetic.”" },
-    { t: 'p', text: "“My mother said his name at supper like he’d turned a paper in early.”" },
-    { t: 'p', text: "“He has turned in the only paper. She will be confirmed next month by the same people, on the same sum, and I have no quarrel with her at all. I object to its being reported as suspense.”" },
-    { t: 'p', text: "“You’d have run it on page four.”" },
-    { t: 'p', text: "“I should have run it as a box score. Your brother would have filed it.”" },
-    { t: 'p', text: "“And your mother grades. I knew it when I was afraid to salt her potatoes.” She sounded pleased to have it confirmed. “What did your father say?”" },
-    { t: 'p', text: "“He said, ‘Hm.’”" },
-    { t: 'p', text: "“Then the Senate may proceed. Now the wire. You have had a week, and I have had nothing but a credenza. Items.”" },
-    { t: 'p', text: "He had them. He had been saving them since Sunday, as a man saves up change for a toll." },
-    { t: 'p', text: "“Isaiah. A nine-year-old at Banneker’s renamed him Coach Zero, and he’s quit correcting it. His last day’s the thirtieth.”" },
-    { t: 'p', text: "“Next.”" },
-    { t: 'p', text: "“Drew’s summer letter. One of the cartons that went out of Zeta in May, the ones marked GARAGE, is back in their chapter room, and nobody over there will say who carried it in. Drew figures Strickland. Drew figures Strickland for the weather.”" },
-    { t: 'p', text: "She let that one go by without a word. He heard her let it." },
-    { t: 'p', text: "“Kasia put her three-day pass on Facebook. A picture of the actual pass. Eleven exclamation points; I counted. Simone’s sublet her room to a cellist, so Isaiah is learning what a mute is. And Bernie wrote under Kasia’s picture. She wants to know if you’re alive. Socially.”" },
-    { t: 'p', text: "It was the only one of the five that she answered." },
-    { t: 'p', text: "“Tell nobody anything,” said Caroline. “It is working.”" },
-    { t: 'p', text: "He did not ask what was working. He had an idea. She had been ten weeks in Lake Forest, and he could not have named one thing that anybody had seen her do there." },
-    { t: 'card', kind: 'time', text: "THURSDAY, JULY 22" },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Thu 9:50 PM' }
     ] },
@@ -49,7 +31,7 @@ PART('eve', {
       { t: 'if', cond: "f.s5e4Driveway === 'belt'", then: [
         { t: 'p', text: "“Nothing travels tomorrow that wants a seat belt,” said Caroline. “I mention it because you have a record of instructions, and I should not like you to lie awake composing one.”" }
       ], else: [
-        { t: 'p', text: "“It is tomorrow,” said Caroline. “I have stopped looking at the page. I know what is on it. You thanked me for coming to your house, and I ought to warn you that I have no house to offer in return. I have a corner under some tracks, and a city.”" }
+        { t: 'p', text: "“It is tomorrow,” said Caroline. “I have stopped looking at the page. I know what is on it. I have a corner under some tracks, and a place to put you.”" }
       ] }
     ] },
     { t: 'p', text: "He had the Friday. His father had given it to him on Monday in two words, the same two as in June, looking at a set of forms while he said them." },

@@ -32,7 +32,7 @@ PART('state_line', {
     { t: 'if', cond: "f.s5e5Laps === 'road'", then: [
       { t: 'p', text: "At the toll plaza, in the line of cars, with the window down and his change in his hand, he picked the phone up off the seat and typed with his thumb." },
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-        { from: 'wes', text: "lambda copies. only a three hour delay this time. every lap", time: 'Sun 6:09 PM' }
+        { from: 'wes', text: "lambda copies. only a three hour delay this time. every lap", time: 'Sun 6:19 PM' }
       ] },
       { t: 'p', text: "The car behind him tapped its horn. He paid the man." }
     ] },
@@ -70,9 +70,9 @@ PART('state_line', {
     { t: 'p', text: "What she had said back he kept. Tack had told him at the screen door that it was hers, and it was two words long, and she had said them the way she put a date in her planner, in ink." },
     { t: 'p', text: "There was a silence on the line the length of an overpass. He drove under the overpass while it lasted, and out the other side, into the light." },
     { t: 'p', text: "“That’ll do,” said Tack." },
-    { t: 'p', text: "He hung up. That was all of it. It was the shortest Sunday they had had all summer. It was also the best one. Tack did not grade on effort, and he did not say that a thing would do unless it would. Wes drove the next forty miles with the two words sitting in the passenger seat, where she had sat on Saturday with her notebook shut on her knee." },
+    { t: 'p', text: "He hung up. That was all of it. It was the shortest Sunday they had had all summer. It was also the best one. Tack did not grade on effort, and he did not say that a thing would do unless it would. Wes drove the next forty miles with Tack’s two words sitting in the passenger seat, where she had sat on Saturday with her notebook shut on her knee." },
     { t: 'set', fx: { flag: { s5e5TackSundays: true } } },
-    { t: 'p', text: "At eight, past Rensselaer, with the corn on both sides gone blue in the dusk, the phone lit up again. He was doing seventy between two trucks, and he let it ring. The screen said 8:00. Lincoln kept Eastern time, as he kept everything, and in Bloomington it was nine on a Sunday, to the minute." },
+    { t: 'p', text: "At eight, past Rensselaer, with the corn on both sides gone gold and long-shadowed, the phone lit up again. The lane closures at Lowell had cost him most of an hour. He was doing seventy between two trucks, and he let it ring. The screen said 8:00. Lincoln kept Eastern time, as he kept everything, and in Bloomington it was nine on a Sunday, to the minute." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Lincoln', items: [
       { from: 'Lincoln', text: "Lincoln · missed call", time: 'Sun 8:00 PM' },
       { from: 'Lincoln', text: "Lincoln · voicemail (0:31)", time: 'Sun 8:04 PM' }

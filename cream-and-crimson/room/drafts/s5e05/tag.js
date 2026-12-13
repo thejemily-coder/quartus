@@ -12,7 +12,7 @@ PART('tag', {
   blocks: [
     { t: 'card', kind: 'time', text: "THE SAME WEEKEND" },
     { t: 'p', text: "A screened porch. Beyond the screen, a lake with no light anywhere on it. Four pairs of men’s boots by the door, in a row, the way somebody’s mother would have wanted." },
-    { t: 'p', text: "One of the men was awake. He sat in a camp chair in the dark with a new phone, held very carefully by its edges, the way the newspapers said to. Behind him, through the cabin wall, three men slept the sleep of men who had been on the water since five. The phone found one bar, lost it, found it." },
+    { t: 'p', text: "One of the men was awake. He sat in a camp chair in the dark with a new phone, held very carefully, with two fingers clear of the lower left corner, the way the newspapers said to. Behind him, through the cabin wall, three men slept the sleep of men who had been on the water since five. The phone found one bar, lost it, found it." },
     { t: 'p', text: "He had typed a message to a name that began *Care*. It ran to three lines. He read it through once." },
     { t: 'p', text: "Then he deleted it, a word at a time, from the end, until there was nothing." },
     { t: 'p', text: "Out on the water, a loon." },

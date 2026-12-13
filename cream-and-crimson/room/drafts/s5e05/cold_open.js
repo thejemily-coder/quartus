@@ -38,7 +38,7 @@ PART('cold_open', {
     { t: 'p', text: "“I have never in my life cared where a man played basketball.” She said it comfortably; she was sitting down to something. “I should like to be made to, for ten minutes. It will be good for my range. Explain it to me as though I were a hostile editor.”" },
     { t: 'p', text: "“He’s from Akron. That’s forty miles from Cleveland. Cleveland got him at eighteen, out of high school. He’s been the best player alive for most of seven years, and they haven’t won it. Now his contract’s up, and he can go anyplace he wants.”" },
     { t: 'p', text: "“Then he may go. Where is the story?”" },
-    { t: 'p', text: "“He didn’t call them. He bought an hour of television instead. The ad money goes to the boys’ club, which is the kids, so nobody can say anything.”" },
+    { t: 'p', text: "“As far as anybody’s heard, he didn’t call them. He bought an hour of television instead. The ad money goes to the boys’ club, which is the kids, so nobody can say anything.”" },
     { t: 'p', text: "“I see. The children are there so that he cannot be criticized in front of them. That is not charity, Kincaid. That is seating.” The Bold shifted against her ear. “And the man with the cards?”" },
     { t: 'p', text: "“He asks the questions. He’s been asking for twenty minutes.”" },
     { t: 'p', text: "“And has not asked it. Then he is no editor of mine. One asks it first and fills the hour afterward.”" },
@@ -52,7 +52,7 @@ PART('cold_open', {
       { t: 'if', cond: "f.s5e4Teddy === 'name'", then: [
         { t: 'p', text: "“Tell Caroline Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.” He used the name as he had used it all the weekend of the Fourth, as a thing he had been given leave to use. On the couch his mother folded a towel. Her eyes did not move." }
       ], else: [
-        { t: 'p', text: "“Tell the witness Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.” She had been the witness in that house since the third of July. She had been handed to him as a hostile one; Teddy had kept the title and let the adjective go, as a courtesy between professionals." }
+        { t: 'p', text: "“Tell the witness Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.” She had been the witness in that house since the third of July." }
       ] }
     ] },
     { t: 'p', text: "“My brother says Cleveland’s been robbed. He wants it entered.”" },
@@ -74,7 +74,7 @@ PART('cold_open', {
         blocks: [
           { t: 'p', text: "“His,” he said. “He’s twenty-five. He picked a job.”" },
           { t: 'p', text: "The yardstick came up off Teddy’s chest and pointed at him, at arm’s length, and stayed there." },
-          { t: 'p', text: "“Then I am for Cleveland,” said Caroline, at once. “A job is picked in an office, with the door shut. This one was picked on a stage, in front of children, while the last employer watched from a sofa. One does not resign by parade. I could keep that up until ten.”" }
+          { t: 'p', text: "“Then I am for Cleveland,” said Caroline, at once. “A job is picked in an office, with the door shut. This one was picked on a stage, in front of children, while the last employer was left to find out with everybody else. One does not resign by parade. I could keep that up until ten.”" }
         ] },
       { tag: 'Teddy', text: "“I’m on the side of whoever’s twelve.”",
         fx: { flag: { s5e5Decision: 'teddy' }, log: "Thu Jul 8, the den. LeBron picked Miami on television. She asked whose side I was on. I said whoever's twelve." },
@@ -96,7 +96,7 @@ PART('cold_open', {
       { t: 'if', cond: "f.s5e4Driveway === 'belt'", then: [
         { t: 'p', text: "“I have the planner open. The pie arrived belted. I cannot say the same for my composure. The next entry is Friday the twenty-third, and it is in ink.”" }
       ], else: [
-        { t: 'p', text: "“I have the planner open. I was thanked on a driveway on Monday for coming to a house. It appears to be my turn to have you in a city, and the page gives it as a Friday.” She did not say which Friday, or what it was written in. He could hear what it was written in." }
+        { t: 'p', text: "“I have the planner open. I was thanked on a driveway on Monday for coming to a house. It appears to be my turn to have you in a city, and the page gives it as a Friday.” She did not say which Friday." }
       ] }
     ] },
     { t: 'p', text: "“The twenty-third,” he said. “Sunday’s going to be late, though. I’m in Tennessee Saturday and Sunday. I’ll call from the road.”" },

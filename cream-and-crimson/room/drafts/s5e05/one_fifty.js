@@ -78,7 +78,7 @@ PART('one_fifty', {
       { t: 'set', fx: { stat: { 'sully.bond': 1 } } }
     ] },
     { t: 'card', kind: 'time', text: "MONDAY · 9:40 PM · NOBLESVILLE" },
-    { t: 'p', text: "The side door opened before he knocked. Hannah stood in the doorway in a gray T-shirt and his old blue flannel shirt over it with the sleeves pushed up,, looking like somebody awake for nineteen hours on purpose. Her mother was on nights. Her father had the boys at a cousin’s in Kokomo till Tuesday. The Camry sat nose out." },
+    { t: 'p', text: "The side door opened before he knocked. Hannah stood in the doorway in a gray T-shirt and his old blue flannel shirt over it with the sleeves pushed up, looking like somebody awake for nineteen hours on purpose. Her mother was on nights. Her father had the boys at a cousin’s in Kokomo till Tuesday. The Camry sat nose out." },
     { t: 'p', text: "He said it on the step, before he was inside, because that was the rule and the rule did not have an exception for when there was nothing in it." },
     { t: 'p', text: "“Nothing new. Nobody since the twenty-eighth.” He thought. “Somebody from Speedway called me yesterday at a gas station past Bowling Green and did a race in Canada in ninety seconds. That’s all it was. A phone call.”" },
     { t: 'p', text: "“You’re reporting phone calls now.” She looked at him the way she looked at a man who had come in for a splinter and listed every medication since 1998. “That’s over-reporting. I’ll allow it. Then we’re current.”" },
@@ -113,7 +113,7 @@ PART('one_fifty', {
     //   The ninety seconds (Jun 22) and its striking are known to both; not re-told. Nothing from Piper's half-second story.
     { t: 'if', cond: "f.s5e4Number === 'hers'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-        { from: 'hannah', text: "mine first, since you like it that way. one. and asleep mid-word, which goes under the turnround and nowhere else. yours.", time: 'Tue 7:52 AM' },
+        { from: 'hannah', text: "mine first, since you like it that way. one. and asleep mid-word, which goes under the turnaround and nowhere else. yours.", time: 'Tue 7:52 AM' },
         { from: 'wes', text: "one.", time: 'Tue 7:53 AM' },
         { from: 'hannah', text: "counted. not six. monday's the site.", time: 'Tue 7:55 AM' }
       ] }
@@ -126,7 +126,7 @@ PART('one_fifty', {
         ] }
       ], else: [
         { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-          { from: 'hannah', text: "number. and before you start, i know i went first. that one can stay in the record. it's the turnround.", time: 'Tue 7:52 AM' },
+          { from: 'hannah', text: "number. and before you start, i know i went first. that one can stay in the record. it's the turnaround.", time: 'Tue 7:52 AM' },
           { from: 'wes', text: "one. you were mid-word.", time: 'Tue 7:53 AM' },
           { from: 'hannah', text: "then you heard the end before i did. counted. not six. monday's the site.", time: 'Tue 7:55 AM' }
         ] }

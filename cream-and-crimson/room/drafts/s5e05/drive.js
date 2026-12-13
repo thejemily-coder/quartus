@@ -7,6 +7,8 @@
 //   "the board", not "the corkboard". Ellen does not appear; nobody comments.
 // E4 R15 (s5e4Looks: know | bad | nothing): ONE if-block after the drive. All three written.
 // Flags: s5e5Drive (record). nora.trust +1 (fixed, clamped at 25).
+// AUDIT: CALL #120 (Tue Jul 13, 11:50 PM, the back step; Caroline, by phone; written for capped.js, moved here unchanged) closes the scene.
+//   calls.count +1. Her line "Good night, Kincaid." Nothing of Nora's box reaches the call.
 PART('drive', {
   title: "Drive",
   location: "Carmel · the Monon Center pool, the Accord, the front hall",
@@ -60,14 +62,29 @@ PART('drive', {
     { t: 'p', text: "“It’s the guy with the light meter. That’s all you get.”" },
     { t: 'p', text: "It was what he already had. It was his own phrase, from May, and she had kept it and was giving it back to him exactly as issued, not one word more." },
     { t: 'p', text: "“Okay,” he said." },
-    { t: 'p', text: "She reached over and turned the radio up herself. The afternoon man on the station was doing the Old Spice voice, badly, at a caller who wanted to know how a person got a video made to him personally, and the caller was laughing too hard to finish the question. Nora looked out her window at the bank and the blue box on the corner. Her ears had gone red. Neither of them mentioned that either." },
+    { t: 'p', text: "She reached over and turned the radio up herself. The afternoon man on the station was doing the Old Spice voice, badly, and the caller kept asking him to say *I’m on a horse,* and was laughing too hard to finish asking. Nora looked out her window at the bank and the blue box on the corner. Her ears had gone red. Neither of them mentioned that either." },
     { t: 'card', kind: 'time', text: "4:31 PM" },
     { t: 'p', text: "At the house she went in ahead of him and stopped in the front hall in front of the board." },
     { t: 'p', text: "The visit had come off it a week ago, the way visits did, with a damp paper towel: *C. WHITLOCK — MAGGIE’S ROOM* was gone. The towel had gone on through the line underneath, the ten digits in his mother’s green, and left them a gray ghost, the *847* still legible and the rest of it the color of weather." },
-    { t: 'p', text: "Nora set the camera down on the hall table. She took the purple marker off its string. She uncapped it with her teeth, and leaned in close to the ghost, and wrote the number over it, all ten digits, in a hand that did not hesitate at any of them, so that she had either read it off the shadow or did not need to. Then she drew a box round it. Four lines, ruled with the edge of her other hand." },
+    { t: 'p', text: "Nora set the camera down on the hall table. She took the purple marker off its string. She uncapped it with her teeth, and leaned in close to the ghost, and wrote the number over it, all ten digits, in a hand that did not hesitate at any of them. Then she drew a box round it. Four lines, ruled with the edge of her other hand." },
     { t: 'p', text: "She did not write a name. She capped the marker and let it swing back on its string and picked up the camera and went upstairs, and the fourth stair said what it said to everybody." },
     { t: 'p', text: "Wes stood in the hall and looked at the board for a while: the orange, the green, the dentist from 2004, and a purple box with nothing in it but a telephone number, in the exact middle, where anybody coming in the front door would see it first." },
-    { t: 'p', text: "He did not touch it. He went and washed the concrete off his arms." }
+    { t: 'p', text: "He did not touch it. He went and washed the concrete off his arms." },
+    { t: 'card', kind: 'time', text: "11:50 PM · the back step" },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "Tuesday’s call was a small one, and he had come to like the small ones best. She had learned that day that her firm kept its supply closet locked and its client files out on a credenza. When she remarked on it, a man had told her that pens walked. “I have been four days a week on that floor since June,” said Caroline, “and tonight I know what it is afraid of.”" },
+    { t: 'p', text: "He told her that Friday’s slab had come out from under its blankets without a crack in it. Walt had walked the length of it and found nothing to say, and had said so." },
+    { t: 'p', text: "“I have gone back to the Pilsen one,” she said. “It is filed and cannot be helped. I hate the second sentence.”" },
+    { t: 'p', text: "“Read it.”" },
+    { t: 'p', text: "“You are not to have it before Thursday. Those are the rules.”" },
+    { t: 'p', text: "“You brought it up.”" },
+    { t: 'p', text: "There was a breath. Then she said it fast, like someone showing a cut finger: *“It is not a street that has been discovered, and it keeps a close eye on the people who think that they have.”*" },
+    { t: 'p', text: "“That’s the one doing the work.”" },
+    { t: 'p', text: "“It has an opinion in it.”" },
+    { t: 'p', text: "“It’s got the whole thing in it. The rest of them are standing on it.”" },
+    { t: 'p', text: "“You have not read the rest of them.”" },
+    { t: 'p', text: "“I will Thursday.”" },
+    { t: 'p', text: "“Then I shall go on hating it until Thursday,” said Caroline, “and we shall see which of us is right. Good night, Kincaid.”" }
   ],
   next: 'lambda_lunch'
 });

@@ -13,7 +13,8 @@
 // E4 READ R14 (s5Wallpaper: hamilton | hole | porch | default; REAL = porch): the phone's screen on the stair. ONE if-chain. On 'porch'
 //   she says nothing (S6 keeps her first line at his lock screen). Fact: in May she SAT on that top step till first light (s4e12).
 // E4 READ R3 (s5e4Finale: still | caroline | rule; REAL = caroline): her line as her hand goes inside his shirt. ONE if-chain; on
-//   'caroline' one further guarded sentence after "Not yet." pays "I have been deciding what to do with it."
+//   'caroline' one further guarded sentence after "Not yet." pays "I have been deciding what to do with it." (wording: "given it to her
+//   again", no ordinal: the on-page count of his spoken name differs by how one counts S5E03/S5E04; F4's count stands in the ledger).
 // c9 ★ s5e05c9_heart (does | count | quiet) -> s5e5Heart; no stat fx on the option.
 // THE TALK, till four, about everything except Reid (never named, never a pronoun): Kaylee; Teddy's form; the Decision; the sister and
 //   the sweatshirt "in transit"; the woman on her train; his concrete ("You are the only person who has ever made me care how long a floor
@@ -24,7 +25,7 @@
 //   Tennessee comes up a third time and he SAYS it. He recalls #119 ("keep it until it is ripe"); gives her Tack's sentence in Tack's
 //   words; "I know we've got rules. About what gets asked. I'm not breaking one."; is quiet a moment; then the promise: none of it this
 //   summer; in Bloomington he will ask; she never has to answer; she has the choice of not carrying it all by herself. NO question is
-//   asked (the narration checks it for a question mark); rule four holds; Reid is not named or pronouned by either. She is silent
+//   asked; rule four holds; Reid is not named or pronouned by either. She is silent
 //   throughout. HER REPLY, ALL OF IT: "In Bloomington." (the place repeated, as a date is taken down in the planner, in ink).
 //   Then the shaking ("It is not the cold"), then the near kiss. Flag: s5PromiseBloomington.
 //   LEDGER: Wes has PROMISED to ask in Bloomington; Caroline holds it; Tack learns it Sunday (state_line). Nobody else.
@@ -54,7 +55,7 @@ PART('high_water', {
         { t: 'p', text: "“I do not doubt it. At present it is a hole, and you carry it about with you.” She went up ahead of the light." }
       ], else: [
         { t: 'if', cond: "f.s5Wallpaper === 'porch'", then: [
-          { t: 'p', text: "The screen came up with the porch on it, and the time across the top. It was the picture off the chapter’s June letter, a little crooked and a little yellow, as he had taken it under his desk lamp: the steps, the rail, the door, and nobody there. She looked at it for the space of two breaths. She knew that porch. She had sat on its top step one night in May, in his sweatshirt, until it was light. She did not say anything. She went up ahead of the light; and he understood that he had been told what she thought, and that it was a good deal." }
+          { t: 'p', text: "The screen came up with the porch on it, and the time across the top. It was the picture off the chapter’s June letter, a little crooked and a little yellow, as he had taken it under his desk lamp: the steps, the rail, the door, and nobody there. She looked at it for the space of two breaths. She knew that porch. She had sat on its top step one night in May, in his sweatshirt, until it was light. She did not say anything. She went up ahead of the light." }
         ], else: [
           { t: 'p', text: "The screen came up with the picture it had been sold with, drops of water on gray glass, and the time across the top. She looked at it, and at the stair, where the real thing was coming down a step at a time." },
           { t: 'p', text: "“It came like that,” he said." },
@@ -62,7 +63,7 @@ PART('high_water', {
         ] }
       ] }
     ] },
-    { t: 'p', text: "He held the telephone out over her shoulder, and they climbed three flights through the water with her shoes in her hand. The screen went dark every fifteen seconds. Each time he pushed the button again, and the stair came back a little higher up." },
+    { t: 'p', text: "He held the telephone out over her shoulder, and they climbed three flights through the water with her shoes in her hand. The screen dimmed, and then locked, about every minute, whatever he was doing. Each time he pushed the button again, and the stair came back a little higher up." },
     { t: 'p', text: "The flat was at the front. She got the door open by feel. Inside there was a long room with a great deal of pale furniture in it that belonged to somebody with money and no children: a white sofa, a glass table, a wall of books put up by color. A fig tree in a tub stood at the front window. It was taller than she was and had eleven leaves. The window behind it was running like a sheet of glass in a car wash, and the street light that should have been on the other side of it was not there." },
     { t: 'p', text: "She tried a switch. She did it out of manners; nothing happened." },
     { t: 'p', text: "“There will be a candle,” said Caroline. “She is the kind of girl who gives dinners.”" },
@@ -127,15 +128,13 @@ PART('high_water', {
     { t: 'p', text: "“He’s written the form. For the three mothers. It’s got a line for the date, and a line that says *in my opinion.* Nobody’s signed it.”" },
     { t: 'p', text: "“Nobody will, until he strikes *in my opinion.* A mother has no opinions. She has findings. Tell him that it comes from the audit.”" },
     { t: 'p', text: "The gutters roared, and slackened, and roared. She was quiet for a time, and when she spoke again it was to the ceiling." },
-    { t: 'p', text: "“I have thought again about your basketball player. I was too easy on him. I said that he was entitled to go.”" },
-    { t: 'p', text: "“He was.”" },
-    { t: 'p', text: "“He was. But a person who is entitled to go ought to be able to say so in a room with the door shut, to one other person. If he cannot do that, he is not leaving. He is being carried out by an audience.”" },
+    { t: 'p', text: "“I have thought again about your basketball player. I was hard on the children. They were not watching him, Kincaid. They had been told to sit still.”" },
+    { t: 'p', text: "“Teddy will want that on the record.”" },
+    { t: 'p', text: "“Then it goes on the record.”" },
     { t: 'p', text: "He let that one lie where she had put it. Her hand on his chest had not moved." },
     { t: 'p', text: "“Whose bed is this?” he said." },
-    { t: 'p', text: "“A sister’s. She took her degree in May and was given Europe, as one is given luggage. She sends me a card from each country with the temperature on it and nothing else.”" },
-    { t: 'p', text: "“Has she got a name?”" },
-    { t: 'p', text: "“She has a fig tree, and a brother at Dartmouth, by the evidence of this sweatshirt, and she lent me a key without asking what I wanted it for. I am not going to tell you her name. I should like there to be one person in all this who asked nothing and was told nothing.” She plucked at the green sleeve. “Yours is in a drawer in Lake Forest. It is still in transit. I did not think to bring it to a jazz club.”" },
-    { t: 'p', text: "“You’ve had it since March.”" },
+    { t: 'p', text: "“A sister’s. She took her degree in May and was given Europe, as one is given luggage. She sends me a card from each country with the temperature on it and nothing else. I am not going to tell you her name. I should like there to be one person in all this who asked nothing and was told nothing. She has a fig tree, and a brother at Dartmouth, by the evidence of this sweatshirt, and she lent me a key without asking what I wanted it for.” She plucked at the green sleeve. “Yours is in a drawer in Lake Forest. It is still in transit. I did not think to bring it to a jazz club.”" },
+    { t: 'p', text: "“You’ve had it since May.”" },
     { t: 'p', text: "“Things in transit take as long as they take. Ask the post office.”" },
     { t: 'p', text: "She told him about a woman on her morning train. The woman sat in the same seat every day with the same book, and it was always open at the same place. Caroline had looked: page ninety, for six weeks. “In June I had her down as a fraud. Now I think that she has found the one page and sees no reason to go on. I envy her to a degree that I should not like looked into.”" },
     { t: 'p', text: "The candle was down a third. On the nightstand the watch said ten to two." },
@@ -143,15 +142,13 @@ PART('high_water', {
     { t: 'p', text: "“Fifteen days. It gets to strength at twenty-eight.”" },
     { t: 'p', text: "“It is not dry yet?”" },
     { t: 'p', text: "“It doesn’t dry. It cures. Drying’s the thing you’re trying to stop. You keep it wet so it goes slow. The slower it goes, the harder it gets.”" },
-    { t: 'p', text: "“You keep it wet so that it will be strong.”" },
-    { t: 'p', text: "“Yes.”" },
-    { t: 'p', text: "She seemed to turn that over. Outside, half of Chicago was being kept wet. “You are the only person who has ever made me care how long a floor takes to dry.”" },
+    { t: 'p', text: "She seemed to turn that over. “You are the only person who has ever made me care how long a floor takes to dry.”" },
     { t: 'p', text: "“Cure.”" },
     { t: 'p', text: "“I heard you. I am leaving it wrong on purpose. You will want something to correct in August.”" },
     { t: 'p', text: "“What’s in August?”" },
     { t: 'p', text: "He felt her breathe in. Her hand stayed flat." },
-    { t: 'p', text: "“There is a festival in the park, in a fortnight. Mr. Strand has put you on a floor for it, and Kasia has eleven exclamation points invested. I am going to tell you how it stands, once.” She said the next part evenly, with no weight on any word. “Friday I shall be accompanied. Saturday I shall not.”" },
-    { t: 'p', text: "He did not ask by whom. It was the nearest that the room came, all night, to the one name that was not in it; and it went by like a truck on a far road, and neither of them turned a head." },
+    { t: 'p', text: "“There is a festival in the park, in a fortnight. Kasia has eleven exclamation points invested, and Mr. Strand, I do not doubt, has a floor to put you on. I am going to tell you how it stands, once.” She said the next part evenly, with no weight on any word. “Friday I shall be accompanied. Saturday I shall not.”" },
+    { t: 'p', text: "He did not ask by whom. It went by like a truck on a far road, and neither of them turned a head." },
     { t: 'p', text: "“Saturday, then,” he said." },
     { t: 'p', text: "“Yes.” Her fingers pressed once, and eased. “Have you the napkin?”" },
     { t: 'p', text: "It was in his wallet, on the nightstand. He got it out one-handed. It was damp through, and soft as cloth, and the ink had spread a little at the edges of her small slanted letters. She took it from him and held it to the candle." },
@@ -162,10 +159,10 @@ PART('high_water', {
     { t: 'p', text: "He noted the word. She had been raised in a house that ran on *if* and *should* and *one might,* and she spoke all of it like a native. At ten past two in the morning, on a stranger’s bed, she had said *when.*" },
     { t: 'p', text: "There was a thing he had brought home from Tennessee. Tack had handed it to him on a porch, and he had carried it thirteen days. He had it with him now. It lay directly under her hand. Twice he felt it come up as far as his teeth, and twice he let it go back down. He told himself that it was the wrong night for it. He did not altogether believe himself." },
     { t: 'card', kind: 'time', text: "ABOUT 3 AM" },
-    { t: 'p', text: "The storm had gone off to the east. He had heard it go: the thunder had got slower, and farther apart, like a freight train clearing a town. The rain had stopped. The gutters were still running, and the candle had burned down past the rim of the glass, so that the light came up through the water marks on it." },
+    { t: 'p', text: "The storm had gone off to the east. He had heard it go: the thunder had got slower, and farther apart, like a freight train clearing a town. The rain had thinned to a steady hush on the glass. The gutters were still running, and the candle had burned down past the rim of the glass, so that the light came up through the water marks on it." },
     { t: 'p', text: "She had not spoken for twenty minutes. Her breathing was slow and even. Her hand lay where it had lain since one o’clock, and her hair had dried in a tangle against his arm. He thought that she was asleep. He was working out how to lie for four more hours without moving the arm, and finding that he did not mind the arithmetic." },
     { t: 'p', text: "“I’m not asleep,” said Caroline, into his shirt, “and I’m not going to be, and it isn’t the storm.”" },
-    { t: 'p', text: "It went into him at the collarbone. He lay still with it. He had been told a good many things by this girl in a year, on stairs and telephones and a roof. He had never been told anything so plainly, in so few words, in the dark." },
+    { t: 'p', text: "It went into him at the collarbone. He lay still with it." },
     // DECISIONS Q5 + F1 + F2: he says it. No question is asked. Her whole reply is the place.
     { t: 'p', text: "The thing from Tennessee came up a third time, and this time he did not send it back down. She had just said a hard thing in the dark, with nobody asking her for it. He found that he could not lie there and let her be the only one." },
     { t: 'p', text: "“You asked me what Tack had to say,” he said. “On the phone, the night I got back. You told me to keep it till it was ripe.”" },
@@ -175,7 +172,6 @@ PART('high_water', {
     { t: 'p', text: "“I know we’ve got rules,” he said. “About what gets asked. I’m not breaking one.”" },
     { t: 'p', text: "Then he was quiet. It was not for long. The gutters ran. Down in the street a car went through standing water, slowly, and was gone. Her palm was on his heart the whole time, and whatever it was doing, she had it at first hand." },
     { t: 'p', text: "“I’m not going to ask you any of it. Not tonight, and not this summer.” He said it to the ceiling. “When we’re back in Bloomington, I will. I’m telling you ahead, so it doesn’t come out of nowhere. You still won’t have to answer. Not then, not ever. But you need to know that you can. You need to know you’ve got the choice of not carrying it all by yourself.”" },
-    { t: 'p', text: "It was the most he had said at one time all night. He went back over it afterward, as she would have, for a question mark. There was not one in it." },
     { t: 'p', text: "She did not lift her head. For a while there was only the hand, and the candle, and the water going down the street." },
     { t: 'p', text: "“In Bloomington,” said Caroline." },
     { t: 'p', text: "She said it slowly, and gave the place its whole length. He had heard her take down a date that way over the telephone, with the planner open, saying it back while the pen moved. It was all she said. He waited for the rest until he understood that there was no rest. It had been entered, and in ink." },
@@ -188,19 +184,19 @@ PART('high_water', {
     { t: 'p', text: "She had lifted her head. She had done it to say something. He had felt her draw the breath for it, and she had got up on her elbow, over him, with her hair hanging down on one side and the light behind it. Then she had not said it." },
     { t: 'p', text: "She was looking at him, and he looked back. There was a place by her left eye where the lashes grew a little crooked. There was the mark his collar button had left in her cheek. Her eyes went over his face slowly, the forehead and the eyes and then the mouth, and stayed on the mouth, and she did not pretend that they were anywhere else." },
     { t: 'p', text: "He did not move. He could not have said which of them came the last inch. It was less than an inch. Her nose touched his, at the side, and lay there." },
-    { t: 'p', text: "Nobody breathed. He could feel that she was not breathing. Her hand was still inside his shirt, and under it his heart was making a noise that he thought could be heard in the street. Her mouth was so near his that he could feel the warmth come off it. It was no farther from him than the thickness of the napkin. It would not have been a decision. It would have been a thing that happened, like the lights going out, and afterward nobody would have been able to say who did it." },
+    { t: 'p', text: "Nobody breathed. He could feel that she was not breathing. Her hand was still inside his shirt, and under it his heart was making a noise that he thought could be heard in the street. Her mouth was so near his that he could feel the warmth come off it. It was no farther from him than the thickness of the napkin." },
     // DECISIONS F4: his one "Caroline" in Chicago; her "Not yet." answers it.
     { t: 'p', text: "“Caroline,” he said." },
-    { t: 'p', text: "It was hardly a sound. He had promised her no questions, and there was no question in it. It was only the one word he had that was the right size." },
+    { t: 'p', text: "It was hardly a sound." },
     { t: 'p', text: "The candle hissed in its glass." },
     { t: 'p', text: "“Not yet.”" },
-    { t: 'p', text: "It was hers, and she barely voiced it. He got it on his lip, as breath, more than he heard it." },
+    { t: 'p', text: "It was hers, and she barely voiced it. He got it as breath, more than he heard it." },
     { t: 'if', cond: "f.s5e4Finale === 'caroline'", then: [
-      { t: 'p', text: "She had told him at one o’clock that she had been deciding what to do with her name. He had given it to her a second time, and this was what she did with it." }
+      { t: 'p', text: "She had told him at one o’clock that she had been deciding what to do with her name. He had given it to her again, and this was what she did with it." }
     ] },
-    { t: 'p', text: "He knew those two words. She had given them to him three times in the first year, on a stair and on a telephone and on a step, and she had told him afterward that she had handed him an adverb and let him carry it for months without a noun. Each of those times he had heard a door, shut gently. He lay under her now with her nose against his, and they were the same two words, and there was no door in them. There was no doubt left what they were for. She had not said no. She had told him the tense. An hour ago he had given her a place, and she had written it down. Now he had the tense to go with it." },
+    { t: 'p', text: "He knew those words. She had given them to him before, on a stair and a telephone and a step, and each time he had heard a door shut gently. He listened now for the door. There was none. She had not said no. She had told him the tense." },
     { t: 'p', text: "He smiled. He could not have stopped it. It went across his whole face, an inch from hers, where she could not miss it." },
-    { t: 'p', text: "She saw it. And then she smiled too, slowly, the wide one, the one that was her father’s and that she kept for nobody. Her nose was still on his. They lay there grinning at each other in the last of a candle, like two people who have got away with something." },
+    { t: 'p', text: "She saw it. And then she smiled too, slowly, the wide one, the one that was her father’s and that she kept for nobody. Her nose was still on his. They lay there grinning at each other in the last of a candle." },
     { t: 'set', fx: { flag: { s5NotYetSaid: true } } },
     { t: 'p', text: "Then she put her head back down where it had been." },
     { t: 'p', text: "“That goes in,” said Caroline, to his collar." },
@@ -215,8 +211,8 @@ PART('high_water', {
     { t: 'if', cond: "s['wes.want'] < 25", then: [ { t: 'set', fx: { stat: { 'wes.want': 1 } } } ] },
     { t: 'set', fx: { flag: { s5CountsLedger: 3 } } },
     { t: 'p', text: "The shaking had gone out of her. He did not know when. Her hand lay heavy on his chest now, and warm to the ends of the fingers." },
-    { t: 'p', text: "“Wes,” she said. It was hardly a word. It was the one she ended telephone calls with, and she ended this with it." },
-    { t: 'p', text: "The window went gray behind the fig tree. He could see the eleven leaves, one after another. On the nightstand the candle went under in its own wax and put itself out, and a thread of smoke stood up from the glass, and beside it the watch ticked on with its bit of wire. Down in the street somebody started a pump." },
+    { t: 'p', text: "“Wes,” she said. It was hardly a word. It was the one she sometimes ended telephone calls with, when it was real, and she ended this with it." },
+    { t: 'p', text: "The window went gray behind the fig tree. He could see the eleven leaves, one after another. On the nightstand the candle went under in its own wax and put itself out, and a thread of smoke stood up from the glass, and beside it the watch ticked on with its bit of wire. The last of the rain had quit some time before the window went gray. Down in the street somebody started a pump." },
     { t: 'p', text: "She was asleep at last. Her hand had not moved. He was not asleep, and he was not going to be, and he did not mind at all." }
   ],
   next: 'hm'
