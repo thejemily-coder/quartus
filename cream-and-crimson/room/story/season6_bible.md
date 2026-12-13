@@ -2595,3 +2595,22 @@ Auditors tick each against the episode text.
 25. **Nora's birthday** stays provisional pending the user (§0.6; S1E01-E03 conflict).
 26. **Isaiah stays in Bloomington over Thanksgiving** for practice; Simone goes home to Indianapolis.
 27. **Instagram is a single aside** (period notes override the earlier draft).
+
+### 13.1 S6.E1 notes (from the S6E01 beat sheet; DECISIONS S6E01-1 to -8 govern)
+
+1. **The question moves to the Saab (S6E01-1).** "What do you want?" is asked Fri Sep 3 at the chained gate, just before the kiss; her answer is the kiss. §4.1, §7.1 (Sat 11:40 PM) and the §2 calendar row are superseded. Late walk #7 (Sat Aug 28, 11:30 PM) stays, without the question: logistics, the column ("Nine days, and I shall decide. I should like you not to ask again."), her lamp with no shade, "Goodnight, Wes." Fixed core of the question on every option: "Not why. Not him. You. What do you want?" `s6WhatYouWant` values are `plain` / `promise` / `quiet` ("teasing" dropped).
+2. **Courtney's night is a full scene (S6E01-3).** §2.1 and §7.1 "[X-brief]" are superseded; E1 heat is 4. The sadness is the morning: 5:40 AM, out of his own room, no note; she makes his bed. Her cutaway (Pi Theta annex, 8:15 AM, Rachel Abrams) is in E1. `s6CourtneyMorning` porch / library is new.
+3. **`s6Defense` is `name` / `again`;** loud and in his face on both (S6E01-4). Sully (day 202) steps between; Rhett walks Bennett Shaw out. New flag **`s6TwistName`** (full / first / last): the form of Reid's name in the twist, quoted back by Meghan Doyle and by Reid.
+4. **Needle-drop correction:** "Bloodbuzz Ohio" is the 5:40 porch through a brother's window; there is no walk home from Courtney's (the night is in Wes's room, §13.20).
+5. **The errand was arranged on Tue Aug 31** (she telephoned the Ellettsville shop; tag *Whitlock, Fri.*), two days before the function. Exterior fact; never pointed at. The lamp is E1's object: a bare bulb on Sat Aug 28, a linen shade lit at 11:58 PM Fri Sep 3.
+6. **Caroline hears "Courtney" once** (Meghan: "Courtney something"), never says it, and asks nothing. Whitney is at the breakfast table and looks once. `s6CaroKnowsCourtney` set. Wes learns she knows only when Reid retells it at 12:30.
+7. **Kappa Rho corner:** after the line, Wes's one fixed reply is "I won't."
+8. **E1 has no telephone call;** calls.count stays 138. Thread texts only (*Seven.*, the errand).
+9. **Timing fixes:** the Apple stream is 1:00 PM EDT Wed Sep 1 (V), ahead of Owen at 3:40. The IDS budget meeting is Sun 7 PM. Towson kicked off at 7:30 PM (V).
+10. **Geography:** the route to Rockport Road is not narrated (the 2010 SR 37 junction is unverified); no quarry, company or shop is named. "The Kirkwood post office" becomes "the post office downtown" (unverified).
+11. **Dani:** her *u owe me a sunday* was already exchanged Aug 27-28; in E1 she says it aloud at the Briscoe desk. **Tack** does not know the promise; "She crossed." carries one explaining clause.
+12. **New minor figures [M]:** Darius Pryce is from Fort Wayne and says "sir"; Courtney's phone is a purple Samsung slider; Rachel's a BlackBerry; the Wells roster's two Kelley names are struck *withdrawn*.
+13. **New E1 flags** (collision-checked): `s6LateWalk7`, `s6ZetaHall` [S], `s6BackToFriday`, `s6RushCard`, `s6Counsel1`, `s6CustomaryHeld`, `s6Sully200`, `s6InstallmentSeven` [S], `s6OwenAsked`, `s6TwistName`, `s6BackupSaid`, `s6KasiaWatched`, `s6BernieHuh`, `s6CourtneyMorning`, `s6DarkStretch`, `s6CaroKnowsCourtney`, `s6HannahCourtney`, `s6NoraVisitSeed`, and the `s6e1*` choice colours.
+14. **Stat envelope out of E1 (max):** caroline bond 37, trust 36, tension 36, jealous 30; wes.want 26, belief 5, exposure 27, rep 5, temper 5; reid.radar 8; hannah 26; tack, lincoln, sully 29; wantQ 1; caroline.steps 1; late walks 7.
+15. **Still open:** the Thanksgiving recess date (§0.1) was not verified in this pass; E1 names no finale date.
+
