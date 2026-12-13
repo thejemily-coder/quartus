@@ -6,7 +6,7 @@
 // b3 she does not look back; Kasia does, lifts the camera, does not take it.
 // b4 Rhett at the rail with a toothpick: "So the Desk's a summer thing now too." (his FIRST noticing aloud; same six words as the tag's text)
 // b5 c11 s5e06c11_gate (pass | plain | look) -> s5e6Gate; sets s5RhettNoticed. In all: "I'm not asking, darling. I'm noticing. It's the job."
-//    and "I like Halloran. I want that entered." Rhett does not push; claps Wes on the neck.
+//    and "I like Halloran. I want that entered." Wes (user addition): "I like him too. He's a good guy. I also hate him." Rhett: both halves entered, same drawer; "That one doesn't go on the thread." (he keeps it private). Rhett does not push; claps Wes on the neck.
 // NEVER: Rhett naming the floor; Wes confirming or denying her feelings; Reid told; a hug; the promise.
 // Touches out: 47. Flags: s5e6Gate, s5RhettNoticed.
 PART('the_gate', {
@@ -55,7 +55,9 @@ PART('the_gate', {
         ] }
     ] },
     { t: 'p', text: "He let the toothpick travel back across his mouth. “I’m not asking, darling,” said Rhett. “I’m noticing. It’s the job.” He put the toothpick back. For a moment he was not doing a voice at all. “I like Halloran. I want that entered.”" },
-    { t: 'p', text: "Wes said nothing more. There was nothing he could say that was true and would not also be an answer." },
+    { t: 'p', text: "“I like him too,” Wes said. “He’s a good guy.” He looked down at the foot of the rail, where a summer of shoes had worn the paint to the metal. “I also hate him.”" },
+    { t: 'p', text: "Rhett took the toothpick out of his mouth altogether. He looked at Wes for a long moment, without the voice, the way he had looked at the nineteenth picture in Kasia’s album on Saturday morning, a little longer than at the others." },
+    { t: 'p', text: "“Well,” said Rhett. “There it is.” He turned the toothpick over once in his fingers. “Both halves entered, darling. Strand will file them in the same drawer, since they came in together. In Strand’s experience the ones that come in together go out together, and Strand would like to be standing a good way off when they do.” He put the toothpick back. “That one doesn’t go on the thread.”" },
     { t: 'p', text: "Rhett did not push. He had never once pushed in his life; he had found that if he stood still long enough, people walked into him. He clapped Wes on the back of the neck, once, warm and heavy, the way the house did at the end of a long meeting." },
     { t: 'p', text: "“Your car is on the high side of Sheffield, Kincaid, where you left it. Strand will ride the Red Line up with you and say nothing for nine stops, which you will find is a gift.” He started toward the subway stairs with his hands in his pockets, whistling something that had been played that night, off-key, and did not look to see if he was followed." },
     { t: 'p', text: "Wes stood at the rail a little longer. Two of his fingers were still warm. He put that hand in his pocket and went after Rhett." }

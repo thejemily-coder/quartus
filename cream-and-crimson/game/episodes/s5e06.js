@@ -7240,7 +7240,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes said nothing more. There was nothing he could say that was true and would not also be an answer."
+     "text": "“I like him too,” Wes said. “He’s a good guy.” He looked down at the foot of the rail, where a summer of shoes had worn the paint to the metal. “I also hate him.”"
+    },
+    {
+     "t": "p",
+     "text": "Rhett took the toothpick out of his mouth altogether. He looked at Wes for a long moment, without the voice, the way he had looked at the nineteenth picture in Kasia’s album on Saturday morning, a little longer than at the others."
+    },
+    {
+     "t": "p",
+     "text": "“Well,” said Rhett. “There it is.” He turned the toothpick over once in his fingers. “Both halves entered, darling. Strand will file them in the same drawer, since they came in together. In Strand’s experience the ones that come in together go out together, and Strand would like to be standing a good way off when they do.” He put the toothpick back. “That one doesn’t go on the thread.”"
     },
     {
      "t": "p",
