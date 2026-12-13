@@ -2314,3 +2314,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S5E06 QUESTIONS, ROUND 2 (after the preliminary draft; E5 not yet played)
 - Q1 CAROLINE'S PRIVATE WORDS ON FRIDAY (brother_k) — CHANGED from the draft: "I hate this. That is all. I wished it said." (The draft's "Tomorrow I am not this. The fountain side, when the light goes." is cut; Saturday's meeting at the hill needs another route: a text, or the group's plan.)
+- Q2 THE LOLLA GIRL: Freya Lund, 19, from Duluth, a DePaul student; sharp, funny, a one-weekend person who does not come back. (as drafted)
