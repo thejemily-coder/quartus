@@ -22,7 +22,7 @@ PART('open_for_business', {
   blocks: [
     { t: 'p', text: "Nobody had called it anything. It was the first Friday, and the tarp was off the glider, and by nine o’clock there were eleven brothers on the porch with a cooler, which is not a function. A function has a list. Wes had looked into the cooler once, as the man who signed the risk plan, and had counted who was twenty-one, and had taken a Coke out of it and sat down." },
     { t: 'p', text: "He had the glider. Nobody had offered it to him and nobody had taken the other half. Sully was on the rail with a Coke of his own and a lime in it. Altman and Faircloth had the steps and one conversation between them. Somewhere up the row a dock was playing “Dynamite,” all the way through, once, to a street of open windows." },
-    { t: 'p', text: "Naveen Krishnamurthy was not a brother and had never let that keep him off a porch. He had come by with a Kindle. The new one had shipped that morning, and he had made the mistake of saying what it held." },
+    { t: 'p', text: "Naveen Krishnamurthy was not a brother and had never let that keep him off a porch. He had come by with his Kindle, the old one, to talk about the new one, which had shipped that morning, and he had made the mistake of saying what it held." },
     { t: 'p', text: "“Three thousand five hundred books,” said Teo. “Name ten you’ve finished.”" },
     { t: 'p', text: "“It’s got a month of battery.”" },
     { t: 'p', text: "“So has a book,” said Sully. Raman had the thing by then and was holding it over the hedge, and Naveen was telling him, calmly, what it had cost." },
@@ -32,7 +32,7 @@ PART('open_for_business', {
       { t: 'p', text: "“Three-day pass got renewed, I see,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, in the voice he had for reading a seating chart, and his thumb went on working. “Hold still, darling. Strand is filing.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6Gate === 'plain'", then: [
-        { t: 'p', text: "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with the smallest weight on the one word and none at all on anything else he had been told at that gate, and his thumb went on working. “Hold still. Strand is filing.”" }
+        { t: 'p', text: "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with a very small weight on *friend’s* and none on anything else, and his thumb went on working. “Hold still. Strand is filing.”" }
       ], else: [
         { t: 'p', text: "Rhett said nothing. He looked at Wes over the top of the telephone, steadily, as he had once been looked at himself at a gate in Chicago, and he went on looking while his thumb did the typing blind. He lasted the whole of it. Then he smiled, and looked down, and pressed one thing more." }
       ] }
@@ -49,7 +49,7 @@ PART('open_for_business', {
     { t: 'p', text: "“Strand does not publish hours. Strand publishes the porch.” Rhett put the telephone against his chest, like a man covering a receiver. “The Desk, gentlemen, was a summer thing. Strand filed that from the field, and stands by it. It is Strand’s further view that summer has two days left in it, and that a porch ought to be open when a season closes. In case anybody comes by to see it done.”" },
     { t: 'p', text: "“Three days,” said Teo, who had the ledger on his knee and was entering the cooler. “Classes are Monday.”" },
     { t: 'p', text: "“Strand does not count Sundays. Nothing has ever happened on one.”" },
-    { t: 'p', text: "They looked at Wes then, six or seven of them, kindly, to see what he would do with it. It was the way they looked at a brother whose car had been filled with packing peanuts. He drank some of his Coke. Sully, on the rail, found a thing to study at the far end of the street, and went on studying it until they had all looked somewhere else." },
+    { t: 'p', text: "They looked at Wes then, six or seven of them, kindly, to see what he would do with it. It was the way they looked at a brother whose car had been filled with packing peanuts. He drank some of his Coke. Sully, on the rail, studied the far end of the street like a man with no opinions, until they had all looked somewhere else." },
     { t: 'p', text: "Then, at fourteen past, somebody answered who was not on the porch." },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'Rhett Strand · Places', items: [
       { from: 'Kasia Kowalczyk', text: "THE DESK??", time: 'Fri 9:14 PM' }
@@ -60,7 +60,7 @@ PART('open_for_business', {
       { tag: 'Untag', text: "Take his name off it.", noSend: true,
         fx: { flag: { s5PlacesTagged: false }, log: "Fri Aug 27. Rhett checked me in on the porch. I took my name off it." },
         blocks: [
-          { t: 'p', text: "There was a small gray word for it under his own name, and he pressed it. *With Wes Kincaid* went out of the line. The rest stayed where it was: Rhett, the house, the pin, the caption with the word in it, Drew, Kasia. He had taken one man off a porch. The porch was still there." },
+          { t: 'p', text: "There was a small gray word for it under his own name, and he pressed it. *With Wes Kincaid* went out of the line. The rest stayed where it was: Rhett, the house, the pin, the caption with the word in it, Drew, Kasia." },
           { t: 'p', text: "Rhett saw it go. “Mm,” he said, to nobody, and wrote nothing more." }
         ] },
       { tag: 'Leave', text: "Leave it.", noSend: true,

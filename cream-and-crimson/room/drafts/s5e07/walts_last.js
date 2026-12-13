@@ -42,7 +42,7 @@ PART('walts_last', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
       { from: 'Whitney Blanton', text: "Back Aug 22. Are you?", time: 'Fri 12:11 PM' }
     ] },
-    { t: 'p', text: "He read it twice. It was the first since June. All summer she had written to him in lowercase, from what sounded like a pool chair, about her mother and a painter and the color of an oyster. This one had a capital letter and a full stop and a question mark, and nothing else. It was sitting up." },
+    { t: 'p', text: "He read it twice. It was the first since June. Before that she had written to him in lowercase, from what sounded like a pool chair, about her mother and a painter and the color of an oyster. This one had a capital letter and a full stop and a question mark, and nothing else. It was sitting up." },
     { t: 'p', text: "He pictured the phone it came from. He had only ever seen that phone from the back, across a table: the white case with the *W* on it." },
     { t: 'p', text: "Nobody on the tailgate was looking at him. Garland was explaining to Chuy what was wrong with the Reds’ bullpen, which took both hands." },
     { t: 'choice', id: 's5e07m7_whitney', style: 'phone', app: 'sms', thread: 'Whitney Blanton', prompt: "*Back Aug 22. Are you?*", time: 'Fri 12:14 PM', options: [

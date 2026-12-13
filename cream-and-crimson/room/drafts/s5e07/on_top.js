@@ -43,7 +43,7 @@ PART('on_top', {
         { from: 'Drew Lindquist', text: "reserved seating", time: 'Fri 8:04 PM' },
         { from: 'Kasia Kowalczyk', text: "THE DESK??", time: 'Fri 8:14 PM' }
       ] },
-      { t: 'p', text: "A map the size of a postage stamp, with a pin in a street. A house. One man’s name, and no other; nobody was said to be with him. A caption with a word in it that had a capital letter." }
+      { t: 'p', text: "A map the size of a postage stamp, with a pin in a street. A house. Two names, and then, while she watched, one; the second went out of the line and left nothing where it had been. A caption with a word in it that had a capital letter." }
     ] },
     { t: 'p', text: "There was no photograph. There was no girl in it anywhere. There was only a porch, and what the porch was called." },
     { t: 'p', text: "She did not click on anything. She did not type. While she sat there the story grew by a line." },
@@ -54,10 +54,10 @@ PART('on_top', {
     { t: 'p', text: "She closed the laptop with two fingers." },
     { t: 'set', fx: { flag: { s5CaroSawPlaces: true } } },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
-    { t: 'p', text: "She got up and went to the dresser and opened the second drawer. It was empty except for two things. One was a gray sweatshirt, laundered, folded in thirds, with LAMBDA NU across the chest in letters that had begun to crack. Under it was the old telephone, the one with the keys worn pale, switched off since the twelfth." },
+    { t: 'p', text: "She got up and went to the dresser and opened the bottom drawer. It was empty except for two things. One was a gray sweatshirt, laundered, folded in thirds, with LAMBDA NU across the chest in letters that had begun to crack. Under it was the old telephone, the one with the keys worn pale, switched off since the twelfth." },
     { t: 'p', text: "She lifted the sweatshirt out. She looked at the telephone lying in the drawer. She left it there and shut the drawer on it." },
     { t: 'p', text: "The sweatshirt she folded once more, in half, over her forearm, the way a waiter carries a cloth. There was one box still open, at the foot of the bed. It was full to an inch of the top: a lamp base in a towel, a dictionary, a tin of pencils. She laid the sweatshirt across all of it, flat, and smoothed it once from the middle out to the edges with the side of her hand." },
-    { t: 'p', text: "It was the last thing in. It would be the first thing out." },
+    { t: 'p', text: "It was the last thing in." },
     { t: 'p', text: "She brought the flaps down over it and ran the tape across, and back. When she pressed the seam her wrist turned under the lamp. There was a small gold watch on it, and through the band a twist of black wire with a bad place in the second turn." },
     { t: 'p', text: "She took the key off the desk and put it on top of the box. Then she turned off the lamp. The room had eleven boxes in it, and what was left of the evening in the window, and she went out." }
   ],

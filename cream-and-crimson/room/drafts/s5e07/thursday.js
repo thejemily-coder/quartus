@@ -6,9 +6,9 @@
 //    A `set` block carries s5HannahHabit: true (the old 'send' value) and the NEW flag s5HannahCarmelOff: true, with the journal line.
 //    Her reply (5 texts; his 3): opens "you don't owe me those anymore." and reverses it: keep sending; CARMEL ONLY is struck, because
 //    she is, inexplicably, rooting for him and "north" / "the girl from the porch" (never the name), if only to save the people of this
-//    campus a great deal of grief, so she is in no danger; TWO RULES STAND: both single for both of them (talking counts), and never
+//    campus a great deal of grief, so she is in no danger; TWO RULES STAND: no cheating, either direction, and never
 //    at Lambda Nu; both so she is not pulled into his drama, which she gathers grows by the day. Ends on her number: 8.
-// b2 Sully through the wall: 195 (Aug 26). Immy, all caps (thread IMMY (FOOTNOTES)); Wes: "noted". s5ImmyCaps.
+// b2 Sully through the wall: 195 (Aug 26). Immy, all caps (thread IMMY (FOOTNOTES)); Wes: "got it". s5ImmyCaps.
 // b3 E6 read (§1.5 #21; real save: s5ReidRelieved true -> his text): Reid placed for SUNDAY (Q5). s5ReidRelieved -> his 10:20 text (thread "(847) 555-0142": Reid's number is
 //    unsaved in Wes's phone, as all summer); else -> her one line, from Tuesday's call (#137), "Reid drives down Sunday." s5ReidSunday.
 // b3 E6 read (§1.5 #16): s5e6Party === 'pie' -> her one line about the party she left ("There was pie."); here/weather: she does not return to it.
@@ -40,15 +40,15 @@ PART('thursday', {
       { from: 'hannah', text: "send them anyway. every time, same as carmel. also i’m striking carmel only. it’s not necessary anymore. i took a history on myself and it turns out i am, inexplicably, rooting for you and north. the girl from the porch. if only to save the people of this campus a great deal of grief.", time: 'Thu 10:09 PM' },
       { from: 'wes', text: "you’re rooting", time: 'Thu 10:09 PM' },
       { from: 'hannah', text: "it’s a finding, not a feeling. that’s the whole point. a person rooting for that outcome is in no danger from this one. i checked my hands. they’re fine.", time: 'Thu 10:10 PM' },
-      { from: 'hannah', text: "two rules stay and they’re not up for review. 1. both single. both of us. talking counts as not single, same as april. 2. i am not sleeping with you at lambda nu. ever. my place or a third location.", time: 'Thu 10:11 PM' },
+      { from: 'hannah', text: "two rules stay and they’re not up for review. 1. no cheating. either direction. if either of us is with somebody, we’re not with each other. 2. i am not sleeping with you at lambda nu. ever. my place or a third location.", time: 'Thu 10:11 PM' },
       { from: 'wes', text: "what’s wrong with lambda nu", time: 'Thu 10:11 PM' },
       { from: 'hannah', text: "nothing. it’s where your drama lives. you’ve been in town four days and you’re already filing two nights, so i gather it grows by the day. both rules are so i don’t get pulled into it. i do transport. i don’t move in with the patient.", time: 'Thu 10:12 PM' },
       { from: 'wes', text: "two rules. understood", time: 'Thu 10:12 PM' },
       { from: 'hannah', text: "good. 8.", time: 'Thu 10:13 PM' }
     ] },
-    { t: 'set', fx: { flag: { s5HannahHabit: true, s5HannahCarmelOff: true }, log: "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said to keep sending them. She struck Carmel only. Two rules stay: both single, and never at Lambda Nu." } },
+    { t: 'set', fx: { flag: { s5HannahHabit: true, s5HannahCarmelOff: true }, log: "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said to keep sending them. She struck Carmel only. Two rules stay: no cheating, either direction, and never at Lambda Nu." } },
     { t: 'p', text: "It had taken her seven minutes to strike one rule and number the two she was keeping. She had not asked which nights, or how many people two nights made. A week ago Tuesday, on the end of a treadmill, she had read him the map: Carmel only, and Bloomington was not Carmel. Now she had redrawn it from the other end of the same town, in lowercase, and given her reasons like a discharge summary." },
-    { t: 'p', text: "He looked at *rooting* for some time. She had put *inexplicably* in front of it like a splint. She had never once used the name, and she had not used it now. She had a compass point and a porch, and that was all she had ever needed." },
+    { t: 'p', text: "He looked at *rooting* for some time." },
     { t: 'p', text: "He read the numeral twice. It was the one she had said to him over a taped box on Saturday, and it had held for five days. He put the phone back on his knee." },
     { t: 'p', text: "Something heavy went over in the next room, and was stood up again. Sully had come in at four that afternoon in Tack’s blue cap, with a duffel and a floor lamp." },
     { t: 'p', text: "“A hundred ninety-five, Carmel,” said the wall. “I’m told there’s plumbing.”" },
@@ -56,7 +56,7 @@ PART('thursday', {
     { t: 'p', text: "“Like a bank,” said the wall, and went back to its lamp." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'IMMY (FOOTNOTES)', items: [
       { from: 'immy', text: "KINCAID. BLOOMINGTON HAS BEEN NOTIFIED OF MY RETURN. THE 11TH STILL STANDS.", time: 'Thu 10:14 PM' },
-      { from: 'wes', text: "noted", time: 'Thu 10:15 PM' }
+      { from: 'wes', text: "got it", time: 'Thu 10:15 PM' }
     ] },
     { t: 'p', text: "He did not know which eleventh. With Imogen Daugherty you were not meant to." },
     { t: 'set', fx: { flag: { s5ImmyCaps: true } } },
@@ -79,7 +79,7 @@ PART('thursday', {
     { t: 'p', text: "“I own eleven boxes,” said Caroline. “I had believed myself to be a person with four. I have been standing among them since dinner like a woman at her own estate sale, and I should like to be talked to by somebody who is already unpacked.”" },
     { t: 'p', text: "“I’m not unpacked. I’ve got a fan in a window.”" },
     { t: 'p', text: "“Then you are ahead of me by one appliance. Tell me the street.”" },
-    { t: 'p', text: "He had given it to her on Sunday kerb to kerb, so tonight he gave her only what had changed. There was a mattress on a lawn two doors down that nobody would own up to. Sully was back, and the number was a hundred and ninety-five." },
+    { t: 'p', text: "He had given it to her on Sunday curb to curb, so tonight he gave her only what had changed. There was a mattress on a lawn two doors down that nobody would own up to. Sully was back, and the number was a hundred and ninety-five." },
     { t: 'p', text: "“Then he has outlasted the summer. Tell Mr. Sullivan that I said so, and that I was not surprised, and that I still will not name the band.”" },
     { t: 'p', text: "“He’ll want that in writing.”" },
     { t: 'p', text: "“He may have it Saturday.” She let the word go by as though it were any other. “I drive down Saturday. I am going to leave at one. I am not telling you what time that makes it. You can subtract, and I have decided to let you.”" },
@@ -95,8 +95,8 @@ PART('thursday', {
     { t: 'p', text: "He could hear tape somewhere behind her, a long strip coming off the roll. She had put him on the desk, on the speaker, so that she could have her hands. It meant he was in the room with the eleven boxes, at about the height of a lamp." },
     { t: 'p', text: "Then the tape stopped, and the sound of the room changed. She had picked him up again." },
     { t: 'p', text: "“I don’t know how to be in the same town as you,” she said. “I’ve only done it badly.”" },
-    { t: 'p', text: "She had contracted twice in one breath. She did that about as often as she ran. He sat and looked at the far side of the street, where there was a kerb, and a lamp above it, and nothing at all parked under the lamp." },
-    { t: 'p', text: "All summer there had been a wire between them, and they had been very good on a wire. It had kept her two hundred miles off, where a person could say things. After Saturday there would be a town and a street, and both of them walking around in it with their hands at their sides. Neither of them had said one word tonight about what happened then. They were not going to. That belonged to the town." },
+    { t: 'p', text: "She had contracted twice in one breath, and let it stand. He sat and looked at the far side of the street, where there was a curb, and a lamp above it, and nothing at all parked under the lamp." },
+    { t: 'p', text: "All summer there had been a wire between them, and they had been very good on a wire. It had kept her two hundred miles off, where a person could say things. After Saturday there would be a town and a street, and both of them walking around in it with their hands at their sides." },
     { t: 'p', text: "“I’ve only done it one way too,” he said. “We’ll be bad at it for about a week.”" },
     { t: 'p', text: "“A week. That is an estimate from a man who pours floors. I shall hold you to it like a contractor.” But her voice had come back down to where she lived. “I have a great deal of tape left and nothing to put it on. I am going to stop before I begin on the furniture.”" },
     { t: 'if', cond: "f.s5e6After === 'name'", then: [
@@ -109,8 +109,8 @@ PART('thursday', {
     { t: 'p', text: "“Yes. You do, now.” She was quiet for a moment. The fan turned. Down on Jordan a car went by with its windows open and somebody singing in it, badly and all the way. “Goodnight, Wes.”" },
     { t: 'p', text: "“Goodnight.”" },
     { t: 'p', text: "Neither of them hung up. He counted, and he got to four. In those four seconds he could hear her room, and the tape set down on wood, and her breath, once. Then the line closed." },
-    { t: 'p', text: "He took the phone from his ear and looked at it. It had rung nearly every night since May, on a back step, and in a hall with a family asleep round it, and once on a stair below a sidewalk in Chicago. He had kept a whole summer in it. It was warm from his face, and it was only a telephone now." },
-    { t: 'p', text: "He set it on the sill beside the watch, and looked at the far kerb until the lamp over it had moths." }
+    { t: 'p', text: "He took the phone from his ear and looked at it. It had rung three nights a week since June, on a back step, and in a hall with a family asleep round it, and once on a stair below a sidewalk in Chicago. He had kept a whole summer in it. It was warm from his face, and it was only a telephone now." },
+    { t: 'p', text: "He set it on the sill beside the watch, and looked at the far curb until the lamp over it had moths." }
   ],
   next: 'open_for_business'
 });

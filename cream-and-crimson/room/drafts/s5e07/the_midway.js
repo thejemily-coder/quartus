@@ -1,4 +1,4 @@
-// S5E07 the_midway — "Rule Five" — TIER-1 ★ (Piper). Sat Aug 14, 2010, ~8:40 PM. sc 5 of 26. Group C. Cap 1,500.
+// S5E07 the_midway — "Rule Five" — TIER-1 ★ (Piper). Sat Aug 14, 2010, ~9:20 PM. sc 5 of 26. Group C. Cap 1,500.
 // The fence behind the Grandstand; the wheel turning behind them. Keith Urban (M/V) heard over the fence: no titles, no lyrics.
 // USER BEAT (DECISIONS S5E07 Q2): "What's this going to be in Bloomington, Lambda?" (verbatim). NOT a non-answer. Wes answers honestly:
 //   the roof rules carry to campus; no upkeep; no labels; and he will tell her if that changes. Not a promise of anything but the telling.
@@ -11,7 +11,7 @@
 PART('the_midway', {
   title: "Rule Five",
   location: "Indianapolis · the State Fairgrounds, behind the Grandstand",
-  time: 'Sat Aug 14, 2010 · 8:40 PM',
+  time: 'Sat Aug 14, 2010 · 9:20 PM',
   pov: 'wes',
   heat: 1,
   blocks: [
@@ -52,10 +52,9 @@ PART('the_midway', {
     { t: 'p', text: "She said it to the thumb, wondering, as if she had found a coin in a coat she had worn all year." },
     { t: 'p', text: "Then she was quiet. She put the hand down and looked past him at the wheel. It was coming round with a car near the top, gold, rocking a little where somebody in it had leaned out to look, and she watched it all the way over the top and down the far side and round the bottom, where a boy unlatched the bar, and up again, until it came back to the top where it had started. The whole of one turn. She did not say anything while it went round, and he did not either." },
     { t: 'p', text: "“Okay,” said Piper." },
-    { t: 'p', text: "It was not the okay she used to close a call. It was not the one she had given him in July about north, either, the whole one with nothing folded inside it. It was just the word, said once, and she meant it, and she let him see that she meant it. Then she looked away from him, back at the fence, as if the fence had said something." },
+    { t: 'p', text: "It was not the okay she used to close a call. It was just the word, said once, and she meant it, and she let him see that she meant it. Then she looked away from him, back at the fence, as if the fence had said something." },
     { t: 'p', text: "Over the fence the drummer started the next one. The crowd knew it from the first bar and went up like a flock of birds." },
-    { t: 'p', text: "Wes sat with his back against the warm wire and let the bass come through it into his spine. He had thought it would feel like signing something. It did not. It felt like the night in May when he had rung her and told her two true things before anything had happened, and hung up lighter than he had dialed. He had given her the one thing he was sure he could keep, and nothing he was not sure of, and she had counted it on her hand like it was worth having. Nobody had ever counted one of his on a hand before." },
-    { t: 'p', text: "He liked her. It was not complicated, and it did not need to be anything else to be true. He liked the way she sat in a torn place in a fence as if it had been saved for her, and the way she had chosen to ask him there, at a fair, with a song she pretended to hate going over the top of it, so that neither of them would have to hear it too clearly." },
+    { t: 'p', text: "Wes sat with his back against the warm wire and let the bass come through it into his spine. He had thought it would feel like signing something. It did not." },
     { t: 'p', text: "“Sig Theta moves in the twentieth,” Piper said, in a businesslike voice, as if they had been talking about this all along. “Work week. Paint the hallways, wash the chapter room, girls on ladders crying about their nails. They put me on a team.” She found the shake-up cup and tipped the last of the ice into her mouth and talked round it. “There’s a fire escape on the back of the house. The ladder to the roof comes down off the second landing, and it’s been chained to the rail since a girl fell off it in 2004, and they put a combination lock on the chain, and I have the combination.”" },
     { t: 'p', text: "“How do you have the combination?”" },
     { t: 'p', text: "“I asked the house manager in April what it was, in a voice like I was supposed to know it. Nobody’s ever asked her anything in that voice. She told me in two seconds.” She crunched the ice. “Four, one, one. Don’t write it down. I’m only telling you so you know there is one.” She looked at him sideways, finally. “Track opens when I say.”" },

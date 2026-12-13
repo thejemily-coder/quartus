@@ -11,7 +11,7 @@
 // b4 "I'm told it writes. I've never seen you use it." / "I use it." / "On what?" Wes does not say letters.
 // b5 the real line (the house he leaves) + "You'll be fine. That's not a compliment. It's a forecast." The handshake of a man leaving an
 //    office. Room addition: the front-door key Colin kept since May to give back to the risk manager in person (a return, his habit).
-// b6 ninety seconds alone: the masking tape KINCAID in Drew's square capitals (matches discreetly); the window on Jordan; the far kerb and
+// b6 ninety seconds alone: the masking tape KINCAID in Drew's square capitals (matches discreetly); the window on Jordan; the far curb and
 //    the lamp over it (matches thursday / the_crossing). He does not know why he looks. Drives back.
 // NEVER: the binder read; Lincoln named by Colin; the bid plan; Caroline.
 // fx: colin.bond +1 (guarded at 25). Flags: s5ColinInk.
@@ -63,14 +63,14 @@ PART('ink', {
     { t: 'p', text: "“The front door. Drew asked for it by mail in July, on letterhead, in two paragraphs. I preferred to give it to the risk manager in person. It’s not an object. It’s a return.”" },
     { t: 'p', text: "Wes took it. Colin stood and brushed off the seat of his trousers and looked at the house: the porch, the tarp, the windows, the three wooden letters over the door that a brother had carved in 1962." },
     { t: 'p', text: "“I was handed a house that was one bad letter from Columbus from not being a house,” he said. “I am handing you one with a charter in good standing and a man on the third floor who has read the binder. Not this binder. The other one. That is more than I was left, and I wanted somebody to have heard me say so.”" },
-    { t: 'p', text: "He held out his hand. Wes shook it. It was the handshake of a man leaving an office he has cleaned out, with the plant under his other arm." },
+    { t: 'p', text: "He held out his hand. Wes shook it. It was the handshake of a man leaving an office he has cleaned out." },
     { t: 'p', text: "“You’ll be fine,” Colin said. “That’s not a compliment. It’s a forecast.”" },
     { t: 'p', text: "He went down the steps and across the grass to a Corolla packed to the headliner, with a box marked *LIBRI* riding in the passenger seat in a seatbelt. At the corner he signaled to an empty street for a full five seconds." },
     { t: 'card', kind: 'time', text: "8:40 PM · the third floor front" },
     { t: 'p', text: "Wes let himself in with the key. The house smelled of floor wax and May. He went up through it without a light, past the composite wall with its one pale rectangle, to the top of the house." },
     { t: 'p', text: "On the third-floor front door somebody had stuck a strip of masking tape at eye level, and on the tape, in Drew Lindquist’s square capitals, it said KINCAID." },
-    { t: 'p', text: "The room was bare: a mattress with a dip in the middle, a desk, a shelf. The window faced Jordan. He stood at it for about a minute. Below him was the near kerb and his own car. Across the street was the far one, under a streetlamp that had just come on, with nothing parked beneath it." },
-    { t: 'p', text: "He looked at the far kerb for a while and did not know why he was looking at it. Then he went down and locked the front door, front, then back, then front again, and drove an hour north in the dark." }
+    { t: 'p', text: "The room was bare: a mattress with a dip in the middle, a desk, a shelf. The window faced Jordan. He stood at it for about a minute. Below him was the near curb and his own car. Across the street was the far one, under a streetlamp that had just come on, with nothing parked beneath it." },
+    { t: 'p', text: "He looked at the far curb for a while and did not know why he was looking at it. Then he went down and locked the front door, front, then back, then front again, and drove an hour north in the dark." }
   ],
   next: 'the_twenty_first'
 })

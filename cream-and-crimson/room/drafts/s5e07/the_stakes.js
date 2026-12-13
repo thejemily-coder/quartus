@@ -2,7 +2,7 @@
 // Sun Aug 22, 2010, 10:40 AM – ~11:25 AM EDT. Lake Monroe; Denny's marina. Hot (adjective only).
 // b1 Jim signals off 37 with no explanation; Wes follows in the Accord. The lake a foot down; the old waterline on the pilings.
 // b2 Denny on the dock with coffee (the white Evinrude cup): "Lake's down a foot." to Wes's face (his line, reported by Jim on Aug 2);
-//    then his one new line, to Jim, not for Wes: "They were out here Thursday with a transit."
+//    then his one new line, to Jim, not for Wes: "They were out here Thursday."
 // b3 [S] THE STAKES: past the last slip, along the cove, wooden survey stakes with orange flagging from the water up into the trees.
 //    LEDGER: Wes saw stakes "north of the marina turn ... along the back of the marina lot and on into the trees" on Sat May 1 (S4E11),
 //    on Jim's April errand ("Don't ask anyone. Just look."); these are new and come down to the water. Jim looks at them as long as he
@@ -26,7 +26,7 @@ PART('the_stakes', {
     { t: 'p', text: "“Dad told me.”" },
     { t: 'p', text: "“Well. Now I told you.” He drank some coffee. “Movin’ in or out.”" },
     { t: 'p', text: "“In.”" },
-    { t: 'p', text: "“Huh.” It was the whole review. Denny turned a little, toward his brother, and said in a lower voice, to the water between them, a sentence that was not for Wes: “They were out here Thursday with a transit.”" },
+    { t: 'p', text: "“Huh.” Denny turned a little, toward his brother, and said in a lower voice, to the water between them, a sentence that was not for Wes: “They were out here Thursday.”" },
     { t: 'p', text: "His father said nothing. He walked to the end of the dock, past the last slip, where an old runabout sat on its lines with a tarp full of rainwater, and stood with his hands in his pockets and looked along the cove." },
     { t: 'p', text: "Wes went and stood a little behind him." },
     { t: 'p', text: "The cove bent east and the trees came down nearly to the water. Along the bank, starting at the mud where the lake used to be and running uphill into the woods, was a row of wooden stakes. They were the plain kind, a foot and a half of pine with the top sprayed, and each one had a strip of orange plastic tied round it that hung down and stirred when the air did. He counted eleven before the trees took them. They were straight. Somebody had sighted them." },

@@ -18,7 +18,7 @@ PART('corrections', {
   heat: 1,
   blocks: [
     { t: 'card', kind: 'time', text: "THURSDAY, AUGUST 12 · NOON · LAKE FOREST" },
-    { t: 'p', text: "A telephone shop on Western Avenue, with the door propped open to the heat. Caroline Whitlock stood at the counter in a gray skirt from the office. The old black BlackBerry lay face down at her left hand. At her right was a new one in an open box, and a card reader that said *$199.00.* Reid Halloran stood at her shoulder with his own phone, glass on both sides, held by its bottom corners. He was reading something on it and did not look up." },
+    { t: 'p', text: "A telephone shop on Western Avenue, with the door propped open to the heat. Caroline Whitlock stood at the counter in a gray skirt from the office. The old black BlackBerry lay face down at her left hand. At her right was a new one in an open box, and a card reader with a receipt curling out of it: *$199.99,* and the tax under that. Reid Halloran stood at her shoulder with his own phone, glass on both sides, held by its bottom corners. He was reading something on it and did not look up." },
     { t: 'p', text: "The clerk pushed the new one with his thumb, and the screen slid up off a keyboard. He held it out to her like a man offering a ring box. She looked at the keyboard. She nodded at the keyboard." },
     { t: 'p', text: "“It’s got a keyboard,” Reid said to his own screen. “Fine.” He said it kindly. It was her phone." },
     { t: 'p', text: "The clerk turned a plastic tray toward her, the kind old telephones went into, and waited. She picked up the old one and put it in her bag. She signed. The clerk took the tray away empty." },
@@ -38,7 +38,7 @@ PART('corrections', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
             { from: 'CORRECTIONS DESK', text: "It has run. One word, above the fold — and nobody has rung to complain.", time: 'Thu 9:53 PM' }
           ] },
-          { t: 'p', text: "There it was, in the middle of the line, as long as a fingernail. He had read a year of her texts and every one had made do with a semicolon. He was still looking at it when the phone began to ring in his hand." },
+          { t: 'p', text: "There it was, in the middle of the line, as long as a fingernail. He had read ten months of her texts and every one had made do with a semicolon. He was still looking at it when the phone began to ring in his hand." },
           { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
             { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Thu 9:54 PM' }
           ] },
@@ -52,7 +52,7 @@ PART('corrections', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
             { from: 'CORRECTIONS DESK', text: "A Miss Garrity, in the seventh grade — on a machine with a bell. She would not have cared for your full stops. You haven’t any.", time: 'Thu 9:53 PM' }
           ] },
-          { t: 'p', text: "There it was, in the middle of the line, as long as a fingernail. He had read a year of her texts and every one had made do with a semicolon. He was still looking at it when the phone began to ring in his hand." },
+          { t: 'p', text: "There it was, in the middle of the line, as long as a fingernail. He had read ten months of her texts and every one had made do with a semicolon. He was still looking at it when the phone began to ring in his hand." },
           { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
             { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Thu 9:54 PM' }
           ] },

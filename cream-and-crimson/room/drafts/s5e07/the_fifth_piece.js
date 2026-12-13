@@ -35,9 +35,9 @@ PART('the_fifth_piece', {
     { t: 'p', text: "“Kitchen table. It’s all bugs out there. Teddy’s on the couch.”" },
     { t: 'p', text: "“Asleep?”" },
     { t: 'p', text: "Wes looked through the doorway. The arm had not moved. “He’s asleep the way a cat is.”" },
-    { t: 'p', text: "“Then you will read it low, and you will leave off the top line. He may have the rest. There is nothing in it that a boy of twelve ought not to hear, which I cannot say of the trial.” A window was open on her end, and the sprinkler was going round. “I have not looked at it. You know the rule. You know the other one, too, about voices.”" },
+    { t: 'p', text: "“Then you will read it low, and you will leave off the top line. He may have the rest. There is nothing in it that a boy on a couch ought not to hear, which I cannot say of the trial.” A window was open on her end, and the sprinkler was going round. “I have not looked at it. You know the rule. You know the other one, too, about voices.”" },
     { t: 'p', text: "He read it." },
-    { t: 'p', text: "He read it across the table to the dark window, with his voice down in his chest. The governor was in it for a single clause, going by behind glass. The rest was a pavement. She had a law student who had brought a folding stool every day for a fortnight and never once sat on it. She had a retired couple in matching visors, a sound man asleep on his feet, and a clock on a bank. Then she had the news itself, which she had not written as news." },
+    { t: 'p', text: "He read it across the table to the dark window, with his voice down in his chest. The governor was in it for a single clause, going by behind glass. The rest was a sidewalk. She had a law student who had brought a folding stool every day for a fortnight and never once sat on it. She had a retired couple in matching visors, a sound man asleep on his feet, and a clock on a bank. Then she had the news itself, which she had not written as news." },
     { t: 'p', text: "*The word came out of the building on foot, a little ahead of the people who were paid to carry it, and it was a small word. One.*" },
     { t: 'p', text: "She had it go down the line from mouth to mouth, getting no larger. It ended at the back row, at a man in a delivery uniform who had been eating his lunch standing up." },
     { t: 'p', text: "*“That’s it?” he said, to no one; and of the four hundred people on Dearborn Street who were there to answer questions, not one of us had an answer for him.*" },
@@ -99,7 +99,7 @@ PART('the_fifth_piece', {
     { t: 'p', text: "“Night.”" },
     { t: 'p', text: "He shut the piece. Under it was the mail. Sully had sent one line to everybody he had ever met, at 9:52, with no subject and no comment: a link, blue, and nothing else. Wes clicked it. A piano came out of the laptop, bright as a toothpaste ad, and a man’s voice, very happy; it was the Cee Lo song, and it had been in the world since that morning. The link had the title in it, which was warning enough. It got four seconds before Wes had the lid down on it." },
     { t: 'p', text: "The kitchen was quiet. The refrigerator hummed under its orange sheet." },
-    { t: 'p', text: "“I already know it,” said Teddy, from the couch, without moving the arm." }
+    { t: 'p', text: "“I already know that one, I was awake for it,” said Teddy, from the couch, without moving the arm." }
   ],
   next: 'walts_last'
 });

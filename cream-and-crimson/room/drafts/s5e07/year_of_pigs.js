@@ -16,15 +16,15 @@ PART('year_of_pigs', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "The lot was a hayfield with a man in an orange vest standing in it, waving cars into rows by a system known only to him. Wes paid the man five dollars and walked to Gate 1 through heat that came up off the grass as well as down from the sky. He had not slept well. Twelve hours ago a woman in Lake Forest had said goodnight to him and hung up on the last letter of his name, and he had brought that with him across a hayfield, and he set it down at the gate because there was somebody waiting there." },
-    { t: 'p', text: "Piper was leaning on the ticket booth in cutoffs and a Speedway shirt washed so many times the checkered flag on it had gone gray. Her sunglasses were pushed up in her hair. The black phone stuck out of her back pocket like a gun in a holster. She had her arms folded, and she was timing him across the gravel. He could see her doing it." },
+    { t: 'p', text: "The lot was a hayfield with a man in an orange vest standing in it, waving cars into rows by a system known only to him. The man did not charge him, which Wes took for a bad sign, and he walked to Gate 1 through heat that came up off the grass as well as down from the sky. He had not slept well. Twelve hours ago a woman in Lake Forest had said goodnight to him and hung up on the last letter of his name, and he had brought that with him across a hayfield, and he set it down at the gate because there was somebody waiting there." },
+    { t: 'p', text: "Piper was leaning on the ticket booth in cutoffs and a Speedway shirt washed so many times the checkered flag on it had gone gray. Her sunglasses were pushed up in her hair. The black phone stuck out of her back pocket like a pencil behind an ear. She had her arms folded, and she was timing him across the gravel. He could see her doing it." },
     // E6 read (§1.5 #6): Piper's first line at the gate, per s5e6Fair (copy | hold). One paragraph each; same warmth.
     { t: 'if', cond: "f.s5e6Fair === 'hold'", then: [
       { t: 'p', text: "“Sixty-one hours,” she said, before he got to her. “I filed from a butter cow at five past twelve on a Friday, and Lambda answered at five past one on a Monday morning from a gas pump. Doug ran the clock. Doug’s not mad. Doug’s *impressed.* Nobody’s ever held one of mine that long and come back.”" }
     ], else: [
       { t: 'p', text: "“Lambda copied,” she said, before he got to her. She checked the phone in her back pocket without taking it out, by feel, the way a man checks for his keys. “Lambda is on time. Lambda is, in fact, four minutes early. Mark it. Somebody mark it. I want it in the record that he showed up before the green.”" }
     ] },
-    { t: 'p', text: "She pushed off the booth and took two wristbands out of her pocket. She had bought them already, and she put his on him herself, and she did not use her teeth this time. “It’s the Fair,” she said. “You’re not livestock today. Today you’re a *guest.*”" },
+    { t: 'p', text: "She pushed off the booth and took two ride wristbands out of her pocket. She had bought them already, and she put his on him herself, and she did not use her teeth this time. “It’s the Fair,” she said. “You’re not livestock today. Today you’re a *guest.*”" },
     { t: 'card', kind: 'location', text: "THE DAIRY BARN" },
     { t: 'p', text: "She took him there first, at a fast walk, past a line for milkshakes and a man selling hats with corn on them, and in at the big doors of the Dairy Barn. Inside, the air was ten degrees cooler and smelled of hay. Under the lights was a refrigerated case with a crowd around it, three deep. Children had their hands flat on the glass." },
     { t: 'p', text: "Behind the glass was a block of cheddar the size of a deep freeze, and coming out of it, carved to the waist, was a football player in pads with his arm cocked to throw. It was very orange. It was extremely well done. A sign said how many pounds it was, and the number was large enough that a man next to Wes read it aloud to his wife, as if it were a score." },
@@ -43,7 +43,7 @@ PART('year_of_pigs', {
         ] }
     ] },
     { t: 'set', fx: { flag: { s5FairCheese: true } } },
-    { t: 'p', text: "“Here’s the ruling,” she said, and dropped her voice, because there were children. “Indiana’s never had a butter cow. Iowa’s got a butter cow. Nana Lou’s had one since 1961. She calls this thing the butter cow, whatever it is, and she scores it every year, and it’s always been cheese. I wasn’t going to explain that to a man who was north.” She looked at the football player. “Also it wasn’t out yet. They unveiled it Wednesday. When I texted you it was a sheet with a shape under it. I called it early.”" },
+    { t: 'p', text: "“Here’s the ruling,” she said, and dropped her voice, because there were children. “Indiana’s never had a butter cow. Iowa’s got the butter cow. Nana Lou’s been calling this thing the butter cow since 1961, and she scores it every year, and it’s always been cheese. I wasn’t going to explain that to a man who was north.” She looked at the football player. “Also it wasn’t out yet when I texted. It was a sheet with a shape under it, and Nana Lou scores the sheet. She says it keeps her honest. I called it a cow early.”" },
     { t: 'p', text: "“You’re always early.”" },
     { t: 'p', text: "“Half a second. Every time. It’s my one thing.” She took the phone out, stood on the toe of his boot for height, and photographed the cheese over the heads of four children. “Doug needs this. Doug’s been waiting all week to see what he scored.”" },
     { t: 'card', kind: 'location', text: "THE SWINE BARN" },
@@ -95,7 +95,7 @@ PART('year_of_pigs', {
     ] },
     { t: 'p', text: "“That’s Doug’s opinion,” she said. “I don’t have one.”" },
     { t: 'p', text: "Her phone went once more in her back pocket while they were looking at a man who could guess your weight. She took it out and read it, and put it away, and then took it out again and typed something short. “Renee,” she said. “Second one today. She wants to know if the phone takes good pictures at a fair. I answered one of them.” She put it back. “Fifty percent. That’s a personal best.”" },
-    { t: 'p', text: "The sun had got down behind the barns. The lights came on along the Midway all at once, and the wheel lit up spoke by spoke, and from the far side of the Grandstand somebody hit a snare drum four times in an empty bowl of seats and said *check, check* into a microphone the whole east side of Indianapolis could hear." },
+    { t: 'p', text: "The sun was low behind the barns. The lights came on along the Midway all at once, and the wheel lit up spoke by spoke, and from the far side of the Grandstand somebody hit a snare drum four times in a half-empty bowl of seats and said *check, check* into a microphone the whole east side of Indianapolis could hear." },
     { t: 'p', text: "Piper lifted her head at it like a dog hearing its name. “Come on,” she said. “I know a fence.”" }
   ],
   next: 'the_midway'

@@ -429,7 +429,7 @@ Format: number · `id` · tier · heat · hard cap. Calls are numbered for the r
 ### 16. `the_stakes` · standard · [S] · cap 800
 **Sun Aug 22, 10:40 AM. Lake Monroe; Denny's marina.**
 1. Jim signals off 37 without explanation. Wes follows. The marina lot; the lake a foot down, the old waterline on the pilings.
-2. Denny on the dock with a coffee: "Lake's down a foot." (his line, already his; here he gets to say it to Wes's face) and then his one new line, to Jim, not for Wes: "They were out here Thursday with a transit."
+2. Denny on the dock with a coffee: "Lake's down a foot." (his line, already his; here he gets to say it to Wes's face) and then his one new line, to Jim, not for Wes: "They were out here Thursday." [audit fix: "with a transit" cut, sealed-plant budget]
 3. **[S] the stakes.** Along the cove past the last slip: a row of wooden survey stakes with orange flagging, running up from the water into the trees. Wes sees them. Jim looks at them for exactly as long as he looks at a slab he did not pour. Nobody says what they are. Wes asks nothing. (Sealed meaning per bible §10; writers get the image only.)
 4. Jim buys two coffees and a bag of ice for no reason. Back on 37.
 **NEVER:** a company name on the stakes; Denny explaining; Wes speculating in narration.
@@ -449,7 +449,7 @@ Format: number · `id` · tier · heat · hard cap. Calls are numbered for the r
 ### 18. `third_floor_front` · standard (b5 TIER-1) · no heat · cap 1,400
 **Sun Aug 22, afternoon to 11 PM. The Lambda Nu house. Call #136.**
 1. Who is back: Drew Lindquist (president, list in hand), Rhett (two days, already bored), Naveen, Cole, Teo with a ledger, a sophomore the writer may leave unnamed. Sully is not back until Thursday. Kelsey and Lindsay are not seen (cutaway #3 holds for S6; flag).
-2. The house being put back together: the tarp off the glider; Drew's work chart; the bunker smelling like May. Rhett, in the third person: "Strand notes the Desk's chair has been uncovered." Nobody else picks it up. Wes does not answer.
+2. The house being put back together: the tarp off the glider; Drew's work chart; the bunker smelling like May. Rhett, in the third person: "Strand notes the Kappa seat has been uncovered." [audit fix: the tarp covers the glider, the Kappa seat; Rhett does not decode the Desk] Nobody else picks it up. Wes does not answer.
 3. Kitchen politics, the thread kept alive without Caroline in the room: Naveen and Cole on Coats and Ellsworth, wrong in both directions; Wes corrects one fact with something she told him Tuesday and does not say where he got it.
 4. Unpacking: Nora's print (per m8), the pen, the Skrip, the binder on the shelf unopened. The watch on the sill.
 5. Call #136, 10:10 PM, the first from this room. He tells her where the window faces. She asks him to describe the street and he does, kerb to kerb. She says only: "I know that street." Her trustees piece runs in the morning under her own name; she is not nervous and says so twice. Jim: he gives her the kerb in two sentences and she does not ask what the sentence would have been. (No "Wes" in this call.)

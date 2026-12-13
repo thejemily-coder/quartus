@@ -89,7 +89,7 @@ PART('the_twenty_first', {
     { t: 'p', text: "“Eight?” he said." },
     { t: 'p', text: "“Eight.”" },
     { t: 'p', text: "She got in. The Garmin woke up and announced in its calm woman’s voice that it was calculating a route, and Hannah said, “I know the way, Gail,” and backed out past him, and lifted two fingers off the wheel at the end of the drive, and went south." },
-    { t: 'p', text: "It had taken about forty seconds. Linda was still on the porch. She raised the mug to him again, or to the street, and went in." },
+    { t: 'p', text: "It had taken about forty seconds. Linda was still on the porch. She raised the mug to him again and went in." },
     { t: 'card', kind: 'time', text: "4:10 PM · CARMEL" },
     { t: 'p', text: "The mail was in the box at the end of the drive. Under a seed catalogue and a flyer for gutters there was an envelope addressed in blue ballpoint in a hand that stood straight up: *Mr. Wesley Kincaid.* In the corner, *R. A. Yoder,* a rural route, *LaGrange County.* It had been her turn." },
     { t: 'p', text: "Her letters wanted a chair and a lamp. He read it standing at the mailbox, with the boots still on, in the heat." },

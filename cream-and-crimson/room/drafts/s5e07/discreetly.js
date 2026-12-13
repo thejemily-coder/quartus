@@ -14,7 +14,7 @@
 //   / "Well. There it is." / "I'm going to tell you what I'm getting".
 // m10 s5e07m10_discreet (fine | tease | ask) -> s5e7Discreet (ids, order, flags unchanged; the 'ask' option TEXT is now "Why here? Why
 //   tonight?", was "Why a Monday?"). Sets s5WhitneyNight, s5WhitneyDiscreet. whitney.interest +2 (guarded, cap 25).
-// No E6 dependency (Kasia's Day 1 album tags Wes on every E6 path). Q7 wording: "discreetly" / "infrequently" are both in her mouth.
+// No E6 dependency (Kasia's Day 1 album shows him; untagged on 'near'). Q7 wording: "discreetly" / "infrequently" are both in her mouth.
 // NEVER: her planner; her motive; Reid; Caroline; "the Desk"; any brother on the stair; guilt; a comparison to anyone; Nora's print (its
 //   place depends on m8, so the room's objects here are the pen, the ink, the binder and the watch).
 PART('discreetly', {
@@ -48,7 +48,7 @@ PART('discreetly', {
     { t: 'p', text: "He laughed too. It surprised him, how easily. She did not ask who, or where, or how many. She only nodded once, as if a figure she had estimated had come in a little over, and got back to it." },
     { t: 'p', text: "She came on his hand sitting up, with her fingers dug into his shoulders and her chin lifted and her eyes shut for once, in a long hard shudder she rode all the way down without a sound, and then a second, smaller one that made her swear, softly, in a word he had not known she owned. She opened her eyes and looked at him as though he had done something faintly scandalous at a luncheon." },
     { t: 'p', text: "“Case,” she said." },
-    { t: 'p', text: "He reached past her to the sill. She took the case out of his hand, opened it herself, tore the foil with her teeth and rolled the condom down on him with two fingers, exactly, the way she had put a pocket square in a breast pocket once. Then she raised herself and fitted him to her and came down slowly, all the way, with her breath going out of her in one long sigh against his mouth." },
+    { t: 'p', text: "He reached past her to the sill. She took the case out of his hand, opened it herself, slid the packet out with two nails and tore it along its edge, and rolled the condom down on him, exactly, the way she had put a pocket square in a breast pocket once. Then she raised herself and fitted him to her and came down slowly, all the way, with her breath going out of her in one long sigh against his mouth." },
     { t: 'p', text: "She rode him slow. She set the pace and kept it, her hands on his shoulders, the dress moving over them both, and every time he tried to hurry she pressed down with her palms and said, “Sugar,” in a voice that steered, and he stopped hurrying. “There. Like that. Oh, *honey.* Just like that.” The fan pulled the night through the room. The bed found its dip and creaked in it, and she laid one finger on his mouth as though he had been the one to creak. A floor down the sanding went on. On Jordan nobody went by." },
     { t: 'p', text: "Some time after that she decided the dress had been on long enough. She pulled it off over her head in one motion, as if that had been the plan from the bottom of the stair, and dropped it over the back of his desk chair, and lay back across the bed and drew him down on top of her by the hair at the back of his neck." },
     { t: 'p', text: "“Now,” she said, against his ear. “Properly. And quietly, sugar. I know that’s two instructions.”" },
@@ -77,7 +77,7 @@ PART('discreetly', {
         blocks: [
           { t: 'p', text: "“Why here?” he said. “Why tonight?”" },
           { t: 'p', text: "She turned her head on the pillow and smiled at him, slowly, the whole smile, and he understood that he was getting about half of whatever was behind it." },
-          { t: 'p', text: "“Because nothing’s started yet, honey,” Whitney said. “Nobody’s ever told a story about the night before anything started.”" }
+          { t: 'p', text: "“Because it’s a Sunday and the house is asleep, honey,” Whitney said. “Nobody ever told a story about a quiet house.”" }
         ] }
     ] },
     { t: 'set', fx: { flag: { s5WhitneyNight: true, s5WhitneyDiscreet: true } } },
@@ -92,7 +92,7 @@ PART('discreetly', {
     { t: 'p', text: "“Lock it behind me, Wes.”" },
     { t: 'p', text: "He locked it. It was ten past one. Round the corner the Lexus started and pulled away without any hurry at all, and its lights never came onto Jordan." },
     { t: 'p', text: "He went back up through the house in his socks. The snoring on the second floor had not missed a stroke. Drew’s chart hung on the wall of the landing in its three colors, with his name on the eight o’clock line. In his room the boxes he had not got to stood where they had been set down that afternoon, and the bed was a good deal less made than the house had left it." },
-    { t: 'p', text: "Nobody had seen anything, because there had been nothing on Jordan to see. It was his first night in the room. He set the alarm for half past four, which was three hours off, and found he did not mind. He was in a very good mood. It was not complicated, and he did not try to make it so." }
+    { t: 'p', text: "Nobody had seen anything, because there had been nothing on Jordan to see. It was his first night in the room. He set the alarm for half past four, which was three hours off, and found he did not mind." }
   ],
   next: 'her_own_name'
 });

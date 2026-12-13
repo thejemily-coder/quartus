@@ -52,10 +52,10 @@ PART('the_drawer', {
     { t: 'p', text: "“Installment seven,” Wes began." },
     { t: 'p', text: "“Is due on Wednesday, the first of September. By post. It will reach Dr. Kincaid on the third. I have allowed for the holiday on the sixth and I have not allowed for sentiment.” He turned a page. “The study group. Tuesdays, half past eight to eleven, the same table, fourth floor, west windows. The first session is Tuesday the thirty-first. These are returning.”" },
     { t: 'p', text: "He held up a sheet. It said *COUNSEL* at the top, and under it *YODER, R.A. (NON-VOTING; CUSHION; BY LETTER)*, and two names from the Kelley floor, and at the bottom, in smaller capitals, *THE CHAPERONE OF RECORD.* Nobody had asked Wes whether he was returning. He was on it first." },
-    { t: 'p', text: "“Noted,” said Wes." },
+    { t: 'p', text: "“Logged,” said Wes." },
     { t: 'p', text: "Lincoln had spent the summer in a sublet on East Tenth Street with a window unit he referred to as a colleague, and it showed: he was the only person on the walk who did not look hot. On Saturday he had moved out of the sublet into his room for the year, in two trips with a borrowed cart. He reported that the rice cookers had survived the summer in a closet, that one of them had developed a noise, and that he had decided to regard the noise as character." },
     { t: 'p', text: "“You are across Jordan now,” he added. “I have adjusted your walking time to the fourth floor by four minutes. If you are early, I shall enter it as enthusiasm, as before.”" },
-    { t: 'p', text: "“It was not a question. Old business.” Lincoln closed the folder on one finger and looked out at the empty walk, and his voice went into the register he kept for standing orders. “One item. The tabled item. The item remains in the fall drawer. I have not opened the drawer.”" },
+    { t: 'p', text: "“Old business.” Lincoln closed the folder on one finger and looked out at the empty walk, and his voice went into the register he kept for standing orders. “One item. The tabled item. The item remains in the fall drawer. I have not opened the drawer.”" },
     { t: 'p', text: "He had said it in May over a rice paddle, word for word, and he said it now word for word, because that was what you did with a motion on the table: you read it as it stood." },
     { t: 'choice', id: 's5e07c12_drawer', style: 'dialogue', prompt: "*Lincoln: “The item remains in the fall drawer.”*", options: [
       { tag: 'Twice', text: "“This is the house asking twice.”",
