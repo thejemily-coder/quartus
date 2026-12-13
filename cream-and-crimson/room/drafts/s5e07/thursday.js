@@ -53,7 +53,7 @@ PART('thursday', {
     { t: 'p', text: "Something heavy went over in the next room, and was stood up again. Sully had come in at four that afternoon in Tack’s blue cap, with a duffel and a floor lamp." },
     { t: 'p', text: "“A hundred ninety-five, Carmel,” said the wall. “I’m told there’s plumbing.”" },
     { t: 'p', text: "“A hundred ninety-five.”" },
-    { t: 'p', text: "“Like a bank,” said the wall, and went back to its lamp." },
+    { t: 'p', text: "The wall said nothing more, and went back to its lamp." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'IMMY (FOOTNOTES)', items: [
       { from: 'immy', text: "KINCAID. BLOOMINGTON HAS BEEN NOTIFIED OF MY RETURN. THE 11TH STILL STANDS.", time: 'Thu 10:14 PM' },
       { from: 'wes', text: "got it", time: 'Thu 10:15 PM' }
@@ -89,13 +89,13 @@ PART('thursday', {
     { t: 'if', cond: "f.s5e6Party === 'pie'", then: [
       { t: 'p', text: "“There was pie,” she said. “At the party I left. You asked me that from a back step, and I gave you the tart, because the tart was the better story. There was also a pie. Nobody had touched it. I should have said.” She did not tell him why it had come back to her tonight, among the boxes, and he did not ask. He put it away with the other things she had corrected late." }
     ] },
-    { t: 'p', text: "“You’ll be on that porch,” said Caroline. It was not a question, and she did not make it sound like one. “You are always on that porch, Wes. I have never once come down that street and not found you on it. I used to think it was idleness.”" },
+    { t: 'p', text: "“You will be on that porch,” said Caroline. It was not a question, and she did not make it sound like one. “You are always on that porch, Wes. I have never once come down that street and not found you on it. I used to think it was idleness.”" },
     { t: 'p', text: "“What do you think now?”" },
     { t: 'p', text: "“That it is a great convenience in a man, to be where he was left.”" },
     { t: 'p', text: "He could hear tape somewhere behind her, a long strip coming off the roll. She had put him on the desk, on the speaker, so that she could have her hands. It meant he was in the room with the eleven boxes, at about the height of a lamp." },
     { t: 'p', text: "Then the tape stopped, and the sound of the room changed. She had picked him up again." },
     { t: 'p', text: "“I don’t know how to be in the same town as you,” she said. “I’ve only done it badly.”" },
-    { t: 'p', text: "She had contracted twice in one breath, and let it stand. He sat and looked at the far side of the street, where there was a curb, and a lamp above it, and nothing at all parked under the lamp." },
+    { t: 'p', text: "She had contracted twice in one breath, again, and let it stand. He sat and looked at the far side of the street, where there was a curb, and a lamp above it, and nothing at all parked under the lamp." },
     { t: 'p', text: "All summer there had been a wire between them, and they had been very good on a wire. It had kept her two hundred miles off, where a person could say things. After Saturday there would be a town and a street, and both of them walking around in it with their hands at their sides." },
     { t: 'p', text: "“I’ve only done it one way too,” he said. “We’ll be bad at it for about a week.”" },
     { t: 'p', text: "“A week. That is an estimate from a man who pours floors. I shall hold you to it like a contractor.” But her voice had come back down to where she lived. “I have a great deal of tape left and nothing to put it on. I am going to stop before I begin on the furniture.”" },

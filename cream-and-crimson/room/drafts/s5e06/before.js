@@ -18,7 +18,7 @@ PART('before', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'SULLY', items: [
       { from: 'SULLY', text: "SULLY · incoming call", time: 'Sat 7:05 PM' }
     ] },
-    { t: 'p', text: "Sully did not ring. Sully texted a number at a quarter past five in the morning and that was the arrangement, and in ninety days of it he had rung exactly when he said he would, which was never. Wes had the phone at his ear before the second ring." },
+    { t: 'p', text: "Sully did not ring. Sully texted a number at a quarter past five in the morning and that was the arrangement, and in all the months of it he had rung exactly when he said he would, which was never. Wes had the phone at his ear before the second ring." },
     // E5 READ (P14): s5e5Sully. Sully's first sentence. Canon = unbearable. number | unbearable | call.
     { t: 'if', cond: "f.s5e5Sully === 'unbearable'", then: [
       { t: 'p', text: "“I’m not being unbearable,” said Sully. There was a crowd behind him, and a generator. He had been confirmed as unbearable once, in writing, at five in the morning, on his hundred and fiftieth day, and he had worn it since like a medal. He was not wearing it now. “I’m being a hundred and seventy-six at a rock show.”" }

@@ -30,7 +30,7 @@ PART('sunday_fix', {
     { t: 'p', text: "“Who’s winning?”" },
     { t: 'p', text: "“School is. So far. I wouldn’t put money on October.” Something creaked; Tack had leaned back. “How you doin’.”" },
     { t: 'p', text: "“Fine. Yeah.”" },
-    { t: 'p', text: "Tack let that sit a while. He knew what Wes had promised her in Chicago. He knew what a man sounded like when that was the trouble, and he could tell this was some other thing. He did not ask what." },
+    { t: 'p', text: "Tack let that sit a while. He knew what a man sounded like when the trouble was a thing he had not said yet, and he could tell this was some other thing. He did not ask what." },
     { t: 'p', text: "“Catcher. You sound like a man who lost on a call.”" },
     { t: 'p', text: "“It’s not over.”" },
     { t: 'p', text: "“Then you didn’t lose.” The screen door again. “I gotta go rule on a popsicle. Sunday.”" },

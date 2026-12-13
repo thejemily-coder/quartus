@@ -41,7 +41,7 @@ PART('the_hill', {
     { t: 'p', text: "“That’s six hundred. The paper ran longer.”" },
     { t: 'p', text: "“The rest when it’s worth it.”" },
     { t: 'p', text: "It was *when* again. She had said it in July, in the dark, and he had noted it then. He noted it now and did not hold it up to her. A thing she had said twice, without being asked, was better left to grow where it was." },
-    { t: 'p', text: "Her bag stood between her feet. There was a green matchbook somewhere in it with three words of her writing on the inside of the cover. She did not take it out. They were sitting in the answer." },
+    { t: 'p', text: "Her bag stood between her feet. There was a green matchbook somewhere in it with three words of her writing on the plain side. She did not take it out. They were sitting in the answer." },
     { t: 'p', text: "She reached across and took his left hand off his knee." },
     { t: 'p', text: "She turned it over and held it in both of hers, back upward, and looked at it in what light there was. Yesterday’s marker had sweated down. The *F.* was there, and five numerals, and two gray places where there had been two more." },
     { t: 'p', text: "“It has lost two numerals since yesterday,” said Caroline. “I have not been keeping count.”" },

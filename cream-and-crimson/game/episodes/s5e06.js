@@ -3306,7 +3306,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "On the kitchen counter, under the salt, a sheet of Teddy’s notebook paper in capitals: *AWAY GAME (WESTFIELD). REPORT REQUIRED. BOX SCORE FORM. NO ADJECTIVES. — T.K.* Wes took his old blue cap off the hook in the garage and got in."
+     "text": "On the kitchen counter, under the salt, a sheet of Teddy’s notebook paper in capitals: *AWAY GAME (ANDERSON). REPORT REQUIRED. BOX SCORE FORM. NO ADJECTIVES. — T.K.* Wes took his old blue cap off the hook in the garage and got in."
     },
     {
      "t": "p",
@@ -5727,7 +5727,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Sully did not ring. Sully texted a number at a quarter past five in the morning and that was the arrangement, and in ninety days of it he had rung exactly when he said he would, which was never. Wes had the phone at his ear before the second ring."
+     "text": "Sully did not ring. Sully texted a number at a quarter past five in the morning and that was the arrangement, and in all the months of it he had rung exactly when he said he would, which was never. Wes had the phone at his ear before the second ring."
     },
     {
      "t": "if",
@@ -6052,7 +6052,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Her bag stood between her feet. There was a green matchbook somewhere in it with three words of her writing on the inside of the cover. She did not take it out. They were sitting in the answer."
+     "text": "Her bag stood between her feet. There was a green matchbook somewhere in it with three words of her writing on the plain side. She did not take it out. They were sitting in the answer."
     },
     {
      "t": "p",
@@ -6962,7 +6962,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“Thank you,” said Lincoln, gravely. “I have not been to one. I am told I would hate it. That sounded like a reasonable thing to hate.”"
+         "text": "“Thank you,” said Lincoln, gravely. “I have not been to a festival. I am told I would hate one. That sounded like a reasonable thing to hate.”"
         }
        ]
       }

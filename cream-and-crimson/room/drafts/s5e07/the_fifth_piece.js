@@ -47,7 +47,7 @@ PART('the_fifth_piece', {
     // E6 read (§1.5 #17): s5e6Found — what he did at the buckets clause in the flood piece (tell | straight | note). Her question
     //   about whether he is in this one. On 'tell' he told her outright in July; on 'straight' / 'note' he did not say it plainly.
     { t: 'if', cond: "f.s5e6Found === 'tell'", then: [
-      { t: 'p', text: "“You’ll tell me if you’re in it,” she said. “You do now. You stopped a reading in July to tell me so, and I have rather counted on it since.”" }
+      { t: 'p', text: "“You will tell me if you are in it,” she said. “You do now. You stopped a reading in July to tell me so, and I have rather counted on it since.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6Found === 'note'", then: [
         { t: 'p', text: "“You won’t tell me if you’re in it,” she said. “You will try to pass it off as a note, as you did in July, and I shall rule against you again. So I shall save us the motion.”" }

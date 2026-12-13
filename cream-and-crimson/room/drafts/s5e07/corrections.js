@@ -50,7 +50,7 @@ PART('corrections', {
         fx: { flag: { s5e7Torch: 'thumbs', s5CaroTorch: true }, log: "Thu Aug 12, the driveway. Her first text from the new phone was 'Corrections.' I asked who taught her to type." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-            { from: 'CORRECTIONS DESK', text: "A Miss Garrity, in the seventh grade — on a machine with a bell. She would not have cared for your full stops. You haven’t any.", time: 'Thu 9:53 PM' }
+            { from: 'CORRECTIONS DESK', text: "A Miss Garrity, in the seventh grade — on a machine with a bell. She would not have cared for your full stops. You have none.", time: 'Thu 9:53 PM' }
           ] },
           { t: 'p', text: "There it was, in the middle of the line, as long as a fingernail. He had read ten months of her texts and every one had made do with a semicolon. He was still looking at it when the phone began to ring in his hand." },
           { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
@@ -74,7 +74,7 @@ PART('corrections', {
     ] },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "He sat down on the Accord’s wet bumper. Her voice was the same voice. The telephone round it was different: there was more room in it, and none of the small clack he had been hearing against her earring since October." },
-    { t: 'p', text: "“It slides,” she said. “There is a screen, which one is evidently meant to stroke, and I shall not. Under it there is a keyboard, and the keyboard is the reason. I was asked for a reason in the shop, at my elbow, and I gave the keyboard, and the keyboard was accepted.” A page turned somewhere; she had the instructions out, and was reading them, which he would have bet the car on. “The young man behind the counter wished to know if I had looked at the other one. I said I understood that one could hold it wrong. I’ll not hold anything wrong.”" },
+    { t: 'p', text: "“It slides,” she said. “There is a screen, which one is evidently meant to stroke, and I shall not. Under it there is a keyboard, and the keyboard is the reason. I was asked for a reason in the shop, at my elbow, and I gave the keyboard, and the keyboard was accepted.” A page turned somewhere; she had the instructions out, and was reading them, which he would have bet the car on. “The young man behind the counter wished to know if I had looked at the other one. I said I understood that one could hold it wrong. I shall not hold anything wrong.”" },
     { t: 'p', text: "“You had other reasons. In June.”" },
     { t: 'p', text: "“I had. You were given them once, and they are filed, and nothing in the file has changed.” She let that stand a moment, and then she went past it, lightly, the way she went past a thing she meant. “This is a different matter. This is the screen. I can see a whole paragraph on it before I send it. I have been editing through a keyhole since October, Kincaid, four lines at a time, and sending you what survived.”" },
     { t: 'p', text: "“It survived okay.”" },
@@ -125,7 +125,7 @@ PART('corrections', {
     { t: 'p', text: "“What kind of lamp?”" },
     { t: 'p', text: "“A brass one. It has been in this room longer than I have, and it has never looked so surprised.”" },
     { t: 'p', text: "He laughed, and she let him, and for a while after that they said nothing that needed a dash. The summer had two weeks and a little left in it. They both kept off that. It was a quarter to eleven when she drew a breath that was not for any of that." },
-    { t: 'p', text: "“I have a call to return tomorrow,” she said, “and I already know what I’ll say.”" },
+    { t: 'p', text: "“I have a call to return tomorrow,” she said, “and I already know what I shall say.”" },
     { t: 'p', text: "He waited. She did not tell him who, or what about. She had set it down in front of him with the lid on, the way she set things down when she wanted them seen and not opened." },
     { t: 'p', text: "“Okay,” he said." },
     { t: 'p', text: "“Yes. Good night, Kincaid.”" },

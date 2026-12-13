@@ -1481,7 +1481,7 @@ CC.registerEpisode({
          "items": [
           {
            "from": "CORRECTIONS DESK",
-           "text": "A Miss Garrity, in the seventh grade — on a machine with a bell. She would not have cared for your full stops. You haven’t any.",
+           "text": "A Miss Garrity, in the seventh grade — on a machine with a bell. She would not have cared for your full stops. You have none.",
            "time": "Thu 9:53 PM"
           }
          ]
@@ -1576,7 +1576,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It slides,” she said. “There is a screen, which one is evidently meant to stroke, and I shall not. Under it there is a keyboard, and the keyboard is the reason. I was asked for a reason in the shop, at my elbow, and I gave the keyboard, and the keyboard was accepted.” A page turned somewhere; she had the instructions out, and was reading them, which he would have bet the car on. “The young man behind the counter wished to know if I had looked at the other one. I said I understood that one could hold it wrong. I’ll not hold anything wrong.”"
+     "text": "“It slides,” she said. “There is a screen, which one is evidently meant to stroke, and I shall not. Under it there is a keyboard, and the keyboard is the reason. I was asked for a reason in the shop, at my elbow, and I gave the keyboard, and the keyboard was accepted.” A page turned somewhere; she had the instructions out, and was reading them, which he would have bet the car on. “The young man behind the counter wished to know if I had looked at the other one. I said I understood that one could hold it wrong. I shall not hold anything wrong.”"
     },
     {
      "t": "p",
@@ -1768,7 +1768,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I have a call to return tomorrow,” she said, “and I already know what I’ll say.”"
+     "text": "“I have a call to return tomorrow,” she said, “and I already know what I shall say.”"
     },
     {
      "t": "p",
@@ -3001,7 +3001,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Tack let that sit a while. He knew what Wes had promised her in Chicago. He knew what a man sounded like when that was the trouble, and he could tell this was some other thing. He did not ask what."
+     "text": "Tack let that sit a while. He knew what a man sounded like when the trouble was a thing he had not said yet, and he could tell this was some other thing. He did not ask what."
     },
     {
      "t": "p",
@@ -4464,7 +4464,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“You’ll tell me if you’re in it,” she said. “You do now. You stopped a reading in July to tell me so, and I have rather counted on it since.”"
+       "text": "“You will tell me if you are in it,” she said. “You do now. You stopped a reading in July to tell me so, and I have rather counted on it since.”"
       }
      ],
      "else": [
@@ -5133,7 +5133,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Wes took it. He knelt at the near corner where the apron met the drive, where nobody would look for thirty years, and pressed it into the wet. ***8-21-10.*** His sevens had never been right; his one came out crooked. Walt looked at it for a while and did not fix it."
+     "text": "Wes took it. He knelt at the near corner where the apron met the drive, where nobody would look for thirty years, and pressed it into the wet. ***8-21-10.*** His twos had never been right; his one came out crooked. Walt looked at it for a while and did not fix it."
     },
     {
      "t": "p",
@@ -7553,7 +7553,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Like a bank,” said the wall, and went back to its lamp."
+     "text": "The wall said nothing more, and went back to its lamp."
     },
     {
      "t": "phone",
@@ -7701,7 +7701,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“You’ll be on that porch,” said Caroline. It was not a question, and she did not make it sound like one. “You are always on that porch, Wes. I have never once come down that street and not found you on it. I used to think it was idleness.”"
+     "text": "“You will be on that porch,” said Caroline. It was not a question, and she did not make it sound like one. “You are always on that porch, Wes. I have never once come down that street and not found you on it. I used to think it was idleness.”"
     },
     {
      "t": "p",
@@ -7725,7 +7725,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had contracted twice in one breath, and let it stand. He sat and looked at the far side of the street, where there was a curb, and a lamp above it, and nothing at all parked under the lamp."
+     "text": "She had contracted twice in one breath, again, and let it stand. He sat and looked at the far side of the street, where there was a curb, and a lamp above it, and nothing at all parked under the lamp."
     },
     {
      "t": "p",
@@ -8194,30 +8194,71 @@ CC.registerEpisode({
      "cond": "f.s5PlacesTagged",
      "then": [
       {
-       "t": "phone",
-       "app": "fb",
-       "owner": "caroline",
-       "thread": "News Feed",
-       "items": [
+       "t": "if",
+       "cond": "chose('s5e07c13_untag', 'Joke')",
+       "then": [
         {
-         "from": "Rhett Strand",
-         "text": "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.",
-         "time": "Fri 8:02 PM"
-        },
+         "t": "phone",
+         "app": "fb",
+         "owner": "caroline",
+         "thread": "News Feed",
+         "items": [
+          {
+           "from": "Rhett Strand",
+           "text": "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.",
+           "time": "Fri 8:02 PM"
+          },
+          {
+           "from": "Rhett Strand",
+           "text": "the Desk’s porch. open for business.",
+           "time": "Fri 8:02 PM"
+          },
+          {
+           "from": "Drew Lindquist",
+           "text": "reserved seating",
+           "time": "Fri 8:04 PM"
+          },
+          {
+           "from": "Kasia Kowalczyk",
+           "text": "THE DESK??",
+           "time": "Fri 8:14 PM"
+          },
+          {
+           "from": "Wes Kincaid",
+           "text": "it’s a chair",
+           "time": "Fri 8:15 PM"
+          }
+         ]
+        }
+       ],
+       "else": [
         {
-         "from": "Rhett Strand",
-         "text": "the Desk’s porch. open for business.",
-         "time": "Fri 8:02 PM"
-        },
-        {
-         "from": "Drew Lindquist",
-         "text": "reserved seating",
-         "time": "Fri 8:04 PM"
-        },
-        {
-         "from": "Kasia Kowalczyk",
-         "text": "THE DESK??",
-         "time": "Fri 8:14 PM"
+         "t": "phone",
+         "app": "fb",
+         "owner": "caroline",
+         "thread": "News Feed",
+         "items": [
+          {
+           "from": "Rhett Strand",
+           "text": "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.",
+           "time": "Fri 8:02 PM"
+          },
+          {
+           "from": "Rhett Strand",
+           "text": "the Desk’s porch. open for business.",
+           "time": "Fri 8:02 PM"
+          },
+          {
+           "from": "Drew Lindquist",
+           "text": "reserved seating",
+           "time": "Fri 8:04 PM"
+          },
+          {
+           "from": "Kasia Kowalczyk",
+           "text": "THE DESK??",
+           "time": "Fri 8:14 PM"
+          }
+         ]
         }
        ]
       },
@@ -8434,7 +8475,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Across the way a couch was going up the Zeta Chi steps. There was a notice on that door, with a seal on it, and the couch got as far as the notice and came back down. Cole Mahler had one end. He set it on the walk and sat on the arm, in the fall, as he had said he would be, and went on telling Naveen Krishnamurthy about Indiana. Naveen had Coats by six. Cole had Ellsworth, on no evidence. Whoever had signed the notice did not come out, and neither did the man who was supposed to inherit the place."
+     "text": "Across the way a couch was going up the Zeta Chi steps. There was a notice on that door, with a seal on it, and the couch got as far as the notice and came back down. Cole Mahler had one end. He set it on the walk and sat on the arm, in the fall, as he had said he would be, and went on telling Naveen Krishnamurthy about Indiana. Naveen still had Ellsworth by five. Cole still had Coats by twenty, on his father’s evidence. Whoever had signed the notice did not come out, and neither did the man who was supposed to inherit the place."
     },
     {
      "t": "p",

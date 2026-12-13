@@ -74,7 +74,7 @@ PART('apart', {
         fx: { flag: { s5e6City: 'hold', s5LincolnCity: true }, log: "Sun Aug 8, 8 PM, Grant Park. Lincoln rang on the hour and said he heard a city. I held the phone up and let him hear it." },
         blocks: [
           { t: 'p', text: "He held the phone up over his head, out toward the stage and the fountain and thirty thousand people deciding where to stand, and let Lincoln have it for ten full seconds. Then he put it back to his ear." },
-          { t: 'p', text: "“Thank you,” said Lincoln, gravely. “I have not been to one. I am told I would hate it. That sounded like a reasonable thing to hate.”" }
+          { t: 'p', text: "“Thank you,” said Lincoln, gravely. “I have not been to a festival. I am told I would hate one. That sounded like a reasonable thing to hate.”" }
         ] }
     ] },
     { t: 'p', text: "“Enter it as attended, remote,” said Lincoln. “Who is with you?”" },

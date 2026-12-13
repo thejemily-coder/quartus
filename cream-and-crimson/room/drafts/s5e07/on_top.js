@@ -29,11 +29,21 @@ PART('on_top', {
     { t: 'p', text: "At the top was a story that had no business there. It belonged to a man who was not her friend. It had come to her through somebody who was: a small square photograph of Kasia Kowalczyk, grinning, beside two words in capitals." },
     // The check-in as it stands on her screen. Keyed to E7's own c13 (s5PlacesTagged), not to E6.
     { t: 'if', cond: "f.s5PlacesTagged", then: [
-      { t: 'phone', app: 'fb', owner: 'caroline', thread: 'News Feed', items: [
-        { from: 'Rhett Strand', text: "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.", time: 'Fri 8:02 PM' },
-        { from: 'Rhett Strand', text: "the Desk’s porch. open for business.", time: 'Fri 8:02 PM' },
-        { from: 'Drew Lindquist', text: "reserved seating", time: 'Fri 8:04 PM' },
-        { from: 'Kasia Kowalczyk', text: "THE DESK??", time: 'Fri 8:14 PM' }
+      { t: 'if', cond: "chose('s5e07c13_untag', 'Joke')", then: [
+        { t: 'phone', app: 'fb', owner: 'caroline', thread: 'News Feed', items: [
+          { from: 'Rhett Strand', text: "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.", time: 'Fri 8:02 PM' },
+          { from: 'Rhett Strand', text: "the Desk’s porch. open for business.", time: 'Fri 8:02 PM' },
+          { from: 'Drew Lindquist', text: "reserved seating", time: 'Fri 8:04 PM' },
+          { from: 'Kasia Kowalczyk', text: "THE DESK??", time: 'Fri 8:14 PM' },
+          { from: 'Wes Kincaid', text: "it’s a chair", time: 'Fri 8:15 PM' }
+        ] }
+      ], else: [
+        { t: 'phone', app: 'fb', owner: 'caroline', thread: 'News Feed', items: [
+          { from: 'Rhett Strand', text: "Rhett Strand is at Phi Lambda Nu, with Wes Kincaid.", time: 'Fri 8:02 PM' },
+          { from: 'Rhett Strand', text: "the Desk’s porch. open for business.", time: 'Fri 8:02 PM' },
+          { from: 'Drew Lindquist', text: "reserved seating", time: 'Fri 8:04 PM' },
+          { from: 'Kasia Kowalczyk', text: "THE DESK??", time: 'Fri 8:14 PM' }
+        ] }
       ] },
       { t: 'p', text: "A map the size of a postage stamp, with a pin in a street. A house. A man’s name after the word *with,* in blue, so that it could be clicked. A caption with a word in it that had a capital letter." }
     ], else: [
