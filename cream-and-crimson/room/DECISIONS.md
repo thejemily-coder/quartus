@@ -2427,3 +2427,6 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **R5 WALT: ONE SEPTEMBER SATURDAY.** Wes drives up and pays the Saturday he owes Walt: a day of real work on the crew, sore hands, Walt's few words. A counterweight to the row; who he is when nobody is watching. (Jim's company; Jim's unsaid things stay unsaid.)
 - **R6 THE MATCHBOOK: BACK IN S6, IN HER KEEPING.** Wes glimpses the green matchbook (*August: the park.* on the plain side) once in S6, in her planner, the Saab or at the first kiss, and understands she has kept it. Behavior only; she never explains. It stays hers.
 - **ROOM CALLS FROM THE REVIEW (no user question needed; shown to the user in the S6 bible):** fall 2010 housing for Isaiah, Dani and Reid (room proposes, consistent with the ledger); Owen's ask and bid in the first week of classes (E1 or E2, room's pick); Maggie by phone early in S6; Kelsey per Q18.
+
+## S6 BIBLE / S6E01 QUESTIONS (user Q&A after the S6 bible)
+- **B1 Nora's birthday:** Sun Sep 19, 1993. She turns 17 in S6E4, at home in Carmel. The S1E01-E03 "sixteen" lines are corrected to "fifteen" (and the ledger), and those episodes are republished.
