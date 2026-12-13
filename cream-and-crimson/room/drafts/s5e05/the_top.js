@@ -1,7 +1,7 @@
 // S5E05 the_top — TIER-1 (Piper, NIGHT 4) — heat 5 [X] — cap 3,000 (Saturday coda max 200).
 // Fri Jul 16, 2010: 2:10 PM EDT (Reid's text, the site); the 9:40 PM show at the Georgetown 14 (Inception opened Jul 16; runs 2h28);
 //   the lot ~12:30 AM; Speedway after. Mick is in Toronto (race Sun Jul 18). Piper 18, Wes 19. No one under eighteen is in or near the scene.
-// PROVISIONAL E4 R12 (ONE if-block): Reid's bumper text keys to f.s5ReidLineText (calls | christmas | rebar). Provisional = calls.
+// E4 R12 (ONE if-block): Reid's bumper text keys to f.s5ReidLineText (calls | christmas | rebar). Canon = christmas (E4: "ask me at christmas." / Reid: "u will crack by labor day i guarantee it").
 //   Thread "(847) 555-0142" (Reid's number is unsaved in Wes's phone, as in S5E04 twelve). Wes's reply is ONE word in every version.
 //   That is all Reid is in this episode.
 // c5 s5e05c5_top (falls | spins | kids) -> s5e5Top. She argues the other side of whatever he picks, in the booth voice, with laps.
@@ -23,11 +23,11 @@ PART('the_top', {
   heat: 5,
   blocks: [
     { t: 'p', text: "The phone went against his hip at ten past two, on the deck of the west wing, with a bundle of number fours on his shoulder." },
-    // PROVISIONAL E4 R12 — Reid's free-bumper text keys to s5ReidLineText (calls | christmas | rebar). Provisional: 'calls'.
+    // E4 R12 — Reid's free-bumper text keys to s5ReidLineText (calls | christmas | rebar). Canon: 'christmas'.
     { t: 'if', cond: "f.s5ReidLineText === 'christmas'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
         { from: 'reid', text: "jobs caved lol", time: 'Fri 2:10 PM' },
-        { from: 'reid', text: "christmas came early. u cracked yet", time: 'Fri 2:10 PM' },
+        { from: 'reid', text: "christmas came early. free bumper. labor day guarantee still stands. u cracked yet", time: 'Fri 2:10 PM' },
         { from: 'wes', text: "no.", time: 'Fri 2:12 PM' }
       ] }
     ], else: [

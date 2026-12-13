@@ -9,7 +9,9 @@
 //   (guarded at 30).
 // m12 s5e05m12_leave (window | door | list) -> s5e5Leave. No hug in any. In every option: her palm flat on his chest through the car window,
 //   where it was (T39); "Twelve days." / "Is that a promise?" / "It is a festival. One buys a ticket."
-// NEVER: who Doug is; her asking; him lying; "Good."; a kiss on the cheek; the Bloomington question; "Not yet."
+// THE PROMISE (high_water, Fri night) is NOT raised again by either, here or anywhere in the weekend. At the kerb his "Is that a promise?"
+//   is the sheet's line; he hears the word after it is out; she carries it in one look and answers as written.
+// NEVER: who Doug is; her asking; him lying; "Good."; a kiss on the cheek; the Bloomington promise spoken of; "Not yet."
 // Flags: s5e5Laps, s5e5Leave, s5BrickyardTexts.
 PART('lap_by_lap', {
   title: "Lap by Lap",
@@ -86,6 +88,7 @@ PART('lap_by_lap', {
     { t: 'p', text: "She took it away and stood up straight on the curb." },
     { t: 'p', text: "“Twelve days,” said Caroline." },
     { t: 'p', text: "“Is that a promise?”" },
+    { t: 'p', text: "He heard the word after it was out. She had heard it too. Her eyes stayed on him a moment longer than the joke needed." },
     { t: 'p', text: "“It is a festival. One buys a ticket.”" },
     { t: 'p', text: "She stepped back from the car. He started it. In the mirror, all the way down Sheffield, past the futon lost at sea, she stood on the curb with her arms folded again, in a sister’s yellow boots, and did not wave, and did not go, and was still standing there when he turned the corner." }
   ],

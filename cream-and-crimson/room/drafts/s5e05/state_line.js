@@ -6,17 +6,20 @@
 // E5 READ s5e5Laps === 'road' (lap_by_lap c12): his reply to Doug sent from the Skyway toll plaza. One if-block.
 // c13 * s5e05c13_line (tack | twelve | name) -> s5e5StateLine. One sentence aloud to the windshield. 'name' is NOT counted in his
 //   "Caroline" tally (nobody hears it); continuity editor logs it separately. 'tack' = Tack's sentence from the porch, the core clause.
-// Tack, verbatim: "Sunday, Catcher." / "Sunday." / "Report." / "I didn't ask her anything." / "Didn't figure you would, first time
-//   through. You will." He hangs up. s5TackSundays (boolean, as since S5E01).
+// Tack (DECISIONS F3): "Sunday, Catcher." / "Sunday." / "Report." / Wes reports that he TOLD her what Tack said, in Tack's words, and
+//   PROMISED to ask when they are back in Bloomington, not before, and that she never has to answer. Her reply ("In Bloomington.") he
+//   KEEPS, on Tack's screen-door terms (tacks_porch: "Whatever she says back, you keep. That's hers."). A silence the length of an overpass. Tack, verbatim, all of it: "That'll do." Rare approval; he hangs up. ("You will." is CUT.)
+//   LEDGER: Tack now knows of the promise only (not her reply, the bed, the hour or anything else). s5e5TackSundays (boolean).
 // Lincoln voicemail, verbatim: "Kincaid. It is nine-oh-four on a Sunday. I am entering an absence without notice, which is your first.
 //   I do not hold grudges. I hold minutes." Knowledge: Lincoln's own rule is NOTES by telephone, minutes from August (S5E01; E4's
 //   installment-5 text); the narration reads "I hold minutes" as this one being held for August.
-// PROVISIONAL E4 R13 (s5e4Drawer: open | phone | cup), the last clause, ONE if-chain. NOTE: in s5e04.js the 'cup' option is the Stanley
+// E4 READ R13 (s5e4Drawer: open | phone | cup; REAL = open), the last clause, ONE if-chain. NOTE: in s5e04.js the 'cup' option is the Stanley
 //   Cup ("Forty-nine years between Cups. I can wait till August."), not a coffee cup; written to the page as printed.
 // m13 s5e05m13_minutes (now | text | monday) -> s5e5Lincoln; lincoln.bond +1 on 'now' (guarded at 30). s5LincolnMissed 1.
 // The hall lamp; the envelope squared under it (hm seam); he does not look at it.
-// NEVER: "Noted."; "I hear a city."; Wes noticing the bill; a call to Caroline tonight; "Not yet."
-// Flags: s5e5StateLine, s5e5Lincoln, s5LincolnMissed, s5TackSundays.
+// NEVER: "Noted."; "I hear a city."; Wes noticing the bill; a call to Caroline tonight; "Not yet."; "I didn't ask her anything." as the
+//   report; "You will."; where or when in the night the promise was made, to Tack.
+// Flags: s5e5StateLine, s5e5Lincoln, s5LincolnMissed, s5e5TackSundays.
 PART('state_line', {
   title: "State Line",
   location: "The Chicago Skyway; I-65 south; Carmel",
@@ -39,7 +42,7 @@ PART('state_line', {
       { tag: 'Tack', text: "Tack’s sentence.",
         fx: { flag: { s5e5StateLine: 'tack' }, log: "Sun Jul 25, the state line. I said Tack's sentence out loud to the windshield." },
         blocks: [
-          { t: 'p', text: "“A man who don’t ask ain’t patient,” he told the windshield, in Tack’s voice and then, when it did not sound like anything in Tack’s voice, in his own." }
+          { t: 'p', text: "“A man who don’t ask ain’t patient,” he told the windshield, in Tack’s voice and then, when it did not sound like anything in Tack’s voice, in his own. It was the second time that weekend he had said it out loud. It was a good deal easier to a windshield." }
         ] },
       { tag: 'Count', text: "“Twelve days.”",
         fx: { flag: { s5e5StateLine: 'twelve' }, log: "Sun Jul 25, the state line. I said \"Twelve days\" out loud to the windshield." },
@@ -50,7 +53,7 @@ PART('state_line', {
         fx: { flag: { s5e5StateLine: 'name' }, log: "Sun Jul 25, the state line. I said her name out loud, once, to nobody." },
         blocks: [
           { t: 'p', text: "“Caroline,” he told the windshield." },
-          { t: 'p', text: "Nobody heard it. That was the point of saying it there. It went out the open window at sixty-five miles an hour and over the median and into Indiana, and he felt better and worse, both, the way you feel after you set down a thing you have been carrying and find your arms don’t know what to do." }
+          { t: 'p', text: "The last time he had said it, it had been heard from an inch away, and answered. Nobody heard it now. That was the point of saying it there. It went out the open window at sixty-five miles an hour and over the median and into Indiana, and he felt better and worse, both, the way you feel after you set down a thing you have been carrying and find your arms don’t know what to do." }
         ] }
     ] },
     { t: 'card', kind: 'time', text: "6:30 PM CDT · I-65 south" },
@@ -61,10 +64,13 @@ PART('state_line', {
     { t: 'p', text: "“Sunday, Catcher.”" },
     { t: 'p', text: "“Sunday.”" },
     { t: 'p', text: "“Report.”" },
-    { t: 'p', text: "He watched the road a while. There was no way to put it but the way it was. “I didn’t ask her anything.”" },
+    { t: 'p', text: "He watched the road a while. There was no way to put it but the way it was." },
+    { t: 'p', text: "“I told her what you said. Your words; I didn’t dress it up. Then I told her I’d ask when we’re back in Bloomington, and not before. I said she doesn’t ever have to answer. I said she ought to know she’s got the choice of not carrying it by herself.”" },
+    { t: 'p', text: "Tack did not say anything. Wes passed a camper with Ohio plates." },
+    { t: 'p', text: "What she had said back he kept. Tack had told him at the screen door that it was hers, and it was two words long, and she had said them the way she put a date in her planner, in ink." },
     { t: 'p', text: "There was a silence on the line the length of an overpass. He drove under the overpass while it lasted, and out the other side, into the light." },
-    { t: 'p', text: "“Didn’t figure you would, first time through,” said Tack. “You will.”" },
-    { t: 'p', text: "He hung up. That was all of it. It was the shortest Sunday they had had all summer, and Wes drove the next forty miles with it sitting in the passenger seat where she had sat on Saturday with her notebook shut on her knee." },
+    { t: 'p', text: "“That’ll do,” said Tack." },
+    { t: 'p', text: "He hung up. That was all of it. It was the shortest Sunday they had had all summer. It was also the best one. Tack did not grade on effort, and he did not say that a thing would do unless it would. Wes drove the next forty miles with the two words sitting in the passenger seat, where she had sat on Saturday with her notebook shut on her knee." },
     { t: 'set', fx: { flag: { s5e5TackSundays: true } } },
     { t: 'p', text: "At eight, past Rensselaer, with the corn on both sides gone blue in the dusk, the phone lit up again. He was doing seventy between two trucks, and he let it ring. The screen said 8:00. Lincoln kept Eastern time, as he kept everything, and in Bloomington it was nine on a Sunday, to the minute." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Lincoln', items: [
@@ -75,7 +81,7 @@ PART('state_line', {
     { t: 'p', text: "He listened to it at the pump at Remington, under the turbines, where he had stopped once before in June on the way home from the same city, with the nozzle ticking in the tank and the bugs going at the lights." },
     { t: 'p', text: "“Kincaid. It is nine-oh-four on a Sunday. I am entering an absence without notice, which is your first. I do not hold grudges. I hold minutes.”" },
     { t: 'p', text: "There were no minutes till August. Lincoln had said so himself, in capitals. Wes understood that this one was being held for them." },
-    // PROVISIONAL E4 — R13 (s5e4Drawer): the last clause of Lincoln's voicemail. One if-chain; all three options written.
+    // E4 READ R13 (s5e4Drawer): the last clause of Lincoln's voicemail. One if-chain; all three options written.
     { t: 'if', cond: "f.s5e4Drawer === 'open'", then: [
       { t: 'p', text: "A pause, with a pencil in it. “The drawer you opened remains open. I am told that is how drawers work.” Click." }
     ], else: [

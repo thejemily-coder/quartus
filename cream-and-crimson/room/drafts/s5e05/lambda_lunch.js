@@ -2,7 +2,7 @@
 // Wed Jul 14, 2010, 11:50 AM – 12:35 PM. The Noblesville clinic site. Jim is in surgery (Wednesdays): not on site, not mentioned by the crew.
 // Piper finds the site off "Noblesville" and "a clinic" (said on a call, off the page); she tells the gas-station joke herself.
 // m6 s5e05m6_name (piper | tower | friend) -> s5e5LunchName. No stat moves; wes.exposure does not move (crew only; Walt reports nothing).
-// PROVISIONAL E4 R17 (s5e4Tower: scored | lap | laugh): ONE if-block. scored -> she reports Nana Lou's score before he asks;
+// E4 R17 (s5e4Tower: scored | lap | laugh): ONE if-block. scored -> she reports Nana Lou's score before he asks;
 //   lap / laugh -> he asks first.
 // Walt: "Son." at nobody; does not write it down. Car door: Friday, the Georgetown 14, the nine-forty; two knuckle raps on the hard hat;
 //   "Track's open, Lambda." No kiss. No surname. Nothing about Chicago.
@@ -45,7 +45,7 @@ PART('lambda_lunch', {
           { t: 'p', text: "“We met under a *ceiling,*” Piper called from the tailgate, who had heard every word, and took a long pull of her drink. Beto looked at Wes for a while. “A friend from school,” he said, and went back to his tenderloin, entirely satisfied." }
         ] }
     ] },
-    // PROVISIONAL E4 R17 — Nana Lou's score keys to f.s5e4Tower (scored | lap | laugh). Provisional: 'scored'.
+    // E4 R17 — Nana Lou's score keys to f.s5e4Tower (scored | lap | laugh). Canon (real save): 'scored'.
     { t: 'if', cond: "f.s5e4Tower === 'scored'", then: [
       { t: 'p', text: "“And before you ask,” Piper said, when he sat on the tailgate beside her, “because you will, you asked last time: I told Nana Lou I was taking lunch to a boy on a job site. She scored it a seven. Eight if he says thank you to the window. I said you would. She said they all say they would.”" }
     ], else: [

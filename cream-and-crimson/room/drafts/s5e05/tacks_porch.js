@@ -14,6 +14,9 @@
 // The ritual, bent: "Watch." ... "On." ("Watch check." is not said; no "Good.").
 // Nine Sunday reports, May 9 - Jul 4 (count checked). What Tack has from them: Chicago, Chicago, a roof, a pie.
 // NEVER: Caroline's name; Reid's name; "Not yet."; "Watch check." verbatim; what to ask.
+// SEAM -> high_water / state_line (F1-F3): at the screen door Tack sets the terms of the next reports: "Whatever she says back, you keep.
+//   That's hers. All I want off you is did you put a sign down." So on Sun Jul 25 Wes reports only what HE did (told her what Tack said;
+//   promised to ask in Bloomington), never her reply ("In Bloomington." stays hers), and Tack's "That'll do." answers the sign.
 // Flags: s5TackTruth, s5e5Key.
 PART('tacks_porch', {
   title: "The Sign",
@@ -102,6 +105,7 @@ PART('tacks_porch', {
     { t: 'p', text: "“I ain’t got a vote. Go after it, leave it lay, that’s between you and the Lord and her. I’d eat at your weddin’ and I’d help you move. I’m tellin’ you one thing. Whichever it is, it ought to be a thing the two of you decided. Right now it’s a thing she decides and you find out.”" },
     { t: 'p', text: "“I saw it,” Wes said." },
     { t: 'p', text: "“I know you did. I watched it land.” He picked up both plates himself. “That’s what I had. It don’t go on a phone ’cause on a phone you’d have said *okay,* and I’d have had to drive up there.”" },
+    { t: 'p', text: "He stopped at the screen door with the plates, and spoke to the mesh. “Sundays don’t change. You report like always. Whatever she says back, you keep. That’s hers. All I want off you is did you put a sign down.”" },
     { t: 'card', kind: 'time', text: "10:30 PM" },
     { t: 'p', text: "They sat on after the dishes with the light off behind them. It was still eighty-five degrees. Tack talked about grade stakes for a while, and about a foreman who could not read his own topo, and Wes told him about Garland and the column cages, and neither of them went back to it. It had been said out loud on a porch. That was where Tack kept things." },
     { t: 'p', text: "A helicopter came over from the post, low, with no hurry in it, so close that the rail hummed under Wes’s hand. Tack followed it across the whole sky with his chin, the way he had watched a white car to a corner. When it was gone he did not look round." },

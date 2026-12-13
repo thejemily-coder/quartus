@@ -2,7 +2,7 @@
 // DECISIONS "S5: THE KINCAIDS ASK" + S5E04 Q4: Jim's ONE plain Kelsey question, in the truck, on the way to a dawn pour. His never having asked is part of it.
 // Jim does not say Kelsey's name ("the girl from Franklin"); Wes says it once (opt yes). Every answer true, owns it, NO Caroline (no name, no "somebody else", no fire escape), no reason offered.
 // Clear of both almost-tells: no teaching, no HISTORY, no page two; the parcel is not raised by Jim in any option (R8).
-// PROVISIONAL E4 R8 (ONE if-block): s5e4Line (exact | ask | yet). Provisional = exact. Other options written from the actual s5e04.js the_statement text
+// E4 R8 (ONE if-block): s5e4Line (exact | ask | yet). Canon (real save) = exact. Other options written from the actual s5e04.js the_statement text
 //   (ask: "It means nobody's built on it. And somebody means to."; yet: "I'm not much of one yet." / "You read it right."), not the beat sheet's paraphrase.
 // m1 s5e05m1_kelsey (yes | one | both) -> s5e5JimKelsey. fatherSon +1 fixed, guarded at cap 25. Flag s5JimKelseyAsked.
 // Sunrise Indianapolis Jul 9 ~6:24 AM EDT: dark at 5:05, grey by 5:50. Ellen does not appear. Jim asks no second question.
@@ -16,7 +16,7 @@ PART('dawn_pour', {
     { t: 'p', text: "The kitchen was dark except for the light over the stove, and there were two thermoses on the counter under it, side by side, the old green one and the steel one, both full. His father was at the back door lacing the twenty-year-old boots with one foot up on the step. He did not say good morning. He said, “Pour’s at six. They want it down before the heat,” and went out, and Wes took the thermoses and followed him." },
     { t: 'p', text: "The site truck had spent the night in the driveway because Walt had said so. It smelled of form oil and old coffee and a sun visor full of delivery tickets. His father drove. He drove the way he did everything, at exactly the limit, with both hands, and he did not turn on the radio, and Wes did not reach for it." },
     { t: 'p', text: "Carmel was asleep. The sprinklers were on along the parkway, ticking in the dark. It came to Wes somewhere around Gray Road that this was the longest the two of them had been alone in a closed space since May, and that it was going to go on being that, for twenty minutes, with nothing to look at but the road." },
-    // PROVISIONAL E4 R8 — s5e4Line (exact | ask | yet). Provisional: 'exact'. In no option does Jim raise the parcel.
+    // E4 R8 — s5e4Line (exact | ask | yet). Canon (real save): 'exact'. In no option does Jim raise the parcel.
     { t: 'if', cond: "f.s5e4Line === 'ask'", then: [
       { t: 'p', text: "Neither of them had said a word about the statement since the night in the den. Wes had asked, that night, what *held for development* meant, and had been told that nobody had built on it and somebody meant to. He had not asked again. The answer rode along on the bench seat between them like a third passenger, with its hands in its lap, and nobody spoke to it." }
     ], else: [

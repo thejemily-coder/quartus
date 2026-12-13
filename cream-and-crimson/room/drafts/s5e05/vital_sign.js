@@ -4,7 +4,7 @@
 // 72-HOUR RULE: Piper Fri Jul 16 ~11 PM -> text Sat 10:05 AM (the_top coda) -> here, 3 PM Mon (~64 h). Immy Sun Jul 18 night -> here (~17 h).
 //   Both told in person, in order, plainly; no names. Her next night is Mon Aug 2 (E6).
 // c6 s5e05c6_breath (order | count | short) -> s5e5Breath; all three tell both, in order. "Countersigned. Twice." (her ritual word, its one recurrence).
-// PROVISIONAL E4 R6 (s5HannahToldImmy: place | school | order) and R7 (s5e4Chicago: more | both | august): one if-chain each.
+// E4 R6 (s5HannahToldImmy: place | school | order; canon = order) and R7 (s5e4Chicago: more | both | august; canon = more): one if-chain each.
 // Her basis for the vital sign: Jul 12 he over-reported a Sunday gas-stop call from Speedway (one_fifty); today she asks about yesterday.
 // VERBATIM: "Speedway calls you on Sundays now. That's not a judgment. That's a vital sign."
 // No stat moves (hannah.bond at cap 25). Flag s5HannahSiteDay.
@@ -38,14 +38,14 @@ PART('vital_sign', {
         ] }
     ] },
     { t: 'p', text: "“Countersigned,” Hannah said. “Twice.” She did not grade it. She looked at him for the length of a count and kept whatever she got." },
-    // PROVISIONAL E4 R6 — the second item keys to f.s5HannahToldImmy (place | school | order). Provisional: 'place'.
+    // E4 R6 — the second item keys to f.s5HannahToldImmy (place | school | order). Canon: 'order' (Jun 28: "I was with somebody from school, not the one in Speedway"; hers: "River girl.").
     { t: 'if', cond: "f.s5HannahToldImmy === 'school'", then: [
       { t: 'p', text: "“The one you knew at school,” she said." },
       { t: 'p', text: "“Same one.”" }
     ], else: [
       { t: 'if', cond: "f.s5HannahToldImmy === 'order'", then: [
-        { t: 'p', text: "“Second on the list, last time,” she said. “Still second?”" },
-        { t: 'p', text: "“Still the order it happened.”" }
+        { t: 'p', text: "“Madison. The river. Somebody from school, not the one in Speedway.” She gave it back to him in the order he had filed it at her side door in June, every item where he had put it. “Nothing’s moved?”" },
+        { t: 'p', text: "“Nothing’s moved.”" }
       ], else: [
         { t: 'p', text: "“River girl,” she said. “Same river?”" },
         { t: 'p', text: "“Same river.”" }
@@ -59,7 +59,7 @@ PART('vital_sign', {
     { t: 'p', text: "“Six-ten. On the way down.”" },
     { t: 'p', text: "“And the Sunday before, at a gas station.” She shut the cooler lid and latched it, and looked at him over it, entirely without opinion." },
     { t: 'p', text: "“Speedway calls you on Sundays now. That’s not a judgment. That’s a vital sign.”" },
-    // PROVISIONAL E4 R7 — her one line after the vital sign keys to f.s5e4Chicago (more | both | august). Provisional: 'more'.
+    // E4 R7 — her one line after the vital sign keys to f.s5e4Chicago (more | both | august). Canon: 'more'.
     { t: 'if', cond: "f.s5e4Chicago === 'both'", then: [
       { t: 'p', text: "“And north is still both.”" }
     ], else: [

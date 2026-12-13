@@ -4,9 +4,10 @@
 // She rings early from the habit of Thursday (no piece this week). "Explain it to me as though I were a hostile editor."
 // c1 s5e05c1_decision (cleveland | player | teddy) -> s5e5Decision; no stat fx. In every option she takes the other side for sport, then
 //   the true one, verbatim: "He was entitled to go. He was not entitled to make them watch."
-// PROVISIONAL E4 R9 (s5e4Teddy: audit | name | witness): Teddy's form of address, ONE if-block. Placed at the sentence (9:28), since his line
+// E4 READ R9 (s5e4Teddy: audit | name | witness; REAL = witness): Teddy's form of address, ONE if-block. Placed at the sentence (9:28), since his line
 //   says Cleveland "has been robbed".
-// PROVISIONAL E4 R2 (s5e4Driveway: weeks | belt | thanks): the planner, ONE if-block.
+// E4 READ R2 (s5e4Driveway: weeks | belt | thanks; REAL = thanks): the planner, ONE if-block. 'thanks' answers the driveway exchange
+//   ("Thank you for coming to my house." / "Thank you for having me in it.") without re-quoting her own line.
 // Jim: "Hm." (one). Ellen folds a towel and does not look at the phone; she says nothing (ELLEN IS DONE).
 // Tennessee: Wes tells her Tack has something to say that does not go on a phone (she did not know); she does not ask what.
 // NEVER: the Bulls or any suitor list; the Cleveland owner's letter; Reid's opinion (rule four); "Not yet."; his "Caroline"; her "Wes" (rationed: none here).
@@ -44,14 +45,14 @@ PART('cold_open', {
     { t: 'p', text: "At twenty-eight past nine the man with the cards asked it, and the man in the chair said that he was going to take his talents to South Beach." },
     { t: 'p', text: "Nobody in the gymnasium made a sound. Teddy lay down. He did it slowly, flat on his back on the carpet, and brought the yardstick up along his chest in both hands, like a knight on a tomb." },
     { t: 'p', text: "“Hm,” said his father." },
-    // PROVISIONAL E4 — R9 (s5e4Teddy): Teddy's form of address at the phone. One if-block; all three options written.
+    // E4 READ R9 (s5e4Teddy): Teddy's form of address at the phone. One if-block; all three options written.
     { t: 'if', cond: "f.s5e4Teddy === 'audit'", then: [
       { t: 'p', text: "“Tell the audit lady Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Teddy === 'name'", then: [
         { t: 'p', text: "“Tell Caroline Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.” He used the name as he had used it all the weekend of the Fourth, as a thing he had been given leave to use. On the couch his mother folded a towel. Her eyes did not move." }
       ], else: [
-        { t: 'p', text: "“Tell the witness Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.”" }
+        { t: 'p', text: "“Tell the witness Cleveland has been robbed,” Teddy said, to the ceiling, “and I want it entered.” She had been the witness in that house since the third of July. She had been handed to him as a hostile one; Teddy had kept the title and let the adjective go, as a courtesy between professionals." }
       ] }
     ] },
     { t: 'p', text: "“My brother says Cleveland’s been robbed. He wants it entered.”" },
@@ -88,14 +89,14 @@ PART('cold_open', {
     { t: 'p', text: "He looked at his brother on the carpet, and at the rows of children on the set, who had still not been told that they could move." },
     { t: 'p', text: "“That’s it,” he said." },
     { t: 'p', text: "“It generally is, on the second attempt. The first is for exercise.” A page turned." },
-    // PROVISIONAL E4 — R2 (s5e4Driveway): the planner. One if-block; all three options written.
+    // E4 READ R2 (s5e4Driveway): the planner. One if-block; all three options written.
     { t: 'if', cond: "f.s5e4Driveway === 'weeks'", then: [
       { t: 'p', text: "“I have the planner open. You gave me a measurement on a driveway, and I said that I should check it. I have. It comes out at Friday the twenty-third. It is in ink, and it has held.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Driveway === 'belt'", then: [
         { t: 'p', text: "“I have the planner open. The pie arrived belted. I cannot say the same for my composure. The next entry is Friday the twenty-third, and it is in ink.”" }
       ], else: [
-        { t: 'p', text: "“I have the planner open,” she said. Then: “Friday.” She did not say which one, or what it was written in. He could hear what it was written in." }
+        { t: 'p', text: "“I have the planner open. I was thanked on a driveway on Monday for coming to a house. It appears to be my turn to have you in a city, and the page gives it as a Friday.” She did not say which Friday, or what it was written in. He could hear what it was written in." }
       ] }
     ] },
     { t: 'p', text: "“The twenty-third,” he said. “Sunday’s going to be late, though. I’m in Tennessee Saturday and Sunday. I’ll call from the road.”" },

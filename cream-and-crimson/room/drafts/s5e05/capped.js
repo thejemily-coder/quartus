@@ -5,7 +5,8 @@
 // Thu Jul 15: V the well is capped (first time no oil since April); the kitchen radio; Jim "Hm."; Teddy's question nobody can answer.
 // E. READE'S PILSEN PIECE: REFERENCED ONLY (paraphrase; an unnamed street; no building, no address, nothing of the sealed file; the one
 //   printed sentence is the second sentence from #120). THE RITUAL, THIRD TIME: he reads; "Your one note."; one note; s5ReadeRitual 3.
-// PROVISIONAL E4 R16 (s5e4Note: paragraph | word | name): her line before the note, ONE if-block: she expects a cut.
+// E4 READ R16 (s5e4Note: paragraph | word | name; REAL = word; verified vs s5e04.js: Jun 17 "rather", Jul 1 the second "gentleman"; her
+//   "I begin to suspect you of a policy." was said Jul 1 and is referred to here as said, not re-coined): her line before the note, ONE if-block: she expects a cut.
 // m7 s5e05m7_note (keep | verb | last) -> s5e5Note; no stat fx.
 // IDS thread: Pohl's six hundred on the trustees (240 on Jun 23; 310 now); one sentence read. Knowing callback (hers): "cross the street to read".
 // Ruling 18: "Sunday's out. Tuesday." / the half second / "Tuesday, then." She asks nothing. Friday week is eight days off; nobody says the number.
@@ -45,12 +46,12 @@ PART('capped', {
     { t: 'p', text: "He read. It was a street in Pilsen on a Saturday morning, and it did not say which street. A woman sold tamales out of a blue cooler at a corner, and presided there; she knew what school every child went to, and asked after grades. A man on a ladder was putting the blue back into a mural, the same blue, from the same can. Two young men in good shoes were measuring a storefront with a tape, and the whole block watched them do it without anybody turning a head." },
     { t: 'p', text: "He knew the street. He had walked down it beside her in June, in a red hat, the day after the parade. He read the second sentence exactly as she had given it to him on Tuesday, and it held up everything after it, as he had said it would. He read to the end, which was the tape measure going back into its case." },
     { t: 'p', text: "“Your one note,” said Caroline." },
-    // PROVISIONAL E4 — R16 (s5e4Note): her line before the note; she expects a cut. One if-block; all three options written.
+    // E4 READ R16 (s5e4Note): her line before the note; she expects a cut. One if-block; all three options written.
     { t: 'if', cond: "f.s5e4Note === 'paragraph'", then: [
       { t: 'p', text: "“I am ready for it. In June you had a paragraph off me, and two weeks ago a word. I have been through this one with a pencil to see what you would want next, and I have it down to three places.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Note === 'word'", then: [
-        { t: 'p', text: "“I am ready for it. You have asked me for a single word twice running. I have been through this one with a pencil to see which word you would want next, and I have it down to three.”" }
+        { t: 'p', text: "“I am ready for it. You have asked me for a single word twice running: a *rather* in June, and my second *gentleman.* I said then that I suspected you of a policy, and I have prepared against one. I have been through this with a pencil to see which word you would want next, and I have it down to three.”" }
       ], else: [
         { t: 'p', text: "“I am ready for it. In June you gave me a wish, and I sent it back, and since then you have asked for one word at a time. I have been through this one with a pencil, and I have it down to three places.”" }
       ] }

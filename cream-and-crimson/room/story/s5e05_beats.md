@@ -1,6 +1,6 @@
-# S5E05 "High Water" — BEAT SHEET (SEALED) — **PRELIMINARY**
+# S5E05 "High Water" — BEAT SHEET (SEALED) — **FINAL PATH**
 
-**Status: PRELIMINARY (pre-audit).** The player has not played S5E04. Canon is fixed through S5E03 (`save_after_s5e03.md`). This sheet is written on the **PROVISIONAL E4 PATH = the first-listed option of every S5E04 choice**, plainly, with no hedging and no either-or narration. Every place E5 leans on an E4 choice or stat is listed in **§1.5 PROVISIONAL E4 READS**; writers keep each of those in ONE paragraph or one `if` block, mark it `// PROVISIONAL E4`, and write text for EVERY option of the E4 choice, keyed on the real flag. When the real save arrives, the audit run re-reads §1.5 only.
+**Status: FINAL PATH (revised to the real S5E04 save).** The player has played S5E04; canon is `save_after_s5e04.md`. The preliminary draft was written on a provisional E4 path (first-listed options); every dependency is listed in **§1.5 E4 READS**, whose middle column now gives the REAL value. The parts keep every E4 option in one paragraph or `if` block keyed on the real flag (marked `// E4 READ`); the provisional markers are gone. The user's answers to the episode questions are in **§0.5 USER ANSWERS** and supersede anything below that disagrees.
 
 **Title check.** `season5_shape_PUBLIC.md` E5: **"High Water"**, Jul 6–25. Bible §7.5: "High Water". S5E04 end card: `Next: “High Water.”` **All three agree. PASS.**
 
@@ -24,7 +24,7 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 12. **Clarksville's splash pads cannot be dated to 2010** (U). The page says "a splash pad" in "a city park"; no park name.
 13. **The Saturday call from the graduate student** comes to the BlackBerry after the power is back (bible), so it is placed Saturday ~5:40 PM at the condo, not in Chatham.
 14. **Lincoln.** Sun Jul 18 is covered by notice filed in advance (Wes rings him at 5 PM from the road to Madison: ninety seconds). **Sun Jul 25 is the ONE missed Sunday without notice**; Lincoln leaves a voicemail. "Noted." is spent; E6's "I hear a city." is not touched.
-15. **Cap pressure.** On the provisional path caroline.bond enters at 34 of 35, hannah.bond 24 of 25, fatherSon 23 of 25. E5 pays bond +1 (35, at cap) at the candle and hannah +1 (25, at cap). E6 and E7 can pay Caroline only in trust and tension, and Hannah not at all; flagged for the E6 sheet.
+15. **Cap pressure.** On the real E4 path (same values as provisional) caroline.bond enters at 34 of 35, hannah.bond 24 of 25, fatherSon 23 of 25. E5 pays bond +1 (35, at cap) at the candle and hannah +1 (25, at cap). E6 and E7 can pay Caroline only in trust and tension, and Hannah not at all; flagged for the E6 sheet.
 16. **Time zones.** Carmel and Madison IN are Eastern (EDT). Clarksville TN and Chicago are Central (CDT). The Brickyard goes green a little after 1 PM ET = a little after noon in Chicago. Every phone stamp on the page is in the zone Wes is standing in; the sheet gives both where it matters.
 17. **Commit trailer.** The workflow text names one co-author line; this session's attribution rule names another. As in S5E04 ruling 18, this session's attribution rule governs. Reported in the hand-off.
 18. **Sun Jul 18 has no Corrections Desk call** (Wes is on the river). He says so on Thursday: "Sunday's out. Tuesday." She says "Tuesday, then," and asks nothing. That is rule four working in his direction and it costs her something the page shows only in the half second before "Tuesday".
@@ -34,7 +34,7 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 ## STANDING RULE BLOCK (every writer, every scene)
 
 - **Canon path only.** No either-or narration. Where a choice changes text, write separate `if` blocks.
-- **PROVISIONAL E4:** each §1.5 dependency lives in one paragraph or one `if` block, marked `// PROVISIONAL E4`, with text for every E4 option, keyed on the real flag.
+- **E4 READS:** each §1.5 dependency lives in one paragraph or one `if` block, keyed on the real flag, with text for every E4 option (canon path = the real column of §1.5).
 - **Sealed:** bible, beats, leads §10, the mystery solution. Sean's NAME is usable; his ROLE is sealed. The graduate student has no name, no university and no subject on the page; she is "a woman I write to."
 - **Rule four** holds both ways: Wes never asks about Reid; Caroline never asks names. Reid is not a topic by the candle. Not once.
 - **"Not yet."** appears EXACTLY ONCE in S5, in scene 19, hers, at about 4 AM. No other character says it, no narration echoes it, no title card uses it.
@@ -50,9 +50,24 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 
 ## WHAT THE PLAYER DID
 
-**REAL (through S5E03):** per `save_after_s5e03.md`. Relevant here: `s4e12Key: "keep"` (Tack's bunker key is still on Wes's bootlace with the brass key); `brandi.read: 2`.
+**REAL (through S5E04):** per `save_after_s5e04.md`. Relevant here: `s4e12Key: "keep"` (Tack's bunker key is still on Wes's bootlace with the brass key); `brandi.read: 2`.
 
-**PROVISIONAL (S5E04, first option of each choice):** `s5e4Note` paragraph · `s5HannahDoor14` order · `s5e4After` ask · `s5e4Tower` scored · `s5e4Toast` eight · `s5TackDateSet` there · `s5e4Drawer` open · `s5EllenDryLine` maam · `s5Wallpaper` hamilton · `s5e4Chicago` more · `s5e4Number` his · `s5SullyOneThirty` number · `s5ReidLineText` calls · `s5e4Card` box · `s5e4Lobby` side · `s5e4Window` phone · `s5e4Fourth` argue · `s5HannahToldImmy` place · `s5e4Line` exact · `s5e4Sugar` kind · `s5e4April` whole · `s5e4Teddy` audit · `s5e4Finale` still · `s5e4Looks` know · `s5e4Mail` drop · `s5e4Driveway` weeks · `s5DaniFourth` dime.
+**REAL S5E04 path:** `s5e4Note` word · `s5HannahDoor14` order · `s5e4After` ask · `s5e4Tower` scored · `s5e4Toast` sit · `s5TackDateSet` there · `s5e4Drawer` open · `s5EllenDryLine` looked · `s5Wallpaper` porch · `s5e4Chicago` more · `s5e4Number` his · `s5SullyOneThirty` forklift · `s5ReidLineText` christmas · `s5e4Card` iou · `s5e4Lobby` abstain · `s5e4Window` phone · `s5e4Fourth` other · `s5HannahToldImmy` order · `s5e4Line` exact · `s5e4Sugar` kind · `s5e4April` whole · `s5e4Teddy` witness · `s5e4Finale` caroline · `s5e4Looks` know · `s5e4Mail` walk · `s5e4Driveway` thanks · `s5DaniFourth` pie. Stats at end of E4: calls.count 116; caroline bond 34 / trust 31 / tension 32 / jealous 24; wes.want 22; nora.trust 20; fatherSon 23; hannah.bond 24; piper.spark 13 / closer 4; immy.spark 3; dani.bond 16; sully.bond 25; lincoln 25; tack 24; isaiah 18; reid.radar 8; whitney.interest 14.
+
+## §0.5 USER ANSWERS (DECISIONS "S5E05 QUESTIONS" + "S5E05 AUDIT-RUN QUESTIONS"; non-negotiable; later entries win)
+
+- **Q1** Tack's hard truth (sc 4), as drafted: "A man who don't ask ain't patient. He's just lettin' her carry it by herself and callin' it manners."
+- **Q2** Jim (sc 2), as drafted: "Did you do wrong by her?" Wes owns it; "You don't get to fix it. You get to not do it twice."
+- **Q3** Jim sees the July bill Sat Jul 24, alone in the front hall (sc 21): "Hm." As drafted.
+- **Q4** Nora's boy at the pool is the film-counter boy, unnamed (sc 7). As drafted.
+- **Q5 + F1 + F2 (CHANGED)** sc 20, ~3 AM, palm on chest: Wes SAYS Tack's sentence instead of swallowing it; acknowledges their rules about asking; a pause; promises he will not ask any of it this summer, he WILL ask in Bloomington, she never has to answer, she has the option of not carrying it alone. No question is asked; rules hold; Reid unnamed by both. Her whole reply: **"In Bloomington."** (as a date in the planner, in ink). Then the shaking ("It is not the cold"), then the near kiss.
+- **F4 (CHANGED)** at the near kiss, noses touching, Wes says "Caroline." once; her "Not yet." answers it (S5's one). No kiss. Her line "You said my name on a roof. I have been deciding what to do with it." stands. His spoken "Caroline" this summer, her count: two (roof Jul 4; flat Jul 24 ~4 AM). Nowhere else in Chicago; the state_line 'name' option is uncounted.
+- **F3 (CHANGED)** sc 25, Tack's Sunday call: Wes reports he told her what Tack said and promised to ask in Bloomington. Tack: **"That'll do."** and hangs up. "You will." is cut. Her reply he keeps (tacks_porch screen-door terms: "Whatever she says back, you keep. That's hers.").
+- **Q6** Immy night 2 ends unsaid; he drives off at four (sc 14). As drafted.
+- **Q7** Sunday couch: "You laughed," asks nothing, feet stay (sc 24). As drafted.
+- **Q8** The kerb: no hug; her palm on his chest through the car window (sc 24). As drafted.
+- **LEDGER:** Wes has PROMISED to ask in Bloomington; Caroline holds it; Tack knows the promise (not her reply). Nobody else knows. Flag `s5PromiseBloomington`.
+
 
 ---
 
@@ -60,13 +75,13 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 
 `CC.registerEpisode({ id: "s5e05", season: 5, episode: 5, title: "High Water", dates: "July 6 – July 25, 2010" ... })`
 
-**PREVIOUSLY (PROVISIONAL: E4 lines assume the first option of each E4 choice; spoiler-free; 8 lines):**
-1. In June she filed a second piece under a name that is not hers, and he gave it his one note.
+**PREVIOUSLY (REAL E4 path; spoiler-free; 8 lines; the header file's wording, corrected against s5e04.js, governs):**
+1. On Thursdays she reads him a piece under a name that is not hers. His one note on the first: lose "rather" in the last line. The word stays.
 2. Teddy turned twelve and lost a zoning appeal. He has a yardstick and a countdown.
 3. Ellen asked how long. He told her since the fire escape. She has said all she is going to say.
 4. Jim read a line about a parcel in Monroe County exactly as printed, and asked his son nothing.
-5. Caroline came to Carmel for the Fourth, met the audit, and watched the finale from the roof with her head on his chest.
-6. In the driveway he said, "Three weeks." She called it a measurement and wrote it in ink.
+5. Caroline came to Carmel for the Fourth and became Teddy's hostile witness. On the roof, when the finale started, he said her name.
+6. In the driveway: "Thank you for coming to my house." "Thank you for having me in it."
 7. A length of tie-wire from the site has gone through the band of a small gold watch in Lake Forest.
 8. Tack set a date in Tennessee: "I got a thing to say to you, Catcher, and it don't go on a phone."
 
@@ -76,28 +91,28 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 
 **S5 caps:** caroline bond/trust/tension 35; caroline.jealous 30; lincoln/tack/sully bond and wes.exposure 30; piper.spark 20; piper.closer and immy.spark 10; wes.want −25..+25; wes.belief −10..+10; reid.radar 9 (HELD at 8 in E5); all others 25.
 
-| Stat | Assumed in (prov. E4 max) | E5 delta | Out (max) | Where |
+| Stat | In (real E4) | E5 delta | Out (max) | Where |
 |---|---|---|---|---|
 | calls.count | 116 | +7 | **123** | #117 Tue Jul 6 (recalled, one clause) · #118 Thu Jul 8 (sc 1) · #119 Sun Jul 11 (sc 5) · #120 Tue Jul 13 · #121 Thu Jul 15 (sc 9) · #122 Tue Jul 20 · #123 Thu Jul 22 (sc 17) |
 | caroline.bond | 34 | +1 | 35 (cap) | sc 20 (the candle) |
-| caroline.trust | 31 (32 on `s5e4Mail` point) | +2 | 33 (34) | sc 20 (+1); sc 23 the landing (+1, he asks nothing) |
+| caroline.trust | 31 | +2 | 33 | sc 20 (+1); sc 23 the landing (+1, he asks nothing) |
 | caroline.tension | 32 | +2 | 34 | sc 19 the walk (+1); sc 20 (+1) |
 | caroline.jealous | 24 | +1 | 25 | sc 24 (she wakes to his laugh) |
 | wes.want | 22 | +1 | 23 | sc 20 |
 | hannah.bond | 24 | +1 | 25 (cap) | sc 6 |
 | piper.spark / closer | 13 / 4 | +2 / +1 | 15 / 5 | sc 10 |
-| immy.spark | 4 (3 unless `s5e4Fourth` argue) | +1, +1 on m10 *hold* | 6 (5) | sc 14 |
+| immy.spark | 3 | +1, +1 on m10 *hold* | 5 | sc 14 |
 | tack.bond | 24 | +2 | 26 | sc 3 (+1), sc 4 (+1) |
 | fatherSon | 23 | +1 | 24 | sc 2 |
 | nora.trust | 20 | +1 | 21 | sc 7 (he drives) |
-| sully.bond | 25 (24 on weekend) | +1 | 26 | sc 6 (m4, any option) |
+| sully.bond | 25 | +1 | 26 | sc 6 (m4, any option) |
 | lincoln.bond | 25 | +1 on m13 *now* | 26 | sc 25 |
 | ruthann.bond | 22 | +1 | 23 | sc 12 |
 | reid.radar | 8 | 0 | 8 | held; Reid is in Ontario |
 | wes.exposure | 21 | 0 | 21 | Piper at the site is seen by the crew only; Walt reports nothing |
 | isaiah, dani, whitney, colin, teo, owen | as in | 0 | as in | lines only |
 
-**Counters (narrative; continuity editor logs):** touches 32 → **39** (T33 her hand on his wrist when the set starts; T34 hands locked for the whole walk, counted once; T35 his arm round her; T36 her hand flat inside his shirt over his heart; T37 noses touching; T38 her feet against his thigh on the couch, Sunday; T39 her palm on his chest through the car window). Hugs stay **3**. Late walks 4 → **5** (the storm walk). Her "Wes" in S5: ≤ 8 more (the 3 AM line and the E6 ask need the name to stay rare). His "Caroline" in S5: exactly **one** in E5, at 3 AM (5 → 6; 6 → 7 if `s5e4Finale` caroline). `s5Visits` 2 → 3. `s5ReadeRitual` 2 → 3.
+**Counters (narrative; continuity editor logs):** touches 32 → **39** (T33 her hand on his wrist when the set starts; T34 hands locked for the whole walk, counted once; T35 his arm round her; T36 her hand flat inside his shirt over his heart; T37 noses touching; T38 her feet against his thigh on the couch, Sunday; T39 her palm on his chest through the car window). Hugs stay **3**. Late walks 4 → **5** (the storm walk). Her "Wes" in S5: ≤ 8 more (the 3 AM line and the E6 ask need the name to stay rare). His "Caroline" in E5: exactly **one**, at ~4 AM, noses touching, answered by "Not yet." (F4); none at 3 AM; the state_line 'name' option is uncounted. Her count of his spoken ones this summer: two (roof, flat). `s5Visits` 2 → 3 (the file sets `s5Visit3`). `s5ReadeRitual` 2 → 3.
 
 ---
 
@@ -106,39 +121,39 @@ Episode window: **Tue Jul 6 – Sun Jul 25, 2010**; road stinger **Mon Jul 26, 6
 - Visit #3 keeps bible §4.1A row 3 to the letter: the flood walk with hands locked; the same bed, clothed; **3 AM: "I'm not asleep, and I'm not going to be, and it isn't the storm."**; she is shaking and it is not the cold; **4 AM: noses touching, and "Not yet."** (hers); his smile, then hers.
 - The user's Tack (Q15) is calls plus ONE visit. This is the visit. The hard truth is about Caroline, in his idiom, and never uses her name.
 - Jim's Kelsey question is E5, in the truck, on the way to a dawn pour (S5E04 answers). His never having asked is part of the question. It is clear of both almost-tells (E4's parcel line is behind it; E7's curb is ahead of it).
-- Ellen is done. Jim finds the July bill by himself (assumed E5; §13 Q3). They never compare notes.
+- Ellen is done. Jim finds the July bill by himself (E5; §0.5 Q3). They never compare notes.
 - `s4e12Key: keep` is REAL canon: the bunker key is on Wes's bootlace. Major 4 is written for *keep* only.
 - Nora is allied with Caroline by behaviour only (S5E04 audit-run). She says nothing. She does things.
 - The tie-wire is worn. It is in the room by the candle, on the watch, on the nightstand, and nobody explains it.
 
 ---
 
-## §1.5 PROVISIONAL E4 READS (re-read this table when the real E4 save lands)
+## §1.5 E4 READS (FINAL: middle column = the REAL value from save_after_s5e04.md)
 
-Each row: ONE paragraph or `if` block, marked `// PROVISIONAL E4`, text for every option.
+Each row: ONE paragraph or `if` block keyed on the real flag, text for every option. The canon path reads the middle column. The last column is the preliminary plan; on the real rows the revisers rewrote against s5e04.js's actual wording (R2 *thanks*, R5 *other*, R6 *order*, R9 *witness*, R10 *iou*/*abstain*, R11 *forklift*, R12 *christmas*, R14 *porch*, R16 *word*, R19 *pie*), and the parts govern.
 
-| # | E4 flag / stat | Provisional | E5 scene · beat | Under the other options |
+| # | E4 flag / stat | REAL (canon) | E5 scene · beat | Under the other options |
 |---|---|---|---|---|
 | R1 | `s5TackDateSet` | *there* ("I'll be there.") | sc 3 · b1 Tack's first line at the truck | *there*: "Said you'd be here. You're here. That's two for two, Catcher." · *phone*: "You asked what don't go on a phone. Tonight. Porch. Not before." · *kaylee*: "She's been askin' is the dozer man comin'. I said he asked after you first." |
-| R2 | `s5e4Driveway` | *weeks* | sc 1 · b5 (#118) and sc 17 · b2 (#123) | *weeks*: she reads the measurement back from the planner, "in ink, and it has held" · *belt*: "The pie arrived belted. I cannot say the same for my composure." · *thanks*: she quotes nothing; she says "Friday" and he hears the ink |
-| R3 | `s5e4Finale` | *still* (said nothing, hand where it was) | sc 20 · b4 (her hand goes inside his shirt) | *still*: "You kept your hand where it was, on the roof. I am returning the courtesy." · *caroline*: "You said my name on a roof. I have been deciding what to do with it." (his S5 "Caroline" count enters at 6) · *rule*: "You quoted a rule at me on a roof. I am going to break a smaller one." |
-| R4 | `s5e4Mail` | *drop* | stat only (trust 31) + sc 11 · b2 (frame 31) | *drop* / *walk*: frame 31 shows her alone at the blue box, back to the lens · *point*: trust enters 32; frame 31 shows her at the box and, at the edge, a hand pointing that is his. Writers verify against the `main_street` text of s5e04.js before drafting |
-| R5 | `s5e4Fourth` + immy.spark | *argue* (4) | sc 14 · b2 (Immy's opening shot) | *argue*: "You argued the Regatta with me by text on a national holiday. I took that as an RSVP." · *company*: "You said you had company. I assumed she was on time." · *other*: "You sent me a roundabout. I've been deciding if that was a joke." (spark enters 3; out max 5) |
-| R6 | `s5HannahToldImmy` | *place* | sc 15 · b3 (the second item) | *place*: she already has Madison and the Ohio: "River girl. Same river?" · *school*: "The one you knew at school." · *order*: "Second on the list, last time. Still second?" |
+| R2 | `s5e4Driveway` | *thanks* ("Thank you for coming to my house.") | sc 1 · b5 (#118) and sc 17 · b2 (#123) | *weeks*: she reads the measurement back from the planner, "in ink, and it has held" · *belt*: "The pie arrived belted. I cannot say the same for my composure." · *thanks*: she quotes nothing; she says "Friday" and he hears the ink |
+| R3 | `s5e4Finale` | *caroline* (he said her name on the roof) | sc 20 · b4 (her hand goes inside his shirt) | *still*: "You kept your hand where it was, on the roof. I am returning the courtesy." · *caroline*: "You said my name on a roof. I have been deciding what to do with it." (his S5 "Caroline" count enters at 6) · *rule*: "You quoted a rule at me on a roof. I am going to break a smaller one." |
+| R4 | `s5e4Mail` | *walk* (offered to walk her; she went herself; trust 31) | stat only (trust 31) + sc 11 · b2 (frame 31) | *drop* / *walk*: frame 31 shows her alone at the blue box, back to the lens · *point*: trust enters 32; frame 31 shows her at the box and, at the edge, a hand pointing that is his. Writers verify against the `main_street` text of s5e04.js before drafting |
+| R5 | `s5e4Fourth` + immy.spark | *other* ("Ask me for a weekend that isn't that one."; spark 3) | sc 14 · b2 (Immy's opening shot) | *argue*: "You argued the Regatta with me by text on a national holiday. I took that as an RSVP." · *company*: "You said you had company. I assumed she was on time." · *other*: "You sent me a roundabout. I've been deciding if that was a joke." (spark enters 3; out max 5) |
+| R6 | `s5HannahToldImmy` | *order* | sc 15 · b3 (the second item) | *place*: she already has Madison and the Ohio: "River girl. Same river?" · *school*: "The one you knew at school." · *order*: "Second on the list, last time. Still second?" |
 | R7 | `s5e4Chicago` | *more* | sc 15 · b5 (after the vital sign line) | *more*: "And north is still more. I can see you carrying it." · *both*: "And north is still both." · *august*: "And you still don't know till August." One line, then she closes the cooler |
 | R8 | `s5e4Line` | *exact* | sc 2 · b2 (the air in the truck before Jim speaks) | *exact*: neither has mentioned the reading since; the parcel sits in the cab like a third passenger and is not addressed · *ask*: Wes asked once and got "It's held for you"; he does not ask twice · *yet*: Jim said "Not this summer"; Wes lets the summer run. **In no option does Jim raise the parcel in E5** |
-| R9 | `s5e4Teddy` | *audit* | sc 1 · b3 (Teddy, at the phone) | *audit*: "Tell the audit lady Cleveland has been robbed and I want it entered." · *name*: "Tell Caroline..." (Teddy uses the name; Ellen's eyes do not move) · *witness*: "Tell the witness..." |
-| R10 | `s5e4Card` / `s5e4Lobby` | *box* / *side* | sc 16 · b3 (Teddy's countdown) | *box*: the countdown is ruled like the box score, DAYS TO MOVE-OUT in a column · *results*: "RESULTS PENDING: 32 DAYS" · *side* / *abstain* / *parents*: whether Teddy lists Wes as "counsel", "witness" or "hostile witness" |
-| R11 | `s5SullyOneThirty` + sully.bond | *number* (25) | sc 6 · b1 (the 150 text) | *number*: *150.* then the truck · *forklift*: *150. forklift and a whole truck. by myself. carmel.* · *weekend*: bond enters 24; *150. u missed 140 but ok* |
-| R12 | `s5ReidLineText` | *calls* | sc 10 · b1 (Reid's bumper text) | *calls*: *jobs caved lol* / *free bumpers. yours still make calls grandpa* · *christmas*: *jobs caved lol* / *christmas came early. u cracked yet* · *rebar*: *jobs caved lol* / *rebar boy* . Wes's reply is one word in every version |
+| R9 | `s5e4Teddy` | *witness* ("Counsel, your hostile witness.") | sc 1 · b3 (Teddy, at the phone) | *audit*: "Tell the audit lady Cleveland has been robbed and I want it entered." · *name*: "Tell Caroline..." (Teddy uses the name; Ellen's eyes do not move) · *witness*: "Tell the witness..." |
+| R10 | `s5e4Card` / `s5e4Lobby` | *iou* / *abstain* | sc 16 · b3 (Teddy's countdown) | *box*: the countdown is ruled like the box score, DAYS TO MOVE-OUT in a column · *results*: "RESULTS PENDING: 32 DAYS" · *side* / *abstain* / *parents*: whether Teddy lists Wes as "counsel", "witness" or "hostile witness" |
+| R11 | `s5SullyOneThirty` + sully.bond | *forklift* (25) | sc 6 · b1 (the 150 text) | *number*: *150.* then the truck · *forklift*: *150. forklift and a whole truck. by myself. carmel.* · *weekend*: bond enters 24; *150. u missed 140 but ok* |
+| R12 | `s5ReidLineText` | *christmas* | sc 10 · b1 (Reid's bumper text) | *calls*: *jobs caved lol* / *free bumpers. yours still make calls grandpa* · *christmas*: *jobs caved lol* / *christmas came early. u cracked yet* · *rebar*: *jobs caved lol* / *rebar boy* . Wes's reply is one word in every version |
 | R13 | `s5e4Drawer` | *open* | sc 25 · b3 (Lincoln's voicemail, the last clause) | *open*: "The drawer you opened remains open. I am told that is how drawers work." · *phone*: "...the matter you declined to discuss by telephone is being discussed, by telephone, with your voicemail." · *cup*: he mentions the coffee cup |
-| R14 | `s5Wallpaper` | *hamilton* | sc 20 · b2 (he lights the stairs with the phone; she sees the lock screen) | *hamilton*: the watch on the kitchen sill; "You carry it twice." · *hole*: the site at sunrise; "That is a hole." "It's going to be a clinic." · *porch*: the porch; she looks and says nothing and that is the read · *default*: the water drops; "It came like that," he says; "Appropriate," she says |
+| R14 | `s5Wallpaper` | *porch* | sc 20 · b2 (he lights the stairs with the phone; she sees the lock screen) | *hamilton*: the watch on the kitchen sill; "You carry it twice." · *hole*: the site at sunrise; "That is a hole." "It's going to be a clinic." · *porch*: the porch; she looks and says nothing and that is the read · *default*: the water drops; "It came like that," he says; "Appropriate," she says |
 | R15 | `s5e4Looks` | *know* | sc 7 · b4 (after "Drive.") | *know*: he owes her one; he drives and asks nothing and she knows why · *bad*: "Is it that bad?" comes back at him, from her, about his face · *nothing*: nobody owes anybody; the silence is even |
-| R16 | `s5e4Note` | *paragraph* | sc 9 · b3 (his one note on the Pilsen piece) | *paragraph*: she expects a cut and he gives her a keep · other options: writers mirror the register of the E4 note; `s5ReadeRitual` → 3 in all |
+| R16 | `s5e4Note` | *word* (lose "rather") | sc 9 · b3 (his one note on the Pilsen piece) | *paragraph*: she expects a cut and he gives her a keep · other options: writers mirror the register of the E4 note; `s5ReadeRitual` → 3 in all |
 | R17 | `s5e4Tower` | *scored* | sc 8 · b3 (Nana Lou's score for the lunch) | *scored*: Piper reports Nana Lou's score for "a boy on a job site" before he asks · others: he asks first |
 | R18 | `s5e4Number` / `s5e4After` | *his* / *ask* | sc 6 · b4 (the morning number) | writers read the ledger for the numbers already given; the half-second story is not re-told in any option |
-| R19 | `s5DaniFourth` + dani.bond | *dime* (15) | sc 13 (Dani's side of the cutaway is Wes-free in all options) and sc 16 · b4 (her one text) | *dime*: *3 quarters* · *pie*: bond 16; *still thinking about that pie* · *k*: *k.* Wes is never a topic in the cutaway under any option |
-| R20 | `s5e4April`, `s5EllenDryLine`, `s5e4Sugar`, `s5e4Toast`, `s5HannahDoor14`, `s5e4Window` | first options | **no E5 read by design** | Ellen is silent; Whitney is absent (owed E7); Reggie is absent; listed so the audit can confirm nothing leans on them |
+| R19 | `s5DaniFourth` + dani.bond | *pie* (16) | sc 13 (Dani's side of the cutaway is Wes-free in all options) and sc 16 · b4 (her one text) | *dime*: *3 quarters* · *pie*: bond 16; *still thinking about that pie* · *k*: *k.* Wes is never a topic in the cutaway under any option |
+| R20 | `s5e4April`, `s5EllenDryLine`, `s5e4Sugar`, `s5e4Toast`, `s5HannahDoor14`, `s5e4Window` | whole / looked / kind / sit / order / phone | **no E5 read by design** | Ellen is silent; Whitney is absent (owed E7); Reggie is absent; listed so the audit can confirm nothing leans on them |
 
 ---
 
@@ -198,9 +213,9 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Thu Jul 8, 9:00–10:20 PM EDT. The Kincaid den; the Bold in Lake Forest.**
 1. One clause of recall: Tuesday's call (#117) was the pie's arrival and her report on it, entered. `calls.count` 117.
 2. The Kincaid TV: ESPN, a boys' and girls' club in Greenwich, Connecticut (V), a man in a director's chair. Teddy on the floor with the yardstick across his knees, for Cleveland on the principle that somebody has to be. Jim in his chair: "Hm." (one). Ellen folds a towel and does not look at Wes's phone when it lights at 9:20.
-3. She rings early, from the habit of Thursday, though there is no piece this week. `calls.count` 118. She has never cared about LeBron James. "Explain it to me as though I were a hostile editor." He does. `// PROVISIONAL E4` R9: Teddy, at the phone.
+3. She rings early, from the habit of Thursday, though there is no piece this week. `calls.count` 118. She has never cared about LeBron James. "Explain it to me as though I were a hostile editor." He does. `// E4 READ` R9: Teddy, at the phone.
 4. 9:28 PM (V): the sentence. Teddy lies down flat. **c1** (whose side). In every option she takes the other side for sport and then gives the true one: "He was entitled to go. He was not entitled to make them watch."
-5. `// PROVISIONAL E4` R2: the planner. Then the diary: he is in Tennessee Saturday and Sunday ("Mr. Tackett has something to say that does not go on a phone." "Then it is something he has thought about. Listen with your hat off."). She does not ask what. Sunday's call will be late and from the road.
+5. `// E4 READ` R2: the planner. Then the diary: he is in Tennessee Saturday and Sunday ("Mr. Tackett has something to say that does not go on a phone." "Then it is something he has thought about. Listen with your hat off."). She does not ask what. Sunday's call will be late and from the road.
 6. Out on Teddy, to the ceiling: "I want it entered."
 - **SPENT here:** nothing. **NEVER:** the Bulls or any suitor list (unverified); the Cleveland owner's letter; Reid's opinion of it (rule four).
 - **Flags:** `s5e5Decision`; calls 118.
@@ -208,7 +223,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 ### 2. `dawn_pour` — cap 1,300
 **Fri Jul 9, 5:05–5:50 AM EDT. The site truck, Carmel to Noblesville. A pour at first light to beat the heat.**
 1. Dark kitchen; two thermoses; Jim in the twenty-year-old boots. He drives. The radio is off. This is the longest the two of them have been alone since May.
-2. `// PROVISIONAL E4` R8: the parcel rides along and is not addressed.
+2. `// E4 READ` R8: the parcel rides along and is not addressed.
 3. Past the 146th Street light, Jim, eyes on the road: he has not asked about the girl from the winter. Not in March, not in April, not when she stopped coming up in Ellen's sentences. "I haven't asked. That was a choice. I'm not sure it was the right one. I'm asking now." Then the ONE question: **"Did you do wrong by her?"** Kelsey's name is not said by Jim; Wes may say it once.
 4. **m1.** Every answer is true, owns it, and contains no Caroline: not her name, not "somebody else", not "the fire escape". Wes does not offer a reason, because the reason is a person.
 5. Jim's whole reply, in every option, after a quarter mile: "All right." Then: "You don't get to fix it. You get to not do it twice." Then the turn signal. He does not ask a second question. He does not ask about anyone now. fatherSon +1.
@@ -218,7 +233,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 
 ### 3. `clarksville` — cap 2,100
 **Sat Jul 10. Leaves Carmel 4:40 AM EDT; Clarksville, Tennessee by 8:30 AM CDT. The dead middle of summer.**
-1. The drive in six lines: I-65, Louisville before the heat, the Tennessee line. Band of Horses, "Laredo" (named once; no lyric). Tack's apartment complex off the Fort Campbell road; Tack on the bottom step with a coffee. `// PROVISIONAL E4` R1. "Report." "Four hours forty." "You stopped." "Once."
+1. The drive in six lines: I-65, Louisville before the heat, the Tennessee line. Band of Horses, "Laredo" (named once; no lyric). Tack's apartment complex off the Fort Campbell road; Tack on the bottom step with a coffee. `// E4 READ` R1. "Report." "Four hours forty." "You stopped." "Once."
 2. Brandi drops Kaylee at nine on her way to work: seen only as a car at the kerb and a hand out the window; everything about her is **as Tack tells it** later, fair and tired ("She's raisin' her right. She's just doin' it tired. I'd be tired of me too."). `brandi.read` is not moved.
 3. Kaylee, four, inspecting him: "Are you the dozer man?" (her card: DADDY AND THE DOZER). **c2**. She accepts tribute.
 4. The splash pad (a city park; unnamed). Tack on the bench in the Kentucky hat, counting her laps of the fountain out loud like pitches. **m2.**
@@ -257,10 +272,10 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 
 ### 6. `one_fifty` — TIER-1 (Hannah, night 4) — heat 4 — cap 1,300
 **Mon Jul 12. 5:15 AM (Sully's text); 9:40 PM – morning (Hannah's).**
-1. `// PROVISIONAL E4` R11: *150.* and the truck he unloaded alone; the foreman signed without checking. **m4.** sully.bond +1.
+1. `// E4 READ` R11: *150.* and the truck he unloaded alone; the foreman signed without checking. **m4.** sully.bond +1.
 2. Hannah, off nights at last, door open before he knocks. **There is nothing new to tell**, and he says so first, because the rule is that he says: nobody since the last Monday he reported. "Then we're current." She finds the sunburn at his collar with two fingers. "Tennessee?" He tells her Kaylee and the splash pad in three sentences. She likes the dozer.
 3. The night: short, unglamorous, kind; heat 4; she is tired from the turn-round and says so, and it is good anyway. One specific: she falls asleep first for once, mid-sentence, and he finishes the sentence for her to the ceiling.
-4. Morning: `// PROVISIONAL E4` R18 (the number). The card *me: 6.* is still in the mirror frame; he looks; she says nothing new about it ("Ask me in August" already said).
+4. Morning: `// E4 READ` R18 (the number). The card *me: 6.* is still in the mirror frame; he looks; she says nothing new about it ("Ask me in August" already said).
 5. At the door she says Monday next she is on a double; the Monday after, she'll bring the cooler out to the site. hannah.bond +1 (cap 25).
 - **NEVER:** Tack's truth told to Hannah; Caroline's name; "Lift with your legs."
 - **Flags:** `s5HannahNights` 4; `s5e5Sully`.
@@ -270,7 +285,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 1. He is early. Through the chain-link: Nora in the lifeguard-less shallow end's shade with the D40 in a towel, and a boy on the outside of the fence in a cardigan in July, a light meter on a cord round his neck, ink on two fingers, holding the meter up to the water.
 2. The boy says something. Wes cannot hear it. Nora laughs: the real one, head back, the one the family gets twice a year.
 3. She sees the Accord. She comes out through the turnstile at a walk that is trying not to be a run, gets in, puts the camera in her lap. **"Drive."** **m5.** He drives. nora.trust +1.
-4. `// PROVISIONAL E4` R15. Two lights later she says, to the dash: "It's the guy with the light meter. That's all you get." It is what he already had. He says, "Okay." She turns the radio up herself (Old Spice man on a morning-show replay, one clause; V Jul 13–14).
+4. `// E4 READ` R15. Two lights later she says, to the dash: "It's the guy with the light meter. That's all you get." It is what he already had. He says, "Okay." She turns the radio up herself (Old Spice man on a morning-show replay, one clause; V Jul 13–14).
 5. At the house she takes the hall pad and, without a word, re-writes the 847 number that has faded on the corkboard by the phone, and boxes it in purple pen. She does not say whose it is. That is the alliance.
 - **NEVER:** "Eli"; a lifeguard; Nora asked his name; Nora sexualised or teased about it; Ellen commenting on the purple box.
 - **Flags:** `s5e5Drive`.
@@ -279,7 +294,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Wed Jul 14, 11:50 AM. The Noblesville site. Jim is in surgery (Wednesdays).**
 1. A car at the gate that is not a supplier's. Piper in sunglasses with four diner bags and a drinks carrier in her teeth. "Which one of you is in charge of a man they call Lambda?" Beto: "We got a Doc." "Same guy. Different booth."
 2. She feeds the crew: tenderloins the size of the bags. Garland proposes. Chuy asks if she has a sister. **m6.**
-3. `// PROVISIONAL E4` R17 (Nana Lou's score).
+3. `// E4 READ` R17 (Nana Lou's score).
 4. Walt comes out of the trailer, takes in the car, the girl, the hard hat she has put on backwards, and says "Son." to nobody, and goes back in. He does not write it down.
 5. Two minutes at her car door: Friday, the Georgetown 14, the nine-forty; "I need a civilian to tell me what happened in it." She raps his hard hat twice with a knuckle. No kiss on a job site. "Track's open, Lambda."
 - **NEVER:** Jim on site; a kiss; her surname; the crew learning anything about Chicago; wes.exposure moving.
@@ -289,7 +304,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Tue Jul 13, 11:50 PM (#120; max 300 words) and Thu Jul 15, 9:55 PM (#121).**
 1. **#120.** `calls.count` 120. Small: her internship's supply closet; his pour cured without a crack. She has re-read her Pilsen draft and hates the second sentence. He tells her that is the one doing the work.
 2. **Thu Jul 15.** The well is capped (V; first time no oil since April; the kitchen radio; Jim: "Hm."; Teddy asks how you cap a hole in an ocean and nobody at the table can tell him).
-3. The Weekly's site at 9:40: **E. Reade's Pilsen piece** (referenced, max four lines of paraphrase; no building address; nothing that touches the sealed file). **#121**, `calls.count` 121. "Your one note." `// PROVISIONAL E4` R16. **m7.** `s5ReadeRitual` 3.
+3. The Weekly's site at 9:40: **E. Reade's Pilsen piece** (referenced, max four lines of paraphrase; no building address; nothing that touches the sealed file). **#121**, `calls.count` 121. "Your one note." `// E4 READ` R16. **m7.** `s5ReadeRitual` 3.
 4. IDS thread: Pohl has sent her a word count for a fall beat memo (240 was the last; this is the next); she reads him one sentence of it. Fifth Paper: not here; it is the candle's.
 5. He files Sunday: "Sunday's out. Tuesday." The half second. "Tuesday, then." (ruling 18). Next Friday is eight days off; neither says the number.
 - **NEVER:** where he will be Sunday; the piece's sealed interest; "three weeks" re-quoted outside R2.
@@ -297,7 +312,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 
 ### 10. `the_top` — TIER-1 (Piper, night 4) — heat 5 [X] — cap 3,000 (Saturday coda max 200)
 **Fri Jul 16. 2:10 PM (Reid's text); 9:40 PM show at the Georgetown 14; Speedway after. Mick is in Toronto (V: race Sun Jul 18).**
-1. `// PROVISIONAL E4` R12: Reid, 2:10 PM: *jobs caved lol* (the free bumper; V the same day). Wes replies one word. That is all Reid is in this episode.
+1. `// E4 READ` R12: Reid, 2:10 PM: *jobs caved lol* (the free bumper; V the same day). Wes replies one word. That is all Reid is in this episode.
 2. The theater: a full house on opening night (V release Jul 16). She has the aisle "for the exit, it's a booth thing". The score is in the seats and the floor (Zimmer; heard only here; no cue named).
 3. The cut to black. The whole house groans. In the lot, on the hood of her car: **c5.** She argues the other side of whatever he picks, in the booth voice, with laps.
 4. The Brickyard: "The twenty-fifth. Nana Lou's got four seats." "I'm north that weekend." "I know where north is, Lambda. Doug'll send you the laps." She does not ask. She means the okay.
@@ -312,7 +327,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 ### 11. `this_one` — cap 800
 **Sat Jul 17, 1:30 PM. Merriman's, the darkroom table. Nora is on the counter out front.**
 1. Wes has brought her lunch. Dale waves him through to wait. On the table under the safelight switch: a contact sheet, D40 frames printed small, and one frame ringed in red grease pencil. In Dale's hand in the margin: ***this one. why?***
-2. `// PROVISIONAL E4` R4: frame 31. A blue mailbox on Main Street; a woman's back; a hand at the slot. Wes knows the back. He does not know what was posted and the sheet does not tell him. [S: the plant is the frame; no meaning reaches Wes.]
+2. `// E4 READ` R4: frame 31. A blue mailbox on Main Street; a woman's back; a hand at the slot. Wes knows the back. He does not know what was posted and the sheet does not tell him. [S: the plant is the frame; no meaning reaches Wes.]
 3. He looks at it for as long as it takes Dale to say, from the door, "She shot thirty-six. That's the only one where nobody's posing."
 4. **m8.** On *ask*, Nora, later, at the register: "I know why. I'm not writing it on his sheet." On *leave*, she finds the loupe moved a quarter inch and says nothing, and he knows she knows.
 5. Out front the counter boy is not on shift. His light meter is on its hook behind the register with a name on masking tape, turned to the wall.
@@ -341,7 +356,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 ### 14. `madison` — TIER-1 (Immy, night 2) — heat 5 [X] — cap 2,700
 **Sun Jul 18. Leaves Carmel 4:50 PM; Madison, Indiana by 6:45 PM EDT; the river after dark; he drives back at 4:00 AM.**
 1. The road south, two calls from the Accord: **5:00 PM Lincoln** (notice filed in advance, ninety seconds: "An absence with notice is merely a rescheduling. Proceed."; `s5LincolnSundays` +1) and **6:10 PM Piper** ("Tower's calling Lambda." Toronto: Power got by Wilson with fourteen to go (V); "My dad says the streets up there eat cars."; she hangs up first; `s5PiperCalls` 4). Tack's Sunday is a text today: *Sunday. Report tomorrow.* (`s5TackSundays` +1).
-2. The frame house above the Ohio; her parents are at her aunt's in Louisville till Monday. `// PROVISIONAL E4` R5: Immy's opening shot, from the porch rail.
+2. The frame house above the Ohio; her parents are at her aunt's in Louisville till Monday. `// E4 READ` R5: Immy's opening shot, from the porch rail.
 3. Down the stair past the 1937 brass tack to the river: the Kentucky side dark, a tow pushing barges with one light, heat lightning a long way south. They go in off the old ramp in what they're wearing.
 4. **The Gulf.** The well was capped Thursday and she is furious that everyone is relieved: capped is not cleaned, and she has footnotes. **m10.** The argument is good; both are better at it than they were in the spring; immy +1 on *hold*.
 5. **"Your Chicago thing."** Wet, on the ramp, mid-argument, she uses it as a weapon because she has inferred it: "You'd know something about that. Calling a thing finished because it stopped leaking where people can see. How's your Chicago thing." He says: "That's not on the table." "I didn't ask you to put it on the table. I said I can see the table." He won't discuss it. She does not ask a second time. It is sharper for a minute and then it is funny, and that is the best of them.
@@ -355,9 +370,9 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Mon Jul 19, 3:00 PM. The Noblesville site, the hottest afternoon of the month (by adjective; no figure).**
 1. Her car at the gate; a cooler; ice in bags. Walt, who has now seen two girls at his gate in six days, says nothing at all, which from Walt is a paragraph.
 2. On the tailgate, out of earshot: **c6.** Both, in order, in one breath: Friday, Speedway, the fourth time; Sunday, the river, the second. "Countersigned. Twice." She does not grade it.
-3. `// PROVISIONAL E4` R6 (the second item).
+3. `// E4 READ` R6 (the second item).
 4. Chuy sits down too fast by the form stakes. She is across the gravel before Wes has turned: two fingers on a wrist, her watch, "Drink that. All of it. Then the other one." She can't not. She tells Wes one call from her own week while she counts (a man who drove himself in with a chest pain and apologised for the parking).
-5. Then, shutting the cooler: **"Speedway calls you on Sundays now. That's not a judgment. That's a vital sign."** `// PROVISIONAL E4` R7.
+5. Then, shutting the cooler: **"Speedway calls you on Sundays now. That's not a judgment. That's a vital sign."** `// E4 READ` R7.
 6. He says he'll be north Friday. "I know. Monday week I've got a double. So it's August." She raps the cooler lid. Out.
 - **NEVER:** names; advice; hurt; the map (E6's); hannah.bond moving (already at cap).
 - **Flags:** `s5e5Breath`; `s5HannahSiteDay` true.
@@ -366,8 +381,8 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Tue Jul 20 – Wed Jul 21. The Kincaid kitchen.**
 1. Tue supper: the committee sent Kagan to the floor, 13 to 6, one Republican crossing (V). Ellen says who. Jim: "Hm."
 2. **Wed Jul 21, 6:10 AM, Jim's breakfast:** the *Star* folded to the bill the President signs today (V), twenty-three hundred pages (M: "a couple of thousand pages" if the audit cannot verify the count). Jim's line: **"Any law you can't lift, somebody's hiding in."** **m11.** On *ask*: "I read the part about the part I'd have to read."
-3. `// PROVISIONAL E4` R10: Teddy's countdown, taped inside the pantry door: days until Wes's room is "vacated".
-4. `// PROVISIONAL E4` R19: Dani's one text. Connor, by speaker, about the lawn clause in the Columbus lease, eleven seconds. Ellen passes the potatoes and says nothing about anything.
+3. `// E4 READ` R10: Teddy's countdown, taped inside the pantry door: days until Wes's room is "vacated".
+4. `// E4 READ` R19: Dani's one text. Connor, by speaker, about the lawn clause in the Columbus lease, eleven seconds. Ellen passes the potatoes and says nothing about anything.
 - **NEVER:** Ellen on the bill, 847 or Caroline; Jim on Kelsey again (asked and closed).
 - **Flags:** `s5e5DoddFrank`.
 
@@ -375,7 +390,7 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 **Tue Jul 20, 11:50 PM (#122) and Thu Jul 22, 9:50 PM (#123).**
 1. **#122.** `calls.count` 122. Kagan: her line is hers ("Thirteen to six. One man crossed an aisle and it is being described as courage. It is arithmetic.") and his is about what Ellen said. Political banter paid.
 2. The wire, in his week, told to her as items (one line each, all owed): **Isaiah's Banneker kids** (a nine-year-old has renamed him "Coach Zero" and he has stopped correcting it; his last day is the 30th); **Zeta/Strickland** (Drew's summer letter says Strickland's garage carton has been moved to the chapter room and nobody will say by whom: one line, no more); **Kasia** (she has posted her three-day pass on Facebook with eleven exclamation points); **Simone** (subletting to a cellist; Isaiah is learning what a mute is); **Bernie** (has asked Kasia whether Caroline is "alive, socially"). Caroline answers only the last: "Tell nobody anything. It is working."
-3. **#123, Thursday.** `calls.count` 123. No piece this week; the flood has not happened. `// PROVISIONAL E4` R2. Logistics as intimacy: he'll park at Rhett's; she'll be out of the Loop by six; "There is a place on Broadway where they will not let you talk. I thought you ought to be made to listen to something."
+3. **#123, Thursday.** `calls.count` 123. No piece this week; the flood has not happened. `// E4 READ` R2. Logistics as intimacy: he'll park at Rhett's; she'll be out of the Loop by six; "There is a place on Broadway where they will not let you talk. I thought you ought to be made to listen to something."
 4. She says, without being asked, that her Friday through Sunday is her own. She does not say why. He does not ask. (Reid is in Ontario; the page knows it from his E4 line and from the tag only.)
 5. The last thing: "Bring a jacket. They're saying rain." "How much?" "They never say."
 - **NEVER:** Ontario named by Caroline; Sean; "three days"; "Not yet."
@@ -405,18 +420,18 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 ### 20. `high_water` — SET PIECE — TIER-1 (Wes/Caroline) — cap 3,600
 **Sat Jul 24, 12:20 – ~4:30 AM CDT. A third-floor condo in Lakeview; no power; one candle.**
 1. Inside: a fig tree, a stranger's good furniture, the window streaming. No lights. She finds one candle in a kitchen drawer and a book of matches from a restaurant neither of them has been to.
-2. `// PROVISIONAL E4` R14: the phone's lock screen, seen by her on the stair.
+2. `// E4 READ` R14 (*porch*): the phone's lock screen, seen by her on the stair; she looks and says nothing, and that is the read (in May she SAT on that top step, in his sweatshirt, till first light).
 3. Dry things: a sister's sweatshirt for her; nothing in the place fits him, so his shirt goes over a chair by the gas stove and he sits in a towel and his undershirt until it is merely damp and he puts it back on. She makes tea on the burner with a match. Her watch comes off and is set on the nightstand by the candle, the tie-wire catching the light. Neither mentions it.
-4. There is one bed. She says where they are going to be, as a ruling: both on top of the covers, both dressed, "and I shall not pretend I am doing it for warmth." He lies down. His arm goes round her (T35). `// PROVISIONAL E4` R3, and **her hand goes flat inside his shirt, over his heart** (T36). **c9 ★.**
+4. There is one bed. She says where they are going to be, as a ruling: both on top of the covers, both dressed, "and I shall not pretend I am doing it for warmth." He lies down. His arm goes round her (T35). `// E4 READ` R3, and **her hand goes flat inside his shirt, over his heart** (T36). **c9 ★.**
 5. **They talk until four about everything except Reid.** Topics, in roughly this order, each a few exchanges: Kaylee and the dozer; Teddy's appeal; the Decision; her sister; a woman on her train who reads the same page every morning; his concrete ("You are the only person who has ever made me care how long a floor takes to dry."); **Lollapalooza**: "Friday I shall be accompanied. Saturday I shall not." (the nearest the room comes to rule four; he says, "Saturday, then," and that is all); the sweatshirt, still "in transit"; the napkin: *late July: the city.* is now true, and *August: ?* has its answer, which she will write in when there is light; and **the Fifth Paper**: suspended through the fall, and she says she will lift the suspension **"when it's worth it."** He notes, and the narration notes once, that she said *when*.
-6. He does not bring her Tack's question. He has it. It sits under her hand. (§13 Q5.) He asks her nothing, all night, and at the state line that will be the thing he is carrying.
-7. **About 3 AM.** The storm has moved off east; the gutters are still running. He thinks she is asleep. She says, into his shirt: **"I'm not asleep, and I'm not going to be, and it isn't the storm."** He says, "Caroline." Once. (His one in E5.) She is shaking, a fine steady tremor through her shoulders and the hand on his chest, and the room is warm. He does not say she is cold. He does not move his arm.
-8. **About 4 AM.** The candle is a finger high. She has lifted her head to say something and has not said it. Their noses touch (T37). Nobody breathes for a while. Then, hers, barely voiced: **"Not yet."** (the ONE in S5.) He smiles, because it is not a no, and it is the first time he has ever heard it as a promise instead of a door. Then she smiles: his first, then hers.
+6. Tack's sentence comes up as far as his teeth, twice, and he swallows it. (Q5/F1.)
+7. **About 3 AM.** The storm has moved off east; the gutters are still running. He thinks she is asleep. She says, into his shirt: **"I'm not asleep, and I'm not going to be, and it isn't the storm."** The thing from Tennessee comes up a third time and **he says it** (Q5/F1): he recalls #119 ("You told me to keep it till it was ripe"); gives her Tack's sentence in Tack's words; "I know we've got rules. About what gets asked. I'm not breaking one." A quiet. Then the promise: none of it this summer; in Bloomington he will ask; she never has to answer; she has the choice of not carrying it all by herself. No question mark anywhere in it; nothing about Reid from either. Her whole reply (F2): **"In Bloomington."**, the place given its whole length, as a date goes into the planner, in ink. Then she is shaking, a fine steady tremor through her shoulders and the hand on his chest ("It is not the cold"), and the room is warm. He does not move his arm.
+8. **About 4 AM.** The candle is a finger high. She has lifted her head to say something and has not said it. Their noses touch (T37). He says **"Caroline."** once, with no question in it (F4; his one in E5). Then, hers, barely voiced: **"Not yet."** (the ONE in S5), answering it, and partly the promise. He smiles, because it is not a no, and it is the first time he has ever heard it as a promise instead of a door. Then she smiles: his first, then hers.
 9. **The ledger.** "That doesn't count." is spent and she does not reach for it. Instead, head back down: "That goes in." "Where?" "The ledger of what counts. Entry three. Under the mark the water reached." He asks what entries one and two are filed under. "You know what they are filed under." (Montrose's wording is not repeated; the ladder is entry two.) caroline.bond +1 (cap), trust +1, tension +1; wes.want +1.
 10. Out: grey in the window; the candle drowning in its own wax; her hand has not moved; she is asleep at last, and he is not, and he does not mind.
-- **SPENT here:** "Not yet." (S5's one) · the 3 AM line · "Under the mark the water reached." · "when it's worth it." · "Friday I shall be accompanied. Saturday I shall not."
-- **NEVER:** a kiss, in any option; mouth on skin; under the covers; clothes off beyond his overshirt drying; Reid by name or pronoun; names of anyone he has slept with; Frank's watch story (E6's, and Piper's); frame 31; Tack's sentence; "That doesn't count."; a second "Not yet."
-- **Flags:** `s5FloodNight` true; `s5NotYetSaid` true; `s5CountsLedger` 3; `s5e5Heart`; `s5Visits` 3.
+- **SPENT here:** "Not yet." (S5's one) · the 3 AM line · "In Bloomington." (hers) · Wes's promise · "Under the mark the water reached." · "when it's worth it." · "Friday I shall be accompanied. Saturday I shall not."
+- **NEVER:** a kiss, in any option; mouth on skin; under the covers; clothes off beyond his overshirt drying; Reid by name or pronoun; names of anyone he has slept with; Frank's watch story (E6's, and Piper's); frame 31; a question actually asked (the promise has no question mark); Reid in the telling; a second "Caroline" or a second "Not yet."; "That doesn't count."
+- **Flags:** `s5FloodNight` true; `s5NotYetSaid` true; `s5CountsLedger` 3; `s5e5Heart`; `s5Visit3`; `s5PromiseBloomington` true.
 
 ### 21. `hm` — exterior — cap 350
 **Sat Jul 24, 8:15 AM EDT. The Kincaid front hall. Wes is in Chicago and never learns of this. (ASSUMED E5; §13 Q3.)**
@@ -456,16 +471,16 @@ Reading order = numbering. TIER-1 scenes are drafted by the senior groups (§12)
 4. At the four tires he laughs out loud. He can't help it and can't explain it. **c12.**
 5. She is awake. She has been for one text. She looks at him, at the phone face-down on the *Tribune*, at him. **"You laughed."** "I did." She pulls the blanket up to her chin and asks nothing. Her feet do not move away. caroline.jealous +1. (§13 Q7.)
 6. Five o'clock. Sheffield: Rhett's futon is on the kerb with the block's other furniture. The Accord. **m12.** No hug. In every option, when he is in the seat with the window down, she puts her palm flat on his chest through the window, exactly where it was (T39), for the length of a breath, and takes it away. "Twelve days." "Is that a promise?" "It is a festival. One buys a ticket."
-- **NEVER:** who Doug is; her asking; him lying; "Good."; a kiss on the cheek; the Bloomington question.
+- **NEVER:** who Doug is; her asking; him lying; "Good."; a kiss on the cheek; the Bloomington promise raised again (his kerb "Is that a promise?" is heard by both; nothing more).
 - **Flags:** `s5e5Laps`; `s5e5Leave`; `s5BrickyardTexts` true.
 
 ### 25. `state_line` — TIER-1 — cap 900
 **Sun Jul 25. The Skyway and the Indiana line ~6:15 PM CDT; I-65; a gas stop at the Remington exit ~9:20 PM EDT; Carmel 10:50 PM.**
 1. The Skyway; the mills; the sign. **c13 ★.** One sentence, aloud, to the windshield.
-2. 7:30 PM EDT, the phone in the cupholder on speaker: "Sunday, Catcher." "Sunday." "Report." "I didn't ask her anything." A silence the length of an overpass. "Didn't figure you would, first time through. You will." He hangs up. `s5TackSundays` +1.
-3. 9:00 PM EDT: the phone rings and he is doing seventy between trucks and lets it go. At the pump at Remington, the voicemail. Lincoln: **"Kincaid. It is nine-oh-four on a Sunday. I am entering an absence without notice, which is your first. I do not hold grudges. I hold minutes."** `// PROVISIONAL E4` R13 (the last clause). **m13.**
+2. 7:30 PM EDT (6:30 CDT), the phone in the cupholder on speaker: "Sunday, Catcher." "Sunday." "Report." (F3) Wes reports what HE did: he told her what Tack said, in Tack's words, and promised to ask when they are back in Bloomington, not before; she never has to answer; she has the choice of not carrying it by herself. Her reply he keeps (tacks_porch terms). A silence the length of an overpass. Tack: **"That'll do."** He hangs up. ("You will." is cut.) `s5e5TackSundays`.
+3. 9:00 PM EDT: the phone rings and he is doing seventy between trucks and lets it go. At the pump at Remington, the voicemail. Lincoln: **"Kincaid. It is nine-oh-four on a Sunday. I am entering an absence without notice, which is your first. I do not hold grudges. I hold minutes."** `// E4 READ` R13 (the last clause). **m13.**
 4. Carmel. The hall lamp. An envelope squared under it that he does not look at, because it is always there.
-- **NEVER:** "Noted."; "I hear a city."; Wes noticing the bill; a call to Caroline tonight (there is none; Tuesday is #124, E6).
+- **NEVER:** "Noted."; "I hear a city."; "You will."; "I didn't ask her anything."; her reply reported to Tack; Wes noticing the bill; a call to Caroline tonight (there is none; Tuesday is #124, E6).
 - **Flags:** `s5e5StateLine`; `s5e5Lincoln`; `s5LincolnMissed` 1.
 
 ### 26. `rained` — ROAD STINGER — cap 250
@@ -513,14 +528,15 @@ End card: `END OF EPISODE FIVE.` / `Next: “Grant Park.”`
 
 | Fact | Knows | Does not know |
 |---|---|---|
-| Tack's hard truth and Wes's answer | Wes, Tack | Caroline (she knows only "something true"); Hannah; everyone else |
+| Tack's hard truth | Wes, Tack; **Caroline (verbatim, from Wes, ~3 AM Jul 24)** | Hannah; everyone else |
+| Wes's PROMISE to ask in Bloomington; her "In Bloomington." | Wes, Caroline; Tack knows the promise (from the Sunday report), not her reply, the bed or the hour | everyone else |
 | Jim asked about Kelsey; Wes's answer | Wes, Jim | Ellen (Jim does not report it); Kelsey; Dani |
 | The July bill | Ellen (since E4); **Jim (from Sat Jul 24, on his own)** | Wes does not know Jim has seen it; Jim and Ellen have not compared notes and each does not know the other knows |
 | Caroline is "the somebody else"; the fire escape | Ellen | Jim (he has a number and a pattern, no name he will say) |
 | Piper night 4; Immy night 2 | Wes; Hannah (both, in order, no names: "Speedway", "the river") | Caroline (no names, by her own rule; she heard a laugh); Piper does not know of Immy or Hannah by name; Immy does not know of Piper or Hannah |
 | "Your Chicago thing" | Immy has inferred a person in Chicago; no name | Wes confirmed nothing |
 | The Sunday calls from Speedway | Hannah has seen the pattern and named it | Piper does not know she has been read |
-| The flood night; "Not yet."; entry three | Wes, Caroline | everyone. Rhett knows only that Wes was "alive" and not on his futon |
+| The flood night; his "Caroline."; "Not yet."; entry three | Wes, Caroline | everyone. Rhett knows only that Wes was "alive" and not on his futon |
 | The call on the landing | Caroline (and the caller) | Wes knows: a woman she writes to; twenty minutes; "Say the year again." He attaches no meaning |
 | Frame 31 | Nora, Dale; Wes has seen it | Caroline does not know she was photographed; Wes does not know what was posted |
 | The boy with the light meter | Nora; Wes has seen him and has no name | Ellen, Jim, Teddy |
@@ -537,7 +553,7 @@ End card: `END OF EPISODE FIVE.` / `Next: “Grant Park.”`
 1. **Cold open Thu Jul 29, 12:01 AM:** the flood piece; *a man carried buckets and asked nothing.* reads `s5e5Buckets` for one clause.
 2. **Night numbering:** E6 Fri Jul 30 is **Piper night 5** (the iPhone 4 from Renee; Mick's photos; Frank's watch is HIS truth there and has not been spent). E6 Mon Aug 2 is **Hannah night 5** (told about Piper; the map).
 3. **Immy:** no E6 night. The run ended at Madison without a word; E7 keeps only her all-caps text.
-4. **`s5TackTruth`** rides into Lollapalooza: on the hill she asks HIM not to; he has still asked her nothing. Tack's "You will." is unpaid through E6 and is paid, small, in E7's fall-column call (the one thing he asks her for).
+4. **`s5TackTruth` / `s5PromiseBloomington`** ride into Lollapalooza: on the hill she asks HIM not to; he has asked her nothing, and has promised to, in Bloomington (S6). Tack said "That'll do."; there is no "You will." to pay. E7's fall-column call must not contradict the promise (Wes asks nothing before Bloomington).
 5. **Jim:** has seen the bill (if Q3 stands). E6 Colts camp "almost talk and don't" now has two unsaid things in it. He never mentions the bill to Wes in S5.
 6. **Rhett** did not ask where Wes slept; E6's "So the Desk's a summer thing now too." is his first noticing. **"Brother K's couple of girls" is E6's.**
 7. **Lincoln:** one absence without notice on the minutes; installment 6 due Aug 1; "I hear a city." is E6's.
@@ -722,7 +738,7 @@ No two partners on one day. No partner during the visit. Told before Hannah's ne
 
 ---
 
-## §13 QUESTIONS FOR THE USER (preliminary; each has an assumed answer the draft is written on)
+## §13 QUESTIONS FOR THE USER (ANSWERED: see §0.5; Q5 changed, plus F1-F4)
 
 **Q1. What is Tack's hard truth, exactly?** (sc 4)
 - (a) *Assumed:* Wes has let her decide his whole life without asking her one question; "a man who don't ask ain't patient", he is letting her carry it alone and calling it manners.
@@ -747,7 +763,7 @@ No two partners on one day. No partner during the visit. Told before Hannah's ne
 - (c) Move the moment to Merriman's back door and drop the pool.
 
 **Q5. Does Wes bring Tack's truth into the room with the candle?** (sc 20)
-- (a) *Assumed:* no. He asks her nothing all weekend; he carries it home; Tack: "You will."
+- (a) *Assumed:* no. He asks her nothing all weekend; he carries it home; Tack: "You will."  **ANSWERED (c), extended: see §0.5 Q5 + F1-F4.**
 - (b) He asks one small question (not about Reid) and she answers it.
 - (c) He tells her Tack said something about asking, without asking anything.
 

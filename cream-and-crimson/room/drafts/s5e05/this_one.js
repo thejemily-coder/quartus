@@ -3,7 +3,7 @@
 //   printed by Dale on an index sheet of her digital frames; frame 31, ringed by Dale in red grease pencil, *this one. why?* in his hand.
 //   (The Jul 6 contact sheet's frame 31 was the roof, circled by Nora with no note; May's frame 31 was the empty chair. Wes notes the
 //   number a third time and does nothing with it.) [S]: the plant is the frame; no meaning reaches Wes; he does not know what was posted.
-// PROVISIONAL E4 R4 (s5e4Mail: drop | walk | point): ONE if-block, Wes's memory of the kitchen as he looks. VERIFIED against s5e04.js
+// E4 R4 (s5e4Mail: drop | walk | point; canon = walk): ONE if-block, Wes's memory of the kitchen as he looks. VERIFIED against s5e04.js
 //   main_street: in every option Wes stayed in the kitchen and Caroline walked to the box alone, so the frame is the SAME in all three
 //   (her alone at the box, hand on the lid). The beat table's "point: his pointing hand at the edge of the frame" is impossible on the
 //   page and is not used. Trust 32 on 'point' is a stat-only read (nothing to write here).
@@ -26,9 +26,9 @@ PART('this_one', {
     { t: 'p', text: "A blue mailbox on a curb on Main Street. A shut bank behind it, the blinds down. A girl in a blue shirt with the sleeves turned back, three-quarters turned away from the lens, one hand flat on the lid of the box, as if she were keeping it shut a second longer than it needed." },
     { t: 'p', text: "He knew the back. He would have known it from the far side of a stadium." },
     { t: 'p', text: "It had been taken from across the street, low and a little long, from about where Merriman’s front step was. *Merriman’s. Eight to ten,* Nora had said that Monday, with toast in her mouth, going out the front. She had been on this side of Main Street with the studio key in her teeth, and the box had been on that side, and the girl had come up the sidewalk to it, and Nora had done what Nora did." },
-    // PROVISIONAL E4 — R4 (s5e4Mail: drop | walk | point). Wes's memory of the kitchen; the frame itself is the same on every path. One if-block; all three written.
+    // E4 R4 (s5e4Mail: drop | walk | point; canon: 'walk'). Wes's memory of the kitchen; the frame itself is the same on every path. One if-block; all three written.
     { t: 'if', cond: "f.s5e4Mail === 'walk'", then: [
-      { t: 'p', text: "He had offered to walk her down. A mile. She had said she should like it on another day, and taken the card off the table picture side in, and gone alone. Here was the other end of the mile. He had not been at it." }
+      { t: 'p', text: "He had offered to walk her down. It was a mile. *I should like it on another day,* she had said, and picked the card up off the table picture side in, against her palm, and told him it was a thing she posted, and he had told her the way, and she had gone alone. Here was the other end of the mile. He had not been at it. The other day was still owed." }
     ], else: [
       { t: 'if', cond: "f.s5e4Mail === 'point'", then: [
         { t: 'p', text: "He had told her the way. Left at the end of ours, then straight. She had looked at him as if he had handed her something she had wanted and not asked for, and gone alone. This was where the directions came out." }

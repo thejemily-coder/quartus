@@ -4,7 +4,7 @@
 // The road: 5:00 PM Wes rings Lincoln (notice filed in advance: "An absence with notice is merely a rescheduling. Proceed.";
 //   s5LincolnSundays); 6:10 PM Piper ("Tower's calling Lambda."; Honda Indy Toronto, V: Power by Wilson with fourteen to go; she hangs up
 //   first; s5PiperCalls 4); Tack's Sunday is a text (s5TackSundays). No Corrections Desk call tonight (filed Thursday by group A: "Sunday's out.").
-// PROVISIONAL E4 R5 (ONE if-block): Immy's opening shot keys to f.s5e4Fourth (argue | company | other). Provisional = argue (immy.spark in 4).
+// E4 R5 (ONE if-block): Immy's opening shot keys to f.s5e4Fourth (argue | company | other). Canon = other (immy.spark enters 3; out max 5).
 //   LEDGER FIX (reported): on the page Wes argued the Regatta IN PERSON on Jun 26 ("six boats taking turns being loud in a circle"; "The
 //   roundabouts.") and did NOT answer her Jul 4 texts (main_street). So 'argue' does not say "by text", and 'other' quotes what he said on
 //   that option ("Ask me for a weekend that isn't that one"; hers: "on my calendar and not yours"), not a roundabout.
@@ -47,12 +47,12 @@ PART('madison', {
     { t: 'p', text: "Then the road came down off the tableland through its cut in the limestone, and there was the river at the foot of every street." },
     { t: 'card', kind: 'time', text: "6:45 PM · the frame house" },
     { t: 'p', text: "The bleachers were gone from the waterfront. The trumpet vine had got another foot up the porch. Immy was on the rail where he had left her three weeks ago, in a man’s oxford shirt with the sleeves rolled and a pair of shorts that had been trousers, with her glasses on and a towel round her neck. Her parents were at her aunt’s in Louisville until Monday. She did not get up." },
-    // PROVISIONAL E4 R5 — her opening shot keys to s5e4Fourth (argue | company | other). Provisional: 'argue'.
+    // E4 R5 — her opening shot keys to s5e4Fourth (argue | company | other). Canon: 'other' (E4: "I may. I don't take requests. I'll ask when I've got another argument ready, and it'll be on my calendar and not yours.").
     { t: 'if', cond: "f.s5e4Fourth === 'company'", then: [
       { t: 'p', text: "“Kincaid. You said you had company,” she said. “I assumed she was on time. You’re eleven minutes late, so I’ve had to assume other things.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Fourth === 'other'", then: [
-        { t: 'p', text: "“Kincaid. You asked for a weekend that wasn’t that one,” she said. “This is one. It’s on my calendar and not yours, as advertised.”" }
+        { t: 'p', text: "“Kincaid. You asked me for a weekend that wasn’t that one,” she said. “I told you I don’t take requests, so this isn’t one. I’m asking because I have an argument ready. It’s on my calendar and not yours, as advertised.”" }
       ], else: [
         { t: 'p', text: "“Kincaid. You called the Regatta six boats being loud in a circle,” she said. “Then the town boat won it, and you went silent. I’ve entered the silence as a concession and the drive as an RSVP.”" }
       ] }

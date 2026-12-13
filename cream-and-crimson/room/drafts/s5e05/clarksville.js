@@ -1,6 +1,6 @@
 // S5E05 clarksville — cap 2,100. Sat Jul 10, 2010. Carmel 4:40 AM EDT -> Clarksville, Tennessee 8:30 AM CDT; the day until 5 PM CDT.
 // Kaylee (4): FAMILY FRAMING ONLY. Brandi does not speak (a car at the kerb, a hand out the window); everything about her is as Tack tells it.
-// PROVISIONAL E4 R1 (ONE if-block): Tack's first line keys to f.s5TackDateSet (there | phone | kaylee). Provisional = there.
+// E4 R1 (ONE if-block): Tack's first line keys to f.s5TackDateSet (there | phone | kaylee). Canon (real save) = there.
 // c2 s5e05c2_kaylee (dozer | chalk | hat) -> s5e5Kaylee. m2 s5e05m2_splash (in | bench) -> s5e5Splash. tack.bond +1 fixed (guarded at cap 30).
 // Route (checked): I-65 to Bowling Green, the two-lane west through Russellville and Guthrie, under I-24 into Clarksville. Central time from
 //   mid-Kentucky on. "Laredo" (Band of Horses) and "Find Your Love" (Drake) named once each, no lyric. The park is not named.
@@ -21,7 +21,7 @@ PART('clarksville', {
     { t: 'p', text: "South of Elizabethtown the phone gave him an hour back, and the shuffle in the cassette adapter came round to Band of Horses, “Laredo,” and he let it run. At Bowling Green he left the interstate for a two-lane going west through tobacco, with a barn every half mile and a church every mile. Russellville. Guthrie. The Tennessee line was a green sign and a fireworks store." },
     { t: 'p', text: "Clarksville began on the far side of Interstate 24 and faced one way, toward a gate. Fort Campbell Boulevard ran out to it between barbershops with flags in the windows, pawnshops, title loans, a tattoo parlor with a chapel next door. The apartments were off that road, two stories of tan brick with the stairs on the outside. Tack was sitting on the bottom step of his with a coffee, in the gray cap, as if he had been issued there." },
     { t: 'p', text: "He did not get up. He looked at the Accord, and at the bugs on the front of it, and at Wes." },
-    // PROVISIONAL E4 R1 — Tack's first line keys to s5TackDateSet (there | phone | kaylee). Provisional: 'there'.
+    // E4 R1 — Tack's first line keys to s5TackDateSet (there | phone | kaylee). Canon (real save): 'there'.
     { t: 'if', cond: "f.s5TackDateSet === 'phone'", then: [
       { t: 'p', text: "“You asked what don’t go on a phone,” Tack said. “Tonight. Porch. Not before.”" }
     ], else: [

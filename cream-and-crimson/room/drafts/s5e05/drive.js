@@ -5,7 +5,7 @@
 // RULING (purple box): canon has no corkboard by the phone; Caroline's number was written by Ellen in green on the HALL BOARD (s5e04
 //   hamilton_county, under C. WHITLOCK — MAGGIE'S ROOM; ledger C6). Nora boxes it there in her purple. Seam E->C: sc 16 should say
 //   "the board", not "the corkboard". Ellen does not appear; nobody comments.
-// PROVISIONAL E4 R15 (s5e4Looks: know | bad | nothing): ONE if-block after the drive. All three written.
+// E4 R15 (s5e4Looks: know | bad | nothing): ONE if-block after the drive. All three written.
 // Flags: s5e5Drive (record). nora.trust +1 (fixed, clamped at 25).
 PART('drive', {
   title: "Drive",
@@ -43,7 +43,7 @@ PART('drive', {
         ] }
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
-    // PROVISIONAL E4 — R15 (s5e4Looks: know | bad | nothing). What the sink on the Fourth left between them. One if-block; all three options written.
+    // E4 — R15 (s5e4Looks: know | bad | nothing). What the sink on the Fourth left between them. One if-block; all three options written.
     { t: 'if', cond: "f.s5e4Looks === 'bad'", then: [
       { t: 'p', text: "At the light on Range Line she turned her head and looked at him, at his face, for a good while. He was doing something with it. He could feel it, the corner of his mouth, the effort of not asking." },
       { t: 'p', text: "“Is it that bad?” Nora said." },

@@ -3,11 +3,11 @@
 // Page count kept as the paper's figure ("twenty-three hundred pages, the paper said"); audit may soften to "a couple of thousand pages" (beat sheet M).
 // Jim's new line (same man as "count your fingers"): "Any law you can't lift, somebody's hiding in." m11 s5e05m11_bill (ask | count | eat) -> s5e5DoddFrank.
 // Connor by speaker (the lawn clause in the Columbus lease; E2: Jim read "the part about the lawn"), eleven seconds. Ellen passes the potatoes and says NOTHING about anything (Ellen is done).
-// PROVISIONAL E4 R19 (ONE if-block): Dani's ten-cent text keys to s5DaniFourth (dime | pie | k). Provisional = dime. Wes is never a topic of hers beyond the text itself.
-// PROVISIONAL E4 R10 (ONE if-block, two keys): Teddy's sheet inside the pantry door (days until Wes's room is "vacated": Jul 21 -> Sun Aug 22 = 32 days), styled by s5e4Card
-//   (box | pending | iou), Wes listed by s5e4Lobby (side = COUNSEL | abstain = WITNESS (ABSTAINS) | parents = HOSTILE WITNESS). Written as nested ifs inside ONE marked block.
+// E4 R19 (ONE if-block): Dani's ten-cent text keys to s5DaniFourth (dime | pie | k). Canon = pie (E4: the last slice of sugar cream pie; hers: "ok now im hungry... worth it"). Wes is never a topic of hers beyond the text itself.
+// E4 R10 (ONE if-block, two keys; canon = iou / abstain): Teddy's sheet inside the pantry door (days until Wes's room is "vacated": Jul 21 -> Sun Aug 22 = 32 days), styled by s5e4Card
+//   (box | pending | iou), Wes listed by s5e4Lobby (side = COUNSEL | abstain = WITNESS: W.K. (ABSTAINED, 6/24) | parents = HOSTILE WITNESS). Written as nested ifs inside ONE marked block.
 //   RULING: the established countdown (fridge, 13 = N DAYS) is NOT replaced: Jul 21 = 13 = 338 DAYS (Jul 5 = 354, +16 days). "moving staff" is E7's coinage: not used.
-// Seam E->C: Nora's purple box on the corkboard by the phone is seen; nobody mentions it. NEVER: Ellen on the bill, 847 or Caroline; Jim on Kelsey.
+// Seam E->C (drive.js ruling): Nora's purple box is on the HALL BOARD (not a corkboard); nobody mentions it. NEVER: Ellen on the bill, 847 or Caroline; Jim on Kelsey.
 PART('house_bill', {
   title: "Twenty-Three Hundred Pages",
   location: "Carmel · the kitchen",
@@ -24,11 +24,11 @@ PART('house_bill', {
     { t: 'p', text: "Wes’s phone went on the counter at a quarter to seven. Connor, on speaker, from a parking lot in Columbus: “Dad. The lease. The lawn clause. Does *maintain* mean mow, or does it mean *own a mower?*”" },
     { t: 'p', text: "“Mow,” their father said. “Buy nothing.”" },
     { t: 'p', text: "“Copy. Love you guys. Bye.” Eleven seconds. Teddy timed it on the stove clock and said so." },
-    { t: 'p', text: "Their mother passed the potatoes. She said nothing about anything, and it was a perfectly ordinary nothing, the kind that came with butter. On the corkboard by the phone a number had been written fresh in purple pen and boxed. Nobody at the table looked at it." },
-    // PROVISIONAL E4 R19 — Dani's ten-cent text keys to s5DaniFourth (dime | pie | k). Provisional: 'dime'.
+    { t: 'p', text: "Their mother passed the potatoes. She said nothing about anything, and it was a perfectly ordinary nothing, the kind that came with butter. Out in the front hall, on the board, where anybody coming in the door saw it first, a number sat in a purple box. Nobody at the table looked toward the hall." },
+    // E4 R19 — Dani's ten-cent text keys to s5DaniFourth (dime | pie | k). Canon: 'pie'.
     { t: 'if', cond: "f.s5DaniFourth === 'pie'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
-        { from: 'dani', text: "still thinkin about that pie. ronnie says nobody in the region can make sugar cream and i said thats why. thats a dime", time: 'Tue 6:52 PM' }
+        { from: 'dani', text: "still thinkin about that pie. told ronnie. ronnie says sugar cream is a custard that gave up. i said say it to his mom. thats a dime", time: 'Tue 6:52 PM' }
       ] }
     ], else: [
       { t: 'if', cond: "f.s5DaniFourth === 'k'", then: [
@@ -66,18 +66,18 @@ PART('house_bill', {
         ] }
     ] },
     { t: 'p', text: "Wes got the cereal down for later. Inside the pantry door, at Teddy’s eye level, beside the flashlight, a second sheet had gone up overnight under masking tape. The first sheet stayed on the refrigerator where it had always been. ***13 = 338 DAYS.***" },
-    // PROVISIONAL E4 R10 — the pantry sheet keys to s5e4Card (box | pending | iou); Wes's listing keys to s5e4Lobby (side | abstain | parents). Provisional: 'box' / 'side'.
+    // E4 R10 — the pantry sheet keys to s5e4Card (box | pending | iou); Wes's listing keys to s5e4Lobby (side | abstain | parents). Canon: 'iou' (Teddy wrote GREAT AMERICAN BALL PARK (REDS) on the back) / 'abstain' (Teddy wrote ABSTAINED (W.K.), underlined twice).
     { t: 'if', cond: "f.s5e4Card === 'pending'", then: [
       { t: 'p', text: "***RE: W.K.’S ROOM. TO BE VACATED SUN. AUG. 22. RESULTS PENDING: 32 DAYS. PROPOSED USE: ARCHIVE (BOX SCORES).***" }
     ], else: [
       { t: 'if', cond: "f.s5e4Card === 'iou'", then: [
-        { t: 'p', text: "***RE: W.K.’S ROOM. TO BE VACATED IN 32 DAYS. PROPOSED USE: ARCHIVE (BOX SCORES). OUTSTANDING: 1 RIDE, GREAT AMERICAN BALL PARK (REDS).***" }
+        { t: 'p', text: "***RE: W.K.’S ROOM. TO BE VACATED IN 32 DAYS. PROPOSED USE: ARCHIVE (BOX SCORES). OUTSTANDING, IN WRITING: 1 RIDE, GREAT AMERICAN BALL PARK (REDS).***" }
       ], else: [
         { t: 'p', text: "It was ruled with the edge of a level, like a box score: ***W.K.’S ROOM — DAYS TO MOVE-OUT*** at the head of a column, and under it ***32***, and room below for thirty-one more. ***PROPOSED USE: ARCHIVE (BOX SCORES).***" }
       ] }
     ] },
     { t: 'if', cond: "f.s5e4Lobby === 'abstain'", then: [
-      { t: 'p', text: "At the bottom, smaller: ***WITNESS: W.K. (ABSTAINS).*** Wes looked at it for some time. It was fair." }
+      { t: 'p', text: "At the bottom, smaller, and underlined twice: ***WITNESS: W.K. (ABSTAINED, 6/24).*** It was the same contempt for the institution of abstaining, carried forward in ink. Wes looked at it for some time. It was fair." }
     ], else: [
       { t: 'if', cond: "f.s5e4Lobby === 'parents'", then: [
         { t: 'p', text: "At the bottom, smaller: ***HOSTILE WITNESS: W.K.*** Wes looked at it for some time. It was fair." }

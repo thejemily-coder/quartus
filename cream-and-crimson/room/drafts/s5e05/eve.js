@@ -4,7 +4,7 @@
 // THE WIRE, as items, one line each (owed threads): Isaiah's Banneker kids ("Coach Zero"; last day the 30th); Zeta/Strickland (Drew's summer
 //   letter; the GARAGE carton back in Zeta's chapter room; one line); Kasia (the three-day pass on Facebook, eleven exclamation points);
 //   Simone (sublet to a cellist; Isaiah and the mute); Bernie ("alive, socially"). Caroline answers only the last: "Tell nobody anything. It is working."
-// #123: no piece this week. PROVISIONAL E4 R2 (s5e4Driveway: weeks | belt | thanks), ONE if-block. Logistics as intimacy; "There is a place
+// #123: no piece this week. E4 READ R2 (s5e4Driveway: weeks | belt | thanks; REAL = thanks), ONE if-block. Logistics as intimacy; "There is a place
 //   on Broadway where they will not let you talk. I thought you ought to be made to listen to something." Her Friday to Sunday is her own,
 //   said unasked; she does not say why; he does not ask. "Bring a jacket. They're saying rain." / "How much?" / "They never say."
 // NEVER: Ontario named by Caroline (or by the narration: nothing on the E4 page gives Wes that weekend); Sean; "three days"; "Not yet.";
@@ -42,14 +42,14 @@ PART('eve', {
     ] },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'p', text: "On Thursday there was no piece. She had filed nothing; she said that the city had not done anything that week worth a hundred and fifty dollars. She rang at ten to ten all the same, and he was already on the step. The cicadas were going in the Dalys’ maples like a saw in a far-off shop." },
-    // PROVISIONAL E4 — R2 (s5e4Driveway): the planner, the night before. One if-block; all three options written.
+    // E4 READ R2 (s5e4Driveway): the planner, the night before. One if-block; all three options written.
     { t: 'if', cond: "f.s5e4Driveway === 'weeks'", then: [
       { t: 'p', text: "“Your measurement falls due tomorrow,” said Caroline. “I have checked it against the planner, as I said that I should. It was a little out. It was taken by eye, on a driveway, by a man in the building trades, and I have entered the difference as tolerance.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Driveway === 'belt'", then: [
         { t: 'p', text: "“Nothing travels tomorrow that wants a seat belt,” said Caroline. “I mention it because you have a record of instructions, and I should not like you to lie awake composing one.”" }
       ], else: [
-        { t: 'p', text: "“It is tomorrow,” said Caroline. “I have stopped looking at the page. I know what is on it.”" }
+        { t: 'p', text: "“It is tomorrow,” said Caroline. “I have stopped looking at the page. I know what is on it. You thanked me for coming to your house, and I ought to warn you that I have no house to offer in return. I have a corner under some tracks, and a city.”" }
       ] }
     ] },
     { t: 'p', text: "He had the Friday. His father had given it to him on Monday in two words, the same two as in June, looking at a set of forms while he said them." },

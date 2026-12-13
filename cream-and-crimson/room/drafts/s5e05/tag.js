@@ -1,7 +1,7 @@
 // S5E05 tag — [S] exterior — cap 150. Group C. Shown last, after the Mon stinger. Stamp: THE SAME WEEKEND. A fishing camp in Ontario, 3 AM (the Saturday night of the storm).
 // [S] PLANT 2 (sealed budget): Jimmy Calloway awake with an iPhone 4 held "the way the newspapers say to" (the July 2010 antenna story; bumpers announced Jul 16).
 //   His NAME IS NOT ON THE PAGE (bible §8): he is "one of them". A text to a contact beginning *Care*, three lines, deleted a word at a time. NO content of the text. A loon.
-//   No Halloran named; "four men's boots". Reid's Ontario weekend is known to the page from his E4 line.
+//   No Halloran named; "four men's boots". Ontario reaches the page only here, in the location line, exterior (nothing on the E4 page gives Wes that weekend; eve.js keeps it unnamed).
 // END CARD: END OF EPISODE FIVE. / Next: "Grant Park." Flags: none.
 PART('tag', {
   title: "The Same Weekend",

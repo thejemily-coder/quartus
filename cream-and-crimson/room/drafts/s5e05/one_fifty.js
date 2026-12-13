@@ -6,7 +6,7 @@
 //   so vital_sign's "I know." is earned on the page.
 // SCHEDULE RULED (deviation from sc 6 b5, to agree with the_top coda "site. 3. i'm bringing ice." and vital_sign b6):
 //   next Monday (Jul 19) she is on nights, so she brings the cooler to the site at three; the Monday after (Jul 26) is a double.
-// PROVISIONAL E4 R11 (s5SullyOneThirty: number | forklift | weekend) and R18 (s5e4Number: his | hers | short): one if-chain each.
+// E4 R11 (s5SullyOneThirty: number | forklift | weekend; canon = forklift) and R18 (s5e4Number: his | hers | short; canon = his): one if-chain each.
 // m4 s5e05m4_150 (number | unbearable | call) -> s5e5Sully; sully.bond +1 on every option (guarded < 30).
 // hannah.bond +1 (24 -> 25, cap; guarded). Night counter: s5HannahNight4 (boolean, the S5E03/E04 convention: s5HannahNights
 //   already exists on the canon save and validate_ep.js warns FLAG COLLISION; the continuity editor maps it to "Hannah nights 4").
@@ -21,11 +21,11 @@ PART('one_fifty', {
   blocks: [
     { t: 'card', kind: 'time', text: "MONDAY · 5:15 AM" },
     { t: 'p', text: "The phone went on the nightstand at a quarter past five exactly, the way it had every morning since February, and he had it in his hand before it finished." },
-    // PROVISIONAL E4 R11 — Sully's 150 keys to f.s5SullyOneThirty (number | forklift | weekend). Provisional: 'number'.
+    // E4 R11 — Sully's 150 keys to f.s5SullyOneThirty (number | forklift | weekend). Canon: 'forklift' (his E4 reply: "upright. i am a licensed professional carmel.").
     { t: 'if', cond: "f.s5SullyOneThirty === 'forklift'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
-        { from: 'sully', text: "150. forklift and a whole truck. by myself. carmel.", time: 'Mon 5:15 AM' },
-        { from: 'sully', text: "sat. driver went to sleep in his cab. i did the whole load start to finish. foreman signed the sheet and didnt check one thing", time: 'Mon 5:15 AM' }
+        { from: 'sully', text: "150. forklift still upright. unloaded a whole truck with it sat. by myself. carmel.", time: 'Mon 5:15 AM' },
+        { from: 'sully', text: "driver went to sleep in his cab. licensed professional did the load start to finish. foreman signed the sheet and didnt check one thing", time: 'Mon 5:16 AM' }
       ] }
     ], else: [
       { t: 'if', cond: "f.s5SullyOneThirty === 'weekend'", then: [
@@ -109,7 +109,7 @@ PART('one_fifty', {
     ] },
     { t: 'set', fx: { flag: { s5HannahNight4: true } } },
     { t: 'card', kind: 'time', text: "TUESDAY · 7:52 AM · the site" },
-    // PROVISIONAL E4 R18 — the morning number keys to f.s5e4Number (his | hers | short). Provisional: 'his'.
+    // E4 R18 — the morning number keys to f.s5e4Number (his | hers | short). Canon: 'his'.
     //   The ninety seconds (Jun 22) and its striking are known to both; not re-told. Nothing from Piper's half-second story.
     { t: 'if', cond: "f.s5e4Number === 'hers'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
