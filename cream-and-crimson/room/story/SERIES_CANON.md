@@ -439,7 +439,7 @@ Rule: DECISIONS > the page > digests > bibles. A **text erratum** is a page slip
 **Standing rules**
 - Fixed destination, free road: Wes and Caroline end together; choices change how, when and cost. Write only for canon path.
 - **CHEATING RULE:** Wes never cheats on a girlfriend until he crosses with Caroline. After that he may cheat with others when hurting over Reid. Hannah never; Whitney never gets him to cheat before Caroline.
-- **ERA PACING:** freshman = wary friends to best friends; mutual ADMISSION by spring finals 2010 (**PAID**). Sophomore = kiss era (first kiss S6 E2/E3, triggered by Caroline seeing him with someone else); first sex at the finale of the first sophomore season; then the secret era. Junior = worst-kept secret, Whitney anti-relationship, then together; then fights and make-ups, then forever.
+- **ERA PACING:** freshman = wary friends to best friends; mutual ADMISSION by spring finals 2010 (**PAID**). Sophomore = kiss era (FIRST KISS S6E1, Caroline's, planned and private: she decides at the S5 finale crossing; he keeps the Bloomington promise and asks, then she kisses him, after Courtney's night; the Aisha fight S6 E2/E3 ends in the SECOND, heavier kiss); first sex at the finale of the first sophomore season; then the secret era. Junior = worst-kept secret, Whitney anti-relationship, then together; then fights and make-ups, then forever.
 - **SOPHOMORE DARK STRETCH (S6):** begins the night "backup boyfriend" resurfaces and he hooks up; never predatory; the CHEATING RULE holds.
 - **RUMOR CADENCE:** "Whitlock's dog" coined S6; junior year the worst-kept secret; senior year together.
 - No lengthy deliberate silences between Wes and Caroline, ever; short fights end in fierce make-ups from sophomore year on.
