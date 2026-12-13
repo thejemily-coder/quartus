@@ -63,3 +63,39 @@ Writers-only. Source: section 4 of `s5e01_fresh.md` ... `s5e05_fresh.md`. Each i
 | T7 | lap_by_lap | — | — | Discarded: the review itself calls it no contradiction ("where he had left it last night" holds if he re-parked Saturday). |
 
 No SEALED material is quoted in this file. No minor is placed near sexual framing (the Kaylee edits are an age and a title only).
+
+## Stage B (S5E06-S5E07)
+
+Sources: review/s5e06_fresh.md and s5e07_fresh.md, section 4; verified against game/episodes/*.js, KNOWLEDGE_LEDGER.md, DECISIONS.md and save_after_s5e06/e07. Rebuilt with check_part + assemble; validate_ep: s5e06 ERRORS (0) / WARNINGS (0); s5e07 ERRORS (0) / WARNINGS (2), the two known deliberate flag collisions.
+
+### S5E06
+
+| # | Scene | Old | New | Why |
+|---|---|---|---|---|
+| TE-1 | the_hill | three words of her writing on the inside of the cover. | three words of her writing on the plain side. | S5E05 the_landing: she turned the dried matchbook "over to the plain side" and wrote *August: the park.* (three words). Ledger E6 flag 1. |
+| TE-2 | before | and in ninety days of it he had rung | and in all the months of it he had rung | Sat Aug 7 is Sully's day 176 (said three lines later: "a hundred and seventy-six at a rock show"), and the 5:15 AM ritual is older than the count (ledger line 25). "Ninety" had no anchor. An unnumbered phrase avoids repeating 176 in the next paragraph and avoids ruling on the unresolved origin of the count (Dec vs Feb). |
+| TE-3 | three_thirty | *AWAY GAME (WESTFIELD). | *AWAY GAME (ANDERSON). | The camp is at Anderson (the same scene: "Anderson," his father said; the c-log; tag summary). Teddy is the family's exact record-keeper (rosters back to 1976, ruled clipboard), so a wrong site is not a plausible Teddy error, and no later page has him correct it. Westfield is Jim's job site. |
+| TE-4 | apart (m14 Show him) | “I have not been to one. I am told I would hate it. | “I have not been to a festival. I am told I would hate one. | Right after "I hear a city", "one" read as "a city", which Lincoln, with an aunt in Chicago, has been to. Clarity fix so the line can't be read as a contradiction. The rest of the line is unchanged. |
+| TE-5 | untagged | — | — | Discarded. The review reports no error, and the 41/41 photo count is cosmetic only. |
+| TE-6 | the_gate / tag | — | — | Discarded. Not a contradiction ("that one" is the like/hate, not the Desk). |
+
+### S5E07
+
+| # | Scene | Old | New | Why |
+|---|---|---|---|---|
+| E1 | thursday | “Like a bank,” said the wall, and went back to its lamp. | The wall said nothing more, and went back to its lamp. | The callback's antecedent is the NOT-chosen S5E06 m5 "The number" branch. The save has m5 = Ahead, where Sully never says "like a bank" (ledger E7 flag 5). |
+| E2a | corrections | I’ll not hold anything wrong | I shall not hold anything wrong | Caroline's series voice uses no contractions (ledger line 965; s3e04 "That is not a contraction"). The thursday narration treats her contracting as notable, so a casual contraction earlier in the episode undercuts it. |
+| E2b | corrections | and I already know what I’ll say.” | and I already know what I shall say.” | Same rule. |
+| E2c | corrections (c1 Tease, canon) | You haven’t any. | You have none. | Same rule (her text). |
+| E2d | the_fifth_piece | “You’ll tell me if you’re in it,” she said. | “You will tell me if you are in it,” she said. | Same rule. "You do now." stands. |
+| E2e | thursday | “You’ll be on that porch,” said Caroline. | “You will be on that porch,” said Caroline. | Same rule. |
+| E2f | thursday | She had contracted twice in one breath, and let it stand. | She had contracted twice in one breath, again, and let it stand. | The deliberate lapses earlier in the week stand ("Don’t begin with this.", Aug 13; "There isn’t anyone else I’d tell." / "I haven’t worked out how both are true.", Aug 15; "If there’s a sixth, it won’t be because you asked.", Aug 19). These are spent canon quotes at peak moments, so the narration marks this as a repeat, not a first. |
+| E3 | the_crossing | Naveen had Coats by six. Cole had Ellsworth, on no evidence. | Naveen still had Ellsworth by five. Cole still had Coats by twenty, on his father’s evidence. | third_floor_front (Aug 22): "Naveen had the sheriff by five … Cole had Coats by twenty, on the grounds that his father had Coats by twenty." Same pair six days later, with no reason given for the switch. The Aug 22 version is canon. |
+| E4 | the_twenty_first | His sevens had never been right; | His twos had never been right; | The date he writes is ***8-21-10.***, which has no seven. |
+| E5 | on_top | (feed: Rhett, Rhett, Drew, Kasia 8:14, Bernie 8:16) | Under `f.s5PlacesTagged`, a nested `if chose('s5e07c13_untag', 'Joke')` shows the same block plus `Wes Kincaid: it’s a chair (Fri 8:15 PM)`. The else branch (Leave) keeps the old block, and the untagged branch is unchanged. | open_for_business (canon c13 Joke): Wes answered Kasia "under his own name, in front of the house" at 9:15 PM EDT (8:15 CDT), between Kasia's and Bernie's comments. Caroline's feed showed Bernie's 8:16 comment but not his. No choice id, option, tag, fx, flag or goto was changed, and no Caroline reaction was added. **Ledger editor note:** on the canon path Caroline has now SEEN Wes's *it’s a chair* on the post. Add that to her S5E07 knowledge (she does not click, type or react). |
+| E6 | the_crossing ("since December") | — | — | Discarded. Ambiguous, not false. The ritual began ~Dec 28 (ledger line 25), and the count's origin is unresolved (ledger flag 11). Room call if the count is ever ruled to start in February. |
+| E7 | sunday_fix | Tack let that sit a while. He knew what Wes had promised her in Chicago. He knew what a man sounded like when that was the trouble, and he could tell | Tack let that sit a while. He knew what a man sounded like when the trouble was a thing he had not said yet, and he could tell | Wes never told Tack about the Bloomington promise. In E6, Tack's "Tell her. In Bloomington." is a coincidence (ledger E7 flag 4, CONFIRMED ERRATUM). "He did not ask what." stands. |
+| E8 | last_monday | — | — | Discarded. Not an error. In S5E06 southbound (c12 Call), Wes's Saturday report is literally two sentences, "Saturday she asked me not to. I didn’t.", and Hannah answers "That’s two people doing a hard thing." Friday's DePaul line was separate. "Two sentences about a Saturday … two people in them" is exact. |
+| E9 | the_kerb | — | — | Discarded. Not a contradiction (the woman goes unnamed; naming Kelsey is optional and a room call). |
+
+No SEALED material is quoted here. No minor is placed near sexual framing (Teddy's edit is one word in his game note).
