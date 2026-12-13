@@ -2438,3 +2438,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E01-2 Kiss spot:** the chained limestone quarry gate off Rockport Road, after the Ellettsville lamp-shade errand; radio off; nobody sees.
 - **S6E01-3 Courtney:** a FULL, graphic scene (not X-brief). Courtney is clear-eyed and asks; consent beyond doubt. The sadness lands in the morning: 5:40 porch, no note, her cutaway.
 - **S6E01-4 Blow-up:** words only. Loud, close, in Bennett Shaw's face; someone steps between; no shove, no punch. Twist into defending Reid; "I liked the true part." stands.
+- **S6E01-5 Kelsey cutaway:** in S6E2. "Backup boyfriend" (her phrase) reaches Franklin a few days after the function, via Dani; Kelsey hears her own words in a stranger's mouth.
