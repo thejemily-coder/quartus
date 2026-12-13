@@ -320,7 +320,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had answered the first one for him. She was sixteen, awake at 2:19 on a school night, and she had asked him the same thing yesterday with her feet on his dashboard and been given a joke for it. She had waited until he was eighty miles off and tried again."
+     "text": "She had answered the first one for him. She was fifteen, awake at 2:19 on a school night, and she had asked him the same thing yesterday with her feet on his dashboard and been given a joke for it. She had waited until he was eighty miles off and tried again."
     },
     {
      "t": "choice",
@@ -4078,7 +4078,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "“Okay,” said Nora. It was his own word, handed back. She had stolen it years ago and never once used it warm before. Then she hung up, because she was sixteen and it had been forty seconds."
+       "text": "“Okay,” said Nora. It was his own word, handed back. She had stolen it years ago and never once used it warm before. Then she hung up, because she was fifteen and it had been forty seconds."
       },
       {
        "t": "set",

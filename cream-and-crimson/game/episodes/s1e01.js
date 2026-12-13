@@ -230,7 +230,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Nora was sixteen and had his phone. She had taken it out of the cup holder somewhere around the Martinsville stoplights, without asking, and had been doing something to it ever since with the focus of a bomb tech."
+     "text": "Nora was fifteen and had his phone. She had taken it out of the cup holder somewhere around the Martinsville stoplights, without asking, and had been doing something to it ever since with the focus of a bomb tech."
     },
     {
      "t": "p",

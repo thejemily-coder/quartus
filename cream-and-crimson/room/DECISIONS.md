@@ -2430,3 +2430,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S6 BIBLE / S6E01 QUESTIONS (user Q&A after the S6 bible)
 - **B1 Nora's birthday:** Sun Sep 19, 1993. She turns 17 in S6E4, at home in Carmel. The S1E01-E03 "sixteen" lines are corrected to "fifteen" (and the ledger), and those episodes are republished.
+- **B2 Owen's bid:** Owen asks Wes Wed Sep 1 (Ballantine steps, daylight, once); "I'll think about it." The bid comes after fall rush, Mon Sep 27, the same porch night as Lincoln's ("Unanimous. I counted."). They accept together.

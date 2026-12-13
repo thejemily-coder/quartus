@@ -1143,7 +1143,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "And Nora. Sixteen, sunglasses, a camera bag across her chest like a bandolier, saying nothing and getting all of it. Her hug was quick and real. Then she stepped back and looked at his face for about the length of a shutter, and whatever she got, she kept."
+     "text": "And Nora. Fifteen, sunglasses, a camera bag across her chest like a bandolier, saying nothing and getting all of it. Her hug was quick and real. Then she stepped back and looked at his face for about the length of a shutter, and whatever she got, she kept."
     },
     {
      "t": "p",
@@ -1215,7 +1215,7 @@ CC.registerEpisode({
       },
       {
        "t": "p",
-       "text": "Nora looked at her brother. It was one second, and it had an expression in it that he had not seen since before. Then the sunglasses went back on, and she was sixteen again and unimpressed by a building."
+       "text": "Nora looked at her brother. It was one second, and it had an expression in it that he had not seen since before. Then the sunglasses went back on, and she was fifteen again and unimpressed by a building."
       }
      ],
      "else": [
