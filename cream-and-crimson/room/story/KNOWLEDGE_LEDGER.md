@@ -3280,3 +3280,5 @@ Read from the final page. First-listed forks: c2 Scored; c1 Truth ("That's me. W
 7. **Hannah rule count:** Wes's count of Piper is "fifth" here; s5e05 logged four by Jul 16 (fine); Hannah's "Four. Two." (s5e05 c6) are the S5E05 reports, not S5E06's.
 8. **Tag / ΛΝ SUMMER thread:** Rhett's trimmed text reaches "the brothers" (Tack, Sully, Teo and others); only Wes and (by observation) Rhett know "the Desk" is Caroline; do not let Teo/Sully/Tack decode it unprompted.
 9. **Reid's iPhone 4 and Piper's iPhone 4:** both phones are the iPhone 4 (era block: reid, piper, rhett); Rhett's has been owned "and not mentioned"; Wes still holds the 3GS.
+
+- **S5E06 addition (user; untagged, Sat Aug 7, 12:15 PM gate):** Caroline walks Wes up the path by the hand in front of the group. TEO, to Kasia (who is studying the empty sky): **"So we could have just said it last night. Good to know. That's helpful for the school year."** Teo has now said it aloud; Rhett, Sully and Teo all know that Kasia knows they know. Kasia said nothing. Teo must not repeat it as new; a knowing callback in S6 is fair.

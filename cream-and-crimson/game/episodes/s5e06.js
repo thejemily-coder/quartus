@@ -5526,7 +5526,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then she walked straight up to him. She did it in front of four Lambda Nu brothers and a nurse from Hammond and her own friend, in the middle of the day, and she did not go round anybody. She took his hand, the right one. It was to get through the gate; the crowd was thick there, and a person might have needed one. They went through. On the far side there was room for forty people to walk abreast, and she did not give it back."
+     "text": "Then she walked straight up to him. She did it in front of four Lambda Nu brothers and a nurse from Hammond and her own friend, in the middle of the day, and she did not go round anybody. She took his hand, the right one. It was to get through the gate; the crowd was thick there, and a person might have needed one. They went through. On the far side there was room for forty people to walk abreast, and she did not give it back. She walked him on up the path with it, out in front of all of them, as if the five behind were a procession she had arranged."
     },
     {
      "t": "p",
@@ -5546,7 +5546,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The others took it each in his own way. Kasia looked at the sky, which was empty. Teo looked at the exit. Sully grinned at his shoes. Yesenia put her mouth to Teo’s ear, very pleased, and did not get it quiet enough. “Oh. They’re *friends* friends.”"
+     "text": "The others took it each in his own way. Kasia looked at the sky, which was empty, and went on looking at it with great attention. Teo looked at Kasia looking at the sky. He had spent the whole of Friday night with a sentence in his mouth that he could not say in front of her, and so had Rhett, and so had Sully, and they had said things about a girl from DePaul instead. He considered Kasia now the way he considered a receipt that did not add up. “So we could have just said it last night,” said Teo, to Kasia and nobody else. “Good to know. That’s helpful for the school year.” Kasia did not take her eyes off the sky. Sully grinned at his shoes. Yesenia put her mouth to Teo’s ear, very pleased, and did not get it quiet enough. “Oh. They’re *friends* friends.”"
     },
     {
      "t": "p",

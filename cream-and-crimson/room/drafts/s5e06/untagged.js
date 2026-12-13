@@ -3,7 +3,7 @@
 //    UNTAGGED; frame 22: Wes and a girl with a pen, he tagged, she not). Bernie: *huh.* wes.exposure +1. Still not Facebook friends.
 // b2 12:15, the gate. "She is to be sworn at two." (V: Kagan took the oath Sat Aug 7, 2:00 PM EDT = 1:00 PM CDT); "Sworn." a little after one, to the phone. T40: she takes his hand through the gate crowd and keeps it.
 //    "Good morning, Wes." (her "Wes" #2 of the visit.)
-// b3 the group registers it (Kasia / Teo / Sully / Yesenia "*friends* friends" / Rhett "two editions" / "the abridged").
+// b3 the group registers it (Kasia / Teo, to Kasia: "So we could have just said it last night... helpful for the school year." (user addition) / Sully / Yesenia "*friends* friends" / Rhett "two editions" / "the abridged").
 // b4 the day; Kirk–Giannoulias in a food line ("He has been to our house. He admired a lamp."). Wes puts no question to her all day.
 // b5 THE WHOLE SET (an unnamed band, the north field): T41, her back against his chest, his arms round her, fifty minutes, in plain view.
 //    E5 READ (P10; REAL = ask): s5e5Dance (ask | listen | joke) -> ONE if-chain, all three written.
@@ -39,11 +39,11 @@ PART('untagged', {
     { t: 'p', text: "She came up the steps by herself." },
     { t: 'p', text: "There was no hat. Her hair was down, and she had flat shoes on, and a blue cotton dress he had never seen. The watch was the same watch. From ten yards off she held up the black telephone over the heads of the people between them, as one holds up a newspaper." },
     { t: 'p', text: "“Two o’clock,” Caroline called. “She is to be sworn at two. On a Saturday. The desk has views.”" },
-    { t: 'p', text: "Then she walked straight up to him. She did it in front of four Lambda Nu brothers and a nurse from Hammond and her own friend, in the middle of the day, and she did not go round anybody. She took his hand, the right one. It was to get through the gate; the crowd was thick there, and a person might have needed one. They went through. On the far side there was room for forty people to walk abreast, and she did not give it back." },
+    { t: 'p', text: "Then she walked straight up to him. She did it in front of four Lambda Nu brothers and a nurse from Hammond and her own friend, in the middle of the day, and she did not go round anybody. She took his hand, the right one. It was to get through the gate; the crowd was thick there, and a person might have needed one. They went through. On the far side there was room for forty people to walk abreast, and she did not give it back. She walked him on up the path with it, out in front of all of them, as if the five behind were a procession she had arranged." },
     { t: 'p', text: "“Good morning, Wes.”" },
     { t: 'p', text: "“Morning.”" },
     { t: 'set', fx: { flag: { s5Visit4: true } } },
-    { t: 'p', text: "The others took it each in his own way. Kasia looked at the sky, which was empty. Teo looked at the exit. Sully grinned at his shoes. Yesenia put her mouth to Teo’s ear, very pleased, and did not get it quiet enough. “Oh. They’re *friends* friends.”" },
+    { t: 'p', text: "The others took it each in his own way. Kasia looked at the sky, which was empty, and went on looking at it with great attention. Teo looked at Kasia looking at the sky. He had spent the whole of Friday night with a sentence in his mouth that he could not say in front of her, and so had Rhett, and so had Sully, and they had said things about a girl from DePaul instead. He considered Kasia now the way he considered a receipt that did not add up. “So we could have just said it last night,” said Teo, to Kasia and nobody else. “Good to know. That’s helpful for the school year.” Kasia did not take her eyes off the sky. Sully grinned at his shoes. Yesenia put her mouth to Teo’s ear, very pleased, and did not get it quiet enough. “Oh. They’re *friends* friends.”" },
     { t: 'p', text: "Rhett had stopped walking. He stood with his coffee held a little out to the side." },
     { t: 'p', text: "“Miss Whitlock. Strand had not understood that you came in two editions.”" },
     { t: 'p', text: "“Mr. Strand. Yesterday’s was the abridged.”" },
