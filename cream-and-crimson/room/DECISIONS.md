@@ -2435,3 +2435,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **B4 Drafted lines kept:** Tack (Homecoming roof): "Catcher, I seen her look at you. You're just hidin' it from him. That's not the same as hidin'." Caroline before the condom question: "You said done dating." / "Dating." / "I know the word I'm using." Writers may adjust rhythm around them only.
 - **B5 Piper girlfriend stretch:** about three weeks, from Homecoming weekend (mid-Oct) to early November, when she ends it.
 - **S6E01-1 "What do you want?":** Wes asks it FRIDAY, in the Saab, at the dark spot, just before the kiss (overrides the bible, which had the Sat hedge walk). Her answer is the kiss; after it, "That was the answer. Don't make me say it as well." still stands. The Saturday late walk still happens, without the question.
+- **S6E01-2 Kiss spot:** the chained limestone quarry gate off Rockport Road, after the Ellettsville lamp-shade errand; radio off; nobody sees.
