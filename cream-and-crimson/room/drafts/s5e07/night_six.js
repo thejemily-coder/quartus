@@ -4,7 +4,7 @@
 // Needle-drop: "Love the Way You Lie" (No. 1 that week) on Nana Lou's kitchen radio, across a yard; title only, no lyrics.
 // m4 s5e07m4_midohio (now | later) -> s5e7MidOhio. Mid-Ohio, Sun Aug 8 (V: Franchitti held off Power by about half a second; Power on pole;
 //   late cautions for spins): she calls the last laps in ~90 words with no names and stops before the flag.
-// PROVISIONAL E6 (§1.5 #7): the Hamilton on her sill, one exchange per s5e6Watch (guess | count | hold).
+// E6 read (§1.5 #7; real save: s5e6Watch 'guess'): the Hamilton on her sill, one exchange per s5e6Watch (guess | count | hold).
 // c3 carry-forward (s5PiperFair fish | flag | lost): the thing on the sill.
 // Protection on the page: the red Folgers can marked PIT. Both adults (Wes 19; Piper 18).
 // NEVER: Mick seeing him; a morning; any comparison to Hannah; "Kincaid" from her (S6E1).
@@ -39,7 +39,7 @@ PART('night_six', {
     { t: 'p', text: "“Ten to go at Mid-Ohio, folks, and it’s the Scotsman out front, and he got there in the pits, which is where you win this place, and the Australian who started on pole is on his gearbox through the Keyhole and does not like it one bit. Seven to go. Somebody at the back of the field spins. Yellow. They bunch it up, and there goes everything the Scotsman banked. Green, four to go, and the Australian is all over him into Madness, he looks low, he looks high, and he cannot find the door, because there is no door, because the Scotsman is not *giving him a door* — ” She stopped. She put the microphone down that was not there. “You know who won. I’m not doing the part you know.”" },
     { t: 'p', text: "“By how much?”" },
     { t: 'p', text: "She looked at him. “Half a second,” she said. “About.” She seemed to think that over, out there in the dark, and then she let it go." },
-    // PROVISIONAL E6 (§1.5 #7): the Hamilton comes off on her sill; one exchange per s5e6Watch (guess | count | hold). The full payoff is S6's.
+    // E6 read (§1.5 #7): the Hamilton comes off on her sill; one exchange per s5e6Watch (guess | count | hold). The full payoff is S6's.
     { t: 'p', text: "When they climbed back in through the window he took the Hamilton off and set it on the sill, face up, where it would be out of the way. It said twenty-five to eleven. Piper looked at it there in the fan’s draught." },
     { t: 'if', cond: "f.s5e6Watch === 'count'", then: [
       { t: 'p', text: "“Twenty?” she said, of the crown, not reaching for it." },
@@ -50,7 +50,7 @@ PART('night_six', {
         { t: 'p', text: "“I know you’re not.” He left it where it was. It was the first time he had put it down in a room that was not his own." }
       ], else: [
         { t: 'p', text: "“Still guessing?” she said, of the watch, not reaching for it." },
-        { t: 'p', text: "“Less.” It was true. It had been less since a paneled den and a woman’s thumb, and he saw her see that it was true, and file it, and not make anything of it." }
+        { t: 'p', text: "“Less.” It was true. It had been less since a paneled den and a lamp, where he had said six years of it out loud and she had told him the thing was for telling time. He had wound it every night since without asking it anything. He saw her see that it was true, and file it, and not make anything of it." }
       ] }
     ] },
     { t: 'p', text: "Then she turned round and put both hands flat on his chest and walked him backward to the bed, talking." },

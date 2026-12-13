@@ -9,7 +9,7 @@
 //   Labor Day. She tells Wes before anyone. The column stays OPEN (s5ColumnOpen). She does not concede the fight; he does not repeat the ask.
 // Seam with C (sc 4-6): "I was at the State Fair yesterday. With somebody." / "I know what a fair is." MUTUAL JEALOUSY, level: a wedding in
 //   Winnetka on Saturday; she was taken; she danced. Neither asks a follow-up. Reid is not named.
-// PROVISIONAL E6 (§1.5 #20): caroline.trust +1 guarded at 35 (34 -> 35 on the provisional path; 33 -> 34 if E6 pays nothing).
+// E6 read (§1.5 #20): caroline.trust +1 guarded at 35 (real save after E6: 34 -> 35, the cap).
 // Name budget: her "Wes" 1 (E7 3 of 6, in the fixed speech). His "Caroline": 0.
 // NEVER: "I'm keeping it"; "for you"; the promise; a decision; "Good." as her verdict (spent).
 // Flags: s5e7Sunday, s5ColumnFixed, s5ColumnOpen, s5TackSunday0815, s5LincolnSunday0815.

@@ -2,7 +2,7 @@
 // Sun Aug 22, 2010, 8:00 AM to ~8:40 AM. The Kincaid driveway, the kitchen, the pantry door.
 // The Accord loaded; Ellen's Odyssey loaded heavier, Jim to drive it. Ellen not coming: collar, dentist, "You have sheets?" / "I have sheets." /
 //   "You have the other sheets." Teddy in a T-shirt lettered MOVING STAFF in marker.
-// PROVISIONAL E6 (§1.5 #13) s5e6Lifeguard (true | days | quiet): the file reopens ("I'm reopening it in August") for one exchange. One if-chain.
+// E6 read (§1.5 #13; real save: s5e6Lifeguard 'true') s5e6Lifeguard (true | days | quiet): the file reopens ("I'm reopening it in August") for one exchange. One if-chain.
 //   Nora's one word from the porch is the same in all: "Denied."
 // Sheets (arithmetic; seam with sc 11's 309 / 3 on Thu Aug 19): refrigerator ***13 = 306 DAYS.*** and pantry door ***TO BE VACATED IN 0 DAYS***
 //   + ***OCCUPANCY TRANSFERS AT NOON. T.K.*** Teddy posts at bedtime by his own rule ("I don't put it up till bed"); this morning he broke it
@@ -30,7 +30,7 @@ PART('moving_staff', {
     { t: 'p', text: "“I have sheets.”" },
     { t: 'p', text: "“You have the other sheets.” She did not mean it as a question, and he did not answer it as one. He had them. She had put them in the box herself, folded in thirds and then in thirds again." },
     { t: 'p', text: "Teddy came out of the side door in a white T-shirt on which he had written, across the chest in black marker, in capitals that got smaller as he ran out of shirt, ***MOVING STAFF***. He had a clipboard. He went straight past Wes to the steps of the front porch, where Nora sat in her army jacket over pajama shorts with a mug and the Nikon in her lap, not shooting anything yet." },
-    // PROVISIONAL E6 (§1.5 #13): s5e6Lifeguard (true | days | quiet). The file reopens for one exchange; Nora's one word is the same in all.
+    // E6 read (§1.5 #13): s5e6Lifeguard (true | days | quiet). The file reopens for one exchange; Nora's one word is the same in all.
     { t: 'if', cond: "f.s5e6Lifeguard === 'days'", then: [
       { t: 'p', text: "“It’s August,” Teddy told her, and turned a page. “On July thirty-first Wes asked me the days so he wouldn’t have to ask you anything. I told him three twenty-eight. It is now three-oh-six. The file has been closed twenty-two days, and that’s long enough. The file is reopened.”" }
     ], else: [

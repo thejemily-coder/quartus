@@ -6,8 +6,9 @@
 //   for anything. Don't begin with this." Unfixed at 2:04 AM by the Hamilton.
 // c2 ★ s5e07c2_column (push | ask | once) -> s5ReadeColumn = 'push' | 'ask' | 'let_be'. In all three he asks; all three are about the
 //   column ONLY (the flood piece, the church hat, the man at the courthouse she has not written yet).
-// PROVISIONAL E6 (§1.5 #3): s5e6After (okay | here | name) -> her one line before the verbatim line. ONE if-chain, all three written.
-// PROVISIONAL E6 (§1.5 #19): caroline.tension +1 ONLY if < 35 (at cap on the provisional path: no fx). Text identical.
+// E6 read (§1.5 #3): s5e6After (okay | here | name) -> her one line before the verbatim line. ONE if-chain, all three written.
+//   REAL SAVE: 'name' (his S5 "Caroline" count is 8): she marks that he has said it lately, and that she thanked him for the hill's (s5e06 the_hill: "Thank you.").
+// E6 read (§1.5 #19): caroline.tension +1 ONLY if < 35 (real save after E6: 35, the cap, so no fx). Text identical.
 // Name budget: his "Caroline" 1 (the only one in group A); her "Wes" 1 here (E7 2 of 6: "Goodnight, Wes.").
 // Seam: the four earlier pieces were read to her from THIS STEP (S5E04 cold_open, line_cooks; S5E05 capped; S5E06 the_fourth_piece),
 //   so b3 says "on this step" (the sheet's "at this table" does not match the page).
@@ -73,10 +74,10 @@ PART('dont_begin', {
     { t: 'p', text: "“It is not a thing that one simply *keeps,*” she said. “You speak as though it were a coat. It is eight hundred words a fortnight under a name that is not mine, in a town where I am to be watched from breakfast, and you have not the smallest idea what it would—”" },
     { t: 'p', text: "“Caroline.”" },
     { t: 'p', text: "She stopped." },
-    // PROVISIONAL E6 (§1.5 #3): s5e6After — what he said on the hill after she asked him not to (okay | here | name). On 'name' his S5
-    //   "Caroline" count is 8 and she marks that he has said it lately; on 'okay' / 'here' she reports it as new. One line each.
+    // E6 read (§1.5 #3): s5e6After — what he said on the hill after she asked him not to (okay | here | name). On 'name' (the real save) his S5
+    //   "Caroline" count is 8: she marks that he has said it lately and that the hill's was thanked; on 'okay' / 'here' she reports it as new.
     { t: 'if', cond: "f.s5e6After === 'name'", then: [
-      { t: 'p', text: "“You said my name on a hill,” she said, “and now you say it like a brief.” Her voice had dropped and gone very even. “I knew what to do with the first one. I have not decided about this.”" }
+      { t: 'p', text: "“You said my name on a hill,” she said, “and now you say it like a brief.” Her voice had dropped and gone very even. “You are getting free with it. I thanked you for that one. It was a kindness, and it asked for nothing. I shall not be thanking you for this.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6After === 'here'", then: [
         { t: 'p', text: "“You said my name,” she said. Her voice had dropped and gone very even. She set the fact down between them as she would have set down a glass, and she left it there to be looked at before she spoke again." }
@@ -113,8 +114,7 @@ PART('dont_begin', {
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Goodnight, Wes.”" },
     { t: 'p', text: "“Goodnight,” he said, and he said it to nothing. The line had closed on the last letter of his name." },
-    // PROVISIONAL E6 (§1.5 #19): tension is at cap (35) on the provisional path, so this pays nothing there; on a real E6 path that left it
-    //   below 35 it pays the bible's +1. The text above is identical either way.
+    // E6 read (§1.5 #19): tension is at cap (35) on the real save, so this pays nothing; the guard stays for any save below 35. Text identical.
     { t: 'if', cond: "s['caroline.tension'] < 35", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
     { t: 'p', text: "He sat on a while with the dead phone on his knee. Then he went in." }
   ],

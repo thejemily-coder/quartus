@@ -17,7 +17,8 @@
 //   second floor; no title track quoted, no lyrics.
 // m11 s5e07m11_roof (first | doug | quiet) -> s5e7Roof (id, order, flags unchanged; prompt and the 'quiet' option TEXT re-set for the back
 //   stair: "Hold the door and say nothing.", was "Climb out and say nothing."). Sets s5PiperNight7, s5CampusRoof. piper.spark +1 (cap 20).
-// No PROVISIONAL E6 dependency. (The Buick ringtone is E6 m2 'again' only, so it is not used: the text arrives on HIS phone.)
+// No E6 dependency. (The Buick ringtone is E6 m2 'again' only, which is the real path, but it is HER phone's tone; the text here
+//   arrives on HIS phone, so nothing reads it.)
 // NEVER: "Kincaid"; a label; anyone on the back stair; Whitney's name; Hannah's read; Caroline.
 PART('tracks_open', {
   title: "Track’s Open",

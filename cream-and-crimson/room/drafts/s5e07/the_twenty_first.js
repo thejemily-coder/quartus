@@ -10,8 +10,9 @@
 // m8 s5e07m8_print (wall | box | ask) -> s5NoraPrint; nora.trust +1 (any; guarded < 25). On *ask* ("Why this one?", Dale's question in
 //   his mouth; a knowing callback to his own Jul 17 "Dale wants to know why. Do you?"): "Because nobody's in it and you can tell who."
 // Nora, senior year: *Mockingjay* Tuesday (Aug 24, V), pre-ordered, not lending it to Teddy.
-// PROVISIONAL E6 (§1.5 #10, second half) s5e6Map (same | truck | quiet): one if-chain at the Camry. Her sc 9 lines are NOT repeated as new
-//   (same: "Day behind." as a knowing callback; truck: her father with the box he practiced on the stairs; quiet: she taps the tape on the box
+// E6 read (§1.5 #10, second half; real save: s5e6Map 'truck') one if-chain at the Camry. Her sc 9 lines are NOT repeated as new
+//   (same: "Day behind." as a knowing callback; truck: her father with the box he practiced on the stairs, following in his own car to
+//   carry it down the hall at Forest; nobody says "truck"; quiet: she taps the tape on the box
 //   she built Tuesday). "Eight?" "Eight." in all. She drives. Forty seconds; not a goodbye scene.
 // Ruth Ann's letter (her turn): home news; her answer to his third question (s5e5ThirdQ = kind); the line, reported without comment:
 //   "Caroline writes that she has washed the Saab..." He reads it standing up. It goes in his pocket (sc 26 keeps it there).
@@ -74,9 +75,9 @@ PART('the_twenty_first', {
     { t: 'p', text: "He was not going to stop, and then he was in the Reyes driveway with the engine running." },
     { t: 'p', text: "The white Camry sat nose out, the way it always did, with the trunk up and the back seat packed to the windows: a laundry basket of shoes, the blue flannel shirt folded on top of it, a desk lamp lying on its side like something asleep. The black Garmin was suctioned to the windshield. Linda Reyes stood on the front porch in a housecoat with a mug, between one night shift and the next, and lifted the mug an inch at him." },
     { t: 'p', text: "Hannah came out of the side door with a box in her arms marked ***MISC — HEAVY***, which, he would have bet, was the coffee maker and her father’s idea of a toolbox." },
-    // PROVISIONAL E6 (§1.5 #10, second half): s5e6Map (same | truck | quiet). Her sc 9 lines are not repeated as new.
+    // E6 read (§1.5 #10, second half): s5e6Map (same | truck | quiet). Her sc 9 lines are not repeated as new.
     { t: 'if', cond: "f.s5e6Map === 'truck'", then: [
-      { t: 'p', text: "Behind her came her father, Andrés, in his pharmacy polo, carrying a floor fan down the side steps the way a man carries a trophy he has been practicing with. He set it in the back seat with ceremony. Hannah looked at Wes over the top of her box. “Covered,” she said. “I told you.”" }
+      { t: 'p', text: "Behind her, down the side steps, came her father, Andrés, in his pharmacy polo, with a second box held out in front of him at exactly the height of a man who has rehearsed it on a staircase. He walked it past the Camry to his own car at the curb, which was packed as well, and set it on the passenger seat and put the belt across it. He would be carrying that box down a hall in Forest Quad by suppertime if it killed him. Hannah looked at Wes over the top of hers and said nothing about trucks. She did not have to." }
     ], else: [
       { t: 'if', cond: "f.s5e6Map === 'quiet'", then: [
         { t: 'p', text: "In the trunk, square in the corner, sat the box she had built on the basement carpet on Tuesday morning in four strokes of the tape gun. She said nothing about it. On her way past she tapped its tape once with two fingers, the way you tap a monitor to see if it is still reading." }

@@ -9,9 +9,11 @@
 //    campus a great deal of grief, so she is in no danger; TWO RULES STAND: both single for both of them (talking counts), and never
 //    at Lambda Nu; both so she is not pulled into his drama, which she gathers grows by the day. Ends on her number: 8.
 // b2 Sully through the wall: 195 (Aug 26). Immy, all caps (thread IMMY (FOOTNOTES)); Wes: "noted". s5ImmyCaps.
-// b3 PROVISIONAL E6 (§1.5 #21): Reid placed for SUNDAY (Q5). s5ReidRelieved -> his 10:20 text (thread "(847) 555-0142": Reid's number is
+// b3 E6 read (§1.5 #21; real save: s5ReidRelieved true -> his text): Reid placed for SUNDAY (Q5). s5ReidRelieved -> his 10:20 text (thread "(847) 555-0142": Reid's number is
 //    unsaved in Wes's phone, as all summer); else -> her one line, from Tuesday's call (#137), "Reid drives down Sunday." s5ReidSunday.
-// b3 PROVISIONAL E6 (§1.5 #16): s5e6Party === 'pie' -> her one line about the party she left ("There was pie."); here/weather: she does not return to it.
+// b3 E6 read (§1.5 #16): s5e6Party === 'pie' -> her one line about the party she left ("There was pie."); here/weather: she does not return to it.
+//    REAL SAVE: 'here' -> no line; Sean's name is not repeated anywhere in this scene.
+// b5 E6 read (§1.5 #3): on s5e6After 'name' the narration at his "Caroline." counts the hill's too (thanked) beside the fight's (not); else the fight's only.
 // b4-b6 the call: she drives down Saturday; leaves at one; will not say what time that makes it. "You'll be on that porch. You are always on
 //    that porch." Her "Wes": TWO (budget 5 and 6 of 6), the second the last word of the call. His "Caroline": ONE (2 of 2): "Caroline. Drive careful."
 //    "I don't know how to be in the same town as you. I've only done it badly." (contracted on purpose: her tell.)
@@ -58,7 +60,7 @@ PART('thursday', {
     ] },
     { t: 'p', text: "He did not know which eleventh. With Imogen Daugherty you were not meant to." },
     { t: 'set', fx: { flag: { s5ImmyCaps: true } } },
-    // PROVISIONAL E6 (§1.5 #21): Reid placed for Sunday. s5ReidRelieved (set in E6 brother_k) -> his own text; otherwise the same fact comes from her, Tuesday.
+    // E6 read (§1.5 #21): Reid placed for Sunday. s5ReidRelieved (set in E6 brother_k) -> his own text; otherwise the same fact comes from her, Tuesday.
     { t: 'if', cond: "f.s5ReidRelieved", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: '(847) 555-0142', items: [
         { from: 'reid', text: "brother k. thanks for having an eye on her at lolla. down sunday, house needs a ladder and i need a beer", time: 'Thu 10:20 PM' },
@@ -83,7 +85,7 @@ PART('thursday', {
     { t: 'p', text: "“He may have it Saturday.” She let the word go by as though it were any other. “I drive down Saturday. I am going to leave at one. I am not telling you what time that makes it. You can subtract, and I have decided to let you.”" },
     { t: 'p', text: "He could subtract. An hour came off for the clocks, and then there was the whole length of Indiana, at whatever speed she drove it. It came out to half past six, about. He did not say the number. If he said it she would have to say something back, and then it would be a plan." },
     { t: 'p', text: "He knew one more thing about Saturday, and he was not supposed to. It had come down from LaGrange County in an envelope, in a round hand. The car had been washed. He kept that." },
-    // PROVISIONAL E6 (§1.5 #16): s5e6Party. pie -> she returns once to the party she left; here / weather -> she does not return to it (no line).
+    // E6 read (§1.5 #16): s5e6Party. pie -> she returns once to the party she left; here / weather -> she does not return to it (no line).
     { t: 'if', cond: "f.s5e6Party === 'pie'", then: [
       { t: 'p', text: "“There was pie,” she said. “At the party I left. You asked me that from a back step, and I gave you the tart, because the tart was the better story. There was also a pie. Nobody had touched it. I should have said.” She did not tell him why it had come back to her tonight, among the boxes, and he did not ask. He put it away with the other things she had corrected late." }
     ] },
@@ -97,7 +99,11 @@ PART('thursday', {
     { t: 'p', text: "All summer there had been a wire between them, and they had been very good on a wire. It had kept her two hundred miles off, where a person could say things. After Saturday there would be a town and a street, and both of them walking around in it with their hands at their sides. Neither of them had said one word tonight about what happened then. They were not going to. That belonged to the town." },
     { t: 'p', text: "“I’ve only done it one way too,” he said. “We’ll be bad at it for about a week.”" },
     { t: 'p', text: "“A week. That is an estimate from a man who pours floors. I shall hold you to it like a contractor.” But her voice had come back down to where she lived. “I have a great deal of tape left and nothing to put it on. I am going to stop before I begin on the furniture.”" },
-    { t: 'p', text: "“Caroline.” He had spent it once on this telephone already, two weeks ago, in a fight. He spent it better now. “Drive careful.”" },
+    { t: 'if', cond: "f.s5e6After === 'name'", then: [
+      { t: 'p', text: "“Caroline.” He had said it on a hill, and been thanked for it. He had said it on this telephone two weeks ago, in a fight, and had not been. He said it now for neither reason. “Drive careful.”" }
+    ], else: [
+      { t: 'p', text: "“Caroline.” He had spent it once on this telephone already, two weeks ago, in a fight. He spent it better now. “Drive careful.”" }
+    ] },
     { t: 'p', text: "“I drive beautifully. It has been remarked upon in three counties.” He could hear that she was smiling, and that she had not decided to. “I shall drive carefully as well. That is two things, and you are only owed one.”" },
     { t: 'p', text: "“I’ll take two.”" },
     { t: 'p', text: "“Yes. You do, now.” She was quiet for a moment. The fan turned. Down on Jordan a car went by with its windows open and somebody singing in it, badly and all the way. “Goodnight, Wes.”" },

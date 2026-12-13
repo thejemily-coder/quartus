@@ -2,17 +2,17 @@
 // The Reyes basement, Morse Reservoir, Noblesville; the side door propped with one of the two boxes, now built; the tape gun on the stairs;
 //   the oatmeal sectional; the mirror over the treadmill with the card in it: *me: 6.*
 // USER BEAT (DECISIONS S5E07 Q3): he tells her about the State Fair first thing (she already knew there would be one: Speedway, by rule).
-// PROVISIONAL E6 (§1.5 #1): s5e6Road (call | text | monday). call: nothing retold; one line. text: the gate kiss first thing ("A girl from
+// E6 read (§1.5 #1; real save: s5e6Road 'call'): s5e6Road (call | text | monday). call: nothing retold; one line. text: the gate kiss first thing ("A girl from
 //   DePaul kissed me at a gate. That was all of it."), then the hill as one fact. monday: the gate kiss first thing, then the hill whole, in
 //   order, fact only (never the promise, never her words). She files all of it without grading. Non-call paths set s5HannahKnowsGateKiss
-//   and s5HannahHillTold.
-// m5 s5e07m5_fairtold (first | asked) -> s5e7FairTold. PROVISIONAL E6 (§1.5 #9): how he opens the Fair, per s5e6Quiet (order | word | watch;
+//   and s5HannahHillTold; the call path sets s5HannahHillTold too (she was given the hill fact on the I-65 call; E6 set only the kiss flag).
+// m5 s5e07m5_fairtold (first | asked) -> s5e7FairTold. E6 read (§1.5 #9; real save: s5e6Quiet 'order'): how he opens the Fair, per s5e6Quiet (order | word | watch;
 //   the *watch* opening starts from the ring-toss object per s5PiperFair). Content after the opening is identical and matches sc 5 as written:
 //   the question, the answer, rule five, "She watched the wheel go round first."
 // Pulse: before 68 (it was 70 on Aug 2); the after is counted on his neck and withheld ("Tomorrow. With the other one."); sc 9 pays 94.
 // Deviation: her pulse line is "That's a summer of steel." (not "You've had a summer."), so as not to pre-echo Whitney's sc 20 "Somebody's had a summer."
 // NEVER: "I love you"; tears; Piper's name; grading; the word "goodbye"; the column fight; "last" said aloud; Caroline's name.
-// Flags: s5HannahNight6, s5e7FairTold; non-call paths: s5HannahKnowsGateKiss, s5HannahHillTold.
+// Flags: s5HannahNight6, s5e7FairTold, s5HannahHillTold (all paths); non-call paths: s5HannahKnowsGateKiss.
 PART('last_monday', {
   title: "The After",
   location: "Noblesville · the Reyes basement, Morse Reservoir",
@@ -23,7 +23,7 @@ PART('last_monday', {
     { t: 'p', text: "The side door was propped open with a moving box. It was one of the two flat ones from the start of the month, built now and taped along every seam, with *BOOKS — HEAVY* on the side in her small blue capitals and a second line under it, smaller: *(lift w/ legs)*. The tape gun sat on the third stair down, where the next person to use it would trip over it, which was where she always left things she meant to use again." },
     { t: 'p', text: "The basement was the same. The brown carpet, the oatmeal sectional with its far end still on a gallon can of paint, every tube on. The treadmill, and over it the mirror, and in the corner of the frame the white card with the soft corners and the four characters on it that had been there since May. The other flat box was still flat, against the wall. Hannah was sitting on the sound end of the sectional in running shorts and his old blue flannel with the sleeves rolled, and her feet up, and a mug of something on her knee." },
     { t: 'p', text: "“Shoes,” she said." },
-    // PROVISIONAL E6 (§1.5 #1): s5e6Road. call: nothing retold. text: the gate kiss first thing, then the hill as one fact.
+    // E6 read (§1.5 #1): s5e6Road. call: nothing retold. text: the gate kiss first thing, then the hill as one fact.
     //   monday: the gate kiss first thing, then the hill whole, in order, fact only. She files it without grading in every version.
     { t: 'if', cond: "f.s5e6Road === 'text'", then: [
       { t: 'p', text: "He did not take them off. He stood on the bottom stair with the door open behind him and gave her the small one first, because it was the oldest thing he owed her and he had carried it a week." },
@@ -40,7 +40,9 @@ PART('last_monday', {
         { t: 'set', fx: { flag: { s5HannahKnowsGateKiss: true, s5HannahHillTold: true } } }
       ], else: [
         { t: 'p', text: "He stood on the bottom stair with the door open behind him and started on the boots, and she watched him do it with great interest, as she always had. Neither of them went back to Chicago. It had been filed at a gas pump a week ago at one in the morning, and she was not a person who pulled a chart to read it twice." },
-        { t: 'p', text: "“You told me from a highway,” she said, when he had the first one off. That was all she said about it. “I’d rather that than a Monday.”" }
+        { t: 'p', text: "“You told me from a highway,” she said, when he had the first one off. That was all she said about it. “I’d rather that than a Monday.”" },
+        { t: 'p', text: "He had given her two sentences about a Saturday, with a nozzle running, and she had counted two people in them. That was still the whole entry. She did not open it tonight to see whether it had grown." },
+        { t: 'set', fx: { flag: { s5HannahHillTold: true } } }
       ] }
     ] },
     { t: 'choice', id: 's5e07m5_fairtold', style: 'action', prompt: "*Saturday. Speedway. The rule says say it.*", options: [
@@ -56,7 +58,7 @@ PART('last_monday', {
           { t: 'p', text: "“How was Speedway,” Hannah said. It was not a question. It was the place on the form." }
         ] }
     ] },
-    // PROVISIONAL E6 (§1.5 #9): how he opens the Fair, per s5e6Quiet. order: in order. word: one word first, "Loud."
+    // E6 read (§1.5 #9): how he opens the Fair, per s5e6Quiet. order: in order. word: one word first, "Loud."
     //   watch: from the object (the ring-toss object per s5PiperFair). Same content after the opening.
     { t: 'if', cond: "f.s5e6Quiet === 'word'", then: [
       { t: 'p', text: "“Loud,” he said. She waited; two weeks ago she had been given *quiet,* and she knew the word was only the top of the report. “Saturday. Speedway, and the State Fair. That’s the sixth time.”" }
@@ -72,7 +74,7 @@ PART('last_monday', {
           ] }
         ] }
       ], else: [
-        { t: 'p', text: "“Saturday,” he said. “Speedway. We went to the State Fair in the afternoon and I went back to Speedway after. That’s the sixth time.”" }
+        { t: 'p', text: "He gave it to her in order, the way he had given her the quiet one two weeks ago, because that was the method she had countersigned. “Saturday. The State Fair first, from half past two. Then Speedway after, till about half past one. That’s the sixth time.”" }
       ] }
     ] },
     { t: 'p', text: "Then he told her the part that was new, because it was the part that was hers to have by the rule: not what Speedway was like, but what had been said. Behind the Grandstand, with a concert going on over a fence, Speedway had asked him what this was going to be in Bloomington. He told Hannah what he had answered, close to word for word. The same thing it was here. Nobody keeping anything up, nobody putting a name on it. And that if it changed for him, Speedway would hear it from him first, before it was anything. Not a promise. Just the telling." },
@@ -88,7 +90,12 @@ PART('last_monday', {
     { t: 'p', text: "“They made me a cake. It said *KID* on it in blue. Eleven times in May they called me kid, and on Saturday they put it on a cake.” She was quiet a second. “I ate the K.”" },
     { t: 'p', text: "Upstairs the dryer buzzed and stopped. Nobody went up for it. She had a list of what was left to pack on the back of an envelope on the arm of the sectional, and he could see from where he sat that most of it was crossed off, and that the last item, at the bottom, in the same blue capitals as the box, said only *MIRROR?* with the question mark gone over twice." },
     { t: 'set', fx: { flag: { s5HannahNight6: true } } },
-    { t: 'p', text: "“You owe me an after,” she said. “From the ninth. The ninth’s stale. I need a new before first.” She held out her hand, palm up, without looking, and he put his wrist in it. Two fingers. Her eyes on the Garmin. Fifteen seconds; she did not go to thirty." },
+    { t: 'if', cond: "f.s5e6Road === 'call'", then: [
+      { t: 'p', text: "“You owe me an after,” she said. “From the ninth. ‘Pulse is up’ off a gas pump isn’t a number, and I was on a rig. The ninth’s stale. I need a new before first.”" }
+    ], else: [
+      { t: 'p', text: "“You owe me an after,” she said. “From the ninth. The ninth’s stale. I need a new before first.”" }
+    ] },
+    { t: 'p', text: "She held out her hand, palm up, without looking, and he put his wrist in it. Two fingers. Her eyes on the Garmin. Fifteen seconds; she did not go to thirty." },
     { t: 'p', text: "“Sixty-eight.”" },
     { t: 'p', text: "“It was seventy.”" },
     { t: 'p', text: "“That’s a summer of steel. Your heart got the memo.” She kept his wrist a moment longer than the count needed. Then she put it back on his own knee, as if returning something she had borrowed, and stood up, and took the flannel off over her head without unbuttoning it." },

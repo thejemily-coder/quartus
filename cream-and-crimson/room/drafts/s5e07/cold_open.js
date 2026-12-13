@@ -3,8 +3,9 @@
 // b1 ΛΝ SUMMER: Rhett's *the Desk's a summer thing.* (2:48 AM EDT = 1:48 AM CDT) and eleven replies. DEVIATION: the sheet's Naveen and Cole
 //   are not Lambda Nu (Naveen is a Briscoe neighbour, Cole is Zeta Chi) and "nobody outside the house is on the thread", so the replies are
 //   brothers': Drew (*reserved seating*), Dell, Gabe, Teo, Tack. Nobody decodes "the Desk" (ledger flag 8). Sully, who was there, posts nothing.
-// PROVISIONAL E6 (§1.5 #4) s5e6Gate (pass | plain | look): Rhett's follow-up quotes what Wes gave him at the gate; Drew echoes. One if-chain.
-// PROVISIONAL E6 (§1.5 #5) s5e6Stand (near | north | fountain): what Kasia's albums show of Wes. Caroline is in neither Day 2 nor Day 3 in all.
+// E6 read (§1.5 #4; real save: s5e6Gate 'plain'): Rhett's follow-up quotes what Wes gave him at the gate; Drew echoes. One if-chain.
+//   Rhett posts only the public half; the private half ("I like him too... I also hate him.") never goes on the thread (E6 addition).
+// E6 read (§1.5 #5; real save: s5e6Stand 'near'): what Kasia's albums show of Wes. Caroline is in neither Day 2 nor Day 3 in all.
 // m1 s5e07m1_thread (joke | silent) -> s5e7Thread. DEVIATION (period): an iPhone SMS group cannot be muted in 2010; *silent* = he says nothing
 //   on the thread and turns the phone face down.
 // Walt's new line; Beto's count (ten and a half: Aug 9-13, 16-20, the half Saturday). Tue Aug 10: Q8 REVISION: Tack's picture message is CUT;
@@ -31,10 +32,10 @@ PART('cold_open', {
       { from: 'Tack', text: "Strand it’s 3 in the morning in two time zones.", time: 'Mon 6:14 AM' }
     ] },
     { t: 'p', text: "Eleven replies by twenty to seven, from five states and two time zones. Nobody outside the house was on it. Nobody on it knew what the Desk was, except the man who had named it and the man it was about, and the brother who had been there for all three days and had stood nine minutes at the back of a beer tent and not gone in. Sully had posted nothing. Wes noticed that, and was grateful for it, and could not say so on a thread." },
-    // PROVISIONAL E6 (§1.5 #4): s5e6Gate (pass | plain | look). Rhett quotes back what Wes gave him at the gate; Drew echoes the same value.
+    // E6 read (§1.5 #4): s5e6Gate (pass | plain | look). Rhett quotes back what Wes gave him at the gate; Drew echoes the same value.
     { t: 'if', cond: "f.s5e6Gate === 'plain'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'ΛΝ SUMMER', items: [
-        { from: 'Strand', text: "For the record, the subject states: “She’s my friend. She was here.” Strand has nothing to add, darling. Strand rarely does.", time: 'Mon 6:21 AM' },
+        { from: 'Strand', text: "For the record, the subject states: “She’s my friend. She was here.” That is the whole of the statement Strand is releasing. Strand has nothing to add, darling. Strand rarely does.", time: 'Mon 6:21 AM' },
         { from: 'Drew', text: "friend. noted.", time: 'Mon 6:23 AM' }
       ] }
     ], else: [
@@ -51,9 +52,9 @@ PART('cold_open', {
       ] }
     ] },
     { t: 'p', text: "Under it, a notification from Facebook. Kasia had been up too." },
-    // PROVISIONAL E6 (§1.5 #5): s5e6Stand (near | north | fountain). Caroline is in neither Day 2 nor Day 3 on every path.
+    // E6 read (§1.5 #5): s5e6Stand (near | north | fountain). Caroline is in neither Day 2 nor Day 3 on every path.
     { t: 'if', cond: "f.s5e6Stand === 'near'", then: [
-      { t: 'p', text: "*LOLLA DAY 2* at four in the morning, *LOLLA DAY 3* at five. Caroline was in neither. Kasia had seen to that with a care he could feel in every frame. He went back to Day 1 anyway, which was a mistake, and found the one he had been bracing for since Saturday: the south field under the Gaga stage, Reid’s lime polo and his raised telephone in the foreground, and thirty yards back over a hundred heads, untagged, a face that was plainly Wes’s. Days 2 and 3 added nothing to it. That was something." }
+      { t: 'p', text: "*LOLLA DAY 2* at four in the morning, *LOLLA DAY 3* at five. Caroline was in neither. Kasia had seen to that with a care he could feel in every frame. He went back to Day 1 anyway, which was a mistake, and found the one he had been bracing for since Saturday: the south field under the Gaga stage, Reid’s lime polo and his raised telephone in the foreground, held by its bottom corners, and thirty yards back over a hundred heads, untagged, a face that was plainly Wes’s, with its mouth open on the chorus like everybody else’s. Kasia had put no name on it. Days 2 and 3 added nothing to it. That was something." }
     ], else: [
       { t: 'p', text: "*LOLLA DAY 2* at four in the morning, *LOLLA DAY 3* at five. Caroline was in neither. Kasia had seen to that with a care he could feel in every frame. He went through all three albums anyway, the way you walk a slab for a crack you know is not there. He was in plenty of them: Teo’s schedules, Sully’s lemonade, Rhett’s straw hat. On no day was he anywhere near her. On Days 2 and 3 she was nowhere at all." }
     ] },

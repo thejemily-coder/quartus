@@ -3,7 +3,8 @@
 // Ruling 2 (DECISIONS Q9): the dairy sculpture is CHEESE in the Dairy Barn; "the butter cow" is Nana Lou's family name for it, owned once by Piper.
 //   Deviation: her ruling line ends "to a man who was north" (not "at a rock show"): Piper has never been told where north was or what.
 // Ruling 8: no Giant Slide. Generic Midway: a wheel, a ring toss. Year of Pigs (V); the World's Largest Boar, asleep, name not printed.
-// PROVISIONAL E6 blocks: s5e6Fair (b1, her first line); s5e6Timing (b3, the Swine Barn line).
+// E6 reads (real save: s5e6Fair 'copy', s5e6Timing 'sorry'): s5e6Fair (b1, her first line); s5e6Timing (b3, the Swine Barn line).
+//   Timing 'sorry' quotes his E6 text (*i owe you a brickyard*) and the pencil circle (lap 140, twice round); she is not collecting.
 // Seam A->C: Wes carries Friday's call for exactly one sentence at the gate.
 // m3 s5e07m3_cow (call | play) -> s5e7Cow. c3 s5e07c3_wins (fish | flag | lost) -> s5PiperFair.
 // NEVER: the Giant Slide; a butter cow as an object; Mick or Nana Lou in person; the Bloomington question (sc 5's).
@@ -17,7 +18,7 @@ PART('year_of_pigs', {
   blocks: [
     { t: 'p', text: "The lot was a hayfield with a man in an orange vest standing in it, waving cars into rows by a system known only to him. Wes paid the man five dollars and walked to Gate 1 through heat that came up off the grass as well as down from the sky. He had not slept well. Twelve hours ago a woman in Lake Forest had said goodnight to him and hung up on the last letter of his name, and he had brought that with him across a hayfield, and he set it down at the gate because there was somebody waiting there." },
     { t: 'p', text: "Piper was leaning on the ticket booth in cutoffs and a Speedway shirt washed so many times the checkered flag on it had gone gray. Her sunglasses were pushed up in her hair. The black phone stuck out of her back pocket like a gun in a holster. She had her arms folded, and she was timing him across the gravel. He could see her doing it." },
-    // PROVISIONAL E6 (§1.5 #6): Piper's first line at the gate, per s5e6Fair (copy | hold). One paragraph each; same warmth.
+    // E6 read (§1.5 #6): Piper's first line at the gate, per s5e6Fair (copy | hold). One paragraph each; same warmth.
     { t: 'if', cond: "f.s5e6Fair === 'hold'", then: [
       { t: 'p', text: "“Sixty-one hours,” she said, before he got to her. “I filed from a butter cow at five past twelve on a Friday, and Lambda answered at five past one on a Monday morning from a gas pump. Doug ran the clock. Doug’s not mad. Doug’s *impressed.* Nobody’s ever held one of mine that long and come back.”" }
     ], else: [
@@ -47,9 +48,11 @@ PART('year_of_pigs', {
     { t: 'p', text: "“Half a second. Every time. It’s my one thing.” She took the phone out, stood on the toe of his boot for height, and photographed the cheese over the heads of four children. “Doug needs this. Doug’s been waiting all week to see what he scored.”" },
     { t: 'card', kind: 'location', text: "THE SWINE BARN" },
     { t: 'p', text: "The banner over the Swine Barn door said it was the Year of Pigs. Inside it was loud and close and smelled exactly the way it should, and the pens went back in rows a long way under the fans. The World’s Largest Boar had a pen to himself and a card with his name on it, and he was asleep on his side with the whole barn walking past him, the size of a sofa, breathing like the ocean. A girl in a 4-H shirt was hosing down the aisle around him with the care of somebody watering a lawn she was proud of." },
-    // PROVISIONAL E6 (§1.5 #8): one line by the Swine Barn about the timing sheet, per s5e6Timing (scored | sorry | teddy).
+    // E6 read (§1.5 #8): by the Swine Barn, the timing sheet, per s5e6Timing (scored | sorry | teddy).
     { t: 'if', cond: "f.s5e6Timing === 'sorry'", then: [
-      { t: 'p', text: "Piper looked at him over the rail for a long time. “That’s the most relaxed thing I’ve ever seen,” she said. “He’s got a whole fair going on around him and he’s just not in it.” She did not look at Wes. “You still owe me a Brickyard, by the way. Don’t think the pig got you out of it.”" }
+      { t: 'p', text: "Piper looked at him over the rail for a long time. “That’s the most relaxed thing I’ve ever seen,” she said. “He’s got a whole fair going on around him and he’s just not in it.” She did not look at Wes. “You still owe me a Brickyard, by the way. Don’t think the pig got you out of it.”" },
+      { t: 'p', text: "He had sent her that from his mother’s kitchen in July, five words in lowercase, with the lap chart still lying on the hall table behind him. She had them by heart, and she said them like a lap time. “It’s on the books,” he said." },
+      { t: 'p', text: "“It’s on the books in pencil. I went round it twice.” She watched the boar breathe. Her thumb was going on the rail, once a second, keeping count of nothing. “I’m not collecting, Lambda. I just like knowing where it’s parked.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6Timing === 'teddy'", then: [
         { t: 'p', text: "Piper looked at him over the rail for a long time. “That’s the most relaxed thing I’ve ever seen,” she said. She took a picture of the card with his name on it, and then one of the boar. “How’s my archivist. Tell him this is for the archive. Tell him it’s a primary source and he can’t have it till Thanksgiving.”" }

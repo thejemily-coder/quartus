@@ -9,7 +9,7 @@
 //   (plain | light | short) -> s5e7WhitneyReply; he answers on every path; sets s5WhitneyAnswered, s5WhitneyText3. Her one reply, fixed,
 //   an hour later, word for word for sc 20 (Q10: SUNDAY, not Monday): *Sunday, then. Late, once that house has gone quiet. Leave the back stair unlocked, sugar.* Unanswered.
 // Colin: *Madison in the morning. I am on your steps tonight until nine with two objects.* He goes (into sc 13, ink).
-// Flags: s5LastCrewDay. PROVISIONAL E6: none. NEVER: Whitney's interior; a brother seeing the text; a speech from Jim.
+// Flags: s5LastCrewDay. E6 reads: none. NEVER: Whitney's interior; a brother seeing the text; a speech from Jim.
 PART('walts_last', {
   title: "Broom Finish",
   location: "Westfield · a new driveway",

@@ -6,7 +6,8 @@
 // Verbatim: "Speedway's going to be more than Sundays by October. You don't see it yet. I'm not grading it. I'm just the one who said it first."
 //   and "Carmel only. Bloomington isn't Carmel." The after-pulse: 94.
 // c6 s5e07c6_six (sign | ask | pulse) -> s5e7Six; sets s5HannahCard, s5HannahEight. hannah +1 guarded (cap 25).
-// PROVISIONAL E6 (§1.5 #10): the packed-car line per s5e6Map (same | truck | quiet).
+// E6 read (§1.5 #10; real save: s5e6Map 'truck'): the packed-car line per s5e6Map (same | truck | quiet). truck pays E6's
+//   "It was the right question. It wasn't the question." in his interior only (she does not re-say it).
 // c7 s5e07c7_goodbye (door | car | short) -> s5HannahGoodbye. Her hand flat on his sternum in all; no kiss that tries to be a scene.
 // NEVER: "the north" explained; Caroline; a promise about Bloomington; the S6 break of the Carmel rule foreshadowed in words.
 // Flags: s5e7Six, s5HannahCard, s5HannahEight, s5HannahGoodbye.
@@ -59,9 +60,10 @@ PART('me_eight', {
     { t: 'p', text: "He tried to see it. He went back to Saturday, to the fence and the gravel and a girl rattling the ice in a paper cup, to a thumb held up by itself, to a wheel going all the way round before one word. He looked at all of it as hard as he could and what he saw was a good day at a fair, and a rule he had meant, and a roof. That was all he could find. Hannah had been handed the same things across a basement in his own words, and she had found October in them. He did not think she was wrong. He had known her since he was fifteen, and he had not once known her to call a number she had not taken herself." },
     { t: 'p', text: "“Carmel only,” Hannah said. “Bloomington isn’t Carmel.”" },
     { t: 'p', text: "She said it kindly. She did not explain it, and he did not need it explained. It was the rule she had made in January and made again on his front step in May, with a town in it, and now it had a date in it as well. She was not taking anything away. She was reading him the map." },
-    // PROVISIONAL E6 (§1.5 #10): her line about the packed car, per s5e6Map (same | truck | quiet).
+    // E6 read (§1.5 #10): her line about the packed car, per s5e6Map (same | truck | quiet).
     { t: 'if', cond: "f.s5e6Map === 'truck'", then: [
-      { t: 'p', text: "She looked at the one flat box still against the wall. “I didn’t need the truck,” she said. “My dad’s carrying a box down a hall Saturday. He’s been practicing on the stairs.”" }
+      { t: 'p', text: "She looked at the one flat box still against the wall. “I didn’t need the truck,” she said. “My dad’s carrying a box down a hall Saturday. He’s been practicing on the stairs.”" },
+      { t: 'p', text: "Two weeks ago, with her feet in his lap, she had told him it was the right question and it was not the question. He had not asked her then which one was. He thought he had just been given the answer to it anyway, off a map, in four words, and that she had waited until he could hear it without his having to ask." }
     ], else: [
       { t: 'if', cond: "f.s5e6Map === 'quiet'", then: [
         { t: 'p', text: "She did not say anything about the car. She got up and took the tape gun off the stairs, and built the last flat box on the carpet in four strokes, the tape shrieking off the roll, and set it by the door." }

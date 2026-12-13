@@ -9,7 +9,7 @@
 //   7:50 AM, when she will be up. Beats unchanged.
 // b1 *By Caroline Whitlock*, page one, below the fold. Text, lowercase: *page one. below the fold. it reads like you* / hers, from the
 //    Torch (CORRECTIONS DESK thread): *It reads like the Daily Student. Thank you.* No "Wes" (her budget is A's and B's).
-// b2 // PROVISIONAL E6 (§1.5 #12): Isaiah's opener keyed on s5e6Isaiah (group | list | fact); Wes's answer keyed in turn on s5e6Sunday
+// b2 // E6 read (§1.5 #12; real save: s5e6Isaiah 'fact', s5e6Sunday 'next'): Isaiah's opener keyed on s5e6Isaiah (group | list | fact); Wes's answer keyed in turn on s5e6Sunday
 //    (next | behind | far). ONE if-block. Callbacks: "a fact with a coat on" (group), "You left a chair." (list), Friday/Saturday (fact).
 //    Simone back: her name once.
 // b3 Isaiah has read the piece; one opinion about the third paragraph as a scouting report; he does not connect the byline to the girl,
@@ -38,23 +38,23 @@ PART('her_own_name', {
     { t: 'p', text: "“You walked.”" },
     { t: 'p', text: "“I said I’d walk.”" },
     { t: 'p', text: "“People say things.” He stood up, which took a while, there being a great deal of him. They went in under the lights." },
-    // PROVISIONAL E6 (§1.5 #12): Isaiah's question keyed on s5e6Isaiah; Wes's one answer keyed in turn on s5e6Sunday.
+    // E6 read (§1.5 #12): Isaiah's question keyed on s5e6Isaiah; Wes's one answer keyed in turn on s5e6Sunday.
     { t: 'if', cond: "f.s5e6Isaiah === 'list'", then: [
       { t: 'p', text: "On the walk to the courts Isaiah said, “How’d the chair do.” He did not have to say which chair. He had counted five names on his fingers in July and looked at the fist." }
     ], else: [
       { t: 'if', cond: "f.s5e6Isaiah === 'fact'", then: [
-        { t: 'p', text: "On the walk to the courts Isaiah said, “Friday with him. Saturday not. That’s what you gave me.” He let three steps go by. “And Sunday?”" }
+        { t: 'p', text: "On the walk to the courts Isaiah said, “Friday with him, Saturday not. That’s the fact you gave me.” He let three steps go by, the jug knocking his knee. “And Sunday?”" }
       ], else: [
         { t: 'p', text: "On the walk to the courts Isaiah said, “How was the group thing.” Three steps. “The one with the coat on.”" }
       ] }
     ] },
     { t: 'if', cond: "f.s5e6Sunday === 'behind'", then: [
-      { t: 'p', text: "“Sunday I stood one row back,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else." }
+      { t: 'p', text: "“Sunday I stood one row back,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else." }
     ], else: [
       { t: 'if', cond: "f.s5e6Sunday === 'far'", then: [
-        { t: 'p', text: "“Sunday I stood the other side of Sully,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else." }
+        { t: 'p', text: "“Sunday I stood the other side of Sully,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else." }
       ], else: [
-        { t: 'p', text: "“Sunday she stood next to me,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else." }
+        { t: 'p', text: "“Sunday she stood next to me,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else." }
       ] }
     ] },
     { t: 'p', text: "They shot for forty minutes in a gym with nobody else in it. Isaiah sat first, at the half hour, and drank to the second line on the jug, and ate two saltines, and got up again. He did not hide how good he was this morning, because there was nobody to hide it from. Wes rebounded for him and threw it back out, and they did not talk, and the ball went through the net with the sound a towel makes when you snap it, thirty times, forty, until the lights over the far court clicked on for somebody else." },

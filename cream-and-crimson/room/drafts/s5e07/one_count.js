@@ -8,7 +8,7 @@
 //     Wed Aug 18, one paragraph: Facebook Places turns on that night (V; iPhone app and the touch site). Teddy (12, no phone) uses Wes's.
 // (b) Thu Aug 19, 12:15 PM, the crew's lunch. Julie Renner rings: "August. Before." c9 s5e07c9_julie (plan | honest | ask) -> s5JulieAugust.
 //     Her last line in all three: "Ask him." He says "Yes, ma'am." ONCE. julie.trust +1 (any; guarded at 25). Owen is NOT on the page; the ask is S6's.
-// PROVISIONAL E6: none in this scene.
+// E6 reads: none in this scene.
 // NEVER: Robert Blagojevich's result; a quoted verdict form; any view of Wes's on anybody's father's politics; Owen on the page; lyrics.
 // Flags: s5e7Verdict, s5Verdict, s5JulieAugust.
 PART('one_count', {

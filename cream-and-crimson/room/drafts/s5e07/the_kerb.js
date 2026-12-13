@@ -6,7 +6,7 @@
 //    the sash checked with his thumb.
 // b3 the kerb: Jim behind the wheel, engine running, hand on the shifter; "Wes. I want to" and he stops (three words; nothing of the
 //    sealed sentence begun). Almost-tell #2; the camp shape with no whistle to blame. fatherSon >= 16: he waits a long time first.
-// b4 c11 ★ s5e07c11_kerb (wait | ask | out) -> s5e7Kerb. // PROVISIONAL E6 (§1.5 #11): the *ask* option's wording is keyed on s5e6Camp:
+// b4 c11 ★ s5e07c11_kerb (wait | ask | out) -> s5e7Kerb. // E6 read (§1.5 #11; real save: s5e6Camp 'ask', so the ask option reads "That's twice."): the *ask* option's wording is keyed on s5e6Camp:
 //    'ask' -> "That's twice." (he already asked at camp); 'ninety' / 'feet' -> "You were going to say something." Two option entries with
 //    cond; exactly one shows. Sentence never finished in any version; Wes's own unsaid word stays unsaid and unhinted in dialogue.
 // b5 fixed: "Call your mother Sundays. Not me. Her." / the bag of ice out of the window (bought at the marina, the_stakes) / "Good room."
@@ -56,7 +56,7 @@ PART('the_kerb', {
     { t: 'p', text: "“I want to,” his father said." },
     { t: 'p', text: "Then he stopped." },
     { t: 'p', text: "He did not stop quickly. He stayed in the sentence for a long time, longer than Wes had ever seen him stay anywhere he had not meant to be. His hand stayed on the shifter. His jaw moved once, as if something had been set down in it to be looked at. Wes had a sentence of his own, the one from June. It stayed where it was too." },
-    // PROVISIONAL E6 (§1.5 #11): the *ask* wording depends on s5e6Camp. Exactly one of the two *ask* entries shows.
+    // E6 read (§1.5 #11): the *ask* wording depends on s5e6Camp. Exactly one of the two *ask* entries shows.
     { t: 'choice', id: 's5e07c11_kerb', style: 'dialogue', prompt: "*His father has started a sentence. There is nothing on Jordan to take it from him.*", options: [
       { tag: 'Wait', text: "Say nothing. Give him the time.",
         fx: { flag: { s5e7Kerb: 'wait' }, log: "Sun Aug 22, the kerb on Jordan. Dad started a sentence. I gave him the time." },
@@ -82,7 +82,7 @@ PART('the_kerb', {
         fx: { flag: { s5e7Kerb: 'out' }, log: "Sun Aug 22, the kerb on Jordan. Dad started a sentence and stopped. I gave him a way out and talked about the lake." },
         blocks: [
           { t: 'p', text: "“Denny said the lake’s down a foot,” Wes said." },
-          { t: 'p', text: "His father turned his head and looked at him, and for a second there was something in his face that Wes had seen once before, on a hillside, when a son had said his line for him. Then he took the door he had been offered." },
+          { t: 'p', text: "His father turned his head and looked at him, and for a second there was something in his face that Wes had seen once before, on a hillside in Anderson, in the second after the whistle went. Then he took the door he had been offered." },
           { t: 'p', text: "“It is,” he said. “It’ll come back up. It always does.” He took his hand off the shifter and put it back." }
         ] }
     ] },

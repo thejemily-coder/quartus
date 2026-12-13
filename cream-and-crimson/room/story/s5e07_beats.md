@@ -1,7 +1,7 @@
-# S5E07 "MOVE-IN" · PRELIMINARY BEAT SHEET (SEALED)
+# S5E07 "MOVE-IN" · FINAL-PATH BEAT SHEET (SEALED)
 
 **Season 5 finale. Mon Aug 9 – Sat Aug 28, 2010. Carmel, Indianapolis, Speedway, Lake Monroe, Bloomington; two exteriors in Chicago and Lake Forest.**
-**Status: PRELIMINARY.** The player has NOT played S5E06. Canon is the real save through S5E05 (`save_after_s5e05.md`). E6 is read on the PROVISIONAL E6 PATH: the first-listed option of every E6 choice. Every place this sheet leans on E6 is listed in §1.5 and must be written with text for every option.
+**Status: FINAL-PATH.** The player has played S5E06; canon is `save_after_s5e06.md`. The sheet was drafted on a provisional E6 path (first-listed options) and the parts were then revised to the real E6 path; §1.5 now gives the real value of every E6 read. Branches for the other E6 options are kept in the parts and remain valid.
 
 Sealed: this file, the season bible, leads §10, the mystery solution. Sean's name is usable; his role is not. Nothing here reaches the user except §13's questions, the PREVIOUSLY lines and the 5-line summary in the hand-off.
 
@@ -51,9 +51,11 @@ Sealed: this file, the season bible, leads §10, the mystery solution. Sean's na
 
 Real, from the save after S5E05: calls 123; caroline bond 35, trust 33, tension 34, jealous 25; wes.want 23, belief 4, temper 4, exposure 21; hannah 25; piper.spark 15, closer 5; immy 5; tack 26; sully 26; lincoln 26; fatherSon 24; nora.trust 21; isaiah 18; reid.radar 8; whitney.interest 14; colin 17; julie.trust 3; `s5JimAlmost` 1; `s5WhitneyText2`; `s5Wallpaper` porch; `s5TackTruth` ask; `s5TalkRegister` honest_hurt; `sullyPlan` "before".
 
-**Not played: S5E06.** Everything after this line about E6 is provisional.
+**S5E06 played** (`save_after_s5e06.md`): calls 129; caroline bond 35, trust 34, tension 35, jealous 28; wes.want 24; reid.radar 7; piper.spark 16, closer 7; exposure 23; fatherSon 24; hannah 25; sully 27; lincoln 27; nora.trust 22; tack 26; whitney.interest 14.
 
-**PROVISIONAL E6 PATH (first option of every choice):** c1 *tell*; c2 *scored*; c3 *guess*; c4 *group*; c5 *order*; c6 *near*; c7 *where*; c8 *still*; c9 *okay*; c10 *next*; c11 *pass*; c12 *call* (sets `s5HannahKnowsGateKiss`); m1 *hat*; m2 *again*; m3 *sit*; m4 *true*; m5 *170*; m6 *second*; m7 *pie*; m8 *ask*; m9 *same*; m10 *count*; m11 *pay*; m12 *copy*; m13 *concrete*; m14 *park*.
+**REAL E6 PATH:** c1 found *tell*; c2 timing *sorry*; c3 watch *guess*; c4 isaiah *fact*; c5 quiet *order*; c6 stand *near*; c7 before/sully *count*; c8 hands *still*; c9 after *name*; c10 sunday *next*; c11 gate *plain*; c12 road *call*; m1 note *hat*; m2 ring *again*; m3 ball *run*; m4 lifeguard *true*; m5 170 *rock*; m6 minutes *second*; m7 party *here*; m8 camp *ask*; m9 map *truck*; m10 kagan *count*; m11 dime *pay*; m12 fair *copy*; m13 job *school*; m14 city *hold*. Not read in E7: ball, ring, oneSeventy, kagan, job (no stray reference).
+
+*(Superseded, kept for the record)* **PROVISIONAL E6 PATH (first option of every choice):** c1 *tell*; c2 *scored*; c3 *guess*; c4 *group*; c5 *order*; c6 *near*; c7 *where*; c8 *still*; c9 *okay*; c10 *next*; c11 *pass*; c12 *call* (sets `s5HannahKnowsGateKiss`); m1 *hat*; m2 *again*; m3 *sit*; m4 *true*; m5 *170*; m6 *second*; m7 *pie*; m8 *ask*; m9 *same*; m10 *count*; m11 *pay*; m12 *copy*; m13 *concrete*; m14 *park*.
 
 ---
 
@@ -70,6 +72,12 @@ Real, from the save after S5E05: calls 123; caroline bond 35, trust 33, tension 
 | Q7 | Whitney. *Back Aug 22. Are you?* (her text) Wes answers. They hook up early in the week (Sun Aug 22 or Mon Aug 23) at the Lambda Nu house when there is no function. She is saving it. The user's words, to be delivered almost as written: "She tells Wes plainly that she'd like to do it again sometime but discreetly which means infrequently because she doesn't want to be part of the Greek Row gossip, which is technically true, but only to the extent that she wants it in her own planned timing." Fun, not coping. Explicit. Then Piper. Nobody sees either. Final image unchanged. | sc 12, 20 |
 
 Also binding: the first kiss is Caroline's (S6E1; she decides at the crossing; never narrated); no ring; visit rule dropped; Kaylee is five (kindergarten Tue Aug 10); the Freya gate kiss is unseen and Hannah is told in passing ("A girl from DePaul kissed me at a gate. That was all of it."); MUTUAL JEALOUSY; STYLE RULE; EPISODE LENGTH (+15%).
+
+---
+
+## §0.6 USER ANSWERS, COMPLETE (DECISIONS "S5E07 QUESTIONS" Q1-Q16, "S5E07 AUDIT-RUN QUESTIONS" Q17-Q18; later entries win)
+
+Q1 column: "think about it", told to Wes first, open into S6; trust +1 on the Sunday fix (cap 35). · Q2 Piper's Bloomington question: honest answer, roof rules carry to campus (no upkeep, no labels, he'll tell her if it changes); "Okay." · Q3 *me: 6.* = how she was (1-10 self-check, guarding); *me: 8.* = the fear is gone. · Q4/Q11 Piper once, Wed Aug 25, his room (Lambda Nu third-floor front), first night under campus roof rules. · Q5 Reid drives down Sun Aug 29; one earlier line (his 10:20 text) places him. · Q6 one Caroline exterior, Fri Aug 27 night (Kasia's *THE DESK??*; the sweatshirt); no drive cutaway. · Q7/Q10 Whitney: he answers; Sun Aug 22 late, Lambda Nu, no function; "Discreetly. Which means infrequently." (Greek Row gossip; her timing never stated). · Q8 Wes drives to Clarksville Tue Aug 10, Kaylee's (5) first day of kindergarten. · Q9 "butter cow" = Nana Lou's family joke for the cheese sculpture. · Q12 he sends the text; she ends Carmel-only (rooting for him and "the girl from the porch", to save the campus grief); keeps no-cheating (both ways) and never at Lambda Nu; `s5HannahHabit`, `s5HannahCarmelOff`. · Q13 Whitney's two quiet beats: the window look; her car passing Saturday before the Saab. · Q14 Caroline at the Kappa Rho house on North Jordan, NOT stated in E7. · Q15 no Mick or Nana Lou meeting. · Q16 Jim at the kerb: "Call your mother Sundays. Not me. Her." / "Good room." · Q17 the Places check-in is Rhett's, as drafted. · Q18 nothing further. · E6 additions (canon): Teo's "So we could have just said it last night..." (not repeated as new); Wes's "I like him too... I also hate him." to Rhett, filed privately (Rhett tells no one; "same drawer"/"both halves" never repeated as new).
 
 ---
 
@@ -91,7 +99,7 @@ CC.registerEpisode({
 - Final blocks of `the_crossing`: `{"t":"card","kind":"act","text":"END OF SEASON FIVE."}` then `{"t":"end","summary":…}`. **No "Next:" card.** The end summary names no S6 title and points only to "Season Six".
 - Era phones block: keep E6's keys. Caroline stays `"blackberry"` (the Torch is a BlackBerry; the prose carries the change). Whitney `"iphone3gs"`, Piper `"iphone4"`, Hannah `"razr"` skin (LG enV3 in prose), Rhett `"iphone4"`.
 
-### PREVIOUSLY (PROVISIONAL: mostly E6; rewrite after the player's real E6; 8 lines; each E6-dependent line is an `{cond,text}` pair per §1.5)
+### PREVIOUSLY (FINAL: resolved on the real E6 in the header; each E6-dependent line is a `{cond,text}` pair; real path adds the After=name line, the Gate=plain wording and the Road=call wording)
 
 1. Three days in Grant Park. Friday she was with Reid; Saturday she was not. *(fixed)*
 2. On a hill behind the north stage she asked Wes not to, and he did not. *(PROVISIONAL: wording of his hands per `s5e6Hands`; default "He left his hands exactly where they were.")*
@@ -149,34 +157,34 @@ Register thresholds (bible §5.3), both true on every path and therefore not gat
 
 ---
 
-## §1.5 PROVISIONAL E6 READS
+## §1.5 E6 READS (FINAL: real values from `save_after_s5e06.md`)
 
 Every E7 dependency on an E6 flag or E6-moved stat. Each is ONE paragraph or ONE `if` block marked `// PROVISIONAL E6`, with text for every option, keyed on the real flag. Writers take the exact wording of each E6 option from `game/episodes/s5e06.js`, not from memory.
 
-| # | Flag | Provisional reading | Scene · beat | What changes under each other option |
+| # | Flag | Real value (save after S5E06) | Scene · beat | What changes under each other option |
 |---|---|---|---|---|
-| 1 | `s5e6Road` / `s5HannahKnowsGateKiss` | *call*: Hannah was rung from I-65; she has the gate kiss and the fact of the hill | 8 · b2 | *call*: nothing is retold; she refers to it once ("You told me from a highway. I'd rather that than a Monday."). *text*: he tells the gate kiss first thing, plainly ("A girl from DePaul kissed me at a gate. That was all of it."), then the hill as one fact. *monday*: the gate kiss first thing, then the hill whole, in order, fact only. She files all of it without grading in every version. Set `s5HannahKnowsGateKiss` and `s5HannahHillTold` at the end of the block on the two non-call paths |
-| 2 | `s5e6Hands` | *still* | PREVIOUSLY line 2; 26 · b6 | one sentence of memory at the crossing: *still* "his hands that had not moved"; *down* "his hands flat in the grass"; *hers* "her hand in both of his". Same length each. No other text depends on it |
-| 3 | `s5e6After` | *okay* (his S5 "Caroline" count 7) | 3 · b5 | *name*: count is 8 and her line in sc 3 acknowledges he has said it lately ("You said my name on a hill and now you say it like a brief."). *okay* / *here*: she says "You said my name." as new information. One line, three versions |
-| 4 | `s5e6Gate` | *pass* | 1 · b2; 24 · b3 | Rhett quotes back what Wes gave him: *pass* "Three-day pass got renewed, I see."; *plain* "Your friend's seat, darling."; *look* Rhett says nothing and types the check-in while looking at him. sc 1's thread reply from Drew echoes the same value |
-| 5 | `s5e6Stand` | *near* | 1 · b3 | what Kasia's LOLLA DAY 2 and 3 albums can show of Wes. *near*: one Day 1 frame already has him thirty yards off Reid's shoulder; Days 2 and 3 add nothing. *north* / *fountain*: nothing of him near her on any day. Caroline appears in none of Days 2 and 3 in all versions |
-| 6 | `s5e6Fair` | *copy* | 4 · b1 | Piper's first line at the gate: *copy* "Lambda copied. Lambda is on time. Mark it."; *hold* "You held my Fair text six days. Doug counted." Same warmth |
-| 7 | `s5e6Watch` | *guess* | 6 · b3 | the Hamilton comes off on her sill and she says what the bible's ◆ gives her, shortened: *guess* "Still guessing?" "Less."; *count* "Twenty?" "Twenty."; *hold* "That's three people now. I'm not asking who." One exchange each. The full ◆ payoff stays in S6 |
-| 8 | `s5e6Timing` | *scored* | 4 · b3 | one line by the Swine Barn about the timing sheet: *scored* she scores the hog out of ten in his words; *sorry* "You still owe me a Brickyard."; *teddy* "How's my archivist." |
-| 9 | `s5e6Quiet` | *order* | 8 · b3 | how he tells Hannah the Fair: he uses the same method he used for the quiet one (*order*: in order; *word*: one word first, "Loud."; *watch*: starts from the object, "She won me a flag."). Three short openings, same content after |
-| 10 | `s5e6Map` | *same* | 9 · b6; 14 · b5 | Hannah's packed car: *same* "Same weekend, you said. You're a day behind."; *truck* "I didn't need the truck."; *quiet* she says nothing about it and tapes the last box |
-| 11 | `s5e6Camp` | *ask* | 17 · b3 | Jim's silence at the kerb sits on top of the camp one. *ask*: Wes has already asked once ("You were going to say something.") so he cannot ask the same way; c11's *ask* option reads "That's twice." *ninety* / *feet*: c11's *ask* reads "You were going to say something." Only that option's wording changes |
-| 12 | `s5e6Isaiah` | *group* | 19 · b1 | Isaiah on the 5:15 walk: *group* "How was your group thing."; *list* "You left a name off a list."; *fact* "Friday with him, Saturday not. And Sunday?" Wes answers the same in all: "Sunday she stood next to me." (keyed in turn on `s5e6Sunday`: *next* as written; *behind* "one row back"; *far* "the other side of Sully") |
-| 13 | `s5e6Lifeguard` | *true* | 15 · b2 | Teddy's lifeguard file, "reopening in August": *true* he reopens it against Wes's denial; *days* he cites the day count Wes asked for; *quiet* he notes that Wes passed the bread. Nora's one-word answer is the same in all |
-| 14 | `s5e6Dime` | *pay* | 26 · b2 | Dani's *u back?*: *pay* "*u owe me a sunday*"; *lolla* "*the pigeon died*"; *k* "*k.*" appended as her whole second text |
-| 15 | `s5e6Minutes` / `s5e6City` | *second* / *park* | 21 · b1 | Lincoln opens by reading the minutes as they stood: *second* "as amended and seconded"; *stand* "as they stood"; *dispute* "the denominator remains in dispute". One clause |
-| 16 | `s5e6Party` | *pie* | 23 · b3 | when Reid's text arrives, her one line about her mother's party: *pie* "There was pie. I should have said."; *here* / *weather*: she does not return to it. Sean's name is NOT repeated in E7 |
-| 17 | `s5e6Found` / `s5e6Note` | *tell* / *hat* | 11 · b2 | ritual #5: she asks if he found himself in this one. *tell*: "You'll tell me if you're in it. You do now."; *straight* / *note*: "You won't tell me if you're in it." His note (c8) is independent |
-| 18 | `s5e6Sully` | *where* | 26 · b1 | Sully's 197: he says how the before-calls went in one clause: *where* "You walked."; *count* "You made me say it."; *talk* "You talked." |
-| 19 | stat: `caroline.tension` | 35 (cap) | 3 · fx | if < 35: +1 as the bible wrote; if 35: no fx. Text is identical |
-| 20 | stat: `caroline.trust` | 34 | 7 · fx | `Math.min(35, s+1)` on any path |
-| 21 | stat: `reid.radar` | 7 (after `s5ReidRelieved`) | 23 · b3; 24 · fx | Reid's thank-you text is sent only `if s5ReidRelieved`; otherwise the same placing line comes from Caroline ("Reid drives down Sunday."). The radar +1 for a standing tag fires only `if radar < 9` |
-| 22 | `s5LollaAlmost`, `s5FreyaKiss`, `s5RhettNoticed`, `s5KasiaAlbum`, `s5SeanParty`, `s5MeredithYearbook`, `s5PiperPhone`, `s5HannahMap`, `s5CampDay` | all set on every E6 path (fixed events) | various | no branch; listed so audits do not flag them as provisional |
+| 1 | `s5e6Road` / `s5HannahKnowsGateKiss` | **call** (matches): Hannah was rung from a pump at Remington; she has the gate kiss and the hill fact (`s5HannahKnowsGateKiss` true); the call path now also sets `s5HannahHillTold` | 8 · b2 | *call*: nothing is retold; she refers to it once ("You told me from a highway. I'd rather that than a Monday."). *text*: he tells the gate kiss first thing, plainly ("A girl from DePaul kissed me at a gate. That was all of it."), then the hill as one fact. *monday*: the gate kiss first thing, then the hill whole, in order, fact only. She files all of it without grading in every version. Set `s5HannahKnowsGateKiss` and `s5HannahHillTold` at the end of the block on the two non-call paths |
+| 2 | `s5e6Hands` | **still** (matches) | PREVIOUSLY line 2; 26 · b6 | one sentence of memory at the crossing: *still* "his hands that had not moved"; *down* "his hands flat in the grass"; *hers* "her hand in both of his". Same length each. No other text depends on it |
+| 3 | `s5e6After` | **name** (DIFFERS): his S5 "Caroline" count is 8; sc 3 uses the name version | 3 · b5 | *name*: count is 8 and her line in sc 3 acknowledges he has said it lately ("You said my name on a hill and now you say it like a brief."). *okay* / *here*: she says "You said my name." as new information. One line, three versions |
+| 4 | `s5e6Gate` | **plain** (DIFFERS): "She's my friend. She was here."; Rhett's quote-back is the plain version (sc 1 thread adds "That is the whole of the statement Strand is releasing."; sc 24 "Your friend's seat, darling") | 1 · b2; 24 · b3 | Rhett quotes back what Wes gave him: *pass* "Three-day pass got renewed, I see."; *plain* "Your friend's seat, darling."; *look* Rhett says nothing and types the check-in while looking at him. sc 1's thread reply from Drew echoes the same value |
+| 5 | `s5e6Stand` | **near** (matches) | 1 · b3 | what Kasia's LOLLA DAY 2 and 3 albums can show of Wes. *near*: one Day 1 frame already has him thirty yards off Reid's shoulder; Days 2 and 3 add nothing. *north* / *fountain*: nothing of him near her on any day. Caroline appears in none of Days 2 and 3 in all versions |
+| 6 | `s5e6Fair` | **copy** (matches) | 4 · b1 | Piper's first line at the gate: *copy* "Lambda copied. Lambda is on time. Mark it."; *hold* "You held my Fair text six days. Doug counted." Same warmth |
+| 7 | `s5e6Watch` | **guess** (matches) | 6 · b3 | the Hamilton comes off on her sill and she says what the bible's ◆ gives her, shortened: *guess* "Still guessing?" "Less."; *count* "Twenty?" "Twenty."; *hold* "That's three people now. I'm not asking who." One exchange each. The full ◆ payoff stays in S6 |
+| 8 | `s5e6Timing` | **sorry** (DIFFERS): "You still owe me a Brickyard." (lap 140 in pencil) | 4 · b3 | one line by the Swine Barn about the timing sheet: *scored* she scores the hog out of ten in his words; *sorry* "You still owe me a Brickyard."; *teddy* "How's my archivist." |
+| 9 | `s5e6Quiet` | **order** (matches) | 8 · b3 | how he tells Hannah the Fair: he uses the same method he used for the quiet one (*order*: in order; *word*: one word first, "Loud."; *watch*: starts from the object, "She won me a flag."). Three short openings, same content after |
+| 10 | `s5e6Map` | **truck** (DIFFERS): "I didn't need the truck."; sc 14 has Andrés carrying the second box | 9 · b6; 14 · b5 | Hannah's packed car: *same* "Same weekend, you said. You're a day behind."; *truck* "I didn't need the truck."; *quiet* she says nothing about it and tapes the last box |
+| 11 | `s5e6Camp` | **ask** (matches): c11's ask option reads "That's twice." | 17 · b3 | Jim's silence at the kerb sits on top of the camp one. *ask*: Wes has already asked once ("You were going to say something.") so he cannot ask the same way; c11's *ask* option reads "That's twice." *ninety* / *feet*: c11's *ask* reads "You were going to say something." Only that option's wording changes |
+| 12 | `s5e6Isaiah` | **fact** (DIFFERS): "Friday with him, Saturday not. ... And Sunday?" | 19 · b1 | Isaiah on the 5:15 walk: *group* "How was your group thing."; *list* "You left a name off a list."; *fact* "Friday with him, Saturday not. And Sunday?" Wes answers the same in all: "Sunday she stood next to me." (keyed in turn on `s5e6Sunday`: *next* as written; *behind* "one row back"; *far* "the other side of Sully") |
+| 13 | `s5e6Lifeguard` | **true** (matches) | 15 · b2 | Teddy's lifeguard file, "reopening in August": *true* he reopens it against Wes's denial; *days* he cites the day count Wes asked for; *quiet* he notes that Wes passed the bread. Nora's one-word answer is the same in all |
+| 14 | `s5e6Dime` | **pay** (matches): "u owe me a sunday" | 26 · b2 | Dani's *u back?*: *pay* "*u owe me a sunday*"; *lolla* "*the pigeon died*"; *k* "*k.*" appended as her whole second text |
+| 15 | `s5e6Minutes` / `s5e6City` | **second** / **hold** (City DIFFERS): "as amended and seconded"; the Aug 8 session minuted as "Ten seconds of a city received as an exhibit." | 21 · b1 | Lincoln opens by reading the minutes as they stood: *second* "as amended and seconded"; *stand* "as they stood"; *dispute* "the denominator remains in dispute". One clause |
+| 16 | `s5e6Party` | **here** (DIFFERS): she does not return to the party; Sean's name not repeated | 23 · b3 | when Reid's text arrives, her one line about her mother's party: *pie* "There was pie. I should have said."; *here* / *weather*: she does not return to it. Sean's name is NOT repeated in E7 |
+| 17 | `s5e6Found` / `s5e6Note` | **tell** / **hat** (matches) | 11 · b2 | ritual #5: she asks if he found himself in this one. *tell*: "You'll tell me if you're in it. You do now."; *straight* / *note*: "You won't tell me if you're in it." His note (c8) is independent |
+| 18 | `s5e6Sully` | **count** (DIFFERS): "You made me say it." | 26 · b1 | Sully's 197: he says how the before-calls went in one clause: *where* "You walked."; *count* "You made me say it."; *talk* "You talked." |
+| 19 | stat: `caroline.tension` | 35 (cap): no tension fx paid | 3 · fx | if < 35: +1 as the bible wrote; if 35: no fx. Text is identical |
+| 20 | stat: `caroline.trust` | 34: +1 to 35 on the Sunday fix | 7 · fx | `Math.min(35, s+1)` on any path |
+| 21 | stat: `reid.radar` | 7, `s5ReidRelieved` true: Reid's 10:20 text places him | 23 · b3; 24 · fx | Reid's thank-you text is sent only `if s5ReidRelieved`; otherwise the same placing line comes from Caroline ("Reid drives down Sunday."). The radar +1 for a standing tag fires only `if radar < 9` |
+| 22 | `s5LollaAlmost`, `s5FreyaKiss`, `s5RhettNoticed`, `s5KasiaAlbum`, `s5SeanParty`, `s5MeredithYearbook`, `s5PiperPhone`, `s5HannahMap`, `s5CampDay` | all set (verified) | various | no branch; listed so audits do not flag them as provisional |
 
 Not read in E7 (no dependency, on purpose): `s5e6Ball`, `s5e6OneSeventy`, `s5e6Kagan`, `s5e6Job`, `s5e6Ring`, `s5LollaDance`, `s5LollaNumber`, `s5LollaGirl`. Freya does not recur.
 

@@ -8,7 +8,7 @@
 // m2 s5e07m2_keys (tease | read | let) -> s5e7Keys. The Bold is kept ("It has things on it."); rule four: he does not ask.
 // Hinge into sc 3, unexplained: "I have a call to return tomorrow, and I already know what I'll say." / "Okay."
 // Out: *Goodnight, Wes.* by text after the line closes (her E7 "Wes" 1 of 6; typed). His "Caroline": 0.
-// PROVISIONAL E6: none in this scene.
+// E6 reads: none in this scene.
 // NEVER: Reid hearing the real reason; "for you"; the column named; Marisol named.
 PART('corrections', {
   title: "Corrections.",

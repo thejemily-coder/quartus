@@ -1,9 +1,9 @@
 // S5E07 the_crossing — "The Crossing" — TIER-1 ★ (the user's final image, exact). Group B. sc 26, cap 2,200. SEASON FINALE: last scene.
 // Sat Aug 28, 2010, 4:30 PM – a little before 6:00 PM EDT. The Lambda Nu porch, North Jordan. Warm, long light; the heat breaking (adjectives only).
-// b1 Sully's 197, said in person across the rail (no 5:15 text: he slept through it). PROVISIONAL E6 (§1.5 #18): s5e6Sully (where | count | talk),
+// b1 Sully's 197, said in person across the rail (no 5:15 text: he slept through it). E6 read (§1.5 #18; real save 'count'): s5e6Sully (where | count | talk),
 //    one clause. sully.bond +1 (guarded 30). s5SullyOneNinetySeven.
 // b2 the street; the Zeta Chi couch (suspended; the notice; Cole on one end, arguing Indiana with Naveen: neither is a Lambda Nu brother per
-//    SERIES_CANON, so they are on the Zeta walk, not the porch); the Cee Lo song, the clean one, once. Dani's second text, PROVISIONAL E6
+//    SERIES_CANON, so they are on the Zeta walk, not the porch); the Cee Lo song, the clean one, once. Dani's second text, E6 read
 //    (§1.5 #14): s5e6Dime (pay | lolla | k). s5DaniBack. Ruth Ann's washed-car sentence is in his pocket (the letter); not taken out.
 // b3 roll-call, one line each: Lincoln (far side, a library book raised an inch); Isaiah and Simone on bikes; Rhett on his phone; Drew and the
 //    chart; Teo. A WHITE LEXUS goes up Jordan once, slowly, windows up, and does not stop (camera only; unnamed; nobody else notes it).
@@ -11,7 +11,7 @@
 // b4 m13 s5e07m13_porch (sully | house | glider) -> s5e7Porch.
 // b5-b7 THE SAAB: navy, TOP DOWN (the user's image as given in the task text and bible §7.7; the sheet's "top up" is not used: flagged), boxes
 //    in the back seat, from the north, the FAR KERB, no door named (ruling 16). She gets out on the street side: white shirt, sleeves rolled,
-//    the watch (no comment). PROVISIONAL E6 (§1.5 #2): s5e6Hands (still | down | hers), ONE sentence of the hill, same length each.
+//    the watch (no comment). E6 read (§1.5 #2; real save 'still'): s5e6Hands (still | down | hers), ONE sentence of the hill, same length each.
 //    The look: a street's width; one minivan; eleven brothers and none of them in the sentence. He is standing in all.
 // b8 c14 ★ s5e07c14_hand (hand | still) -> s5Final. wes.want +1 (guarded 25). b9 the flicker of a smile. b10 she shuts the door without
 //    looking at it and steps off the kerb. b11 END OF SEASON FIVE. No stinger, no tag, no "Next:" card.
@@ -31,9 +31,9 @@ PART('the_crossing', {
     { t: 'p', text: "“A hundred ninety-seven, Carmel.”" },
     { t: 'p', text: "“You didn’t send it.”" },
     { t: 'p', text: "“I slept through it. I woke up at nine and it was already a hundred ninety-seven. Nobody had done anything about it. It just was one.” He looked a little offended. He had red hair and Tack’s blue cap and a sunburn from a lumberyard, and he looked like a man who had been short-changed and could not find the mistake." },
-    // PROVISIONAL E6 (§1.5 #18): s5e6Sully. How the before-call at the beer tent went, in one clause. where | count | talk.
+    // E6 read (§1.5 #18): s5e6Sully. How the before-call at the beer tent went, in one clause. where | count | talk. Real save: 'count' (Wes: "Say the number.").
     { t: 'if', cond: "f.s5e6Sully === 'count'", then: [
-      { t: 'p', text: "“Three weeks ago I’m behind a beer tent ringing you up. You made me say it. Today I overslept.” Sully turned one of the trophies so that the little brass batter faced the street. “That’s the whole report. It’s so boring. I can’t tell you.”" }
+      { t: 'p', text: "“Three weeks ago I’m behind a beer tent ringing you up, and the first thing out of you is the number. You made me say it. Today I overslept.” Sully turned one of the trophies so that the little brass batter faced the street. “That’s the whole report. It’s so boring. I can’t tell you.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6Sully === 'talk'", then: [
         { t: 'p', text: "“Three weeks ago I’m behind a beer tent ringing you up. You talked. Today I overslept.” Sully turned one of the trophies so that the little brass batter faced the street. “That’s the whole report. It’s so boring. I can’t tell you.”" }
@@ -50,7 +50,7 @@ PART('the_crossing', {
     { t: 'p', text: "Across the way a couch was going up the Zeta Chi steps. There was a notice on that door, with a seal on it, and the couch got as far as the notice and came back down. Cole Mahler had one end. He set it on the walk and sat on the arm, in the fall, as he had said he would be, and went on telling Naveen Krishnamurthy about Indiana. Naveen had Coats by six. Cole had Ellsworth, on no evidence. Whoever had signed the notice did not come out, and neither did the man who was supposed to inherit the place." },
     { t: 'p', text: "A speaker in a second-floor window up the row had the Cee Lo song, the clean one, the one that could be played at a street of parents. It played it once." },
     { t: 'p', text: "He had answered Tanner at noon: *when you’ve got a floor.* He answered Dani now." },
-    // PROVISIONAL E6 (§1.5 #14): s5e6Dime. Dani's second text. pay | lolla | k.
+    // E6 read (§1.5 #14; real save 'pay'): s5e6Dime. Dani's second text. pay | lolla | k.
     { t: 'if', cond: "f.s5e6Dime === 'lolla'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
         { from: 'wes', text: "back", time: 'Sat 4:52 PM' },
@@ -101,7 +101,7 @@ PART('the_crossing', {
     { t: 'p', text: "He had looked at that kerb from a window for six nights. On Wednesday at midnight he had walked past it and not looked." },
     { t: 'p', text: "The engine stopped. With the top down there was nothing over her, and he saw her before she had done anything about being seen. She sat for a second with both hands still on the wheel. Then she pulled up the brake." },
     { t: 'p', text: "She got out on the street side. She had on a white shirt with the sleeves rolled above the elbow, and the small gold watch. Her hair had two hundred and sixty miles of wind in it and she had not put it right. She had dark glasses on. She stood up out of the car with one hand on the top of the door, and she did not look along the porch for him. She looked at the porch, and he was what was on it. Then she took the glasses off, and folded them, and held them." },
-    // PROVISIONAL E6 (§1.5 #2): s5e6Hands. One sentence of the hill; same length in each. still | down | hers.
+    // E6 read (§1.5 #2; real save 'still'): s5e6Hands. One sentence of the hill; same length in each. still | down | hers.
     { t: 'if', cond: "f.s5e6Hands === 'down'", then: [
       { t: 'p', text: "He thought, once, of a rise of grass at dusk, and of his hands flat in the grass." }
     ], else: [

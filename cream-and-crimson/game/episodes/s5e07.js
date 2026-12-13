@@ -91,9 +91,27 @@ CC.registerEpisode({
    "cond": "f.s5e6Hands === 'hers'",
    "text": "On a rise behind the north stage, at dusk, she asked you not to, and you didn’t. You took her hand off your chest and held it in both of yours."
   },
+  {
+   "cond": "f.s5e6After === 'name'",
+   "text": "Then you said her name, once, to ask for nothing. She said, “Thank you.”"
+  },
   "A girl from DePaul kissed you at a gate. Nobody saw.",
-  "At the gate Rhett Strand said, “I’m not asking, darling. I’m noticing.” At a quarter to two on Monday the brothers’ thread got one line from him: *the Desk’s a summer thing.*",
-  "Hannah showed you a map. She goes down the twenty-first, the same weekend as you. The card in her mirror still says *me: 6.*",
+  {
+   "cond": "f.s5e6Gate === 'plain'",
+   "text": "At the gate Rhett Strand said the Desk was a summer thing now too. You told him, “She’s my friend. She was here.” “I’m not asking, darling. I’m noticing.” At a quarter to two on Monday the brothers’ thread got one line from him: *the Desk’s a summer thing.*"
+  },
+  {
+   "cond": "f.s5e6Gate !== 'plain'",
+   "text": "At the gate Rhett Strand said, “I’m not asking, darling. I’m noticing.” At a quarter to two on Monday the brothers’ thread got one line from him: *the Desk’s a summer thing.*"
+  },
+  {
+   "cond": "f.s5e6Road === 'call'",
+   "text": "Hannah showed you a map. She goes down the twenty-first, the same weekend as you. From a pump at Remington you rang her on shift and gave her the weekend in order: a girl at a gate, and that was all of it; then the hill, in two sentences. The card in her mirror still says *me: 6.*"
+  },
+  {
+   "cond": "f.s5e6Road !== 'call'",
+   "text": "Hannah showed you a map. She goes down the twenty-first, the same weekend as you. The card in her mirror still says *me: 6.*"
+  },
   {
    "cond": "f.s5e6Watch === 'guess' || !f.s5e6Watch",
    "text": "Piper took a new phone from her mother, and from you a truth about a watch: “I’ve been guessing for six years.” Then she texted you from the State Fair."
@@ -786,7 +804,7 @@ CC.registerEpisode({
        "items": [
         {
          "from": "Strand",
-         "text": "For the record, the subject states: “She’s my friend. She was here.” Strand has nothing to add, darling. Strand rarely does.",
+         "text": "For the record, the subject states: “She’s my friend. She was here.” That is the whole of the statement Strand is releasing. Strand has nothing to add, darling. Strand rarely does.",
          "time": "Mon 6:21 AM"
         },
         {
@@ -854,7 +872,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "*LOLLA DAY 2* at four in the morning, *LOLLA DAY 3* at five. Caroline was in neither. Kasia had seen to that with a care he could feel in every frame. He went back to Day 1 anyway, which was a mistake, and found the one he had been bracing for since Saturday: the south field under the Gaga stage, Reid’s lime polo and his raised telephone in the foreground, and thirty yards back over a hundred heads, untagged, a face that was plainly Wes’s. Days 2 and 3 added nothing to it. That was something."
+       "text": "*LOLLA DAY 2* at four in the morning, *LOLLA DAY 3* at five. Caroline was in neither. Kasia had seen to that with a care he could feel in every frame. He went back to Day 1 anyway, which was a mistake, and found the one he had been bracing for since Saturday: the south field under the Gaga stage, Reid’s lime polo and his raised telephone in the foreground, held by its bottom corners, and thirty yards back over a hundred heads, untagged, a face that was plainly Wes’s, with its mouth open on the chorus like everybody else’s. Kasia had put no name on it. Days 2 and 3 added nothing to it. That was something."
       }
      ],
      "else": [
@@ -2014,7 +2032,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“You said my name on a hill,” she said, “and now you say it like a brief.” Her voice had dropped and gone very even. “I knew what to do with the first one. I have not decided about this.”"
+       "text": "“You said my name on a hill,” she said, “and now you say it like a brief.” Her voice had dropped and gone very even. “You are getting free with it. I thanked you for that one. It was a kindness, and it asked for nothing. I shall not be thanking you for this.”"
       }
      ],
      "else": [
@@ -2305,6 +2323,14 @@ CC.registerEpisode({
       {
        "t": "p",
        "text": "Piper looked at him over the rail for a long time. “That’s the most relaxed thing I’ve ever seen,” she said. “He’s got a whole fair going on around him and he’s just not in it.” She did not look at Wes. “You still owe me a Brickyard, by the way. Don’t think the pig got you out of it.”"
+      },
+      {
+       "t": "p",
+       "text": "He had sent her that from his mother’s kitchen in July, five words in lowercase, with the lap chart still lying on the hall table behind him. She had them by heart, and she said them like a lap time. “It’s on the books,” he said."
+      },
+      {
+       "t": "p",
+       "text": "“It’s on the books in pencil. I went round it twice.” She watched the boar breathe. Her thumb was going on the rail, once a second, keeping count of nothing. “I’m not collecting, Lambda. I just like knowing where it’s parked.”"
       }
      ],
      "else": [
@@ -2803,7 +2829,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“Less.” It was true. It had been less since a paneled den and a woman’s thumb, and he saw her see that it was true, and file it, and not make anything of it."
+         "text": "“Less.” It was true. It had been less since a paneled den and a lamp, where he had said six years of it out loud and she had told him the thing was for telling time. He had wound it every night since without asking it anything. He saw her see that it was true, and file it, and not make anything of it."
         }
        ]
       }
@@ -3407,6 +3433,18 @@ CC.registerEpisode({
         {
          "t": "p",
          "text": "“You told me from a highway,” she said, when he had the first one off. That was all she said about it. “I’d rather that than a Monday.”"
+        },
+        {
+         "t": "p",
+         "text": "He had given her two sentences about a Saturday, with a nozzle running, and she had counted two people in them. That was still the whole entry. She did not open it tonight to see whether it had grown."
+        },
+        {
+         "t": "set",
+         "fx": {
+          "flag": {
+           "s5HannahHillTold": true
+          }
+         }
         }
        ]
       }
@@ -3502,7 +3540,7 @@ CC.registerEpisode({
        "else": [
         {
          "t": "p",
-         "text": "“Saturday,” he said. “Speedway. We went to the State Fair in the afternoon and I went back to Speedway after. That’s the sixth time.”"
+         "text": "He gave it to her in order, the way he had given her the quiet one two weeks ago, because that was the method she had countersigned. “Saturday. The State Fair first, from half past two. Then Speedway after, till about half past one. That’s the sixth time.”"
         }
        ]
       }
@@ -3565,8 +3603,24 @@ CC.registerEpisode({
      }
     },
     {
+     "t": "if",
+     "cond": "f.s5e6Road === 'call'",
+     "then": [
+      {
+       "t": "p",
+       "text": "“You owe me an after,” she said. “From the ninth. ‘Pulse is up’ off a gas pump isn’t a number, and I was on a rig. The ninth’s stale. I need a new before first.”"
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "“You owe me an after,” she said. “From the ninth. The ninth’s stale. I need a new before first.”"
+      }
+     ]
+    },
+    {
      "t": "p",
-     "text": "“You owe me an after,” she said. “From the ninth. The ninth’s stale. I need a new before first.” She held out her hand, palm up, without looking, and he put his wrist in it. Two fingers. Her eyes on the Garmin. Fifteen seconds; she did not go to thirty."
+     "text": "She held out her hand, palm up, without looking, and he put his wrist in it. Two fingers. Her eyes on the Garmin. Fifteen seconds; she did not go to thirty."
     },
     {
      "t": "p",
@@ -3813,6 +3867,10 @@ CC.registerEpisode({
       {
        "t": "p",
        "text": "She looked at the one flat box still against the wall. “I didn’t need the truck,” she said. “My dad’s carrying a box down a hall Saturday. He’s been practicing on the stairs.”"
+      },
+      {
+       "t": "p",
+       "text": "Two weeks ago, with her feet in his lap, she had told him it was the right question and it was not the question. He had not asked her then which one was. He thought he had just been given the answer to it anyway, off a map, in four words, and that she had waited until he could hear it without his having to ask."
       }
      ],
      "else": [
@@ -5267,7 +5325,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "Behind her came her father, Andrés, in his pharmacy polo, carrying a floor fan down the side steps the way a man carries a trophy he has been practicing with. He set it in the back seat with ceremony. Hannah looked at Wes over the top of her box. “Covered,” she said. “I told you.”"
+       "text": "Behind her, down the side steps, came her father, Andrés, in his pharmacy polo, with a second box held out in front of him at exactly the height of a man who has rehearsed it on a staircase. He walked it past the Camry to his own car at the curb, which was packed as well, and set it on the passenger seat and put the belt across it. He would be carrying that box down a hall in Forest Quad by suppertime if it killed him. Hannah looked at Wes over the top of hers and said nothing about trucks. She did not have to."
       }
      ],
      "else": [
@@ -5935,7 +5993,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "His father turned his head and looked at him, and for a second there was something in his face that Wes had seen once before, on a hillside, when a son had said his line for him. Then he took the door he had been offered."
+         "text": "His father turned his head and looked at him, and for a second there was something in his face that Wes had seen once before, on a hillside in Anderson, in the second after the whistle went. Then he took the door he had been offered."
         },
         {
          "t": "p",
@@ -6371,13 +6429,13 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Discreetly. Which means not often.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”"
+     "text": "“Discreetly. Which means infrequently.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”"
     },
     {
      "t": "choice",
      "id": "s5e07m10_discreet",
      "style": "dialogue",
-     "prompt": "*“Discreetly. Which means not often.”*",
+     "prompt": "*“Discreetly. Which means infrequently.”*",
      "options": [
       {
        "tag": "Easy",
@@ -6386,7 +6444,7 @@ CC.registerEpisode({
         "flag": {
          "s5e7Discreet": "fine"
         },
-        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I told her I can do not often."
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I told her I can do not often."
        },
        "blocks": [
         {
@@ -6406,7 +6464,7 @@ CC.registerEpisode({
         "flag": {
          "s5e7Discreet": "tease"
         },
-        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her to define often."
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I asked her to define often."
        },
        "blocks": [
         {
@@ -6426,7 +6484,7 @@ CC.registerEpisode({
         "flag": {
          "s5e7Discreet": "ask"
         },
-        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her why tonight, and she gave me half an answer."
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I asked her why tonight, and she gave me half an answer."
        },
        "blocks": [
         {
@@ -6597,7 +6655,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "On the walk to the courts Isaiah said, “Friday with him. Saturday not. That’s what you gave me.” He let three steps go by. “And Sunday?”"
+         "text": "On the walk to the courts Isaiah said, “Friday with him, Saturday not. That’s the fact you gave me.” He let three steps go by, the jug knocking his knee. “And Sunday?”"
         }
        ],
        "else": [
@@ -6615,7 +6673,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“Sunday I stood one row back,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else."
+       "text": "“Sunday I stood one row back,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else."
       }
      ],
      "else": [
@@ -6625,13 +6683,13 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“Sunday I stood the other side of Sully,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else."
+         "text": "“Sunday I stood the other side of Sully,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else."
         }
        ],
        "else": [
         {
          "t": "p",
-         "text": "“Sunday she stood next to me,” Wes said. Isaiah nodded slowly, the way he nodded at a kid who had finally shown his work, and did not ask him anything else."
+         "text": "“Sunday she stood next to me,” Wes said. Isaiah nodded once, as if a number had come in where he had it penciled, and did not ask him anything else."
         }
        ]
       }
@@ -6838,6 +6896,34 @@ CC.registerEpisode({
         {
          "t": "p",
          "text": "He read them: eleven Sunday sessions by telephone, one absence, as amended and seconded; two readings moved; one change of room."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "if",
+     "cond": "f.s5e6City === 'park'",
+     "then": [
+      {
+       "t": "p",
+       "text": "“The eighth: attended, remote. The ground a park; the air described separately.”"
+      }
+     ],
+     "else": [
+      {
+       "t": "if",
+       "cond": "f.s5e6City === 'minutes'",
+       "then": [
+        {
+         "t": "p",
+         "text": "“The eighth: attended, remote. One city entered, without a name.”"
+        }
+       ],
+       "else": [
+        {
+         "t": "p",
+         "text": "“The eighth: attended, remote. Ten seconds of a city received as an exhibit.” He did not look up. “The exhibit is retained.”"
         }
        ]
       }
@@ -7666,8 +7752,20 @@ CC.registerEpisode({
      "text": "“A week. That is an estimate from a man who pours floors. I shall hold you to it like a contractor.” But her voice had come back down to where she lived. “I have a great deal of tape left and nothing to put it on. I am going to stop before I begin on the furniture.”"
     },
     {
-     "t": "p",
-     "text": "“Caroline.” He had spent it once on this telephone already, two weeks ago, in a fight. He spent it better now. “Drive careful.”"
+     "t": "if",
+     "cond": "f.s5e6After === 'name'",
+     "then": [
+      {
+       "t": "p",
+       "text": "“Caroline.” He had said it on a hill, and been thanked for it. He had said it on this telephone two weeks ago, in a fight, and had not been. He said it now for neither reason. “Drive careful.”"
+      }
+     ],
+     "else": [
+      {
+       "t": "p",
+       "text": "“Caroline.” He had spent it once on this telephone already, two weeks ago, in a fight. He spent it better now. “Drive careful.”"
+      }
+     ]
     },
     {
      "t": "p",
@@ -7751,7 +7849,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with the smallest weight on the one word, and his thumb went on working. “Hold still. Strand is filing.”"
+         "text": "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with the smallest weight on the one word and none at all on anything else he had been told at that gate, and his thumb went on working. “Hold still. Strand is filing.”"
         }
        ],
        "else": [
@@ -8286,7 +8384,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“Three weeks ago I’m behind a beer tent ringing you up. You made me say it. Today I overslept.” Sully turned one of the trophies so that the little brass batter faced the street. “That’s the whole report. It’s so boring. I can’t tell you.”"
+       "text": "“Three weeks ago I’m behind a beer tent ringing you up, and the first thing out of you is the number. You made me say it. Today I overslept.” Sully turned one of the trophies so that the little brass batter faced the street. “That’s the whole report. It’s so boring. I can’t tell you.”"
       }
      ],
      "else": [

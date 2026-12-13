@@ -14,7 +14,7 @@
 //   / "Well. There it is." / "I'm going to tell you what I'm getting".
 // m10 s5e07m10_discreet (fine | tease | ask) -> s5e7Discreet (ids, order, flags unchanged; the 'ask' option TEXT is now "Why here? Why
 //   tonight?", was "Why a Monday?"). Sets s5WhitneyNight, s5WhitneyDiscreet. whitney.interest +2 (guarded, cap 25).
-// No PROVISIONAL E6 dependency (Kasia's Day 1 album tags Wes on every E6 path).
+// No E6 dependency (Kasia's Day 1 album tags Wes on every E6 path). Q7 wording: "discreetly" / "infrequently" are both in her mouth.
 // NEVER: her planner; her motive; Reid; Caroline; "the Desk"; any brother on the stair; guilt; a comparison to anyone; Nora's print (its
 //   place depends on m8, so the room's objects here are the pen, the ink, the binder and the watch).
 PART('discreetly', {
@@ -58,22 +58,22 @@ PART('discreetly', {
     { t: 'p', text: "She lay on her back across his bed with nothing on but the sandals. She had buckled them again first, one foot and then the other, up in the air, with great concentration, as though she could not be expected to discuss anything barefoot." },
     { t: 'p', text: "“I’m going to say a plain thing,” Whitney said to his ceiling. “I’d like to do this again sometime.”" },
     { t: 'p', text: "He turned his head on the pillow." },
-    { t: 'p', text: "“Discreetly. Which means not often.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”" },
-    { t: 'choice', id: 's5e07m10_discreet', style: 'dialogue', prompt: "*“Discreetly. Which means not often.”*", options: [
+    { t: 'p', text: "“Discreetly. Which means infrequently.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”" },
+    { t: 'choice', id: 's5e07m10_discreet', style: 'dialogue', prompt: "*“Discreetly. Which means infrequently.”*", options: [
       { tag: 'Easy', text: "“I can do not often.”",
-        fx: { flag: { s5e7Discreet: 'fine' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I told her I can do not often." },
+        fx: { flag: { s5e7Discreet: 'fine' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I told her I can do not often." },
         blocks: [
           { t: 'p', text: "“I can do not often,” he said." },
           { t: 'p', text: "“I know you can, honey. You’ve got a gift for not saying things.” She patted his chest twice, the way you pat a horse that has done well and needn’t be told so at length. “That’s why I’m asking you and not some boy who’d put it on a T-shirt.”" }
         ] },
       { tag: 'Tease', text: "“Define often.”",
-        fx: { flag: { s5e7Discreet: 'tease' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her to define often." },
+        fx: { flag: { s5e7Discreet: 'tease' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I asked her to define often." },
         blocks: [
           { t: 'p', text: "“Define often.”" },
           { t: 'p', text: "“Oh, he wants a *number.*” She sounded charmed. “Accountants. No, sugar. You don’t get a number. Often is whatever I say it is the morning after it’s happened. You’ll know it’s been too often when I stop coming up your stairs.” She considered the ceiling. “You won’t know before that. That’s rather the point of a lady.”" }
         ] },
       { tag: 'Ask', text: "“Why here? Why tonight?”",
-        fx: { flag: { s5e7Discreet: 'ask' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her why tonight, and she gave me half an answer." },
+        fx: { flag: { s5e7Discreet: 'ask' }, log: "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means infrequently. I asked her why tonight, and she gave me half an answer." },
         blocks: [
           { t: 'p', text: "“Why here?” he said. “Why tonight?”" },
           { t: 'p', text: "She turned her head on the pillow and smiled at him, slowly, the whole smile, and he understood that he was getting about half of whatever was behind it." },

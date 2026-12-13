@@ -6,7 +6,8 @@
 //   He reads on his laptop (the canon object of rituals 1-4); no family desktop is established on the page. Reported.
 // The byline is never spoken in the house: he reads low and leaves off the top line. Teddy (12) is on the den couch; family framing only.
 // E. Reade's piece: summary + TWO invented sentences in her voice (the word "one"; the man with the sandwich). Not about the governor.
-// PROVISIONAL E6 (§1.5 #17): s5e6Found (tell | straight | note) -> her question about whether he is in this one. ONE if-chain, all written.
+// E6 read (§1.5 #17): s5e6Found (tell | straight | note) -> her question about whether he is in this one. ONE if-chain, all written. REAL SAVE: 'tell'
+//   (s5e06 the_fourth_piece, Thu Jul 29: he stopped the reading: "That's me. With the buckets.").
 // c8 s5e07c8_note (cut | keep | none) -> s5e7Note5; sets s5ReadeRitual5. wes.belief +1 on 'none' (guarded at 10).
 // The column, touched ONCE, by her, and closed: "If there's a sixth, it won't be because you asked. I want that understood." / "Understood."
 // Name budget: her "Wes" 1 (E7 4 of 6). His "Caroline": 0.
@@ -43,7 +44,7 @@ PART('the_fifth_piece', {
     { t: 'p', text: "There was one sentence after that, about the plaza at six, and who it belonged to once the trucks had gone. He read it, and stopped. In the den the breathing had gone still." },
     { t: 'p', text: "“*Us,*” he said." },
     { t: 'p', text: "“I was there. I was asked nothing, and I had no answer. It seemed dishonest to stand outside the count.” She let a pass of the sprinkler go by." },
-    // PROVISIONAL E6 (§1.5 #17): s5e6Found — what he did at the buckets clause in the flood piece (tell | straight | note). Her question
+    // E6 read (§1.5 #17): s5e6Found — what he did at the buckets clause in the flood piece (tell | straight | note). Her question
     //   about whether he is in this one. On 'tell' he told her outright in July; on 'straight' / 'note' he did not say it plainly.
     { t: 'if', cond: "f.s5e6Found === 'tell'", then: [
       { t: 'p', text: "“You’ll tell me if you’re in it,” she said. “You do now. You stopped a reading in July to tell me so, and I have rather counted on it since.”" }

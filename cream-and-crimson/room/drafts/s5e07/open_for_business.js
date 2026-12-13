@@ -3,7 +3,8 @@
 // b1 the glider uncovered; eleven brothers and a cooler (Wes is risk manager: he has counted who is twenty-one; he and Sully have Cokes);
 //    "Dynamite" (Taio Cruz) once, from a dock; the Kindle 3 shipped today (V) and Naveen has one. Naveen is a guest on the porch (a Bloomington
 //    townie, not a brother: SERIES_CANON), which is why the count is "eleven brothers and Naveen".
-// b2 Rhett has had Places nine days (launched Wed Aug 18, iPhone app). PROVISIONAL E6 (§1.5 #4): s5e6Gate (pass | plain | look). ONE if-chain.
+// b2 Rhett has had Places nine days (launched Wed Aug 18, iPhone app). E6 read (§1.5 #4; real save: s5e6Gate 'plain'). ONE if-chain.
+//    Rhett keeps the gate's private half ("I also hate him") off the porch as off the thread; "same drawer" is not repeated.
 // b3 THE CHECK-IN (quoted EXACTLY in on_top): Rhett Strand is at Phi Lambda Nu, with Wes Kincaid. / the Desk's porch. open for business. /
 //    Drew Lindquist: reserved seating / Kasia Kowalczyk, 9:14 PM EDT (= 8:14 CDT): THE DESK?? / Bernadette Travers, 9:16: Kasia. Call me.
 // b4 c13 s5e07c13_untag (untag | leave | comment) -> s5PlacesTagged false / true / true. On *comment* Kasia likes "it's a chair" inside the minute.
@@ -26,12 +27,12 @@ PART('open_for_business', {
     { t: 'p', text: "“It’s got a month of battery.”" },
     { t: 'p', text: "“So has a book,” said Sully. Raman had the thing by then and was holding it over the hedge, and Naveen was telling him, calmly, what it had cost." },
     { t: 'p', text: "Rhett Strand had the top step and the new telephone. He had had Places for nine days. He had decided on the first of them that it was his, and had since put himself on the map at a dry cleaner’s, a Kroger, and the Monroe County clerk’s office, where he had no business. He held the phone up now, at arm’s length, and swung it slowly along the porch like a man with a Geiger counter. It stopped on the glider." },
-    // PROVISIONAL E6 (§1.5 #4): s5e6Gate. Rhett hands back what Wes gave him at the Congress gate. pass | plain | look.
+    // E6 read (§1.5 #4): s5e6Gate. Rhett hands back what Wes gave him at the Congress gate. pass | plain | look.
     { t: 'if', cond: "f.s5e6Gate === 'pass'", then: [
       { t: 'p', text: "“Three-day pass got renewed, I see,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, in the voice he had for reading a seating chart, and his thumb went on working. “Hold still, darling. Strand is filing.”" }
     ], else: [
       { t: 'if', cond: "f.s5e6Gate === 'plain'", then: [
-        { t: 'p', text: "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with the smallest weight on the one word, and his thumb went on working. “Hold still. Strand is filing.”" }
+        { t: 'p', text: "“Your friend’s seat, darling,” said Rhett. He did not look up from the screen. He said it mildly, to the telephone, with the smallest weight on the one word and none at all on anything else he had been told at that gate, and his thumb went on working. “Hold still. Strand is filing.”" }
       ], else: [
         { t: 'p', text: "Rhett said nothing. He looked at Wes over the top of the telephone, steadily, as he had once been looked at himself at a gate in Chicago, and he went on looking while his thumb did the typing blind. He lasted the whole of it. Then he smiled, and looked down, and pressed one thing more." }
       ] }

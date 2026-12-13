@@ -1,7 +1,9 @@
 // S5E07 the_drawer — "The Drawer" — standard. Group F. sc 21, cap 1,200.
 // Tue Aug 24, 2010, 4:00 PM – ~4:40 PM EDT. The steps of the Herman B Wells Library. CALL #137 that night (summary; calls.count +1).
-// b1 Lincoln Zhou on the third step with a folder, on time to the second. // PROVISIONAL E6 (§1.5 #15): the minutes read in one clause,
-//    keyed on s5e6Minutes (second "as amended and seconded" | stand "as they stood" | dispute "the denominator remains in dispute").
+// b1 Lincoln Zhou on the third step with a folder, on time to the second. // E6 read (§1.5 #15; real save: s5e6Minutes 'second',
+//    s5e6City 'hold'): the minutes read in one clause keyed on s5e6Minutes (second "as amended and seconded" | stand "as they stood" |
+//    dispute "the denominator remains in dispute"), then the Aug 8 session in one line keyed on s5e6City (park | minutes | hold), each a
+//    knowing minute of what he said on the night (not a new joke).
 //    Installment 7 due Wed Sep 1; he says so before Wes can.
 // b2 the Wells group: Tuesdays, 8:30 to 11, the same table, first meeting Tue Aug 31 (ruling 10); a list of who is returning; Wes is on it.
 // b3 "The item remains in the fall drawer. I have not opened the drawer." (his own S4E12 formula, read back as standing business: a
@@ -14,7 +16,7 @@
 //    draft's title (Caroline's own, s1e10; [WDK] in the S4 addenda), and saying it to Lincoln would leak the paper's internals. Wes says
 //    "It's on hold." (public: the banner reads SUSPENDED); Lincoln: "A hold is not a deadline."
 // b7 call #137 in summary: she laughs at "tied" being minuted; one letter to the editor, from a trustee's wife; the weather.
-//    // PROVISIONAL E6 (§1.5 #21): if NOT s5ReidRelieved she says "Reid drives down Sunday." here (seam: thursday quotes it as Tuesday's,
+//    // E6 read (§1.5 #21; real save: s5ReidRelieved true, so Reid is NOT in this call): if NOT s5ReidRelieved she says "Reid drives down Sunday." here (seam: thursday quotes it as Tuesday's,
 //    "between a trustee's wife and the weather"); if set, Reid is not in this call (his own text places him Thursday).
 // NEVER: the bid asked; Owen present; the binder opened; Caroline named by Lincoln.
 // fx: lincoln.bond +1 (guarded at 30). Flags: s5LincolnDrawer.
@@ -28,7 +30,7 @@ PART('the_drawer', {
     { t: 'p', text: "The Wells Library at four on a Tuesday in late August was eleven stories of limestone with its back to the heat, and a great many steps in front of it with nobody on them but one." },
     { t: 'p', text: "Lincoln Zhou was on the third step, in a short-sleeved shirt and a necktie, with a green thermos and a folder on his knees. He had his watch on the outside of his wrist so that he could see it without turning his hand. As Wes came up the walk he looked at it, and then at Wes, and the minute hand and Wes arrived together." },
     { t: 'p', text: "“Four o’clock. Counsel.” He opened the folder. The tab said *SESSION 1 (FALL) - PRELIMINARY - STEPS.* “Before new business, the minutes of the summer.”" },
-    // PROVISIONAL E6 (§1.5 #15): one clause, keyed on s5e6Minutes.
+    // E6 read (§1.5 #15): one clause, keyed on s5e6Minutes; then the Aug 8 session, keyed on s5e6City.
     { t: 'if', cond: "f.s5e6Minutes === 'stand'", then: [
       { t: 'p', text: "He read them: eleven Sunday sessions by telephone, one absence, as they stood; two readings moved; one change of room." }
     ], else: [
@@ -36,6 +38,15 @@ PART('the_drawer', {
         { t: 'p', text: "He read them: eleven Sunday sessions by telephone, one absence, the denominator remains in dispute; two readings moved; one change of room." }
       ], else: [
         { t: 'p', text: "He read them: eleven Sunday sessions by telephone, one absence, as amended and seconded; two readings moved; one change of room." }
+      ] }
+    ] },
+    { t: 'if', cond: "f.s5e6City === 'park'", then: [
+      { t: 'p', text: "“The eighth: attended, remote. The ground a park; the air described separately.”" }
+    ], else: [
+      { t: 'if', cond: "f.s5e6City === 'minutes'", then: [
+        { t: 'p', text: "“The eighth: attended, remote. One city entered, without a name.”" }
+      ], else: [
+        { t: 'p', text: "“The eighth: attended, remote. Ten seconds of a city received as an exhibit.” He did not look up. “The exhibit is retained.”" }
       ] }
     ] },
     { t: 'p', text: "“Installment seven,” Wes began." },
@@ -82,7 +93,7 @@ PART('the_drawer', {
     { t: 'p', text: "“A hold is not a deadline.” He went down the steps, one at a time, the thermos under his arm. At the bottom he turned. “Tuesday. Half past eight. Bring the readings. Bring nothing else.”" },
     { t: 'card', kind: 'time', text: "10:15 PM · the third floor front" },
     { t: 'p', text: "She rang at a quarter past ten. He told her that Illinois had been entered in the minutes as tied, on the strength of her word, and she laughed, the short real one, and said she had never before been a source for a statistician and intended to be insufferable about it. The piece had drawn one letter to the editor, which Pohl had forwarded with no comment at all: two paragraphs, very civil, from the wife of a trustee, who wished it known that the August meeting was not *customary*, it was *traditional*." },
-    // PROVISIONAL E6 (§1.5 #21): Reid placed in this call only if NOT s5ReidRelieved (thursday quotes it as Tuesday's line).
+    // E6 read (§1.5 #21): Reid placed in this call only if NOT s5ReidRelieved (thursday quotes it as Tuesday's line).
     { t: 'if', cond: "f.s5ReidRelieved", then: [
       { t: 'p', text: "Then she told him about the weather on the North Shore, which was close and gray, and he told her about the weather on Jordan, which was the same with more cicadas, and they let the rest of the call be about nothing that would ever be printed." }
     ], else: [
