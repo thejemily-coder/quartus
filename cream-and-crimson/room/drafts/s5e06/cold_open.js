@@ -3,7 +3,7 @@
 // THE CLAUSE (fixed in every branch; sc 3's c1 must agree word for word): *a man carried buckets and asked nothing*
 //   It sits in the middle of a sentence about who came. FIRST LINE of the piece (for sc 3's m1 *hat*): the church hat is in it.
 //   The piece carries a rainfall figure (m1 *count*) and an ending (m1 *end*); neither is quoted here.
-// PROVISIONAL E5 (P1): s5e5Buckets (just | stairs | hose) -> ONE if-chain, the paragraph after her sentence: what his arms remember.
+// E5 READ (P1; REAL = hose): s5e5Buckets (just | stairs | hose) -> ONE if-chain, the paragraph after her sentence: what his arms remember.
 // The promise is FELT, not named: the word "Bloomington" does not appear. No text to her. The byline is printed, never said aloud.
 // DEVIATION (arithmetic): the sheet calls the clause "nine words"; it is seven. The page says seven.
 // Flags: none. fx: none.
@@ -26,12 +26,12 @@ PART('cold_open', {
     { t: 'p', text: "She had given the woman another name. It was a good one, with the right number of syllables for a church hat, and she had kept everything else: the towel folded under the knees, *the third time,* the husband who had passed, the year 1971. The woman in the piece did not cry and was not brave. She bailed. She was allowed to be annoyed at a ping-pong table." },
     { t: 'p', text: "Two thirds of the way down there was a sentence about who came." },
     { t: 'p', text: "*By noon there were others. Two boys crossed the street, because a mother on a porch had said* now*; a man carried buckets and asked nothing; and at three the water stood at a foot, and she fed them all.*" },
-    // PROVISIONAL E5 (P1): s5e5Buckets. One if-chain; all three options written. Her sentence is identical in all three.
+    // E5 READ (P1): s5e5Buckets. Canon = hose. One if-chain; all three options written. Her sentence is identical in all three.
     { t: 'if', cond: "f.s5e5Buckets === 'stairs'", then: [
       { t: 'p', text: "His arms had it before the rest of him did. They had the bottom of the stair, and the water over his knees, and each bucket going up at the full length of his reach to a pair of hands he could not see. They had the corner of the chest freezer coming round against his hip, over and over, like a boat that wanted in." }
     ], else: [
       { t: 'if', cond: "f.s5e5Buckets === 'hose'", then: [
-        { t: 'p', text: "His arms had it before the rest of him did. They had the garden hose first, the cold weight of it filled, his thumb over the end, and the brown rope of water it laid down her lawn to the gutter. Then they had the buckets anyway, because it had been a small hose and a big cellar." }
+        { t: 'p', text: "His arms had it before the rest of him did. They had the garden hose first, the cold weight of it filled, his thumb over the end, and the walk downhill to the curb before he let it go. It had run brown and steady into the gutter, the width of that thumb, and gone on running with nobody holding it. Then they had the buckets anyway, the wire bail across four fingers and the cellar stair, because it had been a small hose and a big cellar. She had left the hose out. He had been proud of the hose. She had looked at a whole afternoon and kept the part of it that was only carrying." }
       ], else: [
         { t: 'p', text: "His arms had it before the rest of him did. They had the wire bail of the bucket across four fingers, and the stair, and the walk to the gutter, and the pour, and the stair again. That was the whole of what he had done. He had picked up a bucket off a step." }
       ] }

@@ -7,7 +7,8 @@
 //   After, she does not get up (as on night 4). "That's a chapter." (her own "That's a paragraph.", grown) — SPENT here.
 // Room per ledger: lanyards on finishing nails, the restrictor plate ON ITS NAIL over the bed (the sheet says "on the sill"; the ledger
 //   has had it on the nail since S5E02, so it stays there), red Folgers can PIT, checkered-flag curtain, box fan, full bed.
-// PROVISIONAL E5 (P4): her one callback to the Georgetown 14, keyed on f.s5e5Top (falls | spins | kids). ONE if-block. She has seen the
+// E5 READ (P4): her one callback to the Georgetown 14, keyed on f.s5e5Top (falls | spins | kids; REAL = spins: "It doesn't matter. He
+//   walked away from it." / her side: somebody stays and watches; "a top on a table in an empty kitchen"). ONE if-block. She has seen the
 //   picture a second time in every version.
 // The one "north" logistic of the episode is here. She does not ask what is north. The Fair is E7's (night 6); this is only the filing.
 // NEVER: a love-word; "what is this" (E7); where north is; Mick below while anything happens; Hannah, Caroline by name or shape.
@@ -49,14 +50,14 @@ PART('a_quiet_one', {
     { t: 'p', text: "The bay door did not go up. The side door of the garage opened below them and did not shut. Then there was nothing for about as long as it takes a man to stand and look at one car and then another, and the yellow line that had been lying under the door all evening went out. The side door shut. Gravel. The kitchen door, and the kitchen door again." },
     { t: 'p', text: "“That’s him,” she said, quite low. “He’ll look at two cars and go to bed.” She put her head back down on his arm. “I left him the light. He turned it off. That’s a chapter.”" },
     { t: 'p', text: "Wes had still not met Mick Stroud. He had now heard the man’s fan, his truck and his kitchen door, and seen him bent to a wheel in 1987. A daughter left a light on and a father put it out, and he was learning that in this house that was a conversation." },
-    // PROVISIONAL E5 (P4) — her one callback to the Georgetown 14 keys to f.s5e5Top (falls | spins | kids). Provisional: 'falls'.
+    // E5 READ (P4) — her one callback to the Georgetown 14 keys to f.s5e5Top (falls | spins | kids). Real: 'spins'.
     { t: 'if', cond: "f.s5e5Top === 'falls'", then: [
       { t: 'p', text: "“I went back Tuesday,” Piper said to the ceiling, after the house had gone still. “The matinee. By myself, in the same seat.” She let that sit. “It still cuts. Are you still calling it off a wobble?”" },
       { t: 'p', text: "“It falls.”" },
       { t: 'p', text: "“You’re wrong at the same mark every single lap.” She sounded content about it. “That’s a kind of driver. I know what to do with that kind.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Top === 'spins'", then: [
-        { t: 'p', text: "“I went back Tuesday,” Piper said to the ceiling, after the house had gone still. “The matinee. By myself, in the same seat.” She let that sit. “It still cuts. You said it didn’t matter if it fell. I’ve decided that’s a cheat, and I’ve decided to allow it.”" },
+        { t: 'p', text: "“I went back Tuesday,” Piper said to the ceiling, after the house had gone still. “The matinee. By myself, in the same seat. I watched it to the last frame, because that’s the job.” She let that sit. “It still cuts. You said it didn’t matter, he walked away from it. I sat there with the lights coming up and decided that’s a cheat.” The fan turned. “And then I decided to allow it. He’d been watching that thing go round for years. A man gets one lap off the wall.”" },
         { t: 'p', text: "“That’s generous.”" },
         { t: 'p', text: "“It’s a one-time waiver. Don’t build a season on it.”" }
       ], else: [

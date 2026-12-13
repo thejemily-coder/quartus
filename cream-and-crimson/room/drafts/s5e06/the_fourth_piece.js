@@ -4,7 +4,10 @@
 // THE CLAUSE (agrees word for word with cold_open): *a man carried buckets and asked nothing* (inside her sentence: "...; a man carried
 //   buckets and asked nothing; and at three..."). "Asked nothing" is TRUE under the promise: he has asked her nothing.
 // c1 s5e06c1_found (tell | straight | note) -> s5e6Found. On 'note' she rules it is NOT his note ("That is not a note..."), so m1 still stands.
-// PROVISIONAL E5 (P16): s5e5Note (keep | verb | last) -> ONE if-chain, her line before "Your one note."; all three written.
+// E5 READ (P16): s5e5Note (keep | verb | last; REAL = verb: "She's not 'presiding.' She's selling tamales."; she kept the word: "The word
+//   stays. I should like it on the record that you found it.") -> ONE if-chain, her line before "Your one note."; all three written.
+// m1 'hat' also reads s5e5Note (her July "I suspected you of a policy", S5E05 capped): 'keep' = twice running he kept a printed thing;
+//   verb/last = a new policy. One inner if, both written.
 // m1 s5e06m1_note (hat | count | end) -> s5e6Note. In all: "Marisol cut eleven words and I have forgiven her nine."
 // IDS: Pohl has the six hundred on the trustees, filed Tuesday ("more than one sentence in the lot I would cross the street for": her own
 //   June/July phrase, grown, knowingly). The Fifth Paper: his interior only (banner unmoved; the lone comment, three months old); the hill
@@ -60,9 +63,9 @@ PART('the_fourth_piece', {
           { t: 'p', text: "“It was never coming out.” It came very quickly, before she could tidy it, and he heard her hear that. “The desk rules that you have not yet given your note. You may try again. Something with a verb in it.”" }
         ] }
     ] },
-    // PROVISIONAL E5 (P16): s5e5Note (his note on the Pilsen piece, Jul 15). Her line before "Your one note." One if-chain; all three options written.
+    // E5 READ (P16): s5e5Note (his note on the Pilsen piece, Jul 15). Her line before "Your one note." One if-chain; all three options written.
     { t: 'if', cond: "f.s5e5Note === 'verb'", then: [
-      { t: 'p', text: "“Last time you came for a verb,” she said. “I have been through this one for verbs. Mind them. They are all doing exactly what I asked.”" }
+      { t: 'p', text: "“Last time you came for a verb,” she said, “and found the one I had already argued with myself about at that corner, and lost. It stayed. I have been through this one since, with a pencil, for verbs only. They are all doing exactly what I asked of them, and nobody presides. Mind them anyway.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Note === 'last'", then: [
         { t: 'p', text: "“Last time you moved my ending,” she said. “Or tried to. This one is nailed down. I went round it with a hammer on Sunday.”" }
@@ -76,7 +79,11 @@ PART('the_fourth_piece', {
         fx: { flag: { s5e6Note: 'hat' }, log: "Thu Jul 29, the back step. My one note on the flood piece: keep the church hat in the first line." },
         blocks: [
           { t: 'p', text: "“The church hat,” he said. “First line. Keep it there.”" },
-          { t: 'p', text: "“It is there. It is printed.” A pause. “That is twice running you have told me to keep a thing that is already printed. In July I said I suspected a policy. I withdraw *suspected.*”" },
+          { t: 'if', cond: "f.s5e5Note === 'keep'", then: [
+            { t: 'p', text: "“It is there. It is printed.” A pause. “That is twice running you have told me to keep a thing that is already printed. In July I said I suspected a policy. I withdraw *suspected.*”" }
+          ], else: [
+            { t: 'p', text: "“It is there. It is printed.” A pause. “In July I said I suspected you of a policy: a single word, every time. Now you have come to keep a thing nobody was going to cut. That is a second policy. I cannot run against two.”" }
+          ] },
           { t: 'p', text: "“Somebody’s going to want to move it. Somebody always does.”" },
           { t: 'p', text: "“Marisol did. She wanted it in the third line, behind the weather. I said a woman in her own hat comes before weather. I find I am very glad to have it seconded by somebody who was there.”" }
         ] },

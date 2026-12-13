@@ -1,6 +1,8 @@
 // S5E06 timing_sheet — cap 900. Group D. Thu Jul 29, 2010, 5:40 PM EDT. Carmel: the Kincaid front hall, kitchen, back step, supper.
 // B<-D seam: Piper's reply promises the mail she is "deciding if she's mad at" (data_plans: the iPhone 4 from Renee, arrived Tue Jul 27).
-// PROVISIONAL E5 (P3): s5e5Laps (copy | checkers | road; provisional = copy). ONE if-block: her pencil note on the sheet; all three written.
+// E5 READ (P3): s5e5Laps (copy | checkers | road; REAL = road: he texted *lambda copies. only a three hour delay this time. every lap*
+//   from the Skyway toll plaza at 6:19 PM CDT, S5E05 state_line). ONE if-block: her pencil note on the sheet; all three written.
+//   She knows the three hours (the text said so); she does NOT know where it came from and does not ask.
 // Address: Piper has never been given the Carmel address (ledger: she knows "north", not Wes's home). The page does not explain how she
 //   found it; Wes notes she once found a job site with a napkin map from a Marathon (S5E05 lambda_lunch), and lets it go.
 // Callbacks used (CALLBACK PLAN rows only): Doug/"Lambda"/tower (Piper's); Teddy's sheets (13 = 330; vacated in 24); "Hm." (Jim).
@@ -19,12 +21,12 @@ PART('timing_sheet', {
     { t: 'p', text: "***LAMBDA, c/o KINCAID***" },
     { t: 'p', text: "He had never given her the house. He stood there a second with that. Then he remembered that she had found a job site in Noblesville with a napkin and a man at a Marathon, and that a house with a number on the mailbox would not have held her up past lunch." },
     { t: 'p', text: "Inside were four stapled pages off a copier with a streak down the left side: the official lap chart of the Brickyard 400, forty-three cars down the margin and a hundred and sixty laps across, in type the size of a phone book’s. Page three had a coffee ring on it like an extra oval. On page three, too, in pencil, one column was circled, twice round, hard enough to shine. Lap 140. Under the staple was a strip torn off the edge of a program." },
-    // PROVISIONAL E5 (P3): s5e5Laps. Her pencil note; one if-block; every option written.
+    // E5 READ (P3): s5e5Laps. Her pencil note; one if-block; every option written.
     { t: 'if', cond: "f.s5e5Laps === 'checkers'", then: [
       { t: 'p', text: "***you answered at the flag. tower logged the delay and waived it.*** He had sat on his answer for twenty laps, and she had sat through every one of them waiting for it, and here was the ruling, in pencil, with no penalty in it." }
     ], else: [
       { t: 'if', cond: "f.s5e5Laps === 'road'", then: [
-        { t: 'p', text: "***you answered from a toll road. doug didn’t ask which one.*** She had had his answer hours after the checkers, from somewhere with tollbooths in it, and she had not asked, and she was telling him in pencil that she had not." }
+        { t: 'p', text: "***lap 140 + 3 hrs. tower logged the delay. doug didn’t ask where from. – D.*** He had sent *lambda copies* from a line of cars at a toll plaza with his change in his hand, three hours after her capitals and long after the checkers, and it had found her somewhere around supper in Speedway. She had noticed every minute of the three hours. She had not asked what had held him up, or where he had been sitting while it did, and she was telling him so in pencil: both halves, the noticing and the not asking." }
       ], else: [
         { t: 'p', text: "***you copied at 140. scored it. – D.*** He had laughed out loud in a white room in another state and answered inside a minute, and she had sat in the grandstand with the whole place saying a word and seen *lambda copies* come in, and here was the score, in pencil, and no number on it." }
       ] }

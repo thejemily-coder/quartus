@@ -10,8 +10,8 @@
 // He does not say "Bloomington" or anything about the promise. He puts NO question to her in the scene. "Not yet." is ABSENT.
 // Reid: no name, no pronoun. Freya: no name. The matchbook (*August: the park.*) stays in her bag.
 // THE FIFTH PAPER (ruling 12): the comment under the banner; "Nobody did." / "Then it didn't happen." / "When it's worth it." (*when,* twice now).
-// THE NUMERALS: seven and an *F.* on Friday; five and a letter tonight. "I have been keeping count." / "I did not enquire." jealous +1.
-// PROVISIONAL E5 (P9): s5e5Heart (does | count | quiet) -> ONE if-chain as her hand goes flat on his chest; all three written.
+// THE NUMERALS (ROUND 2 Q3: she never learns of Freya's gate kiss; ONE interior line, nothing aloud): seven and an *F.* on Friday; five and a letter tonight. "I have been keeping count." / "I did not enquire." jealous +1.
+// E5 READ (P9; REAL = does): s5e5Heart (does | count | quiet) -> ONE if-chain as her hand goes flat on his chest; all three written.
 // c8 s5e06c8_hands (still | down | hers) -> s5e6Hands; sets s5LollaAlmost. c9 s5e06c9_after (okay | here | name) -> s5e6After.
 //   c9 'name' is his ONE spoken "Caroline" in E6 (counted in the ledger). The inch stays an inch in every option.
 // Her "Wes": two (b5; the ask). SPENT here: the ask; "I want to more than anything I was ever allowed."; "I have been keeping count."
@@ -47,7 +47,7 @@ PART('the_hill', {
     { t: 'p', text: "“It has lost two numerals since yesterday,” said Caroline. “I have not been keeping count.”" },
     { t: 'p', text: "She studied the hand. On the next blanket a child was naming the fountain’s colors as they came." },
     { t: 'p', text: "“I have been keeping count.”" },
-    { t: 'p', text: "She did not ask whose. Her thumb lay beside the last numeral and did not touch it." },
+    { t: 'p', text: "She did not ask whose. Her thumb lay beside the last numeral and did not touch it. She did not ask what else, either. What else there had been was not written on him anywhere." },
     { t: 'p', text: "“I’m not going to call it,” he said." },
     { t: 'p', text: "“I did not enquire.”" },
     { t: 'p', text: "She was nearly smiling. It had cost her something to say, and she let him see the cost and the smile together, and he was so plainly glad of both that she looked away at the fountain and shook her head once, at herself." },
@@ -67,7 +67,7 @@ PART('the_hill', {
     { t: 'p', text: "Then she turned." },
     { t: 'p', text: "She came round on the grass to face him, on her knees and then down off them, and her forehead came against his and stopped there. It was warm, and a little damp at the hairline. His right hand had gone up to the side of her neck. He had not sent it. It lay under her hair, with the thumb in front of her ear, and he felt her pulse going in the hollow there as fast as his own. His left hand was still on her knee under hers." },
     { t: 'p', text: "Her other hand came up between them. It found the front of his shirt and went flat on his chest, over the cloth, on the left side, in the place it had found for itself by a candle. It was shaking. Nobody could have called it anything else. He felt it through the shirt, in each of her fingers separately." },
-    // PROVISIONAL E5 (P9): s5e5Heart (the flood night, her hand over his heart). One if-chain; all three options written.
+    // E5 READ (P9): s5e5Heart (the flood night, her hand over his heart). Canon = does. One if-chain; all three options written.
     { t: 'if', cond: "f.s5e5Heart === 'count'", then: [
       { t: 'p', text: "“I am not going to count it,” she said, against his face. He had offered her that once, in the dark, and she had kept the figure. “I should lose my place.”" }
     ], else: [

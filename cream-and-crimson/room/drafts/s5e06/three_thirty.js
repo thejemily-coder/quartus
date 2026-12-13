@@ -7,8 +7,8 @@
 //   the parcel, Caroline, Kelsey's name). Wes's unsaid: seven words, one beginning with t (never "teach"). No almost-tell #2 (E7's Odyssey).
 // "Hm." = the short one, the receipt (ledger: Jim's Hm varieties). Walt: "It's August and it's already September. Go home." (his June line
 //   advanced) + "Son." once. Beto "Doc." (P5). Ellen appears only as "Your mother says..." (schedule only; she is done).
-// PROVISIONAL E5 (P5): f.s5e5LunchName (piper | tower | friend) — Beto's one line at the footing. ONE if-block.
-// PROVISIONAL E5 (P13): f.s5e5JimKelsey (yes | one | both) — what rides in the Audi. ONE if-block. Jim says nothing about it in any.
+// E5 READ (P5): f.s5e5LunchName (piper | tower | friend) — Beto's one line at the footing. ONE if-block.
+// E5 READ (P13): f.s5e5JimKelsey (yes | one | both) — what rides in the Audi. ONE if-block. Jim says nothing about it in any.
 // m8 s5e06m8_camp (ask | ninety | feet) -> s5e6Camp. In no option does Jim's first sentence come back. The 1998 number ("Eleven.") is said
 //   only when asked (ninety). fatherSon pays 0 by design (24 of 25; E7's kerb holds the last point). Flags: s5e6Camp, s5CampDay.
 // Seam C->B: the_map opens at 9:40 PM with a dated card; nothing here runs past the drive home.
@@ -21,7 +21,7 @@ PART('three_thirty', {
   blocks: [
     { t: 'card', kind: 'time', text: "MONDAY, AUGUST 2 · 5:00 AM · NOBLESVILLE" },
     { t: 'p', text: "They poured the footings by headlamp, to beat the heat. The trucks came in with their lights on and their drums turning, and the chute swung out over the trench, and the concrete went down into the dark in a long gray tongue that steamed a little in the work lights. Chuy had his radio on the form stakes, turned so low it was only a man talking somewhere about the weather, which was going to be ninety-two. Nobody needed a radio to tell them that. By six the air already had a hand on everybody’s neck." },
-    // PROVISIONAL E5 (P5) — Beto's one line at the footing keys to f.s5e5LunchName (piper | tower | friend). Provisional: 'piper'. Walt says nothing in any.
+    // E5 READ (P5) — Beto's one line at the footing keys to f.s5e5LunchName (piper | tower | friend). Real: 'piper'. Walt says nothing in any.
     { t: 'if', cond: "f.s5e5LunchName === 'piper'", then: [
       { t: 'p', text: "Beto came down the trench beside him with the vibrator on his shoulder and said, without looking up, “Doc. How’s Piper?” Walt, on the far side of the forms with the clipboard, said nothing, which on a site is a way of hearing everything." }
     ], else: [
@@ -36,7 +36,7 @@ PART('three_thirty', {
     { t: 'p', text: "“Anderson,” his father said. “Three-thirty. Get your hat.”" },
     { t: 'p', text: "On the kitchen counter, under the salt, a sheet of Teddy’s notebook paper in capitals: *AWAY GAME (WESTFIELD). REPORT REQUIRED. BOX SCORE FORM. NO ADJECTIVES. — T.K.* Wes took his old blue cap off the hook in the garage and got in." },
     { t: 'p', text: "State Road 32, east out of Noblesville. Corn on both sides, high now and gone dark green, with the tassels standing up in the heat like they were waiting to be called on. His father drove at the limit with both hands and did not turn the radio on." },
-    // PROVISIONAL E5 (P13) — what rides in the Audi keys to f.s5e5JimKelsey (yes | one | both). Provisional: 'yes'. Jim says nothing about it in any.
+    // E5 READ (P13) — what rides in the Audi keys to f.s5e5JimKelsey (yes | one | both). Real: 'yes'. Jim says nothing about it in any.
     { t: 'if', cond: "f.s5e5JimKelsey === 'yes'", then: [
       { t: 'p', text: "The question from the truck in July rode along with them, where it had ridden for three weeks, and the answer Wes had given sat on top of it exactly where he had left it: yes, sir, I did. His father drove like a man who had been told the truth once and had nothing to add to it, and did not intend to find something." }
     ], else: [

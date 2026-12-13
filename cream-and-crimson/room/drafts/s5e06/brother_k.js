@@ -3,12 +3,14 @@
 //   Reid sees Wes talking to a girl he has just met (Freya Lund, 19; group F's the_rail); Reid delighted TWICE (that it is Wes; then
 //   the girl), suspicion relieved: reid.radar -1 (8 -> 7; never rises); Reid drags Caroline over; a while with the group; Rhett, Sully,
 //   Kasia, Teo each notice (ONE exterior beat apiece; nobody says it aloud); Yesenia and Freya do not (controls); Reid charms Freya on
-//   Wes's behalf; Caroline's private couple of words (§13 Q1 (a), ASSUMED): "Tomorrow I am not this. The fountain side, when the light goes."
+//   Wes's behalf; Caroline's private couple of words (DECISIONS ROUND 2 Q1, USER): "I hate this. That is all. I wished it said."
+//   ("I wished it said." is her own Wabash sentence, S5E01, May 15, reused knowingly; Wes recognizes it. NO plan for Saturday is made here:
+//   the gate and the train are set on the 1:10 AM call, and the fountain side is hers to name on Saturday.)
 // FRIDAY: ZERO Wes/Caroline touches. She is "Whitlock"; he is "Kincaid", SIX times from her (Sully counts; sc 16 reports "Six"):
 //   (1) "Of all the fields." (2) the drain (3)(4) the loud ones / a catcher (5) concrete, to Freya (6) the goodbye.
 // "Brother K's got a couple of girls" is REID'S; Caroline never touches it (thumb to the tie-wire, once). Reid does not see the wire.
 // [S] one line, Reid's: "Care bailed on Mom's thing. Sean flew in and everything." Sean's NAME only; nobody explains. s5SeanParty.
-// §13 Q3 (a), ASSUMED: the Sharpie number on the back of his LEFT hand, below the watch: seven digits and an *F.* s5LollaNumber 'hand'.
+// ROUND 2 Q3 (USER): the Sharpie number on the back of his LEFT hand, below the watch: seven digits and an *F.* s5LollaNumber 'hand'.
 // Wes says nothing false all afternoon. Caroline never asks Freya's name, school or anything (the name is offered, not asked for).
 // DEVIATION: the sheet's "found a kid in a basement" is corrected to the ledger (Owen Renner, found on a Briscoe stair landing, Oct 2009;
 //   Reid: "The kid you found in the fall... I vouched for that kid.").
@@ -78,9 +80,10 @@ PART('brother_k', {
     { t: 'set', fx: { flag: { s5SeanParty: true } } },
     { t: 'p', text: "“Next year. Okay. Watch this, this’ll kill you. Kasia. Freya. Come here.” Reid had the telephone out at arm’s length, held by its two bottom corners. “You can *see* the person. There’s a camera on the front. You call a guy and it’s his whole face.” Kasia asked him to do it. “I can’t *do* it, you need the wi-fi, and he’s got to have one. Nobody here’s got one. But look, this is where the face goes.” The two girls bent over a black screen. Rhett, who had one, lay back and put his hat over his eyes." },
     { t: 'p', text: "Caroline put her bottle down on the grass. She bent, on the near side of Reid for the first time that afternoon, and did something to the strap of her sandal, which had been perfectly well fastened. It brought her head down to within a foot of where Wes was sitting. She did not turn it." },
-    { t: 'p', text: "“Tomorrow I am not this,” she said. It was no louder than the pen had been on the girl’s arm. “The fountain side, when the light goes.”" },
-    { t: 'p', text: "He said it to the grass. “I know who’s who.”" },
-    { t: 'p', text: "She stood up, and she was Whitlock. It had taken four seconds. Nobody had seen it but Kasia, and Kasia was looking with great attention at a telephone that was not doing anything." },
+    { t: 'p', text: "“I hate this,” she said. It was no louder than the pen had been on the girl’s arm. “That is all. I wished it said.”" },
+    { t: 'p', text: "He knew the last sentence. She had used it to him once before, in May, on a picnic table above a river, on the afternoon she told him what she would pretend in front of people and what she would not pretend when it was the two of them. She had a sandal strap and four seconds, and this was the two of them." },
+    { t: 'p', text: "He said it to the grass. “It’s said.”" },
+    { t: 'p', text: "She stood up, and she was Whitlock. She had not spent a word of it on tomorrow, or on the girl with the pen. Nobody had seen it but Kasia, and Kasia was looking with great attention at a telephone that was not doing anything." },
     { t: 'p', text: "At five Reid looked at the sky, and at the south end, where a great many people were walking in one direction. “That’s us. Care wants to be close; she doesn’t know it yet.” He got Wes by the back of the neck. “Brother K. I’ve got the member-guest tomorrow and Sunday, I can’t get out of it, my dad’s got a guy. Care’s coming back down with Kasia. You’ll keep an eye on her? Don’t let Strand teach her anything.”" },
     { t: 'p', text: "“I’ll keep an eye.”" },
     { t: 'p', text: "It was true. He had not said one false word since a hand came down on his shoulder at the fence. He had been handed her by the man himself, in front of six people, and thanked for it in advance. He had not known an afternoon could cost anything that way." },

@@ -2,14 +2,14 @@
 // 5:15 AM Sully *170.* (m5; day 170 Sun Aug 1 per ruling 11; 175 = Fri Aug 6, so "five more", not "six": DEVIATION, arithmetic).
 // 9 AM Mass: Cole Mahler across the aisle beside his father (the nod). 1:12 PM Julie *August 1. It is August. J.R.* / "Yes, ma'am. Before
 //   the twentieth." Then Owen's June text answered at last (*porch is still there. so am i. talk soon.*), which is not the ask.
-// The wire: Naveen (Jordan Ave gossip page), Colin (Gary; Madison on the 20th). PROVISIONAL E5 (P19) s5e5ThirdQ: the hayfield card against
+// The wire: Naveen (Jordan Ave gossip page), Colin (Gary; Madison on the 20th). E5 READ (P19) s5e5ThirdQ (real: kind): the hayfield card against
 //   the lamp, one clause per option; Ruth Ann's silence (her turn).
 // 6:40 PM the first call from Piper's NEW phone: a car goes by in his ear before she speaks (she plays the memo into it). "Tower's calling
 //   Lambda. New tower." Ninety seconds, no race; she hangs up first. s5PiperCalls 5. She does not ask about north.
-// 7:30 PM Tack: "Sunday, Catcher." / "Report." Kindergarten in nine days (Kaylee is 5: ledger correction #43). PROVISIONAL E5 (P15)
-//   s5e5Kaylee and (P2) s5TackTruth: one if-chain each, all options written. The promise is NOT restated by Wes; on P2 'ask' Tack says
+// 7:30 PM Tack: "Sunday, Catcher." / "Report." Kindergarten in nine days (Kaylee is 5: ledger correction #43). E5 READ (P15)
+//   s5e5Kaylee (real: hat) and (P2) s5TackTruth (real: ask): one if-chain each, all options written. The promise is NOT restated by Wes; on P2 'ask' Tack says
 //   "In Bloomington" not knowing they are her two words; Wes hears it and says nothing (Tack knows the promise only).
-// 9:00 PM Lincoln: installment 6 posted Friday; PROVISIONAL E5 (P7) s5e5Lincoln: the amended minutes; m6 s5e06m6_minutes (second |
+// 9:00 PM Lincoln: installment 6 posted Friday; E5 READ (P7) s5e5Lincoln (real: now): the amended minutes; m6 s5e06m6_minutes (second |
 //   stand | dispute) -> s5e6Minutes, lincoln.bond +1 (any; guarded at 30). Wes files next Sunday's festival with notice; no city named.
 // 11:40 PM CALL #126: she is in the Saab in her drive with the engine off. "I left a party early last night. I am told it was noticed."
 //   m7 s5e06m7_party: GREYED "Why?" (cond false; lockedHint "Rule four.") | pie | here | weather -> s5e6Party. He asks nothing.
@@ -71,14 +71,14 @@ PART('the_first', {
       { from: 'colin', text: "Madison on the 20th. I am leaving you a pen you already have and a binder you do not want.", time: 'Sun 4:40 PM' }
     ] },
     { t: 'p', text: "The pen was in his shirt pocket. He had signed a letter to LaGrange County with it. That letter’s answer stood on his desk against the lamp, hayfield out, and nothing had come after it, and nothing was owed. The next one was hers." },
-    // PROVISIONAL E5 (P19): s5e5ThirdQ (his third question to Ruth Ann). One clause on the card; all three options written. No new letter in any.
+    // E5 READ (P19): s5e5ThirdQ (his third question to Ruth Ann). One clause on the card; all three options written. No new letter in any.
     { t: 'if', cond: "f.s5e5ThirdQ === 'slow'", then: [
       { t: 'p', text: "He knew the card by heart by now. *Mine. I walk fast. He has had to learn, and he has.* He was glad, every time, that somebody had." }
     ], else: [
       { t: 'if', cond: "f.s5e5ThirdQ === 'laugh'", then: [
         { t: 'p', text: "He knew the card by heart by now. *When he cannot tell, he asks.* He was glad, every time, that somebody did." }
       ], else: [
-        { t: 'p', text: "He knew the card by heart by now: an old woman of the congregation, driven to Goshen on Tuesdays, who had never once said thank you. He was glad, every time, that somebody hadn’t noticed." }
+        { t: 'p', text: "He knew the card by heart by now: an old woman of the congregation, driven to Goshen on Tuesdays for her dialysis, who had never once thanked the man who drove her, and the man had not noticed. Wes was glad, every time he read it, that the not noticing was the answer." }
       ] }
     ] },
     { t: 'card', kind: 'time', text: "6:40 PM" },
@@ -102,19 +102,24 @@ PART('the_first', {
     { t: 'p', text: "“Report.”" },
     { t: 'p', text: "“Talked an hour on Tuesday about a fig tree. Thursday was ordinary. Nothing else to put in it.”" },
     { t: 'p', text: "There was a television on behind Tack, a ball game with the sound low, and a screen door. “School’s a week from Tuesday,” Tack said. “Kindergarten. I got the supply list on the icebox. Glue sticks. Twelve. Who needs twelve glue sticks.”" },
-    // PROVISIONAL E5 (P15): s5e5Kaylee (what Wes brought her). Tack's Kaylee item; one if-chain; all three options written.
+    // E5 READ (P15): s5e5Kaylee (what Wes brought her; REAL = hat: the kid's yellow hard hat, KAYLEE in Walt's white paint pen; Tack:
+    //   "He letters good."). Tack's Kaylee item and Wes's answer; one if-chain; all three options written. Kaylee is FIVE.
     { t: 'if', cond: "f.s5e5Kaylee === 'chalk'", then: [
-      { t: 'p', text: "“She chalked the stairs. Top to bottom, every one a color. Landlord come up ’em this mornin’ and stopped on every step like a man at a museum. Didn’t say nothin’. I think he liked it.”" }
+      { t: 'p', text: "“She chalked the stairs. Top to bottom, every one a color. Landlord come up ’em this mornin’ and stopped on every step like a man at a museum. Didn’t say nothin’. I think he liked it.”" },
+      { t: 'p', text: "“Tell her it’s a good staircase.”" },
+      { t: 'p', text: "“I told her. She said she knows.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Kaylee === 'hat'", then: [
-        { t: 'p', text: "“She wore that hat to the day-care pickup. Whole line. Woman at the window asked was she on a crew. Kaylee said she was the foreman.”" }
+        { t: 'p', text: "“She’s wore that hat to the day-care pickup every day for three weeks. Whole line of cars. Woman at the window asked was she on a crew. Kaylee said she was the foreman.” Something creaked; Tack had leaned back. “Now she wants it for the first day of school. I told her they got rules about hats in a school. She said Walt lettered it, so it’s official.”" },
+        { t: 'p', text: "“Tell her Walt would back her.”" },
+        { t: 'p', text: "“I told her that already. She said she knows.”" }
       ], else: [
-        { t: 'p', text: "“That dozer went to day care in her backpack. Come home with a wheel gone. She says it’s a three-wheel dozer now, and they make ’em that way on purpose, for hills.”" }
+        { t: 'p', text: "“That dozer went to day care in her backpack. Come home with a wheel gone. She says it’s a three-wheel dozer now, and they make ’em that way on purpose, for hills.”" },
+        { t: 'p', text: "“Tell her it’ll still push.”" },
+        { t: 'p', text: "“I told her. She said she knows.”" }
       ] }
     ] },
-    { t: 'p', text: "“Tell her it’ll still push.”" },
-    { t: 'p', text: "“I told her. She said she knows.”" },
-    // PROVISIONAL E5 (P2): s5TackTruth (what Wes did with the porch truth). Tack's one line; the promise is not restated by Wes in any.
+    // E5 READ (P2): s5TackTruth (what Wes did with the porch truth). Tack's one line; the promise is not restated by Wes in any.
     { t: 'if', cond: "f.s5TackTruth === 'carry'", then: [
       { t: 'p', text: "A pause, the length of a pitch. “Still standin’ next to it?”" },
       { t: 'p', text: "“Carrying some.”" },
@@ -135,7 +140,7 @@ PART('the_first', {
       { from: 'Lincoln', text: "Lincoln · incoming call", time: 'Sun 9:00 PM' }
     ] },
     { t: 'p', text: "“Kincaid. It is nine. Installment six was posted Friday. The first fell on a Sunday, and I do not trust Sundays with mail. Your father’s envelope will read *six of fifteen* and contain forty dollars and no sentiment.” Paper moved. “It is August. There are minutes again. I move to amend the minutes of the twenty-fifth of July.”" },
-    // PROVISIONAL E5 (P7): s5e5Lincoln (how Wes answered the missed call). The amendment Lincoln reads; all three options written.
+    // E5 READ (P7): s5e5Lincoln (how Wes answered the missed call). The amendment Lincoln reads; all three options written.
     { t: 'if', cond: "f.s5e5Lincoln === 'text'", then: [
       { t: 'p', text: "“As follows. *Your text was received. It is not a cure. It is a receipt. I have stapled it.*”" }
     ], else: [

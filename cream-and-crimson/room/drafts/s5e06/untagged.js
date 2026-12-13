@@ -6,9 +6,11 @@
 // b3 the group registers it (Kasia / Teo / Sully / Yesenia "*friends* friends" / Rhett "two editions" / "the abridged").
 // b4 the day; Kirk–Giannoulias in a food line ("He has been to our house. He admired a lamp."). Wes puts no question to her all day.
 // b5 THE WHOLE SET (an unnamed band, the north field): T41, her back against his chest, his arms round her, fifty minutes, in plain view.
-//    PROVISIONAL E5 (P10): s5e5Dance (ask | listen | joke) -> ONE if-chain, all three written.
+//    E5 READ (P10; REAL = ask): s5e5Dance (ask | listen | joke) -> ONE if-chain, all three written.
 //    "I am going to remember what this weighs."
-// b6 Kasia never raises the camera; Rhett puts two pictures side by side.  b7 the scatter; "The fountain side."; the phone rings (-> before).
+// b6 Kasia never raises the camera; Rhett puts two pictures side by side.  b7 the scatter; "The fountain side." is HERS, said HERE for the
+//    first time (ROUND 2 Q1: nothing was arranged on Friday; she picked the place out on her own); she walks him to it; they have just sat
+//    down when the phone rings (-> before, 7:05 PM, "from the grass with her shoes in her lap").
 // Touches: T40, T41 (-> 41). No kiss on the cheek. "Kincaid" from her: once, as a joke ("Mr. Kincaid of Indiana"). Reid: never named ("I am unaccompanied.").
 // fx: wes.exposure +1 (guarded at 30). Flags: s5KasiaAlbum, s5Visit4 (s5Visits dropped: collision).
 PART('untagged', {
@@ -63,7 +65,7 @@ PART('untagged', {
     { t: 'p', text: "Late in the afternoon there was a band on the north field that none of them had come for, and they stayed for all of it. The crowd closed in from behind as it filled. It took the room away a foot at a time, until there was none." },
     { t: 'p', text: "She let go of his arm. She turned her back to him, facing the stage, and leaned." },
     { t: 'p', text: "It was her whole weight. Her shoulders came against his chest and the back of her head under his jaw, and her hair was hot from the sun. His arms were out at his sides with nothing to do. There was one place for them. He put them round her, in front, and she took hold of his wrists with both hands and drew them in, and then the two of them were one thing standing in a field. They stood that way for fifty minutes, in plain view of anyone who cared to turn round." },
-    // PROVISIONAL E5 (P10): s5e5Dance (the break at the Green Mill). One if-chain; all three options written.
+    // E5 READ (P10): s5e5Dance (the break at the Green Mill). Canon = ask. One if-chain; all three options written.
     { t: 'if', cond: "f.s5e5Dance === 'listen'", then: [
       { t: 'p', text: "He did not say anything. He had not said anything outside the Green Mill either, at the break, with his back against the brick a yard from hers. “You are not talking again,” she said, to the stage. “I am beginning to rely on it.”" }
     ], else: [
@@ -81,7 +83,8 @@ PART('untagged', {
     { t: 'p', text: "Rhett Strand did not watch the band. He was six feet away with his arms folded, and he looked at the two of them for some time, openly, as he looked at a room he was about to seat. He had seen a girl choose the far side of a blanket three times running. That was one picture. Here was the other. Wes saw him lay them side by side. It was done without any expression at all, and it took as long as a man takes to read both sides of a card. Then Rhett unfolded his arms and applauded the band, which had finished." },
     { t: 'p', text: "The light had begun to go yellow along the tops of the buildings. They broke up by appetite. Rhett wanted Green Day and the south stage, and took Kasia with him. Teo and Yesenia were for Phoenix at the north, with the schedule. Sully said that he was going to get food, and went off toward the tents with his hands in his pockets." },
     { t: 'p', text: "She had her shoes in her hand already. “The fountain side,” said Caroline." },
-    { t: 'p', text: "His telephone began to ring." }
+    { t: 'p', text: "It was the first he had heard of it. She did not say what was on the fountain side, and he did not ask. She put her free hand through his arm and walked him there, against a crowd that was all going to one stage or the other, like a woman who had been over the property once already and had made up her mind about it. He thought of a gray blanket on Friday, and of how much of that hour she had spent looking at the fountain." },
+    { t: 'p', text: "It was a rise of grass with a great many people on it already, and room for two more. She had just sat down, with the shoes in her lap, when his telephone began to ring." }
   ],
   next: 'before'
 });

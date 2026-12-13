@@ -1,7 +1,7 @@
 // S5E06 six_on_a_floor — "Six on a Floor" — TIER-1 (Wes/Caroline). VISIT #4. Sat Aug 7, 11:30 PM – Sun Aug 8, 2010, ~3 AM CDT.
 // The Red Line; Belmont; the walk up Sheffield (LATE WALK #6); Rhett's garden unit (pumped, bleached; no futon; ruling 10).
 // SIX ON THE FLOOR: Rhett, Teo, Yesenia, Sully, Wes, Caroline. Kasia goes to her cousin's in Logan Square. Sully stays (the before-call).
-// PROVISIONAL E5 (P11): s5e5Storm (plain | car | hers) -> ONE if-chain at Belmont: the key she does not use. All three written.
+// E5 READ (P11; REAL = plain): s5e5Storm (plain | car | hers) -> ONE if-chain at Belmont: the key she does not use. All three written.
 // T45: her mouth at his jaw on the walk (not a kiss; a place to put her face). "That was the closest thing to nothing that has ever
 //   happened to me." / "It was something." / "Do not correct the desk at two in the morning."
 // T46: asleep against him on the floor, in her dress, his rolled sweatshirt for a pillow (NOT the gray one: that is in a drawer in Lake
@@ -23,14 +23,14 @@ PART('six_on_a_floor', {
     { t: 'p', text: "Rhett would not have six people on his floor unfed. There was a place under the tracks at Belmont with a window and a griddle, and he stood them hot dogs, and ate his own like a man signing a treaty. Sully had two. It was day one hundred and seventy-seven by an hour, and he said so to the man at the griddle, who said, “Good for you, chief,” and gave him the second one free." },
     { t: 'p', text: "Caroline ate hers standing at the curb. Her bag hung from her shoulder. She had rung nobody. Up in Lake Forest it was understood that she was with Kasia, which had been true until half past eleven, and was the kind of thing that stays true if nobody looks at it." },
     { t: 'p', text: "The flat with the fig tree was not far from where they stood. He knew which way. He had gone there once holding a telephone over her shoulder for a light." },
-    // PROVISIONAL E5 (P11): s5e5Storm (how he asked, under the stairs at Sheridan). One if-chain; all three options written.
+    // E5 READ (P11): s5e5Storm (how he asked, under the stairs at Sheridan). Canon = plain. One if-chain; all three options written.
     { t: 'if', cond: "f.s5e5Storm === 'car'", then: [
       { t: 'p', text: "She wiped her fingers on a paper napkin, and folded it. “I have a key in this bag to a third floor with a fig tree,” she said, low, to him only. “We are not going there. And you are not sleeping in a car; I say so before you can offer. There are six people on Mr. Strand’s floor, and I require all of them.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Storm === 'hers'", then: [
         { t: 'p', text: "She wiped her fingers on a paper napkin, and folded it. “You said once that I should decide, and that you would follow it,” she said, low, to him only. “There is a key in this bag to a third floor with a fig tree. I have decided. Sheffield.”" }
       ], else: [
-        { t: 'p', text: "She wiped her fingers on a paper napkin, and folded it. “I have a key in this bag to a third floor with a fig tree,” she said, low, to him only. “We are not going there.”" }
+        { t: 'p', text: "She wiped her fingers on a paper napkin, and folded it. “I have a key in this bag to a third floor with a fig tree,” she said, low, to him only. He had asked her once, under an iron stair in the rain, where they went, and she had told him. Tonight she did not wait to be asked. “We are not going there.”" }
       ] }
     ] },
     { t: 'p', text: "“Okay.”" },

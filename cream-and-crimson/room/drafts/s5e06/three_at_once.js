@@ -7,9 +7,10 @@
 //   she reads Pohl's email: the administration beat begins Mon Aug 30; budget meeting the 29th; "bring a pen that is not a prop."
 // Logistics as the only safe language: Fri by car at two, "accompanied" (Reid; she says "Mr. Halloran" once); Sat the 10:40, alone;
 //   Sun by train. Reid's member-guest Sat and Sun at his father's club (unnamed). He writes none of it down and has it by heart.
-// PROVISIONAL E5 (P8): s5e5Leave (window | door | list) -> ONE if-chain, her one line on the eve; all three written.
+// E5 READ (P8): s5e5Leave (window | door | list; REAL = door: he held it a second longer; she: "You have been practicing that," and he
+//   had not) -> ONE if-chain, her one line on the eve; all three written.
 // "Kincaid. Friday you will see me being somebody. I should like you to know that I know." / "I know who's who." / "Yes. That is rather
-//   the difficulty." (brother_k's sandal beat calls back "I know who's who.")
+//   the difficulty." (Its only use: brother_k's sandal beat was changed per round 2 Q1 to "I hate this. That is all. I wished it said." / "It's said.")
 // NEVER: the promise; a question from him; "accompanied / not" verbatim. Her "Wes": 0. fx: calls.count +2 (#127, #128 -> 128).
 // Flags: s5e6Kagan, s5e6Dime.
 PART('three_at_once', {
@@ -90,9 +91,9 @@ PART('three_at_once', {
     { t: 'p', text: "“Friday I arrive at two, by car. Mr. Halloran’s. I am accompanied.” She said it in the same voice as Pohl. “Saturday he has a member-guest at his father’s club, both days. Saturday I come down by train, alone, the ten-forty. Sunday by train. I shall be on whatever train Kasia is on going home, and she has promised to sit on me if I miss it.”" },
     { t: 'p', text: "He did not write any of it down. He did not need to. He had it by heart before she reached the word *Sunday,* the way he had once had a pitcher’s sequence by heart after one inning, and he knew he would have it in a month. Friday, two, by car. Saturday, the ten-forty. Sunday, the train." },
     { t: 'p', text: "There was a place in all of it where a question would have gone. It was right after *accompanied.* He could feel the shape of it in his mouth, the way you can feel a step in the dark before your foot finds it. He did not put his foot down. He had told her by a candle when he would ask, and where, and a back step in Carmel was neither. He looked at the dark yard and said, “Okay,” and she heard everything that was not in it, and let him have that." },
-    // PROVISIONAL E5 (P8): s5e5Leave (how he left her at the curb, Jul 25). Her one line on the eve; all three options written.
+    // E5 READ (P8): s5e5Leave (how he left her at the curb, Jul 25). Her one line on the eve; all three options written.
     { t: 'if', cond: "f.s5e5Leave === 'door'", then: [
-      { t: 'p', text: "“You held a car door,” she said, “a second longer than a door requires. On the twenty-fifth. I have allowed for it in the schedule.”" }
+      { t: 'p', text: "“On the twenty-fifth,” she said, “you held a car door a second longer than a door requires. I said you had been practicing. I have since concluded that you had not, which is worse. I have allowed for it in the schedule.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Leave === 'list'", then: [
         { t: 'p', text: "“You asked me on a curb what it was filed under,” she said. “It has been filed. That is still all.”" }

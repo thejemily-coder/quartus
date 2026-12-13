@@ -5,7 +5,9 @@
 //   did not see it and has it from Reid in the car. ONE if-block, both written. In all: Reid's one reported phrase (*Brother K's doing fine.*).
 // He asks her NOTHING (not one question mark of his on the page). She asks nothing: not who, not where the girl is now. No name is offered.
 // Her "Wes": #1 of the visit ("Go to sleep, Wes."). NOT "Good night, Wes." (the gate's). NOT "I did not enquire." (the hill's).
-// NEVER: the promise; Freya's name; any account of the car beyond Reid's phrase.
+// NEVER: the promise; Freya's name; the gate kiss told (ONE interior line marks that he carries it; rule four: she asks nothing);
+//   any account of the car beyond Reid's phrase. NO reference to her Friday words ("I hate this. That is all. I wished it said.");
+//   Saturday is set HERE (the ten-forty; the gate), not on the blanket.
 // fx: calls.count +1 (-> 129); caroline.jealous +1 (guarded at 30). Flags: s5FridayCall.
 PART('one_ten', {
   title: "One-Ten",
@@ -36,7 +38,7 @@ PART('one_ten', {
     { t: 'p', text: "“I’m not doing anything.”" },
     { t: 'p', text: "“You are sitting on a curb in Lakeview being pleased that it was noticed.” There was a small sound, pushed down into a pillow, that was nearly a laugh. “I am pleased that you are pleased. I find that I am also rather cross about it, and I have nobody to send the bill to.”" },
     { t: 'if', cond: "s['caroline.jealous'] < 30", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
-    { t: 'p', text: "She did not ask who. She did not ask where the girl had got to, or how a person went from a dance to a telephone on a step. He had seven numerals on the back of his hand under the street light. She had watched every one of them go on. She left them where they were." },
+    { t: 'p', text: "She did not ask who. She did not ask where the girl had got to, or how a person went from a dance to a telephone on a step. He had seven numerals on the back of his hand under the street light. She had watched every one of them go on. She left them where they were. She did not ask what else there had been, either. There had been one thing else, at a gate, and by the rule the two of them kept it was his to carry and not hers to be handed." },
     { t: 'p', text: "There were things he did not ask, and they stood in a row. He did not ask how the car had been. He did not ask if she was all right, in a house with a pendulum in it. He did not ask what she was going to do. He looked at them, one after another, as he might have looked at tools he had been told not to pick up. He said what he had instead." },
     { t: 'p', text: "“I’m on a floor. Strand has a drain.”" },
     { t: 'p', text: "“I have a canopy. It was put up when I was nine and nobody has had the courage to take it down. It is ridiculous.” She let her breath go. “I should rather have the drain.”" },
@@ -50,7 +52,7 @@ PART('one_ten', {
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Go to sleep, Wes.”" },
     { t: 'p', text: "She was gone before he could say good night. He knew what that was. She did it when the last thing said had been the real one and she did not trust the next." },
-    { t: 'p', text: "He sat a while longer on the step. He was tired, and a little drunk yet, and his feet hurt, and he could not remember when he had last felt so well. Down the area-way the dehumidifier ran, and through the door Rhett Strand was snoring like a man of property. He went down and got back over Teo’s legs and lay on the floor with the telephone on his chest. It was eighteen hours until the light went." }
+    { t: 'p', text: "He sat a while longer on the step. He was tired, and a little drunk yet, and his feet hurt, and he could not remember when he had last felt so well. Down the area-way the dehumidifier ran, and through the door Rhett Strand was snoring like a man of property. He went down and got back over Teo’s legs and lay on the floor with the telephone on his chest. It was ten hours until the eleven forty-six." }
   ],
   next: 'untagged'
 });

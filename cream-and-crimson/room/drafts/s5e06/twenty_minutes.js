@@ -4,8 +4,9 @@
 // Callbacks used (CALLBACK PLAN rows only): "It's twenty minutes from Mom." (new, Nora); "It's the guy with the light meter. That's all you
 //   get." (S5E05; Wes knows and keeps it; not re-said); *this one. why?* (Dale's; unanswered); Teddy's sheets (13 = 328; vacated in 22).
 // Nora's two looks: the one that ended the Fourth's argument about the potato salad (to Teddy); half a second, a receipt (to Wes).
-// PROVISIONAL E5 (P18): s5e5Sheet (ask | leave; provisional = ask). ONE if-block: Nora's line about Dale's sheet; both written.
-//   s5e5Drive: no separate text (per the sheet).
+// E5 READ (P18): s5e5Sheet (ask | leave; REAL = ask). ONE if-block: Nora's line about Dale's sheet; both written.
+//   s5e5Drive (drive | radio | mirror; REAL = radio): one clause after "It was a receipt." (the Monon pool, Tue Jul 13); all three written.
+//   Nora's line avoids the spent "Get in line, pal." (S1E10).
 // m4 s5e06m4_lifeguard (true | days | quiet) -> s5e6Lifeguard. nora.trust +1 (any; cap 25).
 // NEVER: the boy's name; "Eli"; a lifeguard existing; Ellen on Caroline; anything about Friday's Speedway.
 PART('twenty_minutes', {
@@ -52,12 +53,22 @@ PART('twenty_minutes', {
     { t: 'p', text: "It was the look that had ended the argument about the potato salad on the Fourth, with the whole table watching. It did not have anything in it, particularly. It simply went on for a while, until whoever it was pointed at had arrived at a decision about their own life." },
     { t: 'p', text: "Teddy closed the clipboard. “I’m reopening it in August,” he said, with dignity, and left, and they heard him go up, and the fourth stair said something under him." },
     { t: 'p', text: "Then Nora looked at Wes. That was a different look entirely, and it lasted about half a second, and he knew what it was because he had heard her name it once, at supper on the Third, to someone else, over a camera screen. It was a receipt." },
+    // E5 READ (P18): s5e5Drive. What else the receipt covered; one if-chain; all three written.
+    { t: 'if', cond: "f.s5e5Drive === 'radio'", then: [
+      { t: 'p', text: "It covered tonight, and it covered a Tuesday at the Monon pool: two notches of radio on the way past a chain-link fence, so that the car would not sound like a car with two people in it thinking. She had never said a word about the radio. This was the word." }
+    ], else: [
+      { t: 'if', cond: "f.s5e5Drive === 'mirror'", then: [
+        { t: 'p', text: "It covered tonight, and it covered a Tuesday at the Monon pool: one look in the mirror at the end of a chain-link fence, which she had seen him take and had let him have. She had never said a word about the mirror. This was the word." }
+      ], else: [
+        { t: 'p', text: "It covered tonight, and it covered a Tuesday at the Monon pool: his eyes kept on the road the whole length of a chain-link fence. She had never said a word about the fence. This was the word." }
+      ] }
+    ] },
     { t: 'p', text: "On the cork board by the wall phone, among the pizza magnets and the fall calendar for the high school, was Dale’s index sheet from Merriman’s, with frame thirty-one still ringed in red grease pencil and ***this one. why?*** still in the margin in his square capitals. Dale had sent it home with her on Friday. Nora said that was Dale’s way of raising his voice. She had pinned it up where the whole house could ask her, which was as good as not answering it in front of all of them." },
-    // PROVISIONAL E5 (P18): s5e5Sheet (ask | leave). Nora's line about the sheet; one if-block; both written.
+    // E5 READ (P18): s5e5Sheet (ask | leave). Nora's line about the sheet; one if-block; both written.
     { t: 'if', cond: "f.s5e5Sheet === 'leave'", then: [
       { t: 'p', text: "He did not look at it. He made a point of not looking at it, and she watched him make the point. “You can look,” Nora said, and rinsed the bowl. “It doesn’t bite.”" }
     ], else: [
-      { t: 'p', text: "She saw where his eyes had gone. “Dale still wants to know why,” Nora said, and rinsed the bowl. “So do you. Get in line.”" }
+      { t: 'p', text: "She saw where his eyes had gone. “Dale still wants to know why,” Nora said, and rinsed the bowl. “So do you. He asked first.”" }
     ] },
     { t: 'p', text: "She took the camera and went up. On the board in the front hall, in the exact middle, the purple box with the ten digits in it and ***NO NAME*** underneath was still there, two and a half weeks old now. Nobody had wiped it. Every person in the house had walked past it twice a day, and nobody had so much as smudged a corner." },
     { t: 'p', text: "At twenty to ten Teddy came back down in his pajamas, without the clipboard, and went to the refrigerator with the orange marker. He did not look at Wes. He took down the old sheet, put up the new one, and squared it, and wrote it in his own hand, pressing hard:" },

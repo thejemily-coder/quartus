@@ -1,8 +1,7 @@
 // S5E06 before — "Before" — cap 1,000. GROUP F. Sat Aug 7, 2010, ~7:05 – 7:19 PM CDT. A beer tent's back fence, eighty yards from the fountain.
-// SEAM (A's untagged): opens on the ringing phone (untagged ends "His telephone began to ring." with Caroline beside him, shoes in hand,
-//   "The fountain side."). Hands back to the_hill after FOURTEEN minutes (the_hill: "Fourteen minutes"; "He's all right. Kasia's got him.").
+// SEAM (A's untagged): opens on the ringing phone (untagged ends on the rise: she has just sat down, shoes in her lap, "his telephone began to ring."). Hands back to the_hill after FOURTEEN minutes (the_hill: "Fourteen minutes"; "He's all right. Kasia's got him.").
 // REAL FLAG: sullyPlan (S4E12 m12; canon 'before': "Call me before. Not after."). One if-block, every S4E12 option written.
-// // PROVISIONAL E5 (P14): s5e5Sully (canon-provisional 'number'): Sully's first sentence. One if-block, all three options written.
+// E5 READ (P14; REAL = unbearable, "unbearable confirmed" at his 150): s5e5Sully: Sully's first sentence. One if-block, all three options written.
 // c7 s5e06c7_before (where | count | talk) -> s5e6Sully. In ALL: "Ten minutes." / "Go. I shall hold the hill."; sully.bond +1 (any; guarded 30).
 //   'count': Sully declines to say it yet, so that "A hundred seventy-six." can come unprompted (b4) in every branch.
 // Sully's day 176. Opioids are his history; any drink is the risk: he has a lemonade and no cup; NO slip; NO speech.
@@ -20,9 +19,9 @@ PART('before', {
       { from: 'SULLY', text: "SULLY · incoming call", time: 'Sat 7:05 PM' }
     ] },
     { t: 'p', text: "Sully did not ring. Sully texted a number at a quarter past five in the morning and that was the arrangement, and in ninety days of it he had rung exactly when he said he would, which was never. Wes had the phone at his ear before the second ring." },
-    // PROVISIONAL E5 (P14): s5e5Sully. Sully's first sentence. number (provisional) | unbearable | call.
+    // E5 READ (P14): s5e5Sully. Sully's first sentence. Canon = unbearable. number | unbearable | call.
     { t: 'if', cond: "f.s5e5Sully === 'unbearable'", then: [
-      { t: 'p', text: "“I’m not being unbearable,” said Sully. There was a crowd behind him, and a generator. “I’m being a hundred and seventy-six at a rock show.”" }
+      { t: 'p', text: "“I’m not being unbearable,” said Sully. There was a crowd behind him, and a generator. He had been confirmed as unbearable once, in writing, at five in the morning, on his hundred and fiftieth day, and he had worn it since like a medal. He was not wearing it now. “I’m being a hundred and seventy-six at a rock show.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Sully === 'call'", then: [
         { t: 'p', text: "“You called me on a text day,” said Sully. There was a crowd behind him, and a generator. “I’m calling you on a bad one. That’s the trade.”" }
@@ -40,7 +39,7 @@ PART('before', {
         { t: 'p', text: "“You said you’d answer. You always answer. Nothing’s happened. I’m calling before it does.”" }
       ] }
     ] },
-    { t: 'p', text: "Wes was already on his feet. Caroline looked up at him from the grass with her shoes in her hand, and at the phone, and at his face, and did not say anything at all." },
+    { t: 'p', text: "Wes was already on his feet. Caroline looked up at him from the grass with her shoes in her lap, and at the phone, and at his face, and did not say anything at all." },
     { t: 'choice', id: 's5e06c7_before', style: 'dialogue', prompt: "Sully, eighty yards away. The before-call.", options: [
       { tag: 'Where', text: "“Where are you standing. I’m walking.”",
         fx: { flag: { s5e6Sully: 'where' }, log: "Sat Aug 7, 7 PM. Sully rang before. I asked where he was standing and walked." },

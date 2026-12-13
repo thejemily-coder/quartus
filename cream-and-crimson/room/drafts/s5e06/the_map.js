@@ -5,7 +5,8 @@
 // 72-HOUR RULE (ruling 9; do not move either clock): Piper night 5 began ~10:15 PM Fri Jul 30 -> text Sat Jul 31, 9:10 AM (coach_zero:
 //   "speedway, friday. five. a quiet one. monday, with the paperwork." / "paperwork accepted. 9:40. monday.") -> in person here, 9:40 PM Mon
 //   = 71 h 25 m, on the step, before anything.
-// PROVISIONAL E5 (P6): her opener keys to f.s5e5Breath (order | count | short). ONE if-block.
+// E5 READ (P6): her opener keys to f.s5e5Breath (order | count | short; REAL = short: "Friday, Speedway. Sunday, the river." /
+//   her "Four. Two." read back / "Countersigned. Twice." (spent)). ONE if-block.
 // c5 s5e06c5_quiet (order | word | watch) -> s5e6Quiet. All three tell: Friday, Speedway, the fifth, quiet. *watch* adds that he said
 //   something about the watch (not what). No fx. VERBATIM, hers: "Okay. Quiet's a finding." / "Countersigned." (once; "Countersigned. Twice." is spent).
 // She does NOT say where Speedway is heading (E7's); the page shows her decide not to.
@@ -26,14 +27,14 @@ PART('the_map', {
     { t: 'p', text: "He had been up since four. He had poured footings by headlamp, and then sat through an afternoon in a folding chair in a field in Anderson, and the sun was still in his forearms when he came up the Reyes drive. The Camry sat nose out. The house was dark above the basement windows. Her mother was on nights. Her father had the boys at a tournament until Wednesday." },
     { t: 'p', text: "The side door opened before he knocked. Hannah stood in it in scrub bottoms and a gray CARMEL CROSS COUNTRY shirt with the neck gone soft. She had the flat careful look of somebody who had come off a double and slept four hours in the afternoon with a pillow over her head. She did not move out of the doorway." },
     { t: 'p', text: "“Paperwork,” she said." },
-    // PROVISIONAL E5 (P6) — her opener keys to f.s5e5Breath (order | count | short). Provisional: 'order'.
+    // E5 READ (P6) — her opener keys to f.s5e5Breath (order | count | short). Real: 'short'.
     { t: 'if', cond: "f.s5e5Breath === 'order'", then: [
       { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. “In order,” Hannah said. “Go.”" }
     ], else: [
       { t: 'if', cond: "f.s5e5Breath === 'count'", then: [
         { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. “Give me the count,” Hannah said." }
       ], else: [
-        { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. “Short version,” Hannah said. “Then the long one.”" }
+        { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. The last time he had stood in front of her with a weekend to file, he had done it in six words, two days and two places, and she had supplied the numbers herself. “Short version,” Hannah said. “You’re good at those now. Then the long one.”" }
       ] }
     ] },
     { t: 'p', text: "It was seventy-one hours and some minutes since the top of an outside stair in Speedway. The rule gave him seventy-two. He stood on the gravel in clean boots and filed." },

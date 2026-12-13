@@ -7,7 +7,7 @@
 // Callbacks used (CALLBACK PLAN rows only): "I sit first now." (as "Sit first."), "Give him the fact." (as "You gave me the fact."),
 //   "Don't narrate." (not said; Wes doesn't); "an Incomplete" NOT restated (the look carries it); Hannah's morning-text form ends *monday.*
 // m3 s5e06m3_ball (sit | run | feed) -> s5e6Ball. c4 s5e06c4_isaiah (group | list | fact) -> s5e6Isaiah. isaiah.bond +1 fixed (cap 25).
-// No PROVISIONAL E5 dependency in this scene.
+// No E5-choice dependency in this scene.
 // NEVER: the diagnosis explained or named; anyone fainting; Isaiah asking who; a name for the park; Caroline's name from Isaiah.
 PART('coach_zero', {
   title: "Coach Zero",

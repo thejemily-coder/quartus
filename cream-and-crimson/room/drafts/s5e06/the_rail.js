@@ -1,6 +1,6 @@
 // S5E06 the_rail — "The Rail" — cap 1,100. GROUP F. Fri Aug 6, 2010, ~3:10 PM CDT. The north field, the rail by the sound tent.
 // The Black Keys on the north stage (V that they played Friday, north; NO set time on the page beyond the scene stamp; named once, no song).
-// FREYA LUND (§13 Q2 (a), ASSUMED): nineteen (STATED here, by her); funny, unimpressed, no idea who he is. SEAM: this scene gives only
+// FREYA LUND (ROUND 2 Q2, USER: 19, Duluth, DePaul; a one-weekend person): nineteen (STATED here, by her); funny, unimpressed, no idea who he is. SEAM: this scene gives only
 //   her age, the sound degree ("paying for a degree in it"), the roommates at the dance stage, "seceded". Duluth, DePaul and March are
 //   left for Reid to get out of her in brother_k ("in one minute he had the whole of her"). Names are NOT exchanged here: Reid gets
 //   "Freya" in brother_k; she calls Wes "Indiana" throughout (brother_k continues it).
