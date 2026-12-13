@@ -62,7 +62,7 @@ PART('data_plans', {
           { t: 'p', text: "“Okay,” Piper said, pleased, and saved it." }
         ] }
     ] },
-    { t: 'p', text: "She made it the ringtone sitting on the kitchen step with her tongue in the chip in her tooth. It took her eleven minutes and one word of her father’s. Then she said, “Call me,” and he called her from six feet away. In her hand a car went by on Sixteenth Street, a car that was by now well into the next county, and the glass lit up and said ***LAMBDA.*** She let it go by twice before she killed it." },
+    { t: 'p', text: "She made it the ringtone at the kitchen table, on her father’s old laptop, with her tongue in the chip in her tooth. It took her eleven minutes, a cable, and one word of her father’s. Then she carried it out to the step and said, “Call me,” and he called her from six feet away. In her hand a car went by on Sixteenth Street, a car that was by now well into the next county, and the glass lit up and said ***LAMBDA.*** She let it go by twice before she killed it." },
     { t: 'p', text: "“That’s mine,” she said. “That one doesn’t come from Arizona.” She held out her hand, palm up, and he understood and gave her his own phone, and she thumbed down through it to the D’s. *Doug.* She gave it back. “Good. New phone, same Doug. Don’t promote him.”" },
     { t: 'set', fx: { flag: { s5PiperPhone: true } } },
     { t: 'card', kind: 'time', text: "8:40 PM · the den" },
@@ -78,15 +78,15 @@ PART('data_plans', {
     { t: 'p', text: "“And *there* she is on the wall, folks, the best watch in the—” Piper stopped. He saw her put the voice down, like something she had picked up by mistake in another person’s house. “No. I’m just going to say it.”" },
     { t: 'p', text: "She said it to the photograph, plainly, at about half her usual speed." },
     { t: 'p', text: "“I got the voice off her. You know that. I got the clock off her, too. I can feel a second go by in my teeth, and that’s hers. And I got the other thing. The purse already on the shoulder.” She tapped the glass once, beside the woman, not on her. “I hang up first. I get up first. I’m out of a room before anybody can be done with me in it. I thought I made that up. I thought that was the one part that was mine. It’s right there. She’s twenty-two and she’s already not looking at the camera.”" },
-    { t: 'p', text: "“And I’m going to use the phone. I’m going to like it. I liked it by Wednesday. That doesn’t mean anything’s forgiven, and it doesn’t mean it isn’t, and I am so tired of people needing those to be the same thing. Nana Lou needs it. My dad needs it, and he’d swallow a lug nut before he said so. If I keep the phone I’ve let her off. If I send it back I’m holding on. It’s a *phone.* She’s my mother. That’s two facts. I’ve got two hands.”" },
+    { t: 'p', text: "“And I use the phone. I liked it by Wednesday. That doesn’t mean anything’s forgiven, and it doesn’t mean it isn’t, and I am so tired of people needing those to be the same thing. Nana Lou needs it. My dad needs it, and he’d swallow a lug nut before he said so. If I keep the phone I’ve let her off. If I send it back I’m holding on. It’s a *phone.* She’s my mother. That’s two facts. I’ve got two hands.”" },
     { t: 'p', text: "He did not tell her he was sorry, and he did not hand her anything. He had learned that on the porch. He stood beside her and looked at a woman’s thumb in 1987, and after a moment Piper let her breath go and shook out her shoulders like a swimmer." },
     { t: 'p', text: "“Okay. That was a lot of laps.” She turned round and put her back against the paneling under her father. “Your turn. Something off the wrist.”" },
     { t: 'p', text: "She meant it the way the booth means it: anything, unprepared, go. He looked at his wrist anyway. The Hamilton said ten to nine, with the scratch across the crystal that had been there before he was. She had seen it on his arm since April and had never once asked about it, and he saw that she was not asking now. She had only left the lane open." },
     { t: 'choice', id: 's5e06c3_watch', style: 'dialogue', prompt: "*Something off the wrist. A true one. She has just given him hers.*", options: [
-      { tag: 'Truth', text: "“He died when I was thirteen. I got the watch and nobody told me what it was for. I’ve been guessing for six years.”",
+      { tag: 'Truth', text: "“He died when I was thirteen. I got the watch and nobody told me what Frank meant by it. I’ve been guessing for six years.”",
         fx: { flag: { s5e6Watch: 'guess' }, log: "Fri Jul 30, the Strouds’ den. I told Piper that nobody ever said what my grandfather’s watch was for, and that I’ve been guessing for six years." },
         blocks: [
-          { t: 'p', text: "“It was my grandfather’s,” Wes said. “He died when I was thirteen. I got the watch, and nobody told me what it was for. No note. My dad put it in my hand and that was the ceremony. I’ve been guessing for six years.”" },
+          { t: 'p', text: "“It was my grandfather’s,” Wes said. “He died when I was thirteen. I got the watch, and nobody told me what Frank meant by it. No note. My dad put it in my hand and that was the ceremony. Later he told me why he gave it, and that was his reason, not Frank’s. I’ve been guessing for six years.”" },
           { t: 'p', text: "He had never said that to anyone. He had not known it was a sentence until it was out in a paneled room in Speedway with a lamp humming over it." },
           { t: 'p', text: "Piper looked at the watch. She did not touch it. She looked at it the way she had looked at the bearing." },
           { t: 'p', text: "“It’s for telling time, Lambda,” she said. “He left you a thing that works. That’s all the note there is.”" },
@@ -96,7 +96,7 @@ PART('data_plans', {
         fx: { flag: { s5e6Watch: 'count' }, log: "Fri Jul 30, the Strouds’ den. I told Piper the count on my grandfather’s watch: twenty turns, every night." },
         blocks: [
           { t: 'p', text: "“It was my grandfather’s,” Wes said. “You wind it. Twenty turns. Every night, whatever kind of night it was. I don’t hand out the number.”" },
-          { t: 'p', text: "The number had got out before, once or twice, sideways. One man had counted it off him across a room, and one girl had guessed it. He had never stood in front of anybody and given it up of his own accord, as a thing they could have." },
+          { t: 'p', text: "The number had got out before, sideways. He had said it once, his first fall, to a girl who asked, as a fact about a watch; one man had counted it off him across a room, and one girl had guessed it. He had never put it into anybody’s hands as a thing they could have." },
           { t: 'p', text: "“Twenty,” Piper said." },
           { t: 'p', text: "She did not ask to do it. He had been braced for that, and it did not come. She looked at the crown, and at his thumb, and seemed to time something in her teeth." },
           { t: 'p', text: "“I’m not going to remember that on purpose,” she said. “I’m going to remember it anyway.”" }

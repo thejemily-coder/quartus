@@ -50,7 +50,7 @@ PART('the_first', {
         ] }
     ] },
     { t: 'card', kind: 'time', text: "9:00 AM · Our Lady of Mount Carmel" },
-    { t: 'p', text: "At the nine o’clock Mass Cole Mahler was across the aisle in a navy blazer, beside his father, in the same pew as at Christmas and in June. At the sign of peace they found each other over two rows of strangers. Cole nodded. Wes nodded. It was the same nod as June, no more and no less, and it would do." },
+    { t: 'p', text: "At the nine o’clock Mass Cole Mahler was across the aisle in a navy blazer, beside his father, in the same pew as at Christmas and in June. At the sign of peace they found each other over two rows of strangers. Cole nodded. Wes nodded. It was the same nod as June, no more and no less, and it was enough." },
     { t: 'card', kind: 'time', text: "1:12 PM" },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Julie Renner', items: [
       { from: 'Julie Renner', text: "August 1. It is August. J.R.", time: 'Sun 1:12 PM' },
@@ -85,7 +85,7 @@ PART('the_first', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Doug', items: [
       { from: 'Doug', text: "Doug · incoming call", time: 'Sun 6:40 PM' }
     ] },
-    { t: 'p', text: "He answered on the back step, and before anybody said a word a car went by in his ear: the whole of it, the rise and the tearing middle and the drop, off a Speedway curb two days old." },
+    { t: 'p', text: "He answered on the back step, and before anybody said a word a car went by in his ear, start to finish, off a Speedway curb two days old." },
     { t: 'p', text: "“Tower’s calling Lambda,” said Piper. “New tower.”" },
     { t: 'p', text: "“Lambda’s here.”" },
     { t: 'p', text: "“That was the first call off it. I wanted the first call to be a real one, and there’s no race, so you get a car.” A glider creaked. “Nothing ran. Edmonton’s done, Mid-Ohio’s next Sunday, and my dad’s in the shop with the Mid-Ohio car, talking to it. Nana Lou says the Fair butter cow’s going to be a disappointment. She says that every year. She’s been right four times.” He could hear her deciding something. “The phone’s good. I hate that it’s good. That’s the bulletin.”" },
@@ -105,7 +105,7 @@ PART('the_first', {
     // E5 READ (P15): s5e5Kaylee (what Wes brought her; REAL = hat: the kid's yellow hard hat, KAYLEE in Walt's white paint pen; Tack:
     //   "He letters good."). Tack's Kaylee item and Wes's answer; one if-chain; all three options written. Kaylee is FIVE.
     { t: 'if', cond: "f.s5e5Kaylee === 'chalk'", then: [
-      { t: 'p', text: "“She chalked the stairs. Top to bottom, every one a color. Landlord come up ’em this mornin’ and stopped on every step like a man at a museum. Didn’t say nothin’. I think he liked it.”" },
+      { t: 'p', text: "“She chalked the stairs. Top to bottom, every one a color. Landlord come up ’em this mornin’ and stopped on every step like he was at a museum. Didn’t say nothin’. I think he liked it.”" },
       { t: 'p', text: "“Tell her it’s a good staircase.”" },
       { t: 'p', text: "“I told her. She said she knows.”" }
     ], else: [
@@ -206,7 +206,7 @@ PART('the_first', {
           { t: 'p', text: "She listened to all of it. When he stopped she said, “Go on,” and he went on: the cicadas, the dew coming down on the Accord, the dog that barked at the paper. She did not interrupt. It was, he thought, the longest he had ever talked to her without being corrected." }
         ] }
     ] },
-    { t: 'p', text: "She gave him nothing else about the party, and he asked for nothing else, and they stayed on the line for forty minutes. He told her about Butler: a folder on the counter with a bulldog on it, and Nora’s verdict, which was that it was nice and it was twenty minutes from Mom. Caroline took that very seriously. “That is the whole case,” she said, “for and against. Your sister should be a judge.” Then she reported that she had consulted Kasia about what a person wore to a field, and that Kasia had said *shorts,* and that this was a position and not an answer." },
+    { t: 'p', text: "She gave him nothing else about the party, and he asked for nothing else, and they stayed on the line for forty minutes. He told her about Butler: a folder on the counter with a bulldog on it, and Nora’s verdict, which was that it was nice and it was twenty minutes from Mom. Caroline took that very seriously. “That is a complete brief,” she said. “Your sister should be on the bench.” Then she reported that she had consulted Kasia about what a person wore to a field, and that Kasia had said *shorts,* and that this was a position and not an answer." },
     { t: 'p', text: "At twenty past twelve he heard her open the car door, and the night of another state come in, and a gravel drive under a shoe." },
     { t: 'p', text: "“I am going in,” she said. “The lights are still on. That is their business. Good night, Kincaid.”" },
     { t: 'p', text: "“Night.”" }

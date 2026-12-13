@@ -41,7 +41,7 @@ PART('three_thirty', {
       { t: 'p', text: "The question from the truck in July rode along with them, where it had ridden for three weeks, and the answer Wes had given sat on top of it exactly where he had left it: yes, sir, I did. His father drove like a man who had been told the truth once and had nothing to add to it, and did not intend to find something." }
     ], else: [
       { t: 'if', cond: "f.s5e5JimKelsey === 'one'", then: [
-        { t: 'p', text: "The question from the truck in July rode along with them, where it had ridden for three weeks, and so did Wes’s answer: one thing that wasn’t so. His father had not asked which thing. He drove like a man who had decided, somewhere around a fish mailbox, that he was not going to." }
+        { t: 'p', text: "The question from the truck in July rode along with them, where it had ridden for three weeks, and so did Wes’s answer: one thing that wasn’t so. His father had not asked which thing. He drove as though he had decided, somewhere around a fish mailbox, that he was not going to." }
       ], else: [
         { t: 'p', text: "The question from the truck in July rode along with them, where it had ridden for three weeks, and so did Wes’s answer, which had made room for two people. His father’s silence about it had a half inch more room in it than his silences usually did. It was the room you leave on a bench for somebody who isn’t there." }
       ] }
@@ -57,7 +57,7 @@ PART('three_thirty', {
     { t: 'p', text: "“Your mother says you’re north again Friday,” his father said." },
     { t: 'p', text: "“Yes, sir.”" },
     { t: 'p', text: "“Hm.” The short one. A receipt." },
-    { t: 'p', text: "A long drill, the linemen driving the sled ten yards and back and ten yards again, a coach walking beside them with his hands behind him like a man at a wake. The sun came down on the slope like something poured. Wes sat with his elbows on his knees, the same as his father, and found he had a sentence of his own sitting in his mouth. He had been carrying it since June. It was seven words long, and one of the words began with a *t*, and it was not going to be said in a hayfield in Anderson with five thousand people listening." },
+    { t: 'p', text: "A long drill, the linemen driving the sled ten yards and back and ten yards again, a coach walking beside them with his hands behind him like a deacon. The sun came down on the slope like something poured. Wes sat with his elbows on his knees, the same as his father, and found he had a sentence of his own sitting in his mouth. He had been carrying it since June. It was not long, and one of the words began with a *t*, and it was not going to be said in a hayfield in Anderson with five thousand people listening." },
     { t: 'p', text: "Then his father said, not looking at him, in the voice he used to begin a sentence he had built ahead of time and carried in from the car: “Wes.”" },
     { t: 'p', text: "A whistle went on the field. Then the horn, long and flat, for the end of the period, and everybody on the hillside stood up at once for no reason anybody could have given, to see the players jog from one field to the other, and stood there in the heat, and sat back down." },
     { t: 'p', text: "When it cleared his father had his forearms on his knees again. He opened his mouth." },

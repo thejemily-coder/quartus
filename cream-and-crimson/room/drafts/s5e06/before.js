@@ -51,7 +51,7 @@ PART('before', {
         fx: { flag: { s5e6Sully: 'count' }, log: "Sat Aug 7, 7 PM. Sully rang before. I asked him to say the number." },
         blocks: [
           { t: 'p', text: "“Say the number.”" },
-          { t: 'p', text: "“Not yet.” It came straight back. “I’ll say it when you’re standing here. I’m at the beer tent. The big one by the fountain, round the back, where the line bends. Nine minutes. I didn’t get in it. I just didn’t leave.”" }
+          { t: 'p', text: "“When you’re standing here.” It came straight back. “I’ll say it then. I’m at the beer tent. The big one by the fountain, round the back, where the line bends. Nine minutes. I didn’t get in it. I just didn’t leave.”" }
         ] },
       { tag: 'Talk', text: "“Don’t hang up. Talk till you can see me.”",
         fx: { flag: { s5e6Sully: 'talk' }, log: "Sat Aug 7, 7 PM. Sully rang before. I told him to keep talking till he could see me." },
@@ -62,7 +62,7 @@ PART('before', {
     ] },
     { t: 'p', text: "“Ten minutes,” Wes said to her, with the phone against his chest." },
     { t: 'p', text: "“Go,” said Caroline. “I shall hold the hill.”" },
-    { t: 'p', text: "He went at a walk that was nearly not a walk. On the way, with one thumb, he sent four words to Kasia, who had been at the Wednesday table for a year and would not ask why." },
+    { t: 'p', text: "He went at a walk that was nearly not a walk. On the way, with one thumb, he sent Kasia a line, who had been at the Wednesday table for a year and would not ask why." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Kasia', items: [
       { from: 'wes', text: "beer tent by fountain. sully. 2 lemonades", time: 'Sat 7:07 PM' }
     ] },

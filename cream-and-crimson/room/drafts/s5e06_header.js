@@ -114,9 +114,12 @@ HEADER({
   "At a midnight movie a top gave one small shiver and the screen went black. Later, on a quilt in front of her father’s fan: “Lambda. The top’s still spinning.”",
   "Hannah brought ice to the site for the whole crew. “Speedway calls you on Sundays now. That’s not a judgment. That’s a vital sign.”",
   "Chicago flooded. In a borrowed flat there was one candle and one bed, and you were both dressed. You told her what Tack said, and that you would ask her in Bloomington, and not before, and that she would never have to answer. “In Bloomington,” said Caroline.",
-  "In a basement on the South Side you ran a garden hose out a window well and carried what it left. “That your husband?” “That is the help.” She wrote one line and turned the notebook over.",
+  {
+   "cond": "f.s5e5Buckets === 'hose'",
+   "text": "In a basement on the South Side you ran a garden hose out a window well and carried what it left. “That your husband?” “That is the help.” She wrote one line and turned the notebook over."
+  },
   "On a matchbook, in her ink: *August: the park.* Friday she will be accompanied. Saturday she will not.",
-  "At the front hall table in Carmel your father opened a telephone bill with his pocketknife and read page four. “Hm.”"
+  "While you were out, at the front hall table in Carmel, your father opened a telephone bill with his pocketknife and read page four. “Hm.”"
  ],
  "castIntro": [
   "freya"

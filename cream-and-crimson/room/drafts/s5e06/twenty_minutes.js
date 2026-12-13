@@ -21,7 +21,7 @@ PART('twenty_minutes', {
     { t: 'p', text: "“How was it?”" },
     { t: 'p', text: "She thought about it with the spoon in her mouth. Then she took it out." },
     { t: 'p', text: "“It’s nice,” Nora said. “It’s twenty minutes from Mom.”" },
-    { t: 'p', text: "She said it in one flat line, and went back to the cereal, and he understood that it was the whole of the case, for and against, both sides argued and the jury sent home. Twenty minutes was close enough to come back for laundry. Twenty minutes was close enough that nobody would ever have to come and get you, because they could simply drive over." },
+    { t: 'p', text: "She said it in one flat line, and went back to the cereal, and he understood that it was the whole of the case, for and against, both sides argued and the jury sent home." },
     { t: 'p', text: "He turned the camera round on the counter and she let him. She had taken forty-one frames at Butler. All forty-one were of the stone steps up to the bell tower, from the bottom, from the top, from halfway with a shadow across them, from flat on the ground with the steps going up out of the picture like a ladder." },
     { t: 'p', text: "“You went to a college and photographed a staircase.”" },
     { t: 'p', text: "“It was the best thing there.” She took the camera back. “Everything else had a guide in front of it.”" },

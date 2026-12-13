@@ -23,7 +23,7 @@ PART('the_gate', {
     { t: 'p', text: "Caroline said goodbye to every one of them properly. She told Teo his schedule had been the single most reliable document of the weekend, and Teo turned dark red. She told Rhett that his floor was a credit to the city and that she would never speak of the drain. She came to Wes last." },
     { t: 'p', text: "It was the shortest of them." },
     { t: 'p', text: "“Kincaid,” she said." },
-    { t: 'p', text: "It was the first time she had called him that since Friday. All of them heard it. All of them heard, too, that it was a joke, and that it was being made for them, so that there would be something to laugh at, and that it was a kindness to everybody standing there, him first." },
+    { t: 'p', text: "It was the first time since Friday she had called him that, plain, with no Mr. in front of it. All of them heard it. It was a joke, and they all heard that it was made for them." },
     { t: 'p', text: "“Move-in,” said Caroline." },
     { t: 'p', text: "“Move-in.”" },
     { t: 'p', text: "There was no hug. There was a moment where a hug would have gone, and they both let it go by. She turned toward Kasia." },
@@ -39,7 +39,7 @@ PART('the_gate', {
         fx: { flag: { s5e6Gate: 'pass', s5RhettNoticed: true }, log: "Sun Aug 8, the gate. Rhett said the Desk was a summer thing now too. I told him it was a three-day pass." },
         blocks: [
           { t: 'p', text: "“It was a three-day pass, Strand.”" },
-          { t: 'p', text: "“A three-day pass.” Rhett nodded slowly, as if this were a sound legal position. “Strand counted two of the days. Strand will not be taking questions on the third.”" }
+          { t: 'p', text: "“A three-day pass.” Rhett nodded slowly, as if this were a sound legal position. “Strand counted two of the days. Strand has no questions about the third.”" }
         ] },
       { tag: 'Plain', text: "“She’s my friend. She was here.”",
         fx: { flag: { s5e6Gate: 'plain', s5RhettNoticed: true }, log: "Sun Aug 8, the gate. Rhett said the Desk was a summer thing now too. I told him she's my friend and she was here." },
@@ -54,8 +54,8 @@ PART('the_gate', {
           { t: 'p', text: "Rhett lasted about four seconds. Then he laughed, first, down his nose and then all the way, and took the toothpick out to do it properly. “Oh, that’s very good. That’s a catcher. Strand has been *looked at.*”" }
         ] }
     ] },
-    { t: 'p', text: "“I’m not asking, darling,” said Rhett. “I’m noticing. It’s the job.” He put the toothpick back. For a moment he was not doing a voice at all. “I like Halloran. I want that entered.”" },
-    { t: 'p', text: "Wes said nothing. There was nothing he could say that was true and would not also be an answer." },
+    { t: 'p', text: "He let the toothpick travel back across his mouth. “I’m not asking, darling,” said Rhett. “I’m noticing. It’s the job.” He put the toothpick back. For a moment he was not doing a voice at all. “I like Halloran. I want that entered.”" },
+    { t: 'p', text: "Wes said nothing more. There was nothing he could say that was true and would not also be an answer." },
     { t: 'p', text: "Rhett did not push. He had never once pushed in his life; he had found that if he stood still long enough, people walked into him. He clapped Wes on the back of the neck, once, warm and heavy, the way the house did at the end of a long meeting." },
     { t: 'p', text: "“Your car is on the high side of Sheffield, Kincaid, where you left it. Strand will ride the Red Line up with you and say nothing for nine stops, which you will find is a gift.” He started toward the subway stairs with his hands in his pockets, whistling something that had been played that night, off-key, and did not look to see if he was followed." },
     { t: 'p', text: "Wes stood at the rail a little longer. Two of his fingers were still warm. He put that hand in his pocket and went after Rhett." }

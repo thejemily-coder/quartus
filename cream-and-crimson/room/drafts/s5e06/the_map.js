@@ -34,7 +34,7 @@ PART('the_map', {
       { t: 'if', cond: "f.s5e5Breath === 'count'", then: [
         { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. “Give me the count,” Hannah said." }
       ], else: [
-        { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. The last time he had stood in front of her with a weekend to file, he had done it in six words, two days and two places, and she had supplied the numbers herself. “Short version,” Hannah said. “You’re good at those now. Then the long one.”" }
+        { t: 'p', text: "He had sent the text on Saturday at ten past nine, from the site. The text was one signature. Her rule wanted two. The last time he had stood in front of her with a weekend to file, he had done it in five words, two days and two places, and she had supplied the numbers herself. “Short version,” Hannah said. “You’re good at those now. Then the long one.”" }
       ] }
     ] },
     { t: 'p', text: "It was seventy-one hours and some minutes since the top of an outside stair in Speedway. The rule gave him seventy-two. He stood on the gravel in clean boots and filed." },
@@ -64,10 +64,10 @@ PART('the_map', {
     { t: 'p', text: "She looked at him a second longer than the form required. Then, in the voice she kept for it: “Countersigned.”" },
     { t: 'p', text: "He saw something else arrive in her face after the word. It came whole, the way a reading arrives on a screen. She looked at it. He watched her decide not to chart it, the way she might hold a number until she had a second one to put beside it." },
     { t: 'p', text: "“That’s all I’m saying about Speedway tonight,” she said, and stood aside." },
-    { t: 'p', text: "On the stairs he gave her the forward item, because that was filed too. “Friday I go north. Through Sunday. It’s a festival, in a park. There’s six of us on a guy’s floor.”" },
-    { t: 'p', text: "“A floor full of people.” She sat down on the sound end of the sectional and pulled her feet up. “And she’ll be there. With him one day and without him two.”" },
+    { t: 'p', text: "On the stairs he gave her the forward item, because that was filed too. “Friday I go north. Through Sunday. It’s a festival, in a park. Six of us, and a guy’s floor.”" },
+    { t: 'p', text: "“A floor full of people.” She sat down on the sound end of the sectional and pulled her feet up. “And she’ll be there.”" },
     { t: 'p', text: "He had not told her that. He stood with his hand on the rail." },
-    { t: 'p', text: "“You gave me three days in a park in August,” Hannah said. “Nobody’s boyfriend does three. He does one, the day with the name his mother’s heard of, and then he’s got somewhere with air conditioning to be. I can do arithmetic.” She held her hand out, palm up, without looking, and he came and put his wrist in it. Two fingers. Her eyes went to the black Garmin and stayed there fifteen seconds. “Seventy. That’s before. I want the after on Monday.”" },
+    { t: 'p', text: "“You gave me three days in a park in August,” Hannah said. “Nobody does three days in a park in August for the music. I can do arithmetic.” She held her hand out, palm up, without looking, and he came and put his wrist in it. Two fingers. Her eyes went to the black Garmin and stayed there fifteen seconds. “Seventy. That’s before. I want the after on Monday.”" },
     { t: 'p', text: "“You think there’s an after.”" },
     { t: 'p', text: "“I think you’re going to stand in a field for three days next to more.” She let go of his wrist. “I’d like a number on it. Come here. I’m awake for about an hour, and I’m not spending it on arithmetic.”" },
     { t: 'p', text: "It did not take an hour. She pulled the soft shirt off over her head and he got out of his own, and she had the drawstring of the scrubs undone before he had his boots off. He knelt on the carpet in front of the sectional and put his mouth on her first, because on four hours’ sleep that was the surest road and they both knew it. She slid down to the edge of the cushion and hooked a knee over his shoulder and let her head go back. He knew her. He knew the place and the pressure and how long she liked to be kept short of it. Her hand came down into his hair and closed, and she came against his tongue with her heel digging into his back and one clear, unembarrassed sound up at the humming tubes." },
