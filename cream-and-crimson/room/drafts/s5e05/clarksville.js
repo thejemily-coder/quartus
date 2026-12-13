@@ -1,5 +1,5 @@
 // S5E05 clarksville — cap 2,100. Sat Jul 10, 2010. Carmel 4:40 AM EDT -> Clarksville, Tennessee 8:30 AM CDT; the day until 5 PM CDT.
-// Kaylee (4): FAMILY FRAMING ONLY. Brandi does not speak (a car at the curb, a hand out the window); everything about her is as Tack tells it.
+// Kaylee (5 since April 2010; DECISIONS S5E05 KAYLEE): FAMILY FRAMING ONLY. She REMEMBERS Wes from Oct 3, 2009 (s1e04: the scar, slept on him, "You're loud in there.", Sully's hair). Brandi does not speak (a car at the curb, a hand out the window); everything about her is as Tack tells it.
 // E4 R1 (ONE if-block): Tack's first line keys to f.s5TackDateSet (there | phone | kaylee). Canon (real save) = there.
 // c2 s5e05c2_kaylee (dozer | chalk | hat) -> s5e5Kaylee. m2 s5e05m2_splash (in | bench) -> s5e5Splash. tack.bond +1 fixed (guarded at cap 30).
 // Route (checked): I-65 to Bowling Green, the two-lane west through Russellville and Guthrie, under I-24 into Clarksville. Central time from
@@ -40,8 +40,12 @@ PART('clarksville', {
     { t: 'p', text: "The Ranger was nosed in at the curb with a ratchet strap still coiled in the bed. On the dash, against the glass, stood a piece of folded construction paper that a month of Tennessee sun had taken from orange to the color of a peach. He could read it through the windshield. ***DADDY AND THE DOZER.*** He had heard it described on a telephone, on Father’s Day, and had pictured it larger." },
     { t: 'p', text: "“It slides,” Tack said, seeing where he was looking. “Every left turn. I put it back.”" },
     { t: 'p', text: "At nine a white Cavalier pulled up to the curb and stood there running. A rear door opened. A hand came out of the driver’s window, flat, and lifted once at the two of them, and that was all he saw of Brandi all day. She was due at work. The door shut and the car went on." },
-    { t: 'p', text: "What it had left on the walk was four years old and wore a backpack wider than her back. She had Tack’s jaw, set level, and she did not run to anybody. She came up the walk at her own speed and stopped in front of Wes and inspected him from the boots up." },
-    { t: 'p', text: "“Are you the dozer man?”" },
+    { t: 'p', text: "What it had left on the walk was five years old, as of April, and wore a backpack wider than her back. She had Tack’s jaw, set level, and she did not run to anybody. She came up the walk at her own speed and stopped in front of Wes and inspected him from the boots up. When she got to his face she reached up and put one finger on the scar through his eyebrow, the way she had in October, to check it was still where she had left it." },
+    { t: 'p', text: "“You’re the one I slept on,” she said." },
+    { t: 'p', text: "“I’m the one.”" },
+    { t: 'p', text: "“You were loud in there.” She took the finger back. “Where’s the hair man?”" },
+    { t: 'p', text: "“Sully’s in Chicago. He kept his hair. He says you owe him a little bit of it.”" },
+    { t: 'p', text: "She considered that and let it stand. Then she looked at his boots again, which had concrete on the toes. “Daddy says you’re the dozer man now.”" },
     { t: 'p', text: "“I told her you work in the dirt,” Tack said. “She’s made up her mind about what that is.”" },
     { t: 'p', text: "“I don’t have a dozer,” Wes said. He got down on his heels. It was the only height from which he had ever been any good to anyone. “I tie steel. It goes inside the concrete, so it doesn’t crack.”" },
     { t: 'p', text: "Kaylee thought about that. “Then nobody sees it.”" },

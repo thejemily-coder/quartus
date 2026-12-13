@@ -44,7 +44,7 @@ PART('the_key', {
     { t: 'p', text: "Tack looked at the street for a while, as though the answer were parked on it." },
     { t: 'p', text: "“Pikeville. A week. Mamaw gets a week.” He spat. “Then Clarksville.”" },
     { t: 'p', text: "Wes waited." },
-    { t: 'p', text: "“Kaylee’s four. She starts pre-K in August. They got a line, at the school, where you pull up in your truck and they walk the kids out to you one at a time and check your face against a list.” He turned a seed over in his fingers. “I aim to be on the list. I aim to be a fella that’s in that line.”" },
+    { t: 'p', text: "“Kaylee’s five. Since April. She starts kindergarten in August. They got a line, at the school, where you pull up in your truck and they walk the kids out to you one at a time and check your face against a list.” He turned a seed over in his fingers. “I aim to be on the list. I aim to be a fella that’s in that line.”" },
     { t: 'p', text: "“That’s a good line to be in.”" },
     { t: 'p', text: "“It’s the only one I want.” He put the seed in his mouth. “Fella from my company’s got him a grading and site-prep outfit, Montgomery County. Dirt. Pads for houses, culverts. He needs somebody can read a topo map and show up.” A hull went into the can. “I can do the one for sure.”" },
     { t: 'p', text: "“And Brandi?”" },

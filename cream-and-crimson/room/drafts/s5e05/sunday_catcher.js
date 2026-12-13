@@ -47,10 +47,10 @@ PART('sunday_catcher', {
     { t: 'p', text: "“How do you get that?”" },
     { t: 'p', text: "“It is ticking. A car ticks when it has stopped and has not been told it may rest.” Her voice was low; a house was asleep round her as well. “You have been six hundred miles since I had you last. What was Tennessee?”" },
     { t: 'choice', id: 's5e05m3_report', style: 'dialogue', prompt: "*What was Tennessee?*", options: [
-      { tag: 'Kaylee', text: "“A four-year-old asked me if I was the dozer man.”",
+      { tag: 'Kaylee', text: "“A five-year-old promoted me to dozer man.”",
         fx: { flag: { s5e5Report: 'kaylee' }, log: "Sun Jul 11, call #119. She asked what Tennessee was. I told her about Kaylee." },
         blocks: [
-          { t: 'p', text: "“A four-year-old asked me if I was the dozer man,” he said. “I’m not. She took it pretty well. She says I can come back if I bring steel.”" },
+          { t: 'p', text: "“A five-year-old promoted me to dozer man,” he said. “I’m not. She took it pretty well. She says I can come back if I bring steel.”" },
           { t: 'p', text: "“You were examined by a child and given terms.” He could hear that she was pleased. “They are good terms. I should bring the steel.”" }
         ] },
       { tag: 'The Sonic', text: "“Tater tots, brought to a truck by a girl on roller skates.”",
