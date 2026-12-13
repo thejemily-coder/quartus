@@ -83,7 +83,7 @@ PART('ohio', {
     { t: 'p', text: "She did not say why she wanted it. She did not say anything about it at all. She asked him whether his mother really did chairs, and what *doing chairs* consisted of, and he told her, and she said it sounded like a military operation with a casserole at the end of it, and that was all." },
     { t: 'p', text: "He did not ask." },
     { t: 'p', text: "He lay on the hood after she had gone, with the phone face down on his chest and the sprinkler ticking across the circle, and did not ask the yard either. He was good at not asking. He had been practicing on her since October. He thought he could probably keep it up until Saturday." },
-    { t: 'p', text: "He spent the whole of Friday at it, on a ladder, with the gutters." }
+    { t: 'p', text: "He spent the whole of Friday at it, on a ladder, with the birdhouses." }
   ],
   next: 'to_the_face'
 });

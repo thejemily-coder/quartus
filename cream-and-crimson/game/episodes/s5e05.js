@@ -2504,7 +2504,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Nothing new. Nobody since the twenty-eighth.” He thought. “Somebody from Speedway called me yesterday at a gas station past Bowling Green and did a race in Canada in ninety seconds. That’s all it was. A phone call.”"
+     "text": "“Nothing new. Nobody since the twenty-eighth.” He thought. “Somebody from Speedway called me yesterday at a gas station past Bowling Green and did a man painting a fence in ninety seconds. That’s all it was. A phone call.”"
     },
     {
      "t": "p",
@@ -4310,7 +4310,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Out.” Lincoln turned the word over and found nothing on the back. “An absence with notice is merely a rescheduling. Proceed.” He was gone inside ninety seconds, and it was in the minutes."
+     "text": "“Out.” Lincoln turned the word over and found nothing on the back. “An absence with notice is merely a rescheduling. Proceed.” He was gone inside ninety seconds, and it went into the notes."
     },
     {
      "t": "set",
@@ -4411,7 +4411,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“Kincaid. You asked me for a weekend that wasn’t that one,” she said. “I told you I don’t take requests, so this isn’t one. I’m asking because I have an argument ready. It’s on my calendar and not yours, as advertised.”"
+         "text": "“Kincaid. You told me to ask you for a weekend that wasn’t that one,” she said. “I told you I don’t take requests, so this isn’t one. I’m asking because I have an argument ready. It’s on my calendar and not yours, as advertised.”"
         }
        ],
        "else": [
@@ -4557,7 +4557,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and asked for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”"
+       "text": "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and told to ask for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”"
       }
      ],
      "else": [
@@ -5857,7 +5857,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "So there was no futon. The Accord was six blocks from here, at the top of a street that was now presumably a boat ramp. The last train to anywhere had stopped behind them with its doors open. He was standing under an iron stair in a strange city at a quarter past eleven, soaked to the skin, with a girl in a blue dress whose own bed was thirty miles north, and nothing in his pockets but a telephone, a car key and a book of matches."
+     "text": "So there was no futon. The Accord was six blocks from here, at the top of a street that was now presumably a boat ramp. The last train to anywhere had stopped behind them with its doors open. He was standing under an iron stair in a strange city at a quarter past eleven, soaked to the skin, with a girl in a blue dress whose own bed was thirty miles north, and nothing in his pockets but a wallet, a telephone, a car key and a book of matches."
     },
     {
      "t": "choice",
@@ -6291,7 +6291,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“You’ve had her. She asked was I the dozer man and gave me terms.”"
+       "text": "“You’ve had her. She made me the dozer man and gave me terms.”"
       },
       {
        "t": "p",
@@ -6305,13 +6305,13 @@ CC.registerEpisode({
      "else": [
       {
        "t": "p",
-       "text": "“She’s four now. She came up the walk and looked me over and asked was I the dozer man. I said I tie steel. I said it goes inside the concrete, and nobody sees it. She said that’s sad for the steel.”"
+       "text": "“She’s five now. She came up the walk and looked me over and made me the dozer man. I said I tie steel. I said it goes inside the concrete, and nobody sees it. She said that’s sad for the steel.”"
       }
      ]
     },
     {
      "t": "p",
-     "text": "“It is sad for the steel,” said Caroline. He felt her smile against the shirt; and then he felt it stop. “She is four, and she has gone straight to the one thing about your work that I have never been able to say to you. I shall not get past it for a week. And counsel?”"
+     "text": "“It is sad for the steel,” said Caroline. He felt her smile against the shirt; and then he felt it stop. “She is five, and she has gone straight to the one thing about your work that I have never been able to say to you. I shall not get past it for a week. And counsel?”"
     },
     {
      "t": "p",

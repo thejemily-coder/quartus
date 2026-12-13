@@ -57,7 +57,7 @@ PART('line_cooks', {
     { t: 'p', text: "He did not ask. He was smiling at the dark yard like an idiot, and there was nobody to see it, which was the point of a back step." },
     { t: 'p', text: "“Saturday,” she said. “I leave at nine. My nine. I shall be in Hamilton County by two, your time, unless I am sent round your roundabouts again, in which case I shall be in Hamilton County by two and on your street at a quarter past.”" },
     { t: 'p', text: "“They’re easy.”" },
-    { t: 'p', text: "“Everything is easy to a man who was born inside it.” The bed, or the chair; something took her weight. “Reid knows. I told him in front of his mother, which is how one tells Reid a thing so that it stays told. He thought it was a very good idea. He said—” and the voice dropped and widened again, the volume and the pleasure, “—*Have fun with the Kincaids, Care. Bring me a pie.*”" },
+    { t: 'p', text: "“Everything is easy to a man who was born inside it.” The bed, or the chair; something took her weight. “Reid knows. I told him last week, in front of his mother, which is how one tells Reid a thing so that it stays told. He thought it was a very good idea. He said—” and the voice dropped and widened again, the volume and the pleasure, “—*Have fun with the Kincaids, Care. Bring me a pie.*”" },
     { t: 'p', text: "“A pie.”" },
     { t: 'p', text: "“He was perfectly serious. He has heard there are pies in Indiana. I regard it as an instruction, and I intend to carry it out. I do not yet know how. I do not bake. I have never been allowed near an oven in that house except to be photographed beside one at Christmas.”" },
     { t: 'p', text: "“I’ll tell my mother.”" },

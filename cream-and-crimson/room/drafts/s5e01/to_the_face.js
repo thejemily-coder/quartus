@@ -12,7 +12,7 @@ PART('to_the_face', {
   pov: 'wes',
   heat: 2,
   blocks: [
-    { t: 'p', text: "The house had gone up to bed in order of rank. Teddy first, under protest. Then his mother, with a garment bag over the banister for the morning, and his father, who had checked the truck’s tires in the dark with a flashlight and said nothing about them. Nora’s light was still on. Connor was already in West Lafayette, with a gown on a hanger." },
+    { t: 'p', text: "The house had gone up to bed in order of rank. Teddy first, under protest. Then his mother, with a garment bag over the banister for the morning, and his father, who had checked the van’s tires in the dark with a flashlight and said nothing about them. Nora’s light was still on. Connor was already in West Lafayette, with a gown on a hanger." },
     { t: 'p', text: "Wes had been on the back step since half past eleven. The yard was dark, and it smelled of the grass he had cut on Wednesday. He had the phone on his knee, face up." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Fri 11:58 PM' }

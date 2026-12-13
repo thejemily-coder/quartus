@@ -16,7 +16,7 @@ PART('the_wabash', {
   pov: 'wes',
   heat: 3,
   blocks: [
-    { t: 'p', text: "The Saab was already in the lot. He saw it from the road: black, with its top down, nosed in at the far end with nothing parked on either side of it. It had Illinois plates and two white headlamps. He had last watched it go north up Jordan Avenue a week ago. He put the Accord two spaces off, because one space seemed forward and three seemed like a statement, and sat for a second with both hands on the wheel." },
+    { t: 'p', text: "The Saab was already in the lot. He saw it from the road: navy, with its top down, nosed in at the far end with nothing parked on either side of it. It had Illinois plates and two white headlamps. He had last watched it go north up Jordan Avenue a week ago. He put the Accord two spaces off, because one space seemed forward and three seemed like a statement, and sat for a second with both hands on the wheel." },
     { t: 'p', text: "Then he took the paper bag and got out." },
     { t: 'p', text: "The park was a strip of grass between the road and the river, with a path through it and a footbridge at the downstream end. Beyond the grass was the Wabash. It was brown and wide, and it was going by at a walk. It was a warm afternoon. Up on the bridge a family was taking pictures of somebody in a black gown." },
     { t: 'p', text: "She was sitting on a picnic table." },

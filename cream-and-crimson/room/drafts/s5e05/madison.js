@@ -29,7 +29,7 @@ PART('madison', {
     { t: 'p', text: "He rang Lincoln first. It was answered on the second ring by a silence with a pencil in it." },
     { t: 'p', text: "“You are four hours early. I am not prepared, and I dislike it.”" },
     { t: 'p', text: "“I’m out tonight. I’m telling you ahead.”" },
-    { t: 'p', text: "“Out.” Lincoln turned the word over and found nothing on the back. “An absence with notice is merely a rescheduling. Proceed.” He was gone inside ninety seconds, and it was in the minutes." },
+    { t: 'p', text: "“Out.” Lincoln turned the word over and found nothing on the back. “An absence with notice is merely a rescheduling. Proceed.” He was gone inside ninety seconds, and it went into the notes." },
     { t: 'set', fx: { flag: { s5e5LincolnSundays: true } } },
     { t: 'p', text: "At ten past six, on the state road east of Scottsburg, a car went by in his pocket." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Doug', items: [
@@ -52,7 +52,7 @@ PART('madison', {
       { t: 'p', text: "“Kincaid. You said you had company,” she said. “I assumed she was on time. You’re eleven minutes late, so I’ve had to assume other things.”" }
     ], else: [
       { t: 'if', cond: "f.s5e4Fourth === 'other'", then: [
-        { t: 'p', text: "“Kincaid. You asked me for a weekend that wasn’t that one,” she said. “I told you I don’t take requests, so this isn’t one. I’m asking because I have an argument ready. It’s on my calendar and not yours, as advertised.”" }
+        { t: 'p', text: "“Kincaid. You told me to ask you for a weekend that wasn’t that one,” she said. “I told you I don’t take requests, so this isn’t one. I’m asking because I have an argument ready. It’s on my calendar and not yours, as advertised.”" }
       ], else: [
         { t: 'p', text: "“Kincaid. You called the Regatta six boats being loud in a circle,” she said. “Then the town boat won it, and you went silent. I’ve entered the silence as a concession and the drive as an RSVP.”" }
       ] }
@@ -91,7 +91,7 @@ PART('madison', {
     { t: 'p', text: "The towboat’s wake arrived at the ramp, late, three small waves one after another." },
     { t: 'p', text: "“That’s not on the table,” Wes said." },
     { t: 'if', cond: "f.s5e4Fourth === 'other'", then: [
-      { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and asked for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" }
+      { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then I was turned down for a national holiday and told to ask for any weekend but that one, which is what a man says when the holiday is spoken for. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" }
     ], else: [
       { t: 'p', text: "“I didn’t ask you to put it on the table. I said I can see the table.” She held up fingers, one at a time, the way she cited. “I can count. In June you were ‘not exclusive’ with ‘someone at home.’ Then you had ‘company coming’ for the Fourth, and I was turned down for a national holiday. And there’s a toll receipt from the Chicago Skyway in your cup holder with a date on it, which I read through the glass before we came down, because it was there and I read what’s there. I haven’t asked you who. I’m not asking you now. I’m a historian. I only want it on the record that the document exists.”" }
     ] },

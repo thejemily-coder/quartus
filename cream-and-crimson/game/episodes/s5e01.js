@@ -2031,7 +2031,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I will make it look *intentional.*” He came down the last two steps. “And a sublet. Wrigleyville. A boy from Northwestern has gone to Spain and left me his apartment on the theory that I will water a plant.” “Futon. Window unit. Six blocks from Wrigley. If you’re ever up there, Kincaid.”"
+     "text": "“I will make it look *intentional.*” He came down the last two steps. “And a sublet. Wrigleyville. A boy from Northwestern has gone to Spain and left me his apartment on the theory that I will water a plant. Futon. Window unit. Six blocks from Wrigley. If you’re ever up there, Kincaid.”"
     },
     {
      "t": "set",
@@ -3290,7 +3290,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Kincaid. Listen to me, because I have thought about this, and I had four and a half hours to think in.” Her voice was not the desk’s. It was quick, and warm, and very sure of itself. “There is a short list of sentences that I am not going to say to you down a telephone. There is a shorter list that I am not going to let you say down one. Every item on both of them is heavy. You will have every one of them to your face. I said so on a step, and I find that I meant it as a rule and not as a figure of speech.”"
+     "text": "“Listen to me, because I have thought about this, and I had four and a half hours to think in.” Her voice was not the desk’s. It was quick, and warm, and very sure of itself. “There is a short list of sentences that I am not going to say to you down a telephone. There is a shorter list that I am not going to let you say down one. Every item on both of them is heavy. You will have every one of them to your face. I said so on a step, and I find that I meant it as a rule and not as a figure of speech.”"
     },
     {
      "t": "p",
@@ -4774,7 +4774,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He spent the whole of Friday at it, on a ladder, with the gutters."
+     "text": "He spent the whole of Friday at it, on a ladder, with the birdhouses."
     }
    ],
    "next": "to_the_face"
@@ -4788,7 +4788,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "The house had gone up to bed in order of rank. Teddy first, under protest. Then his mother, with a garment bag over the banister for the morning, and his father, who had checked the truck’s tires in the dark with a flashlight and said nothing about them. Nora’s light was still on. Connor was already in West Lafayette, with a gown on a hanger."
+     "text": "The house had gone up to bed in order of rank. Teddy first, under protest. Then his mother, with a garment bag over the banister for the morning, and his father, who had checked the van’s tires in the dark with a flashlight and said nothing about them. Nora’s light was still on. Connor was already in West Lafayette, with a gown on a hanger."
     },
     {
      "t": "p",
@@ -4964,7 +4964,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Down on the floor the graduates sat in folding chairs in long straight rows, black on black, and one of them was a full head above the rest. Connor’s gown stopped at his shins. When his row stood he caught his chair with the back of his knee and sent it skidding into the man behind him, and turned round, and said something to it. Wes could not hear it from the balcony. He knew what it was. Teddy made a third mark, and their father, who had seen the chair go, said, “Hm,” without any sound at all, which Teddy also counted."
+     "text": "Down on the floor the graduates sat in folding chairs in long straight rows, black on black, and one of them was a full head above the rest. Connor’s gown stopped at his shins. When his row stood he caught his chair with the back of his knee and sent it skidding into the man behind him, and turned round, and said something to it. Wes could not hear it from the balcony. He knew what it was. Teddy made a third mark, and their father, who had seen the chair go, said, “Hm,” without any sound at all."
     },
     {
      "t": "p",
@@ -5257,7 +5257,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "The Saab was already in the lot. He saw it from the road: black, with its top down, nosed in at the far end with nothing parked on either side of it. It had Illinois plates and two white headlamps. He had last watched it go north up Jordan Avenue a week ago. He put the Accord two spaces off, because one space seemed forward and three seemed like a statement, and sat for a second with both hands on the wheel."
+     "text": "The Saab was already in the lot. He saw it from the road: navy, with its top down, nosed in at the far end with nothing parked on either side of it. It had Illinois plates and two white headlamps. He had last watched it go north up Jordan Avenue a week ago. He put the Accord two spaces off, because one space seemed forward and three seemed like a statement, and sat for a second with both hands on the wheel."
     },
     {
      "t": "p",
@@ -5727,7 +5727,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had said, an hour ago, *not when it is the two of us.*"
+     "text": "She had said, two hours ago, *not when it is the two of us.*"
     },
     {
      "t": "p",
@@ -5906,7 +5906,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“On Saturday morning. A week ago today, at about nine o’clock, between two boxes, nearly three hours after I left your step. She had found her sentence. She stopped packing to say it, because she does not say a thing like that with her hands full.” She was looking at the courthouse. “So I have known all week. I knew on Sunday night, when you began a sentence with her name in it and I stopped you. I knew last night. I am not going to sit beside you and pretend that I did not.”"
+     "text": "“On Saturday morning. A week ago today, at about nine o’clock, between two boxes, not much more than two hours after I left your step. She had found her sentence. She stopped packing to say it, because she does not say a thing like that with her hands full.” She was looking at the courthouse. “So I have known all week. I knew on Sunday night, when you began a sentence with her name in it and I stopped you. I knew last night. I am not going to sit beside you and pretend that I did not.”"
     },
     {
      "t": "p",

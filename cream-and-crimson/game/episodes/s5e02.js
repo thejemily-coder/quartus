@@ -6075,7 +6075,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told two people the truth in two weeks, in two different directions, and neither of them had asked him for anything he did not have."
+     "text": "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told four people the truth in two weeks, each in a different direction, and none of them had asked him for anything he did not have."
     },
     {
      "t": "p",
@@ -6105,7 +6105,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "His father looked at him. It was the look he had given the stack behind the trailer, the Thursday before, from the rail: a long one, level, giving away nothing about what it was measuring. Wes held still for it."
+     "text": "His father looked at him. It was the look he had given the stack behind the trailer, the Thursday before, from the fence: a long one, level, giving away nothing about what it was measuring. Wes held still for it."
     },
     {
      "t": "p",
@@ -7573,7 +7573,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“That there was somebody. Not who. Nothing about it. Just that it happened, inside of three days. It’s her one rule. It’s the only thing she asked for.”"
+     "text": "“That there was somebody. Not who. Just the plain facts of it, inside of three days. It’s her one rule. It’s the only thing she asked for.”"
     },
     {
      "t": "p",
@@ -8363,7 +8363,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Since January the numbers had gone one way, from him to her, on Mondays. This was the first time she had put her own on the end."
+     "text": "Since January the numbers had gone one way, from him to her, on Mondays. This was the first time she had put a number of her own, written out, on the end of one."
     },
     {
      "t": "p",

@@ -21,7 +21,7 @@ PART('tag', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "two. counted, not graded. mine's 7. don't ask. monday.", time: 'Tue 7:52 AM' }
     ] },
-    { t: 'p', text: "Since January the numbers had gone one way, from him to her, on Mondays. This was the first time she had put her own on the end." },
+    { t: 'p', text: "Since January the numbers had gone one way, from him to her, on Mondays. This was the first time she had put a number of her own, written out, on the end of one." },
     { t: 'p', text: "Two. She had done his arithmetic for him, and she had counted herself in it." },
     { t: 'p', text: "He read the rest of it once and did as he was told. He did not ask." },
     { t: 'p', text: "He put the phone back in his shirt pocket and took the wire out of his teeth, and bent to the next tie. The reel sang." },

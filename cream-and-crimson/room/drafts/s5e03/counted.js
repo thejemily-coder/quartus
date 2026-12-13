@@ -28,7 +28,7 @@ PART('counted', {
     ] },
     { t: 'p', text: "He read it once and found he was smiling at a slab. The rest of the rule was the saying of it, to her, on the fourteenth, before she went in for the night, and he would do that part standing up." },
     { t: 'p', text: "Walt went by with a spool on his shoulder and did not slow down. “We’re pulling wire today,” he said. “We’re not staring at it.”" },
-    { t: 'p', text: "He walked the phone back to the truck and shut it in the glove box, where it could not buzz against anything. It was quiet in there all day. He had a Thursday to get to and four hundred feet of wire between him and it, and he pulled the wire. Tonight was Wednesday, and Wednesday’s call came at ten to midnight." }
+    { t: 'p', text: "He walked the phone back to the truck and shut it in the glove box, where it could not buzz against anything. It was quiet in there all day. He had a Thursday to get to and four hundred feet of wire between him and it, and he pulled the wire. Tonight was Wednesday, and if she rang, she would ring at ten to midnight." }
   ],
   next: 'union_league'
 });

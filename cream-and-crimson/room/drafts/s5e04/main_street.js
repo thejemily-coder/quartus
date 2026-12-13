@@ -130,7 +130,7 @@ PART('main_street', {
     { t: 'p', text: "The Saab went down the drive and into the cul-de-sac and took it the right way round, once, past the Hendersons’ and the goal and the Dalys’ flag, and out onto the street and gone. Nobody on the concrete moved until it had. Then his father went in, and the others after him, and Connor’s truck started at the curb." },
     { t: 'p', text: "His mother did not go in. She stood beside him with a dish towel over her shoulder and looked where he was looking, at a stretch of road that did not have anything on it." },
     { t: 'p', text: "“How long?” she said." },
-    { t: 'p', text: "She did not say how long what. His mother had taught English for twenty-four years; if a word was missing from one of her sentences, it was missing on purpose." },
+    { t: 'p', text: "She did not say how long what. His mother had taught English for twenty-five years; if a word was missing from one of her sentences, it was missing on purpose." },
     { t: 'p', text: "“Since the fire escape,” he said." },
     { t: 'p', text: "His mother waited, as she waited for a boy to finish a sentence he had started well." },
     { t: 'p', text: "“At the Zeta house. The night you moved me in. There’s a steel stair off the back of it. She’d gone out there at ten forty-six; she told me the time. She was sitting on a wax jacket, in August, with her shoes off. I went out and sat down on the steps, and we talked for two hours.” He kept his eyes on the road. “That’s how long.”" },

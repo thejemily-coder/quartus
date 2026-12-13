@@ -38,7 +38,7 @@ PART('green_sky', {
     ] },
     { t: 'p', text: "He showed her the picture. She studied it as she had studied his sister’s camera, to the corners." },
     { t: 'p', text: "“He was told not to ask about the drain,” she said. “It has answered him anyway.”" },
-    { t: 'p', text: "So there was no futon. The Accord was six blocks from here, at the top of a street that was now presumably a boat ramp. The last train to anywhere had stopped behind them with its doors open. He was standing under an iron stair in a strange city at a quarter past eleven, soaked to the skin, with a girl in a blue dress whose own bed was thirty miles north, and nothing in his pockets but a telephone, a car key and a book of matches." },
+    { t: 'p', text: "So there was no futon. The Accord was six blocks from here, at the top of a street that was now presumably a boat ramp. The last train to anywhere had stopped behind them with its doors open. He was standing under an iron stair in a strange city at a quarter past eleven, soaked to the skin, with a girl in a blue dress whose own bed was thirty miles north, and nothing in his pockets but a wallet, a telephone, a car key and a book of matches." },
     { t: 'choice', id: 's5e05c8_storm', style: 'dialogue', prompt: "*Rhett’s is a bathtub. There are no trains. She is waiting to hear how he asks.*", options: [
       { tag: 'Plain', text: "“Where do we go?”",
         fx: { flag: { s5e5Storm: 'plain' }, log: "Fri Jul 23, under the stairs at Sheridan. Rhett's place was under water and the trains had stopped. I asked her where we go." },

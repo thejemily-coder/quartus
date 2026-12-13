@@ -118,13 +118,13 @@ PART('high_water', {
     { t: 'p', text: "“Tell me about the child,” she said, into his shoulder. “The one you were holding on a sidewalk, the first time my mother ever saw you.”" },
     // E5 READ (s5e5Report, sunday_catcher m3): on 'kaylee' she has already had the dozer man and the terms by telephone (#119).
     { t: 'if', cond: "f.s5e5Report === 'kaylee'", then: [
-      { t: 'p', text: "“You’ve had her. She asked was I the dozer man and gave me terms.”" },
+      { t: 'p', text: "“You’ve had her. She made me the dozer man and gave me terms.”" },
       { t: 'p', text: "“I have had her terms. I should like the rest of her.”" },
       { t: 'p', text: "“I told her what I do. That the steel goes inside the concrete, and nobody sees it. She said that’s sad for the steel.”" }
     ], else: [
-      { t: 'p', text: "“She’s four now. She came up the walk and looked me over and asked was I the dozer man. I said I tie steel. I said it goes inside the concrete, and nobody sees it. She said that’s sad for the steel.”" }
+      { t: 'p', text: "“She’s five now. She came up the walk and looked me over and made me the dozer man. I said I tie steel. I said it goes inside the concrete, and nobody sees it. She said that’s sad for the steel.”" }
     ] },
-    { t: 'p', text: "“It is sad for the steel,” said Caroline. He felt her smile against the shirt; and then he felt it stop. “She is four, and she has gone straight to the one thing about your work that I have never been able to say to you. I shall not get past it for a week. And counsel?”" },
+    { t: 'p', text: "“It is sad for the steel,” said Caroline. He felt her smile against the shirt; and then he felt it stop. “She is five, and she has gone straight to the one thing about your work that I have never been able to say to you. I shall not get past it for a week. And counsel?”" },
     { t: 'p', text: "“He’s written the form. For the three mothers. It’s got a line for the date, and a line that says *in my opinion.* Nobody’s signed it.”" },
     { t: 'p', text: "“Nobody will, until he strikes *in my opinion.* A mother has no opinions. She has findings. Tell him that it comes from the audit.”" },
     { t: 'p', text: "The gutters roared, and slackened, and roared. She was quiet for a time, and when she spoke again it was to the ceiling." },

@@ -19,7 +19,7 @@ PART('twelve_forty', {
     { t: 'p', text: "Curfew for a sixteen-year-old in this house, in the summer, was midnight. It had been midnight for Maggie, and for Connor, and for Wes, and it would be midnight for Teddy, who had already been told so and had asked for it in writing. Nobody had ever argued with it successfully." },
     { t: 'p', text: "At eleven his father came through the kitchen in his reading glasses to put a mug in the sink. He looked at the clock on the stove. He looked at the stairs, and at the keypad by the mudroom door, and at the clock again. He had rounds at six." },
     { t: 'p', text: "“I’m going to be up anyway,” Wes said." },
-    { t: 'p', text: "His father looked at him. It was the look he had given the stack behind the trailer, the Thursday before, from the rail: a long one, level, giving away nothing about what it was measuring. Wes held still for it." },
+    { t: 'p', text: "His father looked at him. It was the look he had given the stack behind the trailer, the Thursday before, from the fence: a long one, level, giving away nothing about what it was measuring. Wes held still for it." },
     { t: 'p', text: "“Hm,” said Jim, and went up. The fourth stair complained under him." },
     { t: 'card', kind: 'time', text: "11:10 PM" },
     { t: 'p', text: "He sat at the kitchen table, in the chair where Nora had sat for him two weeks ago with a contact sheet and a loupe, under the same low lamp. He had the boots with him, and the tin of mink oil, and he oiled the boots. They did not need it. He did them anyway, because his hands wanted something to do that was not checking the phone." },

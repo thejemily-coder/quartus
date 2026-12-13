@@ -152,7 +152,7 @@ PART('twelve', {
     { t: 'p', text: "“In May it was one slide,” said their mother." },
     { t: 'p', text: "He did the arithmetic, which was the whole of high school against the whole of one year, and understood what four slides had bought him, and what they had not. He nodded once, the way a manager nods at an umpire he intends to see again, and went back to his chair without arguing. That was how you knew he had won something." },
     { t: 'set', fx: { flag: { s5TeddyTwelve: true } } },
-    { t: 'p', text: "The draft was on by half past seven. At the tenth pick the Pacers and took a forward from Fresno State, and Teddy, on the floor in front of the couch with the clipboard on his knees, wrote the name down and then sat up." },
+    { t: 'p', text: "The draft was on by half past seven. At the tenth pick the Pacers took a forward from Fresno State, and Teddy, on the floor in front of the couch with the clipboard on his knees, wrote the name down and then sat up." },
     { t: 'p', text: "“Fresno State has a bulldog,” he announced. “A real one. It goes to the games. I looked it up.” He turned round and found Wes on the couch. “So that’s a real school.” He let it sit exactly as long as he had let Winnetka sit. “Unlike some.”" },
     { t: 'p', text: "By bedtime there was a new sheet on the refrigerator, held level with a strip of masking tape, in orange marker, underlined with a ruler." },
     { t: 'p', text: "***13 = 365 DAYS.***" },

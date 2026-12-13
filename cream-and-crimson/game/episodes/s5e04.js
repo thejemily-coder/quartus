@@ -725,7 +725,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had not read aloud since a tenth-grade English class, and that had been his mother’s. His voice was flat and it came from Hamilton County. Her sentences were longer than anything he said in a day, and he found out where they turned by getting there. By the second paragraph he had stopped hearing himself. There was a child asleep on its father’s head. There was a woman selling water out of a stroller, with the baby on her hip. There was not a bus in it anywhere. There was nothing about a red hat; he had looked for one at noon, twice, and had been relieved, and something else."
+     "text": "He had not read anything aloud at any length since a tenth-grade English class, and that had been his mother’s. His voice was flat and it came from Hamilton County. Her sentences were longer than anything he said in a day, and he found out where they turned by getting there. By the second paragraph he had stopped hearing himself. There was a child asleep on its father’s head. There was a woman selling water out of a stroller, with the baby on her hip. There was not a bus in it anywhere. There was nothing about a red hat; he had looked for one at noon, twice, and had been relieved, and something else."
     },
     {
      "t": "p",
@@ -3952,7 +3952,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The draft was on by half past seven. At the tenth pick the Pacers and took a forward from Fresno State, and Teddy, on the floor in front of the couch with the clipboard on his knees, wrote the name down and then sat up."
+     "text": "The draft was on by half past seven. At the tenth pick the Pacers took a forward from Fresno State, and Teddy, on the floor in front of the couch with the clipboard on his knees, wrote the name down and then sat up."
     },
     {
      "t": "p",
@@ -5408,7 +5408,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Everything is easy to a man who was born inside it.” The bed, or the chair; something took her weight. “Reid knows. I told him in front of his mother, which is how one tells Reid a thing so that it stays told. He thought it was a very good idea. He said—” and the voice dropped and widened again, the volume and the pleasure, “—*Have fun with the Kincaids, Care. Bring me a pie.*”"
+     "text": "“Everything is easy to a man who was born inside it.” The bed, or the chair; something took her weight. “Reid knows. I told him last week, in front of his mother, which is how one tells Reid a thing so that it stays told. He thought it was a very good idea. He said—” and the voice dropped and widened again, the volume and the pleasure, “—*Have fun with the Kincaids, Care. Bring me a pie.*”"
     },
     {
      "t": "p",
@@ -7702,7 +7702,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did not say how long what. His mother had taught English for twenty-four years; if a word was missing from one of her sentences, it was missing on purpose."
+     "text": "She did not say how long what. His mother had taught English for twenty-five years; if a word was missing from one of her sentences, it was missing on purpose."
     },
     {
      "t": "p",

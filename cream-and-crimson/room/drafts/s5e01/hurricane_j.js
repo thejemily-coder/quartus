@@ -43,7 +43,7 @@ PART('hurricane_j', {
     { t: 'p', text: "Rhett Strand was coming down the front staircase in the silk robe, over jeans, with a box of legal pads in his arms and a pen behind his ear, descending the way he did everything, as though there were an audience on the landing and he owed it a performance." },
     { t: 'p', text: "“Kincaid. Behold. The archive.” He shifted the box. “I’m taking it to Chicago. I have an internship in the Loop, at a firm that does something with other firms’ money, and on Monday week I’m going to wear a lanyard.” He closed his eyes. “A *lanyard,* Kincaid. Around my *neck.* With my *photograph* on it. Pray for me.”" },
     { t: 'p', text: "“You’ll make it look good.”" },
-    { t: 'p', text: "“I will make it look *intentional.*” He came down the last two steps. “And a sublet. Wrigleyville. A boy from Northwestern has gone to Spain and left me his apartment on the theory that I will water a plant.” “Futon. Window unit. Six blocks from Wrigley. If you’re ever up there, Kincaid.”" },
+    { t: 'p', text: "“I will make it look *intentional.*” He came down the last two steps. “And a sublet. Wrigleyville. A boy from Northwestern has gone to Spain and left me his apartment on the theory that I will water a plant. Futon. Window unit. Six blocks from Wrigley. If you’re ever up there, Kincaid.”" },
     { t: 'set', fx: { flag: { s5RhettSublet: true } } },
     { t: 'choice', id: 's5e01m4_rhett', style: 'dialogue', prompt: "*Six blocks from Wrigley.*", options: [
       { tag: 'Maybe', text: "“I might be.”",

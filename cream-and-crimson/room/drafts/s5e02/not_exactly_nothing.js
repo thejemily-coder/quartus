@@ -105,7 +105,7 @@ PART('not_exactly_nothing', {
     { t: 'p', text: "“Say the other thing.”" },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“He said *yes,* folks.” Quietly, for her, almost to herself; he had the impression of a fist going up in a dark garage with nobody there to see it. “Lambda is *entered.* Get some sleep. Hydrate. Doug’s clear.”" },
-    { t: 'p', text: "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told two people the truth in two weeks, in two different directions, and neither of them had asked him for anything he did not have." },
+    { t: 'p', text: "The line shut like a flip phone. He sat a minute longer with the step warm under him. He had told four people the truth in two weeks, each in a different direction, and none of them had asked him for anything he did not have." },
     { t: 'p', text: "Inside, his mother had left the light on over the stove. He went in and found a shirt he did not love." }
   ],
   next: 'twelve_forty'

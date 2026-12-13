@@ -76,7 +76,7 @@ PART('roof_rules', {
     { t: 'p', text: "“There’s one more thing,” he said, when she had finished. “It’s about tonight, so it’s yours. The ex gets told.”" },
     { t: 'p', text: "Piper stopped with the can halfway up." },
     { t: 'p', text: "“Told what.”" },
-    { t: 'p', text: "“That there was somebody. Not who. Nothing about it. Just that it happened, inside of three days. It’s her one rule. It’s the only thing she asked for.”" },
+    { t: 'p', text: "“That there was somebody. Not who. Just the plain facts of it, inside of three days. It’s her one rule. It’s the only thing she asked for.”" },
     { t: 'p', text: "He watched it arrive. It went across her face like a car she had not expected to see that far up the order." },
     { t: 'p', text: "“She gets a *report?*” It came out reverent. “Lambda. Oh my God. You’re being *audited.*” She fell back in the lawn chair with both arms out, and the chair walked six inches across the roof. “You’ve got an ex with a *filing deadline.* I’m obsessed with her. Is there a form? Do I sign something?”" },
     { t: 'p', text: "“There’s no form.”" },

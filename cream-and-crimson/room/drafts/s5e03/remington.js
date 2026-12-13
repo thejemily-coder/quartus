@@ -22,7 +22,7 @@ PART('remington', {
     { t: 'p', text: "It began with road. Canvas, and wind getting under it, and the engine of a car that was older than either of them, in fourth. She was holding the BlackBerry too close." },
     { t: 'p', text: "*“Kincaid. It is the desk. I am in the car, which you can hear, and which is not an excuse. I have read it again. There is a paragraph in it I do not care for. I am not going to tell you which. I should like to see whether you find it.”*" },
     { t: 'p', text: "The road for a second. A turn signal, ticking, and stopping." },
-    { t: 'p', text: "*“You are to tell me what you think. I shall not necessarily listen. I wish that understood in advance. I file it tomorrow.”*" },
+    { t: 'p', text: "*“You are to tell me what you think, afterward. I shall not necessarily listen. I wish that understood in advance. I file it tomorrow.”*" },
     { t: 'p', text: "Then a longer stretch of road, so long he took the phone from his ear to see whether it had ended, and it had not. When she came back her voice was lower, and slower, and had nothing of the desk left in it." },
     { t: 'p', text: "*“You can read it first. Thursday. Nobody else.”*" },
     { t: 'p', text: "Then the road, and then nothing." },

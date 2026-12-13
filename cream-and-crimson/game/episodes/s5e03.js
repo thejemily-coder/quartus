@@ -4462,7 +4462,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He walked the phone back to the truck and shut it in the glove box, where it could not buzz against anything. It was quiet in there all day. He had a Thursday to get to and four hundred feet of wire between him and it, and he pulled the wire. Tonight was Wednesday, and Wednesday’s call came at ten to midnight."
+     "text": "He walked the phone back to the truck and shut it in the glove box, where it could not buzz against anything. It was quiet in there all day. He had a Thursday to get to and four hundred feet of wire between him and it, and he pulled the wire. Tonight was Wednesday, and if she rang, she would ring at ten to midnight."
     }
    ],
    "next": "union_league"
@@ -4662,7 +4662,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had not planned for a parade. Nobody had. A month ago the napkin had said June, and eleven days ago he had told her the tenth, after work, because it was a Thursday, and the city had gone and put two million people in the middle of it."
+     "text": "He had not planned for a parade. Nobody had. A month ago the napkin had said June, and twelve days ago he had told her the tenth, after work, because it was a Thursday, and the city had gone and put two million people in the middle of it."
     },
     {
      "t": "p",
@@ -4974,7 +4974,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It had been twenty-seven days. He had had her voice on every night of them, and it had not got him ready for the fact that she took up room. She was in a linen dress the color of a paper bag, and flat shoes, with her hair up off her neck and her sunglasses on, and there was shredded paper on her shoulder. There was a lanyard round her neck with a card on it. Her arm was through his. She did not say hello, and neither did he, and it did not seem to have been left out."
+     "text": "It had been twenty-seven days. He had had her voice down a telephone through all of them, and it had not got him ready for the fact that she took up room. She was in a linen dress the color of a paper bag, and flat shoes, with her hair up off her neck and her sunglasses on, and there was shredded paper on her shoulder. There was a lanyard round her neck with a card on it. Her arm was through his. She did not say hello, and neither did he, and it did not seem to have been left out."
     },
     {
      "t": "p",
@@ -6964,7 +6964,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "*“You are to tell me what you think. I shall not necessarily listen. I wish that understood in advance. I file it tomorrow.”*"
+     "text": "*“You are to tell me what you think, afterward. I shall not necessarily listen. I wish that understood in advance. I file it tomorrow.”*"
     },
     {
      "t": "p",
