@@ -1,7 +1,8 @@
 // S5E07 sunday_fix — "Before Anyone" — TIER-1 ★ (Wes/Caroline, by phone). Sun Aug 15, 2010. sc 7 of 26.
 // (1) 4:00 PM, the Kincaid garage: Tack's Sunday, by phone (~250 words). "Watch check." / "On." said ONCE. Kaylee (FIVE) has had four days
 //     of kindergarten (Tue Aug 10 – Fri Aug 13). Tack knows the promise and knows this is not that; he does not know there is a column and
-//     asks nothing. "Tell her. In Bloomington." is NOT repeated. tack.bond +1 (guarded at 30). Lincoln postpones nine to ten, by text.
+//     asks nothing. "Tell her. In Bloomington." is NOT repeated. Q8: Wes stood on the sidewalk Tue Aug 10 (the_sidewalk); Tack refers to it ONCE,
+//     knowingly, through Kaylee ("he's on the crew"); nobody re-tells the day. tack.bond +1 (guarded at 30). Lincoln postpones nine to ten, by text.
 // (2) 9:00 PM, the back step. CALL #133 (not printed). calls.count +1 -> 133. He rings; she answers on the first ring.
 // c5 s5e07c5_sunday (sorry | right | wait) -> s5e7Sunday; sets s5ColumnFixed.
 // USER BEAT (Q1, the Sunday fix): she rang Marisol on SATURDAY and did not say no; she said she will THINK ABOUT IT; the offer keeps until
@@ -25,7 +26,7 @@ PART('sunday_fix', {
     ] },
     { t: 'p', text: "“Sunday, Catcher. Watch check.”" },
     { t: 'p', text: "“On.”" },
-    { t: 'p', text: "“All right.” A screen door, and a child’s voice going past it at speed. “She’s had four days of kindergarten and she’s got findings. Says they line up wrong. Says a line oughta go by who’s ready, not by the alphabet, and she told the woman so. They got her hat in a cubby. She checks on it at recess like it’s a dog in a truck.”" },
+    { t: 'p', text: "“All right.” A screen door, and a child’s voice going past it at speed. “She’s had four days of kindergarten and she’s got findings. Says they line up wrong. Says a line oughta go by who’s ready, not by the alphabet, and she told the woman so. They got her hat in a cubby. She checks on it at recess like it’s a dog in a truck. Teacher asked her Friday was the man on the sidewalk Tuesday her uncle. She said no ma’am, he’s on the crew.”" },
     { t: 'p', text: "“Who’s winning?”" },
     { t: 'p', text: "“School is. So far. I wouldn’t put money on October.” Something creaked; Tack had leaned back. “How you doin’.”" },
     { t: 'p', text: "“Fine. Yeah.”" },

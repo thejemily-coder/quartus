@@ -951,42 +951,15 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "time",
-     "text": "TUESDAY · 12:20 PM"
+     "text": "TUESDAY · 9:40 PM"
     },
     {
      "t": "p",
-     "text": "Tack, from Clarksville, at lunch, two picture messages and no greeting. In the first a five-year-old stood at a bus stop in a new backpack and a yellow hard hat that came down to her eyebrows, *KAYLEE.* in white paint pen across the front, chin up, ready for the foreman’s job. In the second the hat was in Brandi’s hand and Kaylee was looking at it like a union steward."
-    },
-    {
-     "t": "phone",
-     "app": "sms",
-     "owner": "wes",
-     "thread": "Tack",
-     "items": [
-      {
-       "from": "Tack",
-       "text": "[photo]",
-       "time": "Tue 12:19 PM"
-      },
-      {
-       "from": "Tack",
-       "text": "[photo]",
-       "time": "Tue 12:19 PM"
-      },
-      {
-       "from": "Tack",
-       "text": "She asked the teacher who the foreman was. Catcher I about died.",
-       "time": "Tue 12:20 PM"
-      }
-     ]
+     "text": "Tuesday the slab went on without him."
     },
     {
      "t": "p",
-     "text": "He showed Walt. Walt looked at his own lettering on a kindergartner’s head in Tennessee for a long moment and handed the phone back and said nothing whatever, which Beto said later was the most Walt had said since May. Then Walt wrote something on the clipboard, three or four words, with the pen that never came off it, and did not show anybody."
-    },
-    {
-     "t": "p",
-     "text": "That night on the back step Caroline asked about the hat before he could tell her. He had said a week ago that it would happen on the tenth, once, in passing, and she had kept the date. Nobody mentioned the *Weekly* and nobody mentioned anything else. Near the end she said she was getting a new telephone on Thursday. She did not say why, and he did not ask; that was the rule, and she seemed to have counted on it."
+     "text": "That night on the back step, with nine hours of interstate still in his shoulders, Caroline asked about the hat before he could tell her. He had said a week ago that the tenth was the day, once, in passing, and she had kept the date. He told her where he had stood for it, and she did not ask him why he had gone; she asked what the hat had done, and he told her that too. Nobody mentioned the *Weekly* and nobody mentioned anything else. Near the end she said she was getting a new telephone on Thursday. She did not say why, and he did not ask; that was the rule, and she seemed to have counted on it."
     },
     {
      "t": "set",
@@ -1052,6 +1025,286 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "He put the phone away and the gloves back on. By eleven the slab was down and wet-cured under its blankets, and the thermometer screwed to the trailer said a hundred and one, which Walt called a liar to its face before he sent them home. At home that night the new Arcade Fire came through Nora’s door at a volume that meant she was printing and did not want to be asked anything, and on the pantry door Teddy’s sheet said eleven days, and he went to bed at nine like a man who poured concrete."
+    }
+   ],
+   "next": "the_sidewalk"
+  },
+  "the_sidewalk": {
+   "title": "The Line",
+   "location": "Clarksville, Tennessee · a car line off Ringgold Road",
+   "time": "Tue Aug 10, 2010 · 2:55 AM",
+   "pov": "wes",
+   "heat": 0,
+   "blocks": [
+    {
+     "t": "card",
+     "kind": "time",
+     "text": "TUESDAY, AUGUST 10 · 2:55 AM"
+    },
+    {
+     "t": "p",
+     "text": "He had sent four words from the back step on Monday night and had the answer inside a minute. Tack had not asked why. Tack had never once asked him why."
+    },
+    {
+     "t": "phone",
+     "app": "sms",
+     "owner": "wes",
+     "thread": "Tack",
+     "items": [
+      {
+       "from": "wes",
+       "text": "what school's she at",
+       "time": "Mon 9:58 PM"
+      },
+      {
+       "from": "Tack",
+       "text": "ringgold. the brick one. 7:50",
+       "time": "Mon 9:59 PM"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The day itself he had asked Walt for at the tailgate, after Beto’s count. Walt had heard the word *Tennessee,* looked at the clipboard and not at him, and said, “Nine and a half, Beto,” and that was the whole of the paperwork."
+    },
+    {
+     "t": "p",
+     "text": "The house was dark. His mother had left the light on over the stove and a thermos beside it, filled, with no note, which in that house was a note. He took it and let himself out the side door and did not start the Accord until it had rolled to the bottom of the drive."
+    },
+    {
+     "t": "p",
+     "text": "Interstate 65 at three in the morning was trucks and nobody, and Louisville was a bridge in the dark with the river under it black instead of pink. South of Elizabethtown the phone gave him back the hour, and it was four again, briefly, which felt like being let off something. At Bowling Green he left the interstate for the two-lane through the tobacco. Russellville asleep. Guthrie asleep. The fireworks store at the Tennessee line was shut, with a hand-lettered sign in the window that said it would open again for New Year’s."
+    },
+    {
+     "t": "p",
+     "text": "The school was low red brick a mile off the boulevard, with a flagpole and a row of orange cones laid out along the front curb to make a lane, and a sign on a sawhorse that said CAR RIDERS and an arrow. He was there at twenty to seven, Central. He bought a sausage biscuit at a Hardee’s and ate it on the curb across the street, and at half past seven he walked over and stood on the sidewalk by the third cone, where a man could see the lane come in and the door, and did not have to be anywhere else."
+    },
+    {
+     "t": "p",
+     "text": "Brandi came at twenty-five to eight, on foot, from a white Cavalier parked down the block, with a Kroger Bakery fleece over her arm in August and her name tag already on. She looked at the Accord’s Indiana plate, and then at him, for some time."
+    },
+    {
+     "t": "p",
+     "text": "“Does he know?”"
+    },
+    {
+     "t": "p",
+     "text": "“He knows what school.”"
+    },
+    {
+     "t": "p",
+     "text": "“Then he knows.” She came and stood beside him, not close, and shook out the fleece and folded it again. “He washed that truck Sunday. Then he washed it again last night at ten o’clock at the Mapco, under the light, a dollar in quarters at a time. I asked him was it for her.” She watched the lane. “He said it was for the line.”"
+    },
+    {
+     "t": "p",
+     "text": "At a quarter to eight the cars began, minivans and a church van and a Silverado with a car seat in it, one at a time up to the cones. The Ranger was eleventh. Wes had never seen it clean. He had not known it was that color. The tires had been done with something, and on the dash, behind the windshield, was the hand-lettered card, *DADDY AND THE DOZER,* and a three-wheel yellow dozer beside it, set square."
+    },
+    {
+     "t": "p",
+     "text": "Tack had both hands on the wheel at ten and two. He saw Wes. His face did nothing at all. The truck came forward one car length, exactly, and stopped, exactly, and his right hand came up two fingers off the wheel and went back down, and that was the whole of it."
+    },
+    {
+     "t": "p",
+     "text": "At the third cone a woman in a lanyard opened the passenger door. Kaylee got herself down out of the booster without help and stood on the curb in a backpack nearly as big as she was and a yellow hard hat that came down to her eyebrows, *KAYLEE.* across the front in Walt’s capitals. She looked at her mother, and then she looked at Wes. She did not look surprised. She looked like a contractor whose sub had turned up on the right day."
+    },
+    {
+     "t": "p",
+     "text": "“Dozer man,” she said. “Did you bring the steel?”"
+    },
+    {
+     "t": "choice",
+     "id": "s5e07m15_sidewalk",
+     "style": "dialogue",
+     "prompt": "*Kaylee, on the curb, in the hat. “Did you bring the steel?”*",
+     "options": [
+      {
+       "tag": "The steel",
+       "text": "Give her the foot of rebar.",
+       "fx": {
+        "flag": {
+         "s5TackSidewalk": "steel"
+        },
+        "log": "Tue Aug 10, Clarksville, the car line. Kaylee asked if I brought the steel. I'd brought her a foot of rebar with a safety cap on each end."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "He had cut it off a stick of scrap at the site on Monday, a foot of number four, and put an orange safety cap on each end so it could not hurt anybody, and it had ridden nine hours in the back pocket of his jeans, and then on the seat beside him when the back pocket gave out. He got down on his heels and gave it to her."
+        },
+        {
+         "t": "p",
+         "text": "She weighed it in both hands. “It’s heavy.”"
+        },
+        {
+         "t": "p",
+         "text": "“It’s supposed to be.”"
+        },
+        {
+         "t": "p",
+         "text": "“That is not going in a backpack,” said Brandi."
+        },
+        {
+         "t": "p",
+         "text": "Kaylee considered both of them and then went back to the truck and held it up to the window, and Tack took it from her and laid it on the dash beside the dozer, square, without a word, as though he had been expecting a delivery."
+        }
+       ]
+      },
+      {
+       "tag": "The picture",
+       "text": "Show her the mat on your phone. It goes in tomorrow.",
+       "fx": {
+        "flag": {
+         "s5TackSidewalk": "picture"
+        },
+        "log": "Tue Aug 10, Clarksville, the car line. Kaylee asked if I brought the steel. I showed her a picture of the mat on the Carmel slab, before the pour."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "He got down on his heels and found it on the phone: Monday’s mat on the north slab in Carmel, tied and chaired, ready for Wednesday’s truck. “That’s it,” he said. “It goes in tomorrow. You saw it first.”"
+        },
+        {
+         "t": "p",
+         "text": "She took the phone in both hands and inspected the mat for a long time. Then she put a finger on it. “That one’s crooked.”"
+        },
+        {
+         "t": "p",
+         "text": "It was. He had tied it himself. “I’ll fix it.”"
+        },
+        {
+         "t": "p",
+         "text": "“Fix it,” she agreed, and gave him back the phone."
+        }
+       ]
+      },
+      {
+       "tag": "The sidewalk",
+       "text": "“I came to see you go in.”",
+       "fx": {
+        "flag": {
+         "s5TackSidewalk": "stand"
+        },
+        "log": "Tue Aug 10, Clarksville, the car line. Kaylee asked if I brought the steel. I told her I came to see her go in."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "“I came to see you go in,” Wes said. “The steel’s next time.”"
+        },
+        {
+         "t": "p",
+         "text": "She weighed that, and found it was a better trade than she had been offered, and did not say so. “Then watch,” she said."
+        },
+        {
+         "t": "p",
+         "text": "“Yes, ma’am.”"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "At the door of the school a teacher in a denim jumper was saying good morning to each of them by name off a list. When Kaylee got there the teacher bent down and said, kindly, that hats went in the cubbies in her room."
+    },
+    {
+     "t": "p",
+     "text": "Kaylee looked up at her from under the brim. “Who’s the foreman?”"
+    },
+    {
+     "t": "p",
+     "text": "The teacher did not miss a beat. “That would be me, sugar.”"
+    },
+    {
+     "t": "p",
+     "text": "Kaylee looked her over, top to bottom, at the end of a walk-through. Then she took the hat off with both hands and went in with it under her arm, like a man carrying his own hat into a meeting. At the last second she turned and waved with her whole arm, at her mother and at Wes, and then, on reflection, at the truck."
+    },
+    {
+     "t": "p",
+     "text": "A minivan behind the Ranger tapped its horn, politely, in the Tennessee way. Tack drove on out of the lane and round the block and parked behind the Cavalier, and walked back up the sidewalk with his hands in his back pockets, and stood on Wes’s other side. Three of them, by the third cone, looking at a shut door."
+    },
+    {
+     "t": "p",
+     "text": "“I about died,” Tack said."
+    },
+    {
+     "t": "p",
+     "text": "“You sat in a truck,” said Brandi."
+    },
+    {
+     "t": "p",
+     "text": "“I about died in a truck.”"
+    },
+    {
+     "t": "p",
+     "text": "Brandi put the fleece on, in August, and looked at her watch. “I’m on at eight-thirty.” To Wes: “Drive careful.” To Tack, going: “Three o’clock. Be on time.”"
+    },
+    {
+     "t": "p",
+     "text": "They watched the Cavalier to the corner. Then Tack looked at Wes, at the concrete on his boots and at whatever nine hours had done to his face."
+    },
+    {
+     "t": "p",
+     "text": "“Week late,” Tack said."
+    },
+    {
+     "t": "p",
+     "text": "That was all he said about it. He looked at the door again."
+    },
+    {
+     "t": "p",
+     "text": "“You drove all night.”"
+    },
+    {
+     "t": "p",
+     "text": "“You said I’d have to.”"
+    },
+    {
+     "t": "p",
+     "text": "“I said you’d *have* to. I didn’t say you would.” He spat, carefully, away from the sidewalk, though there was nothing in his mouth. “I’m due on the dozer. She’ll ask me tonight was you real.”"
+    },
+    {
+     "t": "p",
+     "text": "“Tell her I was.”"
+    },
+    {
+     "t": "p",
+     "text": "“I’ll tell her.” Tack started back down the sidewalk toward the clean truck. “She’ll say she knows. Sunday, Catcher.”"
+    },
+    {
+     "t": "if",
+     "cond": "(s['tack.bond'] || 0) < 30",
+     "then": [
+      {
+       "t": "set",
+       "fx": {
+        "stat": {
+         "tack.bond": 1
+        }
+       }
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "He took the two-lane north with the windows down and the thermos empty. On the far side of Guthrie the phone buzzed once on the seat."
+    },
+    {
+     "t": "phone",
+     "app": "sms",
+     "owner": "wes",
+     "thread": "Tack",
+     "items": [
+      {
+       "from": "Tack",
+       "text": "truck stays washed till friday. she ruled",
+       "time": "Tue 8:41 AM"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "South of Elizabethtown the phone took the hour back. He was in Carmel by a quarter past two, Eastern. He lay down on top of the covers in his boots, which nobody had been allowed to do in that house in his lifetime, and nobody came up the stairs to say so."
     }
    ],
    "next": "corrections"
@@ -1958,11 +2211,11 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "location",
-     "text": "THE PIONEER OUR LAND PAVILION"
+     "text": "THE DAIRY BARN"
     },
     {
      "t": "p",
-     "text": "She took him there first, at a fast walk, past the dairy barn and a line for milkshakes and a man selling hats with corn on them. Inside, the air was ten degrees cooler and smelled of hay. Under the lights was a refrigerated case with a crowd around it, three deep. Children had their hands flat on the glass."
+     "text": "She took him there first, at a fast walk, past a line for milkshakes and a man selling hats with corn on them, and in at the big doors of the Dairy Barn. Inside, the air was ten degrees cooler and smelled of hay. Under the lights was a refrigerated case with a crowd around it, three deep. Children had their hands flat on the glass."
     },
     {
      "t": "p",
@@ -2651,7 +2904,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The headlights came up the wall and across the ceiling, and Piper was on her feet before they were off it. A diesel ran on in the drive and quit. A truck door. Someone whistling, badly, a tune that was not a tune."
+     "text": "The headlights came up the wall and across the ceiling, and Piper was on her feet before they were off it. A diesel ran on in the drive and quit. A truck door. Someone whistling, badly, a tune that was not a tune, and under it, across the side yard, Nana Lou’s radio, still going low through the screen as it had been going all night."
     },
     {
      "t": "p",
@@ -2710,7 +2963,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“All right.” A screen door, and a child’s voice going past it at speed. “She’s had four days of kindergarten and she’s got findings. Says they line up wrong. Says a line oughta go by who’s ready, not by the alphabet, and she told the woman so. They got her hat in a cubby. She checks on it at recess like it’s a dog in a truck.”"
+     "text": "“All right.” A screen door, and a child’s voice going past it at speed. “She’s had four days of kindergarten and she’s got findings. Says they line up wrong. Says a line oughta go by who’s ready, not by the alphabet, and she told the woman so. They got her hat in a cubby. She checks on it at recess like it’s a dog in a truck. Teacher asked her Friday was the man on the sidewalk Tuesday her uncle. She said no ma’am, he’s on the crew.”"
     },
     {
      "t": "p",
@@ -4554,7 +4807,7 @@ CC.registerEpisode({
      "items": [
       {
        "from": "Whitney Blanton",
-       "text": "Monday. Nobody throws anything on a Monday. Leave the back stair unlocked, sugar.",
+       "text": "Sunday, then. Late, once that house has gone quiet. Leave the back stair unlocked, sugar.",
        "time": "Fri 1:14 PM"
       }
      ]
@@ -5962,7 +6215,312 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Afterward he went down the back stair in his socks, in the dark, and turned the bolt on the door at the bottom so that it was open, and went back up, and did not think very hard about it."
+     "text": "By eleven the house had gone to bed. It was the first night of a work week, and Drew’s chart began at eight in three colors, and Drew had read the first line of it aloud at supper twice. Teo’s light went out under his door. Rhett had retired at ten, announcing from the landing that Strand did not lift furniture on fewer than nine hours. The sophomore had been asleep since the second mattress. Above the second floor there was nobody but Wes; the room next to his was Sully’s, and Sully was in Chicago until Thursday."
+    },
+    {
+     "t": "p",
+     "text": "He went down the back stair in his socks, in the dark, and turned the bolt on the door at the bottom so that it was open, and went back up, and did not think very hard about it."
+    }
+   ],
+   "next": "discreetly"
+  },
+  "discreetly": {
+   "title": "Discreetly",
+   "location": "Bloomington · Lambda Nu, the back stair and the third floor front",
+   "time": "Sun Aug 22, 2010 · 11:35 PM",
+   "pov": "wes",
+   "heat": 5,
+   "blocks": [
+    {
+     "t": "p",
+     "text": "A fraternity house with everybody in it asleep was a different building. The refrigerator in the kitchen could be heard from the third floor. Somebody on the second was snoring in a steady, contented way, like a man sanding a board. The box fan in his window pulled Jordan Avenue in through the screen, and Jordan had nothing on it: one bicycle going south with a flickering light, then not even that."
+    },
+    {
+     "t": "p",
+     "text": "At twenty-five to twelve the door at the foot of the back stair opened and shut, quietly, by somebody who knew how to let a door down onto its latch."
+    },
+    {
+     "t": "p",
+     "text": "He went out to the landing. The stairwell window looked down through the leaves to the side street. The white Lexus was not on Jordan. It was round the corner, under the one big maple on the side street, where the streetlight could not get through. Somebody had looked at a whole empty curb and chosen the tree."
+    },
+    {
+     "t": "p",
+     "text": "Flat sandals on the treads, unhurried, as though the house had been built to bring her to the top of it."
+    },
+    {
+     "t": "p",
+     "text": "Whitney Blanton came round the turn of the stair in a pale green sundress, with her platinum hair down and her phone in its *W* case in one hand and nothing in the other. No bag. She stopped two steps below him and looked up, and then past him down the hall, at the open doors and the dark rooms and the work chart taped to the wall."
+    },
+    {
+     "t": "p",
+     "text": "“Sugar,” she said. “I have only ever seen this place when it was sticky.”"
+    },
+    {
+     "t": "p",
+     "text": "“They’re asleep.”"
+    },
+    {
+     "t": "p",
+     "text": "“I should hope so. I parked accordingly.” She had brought her voice down to suit the house, and it was the same voice, only nearer. She came up the last two steps. “Show me where they put you.”"
+    },
+    {
+     "t": "p",
+     "text": "He showed her. She stood in the middle of the third floor front with her weight on one hip and looked it over like somebody pricing it and liking the price. The bed the house had left him, a full with a dip in it. The desk under the window with the Sheaffer lying on it and the bottle of blue-black beside the pen, the seal on the cap unbroken. The binder on the shelf, shut. On the sill, between the fan and the screen, the Hamilton, face up."
+    },
+    {
+     "t": "p",
+     "text": "She did not pick up one thing. She put the phone face down on the desk and then she put her hands on him."
+    },
+    {
+     "t": "p",
+     "text": "“I believe I was ahead,” she said."
+    },
+    {
+     "t": "p",
+     "text": "“You were.”"
+    },
+    {
+     "t": "p",
+     "text": "That was all of April either of them wanted. She reached into the pocket of the sundress, which had a pocket, of course it had, and took out a slim silver case with three letters on the lid in curly script, and set it on the sill beside his watch. It lay there in the streetlight like a second watch, keeping a different kind of time."
+    },
+    {
+     "t": "card",
+     "kind": "time",
+     "text": "11:44 PM"
+    },
+    {
+     "t": "p",
+     "text": "She sat him on the edge of the bed with one finger and stood between his knees, which put her a little above him, which she plainly preferred."
+    },
+    {
+     "t": "p",
+     "text": "“Arms, sugar.”"
+    },
+    {
+     "t": "p",
+     "text": "He put them up. She took his T-shirt off over his head and dropped it behind her without looking, and then she looked: at the shoulders the summer had put on him, at the line where the sun stopped. She ran her palm flat down his chest to his belt as if she were smoothing a tablecloth somebody else had laid badly. “Well, *look* at you,” she said. “Somebody’s been carrying heavy things.” She undid the belt and the button and the zipper, in that order, without hurry, and when he lifted his hips she took the rest down and off and left him sitting there with nothing on in front of a girl in a sundress."
+    },
+    {
+     "t": "p",
+     "text": "She did not take the dress off. She kicked off the sandals and climbed onto him, onto his lap, a knee on either side of him on the mattress, and the skirt of the thing settled over both of them like a tent somebody had pitched for two. Under it she was wearing nothing at all. He found that out with his hands, and she watched him find it out, and her mouth went small and pleased."
+    },
+    {
+     "t": "p",
+     "text": "“No. Slower than that. *Sugar.* Slower.” She took his wrist and showed him exactly what she meant, two of his fingers in her own hand like a pen she was teaching him to hold, the long slow way through her, and then the small place above where she wanted him to stay. “There. Stay there. Don’t you get clever. That’s very good. That’s *very* good.” She talked to him the whole way in a low voice, in complete sentences, as if she were giving a dinner party instructions and liked her guests, and never once above the fan. She was soaked. She rocked on his hand without hurry, with her forearms crossed behind his neck and her forehead an inch from his, and she let him see what it did to her."
+    },
+    {
+     "t": "p",
+     "text": "It went on longer than anything in April. He did not rush it, and she noticed. At one point she leaned back on his knees to look at him, all of him, with the dress round her waist and one strap down her arm, and she laughed, low, delighted."
+    },
+    {
+     "t": "p",
+     "text": "“Somebody’s had a summer,” Whitney said."
+    },
+    {
+     "t": "p",
+     "text": "He laughed too. It surprised him, how easily. She did not ask who, or where, or how many. She only nodded once, as if a figure she had estimated had come in a little over, and got back to it."
+    },
+    {
+     "t": "p",
+     "text": "She came on his hand sitting up, with her fingers dug into his shoulders and her chin lifted and her eyes shut for once, in a long hard shudder she rode all the way down without a sound, and then a second, smaller one that made her swear, softly, in a word he had not known she owned. She opened her eyes and looked at him as though he had done something faintly scandalous at a luncheon."
+    },
+    {
+     "t": "p",
+     "text": "“Case,” she said."
+    },
+    {
+     "t": "p",
+     "text": "He reached past her to the sill. She took the case out of his hand, opened it herself, tore the foil with her teeth and rolled the condom down on him with two fingers, exactly, the way she had put a pocket square in a breast pocket once. Then she raised herself and fitted him to her and came down slowly, all the way, with her breath going out of her in one long sigh against his mouth."
+    },
+    {
+     "t": "p",
+     "text": "She rode him slow. She set the pace and kept it, her hands on his shoulders, the dress moving over them both, and every time he tried to hurry she pressed down with her palms and said, “Sugar,” in a voice that steered, and he stopped hurrying. “There. Like that. Oh, *honey.* Just like that.” The fan pulled the night through the room. The bed found its dip and creaked in it, and she laid one finger on his mouth as though he had been the one to creak. A floor down the sanding went on. On Jordan nobody went by."
+    },
+    {
+     "t": "p",
+     "text": "Some time after that she decided the dress had been on long enough. She pulled it off over her head in one motion, as if that had been the plan from the bottom of the stair, and dropped it over the back of his desk chair, and lay back across the bed and drew him down on top of her by the hair at the back of his neck."
+    },
+    {
+     "t": "p",
+     "text": "“Now,” she said, against his ear. “Properly. And quietly, sugar. I know that’s two instructions.”"
+    },
+    {
+     "t": "p",
+     "text": "He gave her both. She hooked her heels behind his thighs and talked him through it, every sentence finished, until the sentences ran out. Her hand went down between them and worked fast, and her breath went short, and she came again with her head pushed back into his pillow and her mouth open on a long low sound she did not seem to have expected from herself, and put the back of her own wrist across it. He went over a few strokes after her with his face in her hair, and she held the back of his neck the whole time, quite firmly, as if she were holding something in place for a photograph."
+    },
+    {
+     "t": "p",
+     "text": "For a while there was only the fan."
+    },
+    {
+     "t": "card",
+     "kind": "time",
+     "text": "12:50 AM"
+    },
+    {
+     "t": "p",
+     "text": "She lay on her back across his bed with nothing on but the sandals. She had buckled them again first, one foot and then the other, up in the air, with great concentration, as though she could not be expected to discuss anything barefoot."
+    },
+    {
+     "t": "p",
+     "text": "“I’m going to say a plain thing,” Whitney said to his ceiling. “I’d like to do this again sometime.”"
+    },
+    {
+     "t": "p",
+     "text": "He turned his head on the pillow."
+    },
+    {
+     "t": "p",
+     "text": "“Discreetly. Which means not often.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”"
+    },
+    {
+     "t": "choice",
+     "id": "s5e07m10_discreet",
+     "style": "dialogue",
+     "prompt": "*“Discreetly. Which means not often.”*",
+     "options": [
+      {
+       "tag": "Easy",
+       "text": "“I can do not often.”",
+       "fx": {
+        "flag": {
+         "s5e7Discreet": "fine"
+        },
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I told her I can do not often."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "“I can do not often,” he said."
+        },
+        {
+         "t": "p",
+         "text": "“I know you can, honey. You’ve got a gift for not saying things.” She patted his chest twice, the way you pat a horse that has done well and needn’t be told so at length. “That’s why I’m asking you and not some boy who’d put it on a T-shirt.”"
+        }
+       ]
+      },
+      {
+       "tag": "Tease",
+       "text": "“Define often.”",
+       "fx": {
+        "flag": {
+         "s5e7Discreet": "tease"
+        },
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her to define often."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "“Define often.”"
+        },
+        {
+         "t": "p",
+         "text": "“Oh, he wants a *number.*” She sounded charmed. “Accountants. No, sugar. You don’t get a number. Often is whatever I say it is the morning after it’s happened. You’ll know it’s been too often when I stop coming up your stairs.” She considered the ceiling. “You won’t know before that. That’s rather the point of a lady.”"
+        }
+       ]
+      },
+      {
+       "tag": "Ask",
+       "text": "“Why here? Why tonight?”",
+       "fx": {
+        "flag": {
+         "s5e7Discreet": "ask"
+        },
+        "log": "Sun Aug 22, Lambda Nu, my first night in the room. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her why tonight, and she gave me half an answer."
+       },
+       "blocks": [
+        {
+         "t": "p",
+         "text": "“Why here?” he said. “Why tonight?”"
+        },
+        {
+         "t": "p",
+         "text": "She turned her head on the pillow and smiled at him, slowly, the whole smile, and he understood that he was getting about half of whatever was behind it."
+        },
+        {
+         "t": "p",
+         "text": "“Because nothing’s started yet, honey,” Whitney said. “Nobody’s ever told a story about the night before anything started.”"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "s5WhitneyNight": true,
+       "s5WhitneyDiscreet": true
+      }
+     }
+    },
+    {
+     "t": "if",
+     "cond": "(s['whitney.interest'] || 0) <= 23",
+     "then": [
+      {
+       "t": "set",
+       "fx": {
+        "stat": {
+         "whitney.interest": 2
+        }
+       }
+      }
+     ],
+     "else": [
+      {
+       "t": "set",
+       "fx": {
+        "setStat": {
+         "whitney.interest": 25
+        }
+       }
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "She dressed in order, stepped into the green thing, and got her own zipper all the way up, first try, before he could offer. She took the silver case off the sill and put it back in the pocket. She left his watch exactly where it was."
+    },
+    {
+     "t": "p",
+     "text": "Then she went to the front window and stood at it."
+    },
+    {
+     "t": "p",
+     "text": "She stood to one side of the fan with one hand on the frame and looked down at North Jordan Avenue: the near curb, the dark street, the far curb with the lamp over it and nothing under the lamp. A look out of a window takes about a count of two. This one went on a beat past that, and then another. Nothing went by. There was nothing down there to look at, and she looked at it. Then she took her hand off the frame."
+    },
+    {
+     "t": "p",
+     "text": "On the way out she stopped at his door. Somebody had stuck a strip of masking tape on it at eye level, and on the tape, in Drew Lindquist’s square capitals, it said KINCAID. She looked at the tape. She smiled at it. It was a small smile and it was all hers and it was not for him, and he did not know what it was for, and she did not say."
+    },
+    {
+     "t": "p",
+     "text": "“You photograph well in a park, by the way,” she said."
+    },
+    {
+     "t": "p",
+     "text": "He waited for the question that should have come next. It did not come. She went out onto the landing as if she had mentioned the weather."
+    },
+    {
+     "t": "p",
+     "text": "He walked her down. At the bottom of the back stair she opened the door onto the dark yard and turned round in it."
+    },
+    {
+     "t": "p",
+     "text": "“Lock it behind me, Wes.”"
+    },
+    {
+     "t": "p",
+     "text": "He locked it. It was ten past one. Round the corner the Lexus started and pulled away without any hurry at all, and its lights never came onto Jordan."
+    },
+    {
+     "t": "p",
+     "text": "He went back up through the house in his socks. The snoring on the second floor had not missed a stroke. Drew’s chart hung on the wall of the landing in its three colors, with his name on the eight o’clock line. In his room the boxes he had not got to stood where they had been set down that afternoon, and the bed was a good deal less made than the house had left it."
+    },
+    {
+     "t": "p",
+     "text": "Nobody had seen anything, because there had been nothing on Jordan to see. It was his first night in the room. He set the alarm for half past four, which was three hours off, and found he did not mind. He was in a very good mood. It was not complicated, and he did not try to make it so."
     }
    ],
    "next": "her_own_name"
@@ -5977,6 +6535,10 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Jordan at five in the morning was a street with the sound turned down. The lamps were still on. A sprinkler was going on the Zeta Chi lawn on a timer, for nobody. He walked north with his gym bag over his shoulder, as he had said he would, because he had said he would."
+    },
+    {
+     "t": "p",
+     "text": "He had slept three hours, and it had not reached him yet. On the way out he had gone down the back stair and tried the bolt at the bottom, and it was shot home, as he had left it at ten past one. Then he had come out by the front, like a man who lived there."
     },
     {
      "t": "p",
@@ -6225,316 +6787,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He stood in the front hall a moment with the light off. Then he went up."
-    }
-   ],
-   "next": "discreetly"
-  },
-  "discreetly": {
-   "title": "Discreetly",
-   "location": "Bloomington · Lambda Nu, the back stair and the third floor front",
-   "time": "Mon Aug 23, 2010 · 9:05 PM",
-   "pov": "wes",
-   "heat": 5,
-   "blocks": [
-    {
-     "t": "p",
-     "text": "A fraternity house with nobody in it was a different building. The refrigerator in the kitchen could be heard from the third floor. The box fan in his window pulled Jordan Avenue in through the screen, and Jordan had nothing on it: one bicycle going south with a flickering light, then not even that."
+     "text": "He went up and did what he had said he was doing. He opened the boxes he had not got to on Sunday and put shirts in a dresser with a drawer that stuck, and made the bed properly, with the corners his mother had taught him and his father inspected. The second copy of the paper had come home from the SRSC folded in four. He unfolded it and pressed it flat under the heel of his hand and stood it on the shelf beside the binder, with the fold to the wall and her name to the room."
     },
     {
      "t": "p",
-     "text": "At five past nine the door at the foot of the back stair opened and shut, quietly, by somebody who knew how to let a door down onto its latch."
-    },
-    {
-     "t": "p",
-     "text": "He went out to the landing. The stairwell window looked down through the leaves to the side street. The white Lexus was not on Jordan. It was round the corner, under the one big maple on the side street, where the streetlight could not get through. Somebody had looked at a whole empty curb and chosen the tree."
-    },
-    {
-     "t": "p",
-     "text": "Flat sandals on the treads, unhurried, as though the house had been built to bring her to the top of it."
-    },
-    {
-     "t": "p",
-     "text": "Whitney Blanton came round the turn of the stair in a pale green sundress, with her platinum hair down and her phone in its *W* case in one hand and nothing in the other. No bag. She stopped two steps below him and looked up, and then past him down the hall, at the open doors and the dark rooms and the work chart taped to the wall."
-    },
-    {
-     "t": "p",
-     "text": "“Sugar,” she said. “I have only ever seen this place when it was sticky.”"
-    },
-    {
-     "t": "p",
-     "text": "“It’s Monday.”"
-    },
-    {
-     "t": "p",
-     "text": "“So I read.” She came up the last two steps. “Show me where they put you.”"
-    },
-    {
-     "t": "p",
-     "text": "He showed her. She stood in the middle of the third floor front with her weight on one hip and looked it over like somebody pricing it and liking the price. The bed the house had left him, a full with a dip in it. The desk under the window with the Sheaffer lying on it and the bottle of blue-black beside the pen, the seal on the cap unbroken. The binder on the shelf, shut. On the sill, between the fan and the screen, the Hamilton, face up."
-    },
-    {
-     "t": "p",
-     "text": "She did not pick up one thing. She put the phone face down on the desk and then she put her hands on him."
-    },
-    {
-     "t": "p",
-     "text": "“I believe I was ahead,” she said."
-    },
-    {
-     "t": "p",
-     "text": "“You were.”"
-    },
-    {
-     "t": "p",
-     "text": "That was all of April either of them wanted. She reached into the pocket of the sundress, which had a pocket, of course it had, and took out a slim silver case with three letters on the lid in curly script, and set it on the sill beside his watch. It lay there in the streetlight like a second watch, keeping a different kind of time."
-    },
-    {
-     "t": "card",
-     "kind": "time",
-     "text": "9:14 PM"
-    },
-    {
-     "t": "p",
-     "text": "She sat him on the edge of the bed with one finger and stood between his knees, which put her a little above him, which she plainly preferred."
-    },
-    {
-     "t": "p",
-     "text": "“Arms, sugar.”"
-    },
-    {
-     "t": "p",
-     "text": "He put them up. She took his T-shirt off over his head and dropped it behind her without looking, and then she looked: at the shoulders the summer had put on him, at the line where the sun stopped. She ran her palm flat down his chest to his belt as if she were smoothing a tablecloth somebody else had laid badly. “Well, *look* at you,” she said. “Somebody’s been carrying heavy things.” She undid the belt and the button and the zipper, in that order, without hurry, and when he lifted his hips she took the rest down and off and left him sitting there with nothing on in front of a girl in a sundress."
-    },
-    {
-     "t": "p",
-     "text": "She did not take the dress off. She kicked off the sandals and climbed onto him, onto his lap, a knee on either side of him on the mattress, and the skirt of the thing settled over both of them like a tent somebody had pitched for two. Under it she was wearing nothing at all. He found that out with his hands, and she watched him find it out, and her mouth went small and pleased."
-    },
-    {
-     "t": "p",
-     "text": "“No. Slower than that. *Sugar.* Slower.” She took his wrist and showed him exactly what she meant, two of his fingers in her own hand like a pen she was teaching him to hold, the long slow way through her, and then the small place above where she wanted him to stay. “There. Stay there. Don’t you get clever. That’s very good. That’s *very* good.” She talked to him the whole way in a low voice, in complete sentences, as if she were giving a dinner party instructions and liked her guests. She was soaked. She rocked on his hand without hurry, with her forearms crossed behind his neck and her forehead an inch from his, and she let him see what it did to her."
-    },
-    {
-     "t": "p",
-     "text": "It went on longer than anything in April. He did not rush it, and she noticed. At one point she leaned back on his knees to look at him, all of him, with the dress round her waist and one strap down her arm, and she laughed, low, delighted."
-    },
-    {
-     "t": "p",
-     "text": "“Somebody’s had a summer,” Whitney said."
-    },
-    {
-     "t": "p",
-     "text": "He laughed too. It surprised him, how easily. She did not ask who, or where, or how many. She only nodded once, as if a figure she had estimated had come in a little over, and got back to it."
-    },
-    {
-     "t": "p",
-     "text": "She came on his hand sitting up, with her fingers dug into his shoulders and her chin lifted and her eyes shut for once, in a long hard shudder she rode all the way down without a sound, and then a second, smaller one that made her swear, softly, in a word he had not known she owned. She opened her eyes and looked at him as though he had done something faintly scandalous at a luncheon."
-    },
-    {
-     "t": "p",
-     "text": "“Case,” she said."
-    },
-    {
-     "t": "p",
-     "text": "He reached past her to the sill. She took the case out of his hand, opened it herself, tore the foil with her teeth and rolled the condom down on him with two fingers, exactly, the way she had put a pocket square in a breast pocket once. Then she raised herself and fitted him to her and came down slowly, all the way, with her breath going out of her in one long sigh against his mouth."
-    },
-    {
-     "t": "p",
-     "text": "She rode him slow. She set the pace and kept it, her hands on his shoulders, the dress moving over them both, and every time he tried to hurry she pressed down with her palms and said, “Sugar,” in a voice that steered, and he stopped hurrying. “There. Like that. Oh, *honey.* Just like that.” The fan pulled the night through the room. The bed found its dip and creaked in it. Down on Jordan nobody went by."
-    },
-    {
-     "t": "p",
-     "text": "Some time after that she decided the dress had been on long enough. She pulled it off over her head in one motion, as if that had been the plan from the bottom of the stair, and dropped it over the back of his desk chair, and lay back across the bed and drew him down on top of her by the hair at the back of his neck."
-    },
-    {
-     "t": "p",
-     "text": "“Now,” she said. “Harder. I want to feel the bed.”"
-    },
-    {
-     "t": "p",
-     "text": "He gave her the bed. She hooked her heels behind his thighs and talked him through it, every sentence finished, until the sentences ran out. Her hand went down between them and worked fast, and her breath went short, and she came again with her head pushed back into his pillow and her mouth open on a long low sound she did not seem to have expected from herself. He went over a few strokes after her with his face in her hair, and she held the back of his neck the whole time, quite firmly, as if she were holding something in place for a photograph."
-    },
-    {
-     "t": "p",
-     "text": "For a while there was only the fan."
-    },
-    {
-     "t": "card",
-     "kind": "time",
-     "text": "10:20 PM"
-    },
-    {
-     "t": "p",
-     "text": "She lay on her back across his bed with nothing on but the sandals. She had buckled them again first, one foot and then the other, up in the air, with great concentration, as though she could not be expected to discuss anything barefoot."
-    },
-    {
-     "t": "p",
-     "text": "“I’m going to say a plain thing,” Whitney said to his ceiling. “I’d like to do this again sometime.”"
-    },
-    {
-     "t": "p",
-     "text": "He turned his head on the pillow."
-    },
-    {
-     "t": "p",
-     "text": "“Discreetly. Which means not often.” She lifted one sandal and looked at it. “I don’t want to be part of the Greek Row gossip, sugar. I don’t want to be a thing Third Street is talking about by Labor Day. I’ve watched what that street does with a story. It chews it till it’s soft and then it spits it on somebody’s porch. So. Not often, and nobody’s business, and I’ll be the one who says when.” She put the foot down. “That’s the whole of it.”"
-    },
-    {
-     "t": "choice",
-     "id": "s5e07m10_discreet",
-     "style": "dialogue",
-     "prompt": "*“Discreetly. Which means not often.”*",
-     "options": [
-      {
-       "tag": "Easy",
-       "text": "“I can do not often.”",
-       "fx": {
-        "flag": {
-         "s5e7Discreet": "fine"
-        },
-        "log": "Mon Aug 23, Lambda Nu. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I told her I can do not often."
-       },
-       "blocks": [
-        {
-         "t": "p",
-         "text": "“I can do not often,” he said."
-        },
-        {
-         "t": "p",
-         "text": "“I know you can, honey. You’ve got a gift for not saying things.” She patted his chest twice, the way you pat a horse that has done well and needn’t be told so at length. “That’s why I’m asking you and not some boy who’d put it on a T-shirt.”"
-        }
-       ]
-      },
-      {
-       "tag": "Tease",
-       "text": "“Define often.”",
-       "fx": {
-        "flag": {
-         "s5e7Discreet": "tease"
-        },
-        "log": "Mon Aug 23, Lambda Nu. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her to define often."
-       },
-       "blocks": [
-        {
-         "t": "p",
-         "text": "“Define often.”"
-        },
-        {
-         "t": "p",
-         "text": "“Oh, he wants a *number.*” She sounded charmed. “Accountants. No, sugar. You don’t get a number. Often is whatever I say it is the morning after it’s happened. You’ll know it’s been too often when I stop coming up your stairs.” She considered the ceiling. “You won’t know before that. That’s rather the point of a lady.”"
-        }
-       ]
-      },
-      {
-       "tag": "Ask",
-       "text": "“Why here? Why a Monday?”",
-       "fx": {
-        "flag": {
-         "s5e7Discreet": "ask"
-        },
-        "log": "Mon Aug 23, Lambda Nu. Whitney came up the back stair. She'd like it again, discreetly, which means not often. I asked her why a Monday, and she gave me half an answer."
-       },
-       "blocks": [
-        {
-         "t": "p",
-         "text": "“Why here?” he said. “Why a Monday?”"
-        },
-        {
-         "t": "p",
-         "text": "She turned her head on the pillow and smiled at him, slowly, the whole smile, and he understood that he was getting about half of whatever was behind it."
-        },
-        {
-         "t": "p",
-         "text": "“Because a Monday doesn’t count, honey,” Whitney said. “Nobody’s ever told a story that started on a Monday.”"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "t": "set",
-     "fx": {
-      "flag": {
-       "s5WhitneyNight": true,
-       "s5WhitneyDiscreet": true
-      }
-     }
-    },
-    {
-     "t": "if",
-     "cond": "(s['whitney.interest'] || 0) <= 23",
-     "then": [
-      {
-       "t": "set",
-       "fx": {
-        "stat": {
-         "whitney.interest": 2
-        }
-       }
-      }
-     ],
-     "else": [
-      {
-       "t": "set",
-       "fx": {
-        "setStat": {
-         "whitney.interest": 25
-        }
-       }
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "text": "She dressed in order, stepped into the green thing, and got her own zipper all the way up, first try, before he could offer. She took the silver case off the sill and put it back in the pocket. She left his watch exactly where it was."
-    },
-    {
-     "t": "p",
-     "text": "Then she went to the front window and stood at it."
-    },
-    {
-     "t": "p",
-     "text": "For about a count of two. She stood to one side of the fan with one hand on the frame and looked down at North Jordan Avenue, at the near curb and the far one and the dark street between them, kerb to kerb, the way a person looks at a room they intend to be in again. A car went by with its windows down. She watched it go."
-    },
-    {
-     "t": "p",
-     "text": "On the way out she stopped at his door. Somebody had stuck a strip of masking tape on it at eye level, and on the tape, in Drew Lindquist’s square capitals, it said KINCAID. She looked at the tape. She smiled at it. It was a small smile and it was all hers and it was not for him, and he did not know what it was for, and she did not say."
-    },
-    {
-     "t": "p",
-     "text": "“You photograph well in a park, by the way,” she said."
-    },
-    {
-     "t": "p",
-     "text": "He waited for the question that should have come next. It did not come. She went out onto the landing as if she had mentioned the weather."
-    },
-    {
-     "t": "p",
-     "text": "He walked her down. At the bottom of the back stair she opened the door onto the dark yard and turned round in it."
-    },
-    {
-     "t": "p",
-     "text": "“Lock it behind me, Wes.”"
-    },
-    {
-     "t": "p",
-     "text": "He locked it. It was twenty to eleven. Round the corner the Lexus started and pulled away without any hurry at all."
-    },
-    {
-     "t": "p",
-     "text": "At five past eleven the cars came back, loud, by the front, with three pizza boxes and an argument about wing nuts, and Rhett stood in his doorway with a slice folded in half and looked at four boxes nobody had opened."
-    },
-    {
-     "t": "p",
-     "text": "“Darling,” said Rhett. “You’ve nested nothing.”"
-    },
-    {
-     "t": "p",
-     "text": "“Tomorrow.”"
-    },
-    {
-     "t": "p",
-     "text": "Nobody had seen anything, because there had been nothing on Jordan to see. He was in a very good mood. It was not complicated, and he did not try to make it so."
+     "text": "The telephone did not ring that night, and he had not expected it to. He was asleep by ten, with the fan going and the street coming in through the screen. When the cars came back, loud, with an argument about wing nuts, he did not hear them. There was a slice on a paper plate outside his door in the morning, folded in half, with no opinion attached. It was a mercy."
     }
    ],
    "next": "the_drawer"
@@ -6790,14 +7047,14 @@ CC.registerEpisode({
   },
   "tracks_open": {
    "title": "Track’s Open",
-   "location": "Bloomington · North Jordan Avenue, the Sig Theta roof",
+   "location": "Bloomington · Lambda Nu, the back stair and the third floor front",
    "time": "Wed Aug 25, 2010 · 9:10 PM",
    "pov": "wes",
    "heat": 5,
    "blocks": [
     {
      "t": "p",
-     "text": "Several thousand freshmen had been delivered to Bloomington since dawn by minivan, and the town had the sound of it all evening, a few blocks off: car horns, a dropped dresser, somebody’s father shouting a room number up at a window. On North Jordan it was only a warm Wednesday. The houses were through their work weeks and had gone to bed early, for once. He was on the floor of his room with his back to the bed and a box he had been meaning to open for two days, when his phone went."
+     "text": "Several thousand freshmen had been delivered to Bloomington since dawn by minivan, and the town had the sound of it all evening, a few blocks off: car horns, a dropped dresser, somebody’s father shouting a room number up at a window. On North Jordan the houses were through their work weeks. Lambda Nu had carried a cooler out to the front porch at eight to watch the minivans go home empty, and Rhett was scoring the fathers aloud, by necktie. Wes had given it half an hour and come up. He was on the floor of his room with his back to the bed and a box of books he had not found a shelf for, when his phone went."
     },
     {
      "t": "phone",
@@ -6814,26 +7071,50 @@ CC.registerEpisode({
        "from": "wes",
        "text": "copy.",
        "time": "Wed 9:11 PM"
+      },
+      {
+       "from": "Doug",
+       "text": "not mine. yours. you’ve been on this street since sunday and i have not seen where they keep you",
+       "time": "Wed 9:11 PM"
+      },
+      {
+       "from": "wes",
+       "text": "it’s a third floor. there’s no roof",
+       "time": "Wed 9:12 PM"
+      },
+      {
+       "from": "Doug",
+       "text": "top of a building. i’m ruling it roof. where do i come in",
+       "time": "Wed 9:12 PM"
+      },
+      {
+       "from": "wes",
+       "text": "back stair. door by the trash cans. 2 min",
+       "time": "Wed 9:13 PM"
       }
      ]
     },
     {
      "t": "p",
-     "text": "He put the box back on the stack. All summer the road to her had been forty minutes of 465 and a parking place two doors down. Tonight it was a block and a half, on foot, in the dark, up his own street. He had never once walked to her."
+     "text": "He put the box back on the stack. All summer the road to her had been forty minutes of 465 and a parking place two doors down, and he had driven every mile of it. Tonight it was a block and a half, and she was the one walking it. She had come to a job site once, in July, with four bags of tenderloins. She had never come to a door of his."
     },
     {
      "t": "p",
-     "text": "Sigma Theta Rho was past Seventh, where it had always been, on probation, where it always was. Work week had ended at nine. The porch was dark and swept, which was suspicious in itself. One light was on, on the south side, behind a fringed curtain: the house mother, with the television. He went round the north side, where the fire ladder ran up the brick, as he had gone in May. In May he had gone up it fast, because a gutter was coming off. Tonight he went up at a walk."
+     "text": "He went down the back stair in his socks and turned the bolt at the bottom. He had turned it for somebody on Sunday night. He knew that, and the bolt did not, and it turned the same."
     },
     {
      "t": "p",
-     "text": "At the top, where the ladder met the parapet, a chain ran across the gap like a velvet rope at a club with a bad reputation, and a combination lock held it. She had said the numbers once, at the Fair, by the fence, not looking at him, as if she were reading off a lap time. He had kept them. The lock opened on the first try."
+     "text": "He stood in the dark of the doorway. The porch came to him through the whole length of the house: Rhett giving a father from Fort Wayne a four, and Teo lodging an appeal."
+    },
+    {
+     "t": "p",
+     "text": "She came round the corner of the house by the trash cans at a walk, with her hands in the pockets of a pair of gym shorts. She had come by the alley behind the houses, because Jordan was full of dads. She was wearing a blue oxford shirt with the sleeves rolled four times. He knew the shirt. He had last seen it wet, on a floor in Wright Quad, in April."
     },
     {
      "t": "choice",
      "id": "s5e07m11_roof",
      "style": "action",
-     "prompt": "*The Sig Theta roof. The first night of rule five.*",
+     "prompt": "*The back stair. The first night of rule five.*",
      "options": [
       {
        "tag": "Rule",
@@ -6842,16 +7123,16 @@ CC.registerEpisode({
         "flag": {
          "s5e7Roof": "first"
         },
-        "log": "Wed Aug 25, the Sig Theta roof. Track's open. I said rule five back before I said anything else."
+        "log": "Wed Aug 25, Lambda Nu. Track's open, and it was my room. I said rule five back to her before I said anything else."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "He came over the parapet and said it before hello. “Five. I tell you if it changes.”"
+         "text": "He said it before hello, in the doorway, low. “Five. I tell you if it changes.”"
         },
         {
          "t": "p",
-         "text": "Piper looked up from the sleeping bag. “He *studied.*” She was delighted. “Folks, he came up the ladder with the notes in his hand. You can’t teach that.”"
+         "text": "Piper stopped on the step. “He *studied,*” she whispered. She was delighted. “Folks, he came to the door with the notes in his hand. You can’t teach that.”"
         }
        ]
       },
@@ -6862,12 +7143,12 @@ CC.registerEpisode({
         "flag": {
          "s5e7Roof": "doug"
         },
-        "log": "Wed Aug 25, the Sig Theta roof. Track's open. I told her to tell Doug I made it south."
+        "log": "Wed Aug 25, Lambda Nu. Track's open, and it was my room. I told her to tell Doug I made it south."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "He came over the parapet. “Tell Doug I made it south.”"
+         "text": "“Tell Doug I made it south,” he said, in the doorway, low."
         },
         {
          "t": "p",
@@ -6877,21 +7158,21 @@ CC.registerEpisode({
       },
       {
        "tag": "Quiet",
-       "text": "Climb out and say nothing.",
+       "text": "Hold the door and say nothing.",
        "fx": {
         "flag": {
          "s5e7Roof": "quiet"
         },
-        "log": "Wed Aug 25, the Sig Theta roof. Track's open. I climbed out and didn't say anything."
+        "log": "Wed Aug 25, Lambda Nu. Track's open, and it was my room. I held the door and didn't say anything."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "He came over the parapet and said nothing at all. He hooked the chain back across the gap behind him and stood there."
+         "text": "He held the door and said nothing at all. He stood to one side of it, with his back against the frame, and let her look at him."
         },
         {
          "t": "p",
-         "text": "Piper watched him do it. “Okay,” she said, after a while. “That’s a new one. I’ll allow it. It’s very *pit lane* of you.”"
+         "text": "Piper looked. “Okay,” she whispered, after a while. “That’s a new one. I’ll allow it. It’s very *pit lane* of you.”"
         }
        ]
       }
@@ -6899,15 +7180,23 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The roof was flat behind the parapet and the tar paper was still warm from the day; he could feel it through his shoes. Two lawn chairs up here since May, gone pale. A row of work-week paint cans along the wall. A block and a half down Jordan, the Lambda Nu roofline, and south past it the glow from the dorms where the freshmen were. She had a sleeping bag spread out by the chimney, navy, with a flannel lining printed with ducks."
+     "text": "He shot the bolt behind her. They went up one behind the other, on the outsides of the treads, where a stair does not talk. On the second landing she stopped and listened to the porch through the house, with her head on one side, as she listened to a scanner. She nodded and went on. There was nobody on the stair, and nobody in the hall at the top."
     },
     {
      "t": "p",
-     "text": "“I brought it up Sunday,” Piper said. “For stargazing, officer.”"
+     "text": "At his door she stopped again. There was a strip of masking tape on it at eye level, with his last name in Drew Lindquist’s square capitals. She read it. She tapped it once with one finger."
     },
     {
      "t": "p",
-     "text": "She was sitting on it cross-legged, in a pair of gym shorts and a blue oxford shirt with the sleeves rolled four times. He knew the shirt. He had last seen it wet, on a floor in Wright Quad, in April."
+     "text": "“They put a label on you,” Piper said. “I’m not using it. I’ve got mine.”"
+    },
+    {
+     "t": "p",
+     "text": "She went in and turned once in the middle of the room, all the way round, like a girl being shown a garage. The desk, the pen on it, the shelf. The Hamilton on the sill, face up. Then she went straight to the window. She put her forehead against the screen beside the fan and looked down, and then up, as far as the screen would let her, and came away disappointed."
+    },
+    {
+     "t": "p",
+     "text": "“No access. Lambda. They’ve given you a room with no roof access. That’s a porch roof down there and it’s two stories off. You’d need a rope and a reason.” She sat down on the edge of the bed and bounced once, testing it. “Fine. Top floor, window, fan. It’s roof by elevation. Stewards have ruled.”"
     },
     {
      "t": "p",
@@ -6923,7 +7212,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He sat down beside her on the ducks. It was the first roof night on campus, and they both heard the difference. Nobody had forty minutes of interstate to drive. When it was over he would walk a block and a half, and she would climb in a window."
+     "text": "He sat down beside her. It was the first roof night on campus, and they both heard the difference. Nobody had forty minutes of interstate to drive. When it was over she would walk a block and a half and go up a fire escape."
     },
     {
      "t": "p",
@@ -6931,7 +7220,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Below them, three windows down, somebody put on the Katy Perry record that had come out the day before, and turned it down almost at once, because the house mother had a television and opinions."
+     "text": "Under them, on the second floor, somebody put on the Katy Perry record that had come out the day before. Somebody on the porch shouted up what he thought of it. It stayed on."
     },
     {
      "t": "card",
@@ -6940,19 +7229,19 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She kissed him first. It was slow from the very start, which it had never been on her first night anywhere, and when she pulled the oxford off over her head without undoing it and lay back on the ducks, she pulled him down by the front of his shirt and said, low, “And it’s Stroud, folks, on the—” and stopped. She stopped herself. She shut her mouth on it and shook her head once, at nobody, and laughed without making any sound."
+     "text": "She kissed him first. It was slow from the very start, which it had never been on her first night anywhere, and when she pulled the oxford off over her head without undoing it and lay back across his bed, she pulled him down by the front of his shirt and said, low, “And it’s Stroud, folks, on the—” and stopped. She stopped herself. She shut her mouth on it and shook her head once, at nobody, and laughed without making any sound."
     },
     {
      "t": "p",
-     "text": "It had to be quiet. That was the whole of the difference, and it changed everything. Her room in Speedway was over a garage, with a yard between it and anybody; this was a roof over forty girls and a house mother with the window up. So nobody called anything. He undid the gym shorts and took them down her legs and she lifted her hips for him and lay there in the warm dark with nothing on, small and freckled and pale where the sun had not been, watching him with her chin tucked."
+     "text": "It had to be quiet. That was the whole of the difference, and it changed everything. Her room in Speedway was over a garage, with a yard between it and anybody; this was a room over a porch with nine men on it, and the window was open, and the fan was all the cover they had. So nobody called anything. He undid the gym shorts and took them down her legs and she lifted her hips for him and lay there in the light from the street with nothing on but her socks, small and freckled and pale where the sun had not been, watching him with her chin tucked."
     },
     {
      "t": "p",
-     "text": "He went down on her slowly, on his elbows on the sleeping bag, and she put her hand in his hair and did not steer. She was wet and tasted of salt and of the cheap soap in a Sig Theta shower. He took his time. She breathed through her nose, long and then shorter, her heels pressing into the flannel, and her thighs began to tremble against his ears, and when she came she arched up off the bag with her fist pressed against her own mouth and made one small sound behind it, and then lay shaking with her other hand flat on the top of his head, as if to keep him from going anywhere."
+     "text": "He knelt on the floorboards at the edge of the bed and went down on her slowly, with her knees over his shoulders, and she put her hand in his hair and did not steer. She was wet and tasted of salt and of the cheap soap in a Sig Theta shower. He took his time. She breathed through her nose, long and then shorter, her heels pressing into his back, and her thighs began to tremble against his ears, and when she came she arched up off the mattress with her fist pressed against her own mouth and made one small sound behind it, and then lay shaking with her other hand flat on the top of his head, as if to keep him from going anywhere."
     },
     {
      "t": "p",
-     "text": "She reached down into her own sock, which was still on her foot, and came out with a condom, and held it up between two fingers in the light from the street."
+     "text": "She reached down into her own sock and came out with a condom, and held it up between two fingers in the light from the street."
     },
     {
      "t": "p",
@@ -6960,15 +7249,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He looked at her. She put it on him herself, and then she pulled him over her and took him in with one hand and her knees came up along his sides, and he went into her slowly, the long way, and stayed. Her breath went out against his neck. They moved like that, close and slow on the warm roof, and the sleeping bag slid an inch on the tar paper with every stroke and neither of them did anything about it. Her eyes were open. Over her shoulder there were more stars than you would have guessed a college town had, and a plane going over very high with its lights blinking."
+     "text": "He looked at her. She put it on him herself, and then she pulled him over her and took him in with one hand and her knees came up along his sides, and he went into her slowly, the long way, and stayed. Her breath went out against his neck. They moved like that, close and slow, and the mattress slid them both an inch toward its middle with every stroke and neither of them did anything about it. Her eyes were open. The streetlight came in through the fan and went round the ceiling in slow bars, over her face and off it."
     },
     {
      "t": "p",
-     "text": "Two floors down, a door opened."
+     "text": "Somebody came up the front stair."
     },
     {
      "t": "p",
-     "text": "They both went still. Two girls on a landing, about towels. Piper put her whole palm over his mouth and looked at him over it with her eyes enormous and full of laughter, and he could feel her shaking with it, inside, around him, and that nearly finished him on the spot. The door closed. She took her hand away very slowly, as if he might go off."
+     "text": "They both went still. Boots in the hall, and then, right outside, the long dry shriek of masking tape coming off a roll. A marker squeaked on the next door along, one letter at a time. Drew Lindquist was labeling Sully. Piper put her whole palm over his mouth and looked at him over it with her eyes enormous and full of laughter, and he could feel her shaking with it, inside, around him, and that nearly finished him on the spot. The boots went away down the stair. She took her hand off very slowly, as if he might go off."
     },
     {
      "t": "p",
@@ -6981,15 +7270,19 @@ CC.registerEpisode({
     {
      "t": "card",
      "kind": "time",
-     "text": "11:30 PM"
+     "text": "11:15 PM"
     },
     {
      "t": "p",
-     "text": "After, she lay with her head on his stomach and the oxford over her like a blanket, and counted planes. They came over from the south every few minutes, high, letting down already for Indianapolis, and she called each one in a whisper, by its lights, as if she were posting them on a board. “Four. That’s a Southwest. You can tell by how happy it is.”"
+     "text": "After, she lay with her head on his stomach and the oxford over her like a blanket, and counted fathers. They were going home up Jordan one at a time now, with the seats still folded down, and every pair of headlights came through the fan and crossed the ceiling. She called each one in a whisper, as if she were posting them on a board. “Four. That’s an Odyssey. You can tell by how relieved it is.”"
     },
     {
      "t": "p",
-     "text": "She did not know about Monday and she did not ask about anything. Rule one covered it, and he had not carried it up the ladder with him. Both things were true. He liked her very much, lying on a roof with her ear on his stomach, counting airplanes she could not possibly identify."
+     "text": "She did not know about Sunday, and she did not ask about anything. Rule one covered it. He had gone over it on the way down the stair all the same, the way he would have gone over a column of figures for somebody who had trusted him with it. Five said she would hear it from him if it changed. Nothing had changed. He had made sure that was true, and not only convenient, and it was true. If it ever stopped being true she would have it from him that day, to her face. She was not somebody he was going to let find a thing out."
+    },
+    {
+     "t": "p",
+     "text": "He liked her very much, lying in a room that was a roof by elevation, with her ear on his stomach, scoring minivans she could not possibly see."
     },
     {
      "t": "if",
@@ -7016,7 +7309,31 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At ten to twelve he went. She did not get up. She stayed on the sleeping bag with her arms behind her head and watched him find his shoes."
+     "text": "At twenty to twelve she sat up and found the gym shorts. “War crime at eight,” she said. He was already tying his shoes."
+    },
+    {
+     "t": "p",
+     "text": "“What are you doing?”"
+    },
+    {
+     "t": "p",
+     "text": "“Walking you.”"
+    },
+    {
+     "t": "p",
+     "text": "“It’s a block and a half. I have walked further than that for a corn dog.”"
+    },
+    {
+     "t": "p",
+     "text": "“I know how far it is.”"
+    },
+    {
+     "t": "p",
+     "text": "She looked at him with her head on one side. It was the scanner look. “Huh,” she said, and did not argue, and he saw her not argue."
+    },
+    {
+     "t": "p",
+     "text": "They went down the back stair and out, and up the alley behind the houses, past the dumpsters and a cat on a wall. She walked a step ahead of him with her hands in her back pockets. The porches were all on the other side, with the lights and the dads. At the back fence of Sigma Theta Rho the fire escape came down black against the brick, and she put one foot on the bottom of it."
     },
     {
      "t": "p",
@@ -7024,11 +7341,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He swung over the parapet onto the ladder and went down three rungs. Above him she had come over on her knees to the gap to put the chain back, and he heard the links run through, and the lock close, and then her voice, very low, saying something to the chain. He did not hear what. It was not for him. He did not ask."
+     "text": "She went up the iron without a sound, to the second landing, where a window had been left on the latch. The ladder to the roof was chained to the rail there. She stopped with her hand on the chain, and he heard her say something to it, very low. He did not hear what. It was not for him. He did not ask."
     },
     {
      "t": "p",
-     "text": "He walked home down Jordan at midnight. He passed the far curb across from his own porch, the empty stretch of it under the streetlight, and he did not look at it, and he went in."
+     "text": "He came home by the front, down Jordan, at midnight. The porch had gone in, and the cooler lay on its side on the steps, draining. He passed the far curb across from his own house, the empty stretch of it under the streetlight, and he did not look at it. He went in, and through the house, and shot the bolt on the back door."
     }
    ],
    "next": "thursday"
@@ -7046,74 +7363,107 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It had been a good week. He had looked at it from a few sides to see if it was anything else, and it was not. There had been Monday. There had been Wednesday, and a ladder. He had liked both of them, each for her own reason."
+     "text": "It had been a good week. He had looked at it from a few sides to see if it was anything else, and it was not. There had been Sunday, late. There had been Wednesday. He had liked both of them, each for her own reason."
     },
     {
      "t": "p",
-     "text": "All summer there had been a rule about that, and it was not his. It had lived in a basement in Carmel. Whatever happened anywhere else got said there inside of seventy-two hours. By that arithmetic Monday ran out tonight, at about twenty to eleven. But the rule had a town in it, and on Saturday a Camry had backed out of a driveway with two taped boxes in the trunk."
+     "text": "All summer there had been a rule about that, and it was not his. It had lived in a basement in Carmel. Whatever happened anywhere else got said there inside of seventy-two hours. By that arithmetic Sunday had run out already, a little after one that morning, while he slept, and nobody had come to collect. The rule had a town in it, and on Saturday a Camry had backed out of a driveway with two taped boxes in the trunk."
     },
     {
      "t": "p",
      "text": "He opened the thread anyway."
     },
     {
-     "t": "choice",
-     "id": "s5e07m12_habit",
-     "style": "phone",
+     "t": "phone",
      "app": "sms",
+     "owner": "wes",
      "thread": "hannah",
-     "time": "Thu 10:08 PM",
-     "prompt": "*A text he no longer owes.*",
-     "options": [
+     "items": [
       {
-       "tag": "Send",
-       "text": "Send it. No names.",
-       "sms": "two nights this week. neither one’s a monday. telling you because i always did.",
-       "time": "Thu 10:08 PM",
-       "fx": {
-        "flag": {
-         "s5HannahHabit": true
-        },
-        "log": "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said I didn't owe her those anymore."
-       },
-       "blocks": [
-        {
-         "t": "phone",
-         "app": "sms",
-         "owner": "wes",
-         "thread": "hannah",
-         "items": [
-          {
-           "from": "hannah",
-           "text": "you don’t owe me those anymore. 8.",
-           "time": "Thu 10:11 PM"
-          }
-         ]
-        },
-        {
-         "t": "p",
-         "text": "It took her three minutes. She had not asked which nights, or how many people two nights made. She had told him he was square, and then she had told him how she was. He read the numeral twice. It was the one she had said to him over a taped box on Saturday, and it had held for five days. He put the phone back on his knee."
-        }
-       ]
-      },
-      {
-       "tag": "Keep",
-       "text": "Don’t. That ended in Carmel.",
-       "noSend": true,
-       "fx": {
-        "flag": {
-         "s5HannahHabit": false
-        },
-        "log": "Thu Aug 26. I started a text to Hannah about the week and didn't send it. That arrangement ended in Carmel."
-       },
-       "blocks": [
-        {
-         "t": "p",
-         "text": "He typed four words. He looked at them. They were true, and they were addressed to a basement that had nobody in it. He took them out again one letter at a time, and turned the phone over on his knee with its face down. The thread stayed as it had been on Saturday."
-        }
-       ]
+       "from": "wes",
+       "text": "two nights this week. neither one’s a monday. telling you because i always did.",
+       "time": "Thu 10:06 PM"
       }
      ]
+    },
+    {
+     "t": "p",
+     "text": "He sent it and put the phone on his knee. It was not a report. There was nobody left to report to. It was only that he had told her everything since May, and he found that he did not know how to have a week and not hand it to her."
+    },
+    {
+     "t": "phone",
+     "app": "sms",
+     "owner": "wes",
+     "thread": "hannah",
+     "items": [
+      {
+       "from": "hannah",
+       "text": "you don’t owe me those anymore.",
+       "time": "Thu 10:08 PM"
+      },
+      {
+       "from": "hannah",
+       "text": "send them anyway. every time, same as carmel. also i’m striking carmel only. it’s not necessary anymore. i took a history on myself and it turns out i am, inexplicably, rooting for you and north. the girl from the porch. if only to save the people of this campus a great deal of grief.",
+       "time": "Thu 10:09 PM"
+      },
+      {
+       "from": "wes",
+       "text": "you’re rooting",
+       "time": "Thu 10:09 PM"
+      },
+      {
+       "from": "hannah",
+       "text": "it’s a finding, not a feeling. that’s the whole point. a person rooting for that outcome is in no danger from this one. i checked my hands. they’re fine.",
+       "time": "Thu 10:10 PM"
+      },
+      {
+       "from": "hannah",
+       "text": "two rules stay and they’re not up for review. 1. both single. both of us. talking counts as not single, same as april. 2. i am not sleeping with you at lambda nu. ever. my place or a third location.",
+       "time": "Thu 10:11 PM"
+      },
+      {
+       "from": "wes",
+       "text": "what’s wrong with lambda nu",
+       "time": "Thu 10:11 PM"
+      },
+      {
+       "from": "hannah",
+       "text": "nothing. it’s where your drama lives. you’ve been in town four days and you’re already filing two nights, so i gather it grows by the day. both rules are so i don’t get pulled into it. i do transport. i don’t move in with the patient.",
+       "time": "Thu 10:12 PM"
+      },
+      {
+       "from": "wes",
+       "text": "two rules. understood",
+       "time": "Thu 10:12 PM"
+      },
+      {
+       "from": "hannah",
+       "text": "good. 8.",
+       "time": "Thu 10:13 PM"
+      }
+     ]
+    },
+    {
+     "t": "set",
+     "fx": {
+      "flag": {
+       "s5HannahHabit": true,
+       "s5HannahCarmelOff": true
+      },
+      "log": "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said to keep sending them. She struck Carmel only. Two rules stay: both single, and never at Lambda Nu."
+     }
+    },
+    {
+     "t": "p",
+     "text": "It had taken her seven minutes to strike one rule and number the two she was keeping. She had not asked which nights, or how many people two nights made. A week ago Tuesday, on the end of a treadmill, she had read him the map: Carmel only, and Bloomington was not Carmel. Now she had redrawn it from the other end of the same town, in lowercase, and given her reasons like a discharge summary."
+    },
+    {
+     "t": "p",
+     "text": "He looked at *rooting* for some time. She had put *inexplicably* in front of it like a splint. She had never once used the name, and she had not used it now. She had a compass point and a porch, and that was all she had ever needed."
+    },
+    {
+     "t": "p",
+     "text": "He read the numeral twice. It was the one she had said to him over a taped box on Saturday, and it had held for five days. He put the phone back on his knee."
     },
     {
      "t": "p",
@@ -8323,7 +8673,7 @@ CC.registerEpisode({
     },
     {
      "t": "end",
-     "summary": "A new telephone, and one word from it. A column, and a fight at two in the morning that was only about a column. A whole day at a fair, and an honest answer beside a wheel. A card in a mirror that says eight. One count out of twenty-four. A nail in wet concrete, a bottle of ink, a bag of ice handed out of a car window. A Monday that nobody saw, and a ladder to a roof. A porch on a map. Then a navy car at the far kerb, a street, and somebody stepping off into it. Season Six starts there."
+     "summary": "A new telephone, and one word from it. A column, and a fight at two in the morning that was only about a column. A whole day at a fair, and an honest answer beside a wheel. A card in a mirror that says eight. One count out of twenty-four. A nail in wet concrete, a bottle of ink, a bag of ice handed out of a car window. A Sunday night that nobody saw, and the same back stair on a Wednesday. A porch on a map. Then a navy car at the far kerb, a street, and somebody stepping off into it. Season Six starts there."
     }
    ]
   }

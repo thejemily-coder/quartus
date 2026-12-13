@@ -721,6 +721,7 @@ HEADER({
  "start": "cold_open",
  "order": [
   "cold_open",
+  "the_sidewalk",
   "corrections",
   "dont_begin",
   "year_of_pigs",
@@ -738,8 +739,8 @@ HEADER({
   "the_stakes",
   "the_kerb",
   "third_floor_front",
-  "her_own_name",
   "discreetly",
+  "her_own_name",
   "the_drawer",
   "tracks_open",
   "thursday",

@@ -78,7 +78,7 @@ PART('night_six', {
     { t: 'p', text: "“It’s not a thing.”" },
     { t: 'p', text: "“Good.” She put her cheek down on her arms. After a minute her foot found his ankle on the quilt and stayed there." },
     { t: 'card', kind: 'time', text: "1:25 AM" },
-    { t: 'p', text: "The headlights came up the wall and across the ceiling, and Piper was on her feet before they were off it. A diesel ran on in the drive and quit. A truck door. Someone whistling, badly, a tune that was not a tune." },
+    { t: 'p', text: "The headlights came up the wall and across the ceiling, and Piper was on her feet before they were off it. A diesel ran on in the drive and quit. A truck door. Someone whistling, badly, a tune that was not a tune, and under it, across the side yard, Nana Lou’s radio, still going low through the screen as it had been going all night." },
     { t: 'p', text: "She threw him his jeans and his shirt in one bundle and held out his boots by the laces. He got the Hamilton off the sill and onto his wrist on the way past. She opened the door onto the outside stair an inch, looked, and put him through it with a hand flat between his shoulder blades. “Socks,” she said. “Go.” She did not kiss him. She was grinning in the dark." },
     { t: 'p', text: "He went down the outside stair in his socks with his boots in his hand. The stair light was on. He had not seen her turn it on. At the bottom he went the other way round the garage, along the fence, into the dark of the neighbor’s side yard, and he heard boots on the gravel on the far side of the bay and a man’s voice, cheerful, to nobody at all." },
     { t: 'p', text: "“Somebody left the stair light on.”" },

@@ -15,8 +15,9 @@
 //    the Accord; the walk; Zeta Chi and its paper; the maple; the far kerb with the lamp over it and nothing under it: the seam for
 //    discreetly b6, thursday, the_crossing). "I know that street." The trustees piece runs in the morning under her own name; she is not
 //    nervous and says so twice. Jim: the kerb in two sentences; she does not ask what the sentence would have been. NO "Wes" from her.
-// b6 he goes down and unlocks the back stair door; one sentence, no thought (seam: Whitney's text, discreetly).
-// NEVER: Whitney's name in the house; Monday told to Caroline; a party; the column; the promise; Reid.
+// b6 (Q10) the house goes to bed by eleven against Drew's eight o'clock chart; he goes down and unlocks the back stair door; no thought
+//    (seam: Whitney's text; discreetly opens the SAME NIGHT at 11:35 PM; next is now 'discreetly', then her_own_name Mon 5:00 AM).
+// NEVER: Whitney's name in the house; tonight told to Caroline; a party; the column; the promise; Reid.
 // Flags: none new.
 PART('third_floor_front', {
   title: "Third Floor Front",
@@ -78,7 +79,8 @@ PART('third_floor_front', {
     { t: 'p', text: "“A bag of ice,” she said at last, “is a perfectly good sentence. My father has never once given me ice.”" },
     { t: 'p', text: "They talked for half an hour more, about nothing that would ever be printed: the comma, the fan, a goose on the lawn in Lake Forest that appeared to have taken a lease. At a quarter to eleven she said good night, and he said it back, and the line closed." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "Afterward he went down the back stair in his socks, in the dark, and turned the bolt on the door at the bottom so that it was open, and went back up, and did not think very hard about it." }
+    { t: 'p', text: "By eleven the house had gone to bed. It was the first night of a work week, and Drew’s chart began at eight in three colors, and Drew had read the first line of it aloud at supper twice. Teo’s light went out under his door. Rhett had retired at ten, announcing from the landing that Strand did not lift furniture on fewer than nine hours. The sophomore had been asleep since the second mattress. Above the second floor there was nobody but Wes; the room next to his was Sully’s, and Sully was in Chicago until Thursday." },
+    { t: 'p', text: "He went down the back stair in his socks, in the dark, and turned the bolt on the door at the bottom so that it was open, and went back up, and did not think very hard about it." }
   ],
-  next: 'her_own_name'
+  next: 'discreetly'
 })

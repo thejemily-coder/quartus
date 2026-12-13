@@ -1,4 +1,6 @@
 // S5E07 her_own_name — "Her Own Name" — standard. Group F. sc 19, cap 1,300.
+// Q10 RE-SEAT: this is now THE MORNING AFTER Whitney's night (discreetly, Sun Aug 22 11:35 PM – Mon 1:10 AM, plays before this part).
+//   Three hours' sleep; the back stair bolt checked; one sentence, no name, nobody notices. next is now 'the_drawer'.
 // Mon Aug 23, 2010. 5:00 AM EDT: Jordan, a newspaper box on Tenth Street, the SRSC steps at 5:15 AM. ~7:50 AM: the text. Afternoon:
 // Lincoln's text. Dusk: the house empties by 8:50 PM.
 // TIME RULING (deviation, flagged): the sheet puts the box at 8 AM and Isaiah at 5:15 PM. CANON (s5e06 coach_zero; ledger) is 5:15 AM:
@@ -13,9 +15,9 @@
 // b3 Isaiah has read the piece; one opinion about the third paragraph as a scouting report; he does not connect the byline to the girl,
 //    then does, visibly, and does not say so. fx isaiah.bond +1 (guarded at 25).
 // b4 Lincoln by text: the Wells steps tomorrow at four; an item.
-// b5 dusk: two cars, pizza and Drew's hardware list; Wes is unpacking; Rhett: "Darling's nesting."; empty by 8:50; he goes up
-//    (seam: discreetly opens 9:05; cars back 11:05).
-// NEVER: Isaiah naming her; anyone noticing Wes stayed for a reason; Whitney.
+// b5 dusk: two cars, pizza and Drew's hardware list; Wes stays and actually unpacks (no assignation: Monday night is nobody's);
+//    Rhett: "Darling's nesting."; the second copy of the paper goes on the shelf by the binder. No call tonight (#137 is Tuesday).
+// NEVER: Isaiah naming her; anyone noticing anything about Sunday night; Whitney's name.
 // Flags: s5CaroByline.
 PART('her_own_name', {
   title: "Her Own Name",
@@ -25,6 +27,7 @@ PART('her_own_name', {
   heat: 0,
   blocks: [
     { t: 'p', text: "Jordan at five in the morning was a street with the sound turned down. The lamps were still on. A sprinkler was going on the Zeta Chi lawn on a timer, for nobody. He walked north with his gym bag over his shoulder, as he had said he would, because he had said he would." },
+    { t: 'p', text: "He had slept three hours, and it had not reached him yet. On the way out he had gone down the back stair and tried the bolt at the bottom, and it was shot home, as he had left it at ten past one. Then he had come out by the front, like a man who lived there." },
     { t: 'p', text: "On Tenth Street, outside the bookstore, there was a row of newspaper boxes, and the red one had been filled in the night. The first *Indiana Daily Student* of the year stood in it behind the scratched plastic, folded once, with the date across the top." },
     { t: 'p', text: "He opened the box. It was free; it had always been free. He took one, and then, after a second, another." },
     { t: 'p', text: "Page one, below the fold, under the streetlamp: a two-column headline about the trustees and the fee, and under it, in the small capitals they gave a byline, *By CAROLINE WHITLOCK*." },
@@ -86,7 +89,8 @@ PART('her_own_name', {
     { t: 'p', text: "Rhett, behind Drew, in a straw hat at dusk for reasons known only to Kentucky, looked past him up the stairs and then back at Wes, with mild interest and no more." },
     { t: 'p', text: "“Darling’s nesting,” he said. “Leave him. Strand will bring you a slice and an opinion.”" },
     { t: 'p', text: "They went. He heard both engines start on Jordan, and a horn somebody leaned on for a joke, and then the street had nothing in it but the cicadas. By ten to nine the house was empty: the refrigerator, the ceiling fans, the knock in the radiator pipes that Colin said was Morse and nobody had ever decoded." },
-    { t: 'p', text: "He stood in the front hall a moment with the light off. Then he went up." }
+    { t: 'p', text: "He went up and did what he had said he was doing. He opened the boxes he had not got to on Sunday and put shirts in a dresser with a drawer that stuck, and made the bed properly, with the corners his mother had taught him and his father inspected. The second copy of the paper had come home from the SRSC folded in four. He unfolded it and pressed it flat under the heel of his hand and stood it on the shelf beside the binder, with the fold to the wall and her name to the room." },
+    { t: 'p', text: "The telephone did not ring that night, and he had not expected it to. He was asleep by ten, with the fan going and the street coming in through the screen. When the cars came back, loud, with an argument about wing nuts, he did not hear them. There was a slice on a paper plate outside his door in the morning, folded in half, with no opinion attached. It was a mercy." }
   ],
-  next: 'discreetly'
+  next: 'the_drawer'
 })

@@ -134,6 +134,6 @@ PART('the_crossing', {
     { t: 'p', text: "She shut the car door behind her without looking at it." },
     { t: 'p', text: "She stepped off the kerb." },
     { t: 'card', kind: 'act', text: "END OF SEASON FIVE." },
-    { t: 'end', summary: "A new telephone, and one word from it. A column, and a fight at two in the morning that was only about a column. A whole day at a fair, and an honest answer beside a wheel. A card in a mirror that says eight. One count out of twenty-four. A nail in wet concrete, a bottle of ink, a bag of ice handed out of a car window. A Monday that nobody saw, and a ladder to a roof. A porch on a map. Then a navy car at the far kerb, a street, and somebody stepping off into it. Season Six starts there." }
+    { t: 'end', summary: "A new telephone, and one word from it. A column, and a fight at two in the morning that was only about a column. A whole day at a fair, and an honest answer beside a wheel. A card in a mirror that says eight. One count out of twenty-four. A nail in wet concrete, a bottle of ink, a bag of ice handed out of a car window. A Sunday night that nobody saw, and the same back stair on a Wednesday. A porch on a map. Then a navy car at the far kerb, a street, and somebody stepping off into it. Season Six starts there." }
   ]
 });

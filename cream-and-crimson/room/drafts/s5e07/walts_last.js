@@ -7,7 +7,7 @@
 //   "Half day. Then you're done." / "Yes, sir." / "Hm."
 // Whitney (ruling 15): *Back Aug 22. Are you?* (her first since June; capitalized, which her summer texts were not). m7 s5e07m7_whitney
 //   (plain | light | short) -> s5e7WhitneyReply; he answers on every path; sets s5WhitneyAnswered, s5WhitneyText3. Her one reply, fixed,
-//   an hour later, word for word for sc 20: *Monday. Nobody throws anything on a Monday. Leave the back stair unlocked, sugar.* Unanswered.
+//   an hour later, word for word for sc 20 (Q10: SUNDAY, not Monday): *Sunday, then. Late, once that house has gone quiet. Leave the back stair unlocked, sugar.* Unanswered.
 // Colin: *Madison in the morning. I am on your steps tonight until nine with two objects.* He goes (into sc 13, ink).
 // Flags: s5LastCrewDay. PROVISIONAL E6: none. NEVER: Whitney's interior; a brother seeing the text; a speech from Jim.
 PART('walts_last', {
@@ -56,7 +56,7 @@ PART('walts_last', {
     { t: 'set', fx: { flag: { s5WhitneyAnswered: true, s5WhitneyText3: true } } },
     { t: 'p', text: "He finished the sandwich. They stripped the forms off the morning’s other pour, a walk to the side door, and threw the stakes in the truck, and at a quarter past one, while he was coiling a hose, it went again." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
-      { from: 'Whitney Blanton', text: "Monday. Nobody throws anything on a Monday. Leave the back stair unlocked, sugar.", time: 'Fri 1:14 PM' }
+      { from: 'Whitney Blanton', text: "Sunday, then. Late, once that house has gone quiet. Leave the back stair unlocked, sugar.", time: 'Fri 1:14 PM' }
     ] },
     { t: 'p', text: "He read that one once, which was all it needed. She knew there was a back stair. Of course she did. He put the phone face down on the tailgate and finished the hose, and did not answer, because there was nothing in it that was a question." },
     { t: 'set', fx: { flag: { s5LastCrewDay: true } } },

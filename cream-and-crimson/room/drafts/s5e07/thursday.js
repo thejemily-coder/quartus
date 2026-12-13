@@ -1,8 +1,13 @@
 // S5E07 thursday — "Thursday" — TIER-1 (Wes/Caroline, by telephone). Group B. sc 23, cap 1,400.
 // Thu Aug 26, 2010, 10:05 PM – ~11:20 PM EDT. Lambda Nu, third floor front, the window on North Jordan. CALL #138, the last of the summer
 //   (the number is never printed; calls.count +1).
-// b1 m12 s5e07m12_habit (send | keep) -> s5HannahHabit true/false. *send* VERBATIM: "two nights this week. neither one's a monday. telling you
-//    because i always did." / hers: "you don't owe me those anymore. 8." No names, no grading. (Mon Aug 23 + Wed Aug 25 = "two nights"; D's count.)
+// b1 Q12 (user; supersedes the sheet's m12): the choice s5e07m12_habit is REMOVED and replaced by plain phone blocks: Wes SENDS, VERBATIM:
+//    "two nights this week. neither one's a monday. telling you because i always did." (Sun Aug 22 late + Wed Aug 25 = "two nights".)
+//    A `set` block carries s5HannahHabit: true (the old 'send' value) and the NEW flag s5HannahCarmelOff: true, with the journal line.
+//    Her reply (5 texts; his 3): opens "you don't owe me those anymore." and reverses it: keep sending; CARMEL ONLY is struck, because
+//    she is, inexplicably, rooting for him and "north" / "the girl from the porch" (never the name), if only to save the people of this
+//    campus a great deal of grief, so she is in no danger; TWO RULES STAND: both single for both of them (talking counts), and never
+//    at Lambda Nu; both so she is not pulled into his drama, which she gathers grows by the day. Ends on her number: 8.
 // b2 Sully through the wall: 195 (Aug 26). Immy, all caps (thread IMMY (FOOTNOTES)); Wes: "noted". s5ImmyCaps.
 // b3 PROVISIONAL E6 (§1.5 #21): Reid placed for SUNDAY (Q5). s5ReidRelieved -> his 10:20 text (thread "(847) 555-0142": Reid's number is
 //    unsaved in Wes's phone, as all summer); else -> her one line, from Tuesday's call (#137), "Reid drives down Sunday." s5ReidSunday.
@@ -10,8 +15,9 @@
 // b4-b6 the call: she drives down Saturday; leaves at one; will not say what time that makes it. "You'll be on that porch. You are always on
 //    that porch." Her "Wes": TWO (budget 5 and 6 of 6), the second the last word of the call. His "Caroline": ONE (2 of 2): "Caroline. Drive careful."
 //    "I don't know how to be in the same town as you. I've only done it badly." (contracted on purpose: her tell.)
-// NEVER: a plan to meet; an hour named for Saturday; the call count aloud; the column; the promise; the word "move-in"; Monday or Wednesday told to her.
-// Flags: s5HannahHabit, s5ReidSunday, s5ImmyCaps. fx: calls.count +1. No Caroline stat moves (bond and tension at cap).
+// NEVER: a plan to meet; an hour named for Saturday; the call count aloud; the column; the promise; the word "move-in"; Sunday night or Wednesday told to her;
+//   Caroline's name in Hannah's mouth; names of the two nights to Hannah.
+// Flags: s5HannahHabit (always true now), s5HannahCarmelOff (NEW), s5ReidSunday, s5ImmyCaps. fx: calls.count +1. No Caroline stat moves (bond and tension at cap).
 PART('thursday', {
   title: "Thursday",
   location: "Bloomington · Lambda Nu, third floor front",
@@ -20,24 +26,28 @@ PART('thursday', {
   heat: 2,
   blocks: [
     { t: 'p', text: "The box fan was in the window with its back to the room, pulling Jordan Avenue in through the screen. It had been his window for four days. He sat on the floor under it with his back against the bed frame. The Hamilton was on the sill, and the telephone was on his knee, with half an hour to go before it would ring." },
-    { t: 'p', text: "It had been a good week. He had looked at it from a few sides to see if it was anything else, and it was not. There had been Monday. There had been Wednesday, and a ladder. He had liked both of them, each for her own reason." },
-    { t: 'p', text: "All summer there had been a rule about that, and it was not his. It had lived in a basement in Carmel. Whatever happened anywhere else got said there inside of seventy-two hours. By that arithmetic Monday ran out tonight, at about twenty to eleven. But the rule had a town in it, and on Saturday a Camry had backed out of a driveway with two taped boxes in the trunk." },
+    { t: 'p', text: "It had been a good week. He had looked at it from a few sides to see if it was anything else, and it was not. There had been Sunday, late. There had been Wednesday. He had liked both of them, each for her own reason." },
+    { t: 'p', text: "All summer there had been a rule about that, and it was not his. It had lived in a basement in Carmel. Whatever happened anywhere else got said there inside of seventy-two hours. By that arithmetic Sunday had run out already, a little after one that morning, while he slept, and nobody had come to collect. The rule had a town in it, and on Saturday a Camry had backed out of a driveway with two taped boxes in the trunk." },
     { t: 'p', text: "He opened the thread anyway." },
-    { t: 'choice', id: 's5e07m12_habit', style: 'phone', app: 'sms', thread: 'hannah', time: 'Thu 10:08 PM', prompt: "*A text he no longer owes.*", options: [
-      { tag: 'Send', text: "Send it. No names.", sms: "two nights this week. neither one’s a monday. telling you because i always did.", time: 'Thu 10:08 PM',
-        fx: { flag: { s5HannahHabit: true }, log: "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said I didn't owe her those anymore." },
-        blocks: [
-          { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "you don’t owe me those anymore. 8.", time: 'Thu 10:11 PM' }
-          ] },
-          { t: 'p', text: "It took her three minutes. She had not asked which nights, or how many people two nights made. She had told him he was square, and then she had told him how she was. He read the numeral twice. It was the one she had said to him over a taped box on Saturday, and it had held for five days. He put the phone back on his knee." }
-        ] },
-      { tag: 'Keep', text: "Don’t. That ended in Carmel.", noSend: true,
-        fx: { flag: { s5HannahHabit: false }, log: "Thu Aug 26. I started a text to Hannah about the week and didn't send it. That arrangement ended in Carmel." },
-        blocks: [
-          { t: 'p', text: "He typed four words. He looked at them. They were true, and they were addressed to a basement that had nobody in it. He took them out again one letter at a time, and turned the phone over on his knee with its face down. The thread stayed as it had been on Saturday." }
-        ] }
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
+      { from: 'wes', text: "two nights this week. neither one’s a monday. telling you because i always did.", time: 'Thu 10:06 PM' }
     ] },
+    { t: 'p', text: "He sent it and put the phone on his knee. It was not a report. There was nobody left to report to. It was only that he had told her everything since May, and he found that he did not know how to have a week and not hand it to her." },
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
+      { from: 'hannah', text: "you don’t owe me those anymore.", time: 'Thu 10:08 PM' },
+      { from: 'hannah', text: "send them anyway. every time, same as carmel. also i’m striking carmel only. it’s not necessary anymore. i took a history on myself and it turns out i am, inexplicably, rooting for you and north. the girl from the porch. if only to save the people of this campus a great deal of grief.", time: 'Thu 10:09 PM' },
+      { from: 'wes', text: "you’re rooting", time: 'Thu 10:09 PM' },
+      { from: 'hannah', text: "it’s a finding, not a feeling. that’s the whole point. a person rooting for that outcome is in no danger from this one. i checked my hands. they’re fine.", time: 'Thu 10:10 PM' },
+      { from: 'hannah', text: "two rules stay and they’re not up for review. 1. both single. both of us. talking counts as not single, same as april. 2. i am not sleeping with you at lambda nu. ever. my place or a third location.", time: 'Thu 10:11 PM' },
+      { from: 'wes', text: "what’s wrong with lambda nu", time: 'Thu 10:11 PM' },
+      { from: 'hannah', text: "nothing. it’s where your drama lives. you’ve been in town four days and you’re already filing two nights, so i gather it grows by the day. both rules are so i don’t get pulled into it. i do transport. i don’t move in with the patient.", time: 'Thu 10:12 PM' },
+      { from: 'wes', text: "two rules. understood", time: 'Thu 10:12 PM' },
+      { from: 'hannah', text: "good. 8.", time: 'Thu 10:13 PM' }
+    ] },
+    { t: 'set', fx: { flag: { s5HannahHabit: true, s5HannahCarmelOff: true }, log: "Thu Aug 26. Carmel was closed and I told Hannah about the week anyway. No names. She said to keep sending them. She struck Carmel only. Two rules stay: both single, and never at Lambda Nu." } },
+    { t: 'p', text: "It had taken her seven minutes to strike one rule and number the two she was keeping. She had not asked which nights, or how many people two nights made. A week ago Tuesday, on the end of a treadmill, she had read him the map: Carmel only, and Bloomington was not Carmel. Now she had redrawn it from the other end of the same town, in lowercase, and given her reasons like a discharge summary." },
+    { t: 'p', text: "He looked at *rooting* for some time. She had put *inexplicably* in front of it like a splint. She had never once used the name, and she had not used it now. She had a compass point and a porch, and that was all she had ever needed." },
+    { t: 'p', text: "He read the numeral twice. It was the one she had said to him over a taped box on Saturday, and it had held for five days. He put the phone back on his knee." },
     { t: 'p', text: "Something heavy went over in the next room, and was stood up again. Sully had come in at four that afternoon in Tack’s blue cap, with a duffel and a floor lamp." },
     { t: 'p', text: "“A hundred ninety-five, Carmel,” said the wall. “I’m told there’s plumbing.”" },
     { t: 'p', text: "“A hundred ninety-five.”" },

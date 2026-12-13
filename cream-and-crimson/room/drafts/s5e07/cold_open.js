@@ -7,8 +7,9 @@
 // PROVISIONAL E6 (§1.5 #5) s5e6Stand (near | north | fountain): what Kasia's albums show of Wes. Caroline is in neither Day 2 nor Day 3 in all.
 // m1 s5e07m1_thread (joke | silent) -> s5e7Thread. DEVIATION (period): an iPhone SMS group cannot be muted in 2010; *silent* = he says nothing
 //   on the thread and turns the phone face down.
-// Walt's new line; Beto's count (ten and a half: Aug 9-13, 16-20, the half Saturday). Tue Aug 10: Tack's picture message (Kaylee, five, first
-//   day of kindergarten; the KAYLEE hat, Walt's paint pen). Call #130 Tue night, four sentences: the hat; no column; a new phone Thursday.
+// Walt's new line; Beto's count (ten and a half: Aug 9-13, 16-20, the half Saturday). Tue Aug 10: Q8 REVISION: Tack's picture message is CUT;
+//   Wes drives to Clarksville (scene the_sidewalk, which follows this one and steps back to Tue 2:55 AM; the crew day is squared there,
+//   "Nine and a half, Beto."). Here Tuesday is one line. Call #130 Tue night: the hat (and where he stood); no column; a new phone Thursday.
 //   calls.count +1 -> 130. Wed Aug 11: Sully's 180 at 5:15 as always, answered at 7:02; 98 degrees (V); Hannah's text.
 // Needle-drop: Arcade Fire, *The Suburbs*, through Nora's door. NEVER: her name on the thread; a Hannah scene.
 PART('cold_open', {
@@ -77,15 +78,9 @@ PART('cold_open', {
     { t: 'p', text: "“Two weeks,” Walt said. “I’m not counting. Beto’s counting.”" },
     { t: 'p', text: "“Ten and a half, Doc.” Beto, from the cab, with his eyes shut and his bandanna over them. “This week, next week, and the Saturday your father owes us.”" },
     { t: 'p', text: "Garland, at his own tailgate across the lot, was unwrapping a bologna sandwich from its wax paper at five to seven in the morning, slowly, like a letter he had been expecting. Chuy had the radio on low. “Ten and a half,” Garland said. “I couldn’t tell you if I’ll miss him. Ask me in September. *Rained.*” Chuy laughed so hard he had to set the radio down. Wes put the phone in his shirt pocket, buttoned the flap over it, and got down off the tailgate to go and be counted." },
-    { t: 'card', kind: 'time', text: "TUESDAY · 12:20 PM" },
-    { t: 'p', text: "Tack, from Clarksville, at lunch, two picture messages and no greeting. In the first a five-year-old stood at a bus stop in a new backpack and a yellow hard hat that came down to her eyebrows, *KAYLEE.* in white paint pen across the front, chin up, ready for the foreman’s job. In the second the hat was in Brandi’s hand and Kaylee was looking at it like a union steward." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Tack', items: [
-      { from: 'Tack', text: "[photo]", time: 'Tue 12:19 PM' },
-      { from: 'Tack', text: "[photo]", time: 'Tue 12:19 PM' },
-      { from: 'Tack', text: "She asked the teacher who the foreman was. Catcher I about died.", time: 'Tue 12:20 PM' }
-    ] },
-    { t: 'p', text: "He showed Walt. Walt looked at his own lettering on a kindergartner’s head in Tennessee for a long moment and handed the phone back and said nothing whatever, which Beto said later was the most Walt had said since May. Then Walt wrote something on the clipboard, three or four words, with the pen that never came off it, and did not show anybody." },
-    { t: 'p', text: "That night on the back step Caroline asked about the hat before he could tell her. He had said a week ago that it would happen on the tenth, once, in passing, and she had kept the date. Nobody mentioned the *Weekly* and nobody mentioned anything else. Near the end she said she was getting a new telephone on Thursday. She did not say why, and he did not ask; that was the rule, and she seemed to have counted on it." },
+    { t: 'card', kind: 'time', text: "TUESDAY · 9:40 PM" },
+    { t: 'p', text: "Tuesday the slab went on without him." },
+    { t: 'p', text: "That night on the back step, with nine hours of interstate still in his shoulders, Caroline asked about the hat before he could tell her. He had said a week ago that the tenth was the day, once, in passing, and she had kept the date. He told her where he had stood for it, and she did not ask him why he had gone; she asked what the hat had done, and he told her that too. Nobody mentioned the *Weekly* and nobody mentioned anything else. Near the end she said she was getting a new telephone on Thursday. She did not say why, and he did not ask; that was the rule, and she seemed to have counted on it." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },
     { t: 'card', kind: 'time', text: "WEDNESDAY · 5:15 AM" },
     { t: 'p', text: "It went in his pocket on the slab at a quarter past five, as it went every morning, while he was on his knees under a headlamp and could not get at it. Through the open window of the house above the lot a radio said it would be ninety-eight in Indianapolis by afternoon, and Walt said, “Then we’re done by eleven,” to nobody." },
@@ -101,5 +96,5 @@ PART('cold_open', {
     ] },
     { t: 'p', text: "He put the phone away and the gloves back on. By eleven the slab was down and wet-cured under its blankets, and the thermometer screwed to the trailer said a hundred and one, which Walt called a liar to its face before he sent them home. At home that night the new Arcade Fire came through Nora’s door at a volume that meant she was printing and did not want to be asked anything, and on the pantry door Teddy’s sheet said eleven days, and he went to bed at nine like a man who poured concrete." }
   ],
-  next: 'corrections'
+  next: 'the_sidewalk'
 });

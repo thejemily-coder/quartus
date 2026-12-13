@@ -1,6 +1,6 @@
 // S5E07 year_of_pigs — "Year of Pigs" — TIER-1 (Piper). Sat Aug 14, 2010, 2:30 PM to dusk. sc 4 of 26. Group C.
 // Indiana State Fairgrounds, East 38th Street. Hot (adjectives only). Cap 1,700.
-// Ruling 2: the dairy sculpture is CHEESE in the Pioneer Our Land Pavilion; "the butter cow" is Nana Lou's word, owned once by Piper.
+// Ruling 2 (DECISIONS Q9): the dairy sculpture is CHEESE in the Dairy Barn; "the butter cow" is Nana Lou's family name for it, owned once by Piper.
 //   Deviation: her ruling line ends "to a man who was north" (not "at a rock show"): Piper has never been told where north was or what.
 // Ruling 8: no Giant Slide. Generic Midway: a wheel, a ring toss. Year of Pigs (V); the World's Largest Boar, asleep, name not printed.
 // PROVISIONAL E6 blocks: s5e6Fair (b1, her first line); s5e6Timing (b3, the Swine Barn line).
@@ -24,8 +24,8 @@ PART('year_of_pigs', {
       { t: 'p', text: "“Lambda copied,” she said, before he got to her. She checked the phone in her back pocket without taking it out, by feel, the way a man checks for his keys. “Lambda is on time. Lambda is, in fact, four minutes early. Mark it. Somebody mark it. I want it in the record that he showed up before the green.”" }
     ] },
     { t: 'p', text: "She pushed off the booth and took two wristbands out of her pocket. She had bought them already, and she put his on him herself, and she did not use her teeth this time. “It’s the Fair,” she said. “You’re not livestock today. Today you’re a *guest.*”" },
-    { t: 'card', kind: 'location', text: "THE PIONEER OUR LAND PAVILION" },
-    { t: 'p', text: "She took him there first, at a fast walk, past the dairy barn and a line for milkshakes and a man selling hats with corn on them. Inside, the air was ten degrees cooler and smelled of hay. Under the lights was a refrigerated case with a crowd around it, three deep. Children had their hands flat on the glass." },
+    { t: 'card', kind: 'location', text: "THE DAIRY BARN" },
+    { t: 'p', text: "She took him there first, at a fast walk, past a line for milkshakes and a man selling hats with corn on them, and in at the big doors of the Dairy Barn. Inside, the air was ten degrees cooler and smelled of hay. Under the lights was a refrigerated case with a crowd around it, three deep. Children had their hands flat on the glass." },
     { t: 'p', text: "Behind the glass was a block of cheddar the size of a deep freeze, and coming out of it, carved to the waist, was a football player in pads with his arm cocked to throw. It was very orange. It was extremely well done. A sign said how many pounds it was, and the number was large enough that a man next to Wes read it aloud to his wife, as if it were a score." },
     { t: 'choice', id: 's5e07m3_cow', style: 'dialogue', prompt: "*It is cheese, and it is not a cow.*", options: [
       { tag: 'Call it', text: "“Stroud. That’s cheese.”",
