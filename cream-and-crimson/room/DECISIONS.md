@@ -2440,3 +2440,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E01-4 Blow-up:** words only. Loud, close, in Bennett Shaw's face; someone steps between; no shove, no punch. Twist into defending Reid; "I liked the true part." stands.
 - **S6E01-5 Kelsey cutaway:** in S6E2. "Backup boyfriend" (her phrase) reaches Franklin a few days after the function, via Dani; Kelsey hears her own words in a stranger's mouth.
 - **S6E01-6 Sunday:** as planned: the ladder into the Zeta house, Caroline stays in the hall ("Another time."); the cookout, where she is on Wes's arm until Reid arrives and then switches back (Rhett: "And she's back to Friday.").
+- **S6E01-7 B-story:** keep all six beats (Kelley, the rush card, Wells COUNSEL 1 with "customary", Sully 200, Owen's ask, Maggie's "Are you?"). The user allows the premiere to run longer than usual if needed (above the 34k target; past the ~36k ceiling if it must).
