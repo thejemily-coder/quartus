@@ -2283,3 +2283,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - Q6 Immy night 2 ending (madison): unsaid. A good argument, a good night, he drives off at four; neither names it as the last of the summer. (as drafted)
 - Q7 The Brickyard laugh (lap_by_lap): she wakes, says "You laughed," asks nothing, keeps her feet where they are. (as drafted)
 - Q8 The parting at the kerb (lap_by_lap): no hug; her palm on his chest through the car window, where it was in the night. (as drafted)
+
+## S5E05 AUDIT-RUN QUESTIONS (after the user played S5E04)
+- E4 played: save_after_s5e04.md written (calls 116; caroline bond 34, trust 31, tension 32; wes.want 22). Real E4 path differs from the provisional on 15 reads (note word, toast sit, wallpaper porch, Sully forklift, Reid christmas, card iou, lobby abstain, Fourth other, HannahToldImmy order, Teddy witness, Finale caroline, mail walk, driveway thanks, Dani pie, Ellen looked); the draft already branches on all of them.
+- F1 WHEN WES SAYS IT (Q5): before the near kiss. In the palm-on-chest moment (~3 AM; high_water, where Tack's sentence "came up as far as his teeth" twice), he says it instead of swallowing it. Then her shaking ("It is not the cold"), then the near kiss and "Not yet.", which lands partly as an answer to the promise.
