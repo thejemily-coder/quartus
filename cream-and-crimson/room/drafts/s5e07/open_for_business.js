@@ -88,9 +88,9 @@ PART('open_for_business', {
     { t: 'p', text: "“It’s a porch joke,” said Drew. “It stays on the porch.”" },
     { t: 'p', text: "“It’s on a map.”" },
     { t: 'p', text: "“I know where it is. I’m telling you where it stays.” He looked along at the top step, where Rhett was showing Faircloth the clerk’s office. “I’ll talk to Strand. Not tonight. Tonight he’d enjoy it.” He tapped the chart twice on the glider’s arm and went back up the rail." },
-    { t: 'set', fx: { stat: { 'drew.bond': 1 } } },
+    { t: 'if', cond: "(s['drew.bond'] || 0) < 25", then: [ { t: 'set', fx: { stat: { 'drew.bond': 1 } } } ] },
     { t: 'p', text: "The Kindle came back over the hedge unharmed. The dock up the row had gone on to something else. Wes’s phone moved twice more before ten." },
-    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Tanner', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: 'Briscoe 4', items: [
       { from: 'tanner', text: "4N-12 reunion when", time: 'Fri 9:31 PM' }
     ] },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [

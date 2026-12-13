@@ -703,9 +703,6 @@ CC.registerEpisode({
   "Gabe": {
    "name": "Gabe"
   },
-  "Tanner": {
-   "name": "Tanner"
-  },
   "News Feed": {
    "name": "News Feed"
   },
@@ -7658,12 +7655,18 @@ CC.registerEpisode({
      "text": "“I know where it is. I’m telling you where it stays.” He looked along at the top step, where Rhett was showing Faircloth the clerk’s office. “I’ll talk to Strand. Not tonight. Tonight he’d enjoy it.” He tapped the chart twice on the glider’s arm and went back up the rail."
     },
     {
-     "t": "set",
-     "fx": {
-      "stat": {
-       "drew.bond": 1
+     "t": "if",
+     "cond": "(s['drew.bond'] || 0) < 25",
+     "then": [
+      {
+       "t": "set",
+       "fx": {
+        "stat": {
+         "drew.bond": 1
+        }
+       }
       }
-     }
+     ]
     },
     {
      "t": "p",
@@ -7673,7 +7676,7 @@ CC.registerEpisode({
      "t": "phone",
      "app": "sms",
      "owner": "wes",
-     "thread": "Tanner",
+     "thread": "Briscoe 4",
      "items": [
       {
        "from": "tanner",
