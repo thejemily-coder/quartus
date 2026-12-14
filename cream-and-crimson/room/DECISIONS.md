@@ -2457,7 +2457,7 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 ## WES'S TIME AND WHO COMES TO LAMBDA NU (user, after S6E01; standing, S6+)
 - **Caroline first.** Wes does not give up time with Caroline, even for Piper. The exceptions are something incredibly important to Piper when the Caroline time would be insignificant, or an actual emergency. The same holds for Dani and Hannah.
 - **He invites them.** Wes invites Piper, Dani and Hannah to various things.
-  - Dani and Hannah may come on the same nights as Caroline, since Wes is primarily friends with them. He and Hannah are now effectively friends with benefits, but her rules stand: both single, no cheating, and never AT Lambda Nu. She may come to events as a friend; their nights are at her place or elsewhere.
+  - Dani and Hannah may come on the same nights as Caroline, since Wes is primarily friends with them. He and Hannah are now effectively friends with benefits, but her rules stand: both single, no cheating, and never AT Lambda Nu. She may come to events as a friend; their nights are at her place or elsewhere. When a night follows an event, HANNAH TELLS HIM TO LEAVE SEPARATELY (user): if they are seen leaving together, people will assume, correctly; he goes later, or she does, and they meet at her place.
   - He does not usually overlap Caroline and Piper at the same event.
 - **Hookup nights.**
   - Piper is not there on the nights of his other hookups.
