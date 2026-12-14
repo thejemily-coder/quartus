@@ -65,7 +65,7 @@ PART('ask_him', {
     { t: 'p', text: "“Huh.” Owen considered that. “He’s not wrong.”" },
     { t: 'p', text: "“Half the house agrees with him.”" },
     { t: 'p', text: "“What’s it cost. In dollars.”" },
-    { t: 'p', text: "“Six hundred and fifty a semester for a new member. More after. There’s a payment plan, three installments, and nobody asks why you’re on it.” Wes did not knock anything off it. He had heard men at rush tables round it down to “about six”." },
+    { t: 'p', text: "“Six hundred and fifty a semester for a new member. More after. There’s a payment plan, and nobody asks why you’re on it.” Wes did not knock anything off it. He had heard men at rush tables round it down to “about six”." },
     { t: 'p', text: "Owen took out a pen and wrote *650* on the inside cover of the paperback, small, the way his mother wrote things. “She’ll want it in writing.”" },
     { t: 'p', text: "“I’ll put it in writing.”" },
     { t: 'p', text: "“Do they drink.”" },
@@ -75,7 +75,7 @@ PART('ask_him', {
     { t: 'p', text: "“Yes. Same street. The other side of it. I’m in it.”" },
     { t: 'p', text: "“So I’d be looking at it. From your porch.”" },
     { t: 'p', text: "“You’d be looking at it from our porch. It’s been looking at us for a year. We look back. It doesn’t seem to mind.”" },
-    { t: 'p', text: "“Huh,” said Owen, which in Batesville was a whole paragraph." },
+    { t: 'p', text: "“Huh,” said Owen, which in Batesville meant yes, mostly." },
     { t: 'p', text: "“Does Cole know you’re asking me.”" },
     { t: 'if', cond: "f.s5ColinInk === 'both'", then: [
       { t: 'p', text: "“No,” Wes said. “And it isn’t Cole’s to know. It’s yours. If you want him told, you tell him.”" }

@@ -19,7 +19,7 @@ PART('annex', {
     { t: 'p', text: "“You did a face.”" },
     { t: 'p', text: "“I have a face.” Rachel put the cap on the highlighter. “You’re alive. That was my whole question. You can answer it in person, that’s fine.”" },
     { t: 'p', text: "“Sorry. I saw it. I was asleep and then I was— sorry.” Courtney dropped the sandals by the closet and got up on her bed with her back against the wall and her knees up, and pulled the dress down over them like a tent. She was smiling. She could feel it. She had been smiling on and off since Jordan Avenue and she saw no reason to stop for Rachel." },
-    { t: 'p', text: "She told it. It was a good story and most of it was happy, so she told it that way. There was the boy from the pong table, the tall one, the Lambda Nu. There was what the Beta Omicron had said about that girl, which was gross, and how he had gone right round the table and got in the guy’s face, about her and then about his friend, and never laid a hand on him. “He just stood there. With his hands down. It was the most— I’ve never seen anybody do that.” There was the kitchen, and the refrigerator, and how she had asked." },
+    { t: 'p', text: "She told it. It was a good story and most of it was happy, so she told it that way. There was the boy from the pong table, the tall one, the Lambda Nu. There was what the Beta Omicron had said, which was gross, and how he had gone right round the table and got in the guy’s face, about his friend, and never laid a hand on him. “He just stood there. With his hands down. It was the most— I’ve never seen anybody do that.” There was the kitchen, and the refrigerator, and how she had asked." },
     { t: 'p', text: "“*You* asked,” Rachel said." },
     { t: 'p', text: "“I asked. Out loud. I said, I’m asking, I never ask.” She put her chin on her knees. “And he was nice, Rach. He was shaking. Like, actually shaking, after. My necklace got caught in my hair and he got it out and it took him forever because he wouldn’t pull. He was, like, careful. The whole time.”" },
     { t: 'p', text: "Rachel ate a spoonful of cereal. She was a slow eater when she was listening." },
@@ -28,7 +28,7 @@ PART('annex', {
     { t: 'if', cond: "f.s6CourtneyMorning === 'library'", then: [
       { t: 'p', text: "“He wasn’t there,” she said. “Like, he was somewhere. In the house. His shoes were there.”" }
     ], else: [
-      { t: 'p', text: "“He was on the porch,” she said. “Like he’d been out there a while. He said hi.”" }
+      { t: 'p', text: "“He was on the porch,” she said. “Like he’d been out there a while. He said I didn’t wake anybody.”" }
     ] },
     { t: 'p', text: "“Did he leave a note?”" },
     { t: 'p', text: "“No.”" },

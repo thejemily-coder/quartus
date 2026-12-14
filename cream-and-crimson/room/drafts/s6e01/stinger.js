@@ -5,7 +5,7 @@
 // He types *I will.* (capital) and deletes it; nothing is sent. The lamp: a bare bulb on Sat Aug 28, a linen shade tonight; off at midnight.
 // NEVER: a text to or from Caroline; a reply sent; a smile; a summing-up line.
 PART('stinger', {
-  title: "Noted",
+  title: "The Lamp",
   location: "Bloomington · the Lambda Nu front steps, North Jordan",
   time: 'Fri Sep 3, 2010 · 11:58 PM',
   pov: 'wes',
@@ -21,7 +21,7 @@ PART('stinger', {
     { t: 'if', cond: "f.s6e1Habit === 'more'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
         { from: 'hannah', text: "noted. be kind to yourself, carmel. or at least to her.", time: 'Fri 11:58 PM' },
-        { from: 'hannah', text: "she usually is. that’s the trouble.", time: 'Fri 11:58 PM' }
+        { from: 'hannah', text: "they usually are. that’s the trouble.", time: 'Fri 11:58 PM' }
       ] }
     ], else: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
@@ -29,12 +29,12 @@ PART('stinger', {
       ] }
     ] },
     { t: 'if', cond: "(s['hannah.bond'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'hannah.bond': 1 } } } ] },
-    { t: 'p', text: "She meant the Pi Theta. She had had his report at five past nine that morning, from the back row of an accounting lecture, and she had answered it when her own Friday was finished, in order, as she answered everything. She did not know that there was anything else tonight for a man to be kind about." },
+    { t: 'p', text: "She meant the Pi Theta. She had had his report at eleven past nine that morning, from the back row of an accounting section, and she had answered it when her own Friday was finished, in order, as she answered everything." },
     { t: 'p', text: "He typed two words." },
     { t: 'beat', text: "*I will.*" },
     { t: 'p', text: "It had a capital on it. He did not send capitals. He looked at what he had written, and at the word in hers that it was answering. *Her.* He did not know which." },
     { t: 'p', text: "He took it out a letter at a time, the period first, until the box was empty. He sent nothing. The screen dimmed and went dark in his hand. Hannah would get no answer tonight, and would take it that he had read her. She had never asked more of him than that." },
-    { t: 'p', text: "Up Jordan, on the second floor of the Kappa Rho house, at the front, a window was lit. On Saturday it had been a bare bulb, white and hard, throwing the shadow of a box. It was not that now. The light was warm, the color of oatmeal, and it was held. It stopped at the edges of the blind and did not go hunting round the room. It was a lamp with a linen shade on it." },
+    { t: 'p', text: "Up Jordan, on the second floor of the Kappa Rho house, at the front, a window was lit. Last Saturday it had been a bare bulb, white and hard, throwing the shadow of a box. It was not that now. The light was warm, the color of oatmeal, and it was held. It stopped at the edges of the blind and did not go hunting round the room. It was a lamp with a linen shade on it." },
     { t: 'p', text: "He watched it for as long as it was on. It went off at midnight exactly." },
     { t: 'card', kind: 'act', text: "END OF EPISODE ONE." },
     { t: 'card', kind: 'act', text: "Next: “Careful.”" },

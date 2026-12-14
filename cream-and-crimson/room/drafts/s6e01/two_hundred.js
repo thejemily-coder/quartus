@@ -50,14 +50,14 @@ PART('two_hundred', {
     { t: 'p', text: "“You know what it was?” he said. “The hard ones. Everybody thinks it’s the parties. Like I’m gonna walk into a basement and fall in a cup. It’s not the parties. At a party you’ve got something to do. You’ve got a Coke and a wall and you watch people be stupid, it’s a whole job.” He turned the coffee cup a quarter turn on the table. “It was Tuesdays. Four o’clock on a Tuesday, nothing on, class is over, nobody’s home, the light’s all flat. That’s when it gets you. Nothing’s wrong. That’s what’s wrong.”" },
     { t: 'p', text: "He held up the coffee, a little, in the flat light of four o’clock on a Tuesday, in an empty kitchen." },
     { t: 'p', text: "“Like this one,” he said, and drank, and that was the whole speech." },
-    { t: 'p', text: "Wes did not say anything to that, because there was nothing to say to it that would not have been worse than nothing. He had had most of the numbers. He had had them at a quarter past five in the morning in a Carmel driveway, and on a slab in Noblesville with his gloves off, and through a bedroom wall last week, and on Saturday by hand, on a porch, from a man who had overslept and was sorry about it. He had had a hundred, which Sully had said were round. He had never had a Tuesday at four. Nobody had. That was the point of a Tuesday at four: there was no one in the kitchen. He drank his coffee, and looked at the magnet, which was crooked, and did not straighten it." },
+    { t: 'p', text: "Wes did not say anything to that. He drank his coffee, and looked at the magnet, which was crooked, and did not straighten it." },
     { t: 'p', text: "His phone buzzed on the table. It was the same flip phone he had had at Briscoe, the silver paint worn off the hinge, and he had to open it to read anything. He opened it. Wes could see the little screen from across the table, the way you can always see somebody else’s screen." },
     { t: 'phone', app: 'sms', owner: 'sully', thread: 'C. WHITLOCK', items: [
       { from: 'C. WHITLOCK', text: "200.", time: '3:41 PM' }
     ] },
     { t: 'p', text: "Sully read it. Then he read it again, as though there might be more of it lower down." },
     { t: 'p', text: "“She put a period on it,” he said." },
-    { t: 'p', text: "He did not ask how she knew. Wes did not tell him. Sully began to type with his thumb on the number pad, three presses a letter, slowly, the tip of his tongue showing, and Wes watched it come up on the little screen letter by letter, *thanks desk*, and watched Sully look at it, and go back, and take out *desk*, one press at a time, and put *you.* in its place." },
+    { t: 'p', text: "He did not ask how she knew. Wes had given her the date on Sunday, on the lawn, and did not say so. Sully began to type with his thumb on the number pad, three presses a letter, slowly, the tip of his tongue showing, and Wes watched it come up on the little screen letter by letter, *thanks desk*, and watched Sully look at it, and go back, and take out *desk*, one press at a time, and put *you.* in its place." },
     { t: 'phone', app: 'sms', owner: 'sully', thread: 'C. WHITLOCK', items: [
       { from: 'sully', text: "thank you.", time: '3:43 PM' }
     ] },

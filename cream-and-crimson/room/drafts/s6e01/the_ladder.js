@@ -27,7 +27,7 @@ PART('the_ladder', {
     { t: 'p', text: "“I look like a man who’s been on a boat. Say hi to Kincaid.”" },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
-    { t: 'p', text: "It was pleasant, and it was a half-step off, and it was perfect. Nineteen hours ago she had crossed this street in front of eleven men without once looking at the cars. Now she stood in front of one man on a walk and gave Wes the voice she kept for a third person on a blanket. Her face had nothing in it that Reid could have used, and nothing in it that Wes could have used either. She went back to her sunglasses." },
+    { t: 'p', text: "It was pleasant, and it was a half-step off, and it was perfect. Nineteen hours ago she had crossed this street in front of eleven men without once looking at the cars. Now she stood in front of one man on a walk and gave Wes the voice she kept for company. Her face had nothing in it that Reid could have used, and nothing in it that Wes could have used either. She went back to her sunglasses." },
     { t: 'p', text: "“Okay,” said Reid, and clapped his hands once. “Ladder.”" },
     { t: 'p', text: "The ladder was for a gutter over the side door, which had come away from its brackets in a June storm and hung there all summer like a bad tooth, and for a shutter on the second floor that banged. The house could be lived in. It could not host. The shutter was over the porch roof. You got to the porch roof from the upstairs hall window. Reid had a plan, and the plan went through the house." },
     { t: 'p', text: "“You can’t just put it against the wall?”" },
@@ -71,7 +71,7 @@ PART('the_ladder', {
     { t: 'p', text: "“I’ll tell Teo.”" },
     { t: 'p', text: "“Tell Teo I said he’s a genius.” He turned to Caroline. “You’ve got your newspaper thing.”" },
     { t: 'p', text: "“I have my newspaper thing,” said Caroline. “The budget meeting is at seven. It is a meeting about what the paper will say before anybody has said it. It is my favorite sort.”" },
-    { t: 'p', text: "Reid laughed and put his arm round her, and she let it stay there exactly as long as was usual. Jimmy had gone back inside for his paperback. Wes said he would see them later, and Reid said, “Later, pal,” and meant it, and Caroline said nothing at all, because there was nothing in the Friday edition that needed to be said to Kincaid." },
+    { t: 'p', text: "Reid laughed and put his arm round her, and she let it stay there exactly as long as was usual. Jimmy had gone back inside for his paperback. Wes said he would see them later, and Reid said, “Later, pal,” and meant it, and Caroline said nothing at all, because there was nothing she could say to Kincaid with a Halloran’s arm round her." },
     { t: 'p', text: "He walked back up Jordan alone. Halfway to his own walk he looked at his hands. There were gray lines across both palms where the rungs had been, the color of aluminum, and he could smell it on them, a flat, cold, metal smell, like a coin held too long. He did not look back at the Zeta walk. He looked at his hands the whole way, and then he went in and washed them." }
   ],
   next: 'back_to_friday'

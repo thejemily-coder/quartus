@@ -14,7 +14,7 @@ PART('thats_my_boy', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "He had a tray with a tuna sandwich on it, and he was not eating it. He had been not eating it for six minutes. The Union was full and loud, and the light came in at the tall windows in long bars with dust going round in them, and he had slept for ninety minutes, and everything had a slight halo, as if it had been cut out and pasted onto the room." },
+    { t: 'p', text: "He had a tray with a tuna sandwich on it, and he was not eating it. He had been not eating it for six minutes. The Union was full and loud, and the light came in at the tall windows in long bars with dust going round in them, and everything had a slight halo, as if it had been cut out and pasted onto the room." },
     { t: 'p', text: "Caroline came across the room at half past twelve exactly, in a gray skirt and the white shirt, with the paper under her arm. She did not hurry and she did not slow. She put the paper on the table and sat down across from him." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
@@ -25,7 +25,6 @@ PART('thats_my_boy', {
     { t: 'p', text: "“It has been a mistake since the Eisenhower administration. They keep it on for the alumni.” She turned a page. “You look as though you have been awake.”" },
     { t: 'p', text: "“I have.”" },
     { t: 'p', text: "She turned another page. That was all. Ninety seconds, and he could not say it, and she did not ask it, and under the table nothing touched anything. On Wednesday the side of her shoe had rested against the side of his for as long as it took her to stand. Today her feet were crossed at the ankle under her own chair, and his were under his, and there was a yard of linoleum between them that he could have drawn on a map." },
-    { t: 'p', text: "He had told the truth about last night to one person, in a text, under a desk, at five past nine. It had not been the person across the table." },
     { t: 'p', text: "Then Reid came in." },
     { t: 'p', text: "He came across the room from the north doors with both arms already out, in a faded Loyola T-shirt and flip-flops, delighted. He had the day off. He had decided that he had the day off, which in Reid’s experience was how days off were made. People looked up from their trays as he went past, and he said hey to three of them by name." },
     { t: 'p', text: "“Brother K. Stand up. Stand up, I’m serious.”" },

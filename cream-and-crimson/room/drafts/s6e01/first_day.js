@@ -34,7 +34,7 @@ PART('first_day', {
     { t: 'p', text: "He did not text anybody about it. There was nobody on his phone he could have told who would not have heard the whole of the other thing under it, and the other thing was not for a Monday. He wrote the date in the margin, small, and went to lunch." },
     { t: 'p', text: "Kirkwood at noon on the first day was a river going both ways. The whole of the university had come out of its buildings at once in new shoes and was trying to get a sandwich, and the sidewalk in front of the bookstore was a slow, enormous negotiation conducted mostly with shoulders." },
     { t: 'p', text: "Whitney Blanton was coming the other way with two Kappa Rhos, in white, with her sunglasses up in her hair. She saw him at about twenty feet. She looked at him the way you look at a boy you were once introduced to at somebody’s formal, which was exactly how much she had decided to know him on Kirkwood, at noon, in front of witnesses. She nodded. It was a pleasant nod, with nothing in it." },
-    { t: 'p', text: "He nodded back, with nothing in his either. She went on past him into the river, saying something to the girl beside her about a shoe, and did not look back, and he thought, with an admiration he could not have told anyone about, that he had never in his life seen anybody do a thing so discreetly." },
+    { t: 'p', text: "He nodded back, with nothing in his either. She went on past him into the river, saying something to the girl beside her about a shoe, and did not look back, and he thought that he had never in his life seen anybody do a thing so quietly." },
     { t: 'card', kind: 'time', text: "2:30 PM · the Wells Library, fourth floor" },
     { t: 'p', text: "The seminar room on the fourth floor had a long table and west windows and, at half past two on the first day of classes, nobody in it but Lincoln Zhou, who was early for a thing that was tomorrow." },
     { t: 'p', text: "He was in his short sleeves and his necktie, sitting at the head of the table with his thermos at his right hand and three pencils laid out beside it in order of length, though they were all the same length. He looked at his watch, on the outside of his wrist, and then at Wes, as at a figure arriving in a column he had already totaled." },
@@ -112,7 +112,7 @@ PART('first_day', {
         ] }
     ] },
     { t: 'if', cond: "(s['dani.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'dani.bond': 1 } } } ] },
-    { t: 'p', text: "It was not a truce and it was not a fight. It was Dani at a desk in August, which was a weather he had been out in before, and he found that he had missed it. He went back out through the parents and the carts into the heat, with nothing in his hands now, and the card in his notebook against his back, and the equation in the margin with its shoes on." }
+    { t: 'p', text: "It was not a truce and it was not a fight. It was Dani at a desk in August, which was a weather he had been out in before, and he found that he had missed it. He went back out through the parents and the carts into the heat, with nothing in his hands now, and the card in his notebook against his back, and the equation in the margin." }
   ],
   next: 'counsel'
 })

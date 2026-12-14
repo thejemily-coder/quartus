@@ -29,7 +29,7 @@ PART('the_true_part', {
     { t: 'p', text: "He had three or four things to say, and every one of them was the wrong length. He had been loud enough for one night. He looked at the lights across the street and waited, and found that he did not know what he was waiting to be told." },
     { t: 'p', text: "She did not look at him. She put her hand on his forearm, where it lay along the rail. She put it on the far side, below the level of the rail, where the door behind them could not have seen it if the door had been full of people. Her palm was cool. She left it there." },
     { t: 'p', text: "“I liked the true part,” she said." },
-    { t: 'p', text: "She said it quietly, to the street. It was not her dinner-table voice or the one she used in the Union. It was a good deal smaller than either. He had heard it before only on a telephone." },
+    { t: 'p', text: "She said it quietly, to the street. It was not her dinner-table voice or the one she used in the Union. It was a good deal smaller than either." },
     { t: 'choice', id: 's6e01c8_truepart', style: 'dialogue', prompt: "“I liked the true part.”", options: [
       { tag: 'Ask', text: "“Which part was that.”",
         fx: { flag: { s6TruePart: 'which' }, log: "Thu Sep 2, the porch rail. She said she liked the true part. I asked her which part that was." },
@@ -37,7 +37,7 @@ PART('the_true_part', {
           { t: 'p', text: "“Which part was that.”" },
           { t: 'p', text: "He knew which. He wanted it from her, in words, with his name near it. That was the beer. It was also not the beer." },
           { t: 'p', text: "“Wes,” she said." },
-          { t: 'p', text: "That was all. It was his name, said low, and it was a reprimand, the kind you give a man who has asked you to read him a headline he is holding. It was also the answer. He understood, a second late, that she had given him both in one syllable and did not mean to give him another. Her hand stayed on his arm a second longer than it needed to. Then she took it back." }
+          { t: 'p', text: "That was all. Her hand stayed on his arm a second longer than it needed to. Then she took it back." }
         ] },
       { tag: 'Okay', text: "“Okay.”",
         fx: { flag: { s6TruePart: 'okay' }, log: "Thu Sep 2, the porch rail. She said she liked the true part. I said okay." },

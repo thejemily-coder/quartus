@@ -46,7 +46,7 @@ PART('back_to_friday', {
     { t: 'p', text: "The ball game did something on the television, and someone in the room with him said a word about it that Kaylee was not supposed to hear. Tack let that go too." },
     { t: 'p', text: "“Then you got work, Catcher.”" },
     { t: 'p', text: "“I know.”" },
-    { t: 'p', text: "“I know you know. I’m sayin’ it so it’s been said.” A chair scraped. “I got a shift. Sunday.”" },
+    { t: 'p', text: "“I know you know.” A chair scraped. “I got a shift. Tonight.”" },
     { t: 'p', text: "He was gone. Wes sat with the phone on his knee. He had not told Tack why it mattered that she had crossed a street, and Tack had not asked, and it had mattered to Tack anyway, on its face, the way a man’s face had mattered to him behind a plate for eighteen innings at a time." },
     { t: 'if', cond: "(s['tack.bond'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'tack.bond': 1 } } } ] },
     { t: 'p', text: "There was a text under the call log that he had seen at twenty to three and left. It was still there." },
@@ -90,7 +90,7 @@ PART('back_to_friday', {
       { tag: 'Both', text: "Load it for two and hold it.",
         fx: { flag: { s6e1Plate: 'both' }, log: "Sun Aug 29. At the cookout I loaded one plate for two and held it." },
         blocks: [
-          { t: 'p', text: "He took it back from her and went down the table and loaded it for two, and came back and held it between them. She ate from it without comment, and so did he, and from ten feet away it looked like exactly what it was." }
+          { t: 'p', text: "He took it back from her and went down the table and loaded it for two, and came back and gave it to her, and they ate from it between them without comment, and from ten feet away it looked like exactly what it was." }
         ] }
     ] },
     { t: 'p', text: "Simone came over with Isaiah, and Caroline let go of his arm only long enough to shake hands. Simone had heard about her for a year, from Isaiah, in the four words Isaiah used for things he was not going to explain: *Kincaid’s on the phone.* She looked at Caroline now for exactly as long as she wanted to, which was a while." },
@@ -121,15 +121,14 @@ PART('back_to_friday', {
           { t: 'if', cond: "(s['reid.radar'] || 0) < 15", then: [ { t: 'set', fx: { stat: { 'reid.radar': 1 } } } ] }
         ] }
     ] },
-    { t: 'p', text: "It was Friday." },
     { t: 'p', text: "Reid’s arm went round her waist and she let it. He kissed her hair. “Care, you met these animals?” She had met them; she said so, pleasantly, as if she had met them once at a wedding. She was gracious. She was a little bored. She asked Darius where he was from and listened to the answer with the attention you give a stranger on a train. She stood so that Reid was between her and Wes, and it did not look arranged, because she did not arrange things so that they looked it." },
     { t: 'p', text: "“Kincaid, is there anything to drink that is not beer?” And a minute later, to the air in his direction: “Kincaid knows. Ask Kincaid.”" },
     { t: 'p', text: "Twice in a minute. A quarter of an hour ago she had told him the budget meeting with the parts left out that she would tell him later. It was very well done. He had watched her do it in a park in Chicago, on a blanket, and he had thought then that he would get used to it, and he found that he had not, and that he was going to have to." },
-    { t: 'p', text: "Rhett Strand arrived at his shoulder with a beer. He did not hand it to him. He stood beside him and looked where Wes was looking, at the far side of the lawn, where Reid was showing Darius how to hold a bottle by the neck." },
+    { t: 'p', text: "Rhett Strand arrived at his shoulder with a beer. He did not hand it to him. He stood beside him and looked where Wes was looking, at the far side of the lawn, where Reid was showing Darius how to turn a burger without losing it through the grate." },
     { t: 'p', text: "“And she’s back to Friday,” said Rhett, low." },
     { t: 'p', text: "He did not smile. He drank." },
     { t: 'p', text: "“Don’t,” said Wes." },
-    { t: 'p', text: "“Strand isn’t, darling.” Rhett watched Caroline laugh at something Reid had said; it was a good laugh, and it was the wrong one. “Strand is admiring the equipment.”" },
+    { t: 'p', text: "“Strand isn’t, darling.” Rhett watched Caroline laugh at something Reid had said; it was a good laugh, and it was the wrong one. “Strand is admiring the technique.”" },
     { t: 'p', text: "By nine the song was long over and Naveen had lost control of his window to a sophomore with an iPod. The smoke had thinned. The two chairs stood empty on the grass where Drew had put them, and nobody sat in them, and nobody moved them either. Reid had Darius by the elbow and was telling him about the first night he ever met Kincaid, a freshman at a party in a borrowed shirt who shook his hand and called him sir, and Darius said, “Yes sir,” in the right places, and Reid said, “He calls me sir. Kincaid, he calls me *sir.* It’s you all over again. I love this guy.”" },
     { t: 'p', text: "Caroline was across the lawn from him, past the last of the grill smoke, not looking at him. She stood next to Reid and listened to the story about the freshman as if it were about somebody she had never met. She still had the paper plate in her hand. It was his plate. She had not put it down." }
   ],

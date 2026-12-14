@@ -45,17 +45,19 @@ PART('no_totally', {
           { t: 'p', text: "“Yeah,” he said." },
           { t: 'p', text: "“Yeah?” She smiled with her whole face. It was the sunburn that did it. “Okay. Good. I had a second speech and it was worse.” She took his hand herself, since it was not doing anything, and picked her phone up off the counter with the other." }
         ] },
-      { tag: 'Joke', text: "“It’s the third floor. It’s a climb.”",
-        fx: { flag: { s6e1Stairs: 'climb' }, log: "Fri Sep 3, the kitchen, late. A Pi Theta named Courtney asked if I wanted to go upstairs. I told her it was a climb." },
+      { tag: 'Joke', text: "“Yeah. It’s the third floor. It’s a climb.”",
+        fx: { flag: { s6e1Stairs: 'climb' }, log: "Fri Sep 3, the kitchen, late. A Pi Theta named Courtney asked if I wanted to go upstairs. I said yeah, and told her it was a climb." },
         blocks: [
-          { t: 'p', text: "“It’s the third floor,” he said. “It’s a climb.”" },
-          { t: 'p', text: "“I’ve got legs,” Courtney said. She looked down at them, as if to check, and back up, and went pink under the sunburn and did not take it back. She took his hand, since it was not doing anything, and picked her phone up off the counter with the other." }
+          { t: 'p', text: "“Yeah,” he said. “It’s the third floor. It’s a climb.”" },
+          { t: 'p', text: "“I’ve got legs,” Courtney said. She looked down at them, as if to check, and back up, and went pink under the sunburn and did not take it back. She took his hand and picked her phone up off the counter with the other." }
         ] },
       { tag: 'Her hand', text: "Take the hand she is holding out.",
-        fx: { flag: { s6e1Stairs: 'hand' }, log: "Fri Sep 3, the kitchen, late. A Pi Theta named Courtney asked if I wanted to go upstairs. I took her hand." },
+        fx: { flag: { s6e1Stairs: 'hand' }, log: "Fri Sep 3, the kitchen, late. A Pi Theta named Courtney asked if I wanted to go upstairs. I took her hand and said yes." },
         blocks: [
           { t: 'p', text: "He took the hand. It was warm, and a good deal smaller than his, and it closed at once." },
-          { t: 'p', text: "“Okay,” Courtney said. She smiled with her whole face. “That’s a yes. I’m taking that as a yes, I’m not going to make you say it.” She picked her phone up off the counter with her free hand." }
+          { t: 'p', text: "“Okay,” Courtney said. “Say it anyway. Not for me. I just like it better out loud.”" },
+          { t: 'p', text: "“Yes,” he said, and it was plain, and it was his." },
+          { t: 'p', text: "She smiled with her whole face. She picked her phone up off the counter with her free hand." }
         ] }
     ] },
     { t: 'p', text: "They went up past half of what was left of the function. Drew Lindquist was in the front hall with the pizza box under his arm, and he looked at his Sharpie as they went by as if it had begun to leak. Two sophomores on the stairs moved their knees. On the first landing a Kappa Rho junior named Meghan Doyle, who was there as somebody’s guest, stood against the wall with a red cup. She watched them come up, and pass her, and go on, and she turned her whole head to do it." },
@@ -63,10 +65,10 @@ PART('no_totally', {
     { t: 'if', cond: "(s['wes.exposure'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'wes.exposure': 1 } } } ] },
     // b6: Nora's print, one neutral clause on the way in (real save: s5NoraPrint 'wall'). On 'box' it is under the bed in its box and is not mentioned.
     { t: 'if', cond: "f.s5NoraPrint === 'wall'", then: [
-      { t: 'p', text: "His room was the front one on the third floor. There was a desk with his sister’s photograph pinned over it, and a nightstand, and a bed a little wider than a twin under the front window, with a box fan going in the sash. The streetlamp was light enough. He took the Hamilton off and laid it on the desk, face down." }
+      { t: 'p', text: "His room was the front one on the third floor. There was a desk, and a nightstand, and a bed a little wider than a twin under the front window, with a box fan going in the sash. The streetlamp was light enough. He took the Hamilton off and laid it on the desk, face down." }
     ], else: [
       { t: 'if', cond: "f.s5NoraPrint === 'ask'", then: [
-        { t: 'p', text: "His room was the front one on the third floor. There was a desk with his sister’s photograph propped at the back of it, and a nightstand, and a bed a little wider than a twin under the front window, with a box fan going in the sash. The streetlamp was light enough. He took the Hamilton off and laid it on the desk, face down." }
+        { t: 'p', text: "His room was the front one on the third floor. There was a desk, and a nightstand, and a bed a little wider than a twin under the front window, with a box fan going in the sash. The streetlamp was light enough. He took the Hamilton off and laid it on the desk, face down." }
       ], else: [
         { t: 'p', text: "His room was the front one on the third floor. There was a desk, and a nightstand, and a bed a little wider than a twin under the front window, with a box fan going in the sash. The streetlamp was light enough. He took the Hamilton off and laid it on the desk, face down." }
       ] }
@@ -100,7 +102,7 @@ PART('no_totally', {
     { t: 'p', text: "He was shaking. He could feel it under her hand, a small steady tremor in the breastbone that he could not stop. She had felt it and decided what it was. He let her have it." },
     { t: 'p', text: "“I’m okay,” he said." },
     { t: 'p', text: "“I know. You’re really sweet. You were so careful. I don’t know if people tell you that.” She pulled the sheet up over both of them and talked for a while at the ceiling. There was a place on Sixth called the Runcible Spoon, in an old house, that did pancakes the size of the plate. “There’s a bathtub in the bathroom with goldfish in it. Like, living there. Nobody ever takes me to breakfast. I’m not hinting. I’m literally just talking.” She turned her head on his pillow and looked at him, clear-eyed, smiling. “No, totally, I’m just talking.”" },
-    { t: 'p', text: "“I’ve heard about the fish,” he said." },
+    { t: 'p', text: "“In a bathtub,” he said." },
     { t: 'p', text: "She went to sleep quickly, the way a person does who has had a good night. She turned over and fitted her back against his chest, and reached behind her for his arm, and put it over her where she wanted it, and was gone inside a minute. Her hair smelled of the stadium and of somebody’s shampoo. On the desk the purple phone lit and buzzed once against the wood. *RACHEL: u alive??* Then it went dark." },
     { t: 'p', text: "He lay awake with his arm where she had put it." },
     { t: 'p', text: "The window was over the bed and it faced up Jordan. From the pillow, past the edge of the fan, he could see the row going north under its lamps, and at the end of it, two hundred yards off, the dark front of a house. He did not look at that for long. He looked at the ceiling instead." },

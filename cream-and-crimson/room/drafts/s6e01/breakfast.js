@@ -22,7 +22,12 @@ PART('breakfast', {
     { t: 'p', text: "“Okay, so,” said Meghan, to the table." },
     { t: 'p', text: "She told it well. She told it in order. The beer pong in the back. The Beta Omicron kid from Evansville, who was a friend of her date’s and kind of a lot. What the kid had said, which Meghan gave at full volume, because it was the whole point and the point should be heard: “*Whitlock brought the backup boyfriend. Where’s the starter?*”" },
     { t: 'p', text: "Two girls at the next table turned round. Meghan acknowledged them with her fork." },
-    { t: 'p', text: "“And Kincaid just *goes off.* Like, I have never seen him say five words, and he’s in this kid’s face, like this close, and everybody’s just—” She made a face of a crowd going still. “And then he’s like—”" },
+    { t: 'if', cond: "f.s6Defense === 'again'", then: [
+      { t: 'p', text: "“And Kincaid goes, ‘*Say it again. Say it to me.*’ And nobody said it again. Nobody.” Down the table Caroline’s pencil stopped on page five, and went on." }
+    ], else: [
+      { t: 'p', text: "“And Kincaid goes, ‘*Say her name right.*’ Like he was correcting a roll call.” Down the table Caroline’s pencil stopped on page five, and went on." }
+    ] },
+    { t: 'p', text: "“And he just *goes off.* Like, I have never seen him say five words, and he’s in this kid’s face, like this close, and everybody’s just—” She made a face of a crowd going still. “And then he’s like—”" },
     { t: 'if', cond: "f.s6TwistName === 'first'", then: [
       { t: 'p', text: "She put her hand flat on the cloth. “‘*Reid is my friend.*’ Just like that. Just Reid. Like you’d say it about your brother.”" }
     ] },

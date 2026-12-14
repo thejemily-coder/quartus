@@ -31,7 +31,7 @@ PART('the_table', {
     { t: 'p', text: "“We’re making an appearance,” Kasia said. “Two Kappa Rhos. It’s diplomatic. Reid’s at Zeta with the guys.” She gave him that last part evenly, as a fact about the evening, the way you tell a man which way the wind is before he lights something." },
     { t: 'p', text: "“Kincaid,” Caroline said." },
     { t: 'p', text: "“Whitlock. You’re at a function.”" },
-    { t: 'p', text: "“I was brought. Kasia has assured me that it is anthropology.” She looked at the cup in his hand. “I am told there was a football game, and that we won it. I should like that confirmed by somebody who was present.”" },
+    { t: 'p', text: "“I was brought. The page closed early. The county board adjourned in eleven minutes, which I intend to print as a record. Kasia has assured me that it is anthropology.” She looked at the cup in his hand. “I am told there was a football game, and that we won it. I should like that confirmed by somebody who was present.”" },
     { t: 'p', text: "“Fifty-one to seventeen.”" },
     { t: 'p', text: "“Against whom?”" },
     { t: 'p', text: "“Towson.”" },
@@ -96,7 +96,7 @@ PART('the_table', {
           { t: 'p', text: "Bennett Shaw put both hands up, level with his shoulders. He was grinning less. “Dude, it’s a joke.”" },
           { t: 'p', text: "“Then it’ll be funny twice.”" },
           { t: 'p', text: "It was not said twice. Bennett looked at one friend and then the other, and neither of them had anything for him." },
-          { t: 'p', text: "“You don’t get to talk about *Caroline.*” It came up louder. He heard it come back off the garage. “You don’t know one thing about her. Not one. She’s worth ten of anybody on this patio, and that’s me, and that’s you first, and you’ve got her in a joke you heard off somebody else—”" }
+          { t: 'p', text: "“You don’t get to talk about *Caroline.*” It came up louder, loud enough to reach the fence. “You don’t know one thing about her. Not one. She’s worth ten of anybody on this patio, and that’s me, and that’s you first, and you’ve got her in a joke you heard off somebody else—”" }
         ] }
     ] },
     { t: 'p', text: "He had said her name. He had not said Whitlock. He had said the one he used on the telephone at midnight, and he had said it with his whole chest in front of forty people. The song had ended in the kitchen and nobody had started another. The patio was quiet enough that he could hear the bulbs." },
@@ -121,18 +121,17 @@ PART('the_table', {
           { t: 'p', text: "“Halloran’s my friend.” He said it over Sully’s cap, straight into the visor, and it was every bit as loud. “You want to say that about him, about any of us, you say it somewhere I’m not.”" }
         ] }
     ] },
-    { t: 'p', text: "It was the same voice. Anybody would have sworn to that. But the first half had come up out of him before he knew it was coming, and the second half he had built, a board at a time, at speed. He could hear the difference himself, and he did not see how forty people could miss it." },
-    { t: 'p', text: "They missed it. He watched it work. The patio let its breath go all at once, and the faces rearranged themselves into something they knew: *oh. It’s about his boy.* A man could go round a table for his friend. They had all seen that in a movie. A Beta Omicron near the fence said, “Respect,” and meant it." },
+    { t: 'p', text: "It was the same voice. Anybody would have sworn to that. But the first half had come up out of him before he knew it was coming, and the second half he had built, a board at a time, at speed." },
+    { t: 'p', text: "The patio let its breath go all at once, and the faces rearranged themselves into something they knew: *oh. It’s about his boy.* A man could go round a table for his friend. A Beta Omicron near the fence said, “Respect,” and meant it." },
     { t: 'p', text: "“Friend.” Rhett had Bennett Shaw by the elbow. He held it as a host does, lightly and with pleasure. “You’re going to love the front lawn. Strand insists. It has been mown.” He took in the two others with a look. “All three of you are going to love it. This way. Mind the step.”" },
     { t: 'p', text: "“It was a joke, man,” Bennett said, to Wes, over his shoulder. He did not sound hurt. He sounded like a man who would be telling it differently by Saturday. Rhett walked them through the kitchen with a hand on the small of nobody’s back, and the screen door shut behind them." },
     { t: 'p', text: "Drew drew a line through a name on the pizza box and capped the Sharpie." },
-    { t: 'p', text: "Sully still had the hand on his chest. Over the blue cap Wes saw the edge of the patio. Kasia had not raised the camera. She had watched all of it, the first half and the second, and she was not looking at him now. Her eyes had gone to Caroline at the turn, at the exact place where the one thing became the other, and they were still there. She had the look of a girl who has been handed something and is going to put it away until she knows what it is." },
-    { t: 'p', text: "By the cooler Bernie Travers turned her can a quarter turn on the lid." },
-    { t: 'p', text: "“Huh,” she said, to nobody." },
+    { t: 'p', text: "Sully still had the hand on his chest. Over the blue cap Wes saw the edge of the patio. Kasia had not raised the camera. She had watched all of it, the first half and the second, and she was not looking at him now. Her eyes had gone to Caroline at the turn, at the exact place where the one thing became the other, and they were still there." },
+    { t: 'p', text: "By the cooler Bernie Travers said, “Huh,” to nobody." },
     { t: 'set', fx: { flag: { s6KasiaWatched: true, s6BernieHuh: true } } },
     { t: 'p', text: "At the kitchen door a Pi Theta in a yellow dress was standing with her hand over her mouth. She had seen a boy go round a table for a girl’s name and then for his friend’s." },
     { t: 'p', text: "Caroline had not moved from the table. She stood where his arm had left her, in the navy dress, with the four cups still in front of her. He could not see anything in her face from there, and he would not have got much more from a foot away. She reached out and picked the ball up off the plywood. She did not throw it. She held it in her closed hand, down at her side." },
-    { t: 'p', text: "In the kitchen somebody found the next song. It was the Taio Cruz one that had been on every radio since June, and it came through the window as if nothing had happened. On most of the patio, by then, nothing had." },
+    { t: 'p', text: "In the kitchen somebody found the next song. It was the Taio Cruz one that had been on every radio for a month, and it came through the window as if nothing had happened. On most of the patio, by then, nothing had." },
     { t: 'p', text: "“Go get a water,” Sully said quietly. He took his hand back and looked at it, and then at the puddle he was standing in. “I mean it. A water.”" },
     { t: 'p', text: "Wes went to the cooler and got a beer." },
     { t: 'if', cond: "(s['wes.temper'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'wes.temper': 1 } } } ] },

@@ -85,7 +85,7 @@ PART('cold_open', {
         fx: { flag: { s6Crossing: 'nothing' }, log: "Sat Aug 28. She crossed Jordan to our front steps in front of the house. I let her speak first." },
         blocks: [
           { t: 'p', text: "He said nothing. He had talked to her on a hundred and thirty-eight nights, and he found that he wanted, this once, to hear what she would open with when nobody had fed her the line." },
-          { t: 'p', text: "She waited. She waited exactly long enough to learn whether it was a lapse or a decision, and she saw which it was." },
+          { t: 'p', text: "She waited, and he did not fill it, and she let him not." },
           { t: 'if', cond: "f.s5Final === 'still'", then: [
             { t: 'p', text: "“Good,” said Caroline. “Neither of us is going to do this properly. That is a relief.”" },
             { t: 'p', text: "Somebody behind him let his breath out through his nose. It was the first sound the porch had made since she left the far curb." }
