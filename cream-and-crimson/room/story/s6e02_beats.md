@@ -7,6 +7,23 @@ Sealed: this file, the season bible, leads §10, the mystery solution. Sean's na
 
 ---
 
+## REVISION NOTES (user answers S6E02-9 to -16 and the rush call; these SUPERSEDE the sheet below wherever they differ)
+
+- **REV S6E02-9 (Q1, answered: Labor Day weekend only).** Reid is at the lake Fri Sep 3 night to Sun Sep 5 night and lives in the Zeta house all fall (E1 erratum published: "The lake till Sunday night. Labor Day. Somebody hold the street for me."). Sc 2: her road report is "Reid is at the lake until tomorrow night." Sc 3 `her_own_room` MOVES to Sun Sep 5, 9:40-11:40 PM; new order: cold_open → careful → a_day_not_a_promise → her_own_room → the_tally (header `order` updated). The stay-over ask is Sunday night (steaks in a cooler; "The holiday is tomorrow."); she goes home to Kappa Rho; exterior only; radar flat. Sc 18: "You saw Sunday."; Thursday lunch, "married to that paper" and "Brother K is running a *program*." stand. Akron is Sat Sep 25 (SERIES_CANON), not Sep 18 as §9 and sc 18 note say. Discrepancy 2 is closed.
+- **REV S6E02-10 (Q2, answered: a).** Monday's kiss inside Wells, empty upper-stacks aisle, after she checks both ways (sc 7, as drafted).
+- **REV S6E02-11 (Q3, answered: b).** Sc 9: after "customary" she turns into an unnamed service drive beside a row of white university vans, about 5:20 PM, and gives ONE quick kiss (her fist under his tie knot; his book bag on his knees). Sc 11: Wes goes to Piper's with it still on him, honestly, briefly, in his interior ("Six hours ago..."); Piper notices nothing, asks nothing.
+- **REV S6E02-12 (Q4, answered: a).** Sc 14 as drafted: two long kisses, hands over clothes above the waist, his mouth at her throat once; SHE stops it.
+- **HARD RULE (CAROLINE NEVER ENDORSES THE COVER).** Sc 14: "Go and be seen at it." CUT; he mentions the party, she states one fact ("Half my house is dressing for it."), her last line is about the comma and the hour. Flag `s6BeSeen` RETIRED; the §10 plant "s6BeSeen (an instruction heard wrong)" is void. Sc 15: Wes devises the doorway entirely himself ("Nobody had sent him."): evidence = Reid settling at the Union on *Pi Theta* (E1, Sep 3) + the row's tally; "The sum was his."
+- **REV S6E02-13 (Q5, answered: a).** Sc 21 as drafted: Dani's short warning call, no details; the whole of it from a stranger at the dinner table.
+- **REV S6E02-14 (Q6, answered: no name; SUPERSEDES "he never says it was for Reid").** Sc 19: no "Kendra" ("She has a name, and you made her a story."). She first reads it as vanity; on every c11 option he tells her the truth: "It was for Reid." (Friday at the Union, the arm on her chair; today, "program"; Reid telephoned her at two with the word). She finds he is right and is angrier (exterior only: the hand on the gear lever; "it is the worst thing you have ever said to me"); she refuses it ("I did not ask you for it... you are not to put that girl to my account"; "I should rather he looked"). No promise asked or given. Natalie Weller named; ends in her angry kiss; "Get out of my car." New fixed flag `s6CoverSaid: true` (all three c11 options). The "letting her think it was vanity" lie is gone. Sc 18 carries the second sighting of Reid relaxing. Knock-on (DECISIONS): the Oct 6 Union beat is no longer her discovery.
+- **REV S6E02-15 (Q7, answered: calls as usual; NO PHONE RULE).** "And we don't talk about this on the phone." and every phone rule CUT; flag `s6NoPhone` RETIRED; "No telephone call between them in E2" is void. Calls: #139 Sat 11:05 PM (sc 2, Wes on the porch with Sully and Naveen: his half of the habit, telling her where he is), #140 Mon 11:35 PM (sc 7, her half: the Kappa Rho upstairs hall), #141 Fri 9:31 PM (sc 20, ordinary; nobody mentions Thursday). `calls.count` 138 → 141. Sc 13 "a hundred and forty nights". Sc 19 no call (the ending stays unresolved); the 11:20 PM semicolon text stands.
+- **REV S6E02-16 (Q8, answered: a).** Sc 20 as drafted: once, across Kirkwood, a small wave, nobody crosses.
+- **REV RUSH (DECISIONS: LAMBDA NU FALL RUSH IS MORE THAN OWEN AND LINCOLN).** Sc 10: Wes, a sophomore brother, on the other side of rush ("A year ago Wes had come up these same steps as one of them"); four freshman rushees named, checked against cast, rosters and the approved freshman one-off profiles: Jalen Mayfield (Indianapolis north side; the composite), Nate Brueggemann (Jasper; tacos, German sausage), Quentin Dunphy (Zionsville; the blazer; the house GPA), Keegan Wendt (Elkhart; writes Sully's line on his name tag). Header dossiers added. Owen and Lincoln stay the two that matter. Margo Hensley's pledge friend (E5; a Read freshman) is to be one of these four; the room picks which at E5. Darius Pryce is from Fort Wayne. Piper is 18 (ledger "18 1/2" in April 2010, no birthday); her age is not stated on the page.
+- **REV kiss inventory (§10.5 and Discrepancy 5 superseded).** K3 lot and K4 seat belt (Sat), K5 stacks (Mon), K6 service drive (Tue), K7-K8 rail bed (Wed), K9 Tenth corner (Thu, angry): seven kisses in five sittings.
+- **REV word counts.** Several parts run over their §6 caps after this pass (downstate most); the canon-path total is checked against the ~36k ceiling at validation.
+
+---
+
 ## DISCREPANCIES FOUND AND RULED (read first)
 
 1. **Title check: PASS.** `season6_shape_PUBLIC.md` row 2 is "Careful", Sep 4 - 10 ("A grocery-store parking lot, the IDS basement, a sorority dinner, a party on Third Street"); its one-liner is "A word that means more than it says, a deadline on a holiday, and a name said at a sorority dinner." The S6E01 end card reads `Next: “Careful.”`. Bible §7.2 says "Careful". No disagreement. The public list of places is honoured: the lot (sc 2), the basement (sc 6 by report, sc 19 lot), the dinner (sc 6), Third Street (sc 15).
@@ -862,51 +879,51 @@ No plant touches Sean's role. Sean is not named in E2.
 
 ## §13 QUESTIONS FOR THE USER
 
-Each is asked one at a time; the sheet is written on the ASSUMED option and names the scenes that change.
+Each is asked one at a time; the sheet is written on the ASSUMED option and names the scenes that change. ALL EIGHT ARE ANSWERED (DECISIONS S6E02-9 to -16); the drafts follow the answers (REVISION NOTES at the top).
 
-**Q1. Reid's weekend.** E1's page has Reid leaving for the lake and saying he is back for Akron in three weeks. Your S6E02-6 has Caroline declining to stay over at Zeta on Saturday the 4th and Reid at lunch on Thursday the 9th.
+**[ANSWERED: S6E02-9: Labor Day weekend only; stay-over ask Sunday night; see REVISION NOTES]** **Q1. Reid's weekend.** E1's page has Reid leaving for the lake and saying he is back for Akron in three weeks. Your S6E02-6 has Caroline declining to stay over at Zeta on Saturday the 4th and Reid at lunch on Thursday the 9th.
 - (a) **ASSUMED:** Reid cuts the lake short and is back Saturday by supper; E1's line is corrected to match.
 - (b) Reid really is away; Saturday becomes a phone call she cuts short, and Thursday's lunch a call to Wes.
 - (c) Reid is away until Wednesday; Saturday's beat moves to Wednesday night, and Thursday's lunch stands.
 Scenes: 3, 18 (and one line in 2).
 
-**Q2. Monday's kiss.** You placed a kiss "after the column news." Where?
+**[ANSWERED: S6E02-10: (a); see REVISION NOTES]** **Q2. Monday's kiss.** You placed a kiss "after the column news." Where?
 - (a) **ASSUMED:** Inside Wells, an empty aisle of the upper stacks, after she has checked both ways.
 - (b) No kiss on the steps night; she takes his arm and that is all. The count drops to five.
 - (c) Outdoors in the dark, the Arboretum side of the library.
 Scenes: 7.
 
-**Q3. Tuesday.** Piper's night is Tuesday; Caroline drives him four blocks that afternoon.
+**[ANSWERED: S6E02-11: (b), one quick kiss in the Saab; see REVISION NOTES]** **Q3. Tuesday.** Piper's night is Tuesday; Caroline drives him four blocks that afternoon.
 - (a) **ASSUMED:** Daylight, a public kerb, nothing touches; no kiss on a day that ends with Piper.
 - (b) One quick kiss in the car before the desk; he goes to Piper with it on him.
 - (c) Take the Saab out of Tuesday; "customary" is passed on the Wells steps Monday.
 Scenes: 9, 11.
 
-**Q4. How far Wednesday's walk goes.** "Kissing only", inside that:
+**[ANSWERED: S6E02-12: (a); see REVISION NOTES]** **Q4. How far Wednesday's walk goes.** "Kissing only", inside that:
 - (a) **ASSUMED:** Two long kisses in the dark, hands over clothes above the waist, his mouth at her throat once; she stops it.
 - (b) Mouths only; hands at waist and collar; shorter.
 - (c) As (a), but he is the one who stops.
 Scenes: 14 (and the temperature of 15 and 19).
 
-**Q5. How it reaches Kelsey.**
+**[ANSWERED: S6E02-13: (a); see REVISION NOTES]** **Q5. How it reaches Kelsey.**
 - (a) **ASSUMED:** Dani telephones a warning at 4:20 without details; the whole of it arrives at dinner from a stranger.
 - (b) The table only; no warning; Dani hears afterward.
 - (c) Dani tells her all of it herself, privately; the table then repeats it and Kelsey already knows.
 Scenes: 21 (and Dani's last line in 4).
 
-**Q6. Does Caroline say Kendra's name on Thursday?**
+**[ANSWERED: S6E02-14: (a) no name, and Wes says the cover aloud; see REVISION NOTES]** **Q6. Does Caroline say Kendra's name on Thursday?**
 - (a) **ASSUMED:** No. "She has a name" and Caroline does not use it: "she", "that girl".
 - (b) Yes, once, in full: "Kendra Pryor."
 - (c) She says it and makes him say it.
 Scenes: 19.
 
-**Q7. Telephone calls this week.** The count stands at 138.
+**[ANSWERED: S6E02-15: none of these; no phone rule, calls as usual (#139-#141); see REVISION NOTES]** **Q7. Telephone calls this week.** The count stands at 138.
 - (a) **ASSUMED:** None. Texts only, and Thursday's rule makes the silence official.
 - (b) One short call Sunday night (139), ordinary, so that Thursday's rule takes something away.
 - (c) He calls Friday, she lets it ring; the count does not move.
 Scenes: 3, 19, 20.
 
-**Q8. Courtney and Wes on Friday.**
+**[ANSWERED: S6E02-16: (a); see REVISION NOTES]** **Q8. Courtney and Wes on Friday.**
 - (a) **ASSUMED:** They see each other across Kirkwood; a small wave; nobody crosses.
 - (b) They do not meet at all in E2; her cutaway and the stinger carry her.
 - (c) She crosses and says something kind, and that is worse.
