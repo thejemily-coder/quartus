@@ -699,3 +699,13 @@ Three women in a week again, but the shape is different and the page should feel
 ## REVISION NOTES (user answers after the beat sheet; these govern over the sheet)
 
 (none yet)
+
+## REVISION NOTES (user answers after the beat sheet; these govern over the sheet)
+- REV-6: Piper night 11 Wednesday (as assumed).
+- REV-7: Reid arrives ~10:50 Friday (as assumed).
+- REV-8 CHANGED: the_fifth (Thursday Saab) goes to CLOSET LEVEL: hands under clothes above the waist; they stop because it is late and it is a car; no rule. caroline.steps does not advance (same rung as the closet).
+- REV-9: Nora's gift is a player choice (as assumed).
+- REV-10: Kasia: threat verbatim + one sentence of where she stands (as assumed).
+- REV-11 CHANGED: Bailey on Tuesday comes to LAMBDA NU; Wes takes her up the BACK STAIRS so nobody sees; no Glee watch at her apartment (Glee can be on the house TV downstairs, or dropped; verify the premiere date if used). She tells the Zetas Wednesday anyway.
+- REV-12: column 2 = the recession announcement (as assumed).
+- REV-13 CHANGED: friday_house: Caroline and Hannah have a LONGER TALK (not just euchre and "Stay boring."): writers' call on content; within knowledge rules (no partners' names; Hannah keeps Wes's heart to herself); both gracious and sharp; Wes sees it from a distance or catches pieces. Trim elsewhere in the scene to fit.
