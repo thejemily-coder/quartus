@@ -839,7 +839,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "There were eleven brothers on those steps and that porch, and one townie. Naveen Krishnamurthy had come over from the Zeta walk when the couch argument gave out, and sat against the end post with a laptop open on his knees. The box fan stood on the boards by the door with its blades still. Nobody spoke. Eleven men who had been talking since noon had all found, in the same second, that the street was worth looking at."
+     "text": "There were eleven brothers on those steps and that porch, and one independent. Naveen Krishnamurthy had come over from the Zeta walk when the couch argument gave out, and sat against the end post with a laptop open on his knees. The box fan stood on the boards by the door with its blades still. Nobody spoke. Eleven men who had been talking since noon had all found, in the same second, that the street was worth looking at."
     },
     {
      "t": "p",

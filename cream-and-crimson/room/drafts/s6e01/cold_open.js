@@ -3,7 +3,7 @@
 // E7 reads: s5Final (hand | still); s5e7Porch (house | sully | glider; real save 'house'); s5PlacesTagged (true | false; real save true).
 // c1 ★ s6e01c1_steps (hey | name | nothing) -> s6Crossing. fx drew.bond +1 (guarded 30).
 // HARD RULES: no touch; no "Desk"/"Corrections" aloud; no Reid; nothing states why she crossed or what she decided; Caroline exterior only, no contractions.
-// Room note: Naveen Krishnamurthy is a townie, not a brother (SERIES_CANON); he is on the porch as the twelfth man, so the count of eleven brothers holds
+// Room note: Naveen Krishnamurthy is an independent (and a Bloomington townie), not a brother (SERIES_CANON); he is on the porch as the twelfth man, so the count of eleven brothers holds
 //   (Wes + Drew + seven who go in + Rhett + Sully).
 PART('cold_open', {
   title: "The Far Curb",
@@ -31,7 +31,7 @@ PART('cold_open', {
         { t: 'p', text: "He was on the steps, on his feet, a step below Rhett and one above Drew." }
       ] }
     ] },
-    { t: 'p', text: "There were eleven brothers on those steps and that porch, and one townie. Naveen Krishnamurthy had come over from the Zeta walk when the couch argument gave out, and sat against the end post with a laptop open on his knees. The box fan stood on the boards by the door with its blades still. Nobody spoke. Eleven men who had been talking since noon had all found, in the same second, that the street was worth looking at." },
+    { t: 'p', text: "There were eleven brothers on those steps and that porch, and one independent. Naveen Krishnamurthy had come over from the Zeta walk when the couch argument gave out, and sat against the end post with a laptop open on his knees. The box fan stood on the boards by the door with its blades still. Nobody spoke. Eleven men who had been talking since noon had all found, in the same second, that the street was worth looking at." },
     { t: 'p', text: "She reached the near curb and came up the walk. Her shoes were flat and brown and made no noise on the concrete. She stopped at the bottom step." },
     { t: 'if', cond: "f.s5e7Porch === 'sully'", then: [
       { t: 'p', text: "That put her six feet below him and a little to the right, with a rail between. Sully took his heels off the lower bar and sat up straight, like a boy when the priest comes in." }
