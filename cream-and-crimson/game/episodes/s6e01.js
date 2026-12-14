@@ -6077,7 +6077,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Reid ate the chip. “Okay. My weekend. Back north tonight, there’s a thing at the house at four and then I’m on the road. Down again for Akron. Three weeks. Somebody hold the street for me.”"
+     "text": "Reid ate the chip. “Okay. My weekend. Back north tonight, there’s a thing at the house at four and then I’m on the road. The lake till Sunday night. Labor Day. Somebody hold the street for me.”"
     },
     {
      "t": "p",

@@ -79,7 +79,7 @@ PART('thats_my_boy', {
       { t: 'if', cond: "(s['reid.radar'] || 0) > 8", then: [ { t: 'set', fx: { stat: { 'reid.radar': -1 } } } ] }
     ] },
     { t: 'p', text: "Wes watched Reid’s whole body settle, the shoulders coming down and the arm along her chair going heavy, like a man who had been carrying some small thing all week without knowing it and had just set it down, and he saw that it had settled when he said *Pi Theta,* and he saw that he had seen it." },
-    { t: 'p', text: "Reid ate the chip. “Okay. My weekend. Back north tonight, there’s a thing at the house at four and then I’m on the road. Down again for Akron. Three weeks. Somebody hold the street for me.”" },
+    { t: 'p', text: "Reid ate the chip. “Okay. My weekend. Back north tonight, there’s a thing at the house at four and then I’m on the road. The lake till Sunday night. Labor Day. Somebody hold the street for me.”" },
     { t: 'p', text: "“The street will manage,” said Caroline." },
     { t: 'p', text: "“Care’s got some errand.” He squeezed her shoulder. “Lampshade. I offered. Apparently I can’t be trusted with a lampshade.”" },
     { t: 'p', text: "“You sat on the one in Read.”" },
