@@ -2500,3 +2500,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## FRESHMAN ONE-OFFS APPROVED (user)
 - The four freshman profiles in room/deliverables/freshman_oneoffs_profiles.docx are APPROVED AS CANON: Alyssa Mulvaney (Sat Sep 11, E3), Meera Iyer (Thu Sep 16, E3), Margo Hensley (Mon Sep 27, bid night, E5), Lacey Pfaff (Sat Sep 25 after Akron, E5; placement per the user's answer below). All 18 on their nights. Freshmen are not on the row's tally: Reid never hears of these nights, so they are not cover. Bible updates: partner count, §4.6 other women, the Hannah-text list, and the guardrail "every partner 18+ (18-21)". Margo's pledge friend is one of the named freshman rushees.
+- LACEY PFAFF STAYS IN E5 (user): Sat Sep 25 after Akron, as profiled. E5 carries two freshman nights (Lacey Sat Sep 25, Margo Mon Sep 27 bid night).
