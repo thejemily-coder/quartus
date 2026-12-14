@@ -31,7 +31,7 @@ PART('next_one', {
     { t: 'p', text: "There was a pause on the line about as long as it takes a man to set a coffee cup down on a porch rail." },
     { t: 'p', text: "“Ask her twice, Catcher,” Tack said, and was gone." },
     { t: 'if', cond: "(s['tack.bond'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'tack.bond': 1 } } } ] },
-    { t: 'p', text: "He sat with the phone on his knee. Tack had never in two years said what he meant, and had never once been unclear. Wes put the car in gear." },
+    { t: 'p', text: "He sat with the phone on his knee for a while. Then he put the car in gear." },
     { t: 'p', text: "Caroline was not coming. The Kappa Rho fall retreat was today, at somebody’s lake house far enough north to need a chartered bus, and Kasia had gone on the bus with her. At ten that morning a sophomore he did not know had come up the Lambda Nu steps holding a cake box level in both hands, with an envelope under the string, and had asked for Mr. Kincaid, and handed it over, and fled. There was a rule now, his own, and he had kept it without having to look it up: when she could not come to a thing of theirs, he did not go alone. He brought somebody. Piper, if Kasia and Bernie were not going to be there. Kasia was on a bus. Bernie had never been on the list." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
       { from: 'wes', text: "cookout. west side. i need a second person and you eat.", time: 'Sun 12:02 PM' },
@@ -92,7 +92,7 @@ PART('next_one', {
     { t: 'p', text: "“Well,” Yesenia said. “Somebody listens.”" },
     { t: 'p', text: "There was a magnet on the fridge in the shape of a red chile. She moved a pizza coupon to make room and pinned the card up at eye level, square, beside a photograph of Teo asleep in a lawn chair." },
     { t: 'p', text: "Piper had looked up from the counter when the reading started. She looked at the card on the fridge now, for about as long as it took to read it, and then a moment longer, at the hand: the long tails, the ink that had pooled in the full stops. She did not look at Wes. She took a bite of her taco, and chewed it, and said nothing in that kitchen at all. It was not her kitchen." },
-    { t: 'p', text: "He stood by the sink with a plate he had forgotten he was holding. *I should have liked.* It was the mood she kept for things she was not going to be allowed. She had never once said she was sorry to him in plain words, and he did not need her to. She had put a cake in a box, tied it level, and sent the nearest thing to it there was across a town by a sophomore. It was on a fridge now, under a chile, for anybody to read." },
+    { t: 'p', text: "He stood by the sink with a plate he had forgotten he was holding. *I should have liked.* It was on a fridge now, under a chile, for anybody to read." },
     { t: 'p', text: "The cake went in eleven minutes. Nico and Lupe had the corners. The man in the Bears cap had two pieces and said it was dry and had a third. Simone ate hers with a fork, slowly, and looked at Wes over it, and did not say anything. By five there was only the plate, and Isaiah ran his finger round it." },
     { t: 'p', text: "Teo had noticed something else, and Wes saw him notice it. Wes’s phone was in the front pocket of his jeans, screen turned in against his leg, where it never was. Twice in an hour, talking to Isaiah about the walk-on tryout that still had no date, his hand had gone to the pocket and rested there, flat, and come away. Teo watched it go the second time. He said nothing. He brought Wes a plate of rice he had not asked for, with a fork laid across it, and went back to his mother on the windowsill." },
     { t: 'if', cond: "(s['teo.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'teo.bond': 1 } } } ] },
@@ -112,7 +112,7 @@ PART('next_one', {
       { from: 'wes', text: "level.", time: 'Sun 7:06 PM' },
       { from: 'CORRECTIONS DESK', text: "Then I am content with the cake.", time: 'Sun 7:08 PM' }
     ] },
-    { t: 'p', text: "She was somewhere north of Indianapolis on a bus full of her sisters, and she had chosen every word of that, and left the last three where he would find them. She was content with the cake. She had not said what she was not content with. She did not need to. Since Thursday every sentence she had sent him had been built that way, with the weight in what it left out." },
+    { t: 'p', text: "She was somewhere north of Indianapolis on a bus full of her sisters, and she had chosen every word of that." },
     { t: 'p', text: "“Eleven point four,” Piper said, at the window, and hung up the nozzle. “That’s a clean stop, Lambda. Nobody’s going to write about it, but it’s clean.”" }
   ],
   next: 'charcoal'

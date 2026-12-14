@@ -27,7 +27,7 @@ PART('south_grant', {
     { t: 'p', text: "“Wes. Okay. You’re not a freshman. You hold that like you’ve held one before.”" },
     { t: 'p', text: "“Sophomore.”" },
     { t: 'p', text: "“A sophomore. Ladies, we’ve got a sophomore.” The other two looked him over. One wore a Colts jersey. The other had not yet said a word, and did not say one now. They looked at each other, and at Alyssa, and came to some agreement, and the one in the jersey said they were going to go find the bathroom, which would take two of them. They went. It was neatly done. Alyssa watched them go with respect." },
-    { t: 'p', text: "“They’re from my floor. Foster. They think I’m a lot.” She moved over on the step to make a place, and did not look to see whether he took it. “I am a lot. I’m going to be a prosecutor in Nassau County. You have to be a lot. The other side gets a whole lawyer.”" },
+    { t: 'p', text: "“They’re from my floor. Foster. They think I’m too much.” She moved over on the step to make a place, and did not look to see whether he took it. “I am too much. I’m going to be a prosecutor in Nassau County. You have to be too much. The other side gets a whole lawyer.”" },
     { t: 'p', text: "She said *Nassau County* the way other people gave a street address. She was eighteen, and in her first month of college, and there was nothing unsettled about her anywhere. She knew what she was going to do, and where, and that tonight she was going to be on these steps." },
     { t: 'p', text: "“Ask me something,” Alyssa said. “I’m a great answer.”" },
     { t: 'choice', id: 's6e03m3_answer', style: 'dialogue', prompt: "“Ask me something. I’m a great answer.”", options: [
@@ -45,7 +45,7 @@ PART('south_grant', {
           { t: 'p', text: "“Okay. He sits. He has a beverage.” She waited, and nothing came, and she nodded. “Strong and silent. Fine. I’ll do both parts, I’ve got the lungs.”" }
         ] }
     ] },
-    { t: 'p', text: "She did both parts. She was good at it. She could not stand a silence and never let one get started. She told him the dining hall at Foster put corn in things. She told him nobody in Indiana honked, at anything, ever, and that she had stood at a crosswalk on Tenth for a full minute waiting for someone to be rude to her and been waved across by a truck. She told him her roommate said *ope.* He said “Yeah” where it went. He laughed twice, and both times it was real. It was the easiest thing he had done all day. He had only to sit there and let her talk." },
+    { t: 'p', text: "She did both parts. She was good at it. She could not stand a silence and never let one get started. She told him the dining hall at Foster put corn in things. She told him nobody in Indiana honked, at anything, ever, and that she had stood at a crosswalk on Tenth for a full minute waiting for someone to be rude to her and been waved across by a truck. She told him her roommate said *ope.* He said “Yeah” where it went. Twice he smiled in the right place, and both times it was real. It was the easiest thing he had done all day. He had only to sit there and let her talk." },
     { t: 'p', text: "Inside, somebody’s iPod was working through the Arcade Fire record that had come out in August, the one about the suburbs. The Christmas lights blinked along the gutter." },
     { t: 'p', text: "“It’s a weird night for a party,” she said. She said it to the yard. “I mean, I came. I’m not saying.”" },
     { t: 'p', text: "He drank." },
@@ -55,7 +55,7 @@ PART('south_grant', {
     { t: 'p', text: "“That’s rough,” he said." },
     { t: 'p', text: "And he kissed her." },
     { t: 'p', text: "It was a good kiss. He knew how to make one. He put his hand at the side of her face and took his time, and she tasted of light beer and of spearmint gum. After a second of plain surprise she kissed him back with a great deal of energy and her fingers hooked in his sleeve." },
-    { t: 'p', text: "When it was over she sat back and looked at him with her head on one side. She looked at him as she might someday look at a witness who had answered a different question from the one that was put. He watched her see what the kiss had been done in place of. Then he watched her decide to let that go, for tonight. She did it on purpose, as she did everything." },
+    { t: 'p', text: "When it was over she sat back and looked at him with her head on one side. She looked at him as she might someday look at a witness who had answered a different question from the one that was put." },
     { t: 'p', text: "“Okay,” Alyssa said. “That’s one way to go.”" },
     { t: 'p', text: "She finished what was in her cup and set it on the step. She stood, and brushed off the seat of her jeans, and looked down at him." },
     { t: 'p', text: "“Walk me back to Foster?”" },

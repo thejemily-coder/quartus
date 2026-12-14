@@ -21,8 +21,8 @@ PART('reach', {
   heat: 0,
   blocks: [
     { t: 'p', text: "Tanner’s room was the second floor front of a white frame house on East Eighth, with a porch that leaned and a landlord who did not. It held a bed, a desk, a framed verse from Philippians, and a television much too big for it, which Tanner’s father had driven up from Evansville on the grounds that a man’s first lease deserved one. Juice had the room across the hall. Neither of them said the name of the house they would have been living in this fall." },
-    { t: 'p', text: "There were four of them in it. It was the first time all four had been in one room since the fourth floor of Briscoe. Tanner was on the bed with the controller in both hands and the green case on the pillow beside him like a relic. Juice was in the desk chair with his glasses pushed up into his hair. Naveen sat on the floor against the bed with his MacBook open on his knees and a Kindle propped on top of the MacBook, and out of the laptop, low, came a song with a guitar like a tide going out." },
-    { t: 'p', text: "“The Walkmen. ‘Angela Surf City,’” Naveen said, before anybody asked. “It came out today. Everything came out today. Twitter changed its whole website today and nobody asked me.”" },
+    { t: 'p', text: "There were four of them in it. It was the first time all four had been in one room since the fourth floor of Briscoe. Tanner was on the bed with the controller in both hands and the green case on the pillow beside him like a relic. Juice was in the desk chair with his glasses pushed up into his hair. Naveen sat on the floor against the bed with his MacBook open on his knees and the manual out of the green case propped on top of it, and out of the laptop, low, came a song with a guitar like a tide going out." },
+    { t: 'p', text: "“The Walkmen. ‘Angela Surf City,’” Naveen said, before anybody asked. “It came out today. Everything came out today. Twitter announced a whole new website today and nobody asked me.”" },
     { t: 'p', text: "“Nobody asks you anything,” said Juice." },
     { t: 'p', text: "“That’s what makes me reliable.”" },
     { t: 'p', text: "Tanner had told Cole Mahler he could come. Cole had said he had a thing. “Mahler has never in his life had a thing,” Juice said, and dealt the controllers like cards." },
@@ -49,14 +49,14 @@ PART('reach', {
         blocks: [
           { t: 'p', text: "He picked Juice, on the theory that it was better to be insulted from close range. Juice took it as a hostile act and coached him through every round in the voice of a man reading out a will. “You are a liability. I accept you. Go left. Your other left. You have one left.”" }
         ] },
-      { tag: 'The manual', text: "Sit a round out with Naveen and the Kindle.",
+      { tag: 'The manual', text: "Sit a round out with Naveen and the manual.",
         fx: { flag: { s6HaloSide: 'manual' }, log: "Tue Sep 14, Tanner's room. The 4N Halo reunion. I sat out a round on the floor with Naveen and the manual." },
         blocks: [
-          { t: 'p', text: "He gave up his controller and sat down on the floor beside Naveen, against the bed. Naveen tilted the Kindle so they could both see it, and they read the control scheme together, like two men reading a hymnal, while Juice and Tanner played each other one-on-one above their heads and neither of them could hit anything either." }
+          { t: 'p', text: "He gave up his controller and sat down on the floor beside Naveen, against the bed. Naveen tilted the manual so they could both see it, and they read the control scheme together, like two men reading a hymnal, while Juice and Tanner played each other one-on-one above their heads and neither of them could hit anything either." }
         ] }
     ] },
     { t: 'if', cond: "(s['tanner.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'tanner.bond': 1 } } } ] },
-    { t: 'p', text: "Naveen read from the Kindle in a voice for scripture. “*Left trigger: throw grenade. Left bumper: use armor ability.* The armor ability is what Kincaid has been doing. The armor ability is a lifestyle.” He turned a page with his thumb. Then, in exactly the same voice, not looking up: “The paper’s suspended, by the way. The other one. Through fall. I check it every morning anyway. I’m telling you as a reader. Its only mourner.”" },
+    { t: 'p', text: "Naveen read from the manual in a voice for scripture. “*Left trigger: throw grenade. Left bumper: use armor ability.* The armor ability is what Kincaid has been doing. The armor ability is a lifestyle.” He turned a page with his thumb. Then, in exactly the same voice, not looking up: “The paper’s suspended, by the way. The other one. Through fall. I check it every morning anyway. I’m telling you as a reader. Its only mourner.”" },
     { t: 'p', text: "*Suspended.* Lincoln had said it at a quarter to nine that morning, one word, to Ruth Ann’s watch. Naveen had not been in that room and did not know he was quoting anybody. Wes knew, and knew a good deal more about the paper than Naveen did, about who it belonged to and why it slept. He said he was sorry for Naveen’s loss. Naveen accepted it with dignity." },
     { t: 'p', text: "His phone went at ten. It was not anybody it might have been." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CONNOR', items: [
@@ -87,7 +87,7 @@ PART('reach', {
     { t: 'p', text: "“That’s good.”" },
     { t: 'p', text: "“It is very good. That is why it is gone. The board did not vote to sell her. It voted to sell the bus. A lede that makes a reader feel what the facts have not yet earned is a lie with good manners.” Behind her a door banged somewhere far down the stair, and she waited for it to finish. “The new one begins with the number of routes. It is accurate and nobody will read past it.”" },
     { t: 'p', text: "Through the door he could hear Juice demanding a recount. He did not tell her about the laugh. It was too new to give away." },
-    { t: 'p', text: "She talked for four minutes, all of it about a bus. He heard the anger in what was left out of it: not one question, not his name, not a word about the car that morning. She did not say goodnight warmly. She did not hang up fast either. There was a silence at the end of it, on a stair across town, while she stood in it and did not go." },
+    { t: 'p', text: "She talked for four minutes, all of it about a bus. She did not say goodnight warmly. She did not hang up fast either. There was a silence at the end of it, on a stair across town, while she stood in it and did not go." },
     { t: 'p', text: "“Goodnight,” she said, at last, the word set down whole and level, like a cake." },
     { t: 'p', text: "When he went back in, nobody asked who it had been. Juice looked up, thought about saying a probability, and visibly did not. Tanner held out the controller." },
     { t: 'p', text: "He played two more rounds and was terrible in both of them. At twenty to one he walked home down Eighth Street with Naveen’s song going round in his head, the place inside his lip where she had bitten him, and the laugh still sore under his ribs like a thing he had lifted." }

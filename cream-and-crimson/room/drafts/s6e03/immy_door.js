@@ -50,9 +50,13 @@ PART('immy_door', {
     ] },
     { t: 'p', text: "He shifted his weight to come in. He had not decided to. The door was open, and there was a lamp on behind her, and his foot went forward by itself." },
     { t: 'p', text: "“No. You’re here because something hurt. I’m not a pharmacy. Go home, Kincaid. Come back when you’re in a good mood and want to lose an argument.”" },
-    { t: 'p', text: "She was not unkind about it. He would remember that part longest. There was no heat in it and no injury. She said it as she would have corrected a date in somebody’s footnote, because it was wrong, and she would not leave it wrong for the sake of manners." },
+    { t: 'p', text: "She was not unkind about it. He noticed that part most. There was no heat in it and no injury. She said it as she would have corrected a date in somebody’s footnote, because it was wrong, and she would not leave it wrong for the sake of manners." },
     { t: 'p', text: "She did not ask what had hurt. She did not ask who. She had never asked him that, on a porch above a river or anywhere else, and she did not begin on her own landing." },
-    { t: 'p', text: "“You had five weeks,” he said. “To prepare.”" },
+    { t: 'if', cond: "f.s6ImmyNo === 'nothing'", then: [
+      { t: 'p', text: "“You had five weeks,” he said, at last. It was the first thing he had said on her landing. “To prepare.”" }
+    ], else: [
+      { t: 'p', text: "“You had five weeks,” he said. “To prepare.”" }
+    ] },
     { t: 'p', text: "“I did. It’s very good. You’d have hated it.” She glanced back at the desk, and at the lamp, and the legal pad under it. “It’ll keep. I’m not spending it on you like this. You wouldn’t even know you’d lost.”" },
     { t: 'p', text: "“Immy.”" },
     { t: 'p', text: "“I know. It’s all right.” She pulled the glasses down off her head onto her nose and looked at him through them once, close to, as if at small print. “You’ll be fine. You won’t be fine tonight, and I’m not what you take for it. Somebody ought to tell you that, and I don’t mind being the one. I mind it less than letting you in.”" },

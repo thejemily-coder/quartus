@@ -37,7 +37,7 @@ PART('green_door', {
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“Then open it.”" },
     { t: 'p', text: "He took the bootlace off over his head. The key was warm from his chest. The padlock was stiff, and then it gave. His hands were not quite steady. He was sober, and there was nothing to blame it on. He opened the door and she went in ahead of him." },
-    { t: 'p', text: "It was a room eight feet by ten, with the furnace on the other side of one wall. There was a cot with an Army blanket folded square at the foot. There was a hot plate on a shelf, and a lamp. It had been Tack’s room. Tack had put this key round his neck on a night in February, and he had not done it for this. Wes knew that. He went in." },
+    { t: 'p', text: "It was a room eight feet by ten, with the furnace on the other side of one wall. Tack’s corduroy couch stood against that wall with an Army blanket folded square at one end. There was a coffee can on a shelf with no sunflower seeds left in it, a hot plate, and a lamp. It had been Tack’s room. Tack had put this key round his neck on a night in February. He went in." },
     { t: 'p', text: "He did not turn on the lamp. She shut the door with her own back, and stood against it. The bass came through the wall. There was a line of light along the floor from the hall, and nothing else." },
     { t: 'p', text: "She had said a thing to him in a parked car two Saturdays ago. *Not where your brothers live. Not where he does.* This was where his brothers lived. Most of them were on the other side of that wall with cups in their hands." },
     { t: 'p', text: "“I know what I said,” she said." },
@@ -53,7 +53,7 @@ PART('green_door', {
     { t: 'p', text: "Her breast was warm, and it filled his hand. The nipple was hard already. He drew his thumb across it. She said something that had no word in it, and her head went back and knocked against the door. He put his mouth on her throat, and then lower, on her collarbone, where the neck of the sweater had been dragged aside. The sweater was up round her ribs. He could feel her heart going under the heel of his hand. Her leg came up and hooked round the back of his knee, and she pulled him in against her by it, and held him there." },
     { t: 'p', text: "She got his shirt up to his shoulder blades. She bent her head and put her mouth against his chest, at the breastbone, where the key had hung. He felt her tongue, and then her teeth. She was not gentle there either. She came back up to his mouth as if she had gone to settle one account and remembered another." },
     { t: 'p', text: "It stayed above the waist. He did not touch his belt or hers. Her skirt stayed where it was. Neither of them said that it should. There was more than enough of her under that sweater to fill five minutes in the dark, and he did not waste any of it." },
-    { t: 'p', text: "She had had two drinks in an hour and a half, and she was not drunk. He had had a Coke. They were both entirely clear. He knew what he was doing with each hand, and so did she, and that was the worst and the best of it." },
+    { t: 'p', text: "He knew what he was doing with each hand, and so did she, and that was the worst and the best of it." },
     { t: 'p', text: "“I am still angry,” she said. Her mouth was against his ear." },
     { t: 'p', text: "“I know.”" },
     { t: 'p', text: "“Do not stop.”" },
@@ -87,13 +87,11 @@ PART('green_door', {
           { t: 'p', text: "“Caroline,” he said." },
           { t: 'p', text: "“Wes.”" },
           { t: 'p', text: "It was not the one from Saturday, or from the field. It was lower, and it had no edge on it. She heard that herself. She opened her eyes." },
-          { t: 'p', text: "“Not in this room either, it would appear,” she said." },
           { t: 'p', text: "He stood back a foot." }
         ] }
     ] },
     { t: 'p', text: "She put herself in order in the dark, by touch. She pulled the sweater down and smoothed it over her hips with both palms. She reached up under the back of it and set something straight. She put both hands to her hair. Then she put two fingers to her mouth and held them there a moment, as if to learn what it looked like." },
-    { t: 'p', text: "He waited for the next thing. She had laid down a rule in a parking lot two weeks ago, and she had just broken it against a door with his hand under her clothes. He thought that there would be a new one. He stood and waited to be told what it was." },
-    { t: 'p', text: "She did not give him one. She said nothing about the door, or the house, or the next time. She tucked his shirt in for him on the left side, where she had pulled it out. She found the key behind his shoulder and brought it round to the front, and laid it flat against his chest." },
+    { t: 'p', text: "She tucked his shirt in for him on the left side, where she had pulled it out. She found the key behind his shoulder and brought it round to the front, and laid it flat against his chest." },
     { t: 'p', text: "“Two minutes apart,” she said." },
     { t: 'choice', id: 's6e03m13_first', style: 'action', prompt: "“Two minutes apart.” One of them goes out into the hall first.", options: [
       { tag: 'Her first', text: "Let her go first. Count the two minutes in the dark.",

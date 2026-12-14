@@ -18,7 +18,7 @@ PART('butterflies', {
     { t: 'p', text: "There were two chairs at the north end of the porch. One had *KINCAID* on a strip of masking tape across the top rail. The other had *WHITLOCK’S* across its back in brown paint, with the apostrophe. He sat in the first. The second was empty, and he did not put his feet on it." },
     { t: 'p', text: "IU did not play today. It was a rush Saturday instead: hot dogs on the grill by the side steps, lemonade in a cooler that held only lemonade, and twenty freshmen on the porch with their hands in their pockets." },
     { t: 'p', text: "Jalen Mayfield had stationed himself by the front door. Every brother who came up the steps, Jalen named under his breath, with year and town, to nobody: “Dell Fairbanks. Sophomore. Linton.” He had been wrong about two men on Tuesday. He had not been wrong since." },
-    { t: 'p', text: "Quentin Dunphy was in the navy blazer at eighty-four degrees. On Tuesday he had got the house grade-point average from Drew to the hundredth. Today he had come back for the trend, and Drew was giving it to him over three semesters, with a finger in the air." },
+    { t: 'p', text: "Quentin Dunphy was in the navy blazer in the heat. On Tuesday he had got the house grade-point average from Drew to the hundredth. Today he had come back for the trend, and Drew was giving it to him over three semesters, with a finger in the air." },
     { t: 'p', text: "Nate Brueggemann was eating his third hot dog. Keegan Wendt was still wearing a name tag, though nobody else was." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
       { from: 'sully', text: "211.", time: 'Sat 4:11 PM' },
@@ -41,7 +41,7 @@ PART('butterflies', {
         fx: { flag: { s6e3Lawn: 'still' }, log: "Sat Sep 11, the porch. Caroline was painting faces on the Kappa Rho lawn. I kept still and watched." },
         blocks: [
           { t: 'p', text: "He kept his hands where they were." },
-          { t: 'p', text: "She did not look up. She rinsed the brush and chose a yellow. An hour and a half earlier, behind a door with wired glass in it, she had said that she was not finished being angry. He watched her be not finished, beautifully, with a size-four brush." }
+          { t: 'p', text: "She did not look up. She rinsed the brush and chose a yellow. An hour earlier, behind a door with wired glass in it, she had said that she was not finished being angry. He watched her be not finished, beautifully, with a size-four brush." }
         ] }
     ] },
     { t: 'p', text: "At twenty to six Reid Halloran came up the Kappa Rho walk in a clean white polo, his hair still wet. The lawn knew him. He put down a twenty, told Whitney to keep it, and sat on the children’s stool with his knees up round his ears." },

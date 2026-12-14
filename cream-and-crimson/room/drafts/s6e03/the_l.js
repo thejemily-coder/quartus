@@ -25,10 +25,10 @@ PART('the_l', {
     { t: 'p', text: "“I have come to check a date,” she said. “Kincaid.”" },
     { t: 'p', text: "She took out the planner. Brown leather gone soft at the corners, a green ribbon, a week to each spread, and every line in it in her fountain-pen hand, the blue-black slanting forward. She opened it flat and turned it a quarter turn, so that it lay between them and he could read it with her." },
     { t: 'p', text: "“‘The next one, for real,’” she said. “I wrote that to Yesenia on Saturday night. I meant it literally. I should like to give her a Sunday, and I should like it to be one I can keep.”" },
-    { t: 'p', text: "“She pinned it to the fridge,” he said." },
-    { t: 'p', text: "“Then I am obliged.”" },
+    { t: 'p', text: "“Then pick one she can’t move,” he said." },
+    { t: 'p', text: "“That is what I am doing.”" },
     { t: 'p', text: "She began to turn the pages toward October. To get to October she had to pass this week." },
-    { t: 'p', text: "The spread lay open for perhaps two seconds. Monday: *school bd. — 4th graf*. Tuesday: *Wells*, and *desk 2:00*, and *desk to 12*. Thursday: *faculty council, 20 in.* Today’s square, Wednesday the fifteenth, had *IDS 5:30* written in it and struck through with one clean line, as she struck through anything she had traded away." },
+    { t: 'p', text: "The spread lay open for perhaps two seconds. Monday: *school bd. — 4th graf*. Tuesday: *Wells*, and *desk 2:00*, and *desk to 12*. Thursday: *faculty council preview, 20 in.* Today’s square, Wednesday the fifteenth, had *IDS 5:30* written in it and struck through with one clean line, as she struck through anything she had traded away." },
     { t: 'p', text: "Under it, by itself, there was a single capital letter." },
     { t: 'p', text: "***L.***" },
     { t: 'p', text: "With the full stop. Nothing after it. No time, no place. It was not written the way she wrote an appointment. It was written the way a person writes a thing already decided, that only needs to be kept." },
@@ -55,7 +55,7 @@ PART('the_l', {
     { t: 'p', text: "“Okay, so, Caro. It’s five of.” She looked at him. “Hi, Wes.”" },
     { t: 'p', text: "“Hi.”" },
     { t: 'p', text: "She looked at him a moment longer, pleasantly, the way you look at a thing that has been described to you in advance by somebody whose descriptions you trust. Then she looked at Caroline, briefly, as if checking the description against the original. Then she was gone again, back up the hall toward the porch." },
-    { t: 'p', text: "He had been told about Natalie. On Thursday, in a parked car, among worse things, he had been told that she would be put in his way, and why he was being told it in advance. Here she was, in his way, for one line. She had been nice. He suspected that was the whole difficulty." },
+    { t: 'p', text: "He had been told about Natalie, on Thursday, in a parked car, among worse things. Here she was, in his way, for one line." },
     { t: 'p', text: "Caroline closed the planner and wound the ribbon once round her finger and put it in the bag." },
     { t: 'p', text: "Then, low, with the door open and the hall empty for the length of a breath, without looking at him:" },
     { t: 'p', text: "“Are you walking tonight.”" },
@@ -64,7 +64,7 @@ PART('the_l', {
     { t: 'p', text: "“After eleven. The long way.”" },
     { t: 'p', text: "She stood. She said “Kincaid” to the room in the tone of a person who has finished her business, and went out over the dictionary and down the hall, past the composite and the chore chart, to the front door. Rhett was coming in with a bag of ice. He set the ice down and held the door, and she went out into the full afternoon, down the steps in plain sight of Jordan Avenue and all its porches." },
     { t: 'p', text: "Rhett picked up his ice. He looked down the hall at the library door, and at Wes in it, about as long as it takes to hold a door for somebody, and went on to the kitchen." },
-    { t: 'p', text: "Wes sat at the end of the long table. The planner was in her bag, going up the walk across the street. The letter was in it. He had seen it and he had not asked, and he was going to go on not asking, and he understood already, at ten to five on a Wednesday, that not asking was going to take most of what he had." }
+    { t: 'p', text: "Wes sat at the end of the long table. The planner was in her bag, going up the walk across the street. The letter was in it. He had seen it and he had not asked, and he was going to go on not asking. It was going to take most of what he had." }
   ],
   next: 'long_way'
 })

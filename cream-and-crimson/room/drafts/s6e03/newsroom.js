@@ -4,8 +4,8 @@
 // RUNG: rail-bed level, over the blouse, nothing unbuttoned; what is new is the temper. Her "Wes" x1 (not soft). She is NOT cold (S6E03-1).
 // She repeats "I have been given the butterflies." knowingly (call #141); "Reid is at seven." = the "where I am" habit said in person.
 // NEVER: her interior; "I love you"; a rule; the word "cover"; Kendra's name in her mouth; "You kissed me back" (that line is saab's).
-// Reconciliation with the S6E02 page: in the car she first called it vanity; here SHE says she thinks she knew before he said it and
-//    chose the smaller word. Said by her, not narrated.
+// Reconciliation with the S6E02 page: in the car she said it was NOT vanity and that she had felt the arm and called it tiredness;
+//    here she says so again, and that hearing it was worse. Said by her, not narrated.
 PART('newsroom', {
   title: "Fifty Minutes",
   location: "Ernie Pyle Hall · the Daily Student newsroom",
@@ -16,13 +16,13 @@ PART('newsroom', {
     { t: 'p', text: "The Daily Student had its newsroom at the end of a ground-floor corridor in Ernie Pyle Hall, behind a door with wired glass in it. On a Saturday the corridor lights were off. He went down it by the daylight from the far end. The door was shut. He tried the handle, and it turned." },
     { t: 'p', text: "He had never seen the room with nobody in it. It was long, with the desks pushed together in fours, and on every desk a terminal was asleep with one small light going at the corner. There was a whiteboard on the end wall with Monday’s paper ruled out on it in three different hands. Halfway down, in blue marker, it said *ANNIV / WHITLOCK / 30 IN.* A television hung on a bracket above the sports desk. Somebody had turned the sound off and left the picture on. It was the same picture the Union had. The words went along the bottom of it from right to left." },
     { t: 'p', text: "Her bag stood upright on a desk by the window. It was the desk she had on Tuesdays and Thursdays. She was standing beside it with one hand on the back of the chair." },
-    { t: 'p', text: "He shut the door behind him. There was a thumb latch under the handle. She had not used it, and he noticed that she had not. A locked door would have had to be explained to anybody who tried it. A shut one was a reporter in on a Saturday." },
+    { t: 'p', text: "He shut the door behind him. There was a thumb latch under the handle. She had not used it, and he noticed that she had not." },
     { t: 'p', text: "She did not sit down. She did not ask him to." },
     { t: 'p', text: "“I have fifty minutes,” she said. “I am going to be angry for all of them, and I did not want to do that by telephone.”" },
-    { t: 'p', text: "There was no heat in her voice. She spoke as she read copy aloud, at an even rate, with the stops put in. He stood by the city desk and waited." },
+    { t: 'p', text: "Her hand had gone white on the back of the chair. He stood by the city desk and waited." },
     { t: 'p', text: "“Thursday is not finished. I was civil last night, and you may have drawn a conclusion from it. You are not to. I was civil because Mr. Sullivan was on your porch.”" },
     { t: 'p', text: "She looked at the back of the chair, and then at him." },
-    { t: 'p', text: "“I have gone over it since. I think that I knew what that was for before you said it. I called it vanity, in the car, because vanity was the smaller thing and I wished it to be that. Then you told me. You told me in your own voice, with the reasons in their order. I had supposed that hearing it would be no worse than working it out.” She breathed. “It was a great deal worse. It is worse today.”" },
+    { t: 'p', text: "“I have gone over it since. In the car I told you it was not vanity, and I was right, and I should have liked it better if it had been. I felt his arm, and I called it tiredness. Then you told me. You told me in your own voice, with the reasons in their order. I had supposed that hearing it would be no worse than working it out.” She breathed. “It was a great deal worse. It is worse today.”" },
     { t: 'p', text: "She did not say the girl’s name. She said *that*, as she might have spoken of something left on a step." },
     { t: 'p', text: "“I am not asking you for anything. I should like that understood. I have nothing to ask you for. I did not bring you down a dark corridor to be given a promise.”" },
     { t: 'p', text: "He had one thing to say. He had had it since Thursday night, and it was not a defense." },
@@ -61,7 +61,7 @@ PART('newsroom', {
     { t: 'p', text: "Nothing was undone. Her collar was buttoned, and it stayed buttoned. His hands were on the outside of her blouse, and they stayed on the outside. It went exactly as far as it had gone on Wednesday beside a steel box. He would not have called it the same thing." },
     { t: 'p', text: "“Wes,” she said. It was not soft. “I am so angry with you I cannot see.”" },
     { t: 'p', text: "She kissed him again." },
-    { t: 'p', text: "He believed her. He believed the other thing as well, the one her hands were telling him, and he could find no seam between the two. She had both of them at once, at full strength. She was not keeping either one back to spare him. She had come down a dark corridor on a Saturday to let him have the pair. He did not know anybody else who would have done it." },
+    { t: 'p', text: "He believed her. He believed her hands, and could find no seam between them." },
     { t: 'p', text: "Over her shoulder the television went on without its sound. He had not meant to look. A woman at a railing held up a photograph in a plastic sleeve. A man in a kilt stood waiting with the pipes under his arm. The words went by along the bottom, and among them there was a number. Everybody knew that number. He did not want to read it, and he read it." },
     { t: 'p', text: "He had been ten years old. He was nineteen now, and he had his hands on a girl’s back, and it was that day. He was ashamed. It was a short, exact shame, and it was about where his hands were." },
     { t: 'p', text: "She felt him stop. She turned her head and saw the set, and what was on it." },

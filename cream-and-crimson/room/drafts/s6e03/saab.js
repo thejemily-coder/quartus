@@ -1,19 +1,19 @@
 // S6E03 saab — "Five Days" — TIER-1 ★ (DECISIONS S6E03-4b: Tuesday after Wells 3, the Saab, a kiss with Thursday still in it). Group A. sc 12, target 1,100.
-// Tue Sep 14, 2010, 11:08 to 11:31 AM. The navy Saab, top up, the top deck of the garage on Fee Lane [I], nose to a concrete wall.
+// Tue Sep 14, 2010, 11:08 to 11:31 AM. The navy Saab, top up, the top deck of a garage by the business school [I], nose to a concrete wall.
 // m8 s6e03m8_after (first | her). Sets s6SaabTuesday on both. No stat effects. K10: ONE kiss, hers; she bites his lower lip at the end.
 // "You kissed me back." is assigned to THIS scene (s6AngryKiss = back, real path). She does not say Reid's name in this car today.
 // Habit: "I am on the desk tonight until midnight. If I call late, I shall be in the stairwell." (pays in reach, call at 12:22 AM).
 // NEVER: a second kiss; her explaining the anger away; "cover", "Kendra", "Reid"; tears; music (she plays nothing).
 PART('saab', {
   title: "Five Days",
-  location: "Bloomington · the navy Saab, the top deck of the garage on Fee Lane",
+  location: "Bloomington · the navy Saab, the top deck of a garage by the business school",
   time: 'Tue Sep 14, 2010 · 11:08 AM',
   pov: 'wes',
   heat: 3,
   blocks: [
     { t: 'p', text: "She did not go past Tenth. She went through the light with both hands on the wheel, and he watched his corner go by on the right. She said nothing about it." },
     { t: 'p', text: "In the seminar room she had said to the whole table that she was going past Tenth. She had called him Kincaid four times in two and a half hours. She had looked at his hands once. Now she drove, and the radio was off, as it had been off in that car for ten days." },
-    { t: 'p', text: "She turned in at the parking garage on Fee Lane and took the ramp. It went up three levels. The tires cried on the turns, and the daylight came and went through the slots in the wall. Then they were out on the top deck. There were four cars on it. The sun came straight down. She drove to the far end and put the Saab nose to a concrete wall with a yellow *4* stenciled on it. There was dust on the hood. Nobody in town had washed a car in a month." },
+    { t: 'p', text: "She turned in at the parking garage by the business school and took the ramp. It went up three levels. The tires cried on the turns, and the daylight came and went through the slots in the wall. Then they were out on the top deck. There were four cars on it. The sun came straight down. She drove to the far end and put the Saab nose to a concrete wall with a yellow *4* stenciled on it. There was dust on the hood. Nobody in town had washed a car in a month." },
     { t: 'p', text: "It was not the service drive of the week before. He had half expected the service drive. She did not use a place twice." },
     { t: 'p', text: "She turned off the engine. Her hands stayed on the wheel afterward, at ten and two. She had on the gray sweater that he had seen for the first time at half past eight that morning, across a seminar table. The sleeves were pushed up." },
     { t: 'p', text: "“Five days,” she said. “I counted because I thought it would be less by now. It is not less.”" },
@@ -22,11 +22,10 @@ PART('saab', {
     { t: 'p', text: "She seemed not to have heard that. She let a moment pass." },
     { t: 'p', text: "“You kissed me back. On Thursday. I have been angry about that as well, and I cannot work out why, because I wanted you to.”" },
     { t: 'p', text: "She said it to the number on the wall. It was the voice she had used an hour before, at the table, on a paragraph that she thought was badly argued. She had given the paragraph more warmth." },
-    { t: 'p', text: "He did not answer it. There was no question in it. She had found two things in herself that would not add up, and she had driven him up three ramps to show him the sum." },
     { t: 'p', text: "Then she turned in the seat. She put her hand flat on his chest first, the whole palm, with her arm straight. It looked like a hand holding somebody off. He stayed where he was." },
     { t: 'p', text: "The arm bent." },
     { t: 'p', text: "She came across the gearshift and kissed him. It was one kiss, and it was long. She did not break it to breathe; she breathed in it, through her nose, against his cheek. Her hand went from his chest up to his collar and closed there. He put his hand to her face. He put it round to the back of her neck, under her hair, where the gray wool stopped and her skin began, and he kept it there. That was everything his hands did. The handbrake was in his hip. The engine ticked as it cooled." },
-    { t: 'p', text: "There was Thursday in it. She was not making anything up to him, and she was not being made up to. At the end she took his lower lip between her teeth and bit. She was not playing. It hurt, and she meant it to hurt, and then she let go." },
+    { t: 'p', text: "There was Thursday in it. At the end she took his lower lip between her teeth and bit. She was not playing. It hurt, and she meant it to hurt, and then she let go." },
     { t: 'p', text: "She put her forehead against his jaw. It stayed there for one breath of hers, in and out. He felt the breath on his neck. Then she sat back in her own seat and put her hands on the wheel again." },
     { t: 'choice', id: 's6e03m8_after', style: 'dialogue', prompt: "The top deck. One kiss, and it is over. His lip is bleeding a little on the inside.", options: [
       { tag: 'Speak', text: "“I’m sorry it’s five days.”",
@@ -48,7 +47,6 @@ PART('saab', {
     { t: 'p', text: "She started the car. She backed out in one turn and went down the ramp as she had come up it, at the posted speed, out of the sun and into the slots of shade. On the second level she spoke in her ordinary voice." },
     { t: 'p', text: "“I am on the desk tonight until midnight. If I call late, I shall be in the stairwell.”" },
     { t: 'p', text: "“Okay.”" },
-    { t: 'p', text: "She was telling him where she would be. She had done it angry on Saturday, and she did it angry now, at twelve miles an hour, with her eyes on a painted arrow. Nothing she felt about him this week had kept her from telling him." },
     { t: 'p', text: "She let him out at Tenth and Fee, on the curb side, as anybody lets off a person who has been given a lift. There were people on the sidewalk with backpacks. She leaned an inch toward the open door." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },

@@ -31,7 +31,7 @@ PART('two_minutes', {
       { t: 'p', text: "Caroline had come into the front room alone, from the hall on the kitchen side. She had a cup of water that she must have taken from the kitchen on her way through. Her sweater was straight. Her hair was in order. Her face was fixed, as a picture is fixed to a wall: level, and not going anywhere. She went and stood by the bookcase." },
       { t: 'p', text: "Kasia had seen her come out of that hall by herself. She had not seen him come out of it. He had been at the front door for two minutes with a clicker in his hand, in front of everybody." }
     ] },
-    { t: 'p', text: "Kasia looked at Caroline for a while. She did not go down to her. She did not raise the camera. He watched her put it somewhere. He had watched women on this street put things somewhere all year, and he knew the look of a drawer being shut on something." },
+    { t: 'p', text: "Kasia looked at Caroline for a while. She did not go down to her. She did not raise the camera. He watched her put it somewhere, and he knew the look of a lid being set down on something." },
     { t: 'p', text: "A minute later Kasia’s look came off Caroline and went across the room, slowly, as if it had been looking for something else all along and had only now remembered what. It found him." },
     { t: 'choice', id: 's6e03c12_kasia', style: 'action', prompt: "Kasia, from the stair. Her look has found you.", options: [
       { tag: 'Meet it', text: "Hold it.",
@@ -54,7 +54,7 @@ PART('two_minutes', {
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "She went down the steps without looking back. There was no Saab at the curb. They had walked, and they walked home, up Jordan under the streetlights toward the Kappa Rho end." },
     { t: 'p', text: "Bernie turned round on the sidewalk, walking backward for three steps, and called up to the porch, “Great house. Great cookies.” She had not heard one word of anything. She had had a lovely time." },
-    { t: 'p', text: "That was all. No text came after, and he did not wait for one. Nothing came about the door at the end of the back hall, or the house, or the next time. She had said two minutes apart, and they had been two minutes apart, and she had gone home." },
+    { t: 'p', text: "That was all. No text came after, and he did not wait for one. She had said two minutes apart, and they had been two minutes apart, and she had gone home." },
     { t: 'if', cond: "f.s6ClosetFirst === 'him'", then: [
       { t: 'p', text: "He went back down the hall and found the green door shut, as she had said she was able to shut it. He snapped the padlock through the hasp and stood for a second with his hand on the paint. Then he went back to the front door." }
     ] },
