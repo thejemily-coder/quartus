@@ -54,7 +54,7 @@ PART('cold_open', {
     { t: 'p', text: "She put her feet to the floor and put her shoes on, the left and then the right. She took her own cup from the sill. She went past him and out through the front hall, and she did not hurry, and she did not look to see whether he came." },
     { t: 'p', text: "He followed her out of his own house at nine in the morning. Sully’s door was shut. Through the kitchen arch he could see the chart on the refrigerator, under its crooked magnet, with yesterday’s number on it and not yet today’s." },
     { t: 'p', text: "The two chairs stood on the porch against the wall, the one with the tape and the one with the paint. Neither of them looked at the chairs." },
-    { t: 'p', text: "The Saab was not at the curb. He looked up the street and down it, and then he understood, and followed her to the corner. It was round on Tenth, where she had stopped for him the night before, with the top up. He had seen that top up perhaps twice since he had known the car." },
+    { t: 'p', text: "The Saab was not at the curb. He looked up the street and down it, and then he understood, and followed her to the corner. It was round on Tenth, where she had let him out the night before, and the top was up. Last night it had been down all the way to the gate. He had seen that top up perhaps twice since he had known the car." },
     { t: 'p', text: "It was the first precaution. Nobody had yet given it a name." },
     { t: 'card', kind: 'time', text: "SATURDAY, SEPTEMBER 4 · 9:14 AM" },
     { t: 'card', kind: 'act', text: "CAREFUL" }

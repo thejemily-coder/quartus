@@ -108,10 +108,10 @@ PART('session_two', {
       ] }
     ] },
     { t: 'choice', id: 's6e02m6_wind', style: 'dialogue', prompt: "“A county that regards the Democrats as a weather event.”", options: [
-      { tag: 'Ellsworth', text: "“Weather hits. Ellsworth’s a sheriff. Sheriffs get votes you don’t count.”",
+      { tag: 'Ellsworth', text: "“Weather hits. Ellsworth was a sheriff. Sheriffs get votes you don’t count.”",
         fx: { flag: { s6e2Wind: 'ells' }, log: "Tue Sep 7, Wells. Lincoln called the Senate race weather. I stuck up for Ellsworth: sheriffs get votes you don't count." },
         blocks: [
-          { t: 'p', text: "“Weather hits,” Wes said. “Ellsworth’s a sheriff. Sheriffs get votes you don’t count. Guys who never voted for a Democrat in their life vote for the man who came out when their barn was on fire.”" },
+          { t: 'p', text: "“Weather hits,” Wes said. “Ellsworth was a sheriff. Sheriffs get votes you don’t count. Guys who never voted for a Democrat in their life vote for the man who came out when their barn was on fire.”" },
           { t: 'p', text: "“That is an argument,” said Lincoln, writing, “from barns. I will enter it. I do not find it persuasive. I find it touching, which is worse for you.”" },
           { t: 'if', cond: "(s['wes.politics'] || 0) > -10", then: [ { t: 'set', fx: { stat: { 'wes.politics': -1 } } } ] }
         ] },

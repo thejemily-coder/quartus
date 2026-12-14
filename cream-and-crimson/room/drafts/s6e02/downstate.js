@@ -27,10 +27,9 @@ PART('downstate', {
     { t: 'p', text: "She pulled off onto a gravel shoulder beside a field. He could see a fence and some standing corn, and nothing past it. She turned the key back. The headlamps went out. The engine began to tick." },
     { t: 'p', text: "She reached behind her for the folder and took out one sheet. She put on the map light. It made a small yellow place over the shifter, and they both sat at the edge of it." },
     { t: 'p', text: "It was the page as it had run, sent down from Chicago that morning as a file and printed in the basement. *The Lakefront Weekly.* Page eleven. There was an advertisement for a futon store down the outside, and across the top, in a typeface with small feet on it, *A LETTER FROM DOWNSTATE*, and under that, smaller, *by E. Reade.*" },
-    { t: 'p', text: "The rule since June was that he read it first, and read it to her. She did not hand it to him. She held it in the light, in both hands, and read it herself." },
+    { t: 'p', text: "The rule since June was that he read it first, in her hand, and gave her his one note. She did not hand it to him. She held it in the light, in both hands, and read it herself." },
     { t: 'p', text: "“‘The university in this town does not observe Labor Day. It observes labor, which is cheaper.’”" },
     { t: 'p', text: "She read in the desk voice, low and even, and she read without a fault. She did not stumble and she did not hurry. Her hands were perfectly still on the paper." },
-    { t: 'p', text: "“‘At the grill in the student union three women in hairnets had turned eleven hundred hamburgers by two o’clock. I asked one of them whether she minded working the holiday, and she asked me which holiday.’”" },
     { t: 'p', text: "It was good. It was better in print than it had been in pencil; the sixteen words were gone and nothing had been put where they were. And she was furious. He had known it at the corner. He knew it now from how correctly she sat. The two things ran in the car together for six minutes, the column and whatever was behind it, and she kept them in separate hands and did not spill either." },
     { t: 'if', cond: "f.s6MarginNote === 'word'", then: [
       { t: 'p', text: "“‘On the lawn in front of the administration building a man was *at work* on a mower, in long rows, and behind him the dean’s office sat *idle*, with its lights off and a card in the door giving the hours.’”" },
@@ -38,7 +37,7 @@ PART('downstate', {
     ], else: [
       { t: 'p', text: "The mower went by, and the dean’s office with its card in the door." }
     ] },
-    { t: 'p', text: "“‘On the street where the fraternities stand it is a dry week, by rule, and the porches are full of young men holding lemonade in paper cups, with the faces of hostages.’”" },
+    { t: 'p', text: "She read the hairnets and the holiday, and the porches full of lemonade, and the faces of hostages." },
     { t: 'if', cond: "f.s6MarginNote === 'cut'", then: [
       { t: 'p', text: "She went straight on from the hostages to the bus driver. There had been a sentence between them on Wednesday, with a notice in it and a doormat. He had put a bracket at each end of it. It was not there. She did not pause where it had been, and her voice did not change. He heard the hole anyway. It was a good sentence, and she had cut it because he had said to, and she had not told him." }
     ], else: [
@@ -46,8 +45,8 @@ PART('downstate', {
       { t: 'p', text: "It had run. It was lying in doorways in Chicago tonight, in stacks, with that door in it." }
     ] },
     { t: 'p', text: "She read the bus driver and the locksmith and the girl in the ticket window. She came to the end." },
-    { t: 'p', text: "“‘By six the mower was in its shed and the grill was scraped, and the only people in town still at work were the ones who were paying to.’”" },
     { t: 'if', cond: "f.s6MarginNote === 'keep'", then: [
+      { t: 'p', text: "“‘By six the mower was in its shed and the grill was scraped, and the only people in town still at work were the ones who were paying to.’”" },
       { t: 'p', text: "“You wrote *keep*,” she said, flatly. “I kept it.”" }
     ] },
     { t: 'p', text: "She folded the sheet in three, like a letter. She took the pencil out of the wire of the notebook and held it out to him with the sheet, by their far ends." },
@@ -61,7 +60,7 @@ PART('downstate', {
     { t: 'p', text: "“Hayes Albright saw,” she said." },
     { t: 'p', text: "She said it to the windshield. She said it quietly. He had never heard her raise her voice, and she did not raise it now. It went down, and he liked that less." },
     { t: 'p', text: "He had known that it would go round. That was what the steps had been for. He had not let himself follow it the two hundred yards up Jordan, to a dining room with white cloths, and a chair at a table, and her in the chair." },
-    { t: 'p', text: "“My whole house has it by lunch. A girl on my floor is seeing a Zeta. He had it from Hayes Albright before midnight, and she had it from him at eleven this morning, and I had it at one, at my own table, over a salad, in the present tense. ‘He takes her out by the front door.’ It had the steps in it, and the three of them sitting there.”" },
+    { t: 'p', text: "“My whole house has it by lunch. A girl on my floor is seeing a Zeta. He had it from Hayes Albright in the first minutes after midnight, and she had it from him at eleven this morning, and I had it at one, at my own table, over a salad, in the present tense. ‘He takes her out by the front door.’ It had the steps in it, and the three of them sitting there.”" },
     { t: 'p', text: "The engine ticked." },
     { t: 'p', text: "“I am told that the house has a back door, and that it is the nearer one. You took her out by the front, down the steps, past the one man on that porch who would enjoy it.”" },
     { t: 'p', text: "She breathed in. He heard it." },
@@ -103,8 +102,9 @@ PART('downstate', {
     { t: 'p', text: "“It wasn’t that,” he said." },
     { t: 'p', text: "She waited." },
     { t: 'p', text: "“I picked the door before I picked her. I was on the porch with a cup. I hadn’t met her yet. The Zetas had the front steps, and that’s why it was the front steps.” He kept his eyes on the corn. “It was for Reid.”" },
+    { t: 'set', fx: { log: "Thu Sep 9. In her car I told her I picked the door for Reid." } },
     { t: 'p', text: "The name had not been said in the car all night. Now it had been, and it stayed there." },
-    { t: 'p', text: "“Friday, at the Union. You had the paper. He told his story, and I was looking right at him when he got to the end of it. His shoulders came down. His arm went heavy on your chair. Like a guy who’d been carrying something all week and didn’t know it till he set it down.” He breathed. “And today. He bought me lunch. He had it from Hayes before breakfast. He said I was running a program. I’ve never seen him look at me with less in it, not once since I’ve known him. Every time he gets to tell one of those about me, he quits wondering about anything else. I saw it twice. I didn’t make it up.”" },
+    { t: 'p', text: "“Friday, at the Union. You had the paper. He told his story, and I was looking right at him when he got to the end of it. His shoulders came down. His arm went heavy on your chair.” He breathed. “And today. He bought me lunch. He had it from Hayes before breakfast. He said I was running a program. I’ve never seen him look at me with less in it, not once since I’ve known him. Every time he gets to tell one of those about me, he quits wondering about anything else. I saw it twice. I didn’t make it up.”" },
     { t: 'p', text: "She did not say anything. Her hands were on the wheel, and he watched them. They did not move. Then the right one came off and took hold of the gear lever, as if the car had been moving." },
     { t: 'p', text: "“On Friday,” she said. It was not a question. She was looking through the windshield at nothing, and she seemed to be reading something there. “I felt the arm. I thought that he was tired.”" },
     { t: 'p', text: "The engine ticked." },
@@ -118,14 +118,14 @@ PART('downstate', {
     { t: 'p', text: "“She is a junior in the business school,” she said. “I have classes in that building. So have you. Somebody will say it to her in a hallway. It will be a boy, and he will be pleased with himself, and she will have to decide what to do with her face.” Her voice was level. “And it was not an accident, and it was not vanity. Vanity I could have despised and been done with. You stood on a step and chose who was to watch. You chose him for his mouth, and it *worked.*”" },
     { t: 'p', text: "He thought of a girl on a porch rail with four pens in her fist. *Green is money.* She had been quick, and good company, and she had told him her terms before he had told her anything. He had liked her. He had walked her down four steps for an audience, and she had known it by the sidewalk and had been decent about it. Caroline had never laid eyes on her and was taking her part in a parked car. It was the right part to take. He would have liked to be the one who had taken it." },
     { t: 'p', text: "She had her right hand on the gear lever still. It was shaking. He could see it against the dark of the console, the white cuff and the hand below it. She looked down at it too. She took it off the lever and put it in her lap, and put the other hand over it." },
-    { t: 'p', text: "There was a thing under all that she had said, and she did not say it. At nine o’clock on Wednesday she had had her forehead on his chest, on a rail bed, laughing. It had been ten o’clock an hour later. She left that out. She did not say that she was jealous. It was not a word she would have left standing in anybody’s copy, and she did not put it in her own." },
-    { t: 'p', text: "She left out something else. There had been a Thursday before the Wednesday. There had been a yellow dress, and a staircase, and she had known about it for six days and had not said one word. He had put Friday’s lunch into the car himself, five minutes ago, and she had gone round it to get to the arm on her chair. She could have said it now. It would have been a second count, and a fair one. She had drawn up the whole charge, in the dark, in full sentences, and she had left that off it. He saw her do it, and he did not know what to do with what he saw." },
+    { t: 'p', text: "She had charged him with a girl, in full sentences, and left off everything else he had done that week. He noticed what was missing, and did not touch it." },
     { t: 'p', text: "A truck went by on the county road with its brights up. For two seconds the whole car was lit. He saw her face. It was white, and composed, and her eyes were quite dry. Then it was dark again, and the gravel the truck had thrown ticked down along the fence." },
     { t: 'p', text: "“There is a sophomore in my house called Natalie Weller,” she said." },
     { t: 'p', text: "He waited. It was not a change of subject. He could hear that it was not." },
     { t: 'p', text: "“She is kind, and she is thorough, and on Monday she asked me across the soup whether you were a good man. She had heard two accounts and wished to know which was the real one.”" },
     { t: 'p', text: "She did not tell him what she had answered. He waited for that as well, and it did not come." },
     { t: 'p', text: "“She will be put in your way. Girls like her are, with men who have a number. Somebody will think it a kindness to both of you.” She turned her head then, for the first time since the corner, and looked at him. “She’ll want you to be good. Be careful with her.”" },
+    { t: 'p', text: "It had a contraction in it. She did not go back for it." },
     { t: 'p', text: "He had heard the first name once, on a Saturday on Jordan, attached to a lamp shade and to a car that had been packed on a theory of weight. He had not known that it had a surname. Now it had one, and Caroline had given it to him herself, in the dark, as somebody he might do harm to." },
     { t: 'choice', id: 's6e02c12_natalie', style: 'dialogue', prompt: "“She’ll want you to be good. Be careful with her.”", options: [
       { tag: 'Recall', text: "“The one who packed your car.”",
@@ -154,7 +154,7 @@ PART('downstate', {
     { t: 'p', text: "He did not have anything to say that was any good. He put his hand on the door." },
     { t: 'p', text: "“Wes,” she said." },
     { t: 'p', text: "It was not how she had said it on the steps on Monday. He turned. She had let go of the wheel. She took a fistful of his shirt at the chest, the whole front of it, and pulled, and kissed him." },
-    { t: 'p', text: "He had been kissed by her in five places. He had the count, as he had the count of everything. She had been answering him, and settling a thing, and glad, and in a hurry, and once in the dark she had not been able to stop. This was none of those." },
+    { t: 'p', text: "He had the count of her kisses, as he had the count of everything, and this was not any of them." },
     { t: 'p', text: "It was hard. Her eyes were open at the start of it. He saw them, close, and there was no pardon in them. She was as angry as she had been in the field. She kissed him as if it were one more thing that she had against him. Her mouth was not kind, and there were teeth in it, and her knuckles were in his breastbone." },
     { t: 'choice', id: 's6e02c13_kiss', style: 'action', prompt: "His hand is on the door. She has him by the shirt.", options: [
       { tag: 'Match', text: "Kiss her back as hard as it is given.",

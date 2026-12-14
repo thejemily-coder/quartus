@@ -19,7 +19,7 @@ PART('careful', {
   heat: 2,
   blocks: [
     { t: 'p', text: "With the top up the Saab was a different room. It was smaller and darker, and it had a ceiling. He had ridden in it for a year with the sky on, and now the canvas sat four inches over his head, and he could hear her breathe." },
-    { t: 'p', text: "She went east on Third. It was six minutes. She drove them at the limit, with both hands, past the stadium lots and the car wash and a church with its sign already changed for Sunday." },
+    { t: 'p', text: "She went east on Third. It was six minutes. She drove them at the limit, with both hands, past the tire place and the car wash and a church with its sign already changed for Sunday." },
     // E1 READ P2 — s6KissAfter (nothing | okay | name): the first words between them since "I won't."
     { t: 'if', cond: "f.s6KissAfter === 'okay'", then: [
       { t: 'p', text: "“You are going to say ‘okay,’” she said, at the second light. “I can see it coming up the road.”" },
@@ -89,13 +89,13 @@ PART('careful', {
       { t: 'if', cond: "f.s6WhatYouWant === 'quiet'", then: [
         { t: 'p', text: "That made two questions in two days, and this one he had not needed her name to carry." }
       ], else: [
-        { t: 'p', text: "That made two questions in two days, and he had put both of them flat." }
+        { t: 'p', text: "That made two questions in two days, and he had asked both of them out loud." }
       ] }
     ] },
     { t: 'p', text: "He did not ask a third." },
     { t: 'p', text: "There was a third. It had been in the car since the corner of Tenth. She had sat at a table in the Union yesterday at half past twelve, with a newspaper, while her boyfriend told Thursday night back to the two of them, from the pong table to the third floor, and was proud of it. She had turned a page. Whether she had already had it from somebody else by then, Wes did not know and would not find out. Nine hours after that lunch she had driven him to a gate." },
-    { t: 'p', text: "She had not said a word about it then, and she was not saying one now. He waited for it. He waited through the cup going round in her hands, and through the witnesses, and through the count of the town. It was in the car like a third coffee. She drank her own around it. There was a yellow dress in it and a staircase and twenty to six in the morning, and she had the outline of all that, and she looked through the windshield at a cart corral." },
-    { t: 'p', text: "He understood by degrees that he was not going to be handed it. He understood too that not being handed it was not the same as being let off. If she had asked him he would have had something to do. He would have had to answer. What she gave him was a parking lot, and her profile, and a thing he could not thank her for, since nobody had mentioned it." },
+    { t: 'p', text: "She had not said a word about it then, and she was not saying one now. He waited for it. He waited through the cup going round in her hands, and through the witnesses, and through the count of the town. It was in the car like a third coffee. She drank her own around it. There was a yellow dress in it and a staircase and a morning, and she had the outline of the first two, and she looked through the windshield at a cart corral." },
+    { t: 'p', text: "He understood by degrees that he was not going to be handed it. He understood too that not being handed it was not the same as being let off." },
     { t: 'p', text: "He did not raise it. It was hers to raise." },
     { t: 'p', text: "“That is what I have,” she said, “for a Saturday.”" },
     // E1 READ P4 — s6TruePart (which | okay | other): his word when she is done.
@@ -114,7 +114,6 @@ PART('careful', {
       ] }
     ] },
     { t: 'p', text: "She set her cup on the dashboard, up against the glass. She looked in the mirror. Then she turned her head and looked at the lot, all of it, from the store doors along the first row and down the second, as she might have read a column for a wrong date. She did it without any embarrassment. She did not pretend to be looking for anything else." },
-    { t: 'p', text: "It was that look that told him what careful was going to be. It was going to be this: her eyes going over a place and coming back, every time, before anything. She would be as good at it as she was at the rest." },
     { t: 'p', text: "Then she pressed the catch on her belt and let it run back, and turned in the seat, and kissed him." },
     { t: 'p', text: "It was shorter than the gate, and surer. She had not had to find out anything this time. Her mouth tasted of coffee and not of peppermint, and it was warm from the cup. Her hand took hold of his collar, on the left side, and held it shut, as if he might otherwise get out." },
     { t: 'p', text: "His own hands were on his knees. He had put them there without thinking. She reached down for the right one, without looking and without taking her mouth from his, and lifted it, and put it against her jaw. Then she let go of it. It was the first time she had ever told his hand anything at all." },

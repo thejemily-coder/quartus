@@ -90,10 +90,10 @@ PART('rule_three', {
           { t: 'p', text: "“Copy. Mine was loud.” She flexed her toes against the wall. “Rush is loud. There’s a girl on this floor who does the chant in her *sleep.* I have it on tape. I’m saving it for her wedding.”" },
           { t: 'p', text: "That was all of it. She had offered him one word and he had paid one, and she closed the account. She did not look at him as if there were more." }
         ] },
-      { tag: 'Truth', text: "“I did a thing Thursday I’m not proud of. That’s the true part. The rest is upkeep.”",
+      { tag: 'Truth', text: "“I did a thing Thursday I’m not proud of. That’s the whole of it. The rest is upkeep.”",
         fx: { flag: { s6PiperWeek: 'true' }, log: "Tue Sep 7, Sig Theta. Night eight. She asked how the first week was. I told her about Thursday, without a name. She hadn't asked." },
         blocks: [
-          { t: 'p', text: "“I did a thing Thursday I’m not proud of,” he said. “That’s the true part. The rest is upkeep.”" },
+          { t: 'p', text: "“I did a thing Thursday I’m not proud of,” he said. “That’s the whole of it. The rest is upkeep.”" },
           { t: 'p', text: "She did not turn her head. She put her tongue against the chipped tooth and kept it there, and waited, as she waited on a scanner for the second half of a call." },
           { t: 'p', text: "“There was a party at the house. There was a girl. It was fine, she was nice, it was her idea as much as mine.” He looked at the ceiling. “I was out of the room before it got light. I didn’t leave a note. I didn’t leave anything.”" },
           { t: 'p', text: "Piper thought about it. Her feet stayed on the wall." },
@@ -114,9 +114,9 @@ PART('rule_three', {
         ] }
     ] },
     { t: 'p', text: "She asked him nothing else. She did not ask where he had been on Friday, or on any day. Rule one was hers, and she kept it in both directions as a matter of pride. She told him instead about the booth, where the chair was still wrong. At some point she got cold, and reached down without looking for his shirt and not her own, and put it on unbuttoned." },
-    { t: 'p', text: "He lay in a twin bed that was not built for it and listened to her. He thought that with her nothing was owed and nothing was hidden. Nobody was keeping a list. She was not careful with him and did not want him careful with her. He would go down her fire escape lighter than he had come up it. He knew that already, at half past twelve, as a man knows that a column will foot. And at twenty past five that afternoon he had been kissed in a navy Saab, with his book bag on his knees and a fist on the knot of his tie, for about as long as it takes to say a word. It was still on him. It had been on him the whole way up the iron and the whole time since, and nothing in this room had touched it, and he had not wanted anything to. Both were the same Tuesday. He could not find the place where they met, and he noticed that he could not. It seemed to him a thing to look at properly some other week, and Piper was telling him about a guy in Ellettsville. He listened to that." },
+    { t: 'p', text: "He lay in a twin bed that was not built for it and listened to her. Nobody was keeping a list. She was not careful with him and did not want him careful with her. He would go down her fire escape lighter than he had come up it. He knew that already, at half past twelve, as a man knows that a column will foot. Piper was telling him about a guy in Ellettsville. He listened to that." },
     { t: 'card', kind: 'time', text: "1:35 AM" },
-    { t: 'p', text: "“Socks,” Piper said. She had sat up all at once, as she did everything. She took his shirt off and threw it at him. “Go. Rule three. I’ve got a nine o’clock and a booth at ten, and Jo’s twenty percent is going to walk in here some night and I want it to be a night you’re not in it.”" },
+    { t: 'p', text: "“Socks,” Piper said. She had sat up all at once, as she did everything. She took his shirt off and threw it at him. “Go. Rule three. I’ve got a nine o’clock, and a booth tomorrow night, and Jo’s twenty percent is going to walk in here some night and I want it to be a night you’re not in it.”" },
     { t: 'p', text: "He dressed. He took the watch off the sill and buckled it on. She stood at the window in the WIUX shirt and nothing else, with her arms folded, and when he had one leg over the sill she kissed him, once, quickly, on the corner of the mouth, as a mechanic slaps a fender." },
     { t: 'p', text: "“Good lap,” she said." },
     { t: 'p', text: "He went down the iron. At the turn of the stair he looked up. She had come out onto the landing in her bare feet and had her hand on the chain of the roof ladder. She was saying something to it, low. It was what she had done in August. He did not hear the words this time either, and they were not for him. He went on down." },

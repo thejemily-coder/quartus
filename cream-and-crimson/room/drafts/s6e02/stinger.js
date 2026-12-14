@@ -15,7 +15,7 @@ PART('stinger', {
     { t: 'p', text: "A porch swing, a string of white lights stapled along the gutter, a cooler with the lid off. Five people Rachel Abrams half knew: two Beta O’s, a Zeta’s girlfriend with her phone in her lap, a boy from her stats section. Rachel had one drink. She had had it since ten." },
     { t: 'p', text: "Somebody said “the Lambda.” Somebody said “which one,” and somebody said “the one who goes through girls,” and the Zeta’s girlfriend sat up, and it was going to be told again, wrong, with the parts moved round to make it better." },
     { t: 'p', text: "Rachel told it first." },
-    { t: 'p', text: "She told it right. That her friend had asked him, out loud, and he had said yes. That he had been careful the whole time, her friend’s word. That he had been shaking, after, and her friend had thought it was nerves and been sweet about it. That afterward her friend had told him about the Runcible Spoon, the pancakes the size of the plate, the bathtub with the goldfish in it." },
+    { t: 'p', text: "She told it right. That her friend had asked him, out loud, and he had said yes. That he had been careful the whole time, her friend’s word. That afterward her friend had told him about the Runcible Spoon, the pancakes the size of the plate, the bathtub with the goldfish in it." },
     { t: 'p', text: "“And she goes, ‘Nobody ever takes me to breakfast. I’m not hinting.’” Rachel turned the cup. “And she *was* hinting. She was hinting so hard.”" },
     { t: 'p', text: "The porch laughed. It was the warm kind, at a boy, and it was over in a second. One of the Beta O’s said, “Oh, *no,*” happily." },
     { t: 'p', text: "Rachel did not laugh. She waited until it was done. Then she went on, in the same voice." },

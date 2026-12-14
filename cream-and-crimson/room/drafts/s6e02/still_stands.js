@@ -6,7 +6,7 @@
 // b4 ★ Courtney across Kirkwood, 2:40 PM, with Rachel Abrams (smoothie, the lavaliere). She does not speak or cross. E1 READ P21 (s6CourtneyMorning porch | library)
 //    = the shape of her look and wave, one if-block. Rachel looks a second longer and takes her elbow. He lifts a hand: the wrong size; there is no right one. sets s6CourtneySeen.
 // b5 the porch at dusk: Dell's laptop in the front-room window, "Only Girl (In the World)" (online Tue Sep 7; on sale today; laptop only, never radio), four times, Drew closes it with one finger.
-//    DEVIATION (minor): the sheet says "Friday before a home game"; IU plays at Western Kentucky on Sat Sep 11, 2010 (the next home game is Akron, Sep 25), so no game is named.
+//    DEVIATION (minor): the sheet says "Friday before a home game"; IU has a bye on Sat Sep 11, 2010 (at Western Kentucky Sep 18; next home game Akron, Sep 25), so no game is named.
 // b6 the CORRECTIONS DESK thread: nothing since the semicolon; the lamp on at seven; he does not text. S6E02-15 (user; NO PHONE RULE; calls as usual):
 //    call #141, Fri 9:31 PM, 11 min, outgoing (calls.count +1; after careful's #139 Sat and the_sixth's #140 Mon). The habit (shown in full in careful
 //    and the_sixth) is only referenced in one clause: he tells her first who is on the porch. Ordinary: her philanthropy shift tomorrow 4-6 (okay_so's
@@ -52,7 +52,7 @@ PART('still_stands', {
       { from: 'tanner', text: "reunion. halo. the 14th.", time: 'Fri 11:30 AM' },
       { from: 'tanner', text: "reach. my room. naveen says he's good now. naveen is lying.", time: 'Fri 11:31 AM' }
     ] },
-    { t: 'p', text: "In August Tanner had asked when the floor would get back together, and Wes had told him when he had a floor. Tanner had evidently got a floor. The game came out on Tuesday; Tanner had it on preorder. Naveen, an independent now and forever, with a MacBook and opinions, said he was good. Naveen was always lying about Halo." },
+    { t: 'p', text: "In August Tanner had asked when the floor would get back together, and Wes had told him when he had a floor. Tanner had evidently got a floor. The game came out next Tuesday; Tanner had it on preorder. Naveen, an independent now and forever, with a MacBook and opinions, said he was good. Naveen was always lying about Halo." },
     { t: 'choice', id: 's6e02m13_halo', style: 'phone', app: 'sms', thread: 'Briscoe 4', time: 'Fri 11:33 AM', prompt: "Tanner: *reunion. halo. the 14th.*", options: [
       { tag: 'In', text: "*in*", sms: "in",
         fx: { flag: { s6e2Halo: 'in', s6HaloFourteenth: true }, log: "Fri Sep 10. Tanner called a 4N reunion for the new Halo on Tuesday the 14th. I'm in." },
@@ -103,7 +103,7 @@ PART('still_stands', {
       { from: 'wes', text: "CORRECTIONS DESK · outgoing call", time: 'Fri 9:31 PM' }
     ] },
     { t: 'p', text: "He told her first who was on the porch, as he did now, and she said, “Then Mr. Sullivan may take the minutes,” and Sully raised his Coke to the street." },
-    { t: 'p', text: "“I am at my desk,” she said. “Tomorrow from four until six I am at a philanthropy table on the lawn of the house, painting the faces of children. I have been given the butterflies.”" },
+    { t: 'p', text: "“I am at my own desk, in my room, with the door shut,” she said. “Tomorrow from four until six I am at a philanthropy table on the lawn of the house, painting the faces of children. I have been given the butterflies.”" },
     { t: 'p', text: "“You’ll be terrible at butterflies.”" },
     { t: 'p', text: "“I shall be exact at them. A child does not want a butterfly. A child wants to have been chosen for one.” She talked for eleven minutes, about the butterflies and the tiger the girl beside her would be doing, and the tiger’s known faults. Neither of them said Thursday. When she said goodnight it was to the porch as much as to him, and Sully said, “Night,” toward the phone, and she said, “Goodnight, Mr. Sullivan,” and was gone." },
     { t: 'set', fx: { stat: { 'calls.count': 1 } } },

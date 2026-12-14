@@ -48,7 +48,7 @@ PART('her_own_room', {
     { t: 'p', text: "“Jimmy.”" },
     { t: 'p', text: "That was all of it between them, and it was not nothing. She came down the walk and turned north." },
     { t: 'p', text: "She walked up the far side of Jordan alone, two hundred yards, past the Lambda porch, and did not turn her head. Her bag was on her shoulder and her hand was on the strap. Wes did not lift his. Sully watched her go all the way past, and then looked down into his Coke as if somebody had dropped something in it." },
-    { t: 'p', text: "He had braced for it all evening. He had sat in the chair since dark and watched the Zeta second floor, and told himself he was watching the street, and waited for that light to go out with her on the far side of it. It had not happened. She was walking home. And the relief that went through him was the ugliest thing he had felt all week, worse than Thursday, because there was not one ounce of it that was his to feel. He had no claim on which room she slept in. He had a parking lot and a coffee and a sentence. She had said *the paper* to Reid, and Reid had heard the *Daily Student*. Wes knew which paper she meant, and that it was in Chicago." },
+    { t: 'p', text: "He had braced for it all evening. He had sat in the chair since dark and watched the Zeta second floor, and told himself he was watching the street, and waited for that light to go out with her on the far side of it. It had not happened. She was walking home. And the relief that went through him was the ugliest thing he had felt all week, worse than Thursday, because there was not one ounce of it that was his to feel. He had a parking lot and a coffee and a sentence. She had said *the paper* to Reid, and Reid had heard the *Daily Student*. Wes knew which paper she meant, and that it was in Chicago." },
     { t: 'set', fx: { flag: { s6ReidStayOver: 'declined' } } },
     { t: 'p', text: "Sully slid off the rail at a quarter to eleven, said, “Going up,” to nobody in particular, and went in. Naveen shut the laptop without being asked anything and followed him, with the cord trailing." },
     { t: 'p', text: "At ten to eleven, on the second floor of the Kappa Rho house, at the front, a lamp came on. It was warm, and it stayed inside its shade." },
@@ -61,7 +61,7 @@ PART('her_own_room', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
             { from: 'CORRECTIONS DESK', text: "It is doing its work. So am I. Goodnight.", time: 'Sun 10:54 PM' }
           ] },
-          { t: 'p', text: "Twelve words, with capitals and full stops. A shade, a desk, a time of night. Anyone at all could have read it." }
+          { t: 'p', text: "Nine words, with capitals and full stops. A shade, a desk, a time of night. Anyone at all could have read it." }
         ] },
       { tag: 'Nothing', text: "Put the phone face down on the arm of the chair.", noSend: true,
         fx: { flag: { s6e2Lamp: 'nothing' }, log: "Sun Sep 5, late. Her lamp came on. I put the phone face down and sent nothing." },
