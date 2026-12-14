@@ -3,6 +3,14 @@ ep, dbdir, prevmd, out = sys.argv[1:5]
 d=json.load(open(f'{dbdir}/saves/canon.json'))
 def _unpack(x):
     import base64,gzip
+    if isinstance(x,dict) and 'gzParts' in x:
+        gz=''
+        for i in range(int(x['gzParts'])):
+            pd=json.load(open(f'{dbdir}/saves/canon~p{i}.json'))
+            pd=pd.get('data',pd) if isinstance(pd,dict) else pd
+            assert pd.get('updatedAt')==x.get('updatedAt'), f'part {i} is stale'
+            gz+=pd['gz']
+        return json.loads(gzip.decompress(base64.b64decode(gz)).decode())
     if isinstance(x,dict) and 'gz' in x: return json.loads(gzip.decompress(base64.b64decode(x['gz'])).decode())
     if isinstance(x,dict) and 'packed' in x: return json.loads(x['packed'])
     return x

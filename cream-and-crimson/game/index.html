@@ -623,19 +623,48 @@ async function gunzipB64(b64){
   const ds = new DecompressionStream('gzip');
   return await new Response(new Blob([bytes]).stream().pipeThrough(ds)).text();
 }
+/* A save whose packed form would pass the cap is split: the main doc holds { gzParts:n }
+   and the gzip text lives in sibling docs <path>~p0 ... ~p(n-1). Parts are written first,
+   the main doc last, so a reader never sees a main doc pointing at missing parts. */
+const GZ_PART = 200000;
 async function cloudPayloads(json){
   const o = JSON.parse(json); delete o.undo;
   const plain = JSON.stringify(o), out = [];
+  const meta = { version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null };
   if(typeof CompressionStream === 'function'){
-    try{ out.push({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, gz: await gzB64(plain) }); }catch(e){}
+    try{
+      const gz = await gzB64(plain);
+      if(gz.length <= 250000) out.push(Object.assign({ gz }, meta));
+      else {
+        const parts = [];
+        for(let i=0;i<gz.length;i+=GZ_PART) parts.push(gz.slice(i, i+GZ_PART));
+        out.push(Object.assign({ gzParts: parts.length, __parts: parts }, meta));
+      }
+    }catch(e){}
   }
   out.push(o);
-  out.push({ version:1, slot:o.slot||SLOT, updatedAt:o.updatedAt||null, packed:plain });
+  out.push(Object.assign({ packed:plain }, meta));
   return out;
 }
-async function decodeRemote(remote){
+async function setDoc(path, body){
+  if(!body.__parts){ await db.doc(path).set(body); return; }
+  const parts = body.__parts, main = Object.assign({}, body); delete main.__parts;
+  for(let i=0;i<parts.length;i++) await db.doc(path + '~p' + i).set({ part:i, of:parts.length, updatedAt:main.updatedAt, gz:parts[i] });
+  await db.doc(path).set(main);
+}
+async function decodeRemote(remote, path){
   if(!remote) return null;
   try{
+    if(remote.gzParts && path){
+      let gz = '';
+      for(let i=0;i<remote.gzParts;i++){
+        const ps = await db.doc(path + '~p' + i).get();
+        const pd = ps && ps.exists ? ps.data() : null;
+        if(!pd || pd.updatedAt !== remote.updatedAt || typeof pd.gz !== 'string') return null;
+        gz += pd.gz;
+      }
+      return JSON.parse(await gunzipB64(gz));
+    }
     if(remote.gz) return JSON.parse(await gunzipB64(remote.gz));
     if(remote.packed) return JSON.parse(remote.packed);
   }catch(e){ return null; }
@@ -654,7 +683,7 @@ async function flush(path){
     let tries = 0;
     while(!ok && tries < 2){
       tries++;
-      try{ await db.doc(path).set(body); ok = true; }
+      try{ await setDoc(path, body); ok = true; }
       catch(e){
         const code = e && e.code;
         if((code === 'unavailable' || code === 'resource_exhausted') && tries === 1){ await sleep(800 + Math.random()*1200); continue; }
@@ -695,7 +724,7 @@ async function initDb(){
     if(!db){ setSync('local'); return; }
     const snap = await db.doc('saves/' + SLOT).get();
     let remote = snap && snap.exists ? snap.data() : null;
-    remote = await decodeRemote(remote);
+    remote = await decodeRemote(remote, 'saves/' + SLOT);
     const lt = Date.parse(state.updatedAt||0) || 0, rt = Date.parse(remote && remote.updatedAt || 0) || 0;
     if(remote && rt > lt && view === 'title'){
       state = normalize(remote); lastBody = JSON.stringify(Object.assign({}, state, {updatedAt:0}));
