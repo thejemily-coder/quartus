@@ -795,3 +795,11 @@ Scenes: 8, 9.
 **Q6. How far does Wednesday's late walk go?**
 (a) **ASSUMED:** The same rung as the rail bed (long kisses, hands over clothes), angrier; Friday's closet is the first time it goes further. · (b) A notch past the rail bed already, so that Friday is an escalation of Wednesday rather than a break from it.
 Scenes: 15, 22.
+
+## REVISION NOTES (user answers after the beat sheet; these govern over the sheet)
+- REV-9: Saturday afternoon = the IDS newsroom (as assumed).
+- REV-10 THURSDAY ORDER CHANGED: Caroline calls at 12:14 while Wes is in Meera's room. He steps into the McNutt hallway and ANSWERS, says truthfully he can't talk freely, and calls back after one walking home (after the 1:10 exit). She does not ask where. No lie, nothing volunteered. Re-plan the 12:14 missed-call seam between mcnutt and where_i_am accordingly (Meera sees him take the call in the hall; her side, one line). Call numbers: 12:14 answered call counts (#144); the call-back is #145; renumber anything after.
+- REV-11: Piper and the note = one dry remark about the fountain pen that night, no name asked (as assumed).
+- REV-12: Reid on the road to Bowling Green Friday (as assumed).
+- REV-13 KENDRA'S NAME REACHES PIPER (CHANGED): on Monday (richmond), from a sister. Piper says she has the name now and that it changes nothing. Keep it light and true to her; roof rules honest.
+- REV-14: Wednesday's walk at rail-bed level, angrier (as assumed).
