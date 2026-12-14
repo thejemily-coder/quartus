@@ -1269,7 +1269,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He thought about it. He had lived in it for eight days. “I don’t know.”"
+     "text": "He thought about it. He had lived in it for six days. “I don’t know.”"
     },
     {
      "t": "p",
@@ -1447,7 +1447,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“My room has a lamp and no shade,” said Caroline. She had put the other subject away, and this one came out light, as a thing of no importance. “The base survived Ohio. The shade did not survive Natalie.”"
+     "text": "“My room has a lamp and no shade,” said Caroline. She had put the other subject away, and this one came out light, as a thing of no importance. “The base survived the move. The shade did not survive Natalie.”"
     },
     {
      "t": "p",
@@ -1475,7 +1475,23 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He had something in his mouth. He stood on a public sidewalk with it, and she looked at him. She looked at him for as long as it would have taken. He did not say it. Something went over her face then and was gone, and by that light he could not have said what it had been."
+     "text": "He had something in his mouth. He stood on a public sidewalk with it, and she looked at him. She looked at him for as long as it would have taken."
+    },
+    {
+     "t": "p",
+     "text": "“There’s a thing I’m going to ask you,” he said. “Not tonight.”"
+    },
+    {
+     "t": "p",
+     "text": "He did not mean the column, and she did not take him to mean it. There were two girls on a porch forty feet off, and a door that locked at one, and a ladder coming tomorrow. He had waited since Chicago to be in the same town with her. He found that he could wait for the right hour of it."
+    },
+    {
+     "t": "p",
+     "text": "“I know,” said Caroline."
+    },
+    {
+     "t": "p",
+     "text": "She said it at once, and not loudly. Something went over her face then and was gone, and by that light he could not have said what it had been."
     },
     {
      "t": "p",
@@ -4473,6 +4489,14 @@ CC.registerEpisode({
      "text": "Wes went to the cooler and got a beer."
     },
     {
+     "t": "p",
+     "text": "He had it open when she came. She did not go round by the fence. She came across the middle of the patio, between the sundresses and the polos, where anybody who liked could watch her do it. She set the ball down on the plywood as she passed the table. She stopped at his left side and put her arm back through his. It lay exactly where it had lain before Bennett Shaw opened his mouth. Then she turned, with him, to face the patio. She did not say a word."
+    },
+    {
+     "t": "p",
+     "text": "Kasia looked at the string of bulbs again."
+    },
+    {
      "t": "if",
      "cond": "(s['wes.temper'] || 0) < 30",
      "then": [
@@ -4526,27 +4550,35 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "She stayed forty minutes."
+     "text": "She stayed forty minutes, and she stayed them on his arm."
     },
     {
      "t": "p",
-     "text": "He knew it was forty because he had the Hamilton on and nothing better to do with his eyes. She did not leave. Leaving would have said something, and she said nothing of the kind. She finished the game. Drew put the cap back on his Sharpie and stepped up as her partner without being asked, and the two of them took the last four cups off the table without a wasted throw. Drew said, “Whitlock,” and she said, “Lindquist,” and they shook hands across a puddle."
+     "text": "“For appearances,” said Caroline, when she had been there a minute. She said it low, to the patio at large, in the voice of a girl reading out a house rule. It was the first thing she had said since Bennett Shaw."
     },
     {
      "t": "p",
-     "text": "After that she let a Pi Theta tell her about a class. It was a long account, with a professor in it and a grading curve, and Caroline stood through it with her head a little on one side and asked two questions that made the girl talk faster. She accepted one beer, in a red cup, and it lasted her the forty minutes. She stood a minute with Bernie by the cooler. She was civil to a Beta Omicron. She laughed, once, in the right place."
+     "text": "He knew the phrase. It was April’s. In April her house and Reid had each told her, separately, that she was on no account to see less of him, because seeing less of him would look like a confession. The two of them had gone about for the rest of that spring on orders, and had made a joke of the orders wherever people could hear. He could do the sum as well as she could. A boy in a visor had said the thing out loud. If she stood off from him now, forty people would watch her agree with it. So he knew why the arm was there. He did not know whether that was the whole of why, and the arm did not say."
     },
     {
      "t": "p",
-     "text": "She did not come near him. In forty minutes she was never closer to him than the length of the plywood. And she never once looked as though she were keeping away. He watched for it, and it was not there to find. It was simply how the patio happened to fall, all night, with her on one side of it and him on the other."
+     "text": "He knew it was forty because he had the Hamilton on and did not trust his eyes with much else. She did not leave, and she did not stand off. Either would have said something, and she said nothing of the kind. She finished the game. The Lambda Nu sophomore at the far end had gone out to the front lawn to watch Rhett be a host, so Drew put the cap back on his Sharpie and took his place, beside the tall Pi Theta. Wes did not throw again. Caroline took her arm back to throw, and returned it after each throw like a book to a shelf. She took the last four cups off the table without a wasted one. Drew said, “Whitlock,” and she said, “Lindquist,” and they shook hands across a puddle."
     },
     {
      "t": "p",
-     "text": "He was on his second beer by then, and after that he was on his third. People kept hitting him on the shoulder. A Lambda Nu senior did it in passing, with the flat of his hand, the way you slap the side of a truck you approve of. Two sophomores did it one after the other. A Beta Omicron in a pink polo came over on purpose to say that Shaw was a clown, that Shaw had always been a clown, and that the house was sorry, and he held out his hand and Wes shook it."
+     "text": "After that she let a Pi Theta tell her about a class. It was a long account, with a professor in it and a grading curve, and Caroline stood through it with her head a little on one side and asked two questions that made the girl talk faster. Wes stood through it too, having no choice in the matter. She accepted one beer, in a red cup, in her free hand, and it lasted her the forty minutes. She was civil to a Beta Omicron. She laughed, once, in the right place. By the cooler Bernie Travers looked at the arm, and then at him, and took the first drink that anybody had seen her take from the can."
     },
     {
      "t": "p",
-     "text": "“Halloran’s boy,” somebody said behind him, to somebody else. “That’s Halloran’s boy.” It was said warmly. It was the best thing they could think of to call him."
+     "text": "In forty minutes she was never farther from him than the width of her own sleeve. And she never once looked as though she were making a point of it. He watched for that, and it was not there to find. She stood on his arm as she had stood on it before the visor, as if the thing had happened at some other table."
+    },
+    {
+     "t": "p",
+     "text": "He was on his second beer by then, and after that he was on his third. People kept hitting him on the shoulder. It was the right shoulder, since she had the other side. A Lambda Nu senior did it in passing, with the flat of his hand, the way you slap the side of a truck you approve of. Two sophomores did it one after the other. A Beta Omicron in a pink polo came over on purpose to say that Shaw was a clown, that Shaw had always been a clown, and that the house was sorry. He said it to Wes, and then, with a duck of the head, to her, and she inclined hers. He held out his hand and Wes shook it."
+    },
+    {
+     "t": "p",
+     "text": "“Halloran’s boy,” somebody said behind him, to somebody else. “That’s Halloran’s boy.” It was said warmly. It was the best thing they could think of to call him. Her arm did not move. He felt it not move, for the second time that night."
     },
     {
      "t": "p",
@@ -4558,7 +4590,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At twenty-eight past twelve she had her bag on her shoulder. Kasia was at the side gate already, with her arms folded and the camera put away, waiting like a girl who has been ready to go for some time and is prepared to go on being ready. Caroline did not go to the gate. She said something to Drew, and something to the tall Pi Theta, and then she went up the back step and into the kitchen. She was going out through the house."
+     "text": "At twenty-eight past twelve she took her arm back, and this time it did not return. She had her bag on her shoulder. Kasia was at the side gate already, with her arms folded and the camera put away, waiting like a girl who has been ready to go for some time and is prepared to go on being ready. Caroline did not go to the gate. She said something to Drew, and something to the tall Pi Theta, and then she went up the back step and into the kitchen. She was going out through the house."
     },
     {
      "t": "p",
@@ -4582,7 +4614,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did not look at him. She put her hand on his forearm, where it lay along the rail. She put it on the far side, below the level of the rail, where the door behind them could not have seen it if the door had been full of people. Her palm was cool. She left it there."
+     "text": "She did not look at him. She put her hand on his forearm, where it lay along the rail. She put it on the far side, below the level of the rail, where the door behind them could not have seen it if the door had been full of people. Her palm was cool. She left it there. For forty minutes she had held his arm where a whole patio could count her fingers. This she had put where nobody could."
     },
     {
      "t": "p",
@@ -5418,11 +5450,19 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "“And *Caroline.*” Meghan aimed the fork down the table, as at an exhibit. “Goes right back on his arm. Stays there, like, the whole rest of the night. Which, thank you. Because you walk off right then, and that kid was right.”"
+    },
+    {
+     "t": "p",
      "text": "The table made the sound a table makes when a story has done its job. Somebody said *stop.* Somebody said that was so sweet. Somebody at the far end said Reid was lucky, and somebody next to her said so was Caroline, and two or three heads turned down the table toward the end of it."
     },
     {
      "t": "p",
-     "text": "“I was there,” said Caroline, pleasantly. “It was louder in person.”"
+     "text": "“I was there,” said Caroline, pleasantly. “It was louder in person. And it is a perfectly good arm. I saw no reason to give it up on the say-so of Evansville.”"
+    },
+    {
+     "t": "p",
+     "text": "They laughed. It was the laugh of a house that has been told it was right."
     },
     {
      "t": "p",
@@ -5895,6 +5935,18 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Caroline turned a page."
+    },
+    {
+     "t": "p",
+     "text": "“And this one.” Reid tipped his head at her with real pride, as at a teammate who had run the play. “Goes right back on his arm, the Beta Omicron tells me. Whole rest of the night. That’s how you do it. You step off the guy, the visor’s right. I said that in April. Did I not say that in April?”"
+    },
+    {
+     "t": "p",
+     "text": "“You did,” said Caroline, to the paper. “At length.”"
+    },
+    {
+     "t": "p",
+     "text": "Wes had read it the same way on the patio. He found that he did not care to have Reid agree with him."
     },
     {
      "t": "p",
@@ -6668,7 +6720,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It is. I have forty inches of a county school board to read for Monday’s paper, and I have done all my reading since Saturday under a bare bulb, which flatters neither of us.” She changed down for a curve. “I should like to read one page by a decent light before midnight. It does not seem a great deal to want.”"
+     "text": "“It is. I have forty inches of a county school board to read for Tuesday’s paper, and I have done all my reading since Saturday under a bare bulb, which flatters neither of us.” She changed down for a curve. “I should like to read one page by a decent light before midnight. It does not seem a great deal to want.”"
     },
     {
      "t": "p",
@@ -6762,7 +6814,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He looked at his hands. They lay on his knees, palms down. His mouth was dry. He had stood at a hedge on Saturday night with a thing in it and had swallowed it, and it had not gone anywhere. It was there now. She sat eighteen inches away from him with her belt off and her eyes on a gate, and she did not help him and she did not hinder him. She waited."
+     "text": "He looked at his hands. They lay on his knees, palms down. His mouth was dry. He had stood at a hedge on Saturday night and told her that he was going to ask, and not that night, and she had said that she knew. In six days it had not gone anywhere. It was there now. She sat eighteen inches away from him with her belt off and her eyes on a gate, and she did not help him and she did not hinder him. She waited."
     },
     {
      "t": "p",
@@ -7266,7 +7318,7 @@ CC.registerEpisode({
        "items": [
         {
          "from": "hannah",
-         "text": "noted. be kind to yourself, carmel. or at least to her.",
+         "text": "noted. be kind to yourself. or at least to her.",
          "time": "Fri 11:58 PM"
         },
         {
@@ -7286,7 +7338,7 @@ CC.registerEpisode({
        "items": [
         {
          "from": "hannah",
-         "text": "noted. be kind to yourself, carmel. or at least to her.",
+         "text": "noted. be kind to yourself. or at least to her.",
          "time": "Fri 11:58 PM"
         }
        ]

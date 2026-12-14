@@ -7,6 +7,8 @@
 // b7 ★ c6 s6e01c6_defense (name | again) -> s6Defense. LOUD and in his face on both; hands at his sides on both; "Caroline" once, inside the true half.
 // b8 Sully between them (verbatim). b9 ★ c7 s6e01c7_twist (full | first | last) -> s6TwistName. b10 Rhett walks Bennett out. b11 Kasia at the seam; Bernie "Huh.";
 //    a Pi Theta in a yellow dress (unnamed here; sc 13's). b12 Caroline holds the ball; "Dynamite"; "Go get a water."; he gets a beer.
+// b13 REV (DECISIONS, the function after the blow-up): she crosses the middle of the patio and puts her arm BACK through his, in front of everyone, without a word.
+//    Exterior only; no reason given here (sc 12 has Wes's read). Kasia looks at the bulbs again.
 // NEVER: a shove, a fist, a grabbed shirt; his hands above his waist; Caroline speaking after the comment; anyone saying the first half was hers; "the Desk"; Reid present.
 // fx (fixed, guarded): wes.temper +1, wes.exposure +1, wes.rep +1. Flags: s6Defense, s6TwistName, s6e1Pong, s6BackupSaid, s6KasiaWatched, s6BernieHuh.
 PART('the_table', {
@@ -134,6 +136,8 @@ PART('the_table', {
     { t: 'p', text: "In the kitchen somebody found the next song. It was the Taio Cruz one that had been on every radio for a month, and it came through the window as if nothing had happened. On most of the patio, by then, nothing had." },
     { t: 'p', text: "“Go get a water,” Sully said quietly. He took his hand back and looked at it, and then at the puddle he was standing in. “I mean it. A water.”" },
     { t: 'p', text: "Wes went to the cooler and got a beer." },
+    { t: 'p', text: "He had it open when she came. She did not go round by the fence. She came across the middle of the patio, between the sundresses and the polos, where anybody who liked could watch her do it. She set the ball down on the plywood as she passed the table. She stopped at his left side and put her arm back through his. It lay exactly where it had lain before Bennett Shaw opened his mouth. Then she turned, with him, to face the patio. She did not say a word." },
+    { t: 'p', text: "Kasia looked at the string of bulbs again." },
     { t: 'if', cond: "(s['wes.temper'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'wes.temper': 1 } } } ] },
     { t: 'if', cond: "(s['wes.exposure'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'wes.exposure': 1 } } } ] },
     { t: 'if', cond: "(s['wes.rep'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'wes.rep': 1 } } } ] }

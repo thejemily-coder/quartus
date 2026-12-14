@@ -4,6 +4,8 @@
 //   a mark it has already made; the cup stopping and completing its trip; the cup left two-thirds full.
 // Meghan Doyle† (a junior; first mention full name; BlackBerry) tells it: the pong, the Evansville kid, "the backup boyfriend" at full volume, Kincaid
 //   going off, the twist quoted per s6TwistName (full | first | last; all three written), then the Pi Theta: "Courtney something. Yellow dress. Third floor."
+//   REV (DECISIONS, the function after the blow-up): Meghan's story includes that Caroline went back on his arm and stayed there; Meghan gives the house's own
+//   reading aloud; Caroline takes it with one dry line (exterior; the logic is not explained by the narration).
 //   Caroline hears the first name once and never says it. Whitney: one look at the cup, no words. Kasia: does not look at her, says nothing.
 // The errand: "an errand", nothing more (Group A owns the lamp). Not linked to the news by the narration.
 // DEVIATION: the sheet's "She got in from Zeta at two" is not stated (the house locks at one, right_porch); the page says only that nobody knew when.
@@ -37,8 +39,10 @@ PART('breakfast', {
     { t: 'if', cond: "f.s6TwistName !== 'first' && f.s6TwistName !== 'last'", then: [
       { t: 'p', text: "She put her hand flat on the cloth. “‘*Reid Halloran is my friend.*’ The whole name. Like he was swearing it in.”" }
     ] },
+    { t: 'p', text: "“And *Caroline.*” Meghan aimed the fork down the table, as at an exhibit. “Goes right back on his arm. Stays there, like, the whole rest of the night. Which, thank you. Because you walk off right then, and that kid was right.”" },
     { t: 'p', text: "The table made the sound a table makes when a story has done its job. Somebody said *stop.* Somebody said that was so sweet. Somebody at the far end said Reid was lucky, and somebody next to her said so was Caroline, and two or three heads turned down the table toward the end of it." },
-    { t: 'p', text: "“I was there,” said Caroline, pleasantly. “It was louder in person.”" },
+    { t: 'p', text: "“I was there,” said Caroline, pleasantly. “It was louder in person. And it is a perfectly good arm. I saw no reason to give it up on the say-so of Evansville.”" },
+    { t: 'p', text: "They laughed. It was the laugh of a house that has been told it was right." },
     { t: 'p', text: "She turned a page. Then she turned it back to five." },
     { t: 'p', text: "Meghan was not finished. Meghan had been saving the best part, and she leaned in to deliver it, and lowered her voice in the way that makes a whole table lean in after it." },
     { t: 'p', text: "“And *then.* Like an hour later. He takes this Pi Theta up the stairs. In front of everybody. Like, everybody. I was on the landing. Courtney something. Yellow dress.” She held up three fingers. “Third floor.”" },

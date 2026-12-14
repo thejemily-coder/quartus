@@ -3,6 +3,7 @@
 // Reads s6TwistName (full | first | last; all three written) and s6e1Cookout (stay: Reid's glance at Wes's hands, then the settling; radar -1 back to 8).
 // m12 s6e01m12_union (play | flat | eat) -> s6e1Union; sets s6CoverSeen. On every option he bumps the fist.
 // ★ "Defends the family name, then closes with a Pi Theta. That's my boy." verbatim. Caroline: "Mm." and the salt he did not ask for; no touch.
+// REV (DECISIONS, the function after the blow-up): Reid has heard she stayed on Wes's arm and reads it as exactly right (the April logic is his own). No radar change.
 // s6CoverSeen: ONE interior sentence, no plan. reid.radar ends at 8 on every path. "There he is." is NOT used. No "cover". No Courtney name at the table.
 // Wes learns here that she has heard it; he cannot know when she first did. Caroline exterior only; no contractions; not cold enough for Reid to register.
 // Seam to errand: Reid goes north tonight (a thing at the house at four, then the road); "Lampshade" said once by Reid.
@@ -43,6 +44,9 @@ PART('thats_my_boy', {
     ] },
     { t: 'p', text: "He shook his head at the wonder of it. A Beta Omicron had come up to him at the Zeta door at one in the morning, he said, to apologize, on behalf of the house, for the visor. Reid had accepted on behalf of the row. “I said, buddy, it’s fine, he’s a Lambda, they’re emotional.” He bumped Caroline gently with his shoulder. “Care got the first half last night. I told it to her at the house, she came over special. She didn’t get the second half.” He grinned. “Second half hadn’t happened yet.”" },
     { t: 'p', text: "Caroline turned a page." },
+    { t: 'p', text: "“And this one.” Reid tipped his head at her with real pride, as at a teammate who had run the play. “Goes right back on his arm, the Beta Omicron tells me. Whole rest of the night. That’s how you do it. You step off the guy, the visor’s right. I said that in April. Did I not say that in April?”" },
+    { t: 'p', text: "“You did,” said Caroline, to the paper. “At length.”" },
+    { t: 'p', text: "Wes had read it the same way on the patio. He found that he did not care to have Reid agree with him." },
     { t: 'p', text: "Reid sat back, and grinned across the table at Wes, and held up a fist." },
     { t: 'p', text: "“Defends the family name, then closes with a Pi Theta. That’s my boy.”" },
     { t: 'p', text: "It went into the table between the three of them and stayed there." },

@@ -1,8 +1,9 @@
 // S6E01 right_porch — "The Right Porch" — TIER-1. Group A. sc 2, cap 1,900. Late walk #7, WITHOUT the question (DECISIONS S6E01-1).
+// REV (DECISIONS, S6E01 beat-sheet questions): at the hedge he TELLS her he is going to ask, but not tonight; she: "I know." The question itself stays Friday's.
 // Sat Aug 28, 2010, 11:24 PM to about 12:05 AM; her text at 12:31 AM. The Lambda Nu porch; North Jordan; the Kappa Rho hedge.
 // E7 reads: s5PlacesTagged (true | false); s5ReadeColumn (ask | push | let_be).
 // m1 s6e01m1_walk (long | straight) -> s6e1Walk; sets s6LateWalk7. No fx on stats. First touch since Chicago: her arm through his (ledger count, not a stat).
-// HARD RULES: the question is NOT asked and not named; no "the promise"; no kiss or lean; no "not yet"; the "week" line is not said again; Reid named once.
+// HARD RULES: the question is NOT asked and its words are not given (he says only that he is going to ask, not tonight); no "the promise"; no kiss or lean; no "not yet"; the "week" line is not said again; Reid named once.
 // Caroline exterior only; no contractions. Standing objects: the Hamilton (twenty turns), the tie-wire. The lamp with no shade is seeded here (bare bulb).
 PART('right_porch', {
   title: "The Right Porch",
@@ -88,7 +89,11 @@ PART('right_porch', {
     { t: 'p', text: "“I know what I want,” said Caroline. “I shall find it.”" },
     { t: 'p', text: "The hedge was privet, shoulder high, and ran along the front of the Kappa Rho lawn with a gap in it for the walk. The house had its porch light on. Twenty feet short of where that light began she took her arm back. She did it without any hurry, and settled her bag on her shoulder with the same hand, so that the hand had had an errand. There were two girls on the Kappa Rho porch, and a BlackBerry lit between them." },
     { t: 'p', text: "She stopped at the gap. He stopped." },
-    { t: 'p', text: "He had something in his mouth. He stood on a public sidewalk with it, and she looked at him. She looked at him for as long as it would have taken. He did not say it. Something went over her face then and was gone, and by that light he could not have said what it had been." },
+    { t: 'p', text: "He had something in his mouth. He stood on a public sidewalk with it, and she looked at him. She looked at him for as long as it would have taken." },
+    { t: 'p', text: "“There’s a thing I’m going to ask you,” he said. “Not tonight.”" },
+    { t: 'p', text: "He did not mean the column, and she did not take him to mean it. There were two girls on a porch forty feet off, and a door that locked at one, and a ladder coming tomorrow. He had waited since Chicago to be in the same town with her. He found that he could wait for the right hour of it." },
+    { t: 'p', text: "“I know,” said Caroline." },
+    { t: 'p', text: "She said it at once, and not loudly. Something went over her face then and was gone, and by that light he could not have said what it had been." },
     { t: 'p', text: "“Goodnight, Wes.”" },
     { t: 'p', text: "She went up the walk. He heard voices on the porch, hers lower than the other two, and one of the girls laughed, and then a door." },
     { t: 'p', text: "He stayed at the hedge a minute. On the second floor, at the front, a light came on behind a blind. It was a bare bulb. It was white and hard, and it threw the shadow of a box on the blind, and once the shadow of a person going across. It was the wrong light for her. He had seen her by a candle and by a fountain and by the last of a good many days, and he had never seen her under a thing like that. After a while it went off." },
