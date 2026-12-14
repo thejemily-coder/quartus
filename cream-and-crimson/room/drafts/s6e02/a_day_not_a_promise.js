@@ -2,9 +2,9 @@
 // Sun Sep 5, 2010, 10:40 AM to about 12:30 PM, and a call at 4:02 PM. North Jordan (the blue box); the Briscoe center desk; Wes's room.
 // Scene order (S6E02-9): next is her_own_room (moved to Sunday night, Sep 5), which then leads to the_tally.
 // b1 [S] the postcard at the blue box: EXTERIOR ONLY, <=120 words, no interior, nobody remarks; sets s6PostcardSeen.
-// b2 PROVISIONAL E1 P7 (s6e1Dani this | coffee | name): how the Sunday got fixed; one if-chain; the scene is otherwise identical.
+// b2 E1 READ P7 (s6e1Dani this | coffee | name): how the Sunday got fixed; one if-chain; the scene is otherwise identical.
 // b3 easy from the first line: the third floor, the box fan; the desk (eleven clerks, two can spell); "I owned a hot plate."
-// b4 ★ the one rib: PROVISIONAL E1 P8 (s6Defense name | again) + P9 (s6TwistName full | first | last) in ONE if-chain (all six combinations written);
+// b4 ★ the one rib: E1 READ P8 (s6Defense name | again) + P9 (s6TwistName full | first | last) in ONE if-chain (all six combinations written);
 //    then "And then a Pi Theta. Busy Thursday, Carmel." m3 s6e02m3_rib (take | duck | ask) -> s6e2Rib; sets s6DaniHeard. She does not come back to it.
 //    She never says the two words; the page does not remark on it.
 // b5 her own fall: mock trial re-auditions Tuesday; "Lawyers ask. Witnesses *know.*"; "too good"; Pop's Sundays (Warsaw, the room over the bait shop;
@@ -25,7 +25,7 @@ PART('a_day_not_a_promise', {
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "She put her arm through his for twenty yards of Jordan, in broad daylight, and took it back at the corner, and turned off toward Ernie Pyle. He did not ask what she had mailed." },
     { t: 'set', fx: { flag: { s6PostcardSeen: true } } },
-    // PROVISIONAL E1 (P7: s6e1Dani — how the Sunday got fixed)
+    // E1 READ (P7: s6e1Dani — how the Sunday got fixed)
     { t: 'if', cond: "f.s6e1Dani === 'coffee'", then: [
       { t: 'p', text: "He had the time from her on Saturday afternoon, in a text that had cost her a dime and that she had clearly composed to be worth one." },
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [
@@ -62,10 +62,10 @@ PART('a_day_not_a_promise', {
     { t: 'p', text: "“So I heard,” she said." },
     { t: 'p', text: "He waited." },
     { t: 'p', text: "“Everything comes to the desk, Carmel. Not right away. It comes down the stairs on a Tuesday in a towel. I heard you went round a pong table Thursday in front of half the row.”" },
-    // PROVISIONAL E1 (P8: s6Defense; P9: s6TwistName — the version Dani was given; one block, every combination written)
+    // E1 READ (P8: s6Defense; P9: s6TwistName — the version Dani was given; one block, every combination written)
     { t: 'if', cond: "f.s6Defense === 'again'", then: [
       { t: 'if', cond: "f.s6TwistName === 'first'", then: [
-        { t: 'p', text: "“‘Say it to me. Not to the table.’ At a *pong* table, Carmel.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. Aw.”" }
+        { t: 'p', text: "“‘Say it to me. Not to the table.’ At a *pong* table, Carmel.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. First name. Like you were his emergency contact.”" }
       ], else: [
         { t: 'if', cond: "f.s6TwistName === 'last'", then: [
           { t: 'p', text: "“‘Say it to me. Not to the table.’ At a *pong* table, Carmel.” She shook her head slowly. “And then ‘Halloran’s my friend.’ Last name. Like you two were in a war.”" }
@@ -75,7 +75,7 @@ PART('a_day_not_a_promise', {
       ] }
     ], else: [
       { t: 'if', cond: "f.s6TwistName === 'first'", then: [
-        { t: 'p', text: "“‘Say her name right.’ Like you were takin’ attendance.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. Aw.”" }
+        { t: 'p', text: "“‘Say her name right.’ Like you were takin’ attendance.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. First name. Like you were his emergency contact.”" }
       ], else: [
         { t: 'if', cond: "f.s6TwistName === 'last'", then: [
           { t: 'p', text: "“‘Say her name right.’ Like you were takin’ attendance.” She shook her head slowly. “And then ‘Halloran’s my friend.’ Last name. Like you two were in a war.”" }

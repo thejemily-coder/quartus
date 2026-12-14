@@ -3,7 +3,7 @@
 //   side of campus to the kerb outside Ernie Pyle Hall. Nothing touches on the street. REVISION (S6E02-11): after "customary" is passed on she turns into a
 //   service drive behind a building (unnamed), checks both ways, and gives him ONE QUICK KISS (K6; hers; her fist under the knot of his tie; about a second).
 //   Then the kerb, and two fingers on the Hamilton's strap. He goes to Piper's that night with it still on him (rule_three plays that in his interior).
-// PROVISIONAL E1 blocks (three, each one if-chain, every option written):
+// E1 READ blocks (three, each one if-chain, every option written):
 //   P13 s6e1Maggie (yes | today | dodge): the second line of Ellen's card.
 //   P14 s6e1Teddy (ruling | mom | chief): the card's P.S.
 //   P11 s6e1Customary (hold | argue): whether he has already tried a defense of the word (9.3). Must agree with session_two's P11 (8.4).
@@ -24,7 +24,7 @@ PART('nouns_work', {
     { t: 'p', text: "There had been no mail on Monday, because the post office knew it was a holiday even if the university did not, and so Tuesday’s came in a double handful. Drew had sorted it across the hall table by floor. On the third-floor pile, under a bank statement of Sully’s, there was a small square envelope addressed in green felt-tip." },
     { t: 'p', text: "He knew the pen. She kept it behind her ear and graded with it. He opened the envelope standing up, with his tie on, beside a man looking for his other shoe. It was a plain white card. His mother did not buy cards with things printed in them. She held that the people who wrote those did not know her children." },
     { t: 'beat', text: "*Eat something.*" },
-    // PROVISIONAL E1 — P13 (s6e1Maggie): the card's second line. One if-chain; every option of s6e01c10 written.
+    // E1 READ — P13 (s6e1Maggie): the card's second line. One if-chain; every option of s6e01c10 written.
     { t: 'if', cond: "f.s6e1Maggie === 'today'", then: [
       { t: 'p', text: "Under it, smaller: *Maggie says to ask you tomorrow. It has been four tomorrows.*" }
     ], else: [
@@ -34,7 +34,7 @@ PART('nouns_work', {
         { t: 'p', text: "Under it, smaller: *Maggie says you said yes. I had it first.*" }
       ] }
     ] },
-    // PROVISIONAL E1 — P14 (s6e1Teddy): the card's P.S. One if-chain; every option of s6e01m7 written.
+    // E1 READ — P14 (s6e1Teddy): the card's P.S. One if-chain; every option of s6e01m7 written.
     { t: 'if', cond: "f.s6e1Teddy === 'mom'", then: [
       { t: 'p', text: "And along the bottom edge, where she had run out of card and turned it: *P.S. The bailiff sends her regards.*" }
     ], else: [
@@ -71,7 +71,7 @@ PART('nouns_work', {
           { t: 'p', text: "“—I think it’s standing in for something you could have just said. A fact. A number of years.”" }
         ] }
     ] },
-    // PROVISIONAL E1 — P11 (s6e1Customary), beat 9.3: whether he has already tried a defense. One if-block; both options of s6e01c3 written.
+    // E1 READ — P11 (s6e1Customary), beat 9.3: whether he has already tried a defense. One if-block; both options of s6e01c3 written.
     { t: 'if', cond: "f.s6e1Customary === 'argue'", then: [
       { t: 'p', text: "“I argued it for you,” he said. “For the record. I said it was the trustees’ own word. I lost with it. There aren’t any quotation marks.”" },
       { t: 'p', text: "“Then I shall not lead with that,” said Caroline. It was all she said. To the objection itself she gave no answer whatever." }

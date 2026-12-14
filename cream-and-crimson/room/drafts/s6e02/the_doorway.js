@@ -13,7 +13,7 @@
 //   Plant for good_story: in her planner purple is for things that have happened.
 // Hayes Albright, 21, Zeta senior: two lines at most, and only on the 'hayes' option ("Kincaid." / "Busy fall."). Nobody says
 //   "Whitlock's dog" (Sep 25) or "backup boyfriend" here. "The Cee Lo song" is untitled, from a laptop.
-// No PROVISIONAL E1 dependency in this scene. Piper is not here (WIUX, 10 to 1: rule_three). Rhett is not here.
+// No E1 READ in this scene. Piper is not here (WIUX, 10 to 1: rule_three). Rhett is not here.
 // NEVER: Kendra deceived about what the night is; Caroline's name in his interior; his telling Kendra why; the song's title.
 PART('the_doorway', {
   title: "The Doorway",

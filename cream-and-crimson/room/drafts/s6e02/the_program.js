@@ -2,8 +2,8 @@
 // Thu Sep 9, 2010, 12:10 to 1:05 PM. The Indiana Memorial Union, the Commons, a table by the window.
 // In-episode read: s6KendraThree (go | stay), one clause. Lincoln: Caroline's 9:02 email (cc Wes), his 11:40 reply *Ambassador. Customary according to whom. Cite.*
 //    (s6LincolnReads; lincoln.bond +1 guarded < 35). Hannah: Wes's 8 AM habit text; her reply in the sandwich line (s6HannahKendra; hannah.bond +1 guarded < 35).
-// PROVISIONAL E1 P18: s6e1Habit (plain | more): whether a second line follows Hannah's reply.
-// PROVISIONAL E1 P19 + P6: s6e1Union (play | flat | eat): Reid's call-back to last Friday's lunch; s6e1Cookout (step | stay; radar 8 | 9): where his eyes are
+// E1 READ P18: s6e1Habit (plain | more): whether a second line follows Hannah's reply.
+// E1 READ P19 + P6: s6e1Union (play | flat | eat): Reid's call-back to last Friday's lunch; s6e1Cookout (step | stay; radar 8 | 9): where his eyes are
 //    when the word comes. One marked region, two consecutive if-blocks; no stat change on any branch.
 // m9 s6e02m9_noted (know | nothing) -> s6e2Hannah. m10 s6e02m10_program (play | flat | eat) -> s6e2Program; sets s6ReidProgram, s6CoverUsed.
 // ★ verbatim: "Brother K is running a *program*." / "She's married to that paper." (Thursday only). One interior paragraph (the cover worked).
@@ -42,11 +42,12 @@ PART('the_program', {
       { from: 'wes', text: "kelley girl. wednesday. on purpose. that’s the bad part.", time: 'Thu 8:01 AM' },
       { from: 'hannah', text: "noted. the bad part’s the part you told me.", time: 'Thu 12:14 PM' }
     ] },
-    // PROVISIONAL E1 P18 — s6e1Habit (plain | more): whether a second line follows hers. One block; both written.
+    // E1 READ P18 — s6e1Habit (plain | more): whether a second line follows hers. One block; both written.
     { t: 'if', cond: "f.s6e1Habit === 'more'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
         { from: 'hannah', text: "was this one nice too. don’t answer. i know.", time: 'Thu 12:14 PM' }
-      ] }
+      ] },
+      { t: 'p', text: "The second one came in under the first, inside the same minute. Last Friday he had sent her a fourth line from the back row of an accounting section, *she was nice*, and she had written back that they usually were, and that that was the trouble. She had kept the line. She handed it back to him now with the answer already on it. He left that one where she had put it. It was the first that wanted something from him." }
     ], else: [
       { t: 'p', text: "That was all. She had answered it in her lunch, between whatever she was doing at Forest and whatever came next, and stopped where the answer stopped." }
     ] },
@@ -71,7 +72,7 @@ PART('the_program', {
     { t: 'p', text: "Wes sat. Reid looked at him for a second with his whole face, the way he looked at a scoreboard when it was good news." },
     { t: 'p', text: "Hayes Albright had sent a group text round the Zeta house at twenty past twelve last night. By breakfast it had been round twice. Reid did not mention the text. He did not need to. He had the look of a man who had been handed a present in front of other people and could not wait to open it." },
     { t: 'p', text: "“Brother K,” Reid said again, softer, savoring it. “Thursday a Pi Theta. Wednesday a Kelley junior, off the *front steps,* Hayes says. Like a guy leaving church.”" },
-    // PROVISIONAL E1 P19 + P6 — s6e1Union (play | flat | eat): his call-back to last Friday's lunch; s6e1Cookout (step | stay): where his eyes are when the word comes.
+    // E1 READ P19 + P6 — s6e1Union (play | flat | eat): his call-back to last Friday's lunch; s6e1Cookout (step | stay): where his eyes are when the word comes.
     { t: 'if', cond: "f.s6e1Union === 'flat'", then: [
       { t: 'p', text: "He shook his head. “‘It was a party,’ he says. Last week. ‘It was a party.’ That’s two parties.”" }
     ], else: [
@@ -82,7 +83,7 @@ PART('the_program', {
       ] }
     ] },
     { t: 'if', cond: "f.s6e1Cookout === 'stay'", then: [
-      { t: 'p', text: "His eyes came down to Wes’s hands on the tray, and rested there for a beat, as they had rested on two chairs on a lawn. Then they came up again, easy, and the grin was all the way back before the word arrived." }
+      { t: 'p', text: "His eyes came down to Wes’s hands on the tray. They had done that at this Union last Friday, and before that on a lawn, over two chairs set a foot apart. On the lawn it had been a second. Last Friday it had been a moment, and it had ended in a chip. Today it was hardly a beat. Wes kept his hands where they were. He had learned on that lawn what keeping still was good for. The eyes came up again, easy, and the grin was all the way back before the word arrived." }
     ], else: [
       { t: 'p', text: "He picked up his sandwich, and he was looking at it, deciding where to start, when the word arrived." }
     ] },

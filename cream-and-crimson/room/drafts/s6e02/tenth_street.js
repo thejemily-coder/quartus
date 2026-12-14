@@ -10,7 +10,7 @@
 //   go: he says so first; turns the lamp off; straightens the top sheet on his side; locks the door from the outside. Kappa Rho dark.
 //   stay: awake until six; she wakes for an eight o'clock; one cup of coffee; he asks whether the lock sticks; rinses the cup. Lamp on.
 // Needle-drop: "Little Lion Man" (Mumford & Sons; US 2010), a neighbour's open door; one clause on the word the radio takes out.
-// No PROVISIONAL E1 dependency: his "short one" about the pong table quotes nothing from E1.
+// No E1 READ: his "short one" about the pong table quotes nothing from E1.
 // NEVER: Kendra hurt, fooled or lesser; Wes cruel to her; Caroline's name; the word "cover" in dialogue; his telling her why; a
 //   comparison of this night with any other in the narration.
 PART('tenth_street', {

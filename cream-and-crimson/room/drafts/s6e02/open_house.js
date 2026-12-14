@@ -6,9 +6,9 @@
 // b2 6:30: Drew's laminated sheet; ties; name tags in three colours; lemonade where Thursday's jungle juice was; Teo's food; forty rushees; Rhett receiving; Sully on the wall, 207.
 // b3 m4 s6e02m4_teo (both | one | side) -> s6e2Teo; sets s6TeoCookout. Teo by text from eight feet, plating: "the other tall one" (= Caroline; whether she comes is E3's).
 // b4 Lincoln at 6:31 by the Hamilton; the card. CONTINUITY NOTE: the drawer card (*ZHOU, LINCOLN.*, the rest blank) is in Wes's notebook per the ledger;
-//    Lincoln presents a NEW card with every line filled. PROVISIONAL E1 P15 (s6e1Card noted | cost | quiet) = his line to Drew. One of everything, in order;
+//    Lincoln presents a NEW card with every line filled. E1 READ P15 (s6e1Card noted | cost | quiet) = his line to Drew. One of everything, in order;
 //    "statistically distinguishable"; the mug on the fourth hook stays: "I am here in another capacity."
-// b5 ★ Owen at 7:05, alone, glasses; he walked past the Zeta house and looks at it from the porch. PROVISIONAL E1 P16 (s6e1Owen plain | julie | joke).
+// b5 ★ Owen at 7:05, alone, glasses; he walked past the Zeta house and looks at it from the porch. E1 READ P16 (s6e1Owen plain | julie | joke).
 //    c9 s6e02c9_owen (mine | food | leave) -> s6OwenHouse; sets s6OpenHouse1; owen.trust +1 any (<30). Wes never tells Owen's story.
 //    Owen and Lincoln confer, backs to the room. "Does Cole know I'm here?" asked of nobody, answered by nobody.
 // b6 ★ 7:40, last light: Reid's Range Rover up Jordan, window down, two fingers lifted; Rhett watches it, then looks at Wes ONCE; no darling, no Strand;
@@ -97,7 +97,7 @@ PART('open_house', {
     { t: 'p', text: "At six thirty-one by the Hamilton, Lincoln Zhou came up the front walk in his short sleeves and his necktie. He had a card in his hand." },
     { t: 'p', text: "It was not the card from the drawer. That one was in Wes’s notebook upstairs, with the crease down the middle and only a name on it. This one was new, and every line on it was filled, in fountain pen, in small upright capitals. Hometown. Major. Year. And on the line that asked what he hoped to get from the fraternity experience, Lincoln had written one word, and it was *Minutes.*" },
     { t: 'p', text: "He handed it to Drew at the door, squarely, the way a man hands over a ballot." },
-    // PROVISIONAL E1 (P15: s6e1Card — Lincoln's line at the door)
+    // E1 READ (P15: s6e1Card — Lincoln's line at the door)
     { t: 'if', cond: "f.s6e1Card === 'cost'", then: [
       { t: 'p', text: "“It cost me a drawer,” Lincoln said. “I have itemized that elsewhere.”" }
     ], else: [
@@ -115,7 +115,7 @@ PART('open_house', {
     { t: 'p', text: "Owen Renner came at five past seven, alone, in a collared shirt with the fold-lines still in it from the package and the new glasses he kept touching. He had come up Jordan from the south. That meant he had walked past the Zeta house to get here, past the notice on its door, and Wes, on the porch, watched him look at it as he went by. Not long. About as long as it takes to read a sign you already know." },
     { t: 'p', text: "He came up the steps and stood at the top, and turned round. From the Lambda Nu porch you could see the Zeta house across the street and down, the paper on the door, the second floor lit. He looked at it from there. He had said he would be looking at it from this porch, and here he was, doing it." },
     { t: 'p', text: "Then he turned back to Wes." },
-    // PROVISIONAL E1 (P16: s6e1Owen — Owen on the porch)
+    // E1 READ (P16: s6e1Owen — Owen on the porch)
     { t: 'if', cond: "f.s6e1Owen === 'julie'", then: [
       { t: 'p', text: "“My mother says hi,” Owen said. “She doesn’t know I’m here. She will in an hour.”" }
     ], else: [

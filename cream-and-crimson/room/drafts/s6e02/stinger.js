@@ -3,7 +3,7 @@
 // Rachel Abrams (Pi Theta; a year older than Courtney; clinician-in-training) tells it RIGHT. She quotes Courtney's line only (fixed on every E1 path); she does not quote Wes.
 // What Rachel knows (annex; the_tally): he was careful, he shook; no note, no number, no breakfast; Courtney made his bed; the Runcible Spoon told on Sunday's walk;
 //    "sorry" four times on the walk home. (The sheet's "he paid, walked her to her door" contradicts E1 and is not used.)
-// No PROVISIONAL E1 dependency. End cards: END OF EPISODE TWO. / Next: “The Eleventh.” (season6_shape_PUBLIC.md row 3), then end summary.
+// No E1 READ. End cards: END OF EPISODE TWO. / Next: “The Eleventh.” (season6_shape_PUBLIC.md row 3), then end summary.
 // NEVER: Courtney's surname; Wes's name; Caroline; Rachel as a gossip (she is a witness); a moral in the narration; anything after the cut. Flag: s6RachelTells.
 PART('stinger', {
   title: "Somebody Should Have to Know",

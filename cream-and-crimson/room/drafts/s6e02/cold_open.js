@@ -1,7 +1,7 @@
 // S6E02 cold_open — "Not Here" — TIER-1 ★ (DECISIONS S6E02-1: the window seat, two coffees, "Not here."). Group A. sc 1, target 750, cap 800.
 // Sat Sep 4, 2010, 9:00 AM. The Lambda Nu library; the front hall; the porch; the corner of Tenth. The house asleep.
 // m1 s6e02m1_nothere (up | where | coffee) -> s6e2NotHere. No fx. "Not here." is fixed on every option.
-// PROVISIONAL E1 P1: ONE if-block on s6CourtneyMorning (porch | library): what the window seat is to him.
+// E1 READ P1: ONE if-block on s6CourtneyMorning (porch | library): what the window seat is to him.
 // NEVER: a touch; a kiss; "last night"; her saying why she came; any brother awake; the word "careful" in prose (the title card only).
 // Caroline exterior only. Ends on a time card and the title.
 PART('cold_open', {
@@ -17,13 +17,13 @@ PART('cold_open', {
     { t: 'p', text: "The library door stood open." },
     { t: 'p', text: "It was the front room on the ground floor, and at that hour it had the only clean light in the house. The sun came in flat across the long table, where nobody had ever studied, and showed the rings on it. The room smelled of old paper and a little of Friday’s beer, which had come under the door in the dark, as it always did, and would be gone by noon." },
     { t: 'p', text: "She was in the window seat. She sat with her back against the frame and her knees up, and her shoes were on the floor under her, side by side. There were two paper cups on the sill. The front door was never locked, and she had come in by it while thirty men slept, and had sat down in the one room that could be seen from the walk. She had the look of a person who had decided to be seen doing nothing." },
-    // PROVISIONAL E1 P1 — s6CourtneyMorning (porch | library): the seat's history. One block; both values written.
+    // E1 READ P1 — s6CourtneyMorning (porch | library): the seat's history. One block; both values written.
     { t: 'if', cond: "f.s6CourtneyMorning === 'library'", then: [
       { t: 'p', text: "He knew the seat. He had sat in it himself at twenty to six on Friday morning, with his knees drawn up, as hers were now, and had listened to his own front door being shut with great care. That was twenty-seven hours ago. She had her back against the same piece of wood. She could not know it. He stood in the doorway and knew it for both of them." }
     ], else: [
       { t: 'p', text: "The house had a name for that seat. Drew had typed *reserved seating* under a picture of the porch in August, and the words had come indoors and settled there, on the one cushion nobody else used. Wes had never sat in it. He had no history with it at all. It was only the place where she was." }
     ] },
-    { t: 'p', text: "She wore the gray skirt and the white shirt, and the gold watch. Her hair was in order. He looked for the gate anywhere on her, the road or the stone or the eleven minutes after, and he found it in one place only. She did not say good morning first. She had always said the first thing." },
+    { t: 'p', text: "She wore the gray skirt and the white shirt, and the gold watch. Her hair was in order. He looked for the gate anywhere on her, the road or the stone or the eleven minutes after, and he found it in one place only. She did not say good morning. On every morning that he had known her she had said it first, and had generally had a second sentence ready behind it." },
     { t: 'p', text: "He came in as far as the long table and sat down on the edge of it. The composites looked down from the walls, forty years of boys in ties." },
     { t: 'p', text: "She took one cup from the sill and held it out to him at the full length of her arm. It kept the distance between them a cup long." },
     { t: 'choice', id: 's6e02m1_nothere', style: 'action', prompt: "She is holding out a coffee. The house is asleep over both of you.", options: [

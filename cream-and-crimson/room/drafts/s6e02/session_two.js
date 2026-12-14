@@ -1,15 +1,15 @@
 // S6E02 session_two — "Session Two" — standard. Group D. sc 8, target 1,400, cap 1,500.
 // Tue Sep 7, 2010, 5:15 AM (Sully's text) and 8:30-11:00 AM. The Wells Library, fourth floor, the seminar room, west windows. Wells study group, fall session 2.
-// b1 PROVISIONAL E1 P10 (s6e1Sully number | proud | joke): *207.* and the reply. sully.bond +1 (<35). Tie on by 8:10 (Drew's laminated sheet: rush dress on open-house days).
+// b1 E1 READ P10 (s6e1Sully number | proud | joke): *207.* and the reply. sully.bond +1 (<35). Tie on by 8:10 (Drew's laminated sheet: rush dress on open-house days).
 // b2 the room as Lincoln sets it; roster *YODER, R.A. (NON-VOTING; CUSHION)*, *BY LETTER* ruled through; Ruth Ann IN PERSON (cushion; hospital-volunteer lanyard);
 //    "The member is present. The chair notes it. The chair is glad, which is not a category the minutes recognize." Caroline's chair pulled out six inches.
 // b3 ★ m5 s6e02m5_tie (fix | ask | house) -> s6e2Tie; ruthann.bond +1 any (<30). Her own remark (she does not know others have reviewed his knots).
 //    Ruth Ann: the car was clean again on Saturday; reported three times, thanked for none.
-// b4 old business: PROVISIONAL E1 P11 (s6e1Customary hold | argue): the status on Lincoln's sheet. Wes: "Today." Lincoln: "Quite." lincoln.bond +1 (<35).
+// b4 old business: E1 READ P11 (s6e1Customary hold | argue): the status on Lincoln's sheet. Wes: "Today." Lincoln: "Quite." lincoln.bond +1 (<35).
 //    (Agrees with nouns_work's P11 block: hold = no defense tried; argue = he tried "it's the trustees' own word" and lost.)
 // b5 Federalist 51; Ruth Ann's best sentence, minuted under *N.V.*
 // b6 politics: Ellsworth, "a county that regards the Democrats as a weather event. One does not vote for weather. One reports it and goes indoors."
-//    PROVISIONAL E1 P12 (s6e1Ninth hill | young | abstain). m6 s6e02m6_wind (ells | coats | out) -> s6e2Wind; wes.politics -1 / +1 / 0 (within ±10).
+//    E1 READ P12 (s6e1Ninth hill | young | abstain). m6 s6e02m6_wind (ells | coats | out) -> s6e2Wind; wes.politics -1 / +1 / 0 (within ±10).
 //    Ruth Ann: "In LaGrange we do not have Democrats. We have a man named Harold." No poll, ad or debate cited.
 // b7 the Fifth Paper: a reader comment under the suspension banner, *any chance this comes back?*; Lincoln declines to discuss it, having raised it to decline. Wes: he'll ask the desk.
 // b8 the door: Lincoln, knowingly, on "the capacity of a man with a card" (his own Aug 30 phrase); Ruth Ann invited generally; "a thing with chairs".
@@ -23,7 +23,7 @@ PART('session_two', {
   heat: 0,
   blocks: [
     { t: 'p', text: "At a quarter past five the phone moved on the desk, in the dark, once." },
-    // PROVISIONAL E1 (P10: s6e1Sully — the day count and the reply)
+    // E1 READ (P10: s6e1Sully — the day count and the reply)
     { t: 'if', cond: "f.s6e1Sully === 'joke'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'SULLY', items: [
         { from: 'sully', text: "207. 43 to the banner", time: 'Tue 5:15 AM' },
@@ -35,7 +35,11 @@ PART('session_two', {
         { from: 'sully', text: "207.", time: 'Tue 5:15 AM' },
         { from: 'wes', text: "207.", time: 'Tue 5:16 AM' }
       ] },
-      { t: 'p', text: "The number and a full stop. It was all there was to say, and they both said it." }
+      { t: 'if', cond: "f.s6e1Sully === 'proud'", then: [
+        { t: 'p', text: "The number and a full stop. A week ago, across the kitchen table, Wes had said the other thing, and Sully had told the refrigerator that once was the correct number. Wes kept to the ruling. He sent the number back and nothing with it, and it said the same." }
+      ], else: [
+        { t: 'p', text: "The number and a full stop. It was all there was to say, and they both said it." }
+      ] }
     ] },
     { t: 'if', cond: "(s['sully.bond'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'sully.bond': 1 } } } ] },
     { t: 'p', text: "He did not go back to sleep. By ten past eight he had a tie on, because Drew’s laminated sheet, taped to the inside of every door on the third floor, said *RUSH DRESS FROM FIRST CLASS ON OPEN-HOUSE DAYS* in a font Drew had chosen to sound like a statute, and tonight was the first open house." },
@@ -76,7 +80,7 @@ PART('session_two', {
     { t: 'p', text: "She turned to the head of the table. “I should like to add, Mr. Zhou, that Caroline’s car was clean again on Saturday. I have now reported that three times, by letter, by postscript and in person, and I have been thanked for none of them.”" },
     { t: 'p', text: "Lincoln wrote it down. “The chair thanks the member,” he said, “on behalf of whoever ought to have.” He did not look at Wes. That was how Wes knew he had thought about it." },
     { t: 'p', text: "“Old business,” Lincoln said, and laid a finger on a line of the roster where a single word stood in quotation marks." },
-    // PROVISIONAL E1 (P11: s6e1Customary — the status of the adjective on Lincoln's sheet; must agree with nouns_work)
+    // E1 READ (P11: s6e1Customary — the status of the adjective on Lincoln's sheet; must agree with nouns_work)
     { t: 'if', cond: "f.s6e1Customary === 'argue'", then: [
       { t: 'p', text: "In the margin beside it, in pencil, it said *argued by Counsel; lost; conveyed (pending).*" },
       { t: 'p', text: "“I minuted the order,” Lincoln said. “The argument is in the record and the loss is in the record. The adjective, I observe, is still in transit. It has been in transit for a week. Parcels from Wenzhou travel faster.”" }
@@ -93,9 +97,9 @@ PART('session_two', {
     { t: 'p', text: "Lincoln wrote it down in full under a heading he ruled on the spot, *N.V.*, and underlined *idea*." },
     { t: 'p', text: "Then he took up a pencil that was already sharp and began to sharpen it, which was how he came to politics." },
     { t: 'p', text: "“The Senate seat,” he said, to the pencil. “Mr. Ellsworth was a sheriff in Evansville. He is a decent man. I have said so and I say it again. He is asking for the votes of a county that regards the Democrats as a weather event.” He blew the shavings off the point. “One does not vote for weather. One reports it and goes indoors.”" },
-    // PROVISIONAL E1 (P12: s6e1Ninth — Lincoln's record of Wes's ninth-district forecast)
+    // E1 READ (P12: s6e1Ninth — Lincoln's record of Wes's ninth-district forecast)
     { t: 'if', cond: "f.s6e1Ninth === 'young'", then: [
-      { t: 'p', text: "“You have Mr. Young by four,” he went on. “I have it written down. You will read me the township returns in November, or I will read you yours, standing. The Senate seat is a separate instrument.”" }
+      { t: 'p', text: "“You have Mr. Young by four,” he went on. “I have it written down. I have the incumbent, as a matter of form, and I find that I should now like the form to win. You will read me the township returns in November, or I will read you yours, standing. The Ambassador holds the stakes. The Senate seat is a separate instrument.”" }
     ], else: [
       { t: 'if', cond: "f.s6e1Ninth === 'abstain'", then: [
         { t: 'p', text: "“You declined to forecast the ninth,” he went on. “I entered the abstention. It does not cover the Senate. An abstention is not an umbrella.”" }

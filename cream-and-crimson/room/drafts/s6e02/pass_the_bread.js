@@ -8,7 +8,7 @@
 // The stranger's wording matches the_tally exactly for "backup boyfriend" and "the Lambda who goes through girls".
 // ★ Her face does nothing (said once). ★ "Could you pass the bread?" ★ The camera stays: announcements, a birthday, she sings, plates, glitter, thumb.
 // NEVER: tears at the table; leaving the room; a text to Wes; Wes's name in her interior; Kelsey learning any kiss, the column or Piper; the stranger named or punished;
-//    "I don't hate you" spoken; pity in the narration. Flags: s6KelseyHeard, s6DaniWarned, s6BackupLoop. fx wes.rep +1 (guarded < 30; §0.1). No PROVISIONAL E1 dependency.
+//    "I don't hate you" spoken; pity in the narration. Flags: s6KelseyHeard, s6DaniWarned, s6BackupLoop. fx wes.rep +1 (guarded < 30; §0.1). No E1 READ.
 PART('pass_the_bread', {
   title: "Pass the Bread",
   location: "Bloomington · the A-D-Tau house, Third Street",

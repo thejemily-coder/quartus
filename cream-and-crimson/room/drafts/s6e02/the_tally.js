@@ -1,7 +1,7 @@
 // S6E02 the_tally — "The Tally" — COURTNEY CUTAWAY. Group C. sc 5, target 750, cap 800.
 // Sun Sep 5, 2010, about 11 PM. A house party on East Tenth [M]; the walk back to the Pi Theta annex. Courtney's side; close on her; Wes absent.
 // The row's wording (identical in pass_the_bread): "backup boyfriend" and "the Lambda who goes through girls" (strangers' mouths only; no author).
-// PROVISIONAL E1 P20: s6CourtneyMorning (porch | library): what she remembers of the morning. One if-block, both options written.
+// E1 READ P20: s6CourtneyMorning (porch | library): what she remembers of the morning. One if-block, both options written.
 // "No, totally." is Courtney's own (her habit; used once here). "the right size" is SPENT: not used. The Runcible Spoon told on the walk as a joke on herself:
 //    the part she kept back from Rachel on Friday (annex). Rachel: "Stop saying sorry." Courtney says sorry four times on the walk (stinger pays the count).
 // NEVER: Courtney's surname in the table's mouth; Caroline connected to Courtney; Courtney angry; Wes's name said (he is "the Lambda"); Kendra (it is Sunday).
@@ -19,7 +19,7 @@ PART('the_tally', {
     { t: 'p', text: "“Okay, but did you hear about the Lambda? The one who went off at the pong table, at their thing Thursday. Whitlock’s backup boyfriend.” She said it as a title. “He’s, like, the Lambda who goes through girls now. There was a Sig Theta in the spring, and somebody at a formal, and then Thursday he took some Pi Theta upstairs. Like, *after.* Same night.”" },
     { t: 'p', text: "She did not know which Pi Theta. She said it to Courtney’s face, across a bowl of chips, without the least idea whose face it was." },
     { t: 'p', text: "Courtney understood it in the time it took the phone to turn over once in her hand. She was the Thursday. She was the *some*." },
-    // PROVISIONAL E1 P20 — s6CourtneyMorning (porch | library): what she remembers of the morning. One block; both written.
+    // E1 READ P20 — s6CourtneyMorning (porch | library): what she remembers of the morning. One block; both written.
     { t: 'if', cond: "f.s6CourtneyMorning === 'library'", then: [
       { t: 'p', text: "She thought, for no reason she could have given, of his shoes. They had been in the room, side by side under the desk, and he had not. She had stood on the walk afterward in the yellow dress and looked up at his window for a while, as if it might tell her something. It had been a window." }
     ], else: [

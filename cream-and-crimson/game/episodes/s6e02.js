@@ -95,6 +95,10 @@ CC.registerEpisode({
    "cond": "f.s6Defense === 'again'",
    "text": "At a pong table a stranger called you her backup boyfriend. You told him, “Say it again. Say it to me. Not to the table.” Halfway through, you made it about Reid. She put her arm back through yours and left it there for forty minutes. Then, at the porch rail: “I liked the true part.”"
   },
+  {
+   "cond": "f.s6TruePart === 'other'",
+   "text": "You told her you were sorry about the other part. “Do not be,” she said. “The other part was competent. I have been competent for four years. I know what it costs.”"
+  },
   "A Pi Theta named Courtney asked you upstairs, out loud. “I’m asking. I never ask.” At twenty to six you were out of your own room. There was no note.",
   {
    "cond": "f.s6e1Union === 'play' || !f.s6e1Union",
@@ -120,6 +124,10 @@ CC.registerEpisode({
   {
    "cond": "f.s6WhatYouWant === 'quiet'",
    "text": "On a county road, at a chained gate, you said her name first. Then you asked. She said nothing, and kissed you."
+  },
+  {
+   "cond": "f.s6KissAfter === 'name'",
+   "text": "After, when she had both hands on the wheel again, you said her name. “I know,” she said. “I was there.”"
   },
   "At her curb: “That was the answer. Don’t make me say it as well.” You said you wouldn’t. Her lamp, with its new linen shade, went off at midnight exactly."
  ],
@@ -851,7 +859,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She wore the gray skirt and the white shirt, and the gold watch. Her hair was in order. He looked for the gate anywhere on her, the road or the stone or the eleven minutes after, and he found it in one place only. She did not say good morning first. She had always said the first thing."
+     "text": "She wore the gray skirt and the white shirt, and the gold watch. Her hair was in order. He looked for the gate anywhere on her, the road or the stone or the eleven minutes after, and he found it in one place only. She did not say good morning. On every morning that he had known her she had said it first, and had generally had a second sentence ready behind it."
     },
     {
      "t": "p",
@@ -1021,7 +1029,11 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "She meant the library. He did not use the name. It was enough for the present to have been told where it could not go."
+         "text": "She meant the library. At the gate it had been the one word he had, when she sat back with both hands on the wheel, and she had told him that she knew, and that she had been there. Now she had ruled on it as on a point of usage, where it could go and where it could not."
+        },
+        {
+         "t": "p",
+         "text": "He did not use it. It was enough for the present to have been told."
         }
        ],
        "else": [
@@ -1301,7 +1313,15 @@ CC.registerEpisode({
         },
         {
          "t": "p",
+         "text": "It was her word. She had given it to him at a porch rail on Thursday, for the half of a speech that he had built and had told her he was sorry for. He handed it back to her now as a thing that she could use."
+        },
+        {
+         "t": "p",
          "text": "“I know that you can. I watched.”"
+        },
+        {
+         "t": "p",
+         "text": "She said it to the windshield. On Thursday the word had sounded like a thing she was sorry to have taught him. This morning she had work for it."
         }
        ],
        "else": [
@@ -1721,7 +1741,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“‘Say it to me. Not to the table.’ At a *pong* table, Carmel.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. Aw.”"
+         "text": "“‘Say it to me. Not to the table.’ At a *pong* table, Carmel.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. First name. Like you were his emergency contact.”"
         }
        ],
        "else": [
@@ -1751,7 +1771,7 @@ CC.registerEpisode({
        "then": [
         {
          "t": "p",
-         "text": "“‘Say her name right.’ Like you were takin’ attendance.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. Aw.”"
+         "text": "“‘Say her name right.’ Like you were takin’ attendance.” She shook her head slowly. “And then ‘Reid is my friend.’ Just Reid. First name. Like you were his emergency contact.”"
         }
        ],
        "else": [
@@ -3038,8 +3058,20 @@ CC.registerEpisode({
        ]
       },
       {
-       "t": "p",
-       "text": "The number and a full stop. It was all there was to say, and they both said it."
+       "t": "if",
+       "cond": "f.s6e1Sully === 'proud'",
+       "then": [
+        {
+         "t": "p",
+         "text": "The number and a full stop. A week ago, across the kitchen table, Wes had said the other thing, and Sully had told the refrigerator that once was the correct number. Wes kept to the ruling. He sent the number back and nothing with it, and it said the same."
+        }
+       ],
+       "else": [
+        {
+         "t": "p",
+         "text": "The number and a full stop. It was all there was to say, and they both said it."
+        }
+       ]
       }
      ]
     },
@@ -3284,7 +3316,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "“You have Mr. Young by four,” he went on. “I have it written down. You will read me the township returns in November, or I will read you yours, standing. The Senate seat is a separate instrument.”"
+       "text": "“You have Mr. Young by four,” he went on. “I have it written down. I have the incumbent, as a matter of form, and I find that I should now like the form to win. You will read me the township returns in November, or I will read you yours, standing. The Ambassador holds the stakes. The Senate seat is a separate instrument.”"
       }
      ],
      "else": [
@@ -6462,6 +6494,10 @@ CC.registerEpisode({
          "time": "Thu 12:14 PM"
         }
        ]
+      },
+      {
+       "t": "p",
+       "text": "The second one came in under the first, inside the same minute. Last Friday he had sent her a fourth line from the back row of an accounting section, *she was nice*, and she had written back that they usually were, and that that was the trouble. She had kept the line. She handed it back to him now with the answer already on it. He left that one where she had put it. It was the first that wanted something from him."
       }
      ],
      "else": [
@@ -6599,7 +6635,7 @@ CC.registerEpisode({
      "then": [
       {
        "t": "p",
-       "text": "His eyes came down to Wes’s hands on the tray, and rested there for a beat, as they had rested on two chairs on a lawn. Then they came up again, easy, and the grin was all the way back before the word arrived."
+       "text": "His eyes came down to Wes’s hands on the tray. They had done that at this Union last Friday, and before that on a lawn, over two chairs set a foot apart. On the lawn it had been a second. Last Friday it had been a moment, and it had ended in a chip. Today it was hardly a beat. Wes kept his hands where they were. He had learned on that lawn what keeping still was good for. The eyes came up again, easy, and the grin was all the way back before the word arrived."
       }
      ],
      "else": [
@@ -7704,7 +7740,7 @@ CC.registerEpisode({
      "else": [
       {
        "t": "p",
-       "text": "She lifted her hand with the phone in it, an inch, at hip height. It was the same wave she had given him from the bottom of his own front steps at twenty past six, a week ago this morning. This time she did not finish it. The hand stopped halfway, and came down, and the smile stopped at half its size, and *sorry* was already on her face for having been seen seeing him."
+       "text": "She lifted her hand with the phone in it, an inch, at hip height. It was the same wave she had given him from the sidewalk in front of his own house at twenty past six, a week ago this morning. This time she did not finish it. The hand stopped halfway, and came down, and the smile stopped at half its size, and *sorry* was already on her face for having been seen seeing him."
       }
      ]
     },

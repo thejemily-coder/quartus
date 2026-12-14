@@ -4,7 +4,7 @@
 // She worked out that he picked the exit and that she was standing near it. She does NOT know who it was for. She is not wounded.
 //   She is accurate. Purple is for things that have happened (set up in the_doorway).
 // Seam out: the Zeta's text at 7:44 AM -> Hayes Albright's group text at the Zeta house (the_program, Group C).
-// Fixed flag: s6KendraPlanner. No PROVISIONAL E1 dependency.
+// Fixed flag: s6KendraPlanner. No E1 READ.
 // NEVER: tears; a speech; Kendra knowing who it was for; Wes's name written in the planner; Caroline.
 PART('good_story', {
   title: "Good Story",

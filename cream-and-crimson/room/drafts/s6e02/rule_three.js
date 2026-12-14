@@ -4,7 +4,7 @@
 //    A condom on the page (the PIT can). She asks NOTHING: rule one holds in both directions.
 // S6E02-11 (user): one quick kiss in the Saab before Caroline's desk shift (nouns_work, after "customary"); he comes to Piper's with it still on
 //    him. Played honestly and briefly in Wes's interior (two places: the first kiss; the lying-awake paragraph). Piper notices nothing, asks nothing.
-// PROVISIONAL E1 block (one if-chain, every option written): P17 s6e1Piper (copy | when | late): her first line at the chain.
+// E1 READ block (one if-chain, every option written): P17 s6e1Piper (copy | when | late): her first line at the chain.
 // c8 s6e02c8_piper (word | true | race) -> s6PiperWeek. piper.spark +1 fixed (guard < 30); piper.closer +1 on 'true' only (guard < 20).
 // Fixed flags: s6PiperEight, s6WiuxWednesday (the Wednesday 10-to-1 overnight is why she is at no party tomorrow).
 // Continuity: the fire escape and the roof ladder chained at the second landing (S5E07 tracks_open); 4-1-1, "Don't write it down." (the
@@ -27,7 +27,7 @@ PART('rule_three', {
     { t: 'p', text: "On the second landing the ladder to the roof was folded against the rail, with a chain through it. The padlock on the chain had three brass wheels. He had been given the number in August on a Ferris wheel and told not to write it down. He had not written it down. He turned the wheels with his thumb, by the light from the alley. Four. One. One. The shackle dropped open into his hand." },
     { t: 'p', text: "“And he’s got it,” somebody said, low. “From memory. In the dark. Mark it.”" },
     { t: 'p', text: "Piper was sitting in her own window at the end of the landing, with her bare feet on the grating. She had on gym shorts and a gray T-shirt that said WIUX across the front. Her hair was nearly white under the alley light, and it had grown out another half inch into nothing anybody had planned. She was grinning. He could see the chip in her front tooth from eight feet." },
-    // PROVISIONAL E1 — P17 (s6e1Piper): Piper's first line, answering his Aug 31 text. One if-chain; every option of s6e01m6 written.
+    // E1 READ — P17 (s6e1Piper): Piper's first line, answering his Aug 31 text. One if-chain; every option of s6e01m6 written.
     { t: 'if', cond: "f.s6e1Piper === 'when'", then: [
       { t: 'p', text: "“You said say when,” Piper said. “When.”" }
     ], else: [

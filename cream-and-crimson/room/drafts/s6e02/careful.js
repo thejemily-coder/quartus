@@ -4,7 +4,7 @@
 // c1 ★ s6e02c1_careful (plain | who | after) -> s6Careful; sets s6SealingKiss, s6KissEra. The question (Q-2) is asked on all three.
 // fx (fixed, guarded): caroline.trust +1 (<45), wes.want +1 (<35), wantQ +1, caroline.steps +1 (C2).
 // K3 the sealing kiss (hers; his hand put at her jaw by her); K4 the seat belt (hers). Kissing only. Nothing below the collarbone but her palm on his chest.
-// PROVISIONAL E1: P2 (s6KissAfter: nothing | okay | name), P3 (s6WhatYouWant: plain | promise | quiet), P4 (s6TruePart: which | okay | other). One block each.
+// E1 READ: P2 (s6KissAfter: nothing | okay | name), P3 (s6WhatYouWant: plain | promise | quiet), P4 (s6TruePart: which | okay | other). One block each.
 // SHE DOES NOT MENTION COURTNEY IN ANY FORM. The silence is played in his interior only; the name is not printed in this scene.
 // NEVER: a list or numbering of rules; "what are we"; "last night"; "not yet"; a kiss at the Tenth curb; "I love you"; narration that she has decided anything.
 // Budgets: her "Wes" x1; his "Caroline" x0. Caroline exterior only; no contractions.
@@ -20,14 +20,15 @@ PART('careful', {
   blocks: [
     { t: 'p', text: "With the top up the Saab was a different room. It was smaller and darker, and it had a ceiling. He had ridden in it for a year with the sky on, and now the canvas sat four inches over his head, and he could hear her breathe." },
     { t: 'p', text: "She went east on Third. It was six minutes. She drove them at the limit, with both hands, past the stadium lots and the car wash and a church with its sign already changed for Sunday." },
-    // PROVISIONAL E1 P2 — s6KissAfter (nothing | okay | name): the first words between them since "I won't."
+    // E1 READ P2 — s6KissAfter (nothing | okay | name): the first words between them since "I won't."
     { t: 'if', cond: "f.s6KissAfter === 'okay'", then: [
       { t: 'p', text: "“You are going to say ‘okay,’” she said, at the second light. “I can see it coming up the road.”" },
       { t: 'p', text: "He had been going to say it. He shut his mouth on it and drank some coffee, and one corner of her mouth went in." }
     ], else: [
       { t: 'if', cond: "f.s6KissAfter === 'name'", then: [
         { t: 'p', text: "“You are permitted the name,” she said, at the second light. “Not in that room.”" },
-        { t: 'p', text: "She meant the library. He did not use the name. It was enough for the present to have been told where it could not go." }
+        { t: 'p', text: "She meant the library. At the gate it had been the one word he had, when she sat back with both hands on the wheel, and she had told him that she knew, and that she had been there. Now she had ruled on it as on a point of usage, where it could go and where it could not." },
+        { t: 'p', text: "He did not use it. It was enough for the present to have been told." }
       ], else: [
         { t: 'p', text: "“What is in this?” he said, at the second light. They were the first words between them since the curb." },
         { t: 'p', text: "“Coffee. I asked for it black. I was asked whether I was sure.”" },
@@ -81,7 +82,7 @@ PART('careful', {
     ] },
     { t: 'set', fx: { stat: { 'wantQ': 1 } } },
     { t: 'p', text: "“The rest I shall tell you as it comes up,” she said. “It will come up.”" },
-    // PROVISIONAL E1 P3 — s6WhatYouWant (plain | promise | quiet): one interior sentence on the second question.
+    // E1 READ P3 — s6WhatYouWant (plain | promise | quiet): one interior sentence on the second question.
     { t: 'if', cond: "f.s6WhatYouWant === 'promise'", then: [
       { t: 'p', text: "That made two questions in two days, and it was the second since he had told her in Chicago that he would ask." }
     ], else: [
@@ -97,14 +98,16 @@ PART('careful', {
     { t: 'p', text: "He understood by degrees that he was not going to be handed it. He understood too that not being handed it was not the same as being let off. If she had asked him he would have had something to do. He would have had to answer. What she gave him was a parking lot, and her profile, and a thing he could not thank her for, since nobody had mentioned it." },
     { t: 'p', text: "He did not raise it. It was hers to raise." },
     { t: 'p', text: "“That is what I have,” she said, “for a Saturday.”" },
-    // PROVISIONAL E1 P4 — s6TruePart (which | okay | other): his word when she is done.
+    // E1 READ P4 — s6TruePart (which | okay | other): his word when she is done.
     { t: 'if', cond: "f.s6TruePart === 'okay'", then: [
       { t: 'p', text: "“Okay,” he said." },
       { t: 'p', text: "“That word is going to be worn through by October.”" }
     ], else: [
       { t: 'if', cond: "f.s6TruePart === 'other'", then: [
         { t: 'p', text: "“I can be competent,” he said." },
-        { t: 'p', text: "“I know that you can. I watched.”" }
+        { t: 'p', text: "It was her word. She had given it to him at a porch rail on Thursday, for the half of a speech that he had built and had told her he was sorry for. He handed it back to her now as a thing that she could use." },
+        { t: 'p', text: "“I know that you can. I watched.”" },
+        { t: 'p', text: "She said it to the windshield. On Thursday the word had sounded like a thing she was sorry to have taught him. This morning she had work for it." }
       ], else: [
         { t: 'p', text: "“All right,” he said." },
         { t: 'p', text: "She let it stand." }

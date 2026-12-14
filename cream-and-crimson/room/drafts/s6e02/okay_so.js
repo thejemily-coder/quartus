@@ -7,7 +7,7 @@
 // ★ One true sentence, then the salt. ★ Kasia's look. Bernie stops chewing. No "Huh." from anyone (withheld).
 // NEVER: Caroline's interior; where she is going or why; "column", "Chicago", "Reade"; Natalie a fool; Kasia knowing beyond her logged items;
 //    Whitney speaking (one clause); Wes's name aloud (he is "the Lambda", "your friend"). Tie-wire on the watchband: seen, never explained.
-// Flags: s6NatalieAsked, s6KasiaLooked. fx natalie.spark +1 (guarded < 30). No PROVISIONAL E1 dependency.
+// Flags: s6NatalieAsked, s6KasiaLooked. fx natalie.spark +1 (guarded < 30). No E1 READ.
 PART('okay_so', {
   title: "Okay, So",
   location: "Bloomington · the Kappa Rho house, the dining room",

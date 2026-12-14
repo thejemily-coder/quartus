@@ -7,7 +7,7 @@
 // b4 ★ the Zeta door, exterior, the half Wes hears. Caroline: no contractions. b5 one interior paragraph (the relief). He knows which paper; Reid does not.
 // m2 s6e02m2_lamp (send | nothing) -> s6e2Lamp. Desk register only. b7 Reid in the WHITLOCK'S chair: "I'm dating a *deadline,* Brother K." Radar: nothing.
 // NEVER: Caroline's interior or motive; Caroline and Reid in a room together; sexual framing of them; Reid sulking past one line; "Another time."; the word "avoid";
-//    "married to that paper" (Thursday's); a kiss; Wes telling Reid anything true. No PROVISIONAL E1 dependency in this scene.
+//    "married to that paper" (Thursday's); a kiss; Wes telling Reid anything true. No E1 READ in this scene.
 // Fixed flags: s6ReidStayOver 'declined', s6RhettPlacesOff. Hamilton wound at nine, twenty turns (standing object). Sully day 205.
 PART('her_own_room', {
   title: "Her Own Room",
