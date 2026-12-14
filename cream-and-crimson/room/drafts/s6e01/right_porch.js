@@ -33,7 +33,7 @@ PART('right_porch', {
     { t: 'p', text: "“I have had a great deal of water. There was a toast, and it was drunk in water, by forty people, standing.”" },
     { t: 'p', text: "A car went down Jordan with one headlamp. They both watched it to the corner." },
     { t: 'p', text: "“At what hour does this house go quiet?” said Caroline." },
-    { t: 'p', text: "He thought about it. He had lived in it for eight days. “I don’t know.”" },
+    { t: 'p', text: "He thought about it. He had lived in it for six days. “I don’t know.”" },
     { t: 'p', text: "“You do not know.”" },
     { t: 'p', text: "“It hasn’t yet.”" },
     { t: 'p', text: "The screen door opened. A sophomore came out in his socks with a bowl of cereal, and saw the two chairs and who was in them. He stood for one second with the spoon in the air. Then he went back in the way he had come, backward, and drew the door shut after him with his foot, and they heard him go down the cellar stairs at a run." },
@@ -81,7 +81,7 @@ PART('right_porch', {
       { t: 'p', text: "She looked at him sidelong, once. “You asked once. That was the right number.”" }
     ] },
     { t: 'p', text: "He did not ask. It was nine days. He had waited longer than that for smaller things, and she knew which things." },
-    { t: 'p', text: "“My room has a lamp and no shade,” said Caroline. She had put the other subject away, and this one came out light, as a thing of no importance. “The base survived Ohio. The shade did not survive Natalie.”" },
+    { t: 'p', text: "“My room has a lamp and no shade,” said Caroline. She had put the other subject away, and this one came out light, as a thing of no importance. “The base survived the move. The shade did not survive Natalie.”" },
     { t: 'p', text: "“Natalie.”" },
     { t: 'p', text: "“Natalie packed the car, in Lake Forest, on a theory of weight. I have a bare bulb on a brass stalk. It looks like an interrogation.”" },
     { t: 'p', text: "“There’s a hardware store.”" },

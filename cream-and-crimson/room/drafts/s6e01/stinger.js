@@ -20,12 +20,12 @@ PART('stinger', {
     { t: 'p', text: "The house was loud behind him. Somebody had found the couch a third position. The two chairs stood behind him, side by side, his with the tape and hers with the paint, and nobody was in either. He had not gone in. There were forty people in there who would have looked at his face. The kiss was still on him, at the mouth and along the jaw and in one place on his breastbone the size of a palm." },
     { t: 'if', cond: "f.s6e1Habit === 'more'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-        { from: 'hannah', text: "noted. be kind to yourself, carmel. or at least to her.", time: 'Fri 11:58 PM' },
+        { from: 'hannah', text: "noted. be kind to yourself. or at least to her.", time: 'Fri 11:58 PM' },
         { from: 'hannah', text: "they usually are. that’s the trouble.", time: 'Fri 11:58 PM' }
       ] }
     ], else: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-        { from: 'hannah', text: "noted. be kind to yourself, carmel. or at least to her.", time: 'Fri 11:58 PM' }
+        { from: 'hannah', text: "noted. be kind to yourself. or at least to her.", time: 'Fri 11:58 PM' }
       ] }
     ] },
     { t: 'if', cond: "(s['hannah.bond'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'hannah.bond': 1 } } } ] },

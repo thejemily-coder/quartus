@@ -104,7 +104,7 @@ PART('errand', {
     { t: 'p', text: "“There is nearly always a middle. It is where I should like my lamp shade.”" },
     { t: 'p', text: "He found the middle. A mile went by." },
     { t: 'p', text: "“Is it going on tonight?”" },
-    { t: 'p', text: "“It is. I have forty inches of a county school board to read for Monday’s paper, and I have done all my reading since Saturday under a bare bulb, which flatters neither of us.” She changed down for a curve. “I should like to read one page by a decent light before midnight. It does not seem a great deal to want.”" },
+    { t: 'p', text: "“It is. I have forty inches of a county school board to read for Tuesday’s paper, and I have done all my reading since Saturday under a bare bulb, which flatters neither of us.” She changed down for a curve. “I should like to read one page by a decent light before midnight. It does not seem a great deal to want.”" },
     { t: 'p', text: "He looked at the shade and not at her. The wind had dropped with the sun, and it was warm in the car, and she drove with both hands on the wheel." },
     { t: 'p', text: "At the edge of Bloomington there was the turn for campus, with a green sign over it and an arrow. She did not take it." },
     { t: 'p', text: "He watched the sign go by over his right shoulder. He did not ask." }
