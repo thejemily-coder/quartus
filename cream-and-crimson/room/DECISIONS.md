@@ -2470,3 +2470,6 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
   - Lincoln and Owen, who get invited to most things.
   - Bernie and Kasia, who are invited generally but are more likely to come when Caroline does.
 - **Writers:** populate Lambda Nu events accordingly, and track who is there in each beat sheet's party/event staging.
+
+## S6E02 QUESTIONS (user Q&A before the preliminary draft; S6E01 not yet played: draft on the provisional E1 path, first-listed options, per PRE-AUDIT DRAFTING)
+- **S6E02-1 The day after:** Caroline does NOT bring up Courtney at all on Saturday (not a word); the silence is the point. Her anger lands later in the week, over Kendra.
