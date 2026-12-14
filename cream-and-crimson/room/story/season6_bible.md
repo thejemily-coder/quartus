@@ -2660,3 +2660,22 @@ Episode-level changes made by the S6E03 beat sheet (`s6e03_beats.md`), all user-
 - Dani's third coffee: she pours anyway (doesn't buy the amicable story; reads his face); Wes confirms nothing.
 - Natalie's first nights and Reid's badgering now play off "he wants something serious."
 - Hannah's post-Piper night (Q8.2) stands; Wes tells her the truth (her one rule), and she sees it was Caroline.
+
+### 13.5 S6.E4 notes (from the S6E04 beat sheet; DECISIONS S6E04-1 to -5 govern)
+
+1. **WKU kickoff.** Sep 18 kickoff was 5:00 PM ET (V). Walt's Saturday runs seven to five (E3's page: "due on a roof in Westfield at seven"); the truck radio carries the opening kickoff (Doss, 87 yards, V); the final (38-21) reaches Wes from Teddy on Sunday.
+2. **The nail.** Nothing was written on it in August. Walt returns it with a turn of blue tape, *8-21* in his own pencil.
+3. **Bailey is not cover.** `wes.cover` stays 2. Wes has stopped the public show (`s6ShowStopped`, said once: "I'm done with doorways."); Bailey tells the Zetas herself; "Big man." is handed to him. reid.radar holds 8.
+4. **The planner** is handed to him under the draft pages (the Saab is hers); delivered Thursday to the Kappa Rho side door.
+5. **"Not an inch."** is her answer to his question (`s6NotAnInch`: direct/sideways/offer). Major 9 ("Tell Caroline about Kasia?") is removed: fixed no (`s6KasiaKept`), his reasons on the page.
+6. **`s6KasiaTalk`** values are registers: `plain` / `dry` / `low` (map to §7.10 and §7.16 texture as yes / understood / she's my friend). Kasia adds: "And if somebody hurts you, I'm not going to be the one who's sorry. I'm telling you where I stand." `kasia.guard` set 6 in every version.
+7. **Rung 1 wording:** "My sister. On the fifth, every month. She does not write back. I should rather you knew that than wondered." (her Sep 11 construction, second use). `s6Postcard`: straight/leave/saw. wantQ 3.
+8. **Piper night 11** is Wed Sep 22 (before her WIUX shift); her on-air call is the Fri Sep 24 home match (fixture V; no result on the page); the "Nobody died." text lands at the Friday party. A Caroline hour and Piper's evening share the Wednesday (flagged; user asked).
+9. **Good times at Lambda Nu:** Mon Sep 20 (MNF; Reid absent; full Lolla template; `s6MondayNight`) and Fri Sep 24 (`s6FridayHouse`; Reid collects her at 10:50; Kasia warns of the car).
+10. **Jim:** knows Ellen saw June's bill because "June's wasn't in the file." They have still not spoken of it to each other (`s6EllenKnown`). Stimulus argued without figures. `s6Pegboard`: name/paid/silent. `s6KelleyTold` only on the non-canon option.
+11. **Column No. 2** (default subject): the NBER announcement of Sep 20, read from Indiana; an unnamed roofer (Garland's short weeks). Runs Thu Sep 23. The "Pledge to America" (Sep 23) is the seed of No. 3.
+12. **Hannah:** night 7 at Forest B 714; *counted. they always do.*; "By Halloween you won't be single by my rule." only if asked (`s6HannahHalloween`); `s6HannahNote`: counted/eight/blank. She meets Caroline at the party and says only "Stay boring."
+13. **"The Cave"** is an album track from her laptop (US radio single came in late October).
+14. **Counts out of E4:** kisses K15-K19; calls 146-148; steps 3; late walks 8; Piper nights 11; Hannah nights 7; Hamilton missed Sep 21.
+15. **Stat envelope out of E4 (max):** caroline bond 40, trust 38, tension 39, jealous 34; wes.want 29, exposure 31, rep 8, cover 2; reid.radar 8; piper.spark 22, closer 12; hannah.bond 29; fatherSon 26; nora.trust 24; tack 31, sully 32, lincoln 33; kasia.guard 6.
+16. **Unverified and kept off the page:** weather figures, the radio announcer, stimulus and jobless figures, the soccer result, Akron's kickoff time. Hosts not reachable this session: weather.gov, chicagoist.com, iuhoosiers.com.
