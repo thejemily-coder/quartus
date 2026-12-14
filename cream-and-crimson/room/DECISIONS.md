@@ -2453,3 +2453,20 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - REID DOES NOT REALLY NOTICE (user): he reads it as her stress (the column, the house, junior-year workload) and is good-natured about it; an occasional sulk at most; no suspicion; reid.radar does not move from this.
 - ON THE PAGE: Caroline EXTERIOR ONLY: never narrated from inside her and never shown in bed with Reid. Shown through her excuses and timing, what Kasia (and possibly Whitney) notices, Reid's good-natured complaints, and what her nights at Zeta cost Wes (DECISIONS: he is miserable whenever she is with Reid). Never sexual framing of Caroline/Reid on the page; never a scene that reads as coercion; she is choosing to avoid conflict.
 - Writers and the S6 bible's later outlines apply this from S6E02 on; the beat sheets carry it in THREAD MAINTENANCE.
+
+## WES'S TIME AND WHO COMES TO LAMBDA NU (user, after S6E01; standing, S6+)
+- **Caroline first.** Wes does not give up time with Caroline, even for Piper. The exceptions are something incredibly important to Piper when the Caroline time would be insignificant, or an actual emergency. The same holds for Dani and Hannah.
+- **He invites them.** Wes invites Piper, Dani and Hannah to various things.
+  - Dani and Hannah may come on the same nights as Caroline, since Wes is primarily friends with them. He and Hannah are now effectively friends with benefits, but her rules stand: both single, no cheating, and never AT Lambda Nu. She may come to events as a friend; their nights are at her place or elsewhere.
+  - He does not usually overlap Caroline and Piper at the same event.
+- **Hookup nights.**
+  - Piper is not there on the nights of his other hookups.
+  - If Caroline is there on the night of a hookup, she has left before it starts, because Wes does not do that in front of her. The exception is when she is there WITH REID; even then Wes keeps it tame until she leaves. (S6E01 fits this: Caroline left at 12:28, before Courtney.)
+- **The upshot.** It is a rare Lambda Nu event that does not have at least one of the four for at least part of the night. Most often that is Caroline, then Piper, then Hannah or Dani depending on the night.
+- **Other friends Wes invites to Lambda Nu events:**
+  - Isaiah and Simone.
+  - Juice and Tanner, who are told they can bring Cole if he ever wants to come (all three are Zetas, and the Zeta house is suspended).
+  - Ruth Ann.
+  - Lincoln and Owen, who get invited to most things.
+  - Bernie and Kasia, who are invited generally but are more likely to come when Caroline does.
+- **Writers:** populate Lambda Nu events accordingly, and track who is there in each beat sheet's party/event staging.
