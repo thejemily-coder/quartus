@@ -9,7 +9,13 @@
 // ★ verbatim: "Brother K is running a *program*." / "She's married to that paper." (Thursday only). One interior paragraph (the cover worked).
 // Seam 17 -> 18: Hayes Albright's group text has been round the Zeta house since last night. Seam 18 -> 19: *Ten. The usual corner. I have the printed copy.* (1:02 PM).
 // NEVER: Reid suspicious, sour or a fool; Reid on the physical side beyond "walked home"; Wes confirming a detail about Kendra; Kendra's name in Reid's mouth;
-//    the column; Hannah told about Caroline; "avoid". reid.radar: no change. Reid "Brother K", "Care". Akron given no date (E1: "three weeks").
+//    the column; Hannah told about Caroline; "avoid". reid.radar: no change. Reid "Brother K", "Care".
+// S6E02-9 (user): Reid was at the lake for Labor Day weekend ONLY (Fri Sep 3 night to Sun Sep 5 night; E1: "The lake till Sunday night.") and is in
+//    the Zeta house all fall. His stay-over complaint is SUNDAY night, which Wes saw from the porch and Reid already told him that night (her_own_room:
+//    "I drove four hours with the good steaks in a cooler. She ate half of one and went home to work."), so here it is "You saw Sunday." Reid does
+//    not know the piece is a column.
+//    Akron (Sat Sep 18) is only a home-game tailgate. S6E02-14 seam: Wes's evidence for downstate is seen here twice: Reid's body settling at
+//    this Union on Fri Sep 3 at *Pi Theta* (E1, published), and again today at *program*.
 PART('the_program', {
   title: "The Program",
   location: "Bloomington · the Indiana Memorial Union, the Commons",
@@ -105,14 +111,14 @@ PART('the_program', {
     { t: 'p', text: "He wanted details. “Hayes says marketing. Hayes says she’s *sharp.* Hayes says you didn’t even look at the Zeta steps, you just walked her right on by like you were taking her to the car.” He leaned in. “So what’s she like?”" },
     { t: 'p', text: "“Hayes says a lot.”" },
     { t: 'p', text: "“Hayes says *everything.* That’s Hayes’s whole deal.” Reid sat back, beaming. “Fine. Don’t tell me. Don’t tell me anything. I’ll hear it from Hayes by dinner anyway.”" },
-    { t: 'p', text: "He asked twice more, from two other directions, and got nothing, and loved that too. Every no went into the same column as a yes. There was nothing Wes could have done at that table, short of telling him, that Reid would not have taken as proof." },
-    { t: 'p', text: "Reid had never looked at him with less in it. That was the thing. Not on the ladder, not at the cookout, not last Friday over the tuna. There was no weight anywhere in his face, nothing held back, nothing being kept an eye on. He had set it down." },
+    { t: 'p', text: "He asked twice more and got nothing, and loved that too. Every no went into the same column as a yes. There was nothing Wes could have done at that table, short of telling him, that Reid would not have taken as proof." },
+    { t: 'p', text: "Reid had never looked at him with less in it. That was the thing. Last Friday, at this Union, over a tuna sandwich, Wes had watched him say *Pi Theta* and set something down: the shoulders coming down, the arm along her chair going heavy. Today, at *program,* the rest of it went, and Wes watched it go and knew that he had come to lunch to watch it. There was no weight anywhere in Reid’s face now, nothing held back, nothing being kept an eye on." },
     { t: 'p', text: "It had worked. It had worked the first time, in under fifteen hours, on the one man it had to work on, and it would go on working, because every word of it was true. There had been a Kelley junior. There had been a front step. Wes had stood in a kitchen at midnight and picked the door, and here was the door, coming back to him across a lunch table as a joke he was being congratulated for. He had not known a thing could be a lie and have nothing false in it. He ate the cheeseburger. It was fine." },
     { t: 'p', text: "Reid ate a fry, and then three, and then his face changed by a degree, the way a man’s does when he moves on to his own news." },
-    { t: 'p', text: "“Meanwhile,” he said, into the fries. “Meanwhile, Brother K. Saturday she walks home. I did the steaks, the good ones, and she walks home. Tuesday she’s on the desk till midnight. Last night she has to *file something,* and I call at ten and nothing. Nothing at ten.” He held up both hands. “I’m not complaining. I’m *observing.* She’s married to that paper. I’m the guy she’s seeing on the side.”" },
+    { t: 'p', text: "“Meanwhile,” he said, into the fries. “Meanwhile, Brother K. You saw Sunday. Four hours with the steaks in a cooler, I say stay, and she eats half of one and walks home to *work.* On a piece. Tuesday she’s on the desk till midnight. Last night she has to *file something,* and I call at ten and nothing. Nothing at ten.” He held up both hands. “I’m not complaining. I’m *observing.* She’s married to that paper. I’m the guy she’s seeing on the side.”" },
     { t: 'p', text: "He laughed at his own line. It was a good line and he knew it." },
     { t: 'p', text: "“She’s got, what, eleven inches on the school board. Some guy’s zoning thing. I don’t know.” He shook his head with enormous fondness. “I love her. She’s nuts.”" },
-    { t: 'p', text: "Wes knew which Saturday. He had sat on a porch and watched her come down the Zeta walk alone. He knew which Tuesday, and which piece had been filed last night, and that it was not the school board, and where she had been at nine o’clock, and whose mouth she had had on hers in the dark where the paving stopped. Reid meant the *Daily Student*. There were two papers in her life, and Reid had heard of one." },
+    { t: 'p', text: "Wes knew which Sunday. He had sat on a porch and watched her come down the Zeta walk alone. He knew which piece she had gone home to think about, and that its answer had been owed to Chicago, not to Ernie Pyle Hall. He knew which Tuesday, and which piece had been filed last night, and that it was not the school board, and where she had been at nine o’clock, and whose mouth she had had on hers in the dark where the paving stopped. Reid meant the *Daily Student*. There were two papers in her life, and Reid had heard of one." },
     { t: 'set', fx: { flag: { s6ReidObserved: true } } },
     { t: 'p', text: "Wes said, “It’s a lot of inches.”" },
     { t: 'p', text: "“It’s a *lot* of inches.” Reid looked at his watch, the big steel one, and stood, and stacked his tray on Wes’s. “Okay. Akron. Tailgate. I’m getting a cooler that plugs into the car, don’t ask me how, I don’t know how. Bring the program.”" },

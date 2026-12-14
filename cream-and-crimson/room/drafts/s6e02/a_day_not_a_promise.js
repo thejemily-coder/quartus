@@ -1,5 +1,6 @@
 // S6E02 a_day_not_a_promise — "A Day, Not a Promise" — standard (DECISIONS S6E02-8: Dani's Sunday). Group D. sc 4, target 1,600, cap 1,700.
 // Sun Sep 5, 2010, 10:40 AM to about 12:30 PM, and a call at 4:02 PM. North Jordan (the blue box); the Briscoe center desk; Wes's room.
+// Scene order (S6E02-9): next is her_own_room (moved to Sunday night, Sep 5), which then leads to the_tally.
 // b1 [S] the postcard at the blue box: EXTERIOR ONLY, <=120 words, no interior, nobody remarks; sets s6PostcardSeen.
 // b2 PROVISIONAL E1 P7 (s6e1Dani this | coffee | name): how the Sunday got fixed; one if-chain; the scene is otherwise identical.
 // b3 easy from the first line: the third floor, the box fan; the desk (eleven clerks, two can spell); "I owned a hot plate."
@@ -157,5 +158,5 @@ PART('a_day_not_a_promise', {
     { t: 'p', text: "He did not say anything about a gate, or a parking lot, or a library window. He noticed himself not saying it, the way you notice a step you have skipped." },
     { t: 'p', text: "“All right, Catcher,” Tack said, and was gone." }
   ],
-  next: 'the_tally'
+  next: 'her_own_room'
 })

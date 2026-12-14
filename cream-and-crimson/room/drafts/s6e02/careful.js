@@ -8,6 +8,9 @@
 // SHE DOES NOT MENTION COURTNEY IN ANY FORM. The silence is played in his interior only; the name is not printed in this scene.
 // NEVER: a list or numbering of rules; "what are we"; "last night"; "not yet"; a kiss at the Tenth curb; "I love you"; narration that she has decided anything.
 // Budgets: her "Wes" x1; his "Caroline" x0. Caroline exterior only; no contractions.
+// REVISION (S6E02-9): Reid is at the lake until SUNDAY night; her road report says so. (S6E02-15): CALL #139, Sat 11:05 PM, an ordinary late call
+//    (calls.count +1 -> 139); HE tells her at the start that he is on the porch with company (the "cannot talk freely" habit, his half; hers is in the_sixth).
+// Scene order: next is now a_day_not_a_promise (her_own_room has moved to Sunday night, after it).
 PART('careful', {
   title: "Careful",
   location: "East Third Street · the Bloomingfoods lot",
@@ -129,7 +132,7 @@ PART('careful', {
     { t: 'p', text: "“There,” she said. She sat back and buckled the belt for the second time, and pulled it twice to see that it would hold. “That is very tiresome. I do not see how people get anything done.”" },
     { t: 'p', text: "She backed out of the space and drove him home." },
     { t: 'p', text: "Going west she gave him the arrangements. She gave them in the order of the clock. She had the desk on Tuesday and on Thursday. There was a budget meeting at four tomorrow that would run to six." },
-    { t: 'p', text: "“Reid telephoned from the lake at eight. He is cutting it short. He will be down by supper.”" },
+    { t: 'p', text: "“Reid is at the lake until tomorrow night. He telephoned at eight. I am told that the water is cold.”" },
     { t: 'p', text: "It was a road report. She gave it in the voice she kept for company, the pleasant level one, and for half a block it was a different car. He could have been anyone she was giving a lift. Then they passed the car wash, and it was the Saab again. Her mouth was still a little out of order. She put the back of her wrist against it at a red light, and looked at the wrist." },
     { t: 'p', text: "He looked at her. He had not meant anything by it." },
     { t: 'p', text: "“Monday,” she said. “I have not decided. Do not look at me as though I had.”" },
@@ -138,7 +141,23 @@ PART('careful', {
     { t: 'p', text: "“Kincaid,” Caroline said." },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "They said it for the street. He got out, and took her cup with his own, since she had no place for it. The door shut like a good suitcase. She pulled away without looking at him and turned north." },
-    { t: 'p', text: "He walked up Jordan with two empty paper cups, one inside the other. The row was getting up. On a porch across the way a boy in boxer shorts was looking at a keg as though it owed him money. Wes had her coffee on his mouth, and a ring of small cold marks drying on the side of his neck, and he had the word. He turned it over, all the way up the street, as she had turned the cup. He was still doing it when he reached his own walk." }
+    { t: 'p', text: "He walked up Jordan with two empty paper cups, one inside the other. The row was getting up. On a porch across the way a boy in boxer shorts was looking at a keg as though it owed him money. Wes had her coffee on his mouth, and a ring of small cold marks drying on the side of his neck, and he had the word. He turned it over, all the way up the street, as she had turned the cup. He was still doing it when he reached his own walk." },
+    { t: 'card', kind: 'time', text: "11:05 PM" },
+    { t: 'p', text: "The telephone rang at five past eleven. It had rung at about that hour on a hundred and thirty-eight nights before this one, and he had wondered since ten o’clock whether a parking lot had put a stop to it. It had not. He was on the porch, in the chair with the tape on it. Sully was on the rail with a Coke, and Naveen was on the end post with his laptop." },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Sat 11:05 PM' }
+    ] },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Whitlock. I’m on the porch. Sully’s on the rail, and Naveen.”" },
+    { t: 'p', text: "He said that first, before she could say anything that a porch ought not to hear half of. Nobody had made a rule of it. It was only what he owed her now, at the start of a call, and he found that he had known it without being told." },
+    { t: 'p', text: "“Then I shall do the talking, and you will say ‘yes’ and ‘no,’ like a witness. I am in my room, and the door is shut. The lamp is on. I have forty inches of school board under it, and a board member who said ‘irregardless’ twice into a microphone.”" },
+    { t: 'p', text: "She talked for half an hour. It was the call they had had since June. She gave him the board, and a levy, and a man who wanted a variance for a sign, and she asked whether a person could be quoted saying ‘irregardless’ without its looking like malice. He said yes, and no, and once he said, “Sixty watts,” and she said that it was, and that it was sufficient. Nothing in his half of it would have told the porch that anything had happened that morning. Once she stopped in the middle of the levy. He heard her breathe. Then she went on with the levy." },
+    { t: 'p', text: "“Goodnight, Kincaid.”" },
+    { t: 'p', text: "“Night.”" },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "Sully did not look round. “School board?”" },
+    { t: 'p', text: "“Forty inches.”" },
+    { t: 'p', text: "“Jesus,” said Sully, with respect, and drank his Coke." }
   ],
-  next: 'her_own_room'
+  next: 'a_day_not_a_promise'
 });

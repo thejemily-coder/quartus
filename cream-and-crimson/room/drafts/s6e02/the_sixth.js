@@ -8,6 +8,8 @@
 // Seam 7 -> 13: "Wednesday, in pencil, at your house, with the door open." is said on every option.
 // NEVER: Wes asking before she tells; Reid knowing; "Corrections"/"Desk" aloud in public; a kiss on the steps; "not yet"; the column's subject; Courtney.
 // Budgets: her "Wes" x1 (inside the sixth line); his "Caroline" x0. Caroline exterior only. No E1 dependency in this scene.
+// REVISION (S6E02-10): K5 is in an empty aisle of the upper stacks after she checks both ways (as drafted). (S6E02-15): CALL #140, Mon 11:35 PM, an ordinary late
+//    call (calls.count +1 -> 140); SHE says at the start that she is where she cannot talk freely (the habit, shown once from her side; his side is careful's #139).
 PART('the_sixth', {
   title: "The Sixth",
   location: "Wells Library · the steps; the east tower",
@@ -86,7 +88,19 @@ PART('the_sixth', {
     { t: 'p', text: "“Then we are both employed. You will take the stairs at that end. I shall take the elevator, and I shall be out of the building before you are.”" },
     { t: 'p', text: "He took the stairs at that end. It was a long way down, in a concrete well painted yellow, and he went with his hand on the rail and his mouth still wrong." },
     { t: 'p', text: "From the top of the steps he saw her. She was already across the walk and going south and west toward Ernie Pyle, with the notebook under her arm and the last of the sun on her back. She did not look round. She walked quickly, and a little wider than usual. She had been paid. It was a hundred and fifty dollars every other Thursday, to a post-office box, and nobody on that walk knew it, and she was walking as if they all did." },
-    { t: 'p', text: "He watched her until a building took her. Then he went home and balanced the lawn furniture again, to be sure." }
+    { t: 'p', text: "He watched her until a building took her. Then he went home and balanced the lawn furniture again, to be sure." },
+    { t: 'card', kind: 'time', text: "11:35 PM" },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Mon 11:35 PM' }
+    ] },
+    { t: 'p', text: "“Kincaid. I am in the upstairs hall. There are two of the house on the floor of it with flash cards, and they do not intend to leave. I cannot say what I should like to say. I am going to read you a sentence about a tax levy instead, and you are going to tell me where the comma goes.”" },
+    { t: 'p', text: "“Go ahead.”" },
+    { t: 'p', text: "She read it. It had forty-one words in it and a school board. He told her where the comma went. She told him that he was wrong, and why, and then she put it where he had said." },
+    { t: 'p', text: "They discussed commas. It took twenty minutes. There was not a word in it about a newspaper in Chicago, or about a window the width of a hand, and he heard both of them the whole time. She read him the levy as she would have carried a full cup across a room. Twice she nearly laughed at nothing, and turned it into a remark about the superintendent." },
+    { t: 'p', text: "“Goodnight, Kincaid.”" },
+    { t: 'p', text: "“Goodnight.”" },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "He put the telephone on the desk. She had told him, before anything else, where she was and what she could not say there. He had done the same from a porch on Saturday. Neither of them had proposed it. He found that he liked being told." }
   ],
   next: 'session_two'
 });

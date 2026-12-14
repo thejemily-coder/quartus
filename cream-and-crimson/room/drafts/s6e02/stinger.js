@@ -27,6 +27,6 @@ PART('stinger', {
     { t: 'set', fx: { flag: { s6RachelTells: true } } },
     { t: 'card', kind: 'act', text: "END OF EPISODE TWO." },
     { t: 'card', kind: 'act', text: "Next: “The Eleventh.”" },
-    { t: 'end', summary: "Two coffees in a window seat, and a parking lot with the engine running. A lamp that went out in its own window. A desk on a Sunday, a tally at a kitchen table, a sentence and the salt at a sorority dinner. A column taken on a holiday, and a sixth that was not asked for. A fire escape on a Tuesday; a walk where the paving stopped; a door chosen for the men standing on it. A word in purple, crossed out. A program, a paper she is married to, a phone that is for commas. A girl asked for the bread. Season Six is two weeks old." }
+    { t: 'end', summary: "Two coffees in a window seat, and a parking lot with the engine running. A lamp that went out in its own window. A desk on a Sunday, a tally at a kitchen table, a sentence and the salt at a sorority dinner. A column taken on a holiday, and a sixth that was not asked for. A fire escape on a Tuesday; a walk where the paving stopped; a door chosen for the men standing on it. A word in purple, crossed out. A program, a paper she is married to, a reason said aloud in a dark car. A girl asked for the bread. Season Six is two weeks old." }
   ]
 });

@@ -7,6 +7,7 @@
 // Seam 13 -> 14: "I shall be eleven minutes ahead of you, and you will have had an errand." Drew: "Party at Sig's on Third. Ten. Dress like you didn't try."
 // NEVER: a touch; the door shut; Reid; Kendra; her asking where he was last night; the byline aloud. Caroline exterior only; no contractions.
 // Budgets: her "Wes" x0; his "Caroline" x0. No E1 dependency in this scene.
+// REVISION: the call count in his head is 140 (calls #139 Sat, #140 Mon); Tuesday's kiss (K6) is counted in "a parked car, twice".
 PART('the_draft', {
   title: "In Pencil",
   location: "Phi Lambda Nu · the library",
@@ -28,7 +29,7 @@ PART('the_draft', {
     { t: 'p', text: "She opened the folder. There were four sheets in it, typed, double-spaced, with her pencil all over the margins in the small slanted hand. She had written a count at the top of the first one, *812*, and ringed it." },
     { t: 'p', text: "“It is twelve over,” she said. “It is due at midnight and it runs tomorrow. I have a query in the second paragraph and no opinion of the ending.”" },
     { t: 'p', text: "The rules of the summer had been for print. He read it first, and he read it to her, on a Thursday, on a telephone. There had been no rule for pencil, because there had been no pencil of hers within two hundred miles of him. She made one now, without announcing it. She read, and he listened, and the door stayed open." },
-    { t: 'p', text: "She read low, in the desk voice. He had heard that voice for a hundred and thirty-eight nights, and he had seldom been able to watch the mouth it came out of. From the hall it would look like a girl reading a newspaper story to a boy who was doing his accounting. It was that. He held a pen and did not use it." },
+    { t: 'p', text: "She read low, in the desk voice. He had heard that voice for a hundred and forty nights, and he had seldom been able to watch the mouth it came out of. From the hall it would look like a girl reading a newspaper story to a boy who was doing his accounting. It was that. He held a pen and did not use it." },
     { t: 'p', text: "“‘The university in this town does not observe Labor Day,’” she read. “‘It observes labor, which is cheaper.’”" },
     { t: 'p', text: "It was about the Monday. It was about a town that had held classes on a holiday, and about who had been at work in it and who had not. She had gone round on foot between her eleven o’clock and the basement, with the notebook." },
     { t: 'p', text: "“‘At the grill in the student union three women in hairnets had turned eleven hundred hamburgers by two o’clock. I asked one of them whether she minded working the holiday, and she asked me which holiday.’”" },
@@ -109,7 +110,7 @@ PART('the_draft', {
     { t: 'p', text: "“Mr. Hadley would say that a paper is a paper on the day it prints and a rumor on every other. I have printed five. I am therefore a rumor with a comment section.”" },
     { t: 'p', text: "She had not said no. She turned back the cover of the folder and wrote the reader’s five words on the inside of it, with the question mark, and under them the date. Then Sully came back with a second glass of milk, and she picked up the pencil again and was a girl with a deadline." },
     { t: 'p', text: "She worked for an hour. She cut the twelve words and then four more. The light went out of the window behind her and the lamps came on along Jordan, and the house went past the door in ones and twos: Dell with the dog’s leash and no dog, a sophomore in a towel, Drew again with the ruler. Every one of them looked in. Every one of them saw her feet on the cushion and his chair a yard off and the dictionary on the floor. Nobody stayed, and they had all seen her there." },
-    { t: 'p', text: "He did four problems. He could not afterward have said what they were about. Her foot was thirty inches from his hand, in a gray stocking, and it moved a little when she was thinking. Since Saturday he had had her mouth in a parked car and in a library with nobody on the floor. In his own house, with the door open, he had her handwriting to look at." },
+    { t: 'p', text: "He did four problems. He could not afterward have said what they were about. Her foot was thirty inches from his hand, in a gray stocking, and it moved a little when she was thinking. Since Saturday he had had her mouth in a parked car, twice, and in a library with nobody on the floor. In his own house, with the door open, he had her handwriting to look at." },
     { t: 'p', text: "At ten past eight she unclipped the Parker and held it out to him, cap first." },
     { t: 'p', text: "“Initial it. I do not accept anonymous notes.”" },
     { t: 'p', text: "He took the pen by the cap and wrote *W.K.* beside what he had put on her page. He held the pen out again. She reached for it, and her hand stopped over his for the part of a second, and went past his fingers and took the pen by the barrel, high up, where he was not holding it." },

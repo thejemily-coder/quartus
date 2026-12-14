@@ -1,15 +1,18 @@
-// S6E02 downstate — "Downstate" — TIER-1 ★★★ (DECISIONS S6E02-5: Thursday in the Saab; her first anger, about the girl as a person and his carelessness;
-//    "And we don't talk about this on the phone."; Natalie Weller named; then SHE KISSES HIM, still angry; nothing resolved in words). Group A. sc 19, target 2,800, cap 2,900.
+// S6E02 downstate — "Downstate" — TIER-1 ★★★ (DECISIONS S6E02-5 as amended by S6E02-14 and S6E02-15: Thursday in the Saab; her first anger, about the girl as a
+//    person; WES SAYS THE COVER ALOUD (it was for Reid; Reid settles every time he tells one of these: Friday at the Union, today with "program"); she finds he is
+//    right and is angrier for it (EXTERIOR ONLY); she NEVER endorses it and would rather Reid looked; NO PHONE RULE; Natalie Weller named; then SHE KISSES HIM,
+//    still angry; nothing resolved in words, no promise asked or given). sc 19, target 2,800.
 // Thu Sep 9, 2010, 10:00 to 11:05 PM. The corner of Tenth; the Saab on a gravel shoulder beside a field east of town (unnamed), engine off, top up, radio off.
 // Order: the column first (page eleven, read aloud by HER; the summer rule was that he read it; she does not hand it over), his one note, then the anger.
 // Reads s6MarginNote (cut | keep | word): what is in print. Reads s6Careful (plain | who | after): one sentence of hers. No E1 dependency in this scene.
-// c11 ★ s6e02c11_story (honest | silent | know) -> s6StoryReply; sets s6CaroKnowsKendra, s6NoPhone, s6FirstLetterRead. fx (fixed, guarded): caroline.jealous +1 (<40).
+// c11 ★ s6e02c11_story (honest | silent | know) -> s6StoryReply; sets s6CaroKnowsKendra, s6CoverSaid (NEW, fixed), s6FirstLetterRead. s6NoPhone is RETIRED. fx (fixed, guarded): caroline.jealous +1 (<40).
 // c12 ★ s6e02c12_natalie (lamp | why | wont) -> s6NatalieReply; sets s6NatalieNamed.
-// c13 ★ s6e02c13_kiss (back | still | name) -> s6AngryKiss. fx (fixed, guarded): caroline.tension +1 (<45). K8: one kiss, hers, angry; nothing past it.
-// FIXED, verbatim: "Hayes Albright saw. My whole house has it by lunch." / "She has a name, and you made her a story." / "And we don't talk about this on the phone."
-//    (lapse; not remarked) / "She'll want you to be good. Be careful with her." (lapse) / "Get out of my car."
-// SHE HAS WORKED NOTHING OUT: she reads the front steps as vanity. WES NEVER CONFESSES the cover on any option. She never says the girl's name; she never mentions
-//    Courtney; Reid is not discussed. NEVER: an apology that lands; tears; "I'm jealous"; "I love you"; "what are we"; a phone call (calls stay 138); a warm ending.
+// c13 ★ s6e02c13_kiss (back | still | name) -> s6AngryKiss. fx (fixed, guarded): caroline.tension +1 (<45). K9: one kiss, hers, angry; nothing past it.
+// FIXED, verbatim: "Hayes Albright saw. My whole house has it by lunch." / "She has a name, and you made her a story." /
+//    "She'll want you to be good. Be careful with her." (lapse) / "Get out of my car."
+// She first reads the front steps as vanity; HE TELLS HER THE TRUTH on every option (fixed text after c11). She never says the girl's name; she never mentions
+//    Courtney (he puts Friday's lunch in the car; she goes round it). HARD RULE: no line of hers endorses the cover; "I told you to go and be seen" is CUT.
+//    NEVER: an apology that lands; tears; "I'm jealous"; "I love you"; "what are we"; a phone rule; a promise about the cover; a warm ending. No call tonight (count stays 140).
 // Budgets: her "Wes" x1 (the kiss); his "Caroline" only on c13 name. Caroline exterior only; no contractions except the two marked lapses.
 PART('downstate', {
   title: "Downstate",
@@ -60,7 +63,7 @@ PART('downstate', {
     { t: 'p', text: "He had known that it would go round. That was what the steps had been for. He had not let himself follow it the two hundred yards up Jordan, to a dining room with white cloths, and a chair at a table, and her in the chair." },
     { t: 'p', text: "“My whole house has it by lunch. A girl on my floor is seeing a Zeta. He had it from Hayes Albright before midnight, and she had it from him at eleven this morning, and I had it at one, at my own table, over a salad, in the present tense. ‘He takes her out by the front door.’ It had the steps in it, and the three of them sitting there.”" },
     { t: 'p', text: "The engine ticked." },
-    { t: 'p', text: "“I told you to go and be seen. I did not tell you to be seen *with* someone. I did not tell you to take her out by the front door past the one man on that porch who would enjoy it.”" },
+    { t: 'p', text: "“I am told that the house has a back door, and that it is the nearer one. You took her out by the front, down the steps, past the one man on that porch who would enjoy it.”" },
     { t: 'p', text: "She breathed in. He heard it." },
     { t: 'p', text: "“She has a name, and you made her a story.”" },
     { t: 'if', cond: "f.s6Careful === 'who'", then: [
@@ -74,21 +77,21 @@ PART('downstate', {
     ] },
     { t: 'choice', id: 's6e02c11_story', style: 'dialogue', prompt: "“She has a name, and you made her a story.”", options: [
       { tag: 'Truth', text: "“I liked her fine and I didn’t think about her once. Both.”",
-        fx: { flag: { s6StoryReply: 'honest', s6CaroKnowsKendra: true, s6NoPhone: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I told her I had liked the girl and not thought about her once." },
+        fx: { flag: { s6StoryReply: 'honest', s6CaroKnowsKendra: true, s6CoverSaid: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I told her I had liked the girl and not thought about her once." },
         blocks: [
           { t: 'p', text: "“I liked her fine,” he said, “and I didn’t think about her once. Both.”" },
-          { t: 'p', text: "It was the truest thing he had about Wednesday that he could say out loud. She took it without turning her head." },
+          { t: 'p', text: "It was true, and it was not all of it. She took it without turning her head." },
           { t: 'p', text: "“I know both,” she said. “That is what I am angry about.”" }
         ] },
       { tag: 'Take it', text: "Say nothing. Take it.",
-        fx: { flag: { s6StoryReply: 'silent', s6CaroKnowsKendra: true, s6NoPhone: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I said nothing." },
+        fx: { flag: { s6StoryReply: 'silent', s6CaroKnowsKendra: true, s6CoverSaid: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I said nothing." },
         blocks: [
           { t: 'p', text: "He said nothing. He had nothing that would not have been a defense, and he was not going to stand in front of her with one." },
           { t: 'p', text: "She let the silence go on. She let it go on past the point where it was hers, until it was plainly his, and he sat in it." },
           { t: 'p', text: "“Good,” she said. “Do not improve it.”" }
         ] },
       { tag: 'Plain', text: "“I know.”",
-        fx: { flag: { s6StoryReply: 'know', s6CaroKnowsKendra: true, s6NoPhone: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I told her I knew." },
+        fx: { flag: { s6StoryReply: 'know', s6CaroKnowsKendra: true, s6CoverSaid: true, s6FirstLetterRead: true }, log: "Thu Sep 9. In her car, in the dark, she told me what I had done to a girl on Wednesday. I told her I knew." },
         blocks: [
           { t: 'p', text: "“I know,” he said." },
           { t: 'p', text: "“You do now.” She had it ready. “You did not at ten o’clock last night, and you had been kissing me at nine.”" }
@@ -96,18 +99,27 @@ PART('downstate', {
     ] },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
     { t: 'p', text: "“You wished to be seen having her,” she said. “I am told that boys do. I had not thought that you were one of the ones who did.”" },
-    { t: 'p', text: "He had picked that door for a reason, and it was not that one. He had worked it out on a porch with a cup in his hand before he had so much as seen the girl, and it had come out even. She had not seen any of that. She thought he had been showing off. He opened his mouth, and shut it. To let her think so was a second lie. It was smaller than the truth, and he took the smaller one." },
-    { t: 'p', text: "“She is a junior in the business school,” she said. “I have classes in that building. So have you. Somebody will say it to her in a hallway. It will be a boy, and he will be pleased with himself, and she will have to decide what to do with her face.” Her voice was level. “And it was not an accident. An accident I should have understood. You stood on a step and chose who was to watch. You chose him for his mouth.”" },
+    { t: 'p', text: "He had picked that door for a reason, and it was not that one. He had worked it out on a porch with a cup in his hand before he had so much as seen the girl, and it had come out even. She had not seen any of that. She thought he had been showing off. He could have let her think so. It was a smaller thing to be than what he was, and she had it ready for him. But on Saturday she had said a sentence to this windshield with no clause in front of it. Since then there had been one place in the world where he did not say the smaller thing, and he was sitting in it." },
+    { t: 'p', text: "“It wasn’t that,” he said." },
+    { t: 'p', text: "She waited." },
+    { t: 'p', text: "“I picked the door before I picked her. I was on the porch with a cup. I hadn’t met her yet. The Zetas had the front steps, and that’s why it was the front steps.” He kept his eyes on the corn. “It was for Reid.”" },
+    { t: 'p', text: "The name had not been said in the car all night. Now it had been, and it stayed there." },
+    { t: 'p', text: "“Friday, at the Union. You had the paper. He told his story, and I was looking right at him when he got to the end of it. His shoulders came down. His arm went heavy on your chair. Like a guy who’d been carrying something all week and didn’t know it till he set it down.” He breathed. “And today. He bought me lunch. He had it from Hayes before breakfast. He said I was running a program. I’ve never seen him look at me with less in it, not once since I’ve known him. Every time he gets to tell one of those about me, he quits wondering about anything else. I saw it twice. I didn’t make it up.”" },
+    { t: 'p', text: "She did not say anything. Her hands were on the wheel, and he watched them. They did not move. Then the right one came off and took hold of the gear lever, as if the car had been moving." },
+    { t: 'p', text: "“On Friday,” she said. It was not a question. She was looking through the windshield at nothing, and she seemed to be reading something there. “I felt the arm. I thought that he was tired.”" },
+    { t: 'p', text: "The engine ticked." },
+    { t: 'p', text: "“He telephoned me at two today. He had come from his lunch. I was given the word ‘program,’ and I was asked whether it was not the funniest thing that I had heard all week. He has not sounded so easy since he came down in August.” Her voice had gone lower still. “So you are right. I have sat here and found out that you are right, and I should like you to know that it is the worst thing you have ever said to me.”" },
+    { t: 'p', text: "“I didn’t—”" },
+    { t: 'p', text: "“You did it for me. That is the next sentence. For the two of us, so that he should not hear it.” She said it as she might have held up something that had been found in a drain. “I said careful. I did not say that. I did not ask you for it, and I would not have, and you are not to put that girl to my account.”" },
+    { t: 'p', text: "“I’m not. She’s on mine. You never said a word. I worked it out myself.”" },
+    { t: 'p', text: "“I know that you did. It has your arithmetic in it.” She breathed in. “I should rather he looked. Do you understand me? I should rather he sat across a table from the pair of us and wondered until Christmas. That I have earned. I can be looked at. She had earned nothing whatever, and it was she who was spent.”" },
+    { t: 'p', text: "He had no answer to that. On the porch it had come out even. He had not thought to enter her in it as a person who would sooner be suspected." },
+    { t: 'p', text: "He did not say that he would not do it again. She did not ask him to say it." },
+    { t: 'p', text: "“She is a junior in the business school,” she said. “I have classes in that building. So have you. Somebody will say it to her in a hallway. It will be a boy, and he will be pleased with himself, and she will have to decide what to do with her face.” Her voice was level. “And it was not an accident, and it was not vanity. Vanity I could have despised and been done with. You stood on a step and chose who was to watch. You chose him for his mouth, and it *worked.*”" },
     { t: 'p', text: "He thought of a girl on a porch rail with four pens in her fist. *Green is money.* She had been quick, and good company, and she had told him her terms before he had told her anything. He had liked her. He had walked her down four steps for an audience, and she had known it by the sidewalk and had been decent about it. Caroline had never laid eyes on her and was taking her part in a parked car. It was the right part to take. He would have liked to be the one who had taken it." },
-    { t: 'p', text: "She had her right hand on the gear lever. It was shaking. He could see it against the dark of the console, the white cuff and the hand below it. She looked down at it too. She took it off the lever and put it in her lap, and put the other hand over it." },
-    { t: 'p', text: "There was a thing under the two she had said, and she did not say it. At nine o’clock on Wednesday she had had her forehead on his chest, on a rail bed, laughing. It had been ten o’clock an hour later. She left that out. She did not say that she was jealous. It was not a word she would have left standing in anybody’s copy, and she did not put it in her own." },
-    { t: 'p', text: "She left out something else. There had been a Thursday before the Wednesday. There had been a yellow dress, and a staircase, and she had known about it for six days and had not said one word. She could have said it now. It would have been a second count, and a fair one. She had drawn up the whole charge, in the dark, in full sentences, and she had left that off it. He saw her do it, and he did not know what to do with what he saw." },
-    { t: 'p', text: "“I’ll call you tomorrow,” he said. “I’ll—”" },
-    { t: 'p', text: "“And we don’t talk about this on the phone.”" },
-    { t: 'p', text: "It came out fast. She went on over it." },
-    { t: 'p', text: "“Not this. Not us. Not a word that would mean anything to a person holding the other receiver. I have had a hundred and thirty-eight nights of you on a telephone, and I should like to keep them as they are. The telephone is for commas.”" },
-    { t: 'p', text: "It was a rule. She had given him cautions on Saturday, and a route on Wednesday, and no rules. This one she set down like a rule, in a parked car, the night she was angry." },
-    { t: 'p', text: "“All right,” he said." },
+    { t: 'p', text: "She had her right hand on the gear lever still. It was shaking. He could see it against the dark of the console, the white cuff and the hand below it. She looked down at it too. She took it off the lever and put it in her lap, and put the other hand over it." },
+    { t: 'p', text: "There was a thing under all that she had said, and she did not say it. At nine o’clock on Wednesday she had had her forehead on his chest, on a rail bed, laughing. It had been ten o’clock an hour later. She left that out. She did not say that she was jealous. It was not a word she would have left standing in anybody’s copy, and she did not put it in her own." },
+    { t: 'p', text: "She left out something else. There had been a Thursday before the Wednesday. There had been a yellow dress, and a staircase, and she had known about it for six days and had not said one word. He had put Friday’s lunch into the car himself, five minutes ago, and she had gone round it to get to the arm on her chair. She could have said it now. It would have been a second count, and a fair one. She had drawn up the whole charge, in the dark, in full sentences, and she had left that off it. He saw her do it, and he did not know what to do with what he saw." },
     { t: 'p', text: "A truck went by on the county road with its brights up. For two seconds the whole car was lit. He saw her face. It was white, and composed, and her eyes were quite dry. Then it was dark again, and the gravel the truck had thrown ticked down along the fence." },
     { t: 'p', text: "“There is a sophomore in my house called Natalie Weller,” she said." },
     { t: 'p', text: "He waited. It was not a change of subject. He could hear that it was not." },
@@ -142,7 +154,7 @@ PART('downstate', {
     { t: 'p', text: "He did not have anything to say that was any good. He put his hand on the door." },
     { t: 'p', text: "“Wes,” she said." },
     { t: 'p', text: "It was not how she had said it on the steps on Monday. He turned. She had let go of the wheel. She took a fistful of his shirt at the chest, the whole front of it, and pulled, and kissed him." },
-    { t: 'p', text: "He had been kissed by her in four places. He had the count, as he had the count of everything. She had been answering him, and settling a thing, and glad, and once in the dark she had not been able to stop. This was none of those." },
+    { t: 'p', text: "He had been kissed by her in five places. He had the count, as he had the count of everything. She had been answering him, and settling a thing, and glad, and in a hurry, and once in the dark she had not been able to stop. This was none of those." },
     { t: 'p', text: "It was hard. Her eyes were open at the start of it. He saw them, close, and there was no pardon in them. She was as angry as she had been in the field. She kissed him as if it were one more thing that she had against him. Her mouth was not kind, and there were teeth in it, and her knuckles were in his breastbone." },
     { t: 'choice', id: 's6e02c13_kiss', style: 'action', prompt: "His hand is on the door. She has him by the shirt.", options: [
       { tag: 'Match', text: "Kiss her back as hard as it is given.",
@@ -169,14 +181,14 @@ PART('downstate', {
     { t: 'p', text: "“Get out of my car.”" },
     { t: 'p', text: "He got out. He was half out when something held him. The wire on her watchband had caught a thread of his shirt, at the second button. She freed it with her other hand. She did it without looking at him. She did not say goodnight, and he did not say it." },
     { t: 'p', text: "He shut the door. The Saab went up Tenth and turned, toward Ernie Pyle and a page proof, and she did not look in the mirror that he could see." },
-    { t: 'p', text: "He stood on the corner. There was the print of her hand on the front of his shirt, and one thread pulled out of it an inch. His mouth hurt a little. Nothing had been settled. There had been no pardon, and he had not asked for one. She had read him eight hundred words and charged him with a girl and given him a rule and another girl’s name, and then she had done that, and none of it took back any of the rest." },
-    { t: 'p', text: "He walked up Jordan. The row was loud for a Thursday. On a porch across the street a man he did not know lifted a can to him, and said something to the man beside him, and they both laughed. It was friendly. It was the number. He had made it himself on Wednesday, on purpose, and here it was on the street the next night, working. He kept walking." },
+    { t: 'p', text: "He stood on the corner. There was the print of her hand on the front of his shirt, and one thread pulled out of it an inch. His mouth hurt a little. Nothing had been settled. There had been no pardon, and he had not asked for one. She had read him eight hundred words and charged him with a girl. He had told her the truth, and she had hated it. She had given him another girl’s name, and then she had done that, and none of it took back any of the rest." },
+    { t: 'p', text: "He walked up Jordan. The row was loud for a Thursday. On a porch across the street a man he did not know lifted a can to him, and said something to the man beside him, and they both laughed. It was friendly. It was the number. He had made it himself on Wednesday, on purpose, and here it was on the street the next night, working. She knew now what it was for. It worked exactly as well. He kept walking." },
     { t: 'p', text: "Her window was dark. It would be dark until midnight." },
     { t: 'p', text: "At twenty past eleven the telephone moved in his pocket." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "The semicolon in your note was correct. Goodnight.", time: 'Thu 11:20 PM' }
     ] },
-    { t: 'p', text: "It was about a comma, more or less. That was what she had said the telephone was for." }
+    { t: 'p', text: "It was about a semicolon. She had sent it from a desk with other people at it, and any one of them could have read it over her shoulder. He read it on his own walk until the screen went dark." }
   ],
   next: 'still_stands'
 });
