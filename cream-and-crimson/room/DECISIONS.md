@@ -2473,3 +2473,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S6E02 QUESTIONS (user Q&A before the preliminary draft; S6E01 not yet played: draft on the provisional E1 path, first-listed options, per PRE-AUDIT DRAFTING)
 - **S6E02-1 The day after:** Caroline does NOT bring up Courtney at all on Saturday (not a word); the silence is the point. Her anger lands later in the week, over Kendra.
+- **S6E02-2 Kendra:** the cover is CLEARLY DELIBERATE on the page: his interior says plainly that he picked the exit past the Zetas for them to see. He likes Kendra fine and dislikes himself for the doorway.
