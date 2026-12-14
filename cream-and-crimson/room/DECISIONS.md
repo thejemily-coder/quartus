@@ -2530,3 +2530,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 
 ## S6E04 QUESTIONS (user Q&A before the draft; S6E03 played; real save in save_after_s6e03.md)
 - **S6E04-1 After the closet (user):** the anger is spent and it is warmer: the week is warm and hungry again; the fight is acknowledged once in a line, not re-argued; kisses resume whenever they are alone; Thursday's Saab after the column is a high point. **WES STOPS THE PUBLIC SHOW FOR A WHILE** (no parading girls on the row; no deliberate doorways), and he and Caroline have MORE GOOD TIMES AT LAMBDA NU for a stretch (Lolla template in public).
+- **S6E04-2 Bailey (Tue Sep 21) under the paused show:** Wes keeps it quiet, as he now does, but Bailey likes being the story and tells the Zetas herself at the Union on Wednesday. "Big man." HAPPENS TO HIM, not by his design; he watches the cover work without having lifted a finger and does not know what to do with that.
