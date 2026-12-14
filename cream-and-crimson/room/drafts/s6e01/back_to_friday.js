@@ -20,7 +20,7 @@ PART('back_to_friday', {
     { t: 'p', text: "“Watch check.”" },
     { t: 'p', text: "“On.”" },
     { t: 'p', text: "“Well?”" },
-    { t: 'p', text: "One word, and Tack let it stand there by itself on four hundred miles of line. He did not say what it was about. He did not have to. He had said a thing on a telephone at the beginning of August, and Wes was in Bloomington now, and Tack was a man who could add." },
+    { t: 'p', text: "One word, and Tack let it stand there by itself on three hundred miles of line. He did not say what it was about. He did not have to. He had said a thing on a telephone at the beginning of August, and Wes was in Bloomington now, and Tack was a man who could add." },
     { t: 'p', text: "“She crossed,” said Wes." },
     { t: 'p', text: "There was a pause on the line. Somewhere in Tennessee a television was on with a ball game in it." },
     { t: 'p', text: "“She drove up yesterday,” Wes said. “Parked across the street. Got out and walked over. In front of the whole house.”" },
@@ -85,7 +85,7 @@ PART('back_to_friday', {
       { tag: 'Burnt', text: "Give her the burnt one. She prefers them.",
         fx: { flag: { s6e1Plate: 'burnt' }, log: "Sun Aug 29. At the cookout she ate off my plate. I gave her the burnt one." },
         blocks: [
-          { t: 'p', text: "He found her the burnt one on the edge of Teo’s grill, the one Teo had given up on, black along one side. She looked at it, and then at him. “You remembered,” she said, which was not a question, and ate it standing with every sign of contentment." }
+          { t: 'p', text: "He found her the burnt one on the edge of Teo’s grill, the one Teo had given up on, black along one side. She looked at it, and then at him. “Correct,” she said, and ate it standing with every sign of contentment." }
         ] },
       { tag: 'Both', text: "Load it for two and hold it.",
         fx: { flag: { s6e1Plate: 'both' }, log: "Sun Aug 29. At the cookout I loaded one plate for two and held it." },
@@ -93,7 +93,7 @@ PART('back_to_friday', {
           { t: 'p', text: "He took it back from her and went down the table and loaded it for two, and came back and held it between them. She ate from it without comment, and so did he, and from ten feet away it looked like exactly what it was." }
         ] }
     ] },
-    { t: 'p', text: "Simone came over with Isaiah, and Caroline let go of his arm only long enough to shake hands. Simone had heard about her for a year. She had heard a telephone through a dorm wall and seen a boy go out into a stairwell at odd hours to take it, and she looked at Caroline now for exactly as long as she wanted to, which was a while." },
+    { t: 'p', text: "Simone came over with Isaiah, and Caroline let go of his arm only long enough to shake hands. Simone had heard about her for a year, from Isaiah, in the four words Isaiah used for things he was not going to explain: *Kincaid’s on the phone.* She looked at Caroline now for exactly as long as she wanted to, which was a while." },
     { t: 'p', text: "“You’re the phone,” said Simone." },
     { t: 'p', text: "“I was,” said Caroline. “I have been promoted to a person.”" },
     { t: 'p', text: "Simone laughed out loud. Isaiah, at her side, said nothing at all and looked at Wes, which from Isaiah was a paragraph." },
@@ -130,8 +130,8 @@ PART('back_to_friday', {
     { t: 'p', text: "He did not smile. He drank." },
     { t: 'p', text: "“Don’t,” said Wes." },
     { t: 'p', text: "“Strand isn’t, darling.” Rhett watched Caroline laugh at something Reid had said; it was a good laugh, and it was the wrong one. “Strand is admiring the equipment.”" },
-    { t: 'p', text: "By nine the song was long over and Naveen had lost control of his window to a sophomore with an iPod. The smoke had thinned. The two chairs stood empty on the grass where Drew had put them, and nobody sat in them, and nobody moved them either. Reid had Darius by the elbow and was telling him the one about the kid from Carmel who caught for three years and never once let a ball by, and Darius said, “Yes sir,” in the right places, and Reid said, “He calls me sir. Kincaid, he calls me sir. I love this guy.”" },
-    { t: 'p', text: "Caroline was across the lawn from him, past the last of the grill smoke, not looking at him. She stood next to Reid and listened to the story about the catcher as if it were about somebody she had never met. She still had the paper plate in her hand. It was his plate. She had not put it down." }
+    { t: 'p', text: "By nine the song was long over and Naveen had lost control of his window to a sophomore with an iPod. The smoke had thinned. The two chairs stood empty on the grass where Drew had put them, and nobody sat in them, and nobody moved them either. Reid had Darius by the elbow and was telling him about the first night he ever met Kincaid, a freshman at a party in a borrowed shirt who shook his hand and called him sir, and Darius said, “Yes sir,” in the right places, and Reid said, “He calls me sir. Kincaid, he calls me *sir.* It’s you all over again. I love this guy.”" },
+    { t: 'p', text: "Caroline was across the lawn from him, past the last of the grill smoke, not looking at him. She stood next to Reid and listened to the story about the freshman as if it were about somebody she had never met. She still had the paper plate in her hand. It was his plate. She had not put it down." }
   ],
   next: 'first_day'
 });

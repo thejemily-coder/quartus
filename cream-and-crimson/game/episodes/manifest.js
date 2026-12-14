@@ -50,5 +50,6 @@ CC.manifest([
   { id: 's5e04', season: 5, number: 4, title: 'The Fourth', airDate: '2010-06-17', file: 's5e04.js' },
   { id: 's5e05', season: 5, number: 5, title: 'High Water', airDate: '2010-07-08', file: 's5e05.js' },
   { id: 's5e06', season: 5, number: 6, title: 'Grant Park', airDate: '2010-07-29', file: 's5e06.js' },
-  { id: 's5e07', season: 5, number: 7, title: 'Move-In', airDate: '2010-08-09', file: 's5e07.js' }
+  { id: 's5e07', season: 5, number: 7, title: 'Move-In', airDate: '2010-08-09', file: 's5e07.js' },
+  { id: 's6e01', season: 6, number: 1, title: 'The Errand', airDate: '2010-08-28', file: 's6e01.js' }
 ]);

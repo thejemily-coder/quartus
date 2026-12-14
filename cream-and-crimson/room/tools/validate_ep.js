@@ -62,7 +62,8 @@ const DEFAULT_MAJORS = {
   s5e04: 's5e04c1_note,s5e04c2_wallpaper,s5e04c3_lobby,s5e04c4_window,s5e04c5_line,s5e04c6_toast,s5e04c7_chicago,s5e04c8_fourth,s5e04c9_april,s5e04c10_teddy,s5e04c11_finale,s5e04c12_looks,s5e04c13_mail,s5e04c14_driveway',
   s5e05: 's5e05c1_decision,s5e05c2_kaylee,s5e05c3_truth,s5e05c4_key,s5e05c5_top,s5e05c6_breath,s5e05c7_dance,s5e05c8_storm,s5e05c9_heart,s5e05c10_landing,s5e05c11_buckets,s5e05c12_laps,s5e05c13_line',
   s5e06: 's5e06c1_found,s5e06c2_timing,s5e06c3_watch,s5e06c4_isaiah,s5e06c5_quiet,s5e06c6_stand,s5e06c7_before,s5e06c8_hands,s5e06c9_after,s5e06c10_sunday,s5e06c11_gate,s5e06c12_hannah',
-  s5e07: 's5e07c1_corrections,s5e07c2_column,s5e07c3_wins,s5e07c4_bloomington,s5e07c5_sunday,s5e07c6_six,s5e07c7_goodbye,s5e07c8_note,s5e07c9_julie,s5e07c10_ink,s5e07c11_kerb,s5e07c12_drawer,s5e07c13_untag,s5e07c14_hand'
+  s5e07: 's5e07c1_corrections,s5e07c2_column,s5e07c3_wins,s5e07c4_bloomington,s5e07c5_sunday,s5e07c6_six,s5e07c7_goodbye,s5e07c8_note,s5e07c9_julie,s5e07c10_ink,s5e07c11_kerb,s5e07c12_drawer,s5e07c13_untag,s5e07c14_hand',
+  s6e01: 's6e01c1_steps,s6e01c2_ladder,s6e01c3_customary,s6e01c4_twohundred,s6e01c5_owen,s6e01c6_defense,s6e01c7_twist,s6e01c8_truepart,s6e01c9_morning,s6e01c10_maggie,s6e01c11_errand,s6e01c12_ask,s6e01c13_after'
 };
 // Earlier episodes written ahead of the player (no save yet): their first-listed options stand in (see --provisional).
 // A provisional episode's stand-in is the first VISIBLE option of each choice (an option-0 gated off by its cond is skipped, as a player would).
