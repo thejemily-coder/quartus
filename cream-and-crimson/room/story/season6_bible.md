@@ -2655,7 +2655,7 @@ Episode-level changes made by the S6E03 beat sheet (`s6e03_beats.md`), all user-
 - **Knock-ons for E4:** Kasia's Thursday carries the soup, the side porch, Caroline returning alone, and *THE DESK??*. Jalen Mayfield heard the fight. Aisha's number is in Wes's phone. A Sunday for Yesenia is pencilled for Oct 17 [I]. The Oct 6 Union beat is re-planned at E6 per S6E02-14 (unchanged here).
 
 ### 13.4 Piper's ending reworked (user, after S6E03; DECISIONS "PIPER'S ENDING REWORKED" and "DANI'S THIRD COFFEE, REWORKED" govern)
-- E12 (Sun Nov 7): Piper ends it over the hickey IN PRIVATE, deduces Caroline from his own warning and from the fact that he never paraded her ("Only person makes sense for secret."), and keeps it to herself: "You warned me. For that I'll keep the real reason to myself. But the track's closed, Lambda." Mad, not really hurt.
+- E12 (Sun Nov 7): Piper ends it over the hickey IN PRIVATE, deduces Caroline from his own warning and from the fact that he never paraded her ("Only *one* person makes sense for secret."), and keeps it to herself: "You warned me. For that I'll keep the real reason to myself. But the track's closed, Lambda." Mad, not really hurt.
 - Public story (hers): he wanted something more serious than she did; she ended it amicably. NO cheating story anywhere; replace every §7.12-§7.16 beat that relies on "random girl" gossip, Zeta or Kappa Rho talk of cheating, or Reid reacting to cheating.
 - Dani's third coffee: she pours anyway (doesn't buy the amicable story; reads his face); Wes confirms nothing.
 - Natalie's first nights and Reid's badgering now play off "he wants something serious."
