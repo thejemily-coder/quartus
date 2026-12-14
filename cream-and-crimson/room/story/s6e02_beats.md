@@ -474,7 +474,7 @@ Notation: `### N. id · tier · heat · cap`. ★ marks a user beat; [S] a seale
 **Flags:** `s6e2Dark`, `s6BLine`, `s6BeSeen`.
 
 ### 15. `the_doorway` · TIER-1 ★★ · heat 2 · cap 2,000
-**Wed Sep 8, 10:15 PM – 12:20 AM. A Sigma Rho [M; use the house name the series already has for "Sig's"] off-campus house on East Third: porch, kitchen, front steps.**
+**Wed Sep 8, 10:15 PM – 12:20 AM. A Sigma house on East Third [M; bible §7.2: "a Sigma house on Third"; a fraternity annex, NOT Sig Theta, which is Piper's sorority; brothers call it "Sig's"]: porch, kitchen, front steps.**
 
 1. He walks in with her mouth still on his. One interior paragraph, the hinge of the episode and **explicit about what he is doing** (S6E02-3): he has been told to be careful and told to be seen; there is a table of girls somewhere that already has a number on him; a boy with a number is a boy nobody looks at twice with a managing editor. He works it out the way he works a ledger, on the porch, with a cup in his hand, and it comes out even, and he does not check it again. *He decides it before he has met her.*
 2. The party: upperclass, off the row, wet, loud; "the Cee Lo song" from a laptop through somebody's father's speakers (no title; no radio edit). Drew and Dell are there; Rhett is not. Three Zetas hold the front steps with a bottle: among them **Hayes Albright**, 21, Zeta senior, a Lake Forest Academy lacrosse sweatshirt cut at the neck, a man who is funny when entertained and mean when bored, and is bored.

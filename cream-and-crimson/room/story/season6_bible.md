@@ -2614,3 +2614,23 @@ Auditors tick each against the episode text.
 14. **Stat envelope out of E1 (max):** caroline bond 37, trust 36, tension 36, jealous 30; wes.want 26, belief 5, exposure 27, rep 5, temper 5; reid.radar 8; hannah 26; tack, lincoln, sully 29; wantQ 1; caroline.steps 1; late walks 7.
 15. **Still open:** the Thanksgiving recess date (§0.1) was not verified in this pass; E1 names no finale date.
 
+
+### 13.2 S6.E2 notes (PRELIMINARY; from the S6E02 beat sheet, written on the provisional E1 path before S6E01 was played; DECISIONS S6E02-1 to -8 and S6E01-5 govern)
+
+1. **Reid is back in Bloomington by supper on Sat Sep 4** ("It was my mother, two aunts and a guy from the firm. I did one night."). The published E1 line in `thats_my_boy` ("Down again for Akron. Three weeks.") conflicts with S6E02-6 and needs an erratum before E1 ships, unless the user rules otherwise (sheet §13 Q1).
+2. **The kiss era (S6E02-4) amends §2.1 and §7.2.** E2 has six kisses in four sittings: K3-K4 Sat (the Bloomingfoods East lot), K5 Mon (Wells, upper stacks, after the column news), K6-K7 Wed (the dark end of the trail), K8 Thu (Tenth corner, angry). Tuesday's Saab is daylight and touchless: no kiss on Piper's night. `caroline.steps` goes to 2 and stays at C2 (kissing; hands over clothes above the waist). §7.2's "Nothing touches." now applies to the library session only.
+3. **Thursday's angry kiss (S6E02-5) amends §4.4:** one kiss, hers, nothing resolved; the first heavy making out remains E5.
+4. **Both hookups are full scenes (S6E02-3);** E2 heat is 4. Piper night 8 is about ease; Kendra is about how little of him is there. Kendra's "[X-short]" is superseded. The Kendra night follows a Caroline evening on the same Wednesday at the user's direction; §2.1's same-night rule is waived for Sep 8 only.
+5. **The cover is deliberate and stated in Wes's interior** (sc 15, sc 18). He confesses it to nobody. **Caroline works nothing out in E2;** on Thursday she reads the front steps as vanity. Oct 6 stands.
+6. **Caroline does not mention Courtney, in any form, in E2** (S6E02-1), including inside Thursday's anger. Wes notices twice.
+7. **The column:** acceptance filed Mon Sep 6, 4:30 PM, with Marisol Tran; "A Letter from Downstate", every other Thursday, 800 words, *by E. Reade*; first *Letter* runs Thu Sep 9 [M], second Sep 23. First topic [M]: a university town at work on Labor Day. Ritual: Wednesday in pencil (Lambda library, door open), Thursday in print (the Saab), his one note. Only Wes knows the byline; Reid's "that paper" is the IDS.
+8. **Reid's "program" face is a minor (m10); major 13 is the Thursday kiss.** Reid's complaint is verbatim "She's married to that paper."
+9. **Ellen's card arrives Tue Sep 7** (no mail on Labor Day). **Colin's call** is folded into the head of the open-house scene.
+10. **Natalie Weller is the lamp-shade Natalie of E1.** Monday's cutaway: her question, Caroline's one sentence ("He will carry anything you hand him, and he will not tell you what it weighs."), the salt, Kasia's look ("Huh." withheld). Wes is told on Thursday that she asked, not what was answered.
+11. **Kelsey's route:** Dani's ninety-second warning call (4:20 PM Fri) without details, then a stranger at the A-D-Tau table. Kelsey now has Courtney's first name and Kendra's full name. No contact with Wes.
+12. **Caroline is 19** (b. Feb 3, 1991); the E1 sheet's "21" is an error. Piper's roommate is "Jo" [M]; Renee is Piper's mother.
+13. **Flag renames:** §5.4 `s6Customary` → `s6CustomaryPassed` (avoids the `s6CustomaryHeld` prefix); `s6Postcard` stays reserved for E4, and E2's sealed exterior sets `s6PostcardSeen`. Full E2 flag list: sheet §5 (collision-checked). New meters: `wes.cover` (0 → 2), `natalie.spark` (0 → 1).
+14. **Stat envelope out of E2 (max, on the provisional baselines):** caroline bond 38, trust 37, tension 37, jealous 31; wes.want 27, exposure 28; wantQ 2; steps 2; piper.spark 19, closer 9; reid.radar 8 (unchanged); calls 138 (unchanged; `s6NoPhone` is a standing rule from Sep 9).
+15. **The Hamilton** is not wound at ten on Wed Sep 8 (the second missed night in the series).
+16. **Sealed plants used in E2: 1 of 2** (the Sep 5 postcard, exterior).
+17. **Still open:** IFC fall 2010 open-house dates [I] (the IDS site was not reachable in this pass); B-Line phases after the first (the page stays at the Third Street bridge and "where the paving stops"); the radio-edit date of the Cee Lo song (untitled on the page); the Thanksgiving recess date; all 21 PROVISIONAL E1 READS (sheet §0.2) await `save_after_s6e01.md`.
