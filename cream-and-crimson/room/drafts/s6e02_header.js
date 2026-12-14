@@ -5,6 +5,8 @@
 // Recap: S6E01 lines keyed on real E1 flags (s6Defense, s6e1Union, s6WhatYouWant), every value written; first-listed also covers a
 // missing flag. Quotes checked against game/episodes/s6e01.js. Nothing sealed; nothing from S6E02 in the recap or bios.
 // castIntro: kendra, natalie, hayes (spoiler-free). Bios appended (fixed on every E1 path): courtney, reid, caroline.
+// REV (user answers S6E02-9..16 + rush): order follows the new chain (a_day_not_a_promise before her_own_room); cast adds the four
+// freshman rushees named at the open house (jalen, nate, quentin, keegan; one-line dossiers, no castIntro).
 HEADER({
  "id": "s6e02",
  "season": 6,
@@ -784,14 +786,34 @@ HEADER({
    "name": "Hayes Albright",
    "role": "Senior · Zeta Chi",
    "bio": "A long fair senior in a gray Lake Forest Academy lacrosse sweatshirt with the neck cut out. Sits on the top step at parties and does not turn his head. He does not need to."
+  },
+  "jalen": {
+   "name": "Jalen Mayfield",
+   "role": "Freshman · rushing Lambda Nu · Indianapolis",
+   "bio": "From the north side of Indianapolis. Studied the composite in the front hall before anyone shook his hand, then gave the brothers their names back, with the year, and missed two."
+  },
+  "nate": {
+   "name": "Nate Brueggemann",
+   "role": "Freshman · rushing Lambda Nu · Jasper",
+   "bio": "From Jasper. Ate four of Teo’s tacos at the open house and had opinions about German sausage."
+  },
+  "quentin": {
+   "name": "Quentin Dunphy",
+   "role": "Freshman · rushing Lambda Nu · Zionsville",
+   "bio": "From Zionsville. Kept his blazer on in September heat and asked the house GPA the way a man asks the mileage on a car."
+  },
+  "keegan": {
+   "name": "Keegan Wendt",
+   "role": "Freshman · rushing Lambda Nu · Elkhart",
+   "bio": "From Elkhart. Backed Sully into a corner to ask what the house was like, and wrote the answer on the back of his name tag."
   }
  },
  "start": "cold_open",
  "order": [
   "cold_open",
   "careful",
-  "her_own_room",
   "a_day_not_a_promise",
+  "her_own_room",
   "the_tally",
   "okay_so",
   "the_sixth",

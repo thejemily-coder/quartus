@@ -14,7 +14,7 @@
 //    the Zeta house all fall. His stay-over complaint is SUNDAY night, which Wes saw from the porch and Reid already told him that night (her_own_room:
 //    "I drove four hours with the good steaks in a cooler. She ate half of one and went home to work."), so here it is "You saw Sunday." Reid does
 //    not know the piece is a column.
-//    Akron (Sat Sep 18) is only a home-game tailgate. S6E02-14 seam: Wes's evidence for downstate is seen here twice: Reid's body settling at
+//    Akron (Sat Sep 25, per SERIES_CANON) is only a home-game tailgate. S6E02-14 seam: Wes's evidence for downstate is seen here twice: Reid's body settling at
 //    this Union on Fri Sep 3 at *Pi Theta* (E1, published), and again today at *program*.
 PART('the_program', {
   title: "The Program",

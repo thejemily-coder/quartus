@@ -6,7 +6,10 @@ def _unpack(x):
     if isinstance(x,dict) and 'gzParts' in x:
         gz=''
         for i in range(int(x['gzParts'])):
-            pd=json.load(open(f'{dbdir}/saves/canon~p{i}.json'))
+            import os
+            fp=f'{dbdir}/saves/canon~p{i}.json'
+            if not os.path.exists(fp): fp=f'{dbdir}/saves/canon@p{i}.json'
+            pd=json.load(open(fp))
             pd=pd.get('data',pd) if isinstance(pd,dict) else pd
             assert pd.get('updatedAt')==x.get('updatedAt'), f'part {i} is stale'
             gz+=pd['gz']

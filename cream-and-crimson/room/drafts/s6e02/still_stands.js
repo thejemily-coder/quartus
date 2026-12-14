@@ -6,7 +6,7 @@
 // b4 ★ Courtney across Kirkwood, 2:40 PM, with Rachel Abrams (smoothie, the lavaliere). She does not speak or cross. PROVISIONAL E1 P21 (s6CourtneyMorning porch | library)
 //    = the shape of her look and wave, one if-block. Rachel looks a second longer and takes her elbow. He lifts a hand: the wrong size; there is no right one. sets s6CourtneySeen.
 // b5 the porch at dusk: Dell's laptop in the front-room window, "Only Girl (In the World)" (online Tue Sep 7; on sale today; laptop only, never radio), four times, Drew closes it with one finger.
-//    DEVIATION (minor): the sheet says "Friday before a home game"; IU plays at Western Kentucky on Sat Sep 11, 2010 (the next home game is Akron, Sep 18), so no game is named.
+//    DEVIATION (minor): the sheet says "Friday before a home game"; IU plays at Western Kentucky on Sat Sep 11, 2010 (the next home game is Akron, Sep 25), so no game is named.
 // b6 the CORRECTIONS DESK thread: nothing since the semicolon; the lamp on at seven; he does not text. S6E02-15 (user; NO PHONE RULE; calls as usual):
 //    call #141, Fri 9:31 PM, 11 min, outgoing (calls.count +1; after careful's #139 Sat and the_sixth's #140 Mon). The habit (shown in full in careful
 //    and the_sixth) is only referenced in one clause: he tells her first who is on the porch. Ordinary: her philanthropy shift tomorrow 4-6 (okay_so's
