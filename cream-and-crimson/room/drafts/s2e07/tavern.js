@@ -27,7 +27,7 @@ PART('tavern', {
     { t: 'p', text: "“Ten. I had scissors with rounded ends. It took a long time, and I’m told the edges were excellent.”" },
     { t: 'p', text: "In the corner a dead columnist had a wall very nearly to himself. There was his picture, a long face behind heavy glasses, and ROYKO on a strip of brass. The columns had gone brown under the glass, and the oldest were the color of the tea." },
     { t: 'p', text: "She stopped there. She did not point. Her hand went back into her coat pocket." },
-    { t: 'p', text: "“All of him,” she said. “Under a blanket, with a torch. My mother thought it was Brontë.”" },
+    { t: 'p', text: "“All of him,” she said. “Under a blanket, with a flashlight. My mother thought it was Brontë.”" },
     { t: 'p', text: "“A torch.”" },
     { t: 'p', text: "“A flashlight. I was nine. I had read that English children had torches, and I didn’t see why they should have them all.”" },
     { t: 'p', text: "It would do for a joke, and she let it go as one. Then she went on looking at the wall, and there was no joke on that. She read down a brown column with her lips shut. She had the face he had seen on his father at a pegboard, with a level in his hand. He had never seen it on her. She had always had something ready to say first." },

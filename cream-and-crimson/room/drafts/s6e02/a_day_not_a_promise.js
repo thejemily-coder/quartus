@@ -20,7 +20,7 @@ PART('a_day_not_a_promise', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Sunday the fifth came up bright and empty. Half of Jordan was still at somebody’s lake. At twenty to eleven he was walking down toward Briscoe, and half a block ahead of him, at the blue box on the corner, a girl in a navy cardigan was mailing a card. She pulled the flap down, let the card go, and pulled the flap again to be sure. Then she turned, saw him, and waited for him there, the way a neighbour waits." },
+    { t: 'p', text: "Sunday the fifth came up bright and empty. Half of Jordan was still at somebody’s lake. At twenty to eleven he was walking down toward Briscoe, and half a block ahead of him, at the blue box on the corner, a girl in a navy cardigan was mailing a card. She pulled the flap down, let the card go, and pulled the flap again to be sure. Then she turned, saw him, and waited for him there, the way a neighbor waits." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "She put her arm through his for twenty yards of Jordan, in broad daylight, and took it back at the corner, and turned off toward Ernie Pyle. He did not ask what she had mailed." },

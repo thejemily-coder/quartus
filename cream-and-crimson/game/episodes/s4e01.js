@@ -76,7 +76,7 @@ CC.registerEpisode({
   "At 11:58 on the eighth, with the second hand on the twelve: “Item. The source is nineteen. The desk would like that entered.” “The source thanks the desk.” “The desk is not owed thanks for arithmetic.”",
   "KINCAID IS 19 / THIS IS A LEGAL DOCUMENT. Lincoln, thirty to nothing, House Statistician, Non-Member, For Life. The Arnetts in a heating-and-air truck with a sheet cake. In the lot Tyler asked the floor of the truck: “You coming for Easter?” “If I’m invited.” “You’re invited, dumbass.”",
   "Caroline came in by the Lambda Nu front door for the first time, with a gold badge on her collar, and Kelsey hugged her entirely. “My friend Caroline,” you told the Arnetts. Her present, in brown paper: a reporter’s notebook. *Vol. 1. For the record.* Kelsey: “Aw! For *class!*”",
-  "On the porch, after, a hug a beat longer than a friend’s. “Don’t turn your head towards me. It’s still not *yet*.” You did not turn your head. “Thank you for coming.” “It was a registered function.”",
+  "On the porch, after, a hug a beat longer than a friend’s. “Don’t turn your head toward me. It’s still not *yet*.” You did not turn your head. “Thank you for coming.” “It was a registered function.”",
   "“Tomorrow you’re mine. After two. Birthday part *two.*” “Love you.” “Love you.” Kelsey forgot her yellow scarf on its hook. You hung your coat on the empty one beside it."
  ],
  "castIntro": [

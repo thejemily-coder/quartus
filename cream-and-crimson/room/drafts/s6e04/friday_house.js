@@ -130,7 +130,7 @@ PART('friday_house', {
     { t: 'card', kind: 'time', text: "10:50 PM" },
     { t: 'p', text: "Kasia came to Caroline’s other shoulder. She did not look at Wes. She said two words, low." },
     { t: 'p', text: "“Car. Reid.”" },
-    { t: 'p', text: "There were headlights at the kerb, through the front windows. Caroline did not start. She did not hurry. Her arm came out of his as a hand comes out of a glove, and she turned and said something to Bernie, who was back from the porch, about the cookies. Bernie answered. By the time the front door opened Caroline was three feet from Wes with her arm her own, laughing at what Bernie had said. Nobody could have told that she had been anywhere else all night." },
+    { t: 'p', text: "There were headlights at the curb, through the front windows. Caroline did not start. She did not hurry. Her arm came out of his as a hand comes out of a glove, and she turned and said something to Bernie, who was back from the porch, about the cookies. Bernie answered. By the time the front door opened Caroline was three feet from Wes with her arm her own, laughing at what Bernie had said. Nobody could have told that she had been anywhere else all night." },
     { t: 'p', text: "Reid came in loud and happy, in a quarter-zip, straight from his flip chart. He was the happiest man in the room, and he had only just got there. He found Wes across the heads at once and shot him with a finger." },
     { t: 'p', text: "“Big man!”" },
     { t: 'p', text: "Several people turned round. Two of them knew why. Wes lifted his cup." },

@@ -24,7 +24,7 @@ CC.registerEpisode({
       title: 'Cold Open', location: 'Briscoe Quad, 4th floor', time: 'Thu Aug 20, 2009 · 2:14 PM', pov: 'wes', heat: 1,
       blocks: [
         { t: 'card', kind: 'act', text: 'Cold Open' },
-        { t: 'p', text: 'This is a *placeholder* paragraph. The room is cinder block painted the colour of old milk, and the window unit is losing an argument with August.' },
+        { t: 'p', text: 'This is a *placeholder* paragraph. The room is cinder block painted the color of old milk, and the window unit is losing an argument with August.' },
         { t: 'p', text: 'A second paragraph with **bold** text and an interpolation: you have {{s["wes.temper"]}} temper and the roommate is called {{f.roommateName || "nobody yet"}}.' },
         { t: 'set', fx: { stat: { 'wes.temper': 2 }, flag: { roommateName: 'Danny', 'name.dormGirl': 'Lily' } } },
         { t: 'p', text: 'After a silent set block: temper is now {{s["wes.temper"]}}, the roommate is {{f.roommateName}}, and the girl down the hall is {{name.dormGirl}}.' },

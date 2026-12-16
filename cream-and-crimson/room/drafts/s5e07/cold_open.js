@@ -1,7 +1,7 @@
 // S5E07 cold_open — "Reserved Seating" — standard — no heat — cap 1,100. Group E. sc 1 of 26.
 // Mon Aug 9, 2010, 6:40 AM (the crew lot, a slab on the north side of Carmel) through Wed Aug 11, 7:02 AM.
 // b1 ΛΝ SUMMER: Rhett's *the Desk's a summer thing.* (2:48 AM EDT = 1:48 AM CDT) and eleven replies. DEVIATION: the sheet's Naveen and Cole
-//   are not Lambda Nu (Naveen is a Briscoe neighbour, Cole is Zeta Chi) and "nobody outside the house is on the thread", so the replies are
+//   are not Lambda Nu (Naveen is a Briscoe neighbor, Cole is Zeta Chi) and "nobody outside the house is on the thread", so the replies are
 //   brothers': Drew (*reserved seating*), Dell, Gabe, Teo, Tack. Nobody decodes "the Desk" (ledger flag 8). Sully, who was there, posts nothing.
 // E6 read (§1.5 #4; real save: s5e6Gate 'plain'): Rhett's follow-up quotes what Wes gave him at the gate; Drew echoes. One if-chain.
 //   Rhett posts only the public half; the private half ("I like him too... I also hate him.") never goes on the thread (E6 addition).

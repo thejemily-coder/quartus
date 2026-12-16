@@ -3337,7 +3337,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It is a mother’s gravy at a first dinner. It will have been practised since Tuesday. Praise it by name.”"
+     "text": "“It is a mother’s gravy at a first dinner. It will have been practiced since Tuesday. Praise it by name.”"
     },
     {
      "t": "p",
@@ -6030,7 +6030,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“It was a mother’s gravy. It tasted like it had been practised since Tuesday.”"
+     "text": "“It was a mother’s gravy. It tasted like it had been practiced since Tuesday.”"
     },
     {
      "t": "p",

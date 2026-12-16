@@ -13,7 +13,7 @@ PART('sunday_two', {
     ] },
     { t: 'p', text: "It rang at ten past two, in daylight, as it had on Wednesday. He was through the fire door and on the step with the penny by the second ring." },
     { t: 'p', text: "“The desk has four minutes and no paddle. The paddle has been presented. The desk finds that it misses it.”" },
-    { t: 'p', text: "She was on a stair of her own. He knew the concrete by now, and the ventilator. There was a fire door near her that had not quite latched, and two floors above her somebody was practising a song, slowly, a line at a time, with what sounded like clapping in it." },
+    { t: 'p', text: "She was on a stair of her own. He knew the concrete by now, and the ventilator. There was a fire door near her that had not quite latched, and two floors above her somebody was practicing a song, slowly, a line at a time, with what sounded like clapping in it." },
     { t: 'p', text: "It was the first time he had heard that stair with a window in it. Less of her voice came back off the walls by day." },
     { t: 'p', text: "“You miss a paddle.”" },
     { t: 'p', text: "“The desk had a thing to carry. It now has two hands and a handbook, and does not know where to put the second hand.”" },

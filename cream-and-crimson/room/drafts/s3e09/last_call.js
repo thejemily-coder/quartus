@@ -40,7 +40,7 @@ PART('last_call', {
     { t: 'p', text: "“The desk would expect nothing less of a surgeon.”" },
     { t: 'p', text: "“Item. The gravy was praised by name. Before the second helping.”" },
     { t: 'p', text: "“And was it a good gravy?”" },
-    { t: 'p', text: "“It was a mother’s gravy. It tasted like it had been practised since Tuesday.”" },
+    { t: 'p', text: "“It was a mother’s gravy. It tasted like it had been practiced since Tuesday.”" },
     { t: 'p', text: "“Then the desk’s advice was sound and is entered as followed.” A pencil. “And the third.”" },
     { t: 'p', text: "“The guest was better company. It wasn’t close.”" },
     { t: 'p', text: "“The source had a head start. The desk said so.”" },

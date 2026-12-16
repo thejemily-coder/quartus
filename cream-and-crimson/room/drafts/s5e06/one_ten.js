@@ -22,7 +22,7 @@ PART('one_ten', {
     { t: 'set', fx: { stat: { 'calls.count': 1 }, flag: { s5FridayCall: true } } },
     { t: 'p', text: "He got over Teo’s legs with it lit against his chest, and out the door, and up the four concrete steps to the pavement. Sheffield was empty and still warm. A train went over on the Brown Line, two blocks west, with nobody in it." },
     { t: 'p', text: "“Corrections.”" },
-    { t: 'p', text: "“Desk.” She was whispering. “The house is asleep. I am under a blanket with this, like a child with a torch. I was returned at midnight. He has a tee time at seven-forty and has gone home to be worthy of it.”" },
+    { t: 'p', text: "“Desk.” She was whispering. “The house is asleep. I am under a blanket with this, like a child with a flashlight. I was returned at midnight. He has a tee time at seven-forty and has gone home to be worthy of it.”" },
     { t: 'p', text: "That was all of Reid there was. It came from her, as a timetable, and he let it go by." },
     { t: 'p', text: "He sat down on the top step. He could hear her breathing, and behind it a clock with a pendulum, in a hall." },
     { t: 'p', text: "“You danced,” said Caroline." },

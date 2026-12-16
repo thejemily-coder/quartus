@@ -1332,7 +1332,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“What colour are the shirts?”"
+     "text": "“What color are the shirts?”"
     },
     {
      "t": "p",
@@ -3387,7 +3387,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "“I practised in the shower,” she said. “Don’t tell Bree.”"
+         "text": "“I practiced in the shower,” she said. “Don’t tell Bree.”"
         },
         {
          "t": "p",

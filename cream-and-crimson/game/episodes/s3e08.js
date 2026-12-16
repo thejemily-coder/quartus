@@ -1296,7 +1296,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Then he took the tie out of his coat pocket and stood by the window in the light off the lot and picked the bad knot out of it with a thumbnail, and tied it again, around nothing, around his own fist, to practise. It came out worse. He had three days."
+     "text": "Then he took the tie out of his coat pocket and stood by the window in the light off the lot and picked the bad knot out of it with a thumbnail, and tied it again, around nothing, around his own fist, to practice. It came out worse. He had three days."
     },
     {
      "t": "p",
@@ -2297,7 +2297,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He came up the last of the steps. “I’ve been practising.”"
+     "text": "He came up the last of the steps. “I’ve been practicing.”"
     },
     {
      "t": "p",

@@ -7352,7 +7352,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“**Don’t turn your head towards me. It’s still not *yet*.**”"
+     "text": "“**Don’t turn your head toward me. It’s still not *yet*.**”"
     },
     {
      "t": "p",

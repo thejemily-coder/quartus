@@ -80,7 +80,7 @@ PART('teter_third', {
         blocks: [
           { t: 'p', text: "“I like that you said it.”" },
           { t: 'p', text: "She went pink. It started at the neck of the sky-blue shirt and went up, and she sat there and let it, since there was nowhere on a loft to go." },
-          { t: 'p', text: "“I practised in the shower,” she said. “Don’t tell Bree.”" },
+          { t: 'p', text: "“I practiced in the shower,” she said. “Don’t tell Bree.”" },
           { t: 'p', text: "“How many times?”" },
           { t: 'p', text: "“*Don’t tell Bree.*”" },
           { t: 'if', cond: "(s['kelsey.bond'] || 0) < 8", then: [

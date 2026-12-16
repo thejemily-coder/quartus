@@ -60,7 +60,7 @@ PART('read_steps', {
       { t: 'p', text: "“A friend.”" },
       { t: 'p', text: "She took that at its face, as it was handed to her, and did not turn it over to see what kind." }
     ] },
-    { t: 'p', text: "“What colour are the shirts?”" },
+    { t: 'p', text: "“What color are the shirts?”" },
     { t: 'p', text: "It was not a question he had expected to be asked by anybody, and he had the answer only because he had been shown a laundry bag." },
     { t: 'p', text: "“Sky blue.”" },
     { t: 'p', text: "Something went across her face. It went across and was put away, as you would put a thing away in a drawer and shut it, not hard. He could not have said what it was. She looked at a spot somewhere past his shoulder for exactly as long as it took, and then back at him, and she was the same." },

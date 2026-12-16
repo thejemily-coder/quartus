@@ -1,8 +1,8 @@
 // S6E04 pegboard — "Pegboard" — TIER-1 ★ (bible §7.4; S6E04 sheet sc 3; DECISIONS Q10 Kelley "Fine."). Group C. target 2,300.
-// Sun Sep 19, 2010, 3:15 – 4:20 PM, the Kincaid garage; then ~5:05 PM, the kitchen sink and the kerb.
+// Sun Sep 19, 2010, 3:15 – 4:20 PM, the Kincaid garage; then ~5:05 PM, the kitchen sink and the curb.
 // c3 s6e04c3_sayit (name | paid | silent) -> s6Pegboard; fatherSon +1 on name only (guarded < 35). c4 s6e04c4_mother (figured | ask | nod) -> s6e4EllenSaw.
 // c5 s6e04c5_kelley (fine | true) -> s6KelleyTold (true only on 'true'). s6EllenKnown true (all paths).
-// Jim's "Hm.": politics (1), after c3 (1), c5 fine (1) = max 3 on any path. "How's the grip?" once. "Sundays." once (echo of the August kerb).
+// Jim's "Hm.": politics (1), after c3 (1), c5 fine (1) = max 3 on any path. "How's the grip?" once. "Sundays." once (echo of the August curb).
 // Jim's one sentence about her (c3 name) is re-keyed to the PAGE: on Jul 4 she washed up without being asked (s5e04: "It had been arranged by nobody").
 // "It's paid." rests on canon: nights are free after nine; Wes told Ellen in June he had looked it up before he started. No invented overage.
 // Hamilton wound at five at the kitchen sink (sunday_saab: "He had wound it at five, early, at the kitchen sink in Carmel").

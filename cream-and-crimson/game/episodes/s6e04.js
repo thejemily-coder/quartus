@@ -5046,7 +5046,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had on the Docs and a black T-shirt with the sleeves cut off. The ring was down. Her right hand was blue-black to the wrist, in the even stain a brayer leaves, and there was a plaster on the thumb. She had been printing, and somebody else’s doorbell had brought her down two flights from it."
+     "text": "She had on the Docs and a black T-shirt with the sleeves cut off. The ring was down. Her right hand was blue-black to the wrist, in the even stain a brayer leaves, and there was a Band-Aid on the thumb. She had been printing, and somebody else’s doorbell had brought her down two flights from it."
     },
     {
      "t": "p",
@@ -5284,7 +5284,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“That’s up to you. Not what you say. What you do.” She took one hand off the envelope and pointed it at him, the blue one, with the plaster on the thumb. “She came down those stairs Saturday morning and ate a whole breakfast. She has been in a good mood since Sunday night that she thinks nobody can see. I have known her since rush, and I have seen that about three times. I know where it’s coming from. I’m not going to be the reason it stops.”"
+     "text": "“That’s up to you. Not what you say. What you do.” She took one hand off the envelope and pointed it at him, the blue one, with the Band-Aid on the thumb. “She came down those stairs Saturday morning and ate a whole breakfast. She has been in a good mood since Sunday night that she thinks nobody can see. I have known her since rush, and I have seen that about three times. I know where it’s coming from. I’m not going to be the reason it stops.”"
     },
     {
      "t": "p",
@@ -6686,7 +6686,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "There were headlights at the kerb, through the front windows. Caroline did not start. She did not hurry. Her arm came out of his as a hand comes out of a glove, and she turned and said something to Bernie, who was back from the porch, about the cookies. Bernie answered. By the time the front door opened Caroline was three feet from Wes with her arm her own, laughing at what Bernie had said. Nobody could have told that she had been anywhere else all night."
+     "text": "There were headlights at the curb, through the front windows. Caroline did not start. She did not hurry. Her arm came out of his as a hand comes out of a glove, and she turned and said something to Bernie, who was back from the porch, about the cookies. Bernie answered. By the time the front door opened Caroline was three feet from Wes with her arm her own, laughing at what Bernie had said. Nobody could have told that she had been anywhere else all night."
     },
     {
      "t": "p",
@@ -7291,7 +7291,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Upstairs a door shut, on the second floor, at the front. It was not loud. A car had brought Caroline to the walk at twenty past eleven, and had waited at the kerb with its lights on until she was inside. She had gone up. She had not come down again."
+     "text": "Upstairs a door shut, on the second floor, at the front. It was not loud. A car had brought Caroline to the walk at twenty past eleven, and had waited at the curb with its lights on until she was inside. She had gone up. She had not come down again."
     },
     {
      "t": "p",

@@ -1567,7 +1567,7 @@ CC.registerEpisode({
    "blocks": [
     {
      "t": "p",
-     "text": "Sunday the fifth came up bright and empty. Half of Jordan was still at somebody’s lake. At twenty to eleven he was walking down toward Briscoe, and half a block ahead of him, at the blue box on the corner, a girl in a navy cardigan was mailing a card. She pulled the flap down, let the card go, and pulled the flap again to be sure. Then she turned, saw him, and waited for him there, the way a neighbour waits."
+     "text": "Sunday the fifth came up bright and empty. Half of Jordan was still at somebody’s lake. At twenty to eleven he was walking down toward Briscoe, and half a block ahead of him, at the blue box on the corner, a girl in a navy cardigan was mailing a card. She pulled the flap down, let the card go, and pulled the flap again to be sure. Then she turned, saw him, and waited for him there, the way a neighbor waits."
     },
     {
      "t": "p",
@@ -3579,7 +3579,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She was at the kerb when he came out of his last class. The top was up and the engine was running, and she had both hands on the wheel. She was on the desk at half past five, and until midnight, and she had offered him the four blocks between. He got in with his book bag on his knees."
+     "text": "She was at the curb when he came out of his last class. The top was up and the engine was running, and she had both hands on the wheel. She was on the desk at half past five, and until midnight, and she had offered him the four blocks between. He got in with his book bag on his knees."
     },
     {
      "t": "p",
@@ -3798,7 +3798,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The kerb outside Ernie Pyle was thick with people. A class had let out, and two reporters whom he knew by sight sat on the low wall with one cigarette between them. She put the Saab against the kerb and took up the bag by both handles."
+     "text": "The curb outside Ernie Pyle was thick with people. A class had let out, and two reporters whom he knew by sight sat on the low wall with one cigarette between them. She put the Saab against the curb and took up the bag by both handles."
     },
     {
      "t": "p",
@@ -3810,7 +3810,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "They got out on their two sides. He came round with his book bag. She was standing in the open door with her back to the street, as if she had forgotten something on the seat. For one second the door and her own shoulder made a place that the kerb could not see into. She put two fingers on his wrist. They lay on the strap of the Hamilton, just below the buckle. It lasted as long as it takes to check the time."
+     "text": "They got out on their two sides. He came round with his book bag. She was standing in the open door with her back to the street, as if she had forgotten something on the seat. For one second the door and her own shoulder made a place that the curb could not see into. She put two fingers on his wrist. They lay on the strap of the Hamilton, just below the buckle. It lasted as long as it takes to check the time."
     },
     {
      "t": "p",
@@ -3818,7 +3818,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He stood on the kerb. He had an open house at half past six, with a tie already on for it. And under everything else in his phone there was a text from last Tuesday that said *Tuesday.* He knew where he would be at eleven o’clock tonight. He had just got out of her car, and he had her on his mouth. It was one dry second behind a row of vans, and it had not gone anywhere. Both of those were true of the same Tuesday. He stood there a moment longer, and did not make it mean anything yet."
+     "text": "He stood on the curb. He had an open house at half past six, with a tie already on for it. And under everything else in his phone there was a text from last Tuesday that said *Tuesday.* He knew where he would be at eleven o’clock tonight. He had just got out of her car, and he had her on his mouth. It was one dry second behind a row of vans, and it had not gone anywhere. Both of those were true of the same Tuesday. He stood there a moment longer, and did not make it mean anything yet."
     }
    ],
    "next": "open_house"
@@ -3994,7 +3994,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "By half past six the house had been turned into the house it pretended to be once a year. Drew’s laminated sheet was on the hall table under the lamp. There were name tags in three colours, crimson for brothers, cream for rushees, and a gray that Drew would not explain. The punch bowl that had held Thursday’s jungle juice now held lemonade, with lemons in it, actual slices, and it was the most sober object Wes had ever seen in that hall."
+     "text": "By half past six the house had been turned into the house it pretended to be once a year. Drew’s laminated sheet was on the hall table under the lamp. There were name tags in three colors, crimson for brothers, cream for rushees, and a gray that Drew would not explain. The punch bowl that had held Thursday’s jungle juice now held lemonade, with lemons in it, actual slices, and it was the most sober object Wes had ever seen in that hall."
     },
     {
      "t": "p",
@@ -4348,7 +4348,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Down the street the Range Rover pulled out from the Zeta kerb. It came up Jordan slowly, with the lake still on its wheel wells and the window down, and Reid’s arm out of it, brown to the elbow. As it passed the Lambda Nu lawn he lifted two fingers off the roof, to the porch, to the whole bright busy house he could not join this fall, and smiled the easy smile, and was gone toward Third."
+     "text": "Down the street the Range Rover pulled out from the Zeta curb. It came up Jordan slowly, with the lake still on its wheel wells and the window down, and Reid’s arm out of it, brown to the elbow. As it passed the Lambda Nu lawn he lifted two fingers off the roof, to the porch, to the whole bright busy house he could not join this fall, and smiled the easy smile, and was gone toward Third."
     },
     {
      "t": "p",
@@ -4377,7 +4377,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "At half past eight the sheet said done, and it was done. The rushees went down Jordan in their threes toward the next house, or the dorms, or the rest of their lives. Drew stood at the hall table and counted the unused name tags, in three colours, and wrote the number on the back of the sheet."
+     "text": "At half past eight the sheet said done, and it was done. The rushees went down Jordan in their threes toward the next house, or the dorms, or the rest of their lives. Drew stood at the hall table and counted the unused name tags, in three colors, and wrote the number on the back of the sheet."
     },
     {
      "t": "p",

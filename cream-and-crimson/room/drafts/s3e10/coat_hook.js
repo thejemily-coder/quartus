@@ -6,7 +6,7 @@
 // - Kelsey INSIDE at cleanup with her siblings and the brothers, audible through the door, trusting ("Walk her out, bud! It's *dark!*");
 //   she does not see.
 // - A BEAT LONGER than a friend's hug. Interior movement 1 (one sentence): it is good to get a hug from a friend.
-// - VERBATIM: "Happy birthday, Wes." (a charge; his body only: he stops breathing out) / "Don't turn your head towards me. It's still not
+// - VERBATIM: "Happy birthday, Wes." (a charge; his body only: he stops breathing out) / "Don't turn your head toward me. It's still not
 //   *yet*." Movement 2: the first thought does not survive it; unmistakable (cameBack +1 -> 5). A beat more; it breaks; she reads his
 //   face carefully. EXTERIOR ON HER: the look, the gloved hand on his sleeve a moment and taken back, the collar squared; her face only as
 //   attention. "More to say" NOT paid; "not yet" held and never glossed (tieLook 'hands': it refers to Dec 15 and Feb 3 only).
@@ -57,7 +57,7 @@ PART('coat_hook', {
     { t: 'p', text: "“**Happy birthday, Wes.**”" },
     { t: 'p', text: "He stopped breathing out." },
     { t: 'p', text: "She did not move. Her cheek did not move from where it was. When she spoke again it was quieter than the first time, so quiet that it was less a voice than the shape of one, against the side of his face." },
-    { t: 'p', text: "“**Don’t turn your head towards me. It’s still not *yet*.**”" },
+    { t: 'p', text: "“**Don’t turn your head toward me. It’s still not *yet*.**”" },
     { t: 'p', text: "The first thought did not survive it. It was unmistakable." },
     { t: 'p', text: "He did not turn his head." },
     { t: 'set', fx: { stat: { 'cameBack': 1 }, flag: { firstHug: true } } },

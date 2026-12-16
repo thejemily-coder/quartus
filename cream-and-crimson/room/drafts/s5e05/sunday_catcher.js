@@ -3,7 +3,7 @@
 //   (s5PiperCalls 3; she hangs up first; nothing ran: the series was dark Jul 11; Toronto is Jul 18). Lincoln on time at 9:00 PM EDT
 //   (s5LincolnSundays; installment six due Aug 1). #119 (calls.count +1 -> 119), drafted in group A's phone register.
 // TIME FIX (reported): the World Cup final kicked off 2:30 PM EDT = 1:30 PM CDT on Jul 11 (the goal came about 3:55 PM CDT), so the
-//   neighbour's television is placed on the porch at 3:20 PM CDT, not at breakfast. He leaves at 5:00 PM CDT (6:00 EDT): gas north of
+//   neighbor's television is placed on the porch at 3:20 PM CDT, not at breakfast. He leaves at 5:00 PM CDT (6:00 EDT): gas north of
 //   Bowling Green ~6:25 CDT; Lincoln at 9:00 EDT south of Louisville; home 11:42 PM EDT, eight minutes before the call.
 // m3 s5e05m3_report (kaylee | sonic | truck) -> s5e5Report. NO option tells her what Tack said. She asks; he says "Something true."; she waits;
 //   "Then keep it until it is ripe" (an unknowing rhyme with Tack's "Fact's ripe."; Wes does not quote Tack). He nearly asks her something and

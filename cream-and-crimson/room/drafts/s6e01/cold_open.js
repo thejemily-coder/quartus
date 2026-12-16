@@ -95,7 +95,7 @@ PART('cold_open', {
           ] }
         ] }
     ] },
-    { t: 'p', text: "Rhett Strand stood up on the top step. He did it like a man rising in a box at the theatre." },
+    { t: 'p', text: "Rhett Strand stood up on the top step. He did it like a man rising in a box at the theater." },
     { t: 'p', text: "“Miss Whitlock,” he said, to her and to a fair amount of the street. “Welcome to the property.”" },
     { t: 'p', text: "“Strand.”" },
     { t: 'p', text: "She gave him the surname and one look. The look began at his loafers and ended at the telephone in his hand, and it rested on the telephone for about the length of a comma. He took the two together as a review. From his face it was a mixed one. He sat down again, and he did not say anything about a map." },

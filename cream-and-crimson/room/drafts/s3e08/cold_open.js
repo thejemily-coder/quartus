@@ -3,7 +3,7 @@
 // Radio on the dryer: "Little Lion Man" (title once; no lyric). "Friday." "Friday." "You know what it is?" -> e8m1_ladder (ladderAns
 // no|friday|test); the closing sentence "It ain't much. It's just true." fixed on every option. "Abeyance don't cover light bulbs."
 // He does not let go until both feet are on concrete. CODA (ruling 4): that morning the tie came off Kelsey's lamp, the knot picked out
-// with a fingernail; "You're untying *history.*" Tied badly since, to practise; a bad knot in his coat pocket now.
+// with a fingernail; "You're untying *history.*" Tied badly since, to practice; a bad knot in his coat pocket now.
 // Audit: no reveal (Tack not named Big; "Friday" not explained); no Caroline; the bunker door stays shut.
 PART('cold_open', {
   title: "It Ain’t Much",

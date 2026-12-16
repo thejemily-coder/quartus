@@ -10,7 +10,7 @@
 // E5 READ (P5): f.s5e5LunchName (piper | tower | friend) — Beto's one line at the footing. ONE if-block.
 // E5 READ (P13): f.s5e5JimKelsey (yes | one | both) — what rides in the Audi. ONE if-block. Jim says nothing about it in any.
 // m8 s5e06m8_camp (ask | ninety | feet) -> s5e6Camp. In no option does Jim's first sentence come back. The 1998 number ("Eleven.") is said
-//   only when asked (ninety). fatherSon pays 0 by design (24 of 25; E7's kerb holds the last point). Flags: s5e6Camp, s5CampDay.
+//   only when asked (ninety). fatherSon pays 0 by design (24 of 25; E7's curb holds the last point). Flags: s5e6Camp, s5CampDay.
 // Seam C->B: the_map opens at 9:40 PM with a dated card; nothing here runs past the drive home.
 PART('three_thirty', {
   title: "Three-Thirty",

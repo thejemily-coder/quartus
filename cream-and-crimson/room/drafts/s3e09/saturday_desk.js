@@ -52,7 +52,7 @@ PART('saturday_desk', {
     { t: 'p', text: "He laughed at the windshield. “That’s it?”" },
     { t: 'p', text: "“That is all of it. The gravy is the one men forget. Praise it before the second helping, so it is not mistaken for appetite.”" },
     { t: 'p', text: "“What if it’s bad gravy?”" },
-    { t: 'p', text: "“It is a mother’s gravy at a first dinner. It will have been practised since Tuesday. Praise it by name.”" },
+    { t: 'p', text: "“It is a mother’s gravy at a first dinner. It will have been practiced since Tuesday. Praise it by name.”" },
     { t: 'p', text: "A car went through the far end of the lot, slowly, looking for a space it did not need, and its lights crossed his windshield and went away." },
     { t: 'p', text: "“The desk would like a report,” she said. “Not tonight. Tomorrow. It understands that tomorrow is the last one for a week.”" },
     { t: 'p', text: "“The last one.”" },

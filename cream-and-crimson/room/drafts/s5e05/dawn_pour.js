@@ -1,4 +1,4 @@
-// S5E05 dawn_pour — cap 1,300. Group C. Fri Jul 9, 2010, 5:05–5:50 AM EDT. The site truck (Noblesville job; Walt's keys; no make, model or colour on the page), Carmel to Noblesville.
+// S5E05 dawn_pour — cap 1,300. Group C. Fri Jul 9, 2010, 5:05–5:50 AM EDT. The site truck (Noblesville job; Walt's keys; no make, model or color on the page), Carmel to Noblesville.
 // DECISIONS "S5: THE KINCAIDS ASK" + S5E04 Q4: Jim's ONE plain Kelsey question, in the truck, on the way to a dawn pour. His never having asked is part of it.
 // Jim does not say Kelsey's name ("the girl from Franklin"); Wes says it once (opt yes). Every answer true, owns it, NO Caroline (no name, no "somebody else", no fire escape), no reason offered.
 // Clear of both almost-tells: no teaching, no HISTORY, no page two; the parcel is not raised by Jim in any option (R8).

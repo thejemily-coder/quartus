@@ -7452,7 +7452,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“All of him,” she said. “Under a blanket, with a torch. My mother thought it was Brontë.”"
+     "text": "“All of him,” she said. “Under a blanket, with a flashlight. My mother thought it was Brontë.”"
     },
     {
      "t": "p",

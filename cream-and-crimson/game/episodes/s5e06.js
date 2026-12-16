@@ -1731,7 +1731,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "The room at the top of the outside stair had kept the whole day’s heat. The window onto the roof was up as far as it went, with the box fan set in it and turned to pull. The checkered curtain stood out into the room on the draught and fell back. The lanyards stirred on their nails, a few hundred of them, ticking. The restrictor plate hung over the bed where it had always hung."
+     "text": "The room at the top of the outside stair had kept the whole day’s heat. The window onto the roof was up as far as it went, with the box fan set in it and turned to pull. The checkered curtain stood out into the room on the draft and fell back. The lanyards stirred on their nails, a few hundred of them, ticking. The restrictor plate hung over the bed where it had always hung."
     },
     {
      "t": "p",
@@ -4272,7 +4272,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "There was no saucepan on the top step. There was no futon on the kerb. Down the four concrete steps the door stood open on a room that smelled powerfully of bleach and faintly, underneath, of the river. A dehumidifier in the corner was filling its bucket with a sound like a man thinking. In the middle of the floor the drain had a new grate on it, very shiny, as if it had been promoted."
+     "text": "There was no saucepan on the top step. There was no futon on the curb. Down the four concrete steps the door stood open on a room that smelled powerfully of bleach and faintly, underneath, of the river. A dehumidifier in the corner was filling its bucket with a sound like a man thinking. In the middle of the floor the drain had a new grate on it, very shiny, as if it had been promoted."
     },
     {
      "t": "p",
@@ -4280,7 +4280,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Kincaid. You have come to the waterfront.” He waved the mug at the room. “Strand has purchased air. It is a mattress. It is in that bag. He will be sleeping on his own floor, darling, as a point of honour. The landlord is to understand that Strand was not defeated by a drain. Strand has chosen the drain.”"
+     "text": "“Kincaid. You have come to the waterfront.” He waved the mug at the room. “Strand has purchased air. It is a mattress. It is in that bag. He will be sleeping on his own floor, darling, as a point of honor. The landlord is to understand that Strand was not defeated by a drain. Strand has chosen the drain.”"
     },
     {
      "t": "p",
@@ -5296,7 +5296,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Desk.” She was whispering. “The house is asleep. I am under a blanket with this, like a child with a torch. I was returned at midnight. He has a tee time at seven-forty and has gone home to be worthy of it.”"
+     "text": "“Desk.” She was whispering. “The house is asleep. I am under a blanket with this, like a child with a flashlight. I was returned at midnight. He has a tee time at seven-forty and has gone home to be worthy of it.”"
     },
     {
      "t": "p",

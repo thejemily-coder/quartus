@@ -4235,7 +4235,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She was on a stair of her own. He knew the concrete by now, and the ventilator. There was a fire door near her that had not quite latched, and two floors above her somebody was practising a song, slowly, a line at a time, with what sounded like clapping in it."
+     "text": "She was on a stair of her own. He knew the concrete by now, and the ventilator. There was a fire door near her that had not quite latched, and two floors above her somebody was practicing a song, slowly, a line at a time, with what sounded like clapping in it."
     },
     {
      "t": "p",

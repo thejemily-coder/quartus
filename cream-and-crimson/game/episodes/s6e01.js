@@ -1055,7 +1055,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Rhett Strand stood up on the top step. He did it like a man rising in a box at the theatre."
+     "text": "Rhett Strand stood up on the top step. He did it like a man rising in a box at the theater."
     },
     {
      "t": "p",

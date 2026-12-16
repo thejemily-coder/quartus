@@ -2,7 +2,7 @@
 // Thu Sep 16, 2010, 9:35 PM – Fri Sep 17, 1:10 AM. McNutt, her room.
 // Adults: Wes 19; Meera 18 (b. Dec 3, 1991), a college freshman. SOBER, unhurried, mutual, on HER plan and terms (said aloud in debits). His condom.
 //    Consent is in her plan and in what she says and does; no check-in device. She is surprised by parts she had not planned and says so in the same level voice.
-// He is more present than Saturday. THE HAMILTON: not wound at ten (s6e3HamiltonLate); Group A's where_i_am winds it at the kerb.
+// He is more present than Saturday. THE HAMILTON: not wound at ten (s6e3HamiltonLate); Group A's where_i_am winds it at the curb.
 // REVISED per REVISION NOTES REV-10 / DECISIONS S6E03-10 (governs over the sheet's "rings out"): at 12:14 Caroline calls; he takes the phone into the
 //    McNutt hallway and ANSWERS (call #144; calls.count +1); says truthfully and quietly that he can't talk freely and will call back after one; she says
 //    she will be up; she does NOT ask where; he tells no lie and volunteers nothing. Caroline: voice only, exterior, no contractions, "Kincaid".

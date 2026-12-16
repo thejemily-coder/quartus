@@ -26,7 +26,7 @@ PART('wells_stair', {
     { t: 'p', text: "She was on the landing between two and three. She had her coat on and her bag on the step above her, as if she had happened to be on a staircase and had stopped to consider it. Her gloves were on the step beside the bag, one laid on top of the other, already off. There was nobody above and nobody below. He had heard the door at the bottom close behind him and no other door. It was ten to five by his watch, and he had the impression it was ten to five by hers, to the second, and that she had been standing there since a quarter to." },
     { t: 'p', text: "She looked once up the well, at the turn of the rail above, and once down it, the way you check a street before you cross. Then she looked at his neck." },
     { t: 'p', text: "“**The source was seen on Jordan Avenue on Sunday in an offense.**”" },
-    { t: 'p', text: "He came up the last of the steps. “I’ve been practising.”" },
+    { t: 'p', text: "He came up the last of the steps. “I’ve been practicing.”" },
     { t: 'p', text: "“The desk can see that. Tied once by accident, it was a misfortune. This has been rehearsed.”" },
     { t: 'p', text: "“At red lights.”" },
     { t: 'p', text: "“The desk does not doubt it. It looks like a knot that has been tied at red lights.”" },

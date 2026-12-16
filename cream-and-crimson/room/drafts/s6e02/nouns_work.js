@@ -1,8 +1,8 @@
 // S6E02 nouns_work — "A Noun's Work" — TIER-1 ★ (R4: "customary" passed on without a name; "Lincoln."). Group B. sc 9, cap 1,400.
 // Tue Sep 7, 2010, noon (the house mail) and 4:50 – 5:25 PM. The Lambda Nu front hall; the Saab, in daylight, top up, from the Kelley
-//   side of campus to the kerb outside Ernie Pyle Hall. Nothing touches on the street. REVISION (S6E02-11): after "customary" is passed on she turns into a
+//   side of campus to the curb outside Ernie Pyle Hall. Nothing touches on the street. REVISION (S6E02-11): after "customary" is passed on she turns into a
 //   service drive behind a building (unnamed), checks both ways, and gives him ONE QUICK KISS (K6; hers; her fist under the knot of his tie; about a second).
-//   Then the kerb, and two fingers on the Hamilton's strap. He goes to Piper's that night with it still on him (rule_three plays that in his interior).
+//   Then the curb, and two fingers on the Hamilton's strap. He goes to Piper's that night with it still on him (rule_three plays that in his interior).
 // E1 READ blocks (three, each one if-chain, every option written):
 //   P13 s6e1Maggie (yes | today | dodge): the second line of Ellen's card.
 //   P14 s6e1Teddy (ruling | mom | chief): the card's P.S.
@@ -12,7 +12,7 @@
 // Seams: session_two (the word a week in his pocket) -> here; here -> open_house (5:42 call; 6:30) -> rule_three (11:10). The last
 //   paragraph here and rule_three's interior paragraph are the same thought at two hours.
 // Her Thursday email (400 words, to Lincoln, copied to Counsel) is promised here and paid in the_program.
-// NEVER: a kiss on the street or at the kerb; more than the one quick kiss; Lincoln named by Wes; Caroline learning it was held a week; the column; Piper named.
+// NEVER: a kiss on the street or at the curb; more than the one quick kiss; Lincoln named by Wes; Caroline learning it was held a week; the column; Piper named.
 // Caroline: exterior only; no contractions.
 PART('nouns_work', {
   title: "A Noun’s Work",
@@ -46,7 +46,7 @@ PART('nouns_work', {
     ] },
     { t: 'p', text: "It was not signed. She had never seen the need. He read it once more and put it in his shirt pocket. There was an index card in there already, in a different hand, small and slanted, that said *16 across the bottom. 11 high. Spider fitter.* He put his mother behind it. Then he went down the hall to the kitchen and ate a turkey sandwich standing at the counter. It counted." },
     { t: 'card', kind: 'time', text: "4:50 PM" },
-    { t: 'p', text: "She was at the kerb when he came out of his last class. The top was up and the engine was running, and she had both hands on the wheel. She was on the desk at half past five, and until midnight, and she had offered him the four blocks between. He got in with his book bag on his knees." },
+    { t: 'p', text: "She was at the curb when he came out of his last class. The top was up and the engine was running, and she had both hands on the wheel. She was on the desk at half past five, and until midnight, and she had offered him the four blocks between. He got in with his book bag on his knees." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "Her bag stood on the seat between them, the brown one, zipped along its whole length, upright as a chaperone. She pulled out into a street full of people going home from accounting. It was broad day. There was a bus ahead of them and bicycles on both sides, and at every crossing forty undergraduates looked into the car because it was a car. Anybody on that street could have said who was in the navy Saab and how they were sitting. They were sitting like two people in a driver’s-education film." },
@@ -105,12 +105,12 @@ PART('nouns_work', {
     { t: 'p', text: "She let go of the tie and set the knot straight with one finger. She looked at his mouth to see whether she had left anything on it. She had not. She put the car in gear." },
     { t: 'p', text: "“You may not tell your source about that either,” she said." },
     { t: 'card', kind: 'time', text: "5:22 PM" },
-    { t: 'p', text: "The kerb outside Ernie Pyle was thick with people. A class had let out, and two reporters whom he knew by sight sat on the low wall with one cigarette between them. She put the Saab against the kerb and took up the bag by both handles." },
+    { t: 'p', text: "The curb outside Ernie Pyle was thick with people. A class had let out, and two reporters whom he knew by sight sat on the low wall with one cigarette between them. She put the Saab against the curb and took up the bag by both handles." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
-    { t: 'p', text: "They got out on their two sides. He came round with his book bag. She was standing in the open door with her back to the street, as if she had forgotten something on the seat. For one second the door and her own shoulder made a place that the kerb could not see into. She put two fingers on his wrist. They lay on the strap of the Hamilton, just below the buckle. It lasted as long as it takes to check the time." },
+    { t: 'p', text: "They got out on their two sides. He came round with his book bag. She was standing in the open door with her back to the street, as if she had forgotten something on the seat. For one second the door and her own shoulder made a place that the curb could not see into. She put two fingers on his wrist. They lay on the strap of the Hamilton, just below the buckle. It lasted as long as it takes to check the time." },
     { t: 'p', text: "Then she shut the door and went up the walk at a newspaper’s pace, and one of the two on the wall said, “Whitlock, the school board sent *forty inches,*” and the building had her until midnight." },
-    { t: 'p', text: "He stood on the kerb. He had an open house at half past six, with a tie already on for it. And under everything else in his phone there was a text from last Tuesday that said *Tuesday.* He knew where he would be at eleven o’clock tonight. He had just got out of her car, and he had her on his mouth. It was one dry second behind a row of vans, and it had not gone anywhere. Both of those were true of the same Tuesday. He stood there a moment longer, and did not make it mean anything yet." }
+    { t: 'p', text: "He stood on the curb. He had an open house at half past six, with a tie already on for it. And under everything else in his phone there was a text from last Tuesday that said *Tuesday.* He knew where he would be at eleven o’clock tonight. He had just got out of her car, and he had her on his mouth. It was one dry second behind a row of vans, and it had not gone anywhere. Both of those were true of the same Tuesday. He stood there a moment longer, and did not make it mean anything yet." }
   ],
   next: 'open_house'
 });

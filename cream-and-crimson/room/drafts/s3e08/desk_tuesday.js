@@ -92,7 +92,7 @@ PART('desk_tuesday', {
     { t: 'beat', text: "*12:04*" },
     { t: 'set', fx: { stat: { 'calls.count': 1 }, log: "Tue Feb 16. Call thirty-seven. The desk examined the source." } },
     { t: 'p', text: "He went back in. Kelsey had not moved, except to get one hand inside the scarf, as if it were a muff. He took the tissue paper off her lap and folded it, because her Big might want it back, and put it in the box with the note on top." },
-    { t: 'p', text: "Then he took the tie out of his coat pocket and stood by the window in the light off the lot and picked the bad knot out of it with a thumbnail, and tied it again, around nothing, around his own fist, to practise. It came out worse. He had three days." },
+    { t: 'p', text: "Then he took the tie out of his coat pocket and stood by the window in the light off the lot and picked the bad knot out of it with a thumbnail, and tied it again, around nothing, around his own fist, to practice. It came out worse. He had three days." },
     { t: 'p', text: "He turned off the lamp." }
   ],
   next: 'union_table'
