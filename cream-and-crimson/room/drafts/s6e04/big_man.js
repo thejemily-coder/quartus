@@ -19,7 +19,7 @@ PART('big_man', {
   blocks: [
     { t: 'p', text: "He had a tray with a cheeseburger on it and a paper boat of fries, and he was looking for an empty end of anything, when an arm went up by the windows." },
     { t: 'p', text: "“Brother K. Sit.”" },
-    { t: 'p', text: "Reid had the long table, as he had it most days at noon, the way some men have a pew. There were six Zetas round it and a spread of trays and an iPhone face up by every one of them. Hayes Albright was at Reid’s right hand, where the news came in. Pauly had the backward visor. Dez Fuller and Hunter were arguing about a fantasy draft with the desperation of men who had both lost money on the same running back. Reid pushed a chair out from the table with his foot." },
+    { t: 'p', text: "Reid had the long table, as he had it most days at noon, the way some men have a pew. There were six Zetas round it and a spread of trays and a phone face up by every one of them, two of them iPhones. Hayes Albright was at Reid’s right hand, where the news came in. Pauly had the backward visor. Dez Fuller and Hunter were arguing about a fantasy draft with the desperation of men who had both lost money on the same running back. Reid pushed a chair out from the table with his foot." },
     { t: 'p', text: "Wes sat. You did not walk past that arm. Caroline was at the paper, and nobody at this table would have thought to wonder where she was." },
     { t: 'p', text: "Two tables over, a girl with dark hair in a Carbondale T-shirt was eating a salad with a fork in one hand and a highlighter in the other. Rachel Abrams. She did not look up. She did not have to. She had the kind of ear that did not need a face pointed at it." },
     { t: 'p', text: "Reid talked about Saturday in Bowling Green, the drive down, the cooler, the guy in the next lot with the smoker the size of a boat. Wes ate. He had been at the table four minutes, and nobody had said anything about anything, and he had begun to think he would get out of it with a cheeseburger." },
@@ -49,7 +49,7 @@ PART('big_man', {
     { t: 'p', text: "He had not said anything. He had not been asked to. Every word of it had been true, and none of it had been his, and he sat at the table with the next fry in his fingers and understood that it was out of his hands, all of it, in a way that the other ones never had been." },
     { t: 'p', text: "Then Reid laughed." },
     { t: 'p', text: "It was the big one, the easy one, his whole head back. He looked down the length of the table at Wes, still laughing, and something in his shoulders let go." },
-    { t: 'p', text: "Wes saw it go. He had not known there was anything in Reid’s shoulders to let go until it went. It was not much. It was the kind of thing a catcher sees from behind the plate, in the half second before a pitch: a hitter’s weight coming off his back heel. Reid had been carrying something, and he had not known he was carrying it, and Wes had not known either, and now it was set down on the table among the trays, and Reid did not know he had set it down." },
+    { t: 'p', text: "Wes saw it go. He had not known there was anything in Reid’s shoulders to let go until it went. It was not much. It was the kind of thing a catcher sees from behind the plate, in the half second before a pitch: a hitter’s weight coming off his back heel." },
     { t: 'p', text: "“*Big man*,” Reid said." },
     { t: 'p', text: "He reached across the table and knocked twice with his knuckles on the wood in front of Wes’s tray, the way you knock on a door you already know is open." },
     { t: 'p', text: "“That’s my boy.”" },
@@ -77,10 +77,10 @@ PART('big_man', {
     ] },
     { t: 'if', cond: "(s['wes.rep'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'wes.rep': 1 } } } ] },
     { t: 'p', text: "He had not built it. That was the thing he could not get round. For three weeks he had built them: the steps, the exit past the Zeta porch, whose table to walk a girl by and when. He had stopped on Sunday night in a car, and had meant it, and had told nobody on the row about Tuesday and never would have. And a girl who wanted a story had carried it in on a tray and handed it across a lunch table, and it was doing, in front of him, exactly what the doorways had been for. Better than the doorways. He had not lifted a finger." },
-    { t: 'p', text: "He did not know what to do with that. He sat with it, and did not know, and the table went on round him." },
+    { t: 'p', text: "He did not know what to do with that. The table went on round him." },
     { t: 'p', text: "Reid had already moved on, the way he moved on from everything, cheerfully and completely. Akron was Saturday. Home. He had solved the cooler, the one that plugged into the car, and would not say how, and it was going to change the tailgate as an institution." },
     { t: 'p', text: "“Saturday. The lot by the stadium,” he said. “Bring the big man.” And to the table, pointing his fork down it, “I’m serious. He’s coming. He’s my *guy*.”" },
-    { t: 'p', text: "He did not say anything else about Wes. He did not say anything at all about anyone else. He talked about Akron’s quarterback, and Hunter’s running back, and a song somebody’s sister was going to sing at a wedding, and he did not once in twenty minutes look at Wes the way a man looks at something he is keeping an eye on. Wes had not been sure until now that he ever had. He was sure now, because it was gone." },
+    { t: 'p', text: "He did not say anything else about Wes. He did not say anything at all about anyone else. He talked about Akron’s quarterback, and Hunter’s running back, and a song somebody’s sister was going to sing at a wedding, and he did not once in twenty minutes look at Wes the way a man looks at something he is keeping an eye on." },
     { t: 'p', text: "Two tables over, Rachel Abrams capped her highlighter, took out her BlackBerry, and began to type with her thumb, without hurry and without once looking up." },
     { t: 'card', kind: 'time', text: "1:05 PM" },
     { t: 'p', text: "He was on the steps outside the Union, with the sun on them and people going past in both directions. He did what he did, every time, inside a day: one line, no name." },
@@ -97,7 +97,7 @@ PART('big_man', {
       { from: 'dani', text: "jk. i dont care", time: 'Wed 1:40 PM' },
       { from: 'dani', text: "ok i care a little", time: 'Wed 1:41 PM' }
     ] },
-    { t: 'p', text: "The Union was a small building. It had taken an hour and ten minutes to get from a lunch table to the front desk at Briscoe, which for Bloomington was slow." },
+    { t: 'p', text: "Bloomington was a small town. It had taken an hour and ten minutes to get from a lunch table at the Union to the front desk at Briscoe, which was slow." },
     { t: 'choice', id: 's6e04m8_dani', style: 'phone', app: 'sms', thread: 'Dani (5)', time: 'Wed 1:42 PM', prompt: "*ok i care a little*", options: [
       { tag: 'Allow it', text: "*a little is allowed*", sms: "a little is allowed",
         fx: { flag: { s6e4Dani: 'care' }, log: "Wed Sep 22. Dani asked who Bailey was, then said she cared a little. I said a little was allowed." },
@@ -129,8 +129,8 @@ PART('big_man', {
     { t: 'p', text: "“At the Union you didn’t do it either.”" },
     { t: 'p', text: "“You weren’t at the Union.”" },
     { t: 'p', text: "“I can tell from here.”" },
-    { t: 'p', text: "Bailey considered the ceiling. Then she did the turn again, more slowly, with the hand a little higher, and held it, and decided that it was better, and that she would keep it. She had had a very good night with a nice boy who had notes on Puck. She had had a table of six, and an older guy who ran the table laughing so hard he had to hold on to it, and applause, and a cookie. She did not know she had done anything for anybody but herself. She would not have minded if she had. She was completely fine." },
-    { t: 'p', text: "“It *was* a premiere,” she said to the ceiling, with satisfaction, and drank her Diet Coke." }
+    { t: 'p', text: "Bailey considered the ceiling. Then she did the turn again, more slowly, with the hand a little higher, and held it, and decided that it was better, and that she would keep it. She had had a very good night with a nice boy who had notes on Puck. She had had a table of six, and an older guy who ran the table laughing so hard he had to hold on to it, and applause, and a cookie. She did not know she had done anything for anybody but herself." },
+    { t: 'p', text: "“He had *notes*,” she said to the ceiling, with satisfaction, and drank her Diet Coke." }
   ],
   next: 'pencil'
 })

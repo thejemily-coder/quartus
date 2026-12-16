@@ -1,10 +1,10 @@
 // S6E04 pencil — "One Note, Two Places" — TIER-1 ★. Group A. sc 9, target 1,400.
-// Wed Sep 22, 2010, 4:05–5:00 PM. The Saab, the lot behind Ernie Pyle Hall. Then call #148, 11:35 PM (sits after `roster` in time).
+// Wed Sep 22, 2010, 4:05–5:00 PM. The Saab, the lot behind Ernie Pyle Hall. (Call #148 at 11:35 PM now closes `roster`, in time order.)
 // The column is the SECOND "A Letter from Downstate" by E. Reade (The Lakefront Weekly, Chicago, page eleven; byline known only to Wes): SERIES_CANON / bible §7.4.
 //   The sheets carry no byline. The ritual ("Wednesday, in pencil, at your house, with the door open. Thursday, in print, in the car.") is TRANSPOSED this week, and she says so.
 // Pohl is GRETCHEN Pohl, the IDS editor (she/her; pencil behind each ear), per the ledger; the sheet's "his parking story" is corrected.
 // caroline.jealous +1 (< 40): Bailey's telling reached Kappa Rho by early afternoon. She never says "cover", never says it worked, is never pleased.
-// K17 (hers). The planner leaves the car under the pages (s6PlannerOut). He does NOT open it. calls.count +1 (#148).
+// K17 (hers). The planner leaves the car under the pages (s6PlannerOut). He does NOT open it. Call #148 (calls.count +1) is in roster.js.
 // NEVER: the planner opened; Caroline pleased about Bailey; the word "cover"; a question about where he was at eight; "Wes" from Caroline.
 PART('pencil', {
   title: "One Note, Two Places",
@@ -41,7 +41,7 @@ PART('pencil', {
     { t: 'p', text: "It had been four hours. A girl had stood up at a lunch table in the Union at half past twelve and performed a Tuesday night for the table. It had evidently crossed the row by two." },
     { t: 'p', text: "“I wasn’t the one making them.”" },
     { t: 'p', text: "“No. I am told you ate a fry.”" },
-    { t: 'p', text: "It was dry, and it was not cold. Her mouth was not quite straight, and he could not have said which way. She did not ask him one question. She did not say what the table had made of it, or who had sat at the head of it, or what that had been worth. He had said that thing aloud once, in this car, thirteen days ago, and she had never said it back. She did not say it now. She had heard about a girl from somebody with a telephone, and she had come out to a parking lot at four all the same and handed him the pencil." },
+    { t: 'p', text: "It was dry, and it was not cold. Her mouth was not quite straight, and he could not have said which way. She did not ask him one question." },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
     { t: 'p', text: "“It was one fry,” he said." },
     { t: 'p', text: "“I do not doubt the figure.”" },
@@ -54,29 +54,12 @@ PART('pencil', {
     { t: 'p', text: "She got out. He got out on his side with the pages. She locked the car and looked at him once across the dusty roof of it, and went in by the back door with her bag on her shoulder." },
     { t: 'p', text: "He was across Seventh Street before he felt the board under the pages." },
     { t: 'p', text: "He stopped on the far curb and looked. It was the planner, the brown leather with the green ribbon hanging out of it. She had handed him her whole fall as a thing to write on, and she had not noticed." },
-    { t: 'p', text: "He did not open it. There was a Thursday in it with a single letter in the square, and he had never read her book except when she turned it toward him. He tucked the ribbon in and took out his phone." },
+    { t: 'p', text: "He did not open it. There was a Wednesday in it, the fifteenth, with a single letter in the square, and he had never read her book except when she turned it toward him. He tucked the ribbon in and took out his phone." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "i have your planner.", time: 'Wed 5:03 PM' },
       { from: 'CORRECTIONS DESK', text: "You have. Do not bring it here. The side door at Kappa Rho, tomorrow, after two. I am on the desk until six.", time: 'Wed 5:12 PM' }
     ] },
-    { t: 'set', fx: { flag: { s6PlannerOut: true } } },
-    { t: 'card', kind: 'time', text: "11:35 PM" },
-    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
-      { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Wed 11:35 PM' }
-    ] },
-    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
-    { t: 'p', text: "He was on his bed with the four sheets on his chest. The planner was in a manila envelope on the desk. The clock radio was on low, on the student station, and he knew whose shift it was." },
-    { t: 'p', text: "“I am in my room, and the door is shut,” she said. “I have the end. Listen.”" },
-    { t: 'p', text: "She read it as she always did, with no expression at all, so that the sentences had to stand on their own feet." },
-    { t: 'p', text: "“‘It is good to have a date. A date can be written on things. When the recovery reaches Hamilton County it will find the date waiting for it, and somebody will show it where to sign.’”" },
-    { t: 'p', text: "A song ended on the radio. A girl’s voice came on, close to the microphone, and gave the name of the band and the hour." },
-    { t: 'p', text: "“That’s right,” he said. “It’s right now.”" },
-    { t: 'p', text: "“It is. I knew it when I had the word *sign*.” He heard her pencil go down on wood. There was a pause. “You have the wireless on.”" },
-    { t: 'p', text: "“Yeah.”" },
-    { t: 'p', text: "“Mm.”" },
-    { t: 'p', text: "She did not ask whose shift it was. She did not ask anything. She listened to it with him for the length of one sentence, from up Jordan and across." },
-    { t: 'p', text: "“Goodnight,” he said." },
-    { t: 'p', text: "As a rule she said it first, and went. Tonight there was a second of nothing. “Goodnight,” she said, second, for once. She stayed on the line a breath after it." }
+    { t: 'set', fx: { flag: { s6PlannerOut: true } } }
   ],
   next: 'roster'
 });

@@ -52,7 +52,7 @@ PART('the_program', {
     { t: 'p', text: "Caroline came in at twenty-five to four with her coat over her arm, due at the newsroom at five. She did not take the chair on the window side where she had sat a week ago. She took the one beside his, moving his coat off the back of it to the next chair with two fingers, as if it had been left there for her to move." },
     { t: 'p', text: "“Kincaid.”" },
     { t: 'p', text: "“Whitlock.”" },
-    { t: 'p', text: "She laid open a blue paperback with her pencil in every margin, the copy she had lent him at this table a week ago and taken off his desk last night. Nobody else knew either thing. It was only a book." },
+    { t: 'p', text: "She laid open a blue paperback with her pencil in every margin, the copy she had lent him at this table a week ago and taken off his desk last night. Nobody at this table knew the second thing. It was only a book." },
     { t: 'set', fx: { flag: { s6Wells4: true } } },
     { t: 'p', text: "The reading was the Federalist Number Fifty-One. Ruth Ann read the famous part aloud as if somebody might be tested on it. *If men were angels, no government would be necessary.* She said her father would agree, and that he did not have a high opinion of angels either." },
     { t: 'p', text: "At seventeen minutes Ruth Ann said, “That is seventeen,” and they stopped for three. Lincoln used them to turn the printed sheet round." },

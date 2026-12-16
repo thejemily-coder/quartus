@@ -91,10 +91,10 @@ PART('seventeen', {
           { t: 'p', text: "“ok,” she said." }
         ] }
     ] },
-    { t: 'p', text: "“That’s it?” he said. “Ok?”" },
+    { t: 'p', text: "“Is that mine or yours?” he said." },
     { t: 'p', text: "Nora looked at him, the long flat darkroom look, and did not blink." },
     { t: 'p', text: "“That’s *my* ok,” she said." },
-    { t: 'p', text: "She said it in lower case. You could hear it. It was the highest grade she gave." },
+    { t: 'p', text: "She said it in lower case. You could hear it." },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
     { t: 'p', text: "Their mother cut the cake. Their father ate a corner piece and folded the *Star* another quarter smaller and did not say anything, which in that chair at that table was approval of the whole proceeding." },
     { t: 'p', text: "At two Maggie stood up and found her keys, which she had been holding the entire time. On her way out she stopped beside Wes at the door to the garage and put her hand flat on his back between the shoulders, as if she were listening to something through a stethoscope." },

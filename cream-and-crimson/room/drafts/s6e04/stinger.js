@@ -15,7 +15,7 @@ PART('stinger', {
     { t: 'p', text: "Upstairs a door shut, on the second floor, at the front. It was not loud. A car had brought Caroline to the walk at twenty past eleven, and had waited at the kerb with its lights on until she was inside. She had gone up. She had not come down again." },
     { t: 'p', text: "Kasia opened the cupboard over the toaster. The shelves had names on them, on strips of masking tape. She reached past her own and took a jar of peanut butter off the shelf marked *BERNIE*. She got a spoon from the drawer. She unscrewed the lid, and dug out one spoonful, and ate it standing up." },
     { t: 'p', text: "She ate it looking at the side door. The side door had a chain on it, and a square of dark glass, and the porch was on the other side of the glass. There was nothing on the porch. There was a hose reel, and a mat." },
-    { t: 'p', text: "She finished the spoonful. She put the lid back on the jar and the jar back on the wrong shelf, with the label facing out, as she had found it. She ran the spoon under the tap and stood it in the rack." },
+    { t: 'p', text: "She finished the spoonful. She put the lid back on the jar and the jar back on the shelf marked *BERNIE*, with the label facing out, as she had found it. She ran the spoon under the tap and stood it in the rack." },
     { t: 'p', text: "The house was quiet from the cellar to the roof." },
     { t: 'p', text: "“Fine,” Kasia said, to no one." },
     { t: 'p', text: "She turned off the light over the stove." },

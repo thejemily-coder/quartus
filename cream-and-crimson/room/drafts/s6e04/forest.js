@@ -5,7 +5,7 @@
 // Reads s6HannahAsked: true -> "By Halloween you won't be single by my rule. I'm not grading that either." (sets s6HannahHalloween) ; false -> only the alarm line.
 // c13 s6e04c13_card (counted | eight | blank) -> s6HannahNote. The cutaway shows the card as he left it; she turns it over (me: 6.) and WRITES NOTHING.
 // hannah.bond +1 (< 35). Album: Mumford & Sons, Sigh No More, from her laptop ("The Cave" as an album track; never "on the radio").
-// EMT standby at the Akron game: "on at the stadium in the morning"; no kickoff time. The roommate is away and is not named.
+// Day shift Saturday morning, then EMT standby at the Akron game (7 PM kickoff, not stated on the page). The roommate is away and is not named.
 // NEVER: Caroline's name; a ranking of the two nights; Hannah hurt; a speech; Lambda Nu as the venue; "love".
 PART('forest', {
   title: "B 714",
@@ -14,13 +14,13 @@ PART('forest', {
   pov: 'wes',
   heat: 5,
   blocks: [
-    { t: 'p', text: "Forest Quad was two towers on Third Street, a mile from Jordan Avenue and lit all night like a hospital. He walked it in twenty minutes with his hands in his pockets. He sent one word from the bike racks." },
+    { t: 'p', text: "Forest Quad was two towers at the far end of Third Street, lit all night like a hospital. He walked it the long way round, by the dark side of the streets, in twenty minutes, with his hands in his pockets. He sent one word from the bike racks." },
     { t: 'p', text: "The side door of B tower opened from the inside. Hannah held it with her hip, with her ID on a lanyard in her fist. She was still in her jeans and her boots. She looked past him at the empty lot, once, and let him in." },
     { t: 'p', text: "“Anybody see you leave?”" },
     { t: 'p', text: "“Two tubs of water.”" },
     { t: 'p', text: "“Good.” The elevator smelled of microwave popcorn. She pressed seven." },
-    { t: 'p', text: "Her room was at the end of a hall of shut doors and whiteboards. It was cinderblock painted cream, with two beds. The far one was stripped to its mattress pad for the weekend. Hers was made like a cot, with the corners squared and the blanket tight enough to bounce a coin on. On the desk a pager sat in one charger and a handheld radio in another, with their small red lights on. A navy polo hung on the wardrobe door on a hanger, pressed, with black trousers folded over the chair under it and the black boots under the chair. That was the morning, laid out." },
-    { t: 'p', text: "“Standby,” she said, because he was looking at it. “Akron. I stand at the north end with a jump bag, next to a paramedic who has stopped calling me kid, and I watch a stadium full of people who have been drinking since nine.”" },
+    { t: 'p', text: "Her room was at the end of a hall of shut doors and whiteboards. It was cinderblock painted cream, with two beds. The far one was stripped to its mattress pad for the weekend. Hers was made like a cot, with the corners squared and the blanket tight enough to bounce a coin on. On the desk a pager sat in one charger and a handheld radio in another, with their small red lights on. A navy polo hung on the wardrobe door on a hanger, pressed, with black trousers folded over the chair under it and the black boots under the chair. That was the day, laid out." },
+    { t: 'p', text: "“Standby,” she said, because he was looking at it. “Day shift first, then Akron tonight. I stand at the north end with a jump bag, next to a paramedic who has stopped calling me kid, and I watch a stadium full of people who have been drinking since noon.”" },
     { t: 'p', text: "“What do you get?”" },
     { t: 'p', text: "“At Towson I got a bee sting and a man who fell off a cooler.” She said it with real fondness. “The cooler was the better call. He’d landed on his keys.”" },
     { t: 'p', text: "There was a mirror over the dresser. In the corner of its frame was a white index card, in her small blue hand. *me: 8.* It had come down from Carmel with her." },
@@ -73,7 +73,7 @@ PART('forest', {
     { t: 'p', text: "He lay back with the cinderblock cold against his shoulder. She knelt over him and took his cock in her hand. She held it a moment, hard and familiar, with her thumb against the underside of it. Then she fitted him to her and sank down, slowly, the whole way, with her eyes open. She breathed out. She put one palm flat on the wall over his head." },
     { t: 'p', text: "She rode him in no hurry at all. There was not room for anything else, and it turned out that nothing else was wanted. His hands were on her hips, and then on her breasts. Then she took one of them by the wrist and brought it down between them and put his thumb where she wanted it. “Hand,” she said. “Small. Like that. Don’t speed up when I do.”" },
     { t: 'p', text: "He did not speed up when she did. He watched it come up through her: the flush across her chest, and her mouth opening, and the hand on the wall closing into a fist. She came the second time bearing down on him with all her weight. He felt it go through her and close on him. That finished it for him. He came inside her with his head back against the wall and her forehead down hard on his. Neither of them made a sound that would have troubled a girl with a practical at eight." },
-    { t: 'p', text: "It was good, and it was friendly. Nothing in it had needed getting past. A little more than a day earlier, in a parked car on a county road, his hands had not been steady. They were steady here. He did not set the two nights side by side. They were not made of the same thing, and he knew that the way a carpenter knows a level from a plumb line. He had never had to ask himself which one he wanted in his hand." },
+    { t: 'p', text: "It was good, and it was friendly. Nothing in it had needed getting past. His hands were steady here." },
     { t: 'p', text: "She lay along him afterward, because there was nowhere else on the bed to lie, with her knee across his thighs and the blanket pulled up from the foot. The album had come round to the one about the cave. A man was promising at the top of his voice that he would hold on to hope." },
     { t: 'p', text: "“I had a man on Tuesday,” she said, into his shoulder. “On the floor at the hospital. Eighty-one. I took his pressure, and he told me that I had cold hands and a kind face, and that at my age I ought to pick one.”" },
     { t: 'p', text: "“Which did you pick?”" },
@@ -119,7 +119,7 @@ PART('forest', {
           { t: 'p', text: "The card sat a little crooked in the corner of the frame. He put two fingers on it and squared it, top edge to the wood, as a person squares an envelope on a hall table. He did not know where he had got that from." }
         ] }
     ] },
-    { t: 'p', text: "He was gone before the shower stopped. He went down by the fire stairs, seven flights of painted concrete, and out a door that locked behind him. It was a gray, cool morning. To the north, over the stadium lots, somebody already had a grill lit." },
+    { t: 'p', text: "He was gone before the shower stopped. He went down by the fire stairs, seven flights of painted concrete, and out a door that locked behind him. It was a gray, cool morning. To the north, over the stadium lots, a pair of early tailgaters already had a tent up." },
     { t: 'card', kind: 'time', text: "7:00 AM · Forest Quad, B 714" },
     { t: 'p', text: "Hannah Reyes stood in front of her mirror in the navy polo, tucked in, with her hair still wet and tied back. The radio was on her belt. The bed behind her was made." },
     { t: 'p', text: "She took the card out of the corner of the frame." },

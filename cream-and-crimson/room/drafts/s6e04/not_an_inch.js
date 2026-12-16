@@ -14,8 +14,7 @@ PART('not_an_inch', {
   blocks: [
     { t: 'p', text: "She drove the way she wrote. She did not make a motion that she did not need. She signaled for turns on roads where there was nobody to see the signal. She went east on Tenth, out past the bypass, and the town thinned out, and then there was only the road and a ditch and the fields." },
     { t: 'p', text: "He watched the road for a mile. The top was up and the windows were down an inch, and the air that came in smelled of cut corn." },
-    { t: 'p', text: "He had a porch in his chest. At a quarter past two that afternoon he had stood on the side steps of her house with a manila envelope, and a girl with ink to the wrist had come out and shut the door behind her. She had told him what she had seen since August, item by item. She had told him what she would do, and where she stood. She had kept all of it for a month without being asked. He had walked back down Jordan having decided to tell the driver of this car nothing about it, and it had stayed decided. That was not what troubled him." },
-    { t: 'p', text: "What troubled him was the list. Kasia had been able to make one. A fork across a sofa on Monday. Her feet under his leg. Her arm, in front of four freshmen who wrote things down. Her hand on his in a room with the door open, an hour ago, with the president of the house thirty feet off. He had not arranged any of it, and she had not hidden any of it. If one person had counted it up, another could." },
+    { t: 'p', text: "He had a porch in his chest. He had walked back down Jordan that afternoon having decided to tell the driver of this car nothing about it, and it had stayed decided. What troubled him was the list. Kasia had been able to make one. A fork across a sofa on Monday. Her feet under his leg. Her arm, in front of four freshmen who wrote things down. Her hand on his in a room with the door open, an hour ago, with the president of the house thirty feet off. He had not arranged any of it, and she had not hidden any of it. If one person had counted it up, another could." },
     { t: 'p', text: "He could decide it for her. He could simply sit a foot farther off tomorrow and let her find out. Three weeks ago he would have. He had decided a good many things for her in three weeks, and she had shouted at him on a porch." },
     { t: 'p', text: "So he asked." },
     { t: 'choice', id: 's6e04c10_ask', style: 'dialogue', prompt: "The car is hers and the road is empty. You are not going to tell her why you are asking. Ask.", options: [
@@ -25,17 +24,17 @@ PART('not_an_inch', {
           { t: 'p', text: "“In the house,” he said. “Monday. Tonight. Should I be pulling back? In front of people.”" },
           { t: 'p', text: "He said it to the windscreen. He gave her no reason. He listened for her to ask for one, and she did not. She was not a person who asked why a question had been put. She only looked to see whether it was a real one." }
         ] },
-      { tag: 'Sideways', text: "“Your arm. The fork. Your feet. If you’d rather I didn’t answer that in front of the room, tell me.”",
+      { tag: 'Sideways', text: "“Your arm. The fork. Your feet. In front of everybody. Do you want less of that?”",
         fx: { flag: { s6NotAnInch: 'sideways' }, log: "Thu Sep 23, her car. I asked her whether she would rather I didn't answer her in front of a room." },
         blocks: [
-          { t: 'p', text: "“Your arm,” he said. “The fork. Your feet.” He kept his eyes on the road. “If that’s a thing you’d rather I didn’t answer in front of the room, tell me, and I won’t.”" },
+          { t: 'p', text: "“Your arm,” he said. “The fork. Your feet.” He kept his eyes on the road. “In front of everybody. Do you want less of that?”" },
           { t: 'p', text: "It was the long way round, and he knew it. He had put it on her arm and her fork so as not to put it on himself. He gave her no reason. She did not ask for one. Her eyes went once to her own hands on the wheel, as if to check that they were the ones he meant." }
         ] },
-      { tag: 'Offer', text: "“I can be less. In public. If that’s safer for you, I’ll do it.”",
+      { tag: 'Offer', text: "“Do you want me to be less? In public. I will.”",
         fx: { flag: { s6NotAnInch: 'offer' }, log: "Thu Sep 23, her car. I offered to be less with her in public, if that was safer for her." },
         blocks: [
-          { t: 'p', text: "“I can be less,” he said. “In public. If that’s safer for you, I’ll do it, and I won’t make you ask twice.”" },
-          { t: 'p', text: "He meant it. It would cost him the best three hours he had had since August, on a sofa, with a worse plate, and he would have paid it. He gave her no reason. She did not ask for one. Her chin came up a quarter of an inch at the word *less*, as it did at a word she meant to strike." }
+          { t: 'p', text: "“Do you want me to be less?” he said. “In public. If that’s safer for you, I’ll do it, and I won’t make you ask twice.”" },
+          { t: 'p', text: "He meant it. It would cost him the best three hours he had had since August, on a sofa, with a fork held out in front of the house, and he would have paid it. He gave her no reason. She did not ask for one. Her chin came up a quarter of an inch at the word *less*, as it did at a word she meant to strike." }
         ] }
     ] },
     { t: 'p', text: "She did not answer at once. There was a corner coming, a right angle round somebody’s fence line, where the county road had been laid out to suit a farm. She took her foot off the gas, and changed down, and took the corner, and brought the car straight." },
@@ -59,7 +58,7 @@ PART('not_an_inch', {
     { t: 'p', text: "Nobody was at the crossroads. She stopped for the sign all the same, a full stop, and looked both ways, and went on." },
     { t: 'p', text: "After a while she turned her eyes to the clock in the dash. It was a small green clock, and it kept good time, because she had set it herself." },
     { t: 'p', text: "“It is ten,” she said." },
-    { t: 'p', text: "She gave him his hand back for it. He did not need the light. He found the crown of the Hamilton with his thumb and finger, in the dark, in her car, and wound it by feel. Twenty turns. He had done it in a great many places. He had never done it with anybody listening." },
+    { t: 'p', text: "She gave him his hand back for it. He did not need the light. He found the crown of the Hamilton with his thumb and finger, in the dark, in her car, and wound it by feel. Twenty turns. He had done it in a great many places. He had never done it with her listening." },
     { t: 'p', text: "She was listening. She had let the car slow a little to hear it over the road. It is a small sound, a watch being wound, and a dry one. He saw her count them. Her lips did not move, but her finger did, on the wheel, and at twenty it stopped a half second before he did." },
     { t: 'p', text: "“Twenty,” she said." },
     { t: 'p', text: "“Twenty.”" },

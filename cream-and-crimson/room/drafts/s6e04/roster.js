@@ -1,6 +1,6 @@
 // S6E04 roster — "Roster" — TIER-1 · EXPLICIT (S6E04-5/-6: Piper night 11, Wednesday, before her 10 PM WIUX shift). Group D. sc 10, target 2,100.
 // Wed Sep 22, 2010, 7:20–9:40 PM, Sigma Theta Rho, the second floor back (Jo at rehearsal). Then his room, 10:00 PM, the clock radio.
-// Sits BEFORE pencil's 11:35 PM call in time (pencil.js: "The clock radio was on low... he knew whose shift it was").
+// Ends with call #148, 11:35 PM (moved here from pencil for time order).
 // Friday's call: women's soccer, Northwestern at IU, 6:30 PM (V fixture; no result; no real player named). Her first live game; nervous, furious about it.
 // He walks there alone; nobody from Lambda Nu knows; never paraded; up and down the iron. NOT "track's closed. good lap." (her ending; forward).
 // m9 s6e04m9_quiz (quiz | steady) -> s6e4Quiz. m10 s6e04m10_twelve (twelve | lap) -> s6e4Twelve. Fixed: s6PiperEleven.
@@ -15,7 +15,6 @@ PART('roster', {
   pov: 'wes',
   heat: 5,
   blocks: [
-    { t: 'p', text: "Before the wireless, there was the roster." },
     { t: 'p', text: "He walked over at ten past seven, by himself, with his hands in his pockets, down Jordan in the last of the light and round by the back of Sigma Theta Rho, where the iron went up the wall past the kitchen window. Nobody at the house had asked where he was going. Nobody at the house would have thought to. At the bottom of the iron he texted her one word." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
       { from: 'wes', text: "iron.", time: 'Wed 7:18 PM' },
@@ -77,10 +76,10 @@ PART('roster', {
     { t: 'p', text: "He noticed that he would rather not leave yet." },
     { t: 'if', cond: "(s['piper.closer'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'piper.closer': 1 } } } ] },
     { t: 'set', fx: { flag: { s6PiperEleven: true } } },
-    { t: 'p', text: "She did not ask him anything. She did not ask about a woman with a fountain pen, or about somebody who couldn’t come to cookouts, Rule one held. It had never been a rule she had to work at, and he had never been sure, until tonight, lying under her, that he was grateful for it rather than relieved. He was grateful. He did not offer anything. There was nothing he could have offered that would not have cost her something, and she had a game Friday." },
+    { t: 'p', text: "She did not ask him anything. She did not ask about a woman with a fountain pen, or about somebody who couldn’t come to cookouts. Rule one held. It had never been a rule she had to work at, and he had never been sure, until tonight, lying under her, that he was grateful for it rather than relieved. He was grateful. He did not offer anything. There was nothing he could have offered that would not have cost her something, and she had a game Friday." },
     { t: 'p', text: "At half past nine she sat up and looked at Jo’s clock." },
     { t: 'p', text: "“Shift,” she said. “Ten. I have to be in the building by quarter to and I have to find a shirt that isn’t on your side of the room.”" },
-    { t: 'p', text: "He dressed. She found the shirt. Roof rules: he went out by the window and down the iron, alone, before Jo was home, the way he had come. She leaned out of the window over him on the landing with the roster in her hand again, already, and her hair still down." },
+    { t: 'p', text: "He dressed. She found the shirt. He went out by the window and down the iron, alone, before Jo was home, the way he had come. She leaned out of the window over him on the landing with the roster in her hand again, already, and her hair still down." },
     { t: 'p', text: "“Listen Friday,” she said." },
     { t: 'p', text: "“I’ll listen.”" },
     { t: 'p', text: "“Don’t tell me if I’m bad.”" },
@@ -108,7 +107,24 @@ PART('roster', {
           ] },
           { t: 'p', text: "It came between two songs. He lay on his back with the phone on his chest and the radio on low, and listened to her start the first of the three." }
         ] }
-    ] }
+    ] },
+    { t: 'card', kind: 'time', text: "11:35 PM" },
+    { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
+      { from: 'CORRECTIONS DESK', text: "CORRECTIONS DESK · incoming call", time: 'Wed 11:35 PM' }
+    ] },
+    { t: 'set', fx: { stat: { 'calls.count': 1 } } },
+    { t: 'p', text: "He was on his bed with the four sheets on his chest. The planner was in a manila envelope on the desk, and the clock radio was still on low, on the student station." },
+    { t: 'p', text: "“I am in my room, and the door is shut,” she said. “I have the end. Listen.”" },
+    { t: 'p', text: "She read it as she always did, with no expression at all, so that the sentences had to stand on their own feet." },
+    { t: 'p', text: "“‘It is good to have a date. A date can be written on things. When the recovery reaches Hamilton County it will find the date waiting for it, and somebody will show it where to sign.’”" },
+    { t: 'p', text: "A song ended on the radio. A girl’s voice came on, close to the microphone, and gave the name of the band and the hour." },
+    { t: 'p', text: "“That’s right,” he said. “It’s right now.”" },
+    { t: 'p', text: "“It is. I knew it when I had the word *sign*.” He heard her pencil go down on wood. There was a pause. “You have the wireless on.”" },
+    { t: 'p', text: "“Yeah.”" },
+    { t: 'p', text: "“Mm.”" },
+    { t: 'p', text: "She did not ask whose shift it was. She did not ask anything. She listened to it with him for the length of one sentence, from up Jordan and across." },
+    { t: 'p', text: "“Goodnight,” he said." },
+    { t: 'p', text: "As a rule she said it first, and went. Tonight there was a second of nothing. “Goodnight,” she said, second, for once. She stayed on the line a breath after it." }
   ],
   next: 'side_door'
 })

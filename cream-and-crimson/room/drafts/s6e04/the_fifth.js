@@ -34,19 +34,19 @@ PART('the_fifth', {
           { t: 'p', text: "It was not sharp. She said it almost gently, to the barn light. It meant that he had held a door for a person who was already through it." },
           { t: 'p', text: "“Who do you write to on the fifth?”" }
         ] },
-      { tag: 'What he saw', text: "“I saw you at the box on Jordan. The fifth.” Then ask it.",
+      { tag: 'What he saw', text: "“I saw you at the blue box on the corner. The fifth.” Then ask it.",
         fx: { flag: { s6Postcard: 'saw', s6RungOne: true }, stat: { wantQ: 1 }, log: "Thu Sep 23, a field east of town. I told her I'd seen her at the mailbox on the fifth, and asked who she writes to. She told me." },
         blocks: [
-          { t: 'p', text: "“I saw you at the box on Jordan,” he said. “The fifth. I didn’t ask.”" },
+          { t: 'p', text: "“I saw you at the blue box on the corner,” he said. “The fifth. I didn’t ask.”" },
           { t: 'p', text: "“No. You did not.” She had waited for him at that corner with the flap still swinging. She had known for eighteen days exactly what he had seen. “I noticed that as well.”" },
           { t: 'p', text: "“Who do you write to?”" }
         ] }
     ] },
     { t: 'p', text: "She did not look away from the windscreen. She did not take long. He had the sense that the answer had been ready a good while, squared, in a drawer, and that nobody had come for it." },
     { t: 'p', text: "“My sister,” she said. “On the fifth, every month. She does not write back. I should rather you knew that than wondered.”" },
-    { t: 'p', text: "That was all of it. She did not give a name, or a town. She did not say how many months there had been, or what was on the cards, or why a sister would let them go by without a line. She set down four sentences on the dash in front of him, in order, and took her hand away." },
-    { t: 'p', text: "He had the next question. He had three of them, and each was a fair one. He looked at them and left them where they were. She had counted out what she was able to give. If he asked for more, she would learn something about him, and it would be that he was a man to whom a true thing could not be handed without his turning it over to look for the price." },
-    { t: 'p', text: "He had heard the last sentence before. She had said it twelve days ago in an empty newsroom, with a television going on the wall, about being angry: *I should rather you knew that than wondered.* She had given him a hard thing in those words then. Tonight she had used the same ones for a thing that cost her more, and he did not think she knew that she had. It was how she told the truth when it was hers. She had one form for it, and she used it for everything." },
+    { t: 'p', text: "That was all of it. She did not give a name, or a town. She did not say how many months there had been. She set down four sentences on the dash in front of him, in order, and took her hand away." },
+    { t: 'p', text: "He had three more questions, each a fair one, and he left them where they were. She had counted out what she was able to give." },
+    { t: 'p', text: "He had heard the last sentence before. She had said it twelve days ago in an empty newsroom, with a television going on the wall, about being angry: *I should rather you knew that than wondered.* She had given him a hard thing in those words then. Tonight she had used the same ones for a thing that cost her more, and he did not think she knew that she had." },
     { t: 'if', cond: "(s['caroline.bond'] || 0) < 45", then: [ { t: 'set', fx: { stat: { 'caroline.bond': 1 } } } ] },
     { t: 'p', text: "“Okay,” he said. “Then I know.”" },
     { t: 'p', text: "The barn light flickered once, a mile off, and held." },
@@ -88,8 +88,8 @@ PART('the_fifth', {
     { t: 'p', text: "“Tomorrow there is a party in your house,” she said." },
     { t: 'p', text: "“There is.”" },
     { t: 'p', text: "“Not an inch.”" },
-    { t: 'p', text: "An hour and a half ago she had said it as a ruling. She said it now with her chin up and her hair down on one side and the top button of her cardigan undone, looking straight at him, and it was a dare." },
-    { t: 'p', text: "He got out. He stood on the gravel. The Saab went up the alley and out the far end with its windows still down. It was Thursday. On Sunday she had told him that a thing was spent, and he had not had to ask. Tonight he had asked the one question she left room for. She had answered it, and he had stopped there, and it had been enough for both of them." }
+    { t: 'p', text: "Two hours ago she had said it as a ruling. She said it now with her chin up and her hair down on one side and the top button of her cardigan undone, looking straight at him, and it was a dare." },
+    { t: 'p', text: "He got out. He stood on the gravel. The Saab went up the alley and out the far end with its windows still down." }
   ],
   next: 'friday_house'
 });

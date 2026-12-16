@@ -30,7 +30,7 @@ PART('door_open', {
     { t: 'p', text: "“Kincaid. Sit down. It is Thursday, and it is in print, and this is your house. The door is open. I have kept to the rule in every particular but the order.”" },
     { t: 'p', text: "He sat. The chairs touched all the way along. The newspaper was today’s *Daily Student*, and she pushed it across to him folded in half. There was a single sheet inside the fold. It was the page as it had run, sent down from Chicago that morning as a file and printed in the basement of her building. *The Lakefront Weekly.* Page eleven. The futon store had its advertisement down the outside again. Across the top, in the typeface with the small feet, it said *A LETTER FROM DOWNSTATE*, and under that, smaller, *by E. Reade.*" },
     { t: 'p', text: "Anybody who went by the door would see two people and the student paper. It was what there was to see." },
-    { t: 'p', text: "She did not read along. She turned a little in her chair and watched him read it. He read it through once in type. The second *officially* was gone and nothing had been put where it was. The roofer was in the fourth paragraph with his ladder and his telephone. The end was the end she had read him last night at twenty to twelve, and it sat on the page as if it had been there since Monday." },
+    { t: 'p', text: "She did not read along. She turned a little in her chair and watched him read it. He read it through once in type. The second *officially* was gone and nothing had been put where it was. The roofer was in the fourth paragraph with his ladder and his telephone. The end was the end she had read him last night on the telephone, and it sat on the page as if it had been there since Monday." },
     { t: 'choice', id: 's6e04m12_line', style: 'dialogue', prompt: "The second letter, in type. She is watching you read it. One line of it, aloud, low, with the door open.", options: [
       { tag: 'The first line', text: "Read her the first line.",
         fx: { flag: { s6e4Line: 'first' }, log: "Thu Sep 23, the library. Her second column, in print. I read her the first line aloud." },
@@ -52,9 +52,9 @@ PART('door_open', {
           { t: 'p', text: "“It is right now.” She turned the sheet a quarter turn toward herself, and looked at the last word, and turned it back. “It was not right at five o’clock yesterday. You may take a share of that. A small one.”" }
         ] }
     ] },
-    { t: 'p', text: "Teo had stopped in the doorway with a dish towel over his shoulder. He did not come in over the dictionary. He had heard the reading from the hall." },
+    { t: 'p', text: "Teo had stopped in the doorway with a dish towel over his shoulder. He did not come in over the dictionary. He had heard the reading from the hall, and from the doorway he could see the Chicago sheet on the table, turned toward him, with the fourth paragraph uppermost, where a man could read a roofer upside down." },
     { t: 'p', text: "“Is the roofer real?”" },
-    { t: 'p', text: "“He’s real,” Wes said." },
+    { t: 'p', text: "“Sounds real,” Wes said." },
     { t: 'p', text: "“Thought so.” Teo nodded at the newspaper, to whoever had written it. “You can tell when they’re real. The fake ones always got a dog.” He went on down the hall." },
     { t: 'p', text: "People passed the door all that hour, because the door was where it was. Sully went by with a glass of milk and said “Whitlock,” and she said “Mr. Sullivan,” and that was a whole conversation, complete. Drew came down from the second floor with the rush list, and saw two people at a table, and stopped, as a president must." },
     { t: 'p', text: "“Kincaid. Is the library a registered event?”" },

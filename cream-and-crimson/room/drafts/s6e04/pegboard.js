@@ -23,8 +23,8 @@ PART('pegboard', {
     { t: 'p', text: "“How’s the grip?”" },
     { t: 'p', text: "“Fine.”" },
     { t: 'p', text: "His father took that the way he took a reading off a monitor, and set another brad." },
-    { t: 'p', text: "The *Star* lay on the end of the bench, the section he had carried from the table, folded now to an eighth. It was a piece about the stimulus, eighteen months on. There was a photograph of a man in a hard hat standing on a new overpass that went over nothing yet, beside a sign with a federal seal on it." },
-    { t: 'p', text: "“They built a bridge to get us across,” his father said, to the birdhouse, “and then they argued about the bridge for eighteen months while people stood in the water.”" },
+    { t: 'p', text: "The *Star* lay on the end of the bench, the section he had carried from the table, folded now to an eighth. It was a piece about the stimulus, a year and a half on and then some. There was a photograph of a man in a hard hat standing on a new overpass that went over nothing yet, beside a sign with the Recovery Act logo on it." },
+    { t: 'p', text: "“They built a bridge to get us across,” his father said, to the birdhouse, “and then they argued about the bridge for a year and a half while people stood in the water.”" },
     { t: 'p', text: "That was a long sentence, for the garage. Wes held the side square and thought about it." },
     { t: 'p', text: "“Walt’s had Garland on short weeks since spring,” he said. “I don’t think Garland cares who built it.”" },
     { t: 'p', text: "His father stopped with the hammer up." },
@@ -42,7 +42,7 @@ PART('pegboard', {
     { t: 'p', text: "He did not turn round." },
     { t: 'p', text: "“After midnight,” he said. “Every night. Forty minutes.”" },
     { t: 'p', text: "He took a brad from the pocket of his shirt and set it and drove it. Two taps." },
-    { t: 'p', text: "Wes knew what it was before he knew how. There was one bill in the house that came in his father’s name, and his father opened what had his name on it. There was one number on it that would be there every night, after midnight, at forty minutes and more. His father had met the person at the other end of that number. He had shaken her hand in July and called her Miss Whitlock, and stood at the foot of a ladder while she went up it, and the number was on the board in the front hall in a purple box. His father knew whose it was. He was not asking." },
+    { t: 'p', text: "Wes knew what it was. One bill in the house came in his father’s name, and there was one number on it that would be there every night, after midnight, at forty minutes and more. His father had shaken the hand at the other end of it in July and called her Miss Whitlock, and stood at the foot of a ladder while she went up it, and the number was on the board in the front hall in a purple box. His father knew whose it was. He was not asking." },
     { t: 'p', text: "“Say it,” his father said." },
     { t: 'p', text: "He said it to the birdhouse. He said it quietly, in the voice he used at the bench for *Hand me the square*, and it was not a request." },
     { t: 'choice', id: 's6e04c3_sayit', style: 'dialogue', prompt: "“After midnight. Every night. Forty minutes.” His father has not turned round. “Say it.”", options: [
@@ -125,7 +125,7 @@ PART('pegboard', {
           { t: 'p', text: "“Fine,” Wes said. And then, because his father had told him the truth about a telephone bill and a drawer: “I don’t know that it’s mine.”" },
           { t: 'p', text: "His father did not turn round. He tipped the shavings into the coffee can under the bench, and then stood looking at the empty palm of his hand." },
           { t: 'p', text: "“Finish the term,” he said. “Then know.”" },
-          { t: 'p', text: "No more. He did not ask what Wes thought was his instead. He did not ask about the second page under the lamp. He had heard something, and he gave it a date, and that was what a surgeon did with a thing he could not yet operate on." }
+          { t: 'p', text: "No more. He did not ask what Wes thought was his instead. He did not ask about the second page under the lamp." }
         ] }
     ] },
     { t: 'p', text: "They finished the birdhouse. Wes held the roof while his father fixed it, the two halves meeting at the ridge, and they did not talk. His father drilled the entrance hole last, an inch and an eighth, which was the size for a wren and too small for a sparrow, and blew the dust out of it, and ran his thumb round the inside of the hole to feel for splinters. There were none. It was the easiest half hour Wes had spent in that garage in a year. When it was done his father set it on the shelf with the others to wait for spring, and hung the try square in its outline, and the last empty shape on the pegboard was full." },
@@ -137,7 +137,7 @@ PART('pegboard', {
     { t: 'p', text: "In August he had said *Wes*, and then *I want to*, and then stopped, and the rest of that sentence was still somewhere in him. He did not go looking for it now. Wes did not ask him to." },
     { t: 'p', text: "“Sundays,” his father said." },
     { t: 'p', text: "He took his hand off the roof." },
-    { t: 'p', text: "Wes knew what it meant. It meant the telephone; it meant *call your mother*, which he had been told on a curb a month ago. It meant, perhaps, a little more than that, and his father was not going to say how much more, and Wes did not need him to." },
+    { t: 'p', text: "Wes knew what it meant. It meant the telephone; it meant *call your mother*, which he had been told on a curb a month ago. It meant a little more than that, and his father was not going to say how much." },
     { t: 'p', text: "He backed out of the drive. In the mirror the two of them stood on the front walk side by side, not touching, his mother with her arms folded and his father with his hands in his pockets, and they did not look at each other, and they did not need to. Then the Hendersons’ maples came between, and they were gone." }
   ],
   next: 'sunday_saab'

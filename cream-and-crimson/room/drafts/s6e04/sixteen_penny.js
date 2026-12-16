@@ -86,7 +86,7 @@ PART('sixteen_penny', {
         ] }
     ] },
     { t: 'p', text: "Nobody said the rest of it. In August, over that slab, Walt had told him a thing about coming back, and had told him particularly what it was not. Now he had put it in his hand, with a turn of tape on it, so that it could not get lost in a drawer." },
-    { t: 'p', text: "At five o’clock they loaded out. Garland turned up the radio on his tailgate. Indiana was kicking off at Western Kentucky, and almost at once the man on the radio began to shout: Tandon Doss had taken the opening kick and gone eighty-seven yards with it, and nobody had laid a hand on him." },
+    { t: 'p', text: "At five o’clock they loaded out. Garland turned up the radio on his tailgate. Indiana was kicking off at Western Kentucky, and almost at once the man on the radio began to shout: Tandon Doss had taken the opening kick and run it back eighty-seven yards, nearly to the end zone." },
     { t: 'p', text: "“Huh,” said Garland." },
     { t: 'p', text: "“Called it,” said Chuy. “Beto. I said Doss. This morning I said Doss.”" },
     { t: 'p', text: "Nobody waited for the first down. The trucks went off down the new street past the stakes, one after the other, with the game going in both of them." },
@@ -120,7 +120,7 @@ PART('sixteen_penny', {
         fx: { flag: { s6e4NailTold: true }, log: "Sat Sep 18. Caroline called from Kappa Rho. I told her about Walt's nail." },
         blocks: [
           { t: 'p', text: "He told her about the nail. He had to begin in August to do it, with the slab and the date in it and the crooked number, and Walt taking the nail back. Then the ashtray, and the tape, and *8-21* in pencil. He told it in order, and plainly, as she liked things told." },
-          { t: 'p', text: "She was quiet for a while. It was not her pencil sort of quiet. It was the other sort." },
+          { t: 'p', text: "She was quiet for a while. It was not the quiet of the pencil. It was the other kind." },
           { t: 'p', text: "“He gave you the date back,” she said." },
           { t: 'p', text: "“Yeah.”" },
           { t: 'p', text: "She did not do anything else with it. She let it lie where he had put it. Then she said that she had a column to file by Wednesday and nothing to put in it, and asked him whether anybody on the roof had said anything worth having." },

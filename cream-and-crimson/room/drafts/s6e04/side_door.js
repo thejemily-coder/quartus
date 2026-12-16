@@ -43,7 +43,7 @@ PART('side_door', {
           { t: 'p', text: "“I’m pretty sure she’s not the one in danger of getting hurt here,” he said. “But regardless. That’s the last thing I’d ever want.”" },
           { t: 'p', text: "It came out level. He heard it as he said it. It was the first true thing about Caroline that he had said out loud to anybody on this street." },
           { t: 'p', text: "Kasia looked at him for a long time. A car went by on Jordan with its windows down and a song coming out of it, and she looked at him through the whole of that." },
-          { t: 'p', text: "“Huh,” she said. “You actually think that.”" },
+          { t: 'p', text: "“Right,” she said. “You actually think that.”" },
           { t: 'p', text: "“I do.”" },
           { t: 'p', text: "“That’s worse.” She said it without any heat. “I believe you.”" }
         ] },
@@ -99,9 +99,9 @@ PART('side_door', {
     { t: 'p', text: "She went in after her. The door shut. He heard the latch catch, and after a moment, a long way inside, the vacuum cleaner started up again." },
     { t: 'set', fx: { setStat: { 'kasia.guard': 6 }, flag: { s6KasiaKept: true } } },
     { t: 'p', text: "He went down the steps and down the drive to the sidewalk with his hands empty." },
-    { t: 'p', text: "He was not going to tell Caroline. He knew it before he got to the hedge. He made himself look at why, because it was the first thing he had decided to keep from her since the gate." },
+    { t: 'p', text: "He was not going to tell Caroline. He knew it before he got to the hedge. He made himself look at why, because, women’s names aside, it was the first thing he had decided to keep from her since the gate." },
     { t: 'p', text: "Part of it was relief, and he had not had any since August. For seven weeks there had been two people in this, and every true word of it had been said in a car, or a closet, or on a telephone after midnight. Now a third person had stood on a porch in daylight and read him the whole list. She had had it for a month and a half. Nothing had fallen down." },
-    { t: 'p', text: "The rest of it was that it was an opening. Kasia lived in Caroline’s house and ate at Caroline’s table. If Kasia could know and the roof stayed on, then the roof was stronger than Caroline thought it was. But if he told her, she would count. She would start with Kasia and go on to whoever sat next to Kasia, and she would be careful by supper. He had had her back from angry for four days." },
+    { t: 'p', text: "The rest of it was that it was an opening. Kasia lived in Caroline’s house and ate at Caroline’s table. For the first time one person in Caroline’s circle knew, and had said so to his face, and he had not had to lie to her. It might lead somewhere. It might be the first door in the whole thing that opened from the other side. And if he told Caroline, she would count. She would start with Kasia and go on to whoever sat next to Kasia, and she would be careful by supper. He had had her back from angry for four days." },
     { t: 'p', text: "He would rather ask her a different question. He had most of it by the time he reached his own front steps." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "delivered. side door.", time: 'Thu 2:44 PM' },

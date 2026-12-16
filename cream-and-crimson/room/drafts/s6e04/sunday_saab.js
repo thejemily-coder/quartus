@@ -24,7 +24,7 @@ PART('sunday_saab', {
     ] },
     { t: 'p', text: "“Watch check.”" },
     { t: 'p', text: "“On.”" },
-    { t: 'p', text: "It was. He had wound it at five, early, at the kitchen sink in Carmel, where he had also wound it the night before. He had not known where ten o’clock would find him tonight." },
+    { t: 'p', text: "It was. He had wound it at five, early, at the kitchen sink in Carmel, where he had also wound it the night before." },
     { t: 'p', text: "There was a screen door in Clarksville, and a child’s voice behind it laying down terms. Tack let it finish." },
     { t: 'p', text: "“Kaylee lost a tooth Thursday. Bottom front. She’s chargin’ a quarter to look at the hole. I been in twice.” He said it the way he reported anything, as a condition of the ground. “What’d you do with your weekend.”" },
     { t: 'choice', id: 's6e04m4_tack', style: 'dialogue', prompt: "Tack, from Clarksville. He asked what you did with your weekend, and he will wait for all of it.", options: [
@@ -39,7 +39,7 @@ PART('sunday_saab', {
       { tag: 'The birthday', text: "“My sister turned seventeen. She said ‘ok.’”",
         fx: { flag: { s6e4Tack: 'birthday' }, log: "Sun Sep 19. Tack called on the drive down. I told him about Nora's birthday, and then about the nail." },
         blocks: [
-          { t: 'p', text: "“My sister turned seventeen today. I gave her a present. She looked at it and said ‘ok.’ I said, that’s it, ok? She said, ‘that’s *my* ok.’”" },
+          { t: 'p', text: "“My sister turned seventeen today. I gave her a present. She looked at it and said ‘ok.’ I said, is that mine or yours. She said, ‘that’s *my* ok.’”" },
           { t: 'p', text: "“That’s a high mark,” Tack said. “I’ve had lower from generals.”" },
           { t: 'p', text: "Then he did not say anything. The screen door banged in Tennessee. A man who has sat out a great many silences can tell when one has something else in it, and Tack waited for the something else as he would have waited for a kettle." },
           { t: 'p', text: "“And Walt gave me a nail,” Wes said. “Yesterday. The one I wrote the date in the slab with, in August. He’d kept it in the truck. He put tape on it and wrote the date on the tape.”" },
@@ -70,7 +70,7 @@ PART('sunday_saab', {
     { t: 'p', text: "“Nora’s. Seventeen.”" },
     { t: 'p', text: "“Then I shall not refuse it.”" },
     { t: 'p', text: "He opened the foil on the armrest between them. The cake had gone a little flat on the drive, and the icing had taken the print of the foil. They ate it with the one fork, out of the wrapping, handing the fork across. She took the corner with the most icing on it and did not pretend that she had not. The engine ran. Somewhere in the house above them a toilet flushed, and a door shut, and nobody came to a window." },
-    { t: 'p', text: "She had not said a word about Friday. He had not expected her to say one tonight. He had thought it might be a week." },
+    { t: 'p', text: "She had not said a word about Friday on the telephone last night. He had thought it might be a week." },
     { t: 'p', text: "She put the fork down on the foil. She looked straight ahead, at the windscreen and the back of the house beyond it." },
     { t: 'p', text: "“I shouted at you on a porch,” she said. “I have not raised my voice since I was eleven. I do not propose to discuss it. I am telling you it is spent.”" },
     { t: 'p', text: "It was her ordinary voice. There was nothing held down under it. He had listened for that for ten days, as a man listens to an engine after a noise, and it was not there." },
@@ -81,14 +81,19 @@ PART('sunday_saab', {
     { t: 'p', text: "“That is yours to decide,” she said." },
     { t: 'set', fx: { flag: { s6FightLine: true, s6ShowStopped: true } } },
     { t: 'p', text: "Then she kissed him." },
-    { t: 'p', text: "She was not careful about it. She came across the armrest and the cake, and her hand landed flat on his breastbone, with the weight of her arm behind it. He put his hand into her hair. The fork went off the foil into the footwell, and neither of them looked for it. She tasted of his mother’s icing. All last week there had been teeth in it, and a grievance. Tonight there was only her mouth, open and warm, and in no hurry to be anywhere else. Her hand closed in his shirt. Under her knuckles, through the pocket, there was a sixteen-penny nail, and she did not ask what it was." },
+    { t: 'p', text: "She was not careful about it. She came across the armrest and the cake, and her hand landed flat on his breastbone, with the weight of her arm behind it. He put his hand into her hair. The fork went off the foil into the footwell, and neither of them looked for it. She tasted of his mother’s icing. All last week there had been teeth in it, and a grievance. Tonight there was only her mouth, open and warm, and in no hurry to be anywhere else. Her hand closed in his shirt. Under her knuckles, through the pocket, there was a sixteen-penny nail." },
+    { t: 'if', cond: "f.s6e4NailTold === true", then: [
+      { t: 'p', text: "She knew what it was. She had had the whole of it on the telephone last night, the slab and the tape and the date. She let it lie." }
+    ], else: [
+      { t: 'p', text: "She did not ask what it was." }
+    ] },
     { t: 'p', text: "It went on a long time. A car went by the mouth of the alley, and its lights crossed the roof lining and were gone, and she did not stop for it." },
     { t: 'p', text: "When it ended she did not go back to her own side. She stayed where she was, with her shoulder against his and her head a little down, and breathed. He kept his hand where it was, in her hair. It was the first time in ten days that he had touched her and had not been made to pay for it." },
     { t: 'p', text: "After a while she took hold of his left wrist and turned it to the light from the dash. The Hamilton said ten past ten. She looked at the second hand until she was sure of it." },
     { t: 'p', text: "“You wound it.”" },
     { t: 'p', text: "“Kitchen sink. Carmel.”" },
     { t: 'p', text: "“Mm.”" },
-    { t: 'p', text: "She gave him his wrist back. She folded the foil over what was left of the cake, in thirds, and put it on the dash, and sat with him another half hour in the dark behind his own house. They talked about a school board, and about a boy of twelve who kept a count on a refrigerator. Once she stopped in the middle of a sentence and looked at his mouth, and then she finished the sentence." },
+    { t: 'p', text: "She gave him his wrist back. She folded the foil over what was left of the cake, in thirds, and put it on the dash, and sat with him another half hour in the dark behind his own house. They talked about a school board, and about the Fed. Once she stopped in the middle of a sentence and looked at his mouth, and then she finished the sentence." },
     { t: 'p', text: "At twenty to eleven she put the car in gear and rolled it down to the mouth of the alley, and stopped there, forty yards short of the back door. She stated no reason, and there was no rule in it. It was only where she stopped." },
     { t: 'p', text: "He got out. He stood on the gravel until the Saab had turned up Jordan with its dust on. Then he walked back up the alley to the house, with icing on his thumb and the nail in his pocket. He did not look to see who was at the windows. Nothing he had done tonight had been done for a window." }
   ],
