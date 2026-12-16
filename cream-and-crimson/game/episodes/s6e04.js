@@ -5090,6 +5090,18 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "She shifted the envelope higher against her chest."
+    },
+    {
+     "t": "p",
+     "text": "“If you hurt her, I will end you. Not a figure of speech.”"
+    },
+    {
+     "t": "p",
+     "text": "She said it in the voice she had used for the rest of the list. It was one more item, and it was at the bottom because it was the total."
+    },
+    {
+     "t": "p",
      "text": "She had not asked him anything. He noticed that. She had said the thing, the way she had always said the thing, and now she stood behind it and waited to see what he was going to do."
     },
     {
@@ -5304,15 +5316,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“So,” Kasia said. She put the hand back."
-    },
-    {
-     "t": "p",
-     "text": "“If you hurt her, I will end you. Not a figure of speech.”"
-    },
-    {
-     "t": "p",
-     "text": "She said it in the voice she had used for the rest of the list. It was one more item, and it was at the bottom because it was the total."
+     "text": "“So,” Kasia said. She put the hand back. “What I said stands. All of it.”"
     },
     {
      "t": "p",
