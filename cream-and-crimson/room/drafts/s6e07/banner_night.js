@@ -20,7 +20,7 @@ PART('banner_night', {
   blocks: [
     { t: 'p', text: "He slept. He woke at ten to nine on his back with one arm over his eyes, and for a few seconds he did not know what day it was, only that something had gone right in it. Then he knew which thing." },
     { t: 'p', text: "The phone was on the sill by the Hamilton. The first thing on it was the album." },
-    { t: 'p', text: "Fourteen photographs. A banner going up into the dark of an arena, small and gold and very far away, with a spotlight on it. A hat, red, with a black logo on the front, on a man in his fifties who was crying a little and did not care who saw it. Two brothers in matching red sweaters with their arms around each other’s necks, one of them Reid and one of them older, heavier in the face, with the same jaw. A hot dog, held up to the lens like a trophy. The caption ran under all of it, as it had at nine o’clock the night before, with her name in the middle." },
+    { t: 'p', text: "Fourteen photographs. A banner going up into the dark of an arena, small and bright and very far away, with a spotlight on it. A hat, red, with a black logo on the front, on a man in his fifties who was crying a little and did not care who saw it. Two brothers in matching red sweaters with their arms around each other’s necks, one of them Reid and one of them a man Wes had never met. A hot dog, held up to the lens like a trophy. The caption ran under all of it, as it had at nine o’clock the night before, with her name in the middle." },
     { t: 'p', text: "*missing Caroline Whitlock, at home in Bloomington, working.*" },
     { t: 'p', text: "It was true, as far as it went. She was at home in Bloomington. Today she would work. Underneath, thirty-one people had already liked it, most of them Zetas and most of them before midnight, while she had been on a state road with her shoes off." },
     { t: 'choice', id: 's6e07m3_photos', style: 'action', prompt: "Fourteen photographs of a banner, and her name in the caption.", options: [
@@ -96,7 +96,7 @@ PART('banner_night', {
     { t: 'p', text: "“Should be.” A page turned in Carmel. “How’s the accounting?”" },
     { t: 'p', text: "“Fine,” Wes said." },
     { t: 'p', text: "“Hm.”" },
-    { t: 'p', text: "He heard himself say it. It was the same word as last Sunday and every Sunday since August. Twenty hours ago, in a car on a dark state road, he had said the true thing out loud, to her, and she had heard all of it. Into the telephone to Carmel he said *Fine*, and his father said *Hm*, and his mother came back on and told him she loved him and to do it again tonight, and he said he would try." },
+    { t: 'p', text: "He heard himself say it. It was the same word as last Sunday and every Sunday since August. Fifteen hours ago, in a car on a dark state road, he had said the true thing out loud, to her, and she had heard all of it. Into the telephone to Carmel he said *Fine*, and his father said *Hm*, and his mother came back on and told him she loved him and to get some sleep tonight, and he said he would try." },
     { t: 'card', kind: 'time', text: "4:00 PM · the back steps" },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Tack', items: [
       { from: 'Tack', text: "Tack · incoming call", time: 'Sun 4:00 PM' }
@@ -154,7 +154,7 @@ PART('banner_night', {
         fx: { flag: { s6ReidMood: 'paper' }, log: "Sun Oct 10, the porch. Reid asked why Caroline was in a good mood while he was away. I said she filed something she liked." },
         blocks: [
           { t: 'p', text: "“She filed something she liked,” Wes said." },
-          { t: 'p', text: "He did not know yet that it was true. It would be true by six. He had been told on Saturday, in a car, that she owed the desk a preview by Sunday evening and that she intended to make the working weekend true on the second day." },
+          { t: 'p', text: "He did not know yet that it was true. It had been true since seven minutes past six. He had been told on Saturday, in a car, that she owed the desk a preview by Sunday evening and that she intended to make the working weekend true on the second day." },
           { t: 'p', text: "“It’s always the paper,” Reid said, comfortably. “I’m dating a newspaper. I knew that going in.”" }
         ] },
       { tag: 'Turn it', text: "“You should bring back better presents.”",
@@ -162,7 +162,7 @@ PART('banner_night', {
         blocks: [
           { t: 'p', text: "“You should bring back better presents,” Wes said." },
           { t: 'p', text: "Reid reached into the pocket of his jacket, which was over the back of the porch couch, and came out with a puck. It was black and new and had the logo on one face and a gold sticker on the other. He put it in Wes’s hand and closed Wes’s fingers over it." },
-          { t: 'p', text: "“For you,” he said. “She got the program. I said I’d bring you one and I brought you one. I’m a man of my word, Brother K.”" },
+          { t: 'p', text: "“For you,” he said. “Nobody asked. I was standing in a hockey arena and I thought, Brother K. gets a puck. A man leaves town, he comes back with a puck. Caroline got the program.”" },
           { t: 'p', text: "The puck was heavier than it looked, and cold from the car. Wes held it." }
         ] },
       { tag: 'Shrug', text: "Shrug.",

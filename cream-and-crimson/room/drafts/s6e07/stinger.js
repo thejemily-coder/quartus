@@ -19,7 +19,7 @@ PART('stinger', {
     { t: 'p', text: "And beside the duffel, belted in, the lap belt cinched and the shoulder strap run carefully across, as a man belts in somebody small: a quart jar. There was a square of red gingham under its ring and a strip of masking tape across the lid, lettered in carpenter’s pencil." },
     { t: 'p', text: "***MRS. KINCAID.***" },
     { t: 'p', text: "The signs came up white out of the dark. ***NASHVILLE.*** Then the city, and the lanes multiplying, and then the split. ***65 NORTH. LOUISVILLE.***" },
-    { t: 'p', text: "He took it without signaling early. He was not in a hurry. He had all night, and most of Friday, and a jar that was not going to spill. Past the split the road went dark again and the trucks thinned out. The radio was down low on an AM station from somewhere, a man reading the weather for counties the truck would be out of by morning." },
+    { t: 'p', text: "He took it without signaling early. He was not in a hurry. He had all night, and the better part of Friday, and a jar that was not going to spill. Past the split the road went dark again and the trucks thinned out. The radio was down low on an AM station from somewhere, a man reading the weather for counties the truck would be out of by morning." },
     { t: 'set', fx: { flag: { s6TackRolling: true } } },
     { t: 'card', kind: 'act', text: "END OF EPISODE SEVEN." },
     { t: 'card', kind: 'act', text: "Next: “Homecoming.”" },

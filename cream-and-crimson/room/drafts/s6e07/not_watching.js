@@ -13,7 +13,7 @@ PART('not_watching', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "On the big set it was a bright afternoon in Columbus, in a stadium the color of a fire engine. Everybody in it wore red, and they were all having a very nice time." },
+    { t: 'p', text: "On the big set it was an afternoon in Columbus, in a stadium the color of a fire engine. Everybody in it wore red, and they were all having a very nice time." },
     { t: 'p', text: "It was the fourth quarter. Indiana had been thirty-one down before it scored at all, and it was going to end thirty-eight to ten. The room had quit groaning somewhere in the second quarter. By now it was talking over the announcers, about lunch, and about Homecoming, and about whose turn it was to go and get more ice." },
     { t: 'p', text: "“Last week we got second place,” Sully said from the recliner. He had a bowl of pretzels balanced on his chest and he did not raise his head to say it. “This week we got a participation ribbon. They’ll mail it.”" },
     { t: 'p', text: "Lincoln Zhou sat on the arm of the couch in his pledge pin with the scorecard on his knee. He ruled one fresh every Saturday. There were eleven columns on it, and he had stopped filling them in." },
@@ -50,7 +50,7 @@ PART('not_watching', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'CORRECTIONS DESK', text: "Is there anyone we know within a mile of it.", time: 'Sat 2:51 PM' },
       { from: 'wes', text: "No.", time: 'Sat 2:51 PM' },
-      { from: 'CORRECTIONS DESK', text: "Then I'll wear something I can dance in.", time: 'Sat 2:52 PM' }
+      { from: 'CORRECTIONS DESK', text: "Then I shall wear something I can dance in.", time: 'Sat 2:52 PM' }
     ] },
     { t: 'if', cond: "f.s6DanceAsk === 'hers'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [

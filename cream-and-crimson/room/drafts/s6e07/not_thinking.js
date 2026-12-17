@@ -97,14 +97,14 @@ PART('not_thinking', {
     { t: 'p', text: "“Wes,” she said." },
     { t: 'p', text: "She did not say Lambda. She had called him Lambda since a fountain in April, across a table and down a telephone and under him too. He could not remember her using the other name in a bed. It was not loud. It came out as if she had not picked it." },
     { t: 'p', text: "She came with her forehead against his jaw and her whole body pulled tight under his, clenching around his cock in long hard waves, and she held on to the back of his head through all of it. He followed her a few strokes later, pushed deep in her and held there, with his mouth against her hair." },
-    { t: 'p', text: "Afterward she did not get up. She did not give the lap times, and she did not send him looking for his socks. She unhooked her heels and let her legs down and kept her arms where they were. When he made to take his weight off her she said, “Not yet,” and he stayed." },
+    { t: 'p', text: "Afterward she did not get up. She did not give the lap times, and she did not send him looking for his socks. She unhooked her heels and let her legs down and kept her arms where they were. When he made to take his weight off her she said, “Stay,” and he stayed." },
     { t: 'if', cond: "(s['piper.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
     { t: 'if', cond: "(s['piper.closer'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'piper.closer': 1 } } } ] },
     { t: 'set', fx: { setStat: { 'piper.nights': 14 }, flag: { s6PiperFourteen: true } } },
     { t: 'card', kind: 'time', text: "2:20 AM" },
     { t: 'p', text: "She had her head on his shoulder and one leg over his. The inch of open window let the cold in across both of them, and neither of them got up to shut it." },
     { t: 'if', cond: "f.s6WhyOthers === 'ugly'", then: [
-      { t: 'p', text: "On Saturday, in a car, he had said a true thing about what this had stopped doing. He could still hear the sentence. *I lie there and it’s you.* Tonight he had lain here and it had been Piper, from the fire escape on. He had been in the room the whole time. He did not see how that was better news for anybody. He did not know what to do with it, and he did not try to make a case out of it. He lay there and let it be so." }
+      { t: 'p', text: "On Saturday, in a car, he had said a true thing about what this had stopped doing. He could still hear the sentence. *I lie there after, and it’s you.* Tonight he had lain here and it had been Piper, from the fire escape on. He had been in the room the whole time. He did not see how that was better news for anybody. He did not know what to do with it, and he did not try to make a case out of it. He lay there and let it be so." }
     ], else: [
       { t: 'p', text: "On Saturday, in a car, he had said a true thing about what this had stopped doing. Tonight had not gone as the others had gone. He had been in the room the whole time, from the fire escape on. He did not know what to do with that, and he did not try to make a case out of it. He lay there and let it be so." }
     ] },
@@ -140,7 +140,7 @@ PART('not_thinking', {
     { t: 'p', text: "Hannah got a sentence the morning after. That had been the habit since August, and he did not skip it, whoever it had been." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'wes', text: "speedway. last night. her call.", time: 'Thu 8:20 AM' },
-      { from: 'hannah', text: "noted. ur having a week carmel.", time: 'Thu 8:26 AM' },
+      { from: 'hannah', text: "noted. ur having a week.", time: 'Thu 8:26 AM' },
       { from: 'hannah', text: "told u in august. more than sundays by october. its the 14th.", time: 'Thu 8:27 AM' },
       { from: 'hannah', text: "yes i know i said this already. im allowed. i was right twice.", time: 'Thu 8:27 AM' }
     ] },

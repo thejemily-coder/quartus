@@ -30,11 +30,11 @@ PART('let_them', {
     { t: 'p', text: "She squared the map to the corner of the desk, face down, as she had left it in September. She hummed four bars of a record that had been out for exactly one day. Then she put the pencil back through the knot of her hair and pulled the seminar reading across in front of her. The seminar was at nine." },
     { t: 'set', fx: { flag: { s6ImmyCutaway: true } } },
     { t: 'card', kind: 'time', text: "8:10 AM · Phi Lambda Nu, the kitchen" },
-    { t: 'p', text: "He had slept four hours and most of it had counted. The kitchen smelled of eggs and the industrial coffee Teo bought by the drum. On the eight hooks over the sink the LINCOLN mug hung fourth from the left, where Naveen had photographed it in 1977. The table had been waiting for him. He could tell by how it went quiet." },
+    { t: 'p', text: "He had slept four hours and most of it had counted. The kitchen smelled of eggs and the industrial coffee Teo bought by the drum. On the eight hooks over the sink the LINCOLN mug hung fourth from the left, where Naveen had photographed it in a filter that made it look like 1977. The table had been waiting for him. He could tell by how it went quiet." },
     { t: 'p', text: "“Professor left at three-oh-five,” Dell said. “I put it on the board.”" },
-    { t: 'p', text: "The whiteboard by the refrigerator was Teo’s, for the grocery order. Under ***EGGS (2 FLATS)*** and ***PAPER TOWELS (AGAIN)***, in Dell’s square scorekeeper capitals, it now said ***PROF. 3:05 AM***, and beside that, circled, a ***9***. Dell had given the national anthem a seven. Wes looked at the nine a while." },
-    { t: 'p', text: "“Why not a ten?”" },
-    { t: 'p', text: "“She said you lost,” Dell said. “I took a point off for the loss.”" },
+    { t: 'p', text: "The whiteboard by the refrigerator was Teo’s, for the grocery order. Under ***EGGS (2 FLATS)*** and ***PAPER TOWELS (AGAIN)***, in Dell’s square scorekeeper capitals, it now said ***PROF. 3:05 AM***, and beside that, circled, ***W (HER)***. Dell had given the national anthem a seven. Wes looked at the circle a while." },
+    { t: 'p', text: "“Her?”" },
+    { t: 'p', text: "“She said you lost,” Dell said. “It’s a scoreboard. I wrote it down right.”" },
     { t: 'p', text: "Gabe Ostrowski had his spoon up like a man about to make a distinction. “Speedway on a Saturday. The Professor on a Tuesday. That’s not a social life, that’s a rotation. What does that make, on the year? Thirty?”" },
     { t: 'p', text: "“On the *year*,” somebody at the far end said, appalled, and somebody else said, “Thirty’s since August,” and the table liked that better and kept it." },
     { t: 'p', text: "Teo did not look up from the eggs he was serving. “I put a line in the grocery order,” he said. “*Guests, Kincaid.* It’s the fastest-growing line in the budget. I had to take it out of paper towels.”" },
@@ -69,7 +69,7 @@ PART('let_them', {
         ] }
     ] },
     { t: 'if', cond: "(s['wes.rep'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'wes.rep': 1 } } } ] },
-    { t: 'p', text: "They had Tuesday right. That was the strange part. They had the Saturday before it wrong, and nobody would ever correct it, and the number they had hung on him was wrong by a distance he did not bother to measure. Tuesday they had right in every particular they could see from the TV room, and it was nothing like what they thought. On Saturday, in a car, he had said what the others were for, and that it had stopped working. Tuesday had not been one of those. Tuesday had been a woman who beat him in front of his whole house and then decided the rest of it herself. By tonight it would be a number on the row, in the same column as everything else. He let them. He sat at the table and watched the story go on working without him." },
+    { t: 'p', text: "They had Tuesday right. That was the strange part. They had the Saturday before last wrong, and nobody would ever correct it, and the number they had hung on him was wrong by a distance he did not bother to measure. Tuesday they had right in every particular they could see from the TV room, and it was nothing like what they thought. Tuesday had been a woman who beat him in front of his whole house and then decided the rest of it herself. By tonight it would be a number on the row, in the same column as everything else. He let them. He sat at the table and watched the story go on working without him." },
     { t: 'card', kind: 'time', text: "8:40 AM · the front steps" },
     { t: 'p', text: "There was one person who got a sentence from him the morning after, plainly put. This morning the sentence had something in it." },
     { t: 'choice', id: 's6e07m12_hannah', style: 'phone', app: 'sms', thread: 'hannah', time: 'Wed 8:40 AM', prompt: "Hannah gets a sentence the morning after. Last night was the river.", options: [
@@ -91,7 +91,7 @@ PART('let_them', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
             { from: 'hannah', text: "countersigned.", time: 'Wed 8:42 AM' },
             { from: 'hannah', text: "short. ur in a good mood. u only do short when ur in a good mood.", time: 'Wed 8:42 AM' },
-            { from: 'hannah', text: "carmel. who put it there. dont answer.", time: 'Wed 8:43 AM' }
+            { from: 'hannah', text: "i dont need the long one. dont answer.", time: 'Wed 8:43 AM' }
           ] },
           { t: 'p', text: "He did not answer. He had sent her six words and she had read the seventh, the one he had not typed. She had been doing it since they were sixteen." }
         ] }
