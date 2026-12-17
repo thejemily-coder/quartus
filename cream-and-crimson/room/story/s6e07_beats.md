@@ -808,3 +808,14 @@ After E7 she stands at **rung 5** (hands, both, to completion) and has SAID she 
 ## REVISION NOTES (user answers to the beat-sheet questions; OVERRIDE the sheet above)
 
 *(none yet)*
+
+## REVISION NOTES (user answers to the sheet's questions; DECISIONS S6E07-10 to -17; THESE OVERRIDE THE SHEET)
+
+- **REV-1 (Q1, the_floor):** they kiss on the floor, the first time anywhere anyone could see them (nobody there knows them). HE kisses her the FIRST time and she lets him; they kiss SEVERAL more times through the evening, some of them started by her. (Replaces "once, hers".)
+- **REV-2 (Q2, the_overlook):** Caroline's spoken fear = that this is COSTING WES MORE THAN HE SAYS.
+- **REV-3 (Q3, the_overlook):** Wes's why-the-others = they are for the nights she is with Reid, so he is not alone knowing where she is; and it has stopped working. It answers her fear directly.
+- **REV-4 (Q4, news_or_theater, let_them, cutaways, Hannah):** SUPERSEDES S6E07-3. Immy's Tuesday is ALL AT LAMBDA NU (she comes by; no Fourth Street door). Brothers who are sophomores and older REMEMBER HER from their formal. It is a good, fun night (the miners argument and the capsule stay) and they DO have sex in his room: she is different, not consolation, FUN. Write it FULL and FUNNY, on her terms. This squares with Saturday's truth: Immy was never a Reid-night consolation; let the page feel that difference without a speech. The house's assumption about her leaving late is RIGHT (not "wrongly"); attaboys stay in general, exaggerated numbers. Her Wed 6 AM map cutaway and Hannah's Thursday report follow the truth. "No sex" anywhere in the sheet for Immy is VOID.
+- **REV-5 (Q5):** Kasia does NOT mention the other sorority's porch (Oct 1) to Caroline.
+- **REV-6 (Q6, what_it_is):** Kasia STARTS to bring up Reid; Caroline declines. Kasia says only that she has an opinion Caroline is going to hear eventually, tonight, in a few weeks, or in a few months, and lets it go for now.
+- **REV-7 (Q7, the_row / only_his_part):** as assumed: a late walk up the row Thursday, Kasia deliberately walking Bernie ahead; Caroline tells him Kasia knows and thanks him for telling Kasia only his part.
+- **REV-8 (Q8, heat ladder):** OPTION A adopted (DECISIONS S6E07-17). Correction to the §17 table: Piper's ending is Sun Nov 7 (E12, with the hickey found), not E14; E14 stays TALK ONLY. In E7 nothing beyond rung 5.
