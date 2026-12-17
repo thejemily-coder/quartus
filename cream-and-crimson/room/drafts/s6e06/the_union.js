@@ -60,7 +60,6 @@ PART('the_union', {
     { t: 'p', text: "She put her pencil down. She laid it along the top of the legal pad, parallel to the edge, and took her fingers off it. She smiled. It was a small smile and a correct one, and it came at the right place. It came perhaps half a second after everyone else’s." },
     { t: 'p', text: "“It is a good story, Reid,” she said. “You tell it well.”" },
     { t: 'p', text: "She picked up the second half of her sandwich. She held it. Then she set it down on the plate again, and put one finger on the corner of the legal pad and moved it a quarter of an inch, so that it was square to the table. It had been square already." },
-    { t: 'p', text: "That was all of it. A man at the next table could have watched her for the whole six minutes and seen a girl listening to her boyfriend tell a funny story. Wes had watched her for a year. She was sitting perfectly still, and he knew that she did so when something had hit her." },
     { t: 'choice', id: 's6e06c8_retold', style: 'action', prompt: "Reid is still grinning down the table at you. The story has another lap in it if nobody stops it. She is one seat up and across, with her hands flat.", options: [
       { tag: 'Cut in', text: "“It gets better every time you tell it, and I was there.”",
         fx: { flag: { s6UnionRetold: 'cut' }, log: "Wed Oct 6, the Union. Reid told the story of the premiere night to the table, with Caroline beside him. I cut in, lightly, and ended it sooner." },
@@ -81,7 +80,7 @@ PART('the_union', {
         blocks: [
           { t: 'p', text: "He grinned. He did it once. The table wanted it, and a man who sat there stone-faced would have been asked what was wrong with him, with her sitting right there to hear the answer." },
           { t: 'p', text: "It fit like a jacket borrowed from a bigger man. He had worn it at this table two weeks ago and it had sat wrong then. It sat worse now. Pauly shook his head at the ceiling. Reid said, “Look at him. He’s *modest*,” and was thrilled about it." },
-          { t: 'p', text: "Caroline saw him do it. She had lifted her eyes from the legal pad at exactly the wrong second, or the right one, and she saw the grin go on and saw what it cost to keep it there. He saw her see. Then she looked down, and Dez asked whether the cooler was going to Chicago." }
+          { t: 'p', text: "Caroline saw him do it. She had lifted her eyes from the legal pad at exactly the wrong second, and she saw the grin go on and saw what it cost to keep it there. He saw her see. Then she looked down, and Dez asked whether the cooler was going to Chicago." }
         ] }
     ] },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
@@ -96,7 +95,7 @@ PART('the_union', {
     { t: 'p', text: "It was the same word that she had come in with, and this time it had some weight on it. He could not tell what the weight was. She went out between the tables with the pad against her chest, past the piano that nobody was playing, and through the doors." },
     { t: 'p', text: "Reid watched her all the way. He looked plainly and openly fond. Then he turned around." },
     { t: 'p', text: "“She liked you being here, Brother K.” He said it quietly, for once, across the wreck of the trays. “She won’t say it. But she did. It’s easier for her when there’s somebody at the table she can talk to.”" },
-    { t: 'p', text: "Wes said something. It was the right length, and Reid nodded at it and went back to his fries. Afterward he could not have repeated a word of it. There were two men at the table who thought about her, and one of them had just made her a present of a story. He himself had been the story. He could not tell which of them had come in second." },
+    { t: 'p', text: "Wes said something. It was the right length, and Reid nodded at it and went back to his fries. Afterward he could not have repeated a word of it. He himself had been the story. He could not tell which of them had come in second." },
     { t: 'card', kind: 'time', text: "1:12 PM" },
     { t: 'p', text: "The steps outside were in full sun, and people were going by in both directions with backpacks. He stood against the stone rail with the phone in his hand. There was nothing from her. He had not expected anything. She would be in the basement by now with a pencil behind her ear, and four hours." },
     { t: 'p', text: "He opened the thread. The last thing in it was Sunday night, and a headline." },

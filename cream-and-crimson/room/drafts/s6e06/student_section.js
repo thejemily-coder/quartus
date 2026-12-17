@@ -30,28 +30,28 @@ PART('student_section', {
     { t: 'card', kind: 'time', text: "Third quarter" },
     { t: 'p', text: "In the third quarter the phone went against his leg. It was his mother’s number, but it was not his mother." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
-      { from: 'mom', text: "Michigan QB = illegal? —T.", time: 'Sat 5:02 PM' }
+      { from: 'mom', text: "Michigan QB = illegal? —T.", time: 'Sat 5:42 PM' }
     ] },
-    { t: 'choice', id: 's6e06m1_teddy', style: 'phone', app: 'sms', thread: 'mom', time: 'Sat 5:03 PM', prompt: "Teddy, from your mother’s phone, with a ruling pending.", options: [
+    { t: 'choice', id: 's6e06m1_teddy', style: 'phone', app: 'sms', thread: 'mom', time: 'Sat 5:43 PM', prompt: "Teddy, from your mother’s phone, with a ruling pending.", options: [
       { tag: 'Legal', text: "*legal. i checked the whole time.*", sms: "legal. i checked the whole time.",
         fx: { flag: { s6e6Teddy: 'legal' }, log: "Sat Oct 2, the stadium. Teddy asked whether Michigan's quarterback was illegal. I said he was legal." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
-            { from: 'mom', text: "Noted. I will be doing my own research. —T.", time: 'Sat 5:05 PM' }
+            { from: 'mom', text: "Noted. I will be doing my own research. —T.", time: 'Sat 5:45 PM' }
           ] }
         ] },
       { tag: 'Should be', text: "*should be.*", sms: "should be.",
         fx: { flag: { s6e6Teddy: 'should' }, log: "Sat Oct 2, the stadium. Teddy asked whether Michigan's quarterback was illegal. I said he should be." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
-            { from: 'mom', text: "Should be is not a rule. I will be doing my own research. —T.", time: 'Sat 5:05 PM' }
+            { from: 'mom', text: "Should be is not a rule. I will be doing my own research. —T.", time: 'Sat 5:45 PM' }
           ] }
         ] },
       { tag: 'Ask Dad', text: "*ask dad.*", sms: "ask dad.",
         fx: { flag: { s6e6Teddy: 'dad' }, log: "Sat Oct 2, the stadium. Teddy asked whether Michigan's quarterback was illegal. I told him to ask Dad." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
-            { from: 'mom', text: "Dad is watching it. He said Hm. That is not a ruling. I will be doing my own research. —T.", time: 'Sat 5:06 PM' }
+            { from: 'mom', text: "Dad is watching it. He said Hm. That is not a ruling. I will be doing my own research. —T.", time: 'Sat 5:46 PM' }
           ] }
         ] }
     ] },
@@ -59,11 +59,11 @@ PART('student_section', {
     { t: 'p', text: "Chappell would not stop. Every time Michigan scored, Indiana went down the field and answered, and the answers got longer. The receivers were catching balls they had no business catching. The line was holding a little longer than it had held all year. The section, which had come in prepared to lose by twenty, found itself in the unfamiliar position of hoping, and it did not know what to do with its hands." },
     { t: 'p', text: "At the end of the third quarter Lincoln turned around on the bench below. He had the clipboard against his chest like a hymnal." },
     { t: 'p', text: "“He is going to set a record and lose,” he said to Wes. “I want it noted that I said so before it was true.”" },
-    { t: 'p', text: "“It’s noted.”" },
+    { t: 'p', text: "“It’s written down.”" },
     { t: 'p', text: "“I have noted it myself,” Lincoln said, “in the remarks. But I find that a thing is more true when a second person is holding it.” He turned back around. Owen leaned over to read what he had written and Lincoln tilted the clipboard toward him, which Wes had never once seen him do for anybody." },
     { t: 'card', kind: 'time', text: "Fourth quarter" },
     { t: 'p', text: "It went the way Lincoln said it would. It took the whole fourth quarter to get there." },
-    { t: 'p', text: "With a little over a minute left the score was thirty-five to thirty-five, and the section was on its feet with nothing left to give. Michigan had the ball. The kid dropped back and threw, which he had not seemed interested in doing all day, and the ball went down the sideline in front of the Michigan bench and came down in somebody’s hands, and suddenly they were close. The clock was running. Nobody in the student section was saying anything any more. It was all one sound, low, without words in it, the sound that comes up from a crowd when it can see what is about to happen and is not allowed to stop it." },
+    { t: 'p', text: "With a little over a minute left the score was thirty-five to thirty-five, and the section was on its feet with nothing left to give. Michigan had the ball. The kid dropped back and threw, which he had done well enough all day, and the ball went down the sideline in front of the Michigan bench and came down in somebody’s hands, and suddenly they were close. The clock was running. Nobody in the student section was saying anything anymore. It was all one sound, low, without words in it, the sound that comes up from a crowd when it can see what is about to happen and is not allowed to stop it." },
     { t: 'p', text: "Then the kid took the snap at the four and walked in. He did not run. There was nobody there. There were under twenty seconds on the clock, and then there was the extra point, and then there was the board: forty-two to thirty-five." },
     { t: 'p', text: "The section did the thing a home crowd does when it has been beaten by something it enjoyed watching. It did not boo. A few people clapped, honestly, the way you clap at the end of a fireworks show that was not yours. Most of them stood where they were with their arms crossed, looking at the field, as if it might reconsider. Somebody near the top shouted *Next year*, out of habit, and nobody took it up." },
     { t: 'p', text: "Sully stood up last, because of the knee. He folded the kettle corn bag over twice and tucked it under his arm, and looked at the board, and then at the visitors’ section in the far corner, which was blue and yellow and jumping." },
@@ -74,13 +74,13 @@ PART('student_section', {
     { t: 'p', text: "“Remarks,” Owen said." },
     { t: 'p', text: "“Remarks,” Lincoln agreed, and wrote it there." },
     { t: 'p', text: "Wes looked back once from the tunnel. Across the bowl the Greek blocks were emptying in the same slow way as theirs. Reid was standing with his arms around two people and talking, and he did not seem to be sorry about anything. The camel coat was not where it had been. He did not look for it any further." },
-    { t: 'card', kind: 'time', text: "6:40 PM · the lot north of the stadium" },
+    { t: 'card', kind: 'time', text: "7:10 PM · the lot north of the stadium" },
     { t: 'p', text: "They went out through the north lot with everybody else, slowly, in a crowd that was not angry and not much of anything. People were folding chairs. Somebody had a radio on a tailgate turned up to the postgame, where a man was saying that Indiana had nothing to hang its head about, in the tone of a man who had said it many times. Isaiah and Simone peeled off toward the bus stop, with Isaiah walking a half step slower than he could have and Simone matching it without looking. Monday was the recheck. Nobody mentioned it. Sully put his hand on Isaiah’s shoulder for one second as they split, and took it away, and that was everybody’s mention." },
     { t: 'p', text: "Wes had the phone out before they were through the gate." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-      { from: 'hannah', text: "how was the game. dont answer. i saw.", time: 'Sat 6:44 PM' }
+      { from: 'hannah', text: "how was the game. dont answer. i saw.", time: 'Sat 7:14 PM' }
     ] },
-    { t: 'choice', id: 's6e06m2_hannah', style: 'phone', app: 'sms', thread: 'hannah', time: 'Sat 6:45 PM', prompt: "She told you not to answer.", options: [
+    { t: 'choice', id: 's6e06m2_hannah', style: 'phone', app: 'sms', thread: 'hannah', time: 'Sat 7:15 PM', prompt: "She told you not to answer.", options: [
       { tag: 'Obey', text: "Don’t answer.", noSend: true,
         fx: { flag: { s6e6HannahGame: 'obey' }, log: "Sat Oct 2, after the game. Hannah texted how was the game, don't answer, I saw. I didn't answer." },
         blocks: [
@@ -90,45 +90,45 @@ PART('student_section', {
         fx: { flag: { s6e6HannahGame: 'answer' }, log: "Sat Oct 2, after the game. Hannah told me not to answer about the game. I answered anyway." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'hannah', text: "i said dont answer. you never could.", time: 'Sat 6:49 PM' }
+            { from: 'hannah', text: "i said dont answer. you never could.", time: 'Sat 7:19 PM' }
           ] },
           { t: 'p', text: "He laughed out loud in the middle of the lot, and a man in a Michigan hat looked at him as if he had been laughing at Indiana." }
         ] }
     ] },
     { t: 'p', text: "The next one came before he had the phone back in his pocket. It was from somewhere above him. Piper had spent the afternoon on the press level, at the end of the row where the student station put its people, spotting for the broadcast: the numbers, the names, who had made the tackle, a pair of binoculars and a laminated chart. He looked up at the press box without meaning to. It was all glass and he could not see in." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-      { from: 'Doug', text: "one sentence, lambda. the game.", time: 'Sat 6:52 PM' }
+      { from: 'Doug', text: "one sentence, lambda. the game.", time: 'Sat 7:22 PM' }
     ] },
-    { t: 'choice', id: 's6e06c1_gameline', style: 'phone', app: 'sms', thread: 'Doug', time: 'Sat 6:54 PM', prompt: "One sentence. She has been watching it from the glass all afternoon, and she wants yours.", options: [
+    { t: 'choice', id: 's6e06c1_gameline', style: 'phone', app: 'sms', thread: 'Doug', time: 'Sat 7:24 PM', prompt: "One sentence. She has been watching it from the glass all afternoon, and she wants yours.", options: [
       { tag: 'The arm', text: "*chappell threw for 480 and it bought us second.*", sms: "chappell threw for 480 and it bought us second.",
         fx: { flag: { s6GameLine: 'arm' }, log: "Sat Oct 2, after the game. Piper asked for the game in one sentence. I said Chappell threw for 480 and it bought us second." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-            { from: 'Doug', text: "accurate. depressing. the booth read the record out like a eulogy.", time: 'Sat 6:56 PM' }
+            { from: 'Doug', text: "accurate. depressing. the booth read the record out like a eulogy.", time: 'Sat 7:26 PM' }
           ] }
         ] },
       { tag: 'Him', text: "*we had the ball last twice and he had it last once.*", sms: "we had the ball last twice and he had it last once.",
         fx: { flag: { s6GameLine: 'him' }, log: "Sat Oct 2, after the game. Piper asked for the game in one sentence. I said we had the ball last twice and he had it last once." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-            { from: 'Doug', text: "that's a whole race in one line. you'd last a season in the booth.", time: 'Sat 6:56 PM' }
+            { from: 'Doug', text: "that's a whole race in one line. you'd last a season in the booth.", time: 'Sat 7:26 PM' }
           ] }
         ] },
       { tag: 'Honest', text: "*i watched a guy do that and was glad i got to see it.*", sms: "i watched a guy do that and was glad i got to see it.",
         fx: { flag: { s6GameLine: 'honest' }, log: "Sat Oct 2, after the game. Piper asked for the game in one sentence. I said I watched a guy do that and was glad I got to see it." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-            { from: 'Doug', text: "same. don't tell the booth. they think we're in mourning.", time: 'Sat 6:56 PM' }
+            { from: 'Doug', text: "same. don't tell the booth. they think we're in mourning.", time: 'Sat 7:26 PM' }
           ] }
         ] }
     ] },
     { t: 'p', text: "He was at the curb on Seventeenth Street, waiting for the light with two hundred other people, when the next one came." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-      { from: 'Doug', text: "copy. i'm coming by yours at 8:30. the front. don't make it a thing.", time: 'Sat 6:58 PM' }
+      { from: 'Doug', text: "copy. i'm coming by yours at 8:30. the front. don't make it a thing.", time: 'Sat 7:28 PM' }
     ] },
     { t: 'p', text: "The light changed. Everybody went. He stood there with the phone and let them go around him, a second longer than he needed to." },
     { t: 'p', text: "She had never once come in his front door. All through September she had come up the back stair of that house after dark, and gone down it before light, and she had liked it that way. She had said so in the car last night, on Eighth Street, in so many words: that he had never walked her in his front door, and that it was the right amount, and not to fix it. He had not fixed it." },
-    { t: 'p', text: "The front. She was changing one thing, on purpose, and telling him in advance which thing it was, the way somebody on the radio tells you the frequency before they change it. He read it again. *Don’t make it a thing.* He understood that it was already a thing, and that she knew it, and that she was asking him to let her carry it in by herself." },
+    { t: 'p', text: "The front. She was changing one thing, on purpose, and telling him in advance which thing it was, the way somebody on the radio tells you the frequency before they change it. He read it again. *Don’t make it a thing.*" },
     { t: 'p', text: "The light went red again. He crossed against it, with his hands in his pockets, toward the house." }
   ],
   next: 'under_caution'

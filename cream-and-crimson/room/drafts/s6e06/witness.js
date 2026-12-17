@@ -1,5 +1,5 @@
 // S6E06 witness — "Hostile Witness" — Group D. sc 11, target ~1,900 incl. CUTAWAY: CAROLINE (~230; [S]; exterior; audited as tier 1; Group A reviews).
-// Thu Oct 7, 2010: 9:30 AM Dani's text; 12:05 PM the Ballantine steps (the third Letter on the 3GS; he holds his note for tonight: the_lot plays it);
+// Thu Oct 7, 2010: 9:30 AM Dani's text; 11:20 AM the Ballantine steps (Facebook Groups, c7 + m9, moved here from added.js); 12:05 PM the Ballantine steps (the third Letter on the 3GS; he holds his note for tonight: the_lot plays it);
 //   3:00 PM mock-trial practice in a borrowed Ballantine classroom; ~4:15 PM the steps, a Diet Coke; 6:10 PM CUTAWAY: CAROLINE, the IDS basement.
 // m11 s6e06m11_sad (deny | concede | deflect) -> s6e6Sad. m12 s6e06m12_dry (shrug | inch) -> s6e6DaniPiper. dani.bond +1 (< 30).
 // DECISIONS S6E06-6: Dani does NOT learn the warning, the Saturday, or anything of Caroline. No option tells her. She is dry about Piper.
@@ -7,7 +7,7 @@
 //   So the sheet's "looked at me like a call letter she couldn't place" is replaced; Dani reuses her own "night voice" knowingly.
 //   Dani's "fine" is independent (she does not know Piper used it). "weather report" is Dani's own (S6E03 text), reused knowingly. No "Briscoe" (sheet NEVER).
 // The Letter: the_lot already gives the hardware man's "unveiled" line; here Wes reads it and picks a note without the page naming it.
-// CUTAWAY: [S] Marisol Tran's forward; two fragments only (*Dear Mr. or Ms. Reade,* / *from that county.*); laptop closed; hands flat; Pohl calls a page. Wes absent.
+// CUTAWAY: [S] a forward (sender not named on the page); two fragments only (*Dear Mr. or Ms. Reade,* / *from that county.*); laptop closed; hands flat; Pohl calls a page. Wes absent.
 // NEVER: the sender named; the email explained; Caroline's interior; Dani jealous; Wes reading the column aloud to anyone.
 PART('witness', {
   title: "Hostile Witness",
@@ -49,9 +49,73 @@ PART('witness', {
     ] },
     { t: 'p', text: "He was not free. He had a Kelley study group at three that had met twice, and he had been to both, and the second time he had been the only one who had done the reading. He looked at the text and thought about the four people who would be at the study group and about Dani, who had spent twenty cents on him before ten in the morning." },
     { t: 'p', text: "He went." },
+    { t: 'card', kind: 'time', text: "11:20 AM · Ballantine Hall" },
+    { t: 'p', text: "Ballantine let out at ten past the hour and the steps filled the way they always did, from the bottom, people sitting down on stone that was still cold from the night with their backpacks between their feet. Wes had the top step." },
+    { t: 'p', text: "His phone buzzed in his pocket, and then buzzed again, and then again, in the rhythm of something that was not a person." },
+    { t: 'phone', app: 'fb', owner: 'wes', thread: 'Facebook', items: [
+      { from: 'Facebook', text: "Naveen Krishnamurthy added you to the group LAMBDA NU FALL 2010 PLEDGES.", time: 'Thu 11:21 AM' },
+      { from: 'Facebook', text: "Naveen Krishnamurthy: welcome!! group chat is LIVE. this is the future. say something", time: 'Thu 11:21 AM' },
+      { from: 'Facebook', text: "Tanner: why am i in this", time: 'Thu 11:22 AM' }
+    ] },
+    { t: 'p', text: "Facebook had changed Groups the afternoon before. Anybody could now put anybody in one, without an invitation or a yes, and the first person in Bloomington to find that out appeared to have been Naveen. Wes was not a pledge. He had been initiated long ago, by pledge standards. Naveen was not a pledge either, or a Lambda, or Greek in any way at all, and had made himself the group’s administrator, and had put in the six pledges, and Wes, and Tanner, and Isaiah, and, by the look of the list, a girl from his Java section." },
+    { t: 'choice', id: 's6e06c7_groups', style: 'action', prompt: "*LAMBDA NU FALL 2010 PLEDGES*. You are not a pledge. The chat is moving.", options: [
+      { tag: 'Leave', text: "Leave the group.",
+        fx: { flag: { s6Groups: 'leave' }, log: "Thu Oct 7, Ballantine. Naveen added me to a Facebook group for the pledges. I'm not a pledge. I left it." },
+        blocks: [
+          { t: 'p', text: "He found the button. It was smaller than the button for joining things. It asked him whether he was sure he wanted to leave, and he told it yes, and the group went on talking without him, as groups did. Fourteen seconds later the phone buzzed again." },
+          { t: 'phone', app: 'fb', owner: 'wes', thread: 'Facebook', items: [
+            { from: 'Facebook', text: "Naveen Krishnamurthy added you to the group LAMBDA NU FALL 2010 PLEDGES.", time: 'Thu 11:23 AM' }
+          ] },
+          { t: 'p', text: "He looked at that for a while. Then he left again, and this time it held, and he understood that it held only because Naveen had gone to lunch." }
+        ] },
+      { tag: 'Stay', text: "Stay in it. Say nothing.",
+        fx: { flag: { s6Groups: 'stay' }, log: "Thu Oct 7, Ballantine. Naveen added me to a Facebook group for the pledges. I'm not a pledge. I stayed in it and said nothing." },
+        blocks: [
+          { t: 'p', text: "He stayed in it and said nothing. That seemed to him the most Lambda thing he could do, and also the most like being a pledge. The chat went on scrolling. Somebody asked whether it was hazing to be in a group. Somebody else said only if you stayed. Nobody said anything to him. He was a name on a list, near the bottom, and he found it oddly restful." }
+        ] },
+      { tag: 'Post', text: "Post once: *wrong roster.*",
+        fx: { flag: { s6Groups: 'post' }, log: "Thu Oct 7, Ballantine. Naveen added me to a Facebook group for the pledges. I posted 'wrong roster.' once." },
+        blocks: [
+          { t: 'phone', app: 'fb', owner: 'wes', thread: 'LAMBDA NU FALL 2010 PLEDGES', items: [
+            { from: 'Wes Kincaid', text: "wrong roster.", time: 'Thu 11:22 AM' },
+            { from: 'Naveen Krishnamurthy', text: "every roster is the wrong roster if you think about it", time: 'Thu 11:22 AM' },
+            { from: 'Keegan Wendt', text: "is this a test", time: 'Thu 11:23 AM' }
+          ] },
+          { t: 'p', text: "Keegan Wendt, who had been a pledge for nine days, had decided that everything was a test, and he was not wholly wrong. Wes did not answer him. Two words was what he had to say, and he had said them." }
+        ] }
+    ] },
+    { t: 'p', text: "The doors behind him opened and the next class came out, and with it Lincoln Zhou, in a collared shirt with the pledge pin on it, carrying his laptop open on his forearm like a waiter with a tray. Owen Renner was half a step behind him with his backpack on one shoulder. Lincoln stopped on the top step beside Wes and looked down at the screen as at a summons." },
+    { t: 'p', text: "“I’ve been added,” Lincoln said. “I didn’t consent. I’m told this is the point.”" },
+    { t: 'p', text: "“I got added to four,” said Owen. “One is my mom’s.”" },
+    { t: 'p', text: "There was a short silence in which all three of them thought about Julie Renner and the internet." },
+    { t: 'choice', id: 's6e06m9_consent', style: 'dialogue', prompt: "Lincoln, on the top step, with his laptop on his arm: added, without consent.", options: [
+      { tag: 'Welcome', text: "“Welcome to a roster.”",
+        fx: { flag: { s6e6Consent: 'welcome' }, log: "Thu Oct 7, Ballantine. Lincoln said he'd been added to a group without his consent. I welcomed him to a roster." },
+        blocks: [
+          { t: 'p', text: "“Welcome to a roster,” Wes said." },
+          { t: 'p', text: "Lincoln considered that. “A roster is a document I am on,” he said. “This is a room I have been put in. The distinction is the door.” He looked at the screen. “There is no door. I have checked. There is a button marked *Leave*, which is not a door, Counsel. It is a confession.”" }
+        ] },
+      { tag: 'Count', text: "“How many members. You counted.”",
+        fx: { flag: { s6e6Consent: 'count' }, log: "Thu Oct 7, Ballantine. Lincoln said he'd been added to a group without his consent. I asked how many members. He had counted." },
+        blocks: [
+          { t: 'p', text: "“How many members,” Wes said. “You counted.”" },
+          { t: 'p', text: "“Nineteen,” said Lincoln at once. “Of whom six are pledges, three are members of this house, one is Tanner, and nine I cannot place. One of the nine has posted a photograph of a burrito.” He looked up. “I counted before I read. It is the only defense I have.”" }
+        ] }
+    ] },
+    { t: 'p', text: "All three phones went at once. Lincoln’s laptop made a sound like a small bell." },
+    { t: 'phone', app: 'fb', owner: 'wes', thread: 'LAMBDA NU FALL 2010 PLEDGES', items: [
+      { from: 'Drew', text: "PLEDGES. leave this group NOW. new one in 5 min. i run it. this one is run by a man who isnt in our house", time: 'Thu 11:26 AM' },
+      { from: 'Naveen Krishnamurthy', text: "i have a key to the back door", time: 'Thu 11:26 AM' },
+      { from: 'Drew', text: "nobody has a key to the back door. it doesnt lock", time: 'Thu 11:27 AM' }
+    ] },
+    { t: 'p', text: "Drew was the pledge educator and took the job the way he had once taken the far end of a flip-cup table, personally. Inside two minutes Lincoln’s laptop rang its little bell again: *Drew added you to the group LAMBDA NU PLEDGE CLASS FALL 2010 (OFFICIAL).* Lincoln read it aloud, all of it, including the parentheses, in the voice he kept for the minutes." },
+    { t: 'p', text: "“I have now been added without consent twice before noon,” he said. “I should like it minuted.”" },
+    { t: 'p', text: "“By who?” said Owen." },
+    { t: 'p', text: "“By whom,” said Lincoln. “By me. I keep the minutes. It is the one office nobody has thought to retire.” He shut the laptop and he and Owen went down the steps toward Kirkwood with their heads together, already disagreeing about the word *official*." },
+    { t: 'p', text: "Wes sat on a minute longer. On the phone a chat window he had not opened was still scrolling, in the corner of the screen, with nineteen people in it and one burrito, saying things to each other faster than he could read them. He locked the screen on it. It went on scrolling somewhere without him, which was what it was for." },
     { t: 'card', kind: 'time', text: "12:05 PM · the steps of Ballantine Hall" },
     { t: 'p', text: "The *Weekly* put its pages up at noon. Nobody in Bloomington knew that except him and one other person." },
-    { t: 'p', text: "He sat on the steps where he had sat yesterday and loaded it on the 3GS, which took its time, the way the phone took its time with anything from Chicago. The masthead came first, and then the ads for a dentist in Edgewater and a church rummage sale, and then, on what would be page eleven of a paper that lay free in doorways up and down the lakefront, *A Letter from Downstate*. By E. Reade." },
+    { t: 'p', text: "He had stayed on the steps for it. He loaded it on the 3GS, which took its time, the way the phone took its time with anything from Chicago. The masthead came first, and then the ads for a dentist in Edgewater and a church rummage sale, and then, on what would be page eleven of a paper that lay free in doorways up and down the lakefront, *A Letter from Downstate*. By E. Reade." },
     { t: 'p', text: "He read it with his thumb, a screen at a time. The Pledge to America, twenty-one pages of it. The lumber aisle in Virginia where it had been introduced, with the men in shirtsleeves and the plywood behind them. Then a hardware store in Lawrence County, an hour south, and the man who owned it, whom she had actually telephoned. He had not known she was going to. He read what the man had told her and laughed out loud on the steps, alone, like a lunatic." },
     { t: 'p', text: "He read it a second time slowly, for the note. She would ask him for one, tonight, and only one, and she would be allowed to ignore it. He knew what he would tell her by the bottom of the second screen. He did not rehearse it, because it was not his to fix. He held it, the way you hold a coin you mean to hand somebody." },
     { t: 'p', text: "Eleven-fifteen. The lot. One note." },
@@ -101,12 +165,12 @@ PART('witness', {
     { t: 'p', text: "“You want your weather report,” she said. “You’re owed one. I did one after the party.”" },
     { t: 'p', text: "“Go ahead.”" },
     { t: 'p', text: "She looked at him the way she had looked at the empty jury box, as if it were full." },
-    { t: 'p', text: "“You look like a guy who got good news,” she said, “and is waiting for the bill.”" },
+    { t: 'p', text: "“You look like a guy who got the verdict he asked for,” she said, “and hasn’t read it yet.”" },
     { t: 'p', text: "She went down the steps with the binder under her arm and did not look back, which was how she said goodbye when she meant it kindly. He sat with the empty can until the step got cold." },
     { t: 'card', kind: 'time', text: "Thursday · 6:10 PM · Ernie Pyle Hall, the IDS basement" },
     { t: 'p', text: "The newsroom at ten past six on a Thursday was half full and getting louder. Somebody was eating chili out of a Styrofoam cup at the sports desk. The police scanner on the filing cabinet said something about Third Street and nobody turned around." },
     { t: 'p', text: "Caroline Whitlock had her own laptop open on her desk, not the paper’s terminal, with the screen tipped back away from the room. Her budget story was in a window behind it, three paragraphs, a cursor waiting in the fourth. In front of it was an email." },
-    { t: 'p', text: "*Fwd: for E. Reade, re your Sept. 23 letter.* The forward was from Marisol Tran, two lines of it, above a longer message. The message was four paragraphs. It began *Dear Mr. or Ms. Reade,* and ended, above a signature, with three words: *from that county.*" },
+    { t: 'p', text: "*Fwd: for E. Reade, re your Sept. 23 letter.* The forward was two lines long, above a longer message. The message was four paragraphs. It began *Dear Mr. or Ms. Reade,* and ended, above a signature, with three words: *from that county.*" },
     { t: 'p', text: "She read it once, from the top to the bottom, without scrolling back. She did not move while she did it. Her pencil stayed behind her ear." },
     { t: 'p', text: "Then she closed the laptop. She did it slowly, so that the lid made no sound, and when it was shut she laid both her hands flat on top of it, side by side, and left them there." },
     { t: 'p', text: "“Whitlock,” said Gretchen Pohl from the far end of the room, not looking up. “Budget. A-three or A-five?”" },

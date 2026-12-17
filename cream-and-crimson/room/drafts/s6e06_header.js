@@ -98,7 +98,7 @@ HEADER({
   "Above Griffy Lake, in the Saab, she stopped your hand. “Not yet. It is not a no. I do not want to rush anything with you.” “I’m not going anywhere.” “Wes. I had counted on it.”",
   "Ninety seconds on a porch after the movie. Piper had been on the steps. “Huh. Okay.”",
   "On Eighth Street, at her car, you told her before she could ask a fifth time. “This is five.” … “I’m in love with somebody I can’t be with.”",
-  "What had you lied about, with the second one? “That I was fine. To her, and to me. I don’t know which was first.”",
+  "In her car Piper asked what you had lied about the second time. “That I was fine. To her, and to me. I don’t know which was first.”",
   "“I’m thinking. I can think with you in the room.”",
   "At the movie Isaiah lifted two fingers off the armrest without turning his head. Monday, five-fifteen."
  ],

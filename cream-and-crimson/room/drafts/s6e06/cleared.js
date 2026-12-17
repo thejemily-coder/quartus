@@ -34,12 +34,12 @@ PART('cleared', {
     { t: 'card', kind: 'time', text: "9:00 AM · a cardiology practice off the bypass" },
     { t: 'p', text: "The practice was in a low brick building with a pharmacy at one end of it and a dentist at the other. The waiting room had twelve chairs in a square, a carpet the color of oatmeal, a fish tank, and a rack of magazines that had stopped arriving in the spring. There was a television bolted high in one corner with the sound off. On it, a woman was making a frittata for people who would never eat it." },
     { t: 'p', text: "Simone had driven. She had picked Isaiah up at a quarter past eight and parked nose out, near the door, as if they might need to leave in a hurry. Wes had come in the Accord and found them already inside. Isaiah had been called at five past nine. He had asked to go back alone, and he had said it to Simone before the nurse could ask, so that it would be his idea and not a rule. Simone had said fine. She had said it as if it were fine." },
-    { t: 'p', text: "That had been twenty-five minutes ago." },
+    { t: 'p', text: "That had been nearly an hour ago." },
     { t: 'p', text: "She was in the chair nearest the door through which he had gone. She had a paperback open on her knee. It was a novel, a real one, thick, with a library sticker on the spine, and it was open at page one hundred and twelve. Wes had seen the page number when he sat down. It was still page one hundred and twelve. Her eyes were on it. They were not moving across it." },
     { t: 'p', text: "Her face was very still. Simone had a face that was usually doing two things at once: listening to you and grading what you said, or smiling at you and wondering why. This morning it was doing one thing. It was holding. It was a face doing exactly the amount of work required to keep the rest of it where it was, and no more, because there was no more to spare." },
-    { t: 'choice', id: 's6e06c6_waiting', style: 'action', prompt: "Simone has been on the same page for twenty-five minutes. The door has not opened.", options: [
+    { t: 'choice', id: 's6e06c6_waiting', style: 'action', prompt: "Simone has been on the same page for the better part of an hour. The door has not opened.", options: [
       { tag: 'Sit', text: "Sit beside her. Say nothing.",
-        fx: { flag: { s6Waiting: 'sit' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for half an hour. I sat beside her and didn't say anything." },
+        fx: { flag: { s6Waiting: 'sit' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for most of an hour. I sat beside her and didn't say anything." },
         blocks: [
           { t: 'p', text: "He got up from the chair across the square and sat down in the one beside her. He did not say anything. He picked up a magazine off the rack, an old one with a lake on the cover, and held it open on his knee, at no particular page, as she held hers." },
           { t: 'p', text: "After a minute she moved her elbow onto the armrest between them, so that it was against his. She did not look up. The fish went around the tank. On the television the frittata came out of the oven, and the woman held it toward the camera as though it had done something brave." },
@@ -48,14 +48,14 @@ PART('cleared', {
           { t: 'p', text: "“I noticed. I’m saying thank you for it. He talks, when he’s waiting on something. Not about the thing. About everything else. I’ve been in this room in my head since Thursday and I couldn’t have stood it if you talked.”" }
         ] },
       { tag: 'The numbers', text: "“Forty-one makes out of fifty. He sat first.”",
-        fx: { flag: { s6Waiting: 'numbers' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for half an hour. I gave her the morning's numbers: forty-one of fifty, and he sat first." },
+        fx: { flag: { s6Waiting: 'numbers' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for most of an hour. I gave her the morning's numbers: forty-one of fifty, and he sat first." },
         blocks: [
           { t: 'p', text: "“Forty-one out of fifty,” Wes said, across the square. “This morning. He sat first. Nobody told him to.”" },
           { t: 'p', text: "Her eyes came up off the page for the first time. She looked at him with an expression he could not read at all, and then he could. It was surprise, and something under it that was nearly hurt and decided not to be." },
           { t: 'p', text: "“He counted for you?” she said. “He doesn’t count for me. He says it makes me count.” She closed the book on her finger. “He’s right. It does. I’d have the whole morning in a table by now.” She looked at the door. “Forty-one. Okay. That’s good. That’s a good number for a Monday. Thank you.”" }
         ] },
       { tag: 'Coffee', text: "Go and get her a coffee she won’t drink.",
-        fx: { flag: { s6Waiting: 'coffee' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for half an hour. I went and got her a coffee. She didn't drink it." },
+        fx: { flag: { s6Waiting: 'coffee' }, log: "Mon Oct 4, the clinic. Simone was on the same page of her book for most of an hour. I went and got her a coffee. She didn't drink it." },
         blocks: [
           { t: 'p', text: "There was a machine by the pharmacy at the end of the building that took dollar bills if you smoothed them first. He smoothed two. He came back with a coffee in a paper cup with a picture of playing cards on it, and cream, because he had seen her drink it with cream at every five-fifteen since August, and he put it into her hand." },
           { t: 'p', text: "She took it in both hands. She did not drink it. She held it in her lap on top of the open book, like something warm that had been given to her to look after, and the steam went up past her face." },
@@ -67,8 +67,8 @@ PART('cleared', {
     { t: 'p', text: "After a while she said, without looking at him, “Can I tell you something that isn’t any of your business?”" },
     { t: 'p', text: "“Sure.”" },
     { t: 'p', text: "“I know the difference now between him asleep and him lying still.” She said it to the fish tank. “I didn’t used to. In August I couldn’t have told you. Asleep, his breathing goes long and then it catches, right at the top, like he forgot something and then remembered it doesn’t matter. Lying still, it doesn’t catch. It’s just even. Even all night. He thinks if he breathes even I’ll think he’s asleep.” She turned a page she had not read and turned it back. “I’ve learned it. I didn’t ask to. I just know it now, and I don’t think I get to not know it ever again.”" },
-    { t: 'p', text: "Wes did not say anything. He had lived with Isaiah for a year in a room eleven feet wide. He had never once learned that. He understood, sitting there, that it had not been his to learn." },
-    { t: 'p', text: "“Last night,” Simone said, “it was even.”" },
+    { t: 'p', text: "Wes did not say anything. He had lived with Isaiah for a year in a room eleven feet wide. He had never once learned that." },
+    { t: 'p', text: "“Saturday night,” Simone said, “it was even.”" },
     { t: 'p', text: "At twenty past ten the door opened." },
     { t: 'p', text: "Isaiah came out with a manila folder in one hand and his jacket over the other arm. He was walking normally. He was not walking fast and he was not walking slow, and Wes, who had watched him walk out of a great many doors that year, could not read anything in it at all. Isaiah looked at Simone. He did not look at Wes. He looked at her the whole way across the oatmeal carpet." },
     { t: 'p', text: "“Same as before,” he said. “Which is what they wanted. Same restrictions. Same program. Come back in January.”" },
@@ -82,9 +82,8 @@ PART('cleared', {
     { t: 'if', cond: "(s['isaiah.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'isaiah.bond': 1 } } } ] },
     { t: 'card', kind: 'time', text: "10:40 AM · the lot" },
     { t: 'p', text: "Out in the lot the sun had come over the pharmacy and it was warm enough to stand in. Simone went to get the car, although it was forty feet away and nose out. Wes understood that she wanted forty feet by herself, and so did Isaiah, who watched her go and did not offer to come." },
-    { t: 'p', text: "“My dad called yesterday,” Wes said. “He asked about today. He said to tell you the truck’s still yours to borrow. Any time.”" },
-    { t: 'p', text: "Isaiah thought about that. He had the folder under his arm and his face turned up into the sun with his eyes shut." },
-    { t: 'p', text: "“Tell your dad I said yes,” he said, “and that I don’t have anywhere to go.”" },
+    { t: 'p', text: "Isaiah had the folder under his arm and his face turned up into the sun with his eyes shut." },
+    { t: 'p', text: "“About the truck,” he said. “Tell your dad I said yes, and that I don’t have anywhere to go.”" },
     { t: 'p', text: "“I’ll tell him.”" },
     { t: 'p', text: "“Tell him both halves. He’ll like the second half better.” He opened his eyes. Simone had the car started and was sitting in it, not coming around, with both hands on the wheel at ten and two and her forehead resting on them. Isaiah looked at her through the windshield for a long moment. Then he looked at the folder." },
     { t: 'p', text: "“I’m going to go sit in that car,” he said, “and she’s going to yell at me for about a minute for walking slow. You don’t need to be here for it.”" },

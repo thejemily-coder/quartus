@@ -17,7 +17,7 @@ PART('eye_on_her', {
     { t: 'p', text: "Wes was coming up the row from Ballantine with a book under his arm. He saw the car from two houses off. He would have had to cross the street to miss it, and before he could think about that an arm came out of the driver’s window and flagged him down like a cab." },
     { t: 'p', text: "“Brother K! Get over here. I’m late.”" },
     { t: 'p', text: "He did not look late. He was sitting sideways in the seat with the engine running and his elbow on the sill, in a quarter-zip, with his sunglasses pushed up in his hair. The flight was out of Indianapolis at six-something and it was an hour to the airport on a Friday. Reid Halloran had never in his life been worried by a clock." },
-    { t: 'p', text: "“Tomorrow night,” he said. “They raise it to the rafters. My dad got the seats in June. He’s been wearing the hat to *work*. I’m back Sunday, I’ll have the whole thing on my phone, you’re going to watch all of it.”" },
+    { t: 'p', text: "“Tomorrow night,” he said. “They raise it to the rafters. He’s been wearing the hat to *work*. I’m back Sunday, I’ll have the whole thing on my phone, you’re going to watch all of it.”" },
     { t: 'p', text: "“I’ll watch all of it.”" },
     { t: 'p', text: "“You will. You’re a good audience.” He looked up at the house, at the second floor. When he looked back his face had changed a little. He was still cheerful, but he was thinking about something. “She’s been quiet since Wednesday. It’s the paper. It’s always the paper. She gets this look like she’s doing long division.”" },
     { t: 'p', text: "He said it kindly, and he was partly right. Wes put the book under his other arm." },
@@ -42,7 +42,7 @@ PART('eye_on_her', {
         blocks: [
           { t: 'p', text: "“Bring me back a puck,” Wes said." },
           { t: 'p', text: "“I’ll bring you a puck. I’ll bring you a puck and a program.” Reid was pleased to be asked for something. Then he tipped his head toward the house and waited. He was not letting it go. He rarely held on to a thing, and he was holding on to this one." },
-          { t: 'p', text: "“Yeah,” Wes said. “I’ll look in.” That was the thing he had been trying not to say, and Reid had got it out of him by waiting." }
+          { t: 'p', text: "“Yeah,” Wes said. “I’ll look in.” That was the thing he had been trying not to say, and Reid had gotten it out of him by waiting." }
         ] }
     ] },
     { t: 'set', fx: { flag: { s6ReidChicago: true } } },
@@ -66,11 +66,11 @@ PART('eye_on_her', {
     { t: 'p', text: "“I shall try to be worth watching,” she said." },
     { t: 'p', text: "Reid looked from one of them to the other, over the lid of the mug. He was grinning." },
     { t: 'p', text: "“You two are funny,” he said. “You talk like you’re passing notes.”" },
-    { t: 'p', text: "He thought that it was charming. It was all over his face. He liked that his girl and his favorite sophomore had a way of talking, and he liked that he had noticed it. Wes kept his hands where they were. Caroline said, “We are both very badly brought up,” and touched the windowsill once with two fingers. Reid laughed and put the car in gear." },
+    { t: 'p', text: "Reid plainly thought it was charming. He liked that his girl and his favorite sophomore had a way of talking, and he liked that he had noticed it. Wes kept his hands where they were. Caroline said, “We are both very badly brought up,” and touched the windowsill once with two fingers. Reid laughed and put the car in gear." },
     { t: 'if', cond: "(s['reid.radar'] || 0) < 15", then: [ { t: 'set', fx: { stat: { 'reid.radar': 1 } } } ] },
     { t: 'p', text: "The hazards went off. The Range Rover pulled out and went down the row, and an arm came out of the window at the stop sign and waved without looking back." },
-    { t: 'p', text: "She watched it to the corner. She stood on the curb with her arms crossed against the cold. She did not look at Wes while the car was in sight. When it had turned she looked at him once, briefly." },
-    { t: 'p', text: "“I have a budget story,” she said, and went up the steps and in." },
+    { t: 'p', text: "She watched it to the corner. She stood on the curb with her arms crossed. She did not look at Wes while the car was in sight. When it had turned she looked at him once, briefly." },
+    { t: 'p', text: "“I have a deadline,” she said, and went up the steps and in." },
     { t: 'p', text: "He stood on the sidewalk with the book. Reid had handed her to him through a car window, with instructions about a plate. He did not want to laugh at it. He found that he could not get any distance from it at all." },
     { t: 'card', kind: 'time', text: "10:40 PM" },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [

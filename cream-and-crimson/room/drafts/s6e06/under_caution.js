@@ -47,7 +47,7 @@ PART('under_caution', {
         blocks: [
           { t: 'p', text: "“Okay,” Wes said. “Front door’s open.”" },
           { t: 'p', text: "“I noticed,” Piper said. “I used it.”" },
-          { t: 'p', text: "She let him have the half second it took to understand that she had not come in that way by accident. On Eighth Street the night before, she had told him the back stair was the right amount, and not to fix it. He had not fixed it. She had." }
+          { t: 'p', text: "She let him have the half second it took to understand that she had not come in that way by accident." }
         ] }
     ] },
     { t: 'p', text: "She went into the TV room ahead of him." },
@@ -96,7 +96,7 @@ PART('under_caution', {
     { t: 'p', text: "Sully went up at half past eleven, because Sully got up at five and saw no reason why Sunday should be different. He stopped at the door. “Goodnight, Speedway. Fix the White Sox.”" },
     { t: 'p', text: "“I gave you the plan Friday. It’s on you now.”" },
     { t: 'p', text: "Dell turned it to NBC and turned the sound up. The fellow from the chemistry-teacher show was hosting, and he was very good, and the room mostly talked through him. Then the musical guest came on, and the room stopped talking." },
-    { t: 'p', text: "Kanye West did “Power” first. The second time, the whole stage was white: white floor, white wall, and a line of dancers who came on like a snowfall. He stood at a sampler on a stand and hit one note, the same note, over and over, for a long time before anything else happened. The song was called “Runaway.” It went on and on. It was about every bad thing the man singing it had ever done to a woman, and it proposed a toast to that." },
+    { t: 'p', text: "Kanye West did “Power” first. For the second song, the whole stage was white: white floor, white wall, and a line of dancers who came on like a snowfall. He stood at a sampler on a stand and hit one note, the same note, over and over, for a long time before anything else happened. The song was called “Runaway.” It went on and on. It was about every bad thing the man singing it had ever done to a woman, and it proposed a toast to that." },
     { t: 'p', text: "“That’s nine minutes of a guy apologizing to himself,” Juice said." },
     { t: 'p', text: "“It is a toast,” Lincoln said from the folding chair. He had not moved in two hours and had missed nothing. “He says so. One should take a man’s genre at his word.”" },
     { t: 'p', text: "“It’s a toast to *himself*, Linc.”" },
@@ -137,7 +137,7 @@ PART('under_caution', {
           { t: 'p', text: "“I poured concrete this summer,” he said. “For a man named Walt, in Westfield. I was the worst one on the crew in May, and by August I was the second worst. The twenty-first was my last day. One of mine came out crooked, and he looked at it and kept it. It rode in the ashtray of his truck for a month. I went back up on a Saturday in September to help them finish a landing, and he gave it to me with the tape on it.”" },
           { t: 'p', text: "“What’d he say?”" },
           { t: 'p', text: "“I said thanks. He said, ‘Don’t thank me. It’s a nail.’”" },
-          { t: 'p', text: "Piper laughed, one breath, through her nose. She weighed the nail on her palm. She had grown up in a shop, and he saw her understand all of it without being told. A man like that did not hand out certificates. He had carried a bent nail around in his truck for a month, and for him that was a long speech." },
+          { t: 'p', text: "Piper laughed, one breath, through her nose. She weighed the nail on her palm." },
           { t: 'p', text: "“He dated the bent one,” she said. “That’s a guy who likes you and would rather eat the nail than say so.” She gave it back to him point first, the handle of it toward his hand, as you hand somebody a tool. “Don’t straighten it.”" },
           { t: 'p', text: "“I wasn’t going to.”" },
           { t: 'p', text: "“Somebody will tell you to. Don’t.”" }
@@ -165,9 +165,10 @@ PART('under_caution', {
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“The Brickyard. I was nine. Somebody put it in the wall in three and it rained oil all the way to the short chute, and they were out there with the brooms and the kitty litter for eleven minutes. I timed it. I had a stopwatch around my neck. Forty-three cars going around at fifty-five miles an hour in a line, in order, like ducks. Nobody gaining, nobody losing. I thought it was the most boring thing I’d ever seen in my life, and I said so, loud, and my grandmother didn’t even turn around.” Her voice had dropped. It had gone down about a third, as she had said it would when nobody was listening. “She said, ‘Nobody’s losing, baby. They’re just not allowed to win yet.’ And I said that’s the same thing. And she said no it isn’t. She said, you watch who takes care of their tires. She said under green you find out who’s fast, and under yellow you find out who’s… you find out who can stand to… they’re just not allow”" },
     { t: 'p', text: "The sentence stopped there, in the middle of the word." },
+    { t: 'p', text: "Somebody else had gone out on him mid-word once, in July, in a basement in Carmel, and he had finished that one for her out loud. He did not know how this one ended." },
     { t: 'p', text: "He waited for the rest of it. It did not come. He turned his head on the pillow. Her mouth was a little open, and her arm had slid down from behind her head and lay across her own chest. Piper Stroud had not been quiet for five consecutive minutes since April, and she was asleep." },
     { t: 'p', text: "He reached over her, carefully, and turned off the lamp." },
-    { t: 'p', text: "He lay back down in the dark in his clothes. On the nights he was out, he sent a few words to a telephone on the other side of Jordan to say where he was. He had nothing to send tonight, because he was home. He was lying still beside someone he had told the truth to, in the room where a pencil draft lay on that desk on Wednesday nights, and nobody had ever worked out a text for that." },
+    { t: 'p', text: "He lay back down in the dark in his clothes. On the nights he was out, he sent a few words to a phone on the other side of Jordan to say where he was. Tonight he was home, beside someone he had told the truth to, and there was no text for that." },
     { t: 'p', text: "He closed his eyes. They just slept." },
     { t: 'set', fx: { flag: { s6PiperThirteen: 'slept' } } }
   ],

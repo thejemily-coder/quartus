@@ -36,7 +36,7 @@ PART('daylight', {
     { t: 'p', text: "“Good.” She meant it. She let it be good for a second before she went on. “That’s Monday. You don’t look like Monday.”" },
     { t: 'p', text: "“I had a bad lunch on Wednesday.”" },
     { t: 'p', text: "He did not say where. He did not say whose table, or who had told what story at it, or who had sat through the story with her hands in her lap. He said five words and reached for his water." },
-    { t: 'p', text: "Piper looked at him a second longer than the answer needed. He could see her set it down beside something she already had. She had a porch, and ninety seconds, and a camel coat. She had a sentence from a sidewalk with the word *can’t* in it. Now she had a bad lunch. He watched her put it together. It came out a sad, simple shape. A man had sat near something and had not been able to have it. He let her build it. Every piece of it was true. It was the same shape he had given Tack." },
+    { t: 'p', text: "Piper looked at him a second longer than the answer needed. He could see her set it down beside something she already had. She had a porch, and ninety seconds, and a camel coat. She had a sentence from a sidewalk with the word *can’t* in it. Now she had a bad lunch." },
     { t: 'p', text: "“Copy,” Piper said." },
     { t: 'p', text: "She reached across and took the pickle off his plate and ate it in two bites, looking out the window. She was not consoling him. She was levying a tax." },
     { t: 'p', text: "The waitress put the check face down between them, exactly on the center line of the table. She had been doing that for a long time too." },

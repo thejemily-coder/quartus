@@ -2,7 +2,7 @@
 // Wed Oct 6, 2010, 11:45 PM to Thu Oct 7, 12:50 AM. Ernie Pyle Hall, the IDS basement (the Seventh Street door). Cutaway: Thu 1:10 AM, Kappa Rho front hall (Kasia, exterior).
 // HURT, NOT ANGRY. No fight, no ultimatum, no count of girls. Most of the scene is him holding her against his chest (standing at the copy desk; then the couch
 //   by the morgue files). K25-K27 inside the holding, slow, not building; clothes as they are; no hand under anything.
-// She never endorses the cover: "Do not tell me what it does for us. I know what it does. I am not going to say so out loud in this building or any other."
+// She never endorses the cover: "Do not. Whatever it was for, I will not have it handed to me as a reason."
 // c10 s6e06c10_basement (sorry | true | wait) -> s6Basement. Branch color from s6UnionRetold (cut | table | grin), one exchange each.
 // c11 s6e06c11_stop (plain | named | half) -> s6StopAsked. Her answer VERBATIM, once: "I want you to not need to." REV-1: NEITHER SAYS MORE (the sheet's
 //   "That is not an instruction..." follow-up is dropped per REV-1). He promises nothing. wantQ +1.
@@ -27,7 +27,7 @@ PART('after_deadline', {
     { t: 'p', text: "“I am not angry,” she said. “I want that understood first, because you will look for it. I looked for it myself. It is not there.”" },
     { t: 'p', text: "He stood where he was, six feet off, with his hands at his sides." },
     { t: 'p', text: "“I had heard. Not from you. It reached our lunch table in about four days, which is slow for the row. I had the name. I had the television, and the stairs, and that she was amusing about it.” Her voice was level and rather low. “And I know that you did not arrange it. She told it herself, at his table, for her own reasons. You were not making doorways. You had told me that you were done with them, and you were. I know all of that. I knew it at noon.”" },
-    { t: 'p', text: "He had not known that she had it. She had had it for two weeks. She had walked beside him on nine or ten sidewalks with it, and sat on a bench, and had not once set it down in front of him." },
+    { t: 'p', text: "He had not known that she had it. She had had it for two weeks. She had walked beside him on nine or ten sidewalks with it, and sat on a bench, and had not once set it down in front of him. She had said *you were*, and it was true of the doorways. It had not been true of the week since, and she did not know that, and he let the sentence stand." },
     { t: 'p', text: "“It did not help,” she said. “I sat next to him and he told it to me as a present. As a thing that I would enjoy. He did her voice. He was so pleased with you.” She stopped. She looked at the hand on the desk, and went on. “And I do not like thinking of you with someone. I had to think of it for six minutes with my face arranged. I have never had to do that with you sitting across from me.”" },
     { t: 'p', text: "The radiator knocked." },
     { t: 'p', text: "“I have no standing to mind,” she said. “I have looked at that from every side. I went home at five and looked at it again. I have no standing whatever.” She lifted her eyes to him. They were wet, and she did nothing about it, and nothing fell. “I mind.”" },
@@ -77,6 +77,15 @@ PART('after_deadline', {
       { t: 'p', text: "“I did.”" },
       { t: 'p', text: "“I know why. I watched you hate it.” Her hands pressed once, flat, on his back. “That was the only part of the hour that I could stand.”" }
     ] },
+    { t: 'if', cond: "f.s6UnionAfter === 'plain'", then: [
+      { t: 'p', text: "“I received your text,” she said, a little later. “I did not answer what it said. It was kind, and I did not wish to be kind back. Not at one o’clock.”" }
+    ] },
+    { t: 'if', cond: "f.s6UnionAfter === 'ask'", then: [
+      { t: 'p', text: "“You did not put a question mark on it,” she said, a little later. “I noticed. I answered it anyway.”" }
+    ] },
+    { t: 'if', cond: "f.s6UnionAfter === 'nothing'", then: [
+      { t: 'p', text: "“You did not text me this afternoon,” she said, a little later. “I looked. That was correct of you, and I minded that as well.”" }
+    ] },
     { t: 'p', text: "They stood there a long time. The lights hummed. He could feel her breathe. For the first minute it was high and careful, the way a person breathes who is deciding not to do something. Then it came down. Her shoulders came down with it, an inch, under his arm." },
     { t: 'p', text: "“There is a couch,” she said finally, without lifting her head. “It is a disgrace. It is by the morgue.”" },
     { t: 'p', text: "It was against the back wall, past the last row of desks, where the light gave out. It stood between two banks of steel filing cabinets that held every issue back to the war. It was brown, and it had been brown for a long time, and one arm was mended with gaffer’s tape. He sat down in the corner of it and leaned back. She stepped out of her shoes. She sat down against him, sideways, and put her feet up on the cushions and her back to the room, and laid her head on his chest." },
@@ -84,32 +93,32 @@ PART('after_deadline', {
     { t: 'p', text: "That was most of the hour." },
     { t: 'p', text: "They did not talk much. She lay against him and he held her, and now and then one of them said something small, and it was answered, and then there was another long stretch of the radiator. Across the room a printer woke up and ran its rollers and went back to sleep. He had held her before. He had held her in a car above a lake eight days ago with her skin against his shirt and wanted everything. He wanted nothing tonight that he did not have. He would have sat there until morning." },
     { t: 'p', text: "She was heavier than she looked, lying like that, with nothing held back. Her hair smelled of pencil shavings and of the cold cream that she used. One of her hands lay open on his stomach, palm down, and the other was folded under her own cheek. His left arm went to sleep under her shoulder in the first ten minutes. He left it where it was. He would not have moved it for money." },
-    { t: 'p', text: "“The headline ran,” she said, some while in. “Both of them. Amid, and amid.”" },
-    { t: 'p', text: "“On the same page?”" },
-    { t: 'p', text: "“On the same page. I was overruled by a sophomore with a pica ruler.” Her voice was nearly asleep. “I shall outlive him.”" },
+    { t: 'p', text: "“It has happened again,” she said, some while in. “Tomorrow’s page one. ‘Council weighs parking amid complaints.’”" },
+    { t: 'p', text: "“Amid.”" },
+    { t: 'p', text: "“Amid. I was overruled by a sophomore with a pica ruler.” Her voice was nearly asleep. “I shall outlive him.”" },
     { t: 'p', text: "Later she said, “Tell me about Isaiah again. Slowly. You told it on Monday from a curb, and I had a meeting.”" },
     { t: 'p', text: "He told her. He told her about the gym in the dark, and forty-one out of fifty, and Isaiah sitting down first with two fingers on his own wrist before anybody could tell him to. He told her about the fish tank in the waiting room, and Simone with a paperback open at one page for an hour. He told her how Isaiah had come out with the folder and looked at Simone and not at him. Same as before. Come back in January." },
     { t: 'p', text: "“And she fixed his collar,” Caroline said." },
-    { t: 'p', text: "“How’d you know that?”" },
-    { t: 'p', text: "“Because it is what one does. One cannot very well hit him.” She was quiet. “I am glad. I said that the Ambassador was pleased. That was for his benefit. I am glad.”" },
+    { t: 'p', text: "“You remembered that.”" },
+    { t: 'p', text: "“You told me on Monday, from a curb. I had two minutes, and I have had it since. One does that. One cannot very well hit him.” She was quiet. “I am glad. I said that the Ambassador was pleased. That was for his benefit. I am glad.”" },
     { t: 'p', text: "Some time after that she turned her face up." },
     { t: 'p', text: "He kissed her. It was slow, and it stayed slow. Her mouth was soft and a little dry from the building, and she kissed him as though she had all night. Her hand came up and lay along his jaw. Neither of them tried for more. He kissed the corner of her mouth, and her cheekbone, which was warm, and the skin beside her eye. She let him. Then she put her head back down on his chest. It had all been done quietly." },
     { t: 'p', text: "“It has gone up again,” she said, to his shirt." },
     { t: 'p', text: "“What has?”" },
-    { t: 'p', text: "“Your pulse. I had got it down to sixty-six. I was rather proud. Now I shall have to begin over.”" },
+    { t: 'p', text: "“Your pulse. I had gotten it down to sixty-six. I was rather proud. Now I shall have to begin over.”" },
     { t: 'p', text: "“You’ve been counting.”" },
     { t: 'p', text: "“I have had my ear on it for half an hour, Kincaid. What did you suppose that I was doing?”" },
     { t: 'p', text: "The radiator knocked. He counted eleven between that one and the next." },
     { t: 'p', text: "“Ruth Ann wrote something down yesterday,” she said, “when you told her that it was Kelley. I read it upside down. It was a dosage calculation. She did not believe you, and she had the decency to do arithmetic about it instead.”" },
     { t: 'p', text: "“She’s not wrong.”" },
     { t: 'p', text: "“She is very seldom wrong. It is restful.”" },
-    { t: 'p', text: "She turned her face up a second time, and this one was longer. She had her fingers in the front of his shirt, closed on the cloth and not on a button. He had his hand spread on her back over the cardigan, and he kept it there. He could feel each breath she took come up under his palm. It was the gentlest that they had been with each other since July. He knew why it was gentle. She had been hurt at noon, by a man who loved her, with Wes for the material. He kissed her like someone carrying a full glass across a room." },
+    { t: 'p', text: "She turned her face up a second time, and this one was longer. She had her fingers in the front of his shirt, closed on the cloth and not on a button. He had his hand spread on her back over the cardigan, and he kept it there. He could feel each breath she took come up under his palm. It was the gentlest that they had been with each other since July. He kissed her like someone carrying a full glass across a room." },
     { t: 'p', text: "Her head went back down. Her hand stayed in his shirt." },
-    { t: 'p', text: "He lay there with it. After a while it seemed to him that he owed her one plain piece of the truth about noon, which was how well the thing had worked. He had seen Reid’s shoulders. He started toward it." },
+    { t: 'p', text: "He lay there with it. After a while it seemed to him that he owed her one plain piece of the truth about noon, and what he could say in its defense. He had seen Reid’s shoulders. He started toward it." },
     { t: 'p', text: "“Reid thinks—”" },
     { t: 'p', text: "“Do not,” she said." },
     { t: 'p', text: "She had not moved. She said it against his chest, clearly, without any heat." },
-    { t: 'p', text: "“Do not tell me what it does for us. I know what it does. I am not going to say so out loud in this building or any other.”" },
+    { t: 'p', text: "“Do not. Whatever it was for, I will not have it handed to me as a reason.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“I had it handed to me across a tray today, with a kiss on the head. I shall not have it handed to me twice.”" },
     { t: 'p', text: "He shut his mouth on the rest of it. She was right. He had been about to give her, as a comfort, the same thing that had hurt her. He tightened his arms a little instead, and she allowed that." },
@@ -123,7 +132,7 @@ PART('after_deadline', {
         fx: { flag: { s6StopAsked: 'plain' }, log: "Wed Oct 6, the basement. I asked her if she wanted me to stop. She said, 'I want you to not need to.'" },
         blocks: [
           { t: 'p', text: "“Do you want me to stop?” he said, into her hair." },
-          { t: 'p', text: "He did not say stop what. She was not going to think that he meant the kissing." },
+          { t: 'p', text: "He did not say stop what." },
           { t: 'p', text: "She was still for long enough that he heard the radiator twice." },
           { t: 'p', text: "“I want you to not need to,” she said." }
         ] },
@@ -131,7 +140,7 @@ PART('after_deadline', {
         fx: { flag: { s6StopAsked: 'named' }, log: "Wed Oct 6, the basement. I asked her if she wanted me to stop seeing the others. She said, 'I want you to not need to.'" },
         blocks: [
           { t: 'p', text: "“The others,” he said, into her hair. “Do you want me to stop?”" },
-          { t: 'p', text: "He felt the two words land in her. He had never put them in a sentence in front of her. She was still for long enough that he heard the radiator twice." },
+          { t: 'p', text: "He felt the two words land in her. He had said *them* to her only in arguments, never in a question. She was still for long enough that he heard the radiator twice." },
           { t: 'p', text: "“I want you to not need to,” she said." }
         ] },
       { tag: 'Half', text: "“Do you want me to—”",
@@ -145,9 +154,8 @@ PART('after_deadline', {
     { t: 'if', cond: "(s.wantQ || 0) < 4", then: [ { t: 'set', fx: { stat: { wantQ: 1 } } } ] },
     { t: 'if', cond: "(s['caroline.bond'] || 0) < 45", then: [ { t: 'set', fx: { stat: { 'caroline.bond': 1 } } } ] },
     { t: 'p', text: "She said it quietly and without a contraction. Nothing came after it." },
-    { t: 'p', text: "He understood it at once, and then again more slowly. She had not said yes, because she went home to another man’s arm on her chair, and a woman in that position does not get to say yes. She had not said no, because it would not have been true. She had said what she actually wanted. It could not happen while things were as they were, and she knew that, and she had said it anyway." },
     { t: 'p', text: "He did not promise her anything. He had no promise that would have been worth her hearing. He held her, and she pressed her face a little harder against him and kept it there, and neither of them said another word about it." },
-    { t: 'p', text: "There was one thing that he could have said. There was a girl he had told the truth to, on a street, five nights ago, before she could ask for it. That girl had slept in his bed on Saturday, and nothing else had happened, and she was thinking. He lay with Caroline’s weight on his chest and went over the reasons for not saying so. She had arranged her face over one girl today, for six minutes, in public. Tonight was not the night to hand her a second. That was true, and it was also very convenient, and he knew that it was. He did not say it." },
+    { t: 'p', text: "There was one more thing that he could have said, and it had a Saturday in it. He lay with Caroline’s weight on his chest and went over the reasons for not saying it. She had arranged her face over one girl today, for six minutes, in public. Tonight was not the night to hand her a second. That was true, and it was also very convenient, and he knew that it was. He did not say it." },
     { t: 'p', text: "A long while went by. The printer woke and slept." },
     { t: 'p', text: "“Caroline,” he said." },
     { t: 'p', text: "He had not meant anything by it except that she was there." },

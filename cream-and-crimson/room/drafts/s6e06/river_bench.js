@@ -1,8 +1,8 @@
 // S6E06 river_bench — "The Bench" — TIER-1 ★ (S6E06-13 / REV-6). Group A. sc 5, target 1,700. Late walk #10; K24.
-// Sun Oct 3, 2010, 10:41-11:50 PM. Dunn Meadow, the bench by the Jordan River; the footbridge; the corner of the row.
+// Sun Oct 3, 2010, 10:41-11:20 PM. Dunn Meadow, the bench by the Jordan River (the walk ends on the bench; the kiss is there); one line to the corner of the row.
 // Opens on her 10:41 text (the Hamilton already wound at ten). The "amid" headline; the Pledge (21 pages) and the Ninth District (Young / Hill, names only).
 // m7 s6e06m7_bench (true | thin) -> s6RiverBench. She is not checking. Plant: Wednesday, Reid's table ("one person at that table I can look at").
-// K24 at the footbridge, out of the path lights; her hand flat inside his jacket; shoes back on with a hand on his shoulder. Corner of the row, no farther.
+// K24 on the bench, short and quiet; her hand flat inside his jacket; shoes back on with a hand on his shoulder. Corner of the row, no farther.
 // NEVER: Piper / Saturday night / the warning from him (no near-tell); Bailey; "cover"; "Not yet."; a step; her sister; her "Wes" (zero here); his "Caroline" (zero here).
 PART('river_bench', {
   title: "The Bench",
@@ -45,7 +45,7 @@ PART('river_bench', {
         fx: { flag: { s6RiverBench: 'true' }, log: "Sun Oct 3, the bench by the creek. She asked what I did with my Saturday. I told her I watched the late game with the house." },
         blocks: [
           { t: 'p', text: "“Watched the late game with the house,” he said. “Oregon and Stanford.”" },
-          { t: 'p', text: "It was true. He heard how thin it was as it left him. It would have covered a postage stamp." },
+          { t: 'p', text: "It was true. He heard how thin it was as it left him." },
           { t: 'p', text: "“Who won?”" },
           { t: 'p', text: "“Oregon. Going away.”" },
           { t: 'p', text: "“Then somebody in your house was pleased, and somebody owes somebody five dollars.” She said it comfortably. She was looking at the creek." }
@@ -64,23 +64,19 @@ PART('river_bench', {
     { t: 'p', text: "“You’ll have one.”" },
     { t: 'p', text: "“Good. I shall hold you to it.”" },
     { t: 'p', text: "She reached over and turned his wrist to the lamp and read the Hamilton." },
-    { t: 'p', text: "“That is seventeen minutes. I have used fourteen of them on a preposition. Come.”" },
-    { t: 'p', text: "She stood up on the grass in her stocking feet and picked the shoes up by their heels in two fingers. She did not put them on. She went along the bank, away from the lamps, with the coat open and the shoes swinging, and he went with her. Thirty yards down there was a footbridge over the creek, a short one of stone, with trees on both sides that met over it. The path lights did not get in under there." },
-    { t: 'p', text: "She stopped at the near end of it and turned around, and stood waiting with the shoes in her hand." },
-    { t: 'p', text: "He kissed her. There was no hurry in it on either side. She tasted of the coffee that she had had at the desk an hour ago. Her free hand went in under his jacket and lay flat against his shirt over his ribs, and stayed there, warm, and did not go anywhere. He had one hand at the back of her neck under her hair. His other hand was at her waist, inside the coat. He could hear the creek going under the bridge, and he could feel her breathing, slowly, under his palm. It lasted a good while and nothing came of it. It was a kiss in the dark beside some water, with nobody anywhere, on a warm night. It was the easiest hour that they had had all fall." },
+    { t: 'p', text: "“That is seventeen minutes. I have used fourteen of them on a preposition.”" },
+    { t: 'p', text: "She did not get up. She turned on the bench, with her stocking feet drawn up under the coat, and looked at him, and waited." },
+    { t: 'p', text: "He kissed her. It was short, and there was no hurry in it on either side. She tasted of the coffee that she had had at the desk an hour ago. Her free hand went in under his jacket and lay flat against his shirt over his ribs, and stayed there, warm. He had one hand at the back of her neck under her hair. Behind them the creek went on over its stones. It was a kiss in the dark beside some water, with nobody anywhere, on a warm night, and nothing came of it, and nothing needed to." },
     { t: 'p', text: "She took her mouth away and stayed where she was a moment, with her forehead near his chin." },
-    { t: 'p', text: "“Hold still,” she said." },
-    { t: 'p', text: "She put her hand on his shoulder and leaned on it, and stood on one foot and then on the other, and put her shoes on. She was not graceful about it. She hopped once. Her fingers gripped the jacket hard to keep her upright, and he stood as he had been told and was a post for her." },
+    { t: 'p', text: "“Isaiah’s tomorrow,” he said. “The gym at a quarter past five. The clinic at nine.”" },
+    { t: 'p', text: "“Then you will call me from the curb,” she said, “whichever way it goes. I shall keep the phone on the desk and not in the drawer.”" },
+    { t: 'p', text: "“I’ll call.”" },
+    { t: 'p', text: "“Hold still.”" },
+    { t: 'p', text: "She put her hand on his shoulder and leaned on it, and put her shoes on, one and then the other, sitting sideways on the bench. She was not graceful about it. Her fingers gripped the jacket hard, and he sat as he had been told and was a post for her." },
     { t: 'p', text: "“Thank you. You are very steady. It is your chief use.”" },
     { t: 'p', text: "“I’ve got a couple others.”" },
     { t: 'p', text: "“I am aware of them. I listed the chief one.”" },
-    { t: 'p', text: "They went up out of the meadow and along Seventh and north. She walked with her hands in the coat pockets and her arm against his when the sidewalk narrowed, and it narrowed often. She told him that Pohl had killed a story at four and brought it back at six with a new top, and that this was the most that anyone could ask of an editor. He told her that Isaiah was in the gym at a quarter past five in the morning and at the clinic at nine." },
-    { t: 'p', text: "“Then you will call me from the curb,” she said, “whichever way it goes. I shall keep the phone on the desk and not in the drawer.”" },
-    { t: 'p', text: "“I’ll call.”" },
-    { t: 'p', text: "At the corner of the row he stopped, because that was where he stopped. The porch light was on at Kappa Rho, four houses up, and there was a lamp in a window on the second floor." },
-    { t: 'p', text: "“Goodnight, Kincaid.”" },
-    { t: 'p', text: "“Night, Whitlock.”" },
-    { t: 'p', text: "She went up the sidewalk and up the steps and in. She did not turn around. She never had. He waited until the door shut. It was the tenth time he had walked her somewhere late and stopped short of it. He went back down the hill. He still had the heat of her hand on his ribs. What he had told her about his Saturday would have fit on the back of a ticket stub." },
+    { t: 'p', text: "They sat a minute more on the bench, and neither of them said anything, and the creek did all the talking. Then he walked her up out of the meadow to the corner of the row, because that was where he stopped, and she went up the steps and in and did not turn around. It was the tenth time he had walked her somewhere late and stopped short of it. He still had the heat of her hand on his ribs. What he had told her about his Saturday would have fit on the back of a ticket stub." },
     { t: 'set', fx: { flag: { s6WalkTen: true } } }
   ],
   next: 'cleared'
