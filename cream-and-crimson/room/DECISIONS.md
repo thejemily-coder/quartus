@@ -2580,3 +2580,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E06-10** Piper Fri Oct 8 (beat-sheet Q, user): ONE LUNCH IN DAYLIGHT, just the two of them, another test of what they are like when sex is not the point; their first plain daytime thing. No answer yet.
 - **S6E06-11** Reid (beat-sheet Q, user): radar UP ONE, fondly: he blames the paper for her quiet; Friday at the curb one fond remark about how Wes and Caroline talk (noticed, not suspicious).
 - **S6E06-12** Kasia (beat-sheet Q, user): BOTH NIGHTS: Wed after the basement (a face that has been crying or near it) and Thu after the Saab (the hour; small physical tells). Two late nights in a row; she says nothing, and her silence begins to cost her something (exterior).
+- **S6E06-13** River bench (beat-sheet Q, user): WES AND CAROLINE: Sunday late walk #10 ends on the Dunn Meadow bench by the Jordan River; quiet, short, a kiss.
