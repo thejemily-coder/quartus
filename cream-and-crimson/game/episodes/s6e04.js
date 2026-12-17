@@ -478,7 +478,7 @@ CC.registerEpisode({
   "drew": {
    "name": "Drew Lindquist",
    "role": "Phi Lambda Nu · Treasurer · President-elect",
-   "bio": "Long, pale, and never without a clipboard; keeps the house’s books, and they are right. Issued you shovel twenty-two on Bid Day. Keeps the hat, the hat since 1971. Corrects the record on the lost answer key (“Nineteen sixty. It’s in the treasurer’s book. A man was fined.”) and on the Erie Canal. Looked once at your collar at Thursday dinner: “Half-Windsor.” On the night of the pin he came across the kitchen with the treasurer’s face on and a manila envelope: a new-cut brass key, “Front door,” and the live-in card for next year, third floor front, the window over the porch roof, with the deposit pencilled in, which he will ask for in April, with a look. You signed it with the chapter’s Sheaffer. He blew on it, and put it away like a deed. Waited since February to ask the Professor when the Erie Canal opened, and saw his own motion tabled. Elected president, twenty-seven to three: “I’d like the three.” And, to Colin’s answer: “That’s fair. That’s the first fair thing that’s happened to me in this room.” Four days into the presidency, at the carbo dinner, his whole speech: “Saturday. Kincaid has the floor. Short.” President for twelve days when the Dean’s decision came: “As of four o’clock, this house has no opinion about anybody on Third Street that it didn’t have in February. And I’ll say it again Sunday, with a gavel.” On the Saturday of the crossing he was on the porch steps with you and Rhett."
+   "bio": "Long, pale, and never without a clipboard; keeps the house’s books, and they are right. Issued you shovel twenty-two on Bid Day. Keeps the hat, the hat since 1971. Corrects the record on the lost answer key (“Nineteen sixty. It’s in the treasurer’s book. A man was fined.”) and on the Erie Canal. Looked once at your collar at Thursday dinner: “Half-Windsor.” On the night of the pin he came across the kitchen with the treasurer’s face on and a manila envelope: a new-cut brass key, “Front door,” and the live-in card for next year, third floor front, the window over the porch roof, with the deposit penciled in, which he will ask for in April, with a look. You signed it with the chapter’s Sheaffer. He blew on it, and put it away like a deed. Waited since February to ask the Professor when the Erie Canal opened, and saw his own motion tabled. Elected president, twenty-seven to three: “I’d like the three.” And, to Colin’s answer: “That’s fair. That’s the first fair thing that’s happened to me in this room.” Four days into the presidency, at the carbo dinner, his whole speech: “Saturday. Kincaid has the floor. Short.” President for twelve days when the Dean’s decision came: “As of four o’clock, this house has no opinion about anybody on Third Street that it didn’t have in February. And I’ll say it again Sunday, with a gavel.” On the Saturday of the crossing he was on the porch steps with you and Rhett."
   },
   "anneliese": {
    "name": "Anneliese Kraft",
@@ -2576,7 +2576,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She put the fork down on the foil. She looked straight ahead, at the windscreen and the back of the house beyond it."
+     "text": "She put the fork down on the foil. She looked straight ahead, at the windshield and the back of the house beyond it."
     },
     {
      "t": "p",
@@ -4416,7 +4416,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was Pohl. She was going down the row with a notebook and a pencil behind each ear, counting the permit stickers in the windscreens. Some freshman had filed a parking story, and Gretchen Pohl did not run a freshman’s number until she had walked it. She had not stopped. She had only knocked, as people knock on a desk in passing."
+     "text": "It was Pohl. She was going down the row with a notebook and a pencil behind each ear, counting the permit stickers in the windshields. Some freshman had filed a parking story, and Gretchen Pohl did not run a freshman’s number until she had walked it. She had not stopped. She had only knocked, as people knock on a desk in passing."
     },
     {
      "t": "p",
@@ -4592,7 +4592,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She swung her legs in and he came in after them. Jo’s side was empty; Jo was at a rehearsal for something with a cello in it until eleven. The PIT tin was on the sill where it lived. The checkered flag was on the wall over the bed. The roster was everywhere else: two copies taped to the closet door, one on the pillow, one in her hand, both teams, numbers and names and positions and hometowns, with the stresses pencilled in over the hard names in little accent marks, like a girl learning a hymn in a language she did not speak."
+     "text": "She swung her legs in and he came in after them. Jo’s side was empty; Jo was at a rehearsal for something with a cello in it until eleven. The PIT tin was on the sill where it lived. The checkered flag was on the wall over the bed. The roster was everywhere else: two copies taped to the closet door, one on the pillow, one in her hand, both teams, numbers and names and positions and hometowns, with the stresses penciled in over the hard names in little accent marks, like a girl learning a hymn in a language she did not speak."
     },
     {
      "t": "p",
@@ -5713,7 +5713,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "He said it to the windscreen. He gave her no reason. He listened for her to ask for one, and she did not. She was not a person who asked why a question had been put. She only looked to see whether it was a real one."
+         "text": "He said it to the windshield. He gave her no reason. He listened for her to ask for one, and she did not. She was not a person who asked why a question had been put. She only looked to see whether it was a real one."
         }
        ]
       },
@@ -5835,7 +5835,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Her right hand came off the gear lever. It crossed the handbrake in the dark and found his hand on his knee, and she did not have to look for it. She took it and brought it back with her, and set it on the knob of the lever, and put her own hand over it."
+     "text": "Her right hand came off the gearshift. It crossed the handbrake in the dark and found his hand on his knee, and she did not have to look for it. She took it and brought it back with her, and set it on the knob of the lever, and put her own hand over it."
     },
     {
      "t": "p",
@@ -5871,7 +5871,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She put out her hand, palm up, on the gear lever, without looking. He put his in it. A mile farther on there was a gravel pull-off beside a field, and she slowed for it."
+     "text": "She put out her hand, palm up, on the gearshift, without looking. He put his in it. A mile farther on there was a gravel pull-off beside a field, and she slowed for it."
     }
    ],
    "next": "the_fifth"
@@ -5893,7 +5893,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She had let go of his hand to set the brake, and she did not take it again. She did not turn to him. She sat with both hands in her lap, one laid over the other, and looked through the windscreen at the light on the barn."
+     "text": "She had let go of his hand to set the brake, and she did not take it again. She did not turn to him. She sat with both hands in her lap, one laid over the other, and looked through the windshield at the light on the barn."
     },
     {
      "t": "p",
@@ -5997,7 +5997,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She did not look away from the windscreen. She did not take long. He had the sense that the answer had been ready a good while, squared, in a drawer, and that nobody had come for it."
+     "text": "She did not look away from the windshield. She did not take long. He had the sense that the answer had been ready a good while, squared, in a drawer, and that nobody had come for it."
     },
     {
      "t": "p",
@@ -6143,7 +6143,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was the gear lever that ended it. She shifted her knee and came down on it, and drew a breath in through her teeth. She held still, and looked at the dash, where the small green clock was the only thing in the car that could be read."
+     "text": "It was the gearshift that ended it. She shifted her knee and came down on it, and drew a breath in through her teeth. She held still, and looked at the dash, where the small green clock was the only thing in the car that could be read."
     },
     {
      "t": "p",
@@ -6187,7 +6187,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "She drove him home with all four windows down to clear the glass. The air was cold at fifty miles an hour and smelled of cut fields. Her hair went everywhere, and she let it. She drove with one hand. The other was on the gear lever with his under it, the way they had come."
+     "text": "She drove him home with all four windows down to clear the glass. The air was cold at fifty miles an hour and smelled of cut fields. Her hair went everywhere, and she let it. She drove with one hand. The other was on the gearshift with his under it, the way they had come."
     },
     {
      "t": "p",
@@ -6233,7 +6233,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "It was the student station. It was Northwestern at Indiana, from Armstrong Stadium, and the voice calling it belonged to a girl he had left at a quarter to ten on Wednesday with a roster in her hand and the stresses pencilled in over every name."
+     "text": "It was the student station. It was Northwestern at Indiana, from Armstrong Stadium, and the voice calling it belonged to a girl he had left at a quarter to ten on Wednesday with a roster in her hand and the stresses penciled in over every name."
     },
     {
      "t": "p",
@@ -7329,7 +7329,7 @@ CC.registerEpisode({
     },
     {
      "t": "end",
-     "summary": "A nail with a turn of blue tape on it, and a game on a truck radio. A seventeenth birthday in a Carmel kitchen. A pegboard, a phone bill, and two people who had each read it. A week with no doorways in it. A fork held out across a sofa. A story told at the Union by the girl it was about. A roster with the stresses pencilled in. A manila envelope at a side door, and a list read out in daylight. A question in a moving car, and three words for an answer. The fifth of every month. A card table, a pretzel, a number read off a wrist. A card on a mirror. A spoonful of somebody else’s peanut butter. Season Six is four weeks old."
+     "summary": "A nail with a turn of blue tape on it, and a game on a truck radio. A seventeenth birthday in a Carmel kitchen. A pegboard, a phone bill, and two people who had each read it. A week with no doorways in it. A fork held out across a sofa. A story told at the Union by the girl it was about. A roster with the stresses penciled in. A manila envelope at a side door, and a list read out in daylight. A question in a moving car, and three words for an answer. The fifth of every month. A card table, a pretzel, a number read off a wrist. A card on a mirror. A spoonful of somebody else’s peanut butter. Season Six is four weeks old."
     }
    ]
   }

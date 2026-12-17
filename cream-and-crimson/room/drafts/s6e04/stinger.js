@@ -21,6 +21,6 @@ PART('stinger', {
     { t: 'p', text: "She turned off the light over the stove." },
     { t: 'card', kind: 'act', text: "END OF EPISODE FOUR." },
     { t: 'card', kind: 'act', text: "Next: “Unanimous.”" },
-    { t: 'end', summary: "A nail with a turn of blue tape on it, and a game on a truck radio. A seventeenth birthday in a Carmel kitchen. A pegboard, a phone bill, and two people who had each read it. A week with no doorways in it. A fork held out across a sofa. A story told at the Union by the girl it was about. A roster with the stresses pencilled in. A manila envelope at a side door, and a list read out in daylight. A question in a moving car, and three words for an answer. The fifth of every month. A card table, a pretzel, a number read off a wrist. A card on a mirror. A spoonful of somebody else’s peanut butter. Season Six is four weeks old." }
+    { t: 'end', summary: "A nail with a turn of blue tape on it, and a game on a truck radio. A seventeenth birthday in a Carmel kitchen. A pegboard, a phone bill, and two people who had each read it. A week with no doorways in it. A fork held out across a sofa. A story told at the Union by the girl it was about. A roster with the stresses penciled in. A manila envelope at a side door, and a list read out in daylight. A question in a moving car, and three words for an answer. The fifth of every month. A card table, a pretzel, a number read off a wrist. A card on a mirror. A spoonful of somebody else’s peanut butter. Season Six is four weeks old." }
   ]
 });

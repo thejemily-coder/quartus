@@ -18,7 +18,7 @@ PART('north_lot', {
   heat: 0,
   blocks: [
     { t: 'p', text: "Teo lit the grill off the open gate of a brother’s pickup at twenty to four, and Wes went for his pocket with his thumb. He was looking for a nail. It was on his desk at the house, standing on its head in a jar lid with its turn of blue tape still on the shank, and he knew that, and his thumb went looking anyway." },
-    { t: 'p', text: "He had had about three hours of sleep in two nights. He had walked out of Forest Quad at ten past six that morning past men already putting up a tent to the north, and he had come here, more or less, by way of a shower. The afternoon was warm and bright. The lots around the stadium had been filling since noon, and the light on them was going gold early, as it does at the end of September, so that every windshield in the place had a sun in it." },
+    { t: 'p', text: "He had had about three hours of sleep in two nights. He had walked out of Forest Quad at ten past six that morning past men already putting up a tent to the north, and he had come here, more or less, by way of a shower. The lots around the stadium had been filling since noon, and every windshield in the place had the sun in it." },
     { t: 'p', text: "It was a night game. That gave a tailgate a long time to be a tailgate." },
     { t: 'p', text: "Lambda Nu had a row by the fence. Teo had the grill and the tongs and the opinions. Sully was on a cooler with his bad knee out in front of him and his phone face down on the lid; whatever the number was today, it was his, and he was not saying it. Rhett ran the cornhole boards as a judge runs a docket, in a seersucker jacket nobody had asked him to wear, and he had already fined two sophomores for a foot fault and a third for contempt. Drew had the playlist clicker for tonight in his shirt pocket, six hours early, because a president plans." },
     { t: 'p', text: "Colin’s binder was on the seat of the truck. It lived with Wes now, with the office. Colin had left a green tab in it in May that said *GAME DAYS* in his square capitals, and under the tab, in the same hand: *Wristbands at the door. Count the door. An open door means you count the door.* Wes had read it twice in the cab and put it back, which was more than he had done with most of the books he was paying for." },
@@ -77,7 +77,7 @@ PART('north_lot', {
       { tag: 'Correct', text: "“She’s got a name.”",
         fx: { flag: { s6IceQueen: 'name' }, log: "Sat Sep 25, the tailgate. A Zeta sophomore called Caroline the ice queen of Jordan. I was in his face before I'd thought about it. I told him she had a name." },
         blocks: [
-          { t: 'p', text: "“She’s got a name,” he said. It came out at job-site volume, the voice for a man two roofs over. “It’s on the door of a house up that hill. You can read it off the mailbox if you can’t say it.”" },
+          { t: 'p', text: "“She’s got a name,” he said. It came out at job-site volume, the voice for a man two roofs over. “It’s on the byline of the paper you wipe your grill with. You can read it if you can’t say it.”" },
           { t: 'p', text: "Raskin’s mouth opened on the start of something and stayed open." }
         ] }
     ] },

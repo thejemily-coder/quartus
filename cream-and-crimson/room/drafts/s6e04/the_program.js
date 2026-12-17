@@ -4,7 +4,7 @@
 //    Darius ran his first and kept it down: "Kept it down, sir." Isaiah makes his. "That's the program." (his credo; said last Tuesday; marked as his refrain, not new).
 // b2 Simone, a rubber-banded brick of chemistry cards; Wes holds the brick for one set; "Mm." once.
 // b3 Sully 221, on the back of his hand in pen, at breakfast; Wes says it back. sully +1 (<35).
-// b4 Wells 4: Lincoln (wire printout), Ruth Ann (Timex: seventeen on, three off), Owen as a pencilled guest (the tie for Thursday's open house; Ruth Ann rules),
+// b4 Wells 4: Lincoln (wire printout), Ruth Ann (Timex: seventeen on, three off), Owen as a penciled guest (the tie for Thursday's open house; Ruth Ann rules),
 //    Caroline in the chair BESIDE Wes, due at the newsroom at five. Federalist 51 (verified lines). Cloture on the defense bill failed 56-43 (V).
 //    m6 s6e04m6_cloture (in | out) -> s6e4Cloture. Lincoln "Quite." only on in; "Counsel" once; "Ambassador" once (at the door).
 // b5 bids six days off; nobody says so. b6 her ankle against his for the session; she leaves 4:50.

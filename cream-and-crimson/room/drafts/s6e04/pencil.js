@@ -32,7 +32,7 @@ PART('pencil', {
     { t: 'p', text: "“That is not a thing a note can be.” She struck the second *officially* with one line and wrote nothing over it. Then she put the point of the pencil on his question mark. “No. You think it is a joke at his expense. It is the only sentence in the piece that is at theirs. If I take it out, he is scenery.”" },
     { t: 'p', text: "He read it again. She was right. He had been protecting Garland from a sentence that was on Garland’s side. He rubbed out the question mark with his thumb." },
     { t: 'p', text: "Somebody rapped twice on the roof of the car." },
-    { t: 'p', text: "It was Pohl. She was going down the row with a notebook and a pencil behind each ear, counting the permit stickers in the windscreens. Some freshman had filed a parking story, and Gretchen Pohl did not run a freshman’s number until she had walked it. She had not stopped. She had only knocked, as people knock on a desk in passing." },
+    { t: 'p', text: "It was Pohl. She was going down the row with a notebook and a pencil behind each ear, counting the permit stickers in the windshields. Some freshman had filed a parking story, and Gretchen Pohl did not run a freshman’s number until she had walked it. She had not stopped. She had only knocked, as people knock on a desk in passing." },
     { t: 'p', text: "Caroline lowered the window one inch." },
     { t: 'p', text: "“Forty-one, Pohl. I counted on the way in.”" },
     { t: 'p', text: "Pohl wrote it down without breaking step. She looked into the car once. She saw a reporter with pages on her knee and a boy holding a pencil over them, which she saw in that building forty times a day. She did not ask whose pages they were. The window went up." },

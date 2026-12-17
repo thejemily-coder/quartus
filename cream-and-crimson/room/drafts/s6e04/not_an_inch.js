@@ -22,7 +22,7 @@ PART('not_an_inch', {
         fx: { flag: { s6NotAnInch: 'direct' }, log: "Thu Sep 23, her car. I asked her straight whether I should pull back from her in front of people." },
         blocks: [
           { t: 'p', text: "“In the house,” he said. “Monday. Tonight. Should I be pulling back? In front of people.”" },
-          { t: 'p', text: "He said it to the windscreen. He gave her no reason. He listened for her to ask for one, and she did not. She was not a person who asked why a question had been put. She only looked to see whether it was a real one." }
+          { t: 'p', text: "He said it to the windshield. He gave her no reason. He listened for her to ask for one, and she did not. She was not a person who asked why a question had been put. She only looked to see whether it was a real one." }
         ] },
       { tag: 'Sideways', text: "“Your arm. The fork. Your feet. In front of everybody. Do you want less of that?”",
         fx: { flag: { s6NotAnInch: 'sideways' }, log: "Thu Sep 23, her car. I asked her whether she would rather I didn't answer her in front of a room." },
@@ -53,7 +53,7 @@ PART('not_an_inch', {
     { t: 'p', text: "“You are repeating. It is different.”" },
     { t: 'p', text: "“I’m agreeing by repeating.”" },
     { t: 'p', text: "“That is how a parrot agrees.” Her mouth was not straight. In the light from the dash he could see exactly which way it was not straight, this time." },
-    { t: 'p', text: "Her right hand came off the gear lever. It crossed the handbrake in the dark and found his hand on his knee, and she did not have to look for it. She took it and brought it back with her, and set it on the knob of the lever, and put her own hand over it." },
+    { t: 'p', text: "Her right hand came off the gearshift. It crossed the handbrake in the dark and found his hand on his knee, and she did not have to look for it. She took it and brought it back with her, and set it on the knob of the lever, and put her own hand over it." },
     { t: 'p', text: "The road rose and bent. She changed up, with his hand under hers, and he felt the gate of the gears go through his palm. A half mile on there was a stop sign at a crossroads with a grain bin at it. She changed down for that with her wrist. She did not let go either time. He had never been taken through a gearbox by the hand before." },
     { t: 'p', text: "Nobody was at the crossroads. She stopped for the sign all the same, a full stop, and looked both ways, and went on." },
     { t: 'p', text: "After a while she turned her eyes to the clock in the dash. It was a small green clock, and it kept good time, because she had set it herself." },
@@ -62,7 +62,7 @@ PART('not_an_inch', {
     { t: 'p', text: "She was listening. She had let the car slow a little to hear it over the road. It is a small sound, a watch being wound, and a dry one. He saw her count them. Her lips did not move, but her finger did, on the wheel, and at twenty it stopped a half second before he did." },
     { t: 'p', text: "“Twenty,” she said." },
     { t: 'p', text: "“Twenty.”" },
-    { t: 'p', text: "She put out her hand, palm up, on the gear lever, without looking. He put his in it. A mile farther on there was a gravel pull-off beside a field, and she slowed for it." }
+    { t: 'p', text: "She put out her hand, palm up, on the gearshift, without looking. He put his in it. A mile farther on there was a gravel pull-off beside a field, and she slowed for it." }
   ],
   next: 'the_fifth'
 });

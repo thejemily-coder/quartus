@@ -19,7 +19,7 @@ PART('friday_house', {
   heat: 2,
   blocks: [
     { t: 'p', text: "He carried ice. There were eleven bags of it in the back of Teo’s car and two steel tubs on the kitchen floor, and for most of two hours on Friday evening Wes went between them with a bag on each shoulder while the kitchen radio, on top of the refrigerator, did women’s soccer." },
-    { t: 'p', text: "It was the student station. It was Northwestern at Indiana, from Armstrong Stadium, and the voice calling it belonged to a girl he had left at a quarter to ten on Wednesday with a roster in her hand and the stresses pencilled in over every name." },
+    { t: 'p', text: "It was the student station. It was Northwestern at Indiana, from Armstrong Stadium, and the voice calling it belonged to a girl he had left at a quarter to ten on Wednesday with a roster in her hand and the stresses penciled in over every name." },
     { t: 'p', text: "“Indiana has it wide on the near side. One touch, two, and she is taken down from behind. That’s a whistle. Free kick, crimson, thirty yards.”" },
     { t: 'p', text: "She was quick. She did not lose the ball once in the time it took him to empty four bags. She had every name, and she said them as if she had grown up down the street from them." },
     { t: 'p', text: "“For those of you just joining us, this is women’s soccer on WIUX, I’m Piper Stroud, and I have been told that in this sport the clock goes up. I’ve checked. It goes up.”" },

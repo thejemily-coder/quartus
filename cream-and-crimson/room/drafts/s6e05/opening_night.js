@@ -20,11 +20,10 @@ PART('opening_night', {
     { t: 'p', text: "He had passed. It was a fair pass, a B with a minus that somebody had considered and then left on. He looked at it for a while. Three rows down, Meera Iyer turned around in her seat for the first time since September. She looked at the paper on his desk, which was face up, and then at him, and then she turned back to the front without a word. She had not said a thing. That was how he knew. If she had been behind him she would have said so; she would have considered it a matter of record." },
     { t: 'p', text: "Fine, he would tell his father on Sunday. It was getting harder to say. Every week it was a little more like lifting something." },
     { t: 'card', kind: 'time', text: "11:40 AM" },
-    { t: 'p', text: "Rahm Emanuel had resigned that morning as the President’s chief of staff to go home and run for mayor of Chicago, and Teo, who was from the Region and therefore regarded Chicago as an annex, was unbearable about it at lunch. He stood at the end of the long table with a sandwich and explained the Daley machine to six pledges in neckties who had not asked. “You don’t quit the White House,” Teo said. “You get promoted out of it. That’s the city. That’s how it works up there.” Jalen Mayfield wrote it down. Rhett, passing, told him to stop writing down Teo." },
     { t: 'p', text: "Rhett had a job for him. The pledge class’s paperwork had to go to the national office by certified mail, today, and the house’s postage meter had died in the spring. So at noon Wes was downtown, in the post office, in a line of four people under a poster about stamps with birds on them, holding a fat envelope addressed to Ohio." },
     { t: 'p', text: "Lincoln was at the counter." },
-    { t: 'p', text: "He had a manila envelope of his own on the counter, sealed, with a typed label, and the clerk was weighing it. Lincoln paid for something else as well; the clerk tore a receipt off a money order and gave it to him, and Lincoln folded it once along a line that was already there, and put it in his wallet, behind the student ID. He did it with his back to the line. When he turned around with his wallet still in his hand he saw Wes, and Wes saw him see it." },
-    { t: 'p', text: "Lincoln did not hurry, and he did not put the wallet away any faster than he had been going to." },
+    { t: 'p', text: "He had a manila envelope of his own on the counter, sealed, with a typed label, and the clerk was weighing it. When he turned around he saw Wes, and Wes saw him see it." },
+    { t: 'p', text: "Lincoln did not hurry." },
     { t: 'p', text: "“I have a standing appointment,” he said." },
     { t: 'p', text: "“On the first?”" },
     { t: 'p', text: "“On the first.”" },
@@ -52,16 +51,16 @@ PART('opening_night', {
           { t: 'p', text: "Thirteen, in two hundred and sixty-six days. Teddy did not need the sheet. He had done the subtraction in his head on the way home." }
         ] }
     ] },
-    { t: 'card', kind: 'time', text: "7:05 PM · the Showplace on the east side" },
-    { t: 'p', text: "Everybody called it the Showplace on the east side, and on the first night of *The Social Network* half the row went to the early show. It was a movie about the website everybody in the lobby was on, and it was opening night, and that was reason enough for a fraternity and two sororities to stand in one carpeted room with their coats on and pretend they had come for the popcorn." },
-    { t: 'p', text: "The Lambdas came as a clump. The six pledges came in neckties, because Drew had said neckties, and stood together near the concession stand like a delegation that had lost its embassy. Sully had a large Coke and his bad knee. Teo had a theory about Rahm that he was still having." },
+    { t: 'card', kind: 'time', text: "Friday evening · the theater on the east side" },
+    { t: 'p', text: "It was the big multiplex on the east side, and on the first night of *The Social Network* half the row went to the early show. It was a movie about the website everybody in the lobby was on, and it was opening night, and that was reason enough for a fraternity and two sororities to stand in one carpeted room with their coats on and pretend they had come for the popcorn." },
+    { t: 'p', text: "The Lambdas came as a clump. The six pledges came in neckties, because Drew had said neckties, and stood together near the concession stand like a delegation that had lost its embassy. Sully had a large Coke and his bad knee. Teo had a theory about Rahm Emanuel that he had been having since noon." },
     { t: 'p', text: "Immy Daugherty came through the lobby with three people from her seminar, in the gray cardigan and her glasses up on her head. She did not stop. She went past him at walking pace and looked up at him on the way." },
-    { t: 'p', text: "“Kincaid,” she said. “I hear you’re a breed now.”" },
-    { t: 'p', text: "And she was gone, into the big theater, before he could think of anything a breed would say. Her friends looked back at him over their shoulders. Immy did not." },
+    { t: 'p', text: "“Kincaid,” she said. “I hear you’ve been assigned a species.”" },
+    { t: 'p', text: "And she was gone, into the big theater, before he could think of anything a species would say. Her friends looked back at him over their shoulders. Immy did not." },
     { t: 'set', fx: { flag: { s6e5Immy: true } } },
     { t: 'p', text: "He was at the butter pump with Sully’s popcorn, because Sully could not stand at a butter pump on that knee, when a girl beside him in a Kappa Rho sweatshirt with a pen on a string around her neck put her own bucket under the spout, pumped twice, looked at what came out, and spoke to it. Natalie Weller. She had sat on his left in the television room on a Monday in September and wanted to know what a nickel was." },
     { t: 'p', text: "“Okay, so,” she said to the pump, and then to him, “is it literally butter, or is it a concept of butter.”" },
-    { t: 'p', text: "He laughed. It got out of him before he had decided anything about it, a real laugh, at a butter pump. She looked pleased and surprised, as if she had thrown a ball at a wall and it had come back to her hand." },
+    { t: 'p', text: "He laughed at a butter pump. She looked pleased and surprised, as if she had thrown a ball at a wall and it had come back to her hand." },
     { t: 'p', text: "“It’s a concept,” he said." },
     { t: 'p', text: "“That’s what I thought. I’m pre-med. I’m going to look it up and be upset.” She pumped once more anyway, on principle, and went back to her sisters with the bucket held out in front of her like a lantern." },
     { t: 'if', cond: "(s['natalie.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'natalie.spark': 1 } } } ] },
@@ -70,11 +69,11 @@ PART('opening_night', {
     { t: 'p', text: "Thirty people looked at Wes. It had been a week. They looked the way people look at a thing they have already heard about." },
     { t: 'p', text: "“I’ve got the pledges,” Wes said." },
     { t: 'p', text: "“Good man.” Reid pointed at him across the lobby, delighted. “Raise ’em right.”" },
-    { t: 'p', text: "Caroline was at Reid’s side, in a green sweater, with his arm around her waist and a half step of air between her shoulder and his that nobody in the lobby would have known to measure. Kasia and Bernie were behind them. She did not turn when Reid called. She looked across the lobby at the Lambda Nu clump the way she would have looked at any of them, and nodded once, to Wes, as one nods to a member of a house one knows. It was a very small nod. He had been told on Thursday night what it would be worth. He knew to the penny." },
+    { t: 'p', text: "Caroline was at Reid’s side, in a green sweater, with his arm around her waist and the same gap at the hip that nobody in the lobby would have known to measure. Kasia and Bernie were behind them. She did not turn when Reid called. She looked across the lobby at the Lambda Nu clump the way she would have looked at any of them, and nodded once, to Wes, as one nods to a member of a house one knows. It was a very small nod. He had been told on Thursday night what it would be worth. He knew to the penny." },
     { t: 'p', text: "Kasia looked at him too, after Caroline had looked away. Then at the popcorn in his hands. Then at the ceiling." },
-    { t: 'p', text: "Piper came in at ten past seven, on her own, with her roommate and a loose knot of Sig Thetas who had come down together from the house. She went to the counter and bought a box of Junior Mints, and while the boy made change she turned around and looked at the lobby, and found him in it. Her chin came up an inch. That was all. She took her change and went with the Sig Thetas into the big theater and to a row of their own, and he went with his house, and nothing about it looked like anything." },
+    { t: 'p', text: "Piper came in a few minutes after the Lambdas, on her own, with her roommate and a loose knot of Sig Thetas who had come down together from the house. She went to the counter and bought a box of Junior Mints, and while the boy made change she turned around and looked at the lobby, and found him in it. Her chin came up an inch. That was all. She took her change and went with the Sig Thetas into the big theater and to a row of their own, and he went with his house, and nothing about it looked like anything." },
     { t: 'p', text: "Inside, the lights were still up and the screen was showing trivia questions about other movies. The Kappa Rhos and Zetas went down the left aisle; Caroline and Reid took seats two rows ahead of the Lambdas and to the left, near the aisle. Natalie Weller ended up two seats from the end of the Lambda row. Bernie had seated her. Bernie seated everyone. The Lambdas spread out across the middle, and there was a moment, with a bucket of popcorn in each hand, when it was still possible to sit anywhere." },
-    { t: 'choice', id: 's6e05c9_seat', style: 'action', prompt: "Theater six, the lights still up. Who you sit next to for two hours.", options: [
+    { t: 'choice', id: 's6e05c9_seat', style: 'action', prompt: "The big theater, the lights still up. Who you sit next to for two hours.", options: [
       { tag: 'The pledges', text: "Between Lincoln and Owen.",
         fx: { flag: { s6SocialNetwork: 'pledges' }, log: "Fri Oct 1, The Social Network. I sat between Lincoln and Owen, the house's two new pledges." },
         blocks: [
@@ -103,6 +102,9 @@ PART('opening_night', {
           { t: 'p', text: "She watched them, when they came, the way a mock-trial witness watches another witness: leaning forward, her lips moving very slightly, grading. Once she said, under her breath, “Objection. Narrative,” and one of the desk girls laughed into her sleeve." }
         ] }
     ] },
+    { t: 'if', cond: "f.s6SocialNetwork !== 'isaiah'", then: [
+      { t: 'p', text: "Down at the aisle end of the row Simone was holding index cards up in front of Isaiah’s face under the armrest light, one at a time. Isaiah caught Wes looking and lifted two fingers off the armrest without turning his head. Monday, five-fifteen. Neither of them had to say it." }
+    ] },
     { t: 'if', cond: "f.s6SocialNetwork === 'isaiah'", then: [
       { t: 'choice', id: 's6e05m11_cards', style: 'action', prompt: "Simone holds out the deck. The trailers haven’t started.", options: [
         { tag: 'Take them', text: "Take the deck. Drill him.",
@@ -124,9 +126,9 @@ PART('opening_night', {
     ] },
     { t: 'p', text: "Then it was dark, and the trailers, and then the film." },
     { t: 'p', text: "Two rows ahead of him and to the left, against the light off the screen, he could see the back of Reid’s head and the line of a green shoulder beside it. Twice in two hours her head turned a quarter of the way toward the aisle, toward nothing in particular, and stayed there a second, and came back. That was all. He did not count anything else. He did not let himself." },
-    { t: 'p', text: "It opened on a boy and a girl at a table in a bar, talking too fast for either of them to win. There were twins in a rowing shell on a river in England, losing by a length they could not believe. It ended on the boy alone at a long table in a borrowed office late at night, with a page open in front of him, pressing a key, and pressing it again, and waiting." },
-    { t: 'p', text: "When the lights came up nobody said anything. That was the strange thing. Three hundred people from a campus where everybody was on the site, and nobody said a word. They stood up and put on their coats and went up the aisles toward the doors under the end credits, while a piano played the same few notes over and over, very quietly, under something darker that did not resolve. It followed them out into the lobby, a figure of four or five notes, like somebody pressing the same key." },
-    { t: 'p', text: "In the lot it was a little after half past nine and mild. Teo said the grill was still warm if anybody was hungry, which meant that he was going to light it again, and the house began to drift toward its cars, and so did everybody else on the row." }
+    { t: 'p', text: "It opened on a boy and a girl at a table in a bar, talking too fast for either of them to win. There were twins in a rowing shell on a river in England, losing a race they could not believe. It ended on the boy alone at a long table in a borrowed office late at night, with a page open in front of him, pressing a key, and pressing it again, and waiting." },
+    { t: 'p', text: "When the lights came up nobody said anything. That was the strange thing. Three hundred people from a campus where everybody was on the site, and nobody said a word. They stood up and put on their coats and went up the aisles toward the doors under the end credits, while the Beatles sang about being a rich man, cheerfully, over a boy refreshing a page. It followed them out into the lobby, a bright tune that nobody could stand to hum." },
+    { t: 'p', text: "In the lot it was a little after half past nine. Teo said the grill was still warm if anybody was hungry, which meant that he was going to light it again, and the house began to drift toward its cars, and so did everybody else on the row." }
   ],
   next: 'the_porch'
 });

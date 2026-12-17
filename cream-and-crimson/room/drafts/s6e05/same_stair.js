@@ -43,7 +43,7 @@ PART('same_stair', {
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
       { from: 'Whitney Blanton', text: "Tonight. Late. Same stair.", time: 'Wed 9:40 PM' }
     ] },
-    { t: 'p', text: "Three sentences, each with its capital and its full stop, and no question mark anywhere. She had told him in August that she would be the one who said when. This was her saying it." },
+    { t: 'p', text: "Three sentences, each with its capital and its period, and no question mark anywhere. She had told him in August that she would be the one who said when. This was her saying it." },
     { t: 'choice', id: 's6e05c8_stair', style: 'phone', app: 'sms', thread: 'Whitney Blanton', time: 'Wed 9:43 PM', prompt: "*Tonight. Late. Same stair.*", options: [
       { tag: 'Plain', text: "*it’s unlocked.*", sms: "it's unlocked.",
         fx: { flag: { s6e5Whitney: 'unlocked', s6WhitneyOne: true }, log: "Wed Sep 29. Whitney texted: Tonight. Late. Same stair. I told her it was unlocked." },
@@ -67,7 +67,7 @@ PART('same_stair', {
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Whitney Blanton', items: [
             { from: 'Whitney Blanton', text: "One word. I approve.", time: 'Wed 9:44 PM' }
           ] },
-          { t: 'p', text: "He read that and found he was sitting up straighter, like a man who had been marked present." }
+          { t: 'p', text: "He read that and found he was sitting up straighter." }
         ] }
     ] },
     { t: 'p', text: "The house went down by degrees. Through the wall Sully’s light went off at half past eleven, as it did every night, because Sully got up at five. At midnight Wes went down the back stair in his socks and put his hand on the bolt. It was drawn. He left it drawn." },
@@ -103,7 +103,7 @@ PART('same_stair', {
     { t: 'p', text: "He waited. Nothing came after it. She did not ask what had been said in the lot, or to whom, or about whom. She did not say one name. She had told him what was on her shelf, and she left it there." },
     { t: 'p', text: "“Discreetly,” Whitney said, after a while, pleased with herself. “Which means infrequently.”" },
     { t: 'p', text: "“You said that in August.”" },
-    { t: 'p', text: "“I’m consistent. It’s my one vice.” She turned her head on his pillow. “Five weeks and three days, if you’re keeping the books, and I know you are. That’s infrequent. I’d call that a lady keeping her word.” She sat up. “I’m going to turn over now, and you’re going to use the other one of those. And this time I’d like you not to be quite so polite about it.”" },
+    { t: 'p', text: "“I’m consistent. It’s my one vice.” She turned her head on his pillow. “Five weeks and four days, if you’re keeping the books, and I know you are. That’s infrequent. I’d call that a lady keeping her word.” She sat up. “I’m going to turn over now, and you’re going to use the other one of those. And this time I’d like you not to be quite so polite about it.”" },
     { t: 'p', text: "She turned over. She put a pillow under her hips and her cheek on her folded arms, and looked back at him over her shoulder while he got the second one on, and said, “Go on, then.” He knelt behind her and took her by the hips and pushed into her from behind in one stroke, and her eyes shut, and she said “*Yes*. That,” into her own arm. He was not polite about it. He fucked her hard and steady with his hands on her waist, and she pushed back against every stroke and told him so, in pieces, “there, right there, don’t you dare slow down,” until she ran out of pieces. She got a hand under herself. She came with her face pressed into the mattress and her back arched and one long shaking breath that she kept, by an effort he could see in her shoulders, from being a sound. He held still in her while it went through her, and then she said “Now you,” and he let go." },
     { t: 'p', text: "The house made no noise at all." },
     { t: 'if', cond: "(s['whitney.interest'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'whitney.interest': 1 } } } ] },
@@ -140,10 +140,9 @@ PART('same_stair', {
     { t: 'card', kind: 'time', text: "Thu 4:20 AM · North Jordan Avenue" },
     { t: 'p', text: "Whitney Blanton drove the long way around and came down Jordan from the north with her lights on low, at twenty miles an hour." },
     { t: 'p', text: "She passed Lambda Nu. The porch was dark and the glider on it was empty. She did not look back at it in the mirror." },
-    { t: 'p', text: "Kappa Rho’s side door was locked until six, by a house rule older than she was. She put the Lexus in its own space, nose out. She went around by the trash enclosure to the kitchen and took out a brass key, which she was not supposed to have and had had since before she was initiated." },
+    { t: 'p', text: "Kappa Rho’s side door was locked until six, by a house rule older than she was. She put the Lexus in its own space, nose out. She went around by the trash enclosure to the kitchen and took out a brass key." },
     { t: 'p', text: "The kitchen smelled of bleach and tomorrow’s bread. She carried her shoes. She was on the back stairs by half past four." },
-    { t: 'p', text: "On the second-floor landing one door had light under it. Whitney did not slow down. She went by the light on the balls of her feet and on up." },
-    { t: 'p', text: "In her own room she did not turn on a lamp. She hung the coat in the dark. She took her earrings out in the dark, one and then the other, and laid them in the dish by feel, where they made two small sounds, and then she stood for a moment with her hand on the dish before she went to bed." }
+    { t: 'p', text: "In her own room she did not turn on a lamp. She hung the coat in the dark. She took her earrings out in the dark, one and then the other, and laid them in the dish by feel, where they made two small sounds." }
   ],
   next: 'twice'
 });

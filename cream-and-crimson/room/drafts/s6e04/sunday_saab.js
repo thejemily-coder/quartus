@@ -71,7 +71,7 @@ PART('sunday_saab', {
     { t: 'p', text: "“Then I shall not refuse it.”" },
     { t: 'p', text: "He opened the foil on the armrest between them. The cake had gone a little flat on the drive, and the icing had taken the print of the foil. They ate it with the one fork, out of the wrapping, handing the fork across. She took the corner with the most icing on it and did not pretend that she had not. The engine ran. Somewhere in the house above them a toilet flushed, and a door shut, and nobody came to a window." },
     { t: 'p', text: "She had not said a word about Friday on the telephone last night. He had thought it might be a week." },
-    { t: 'p', text: "She put the fork down on the foil. She looked straight ahead, at the windscreen and the back of the house beyond it." },
+    { t: 'p', text: "She put the fork down on the foil. She looked straight ahead, at the windshield and the back of the house beyond it." },
     { t: 'p', text: "“I shouted at you on a porch,” she said. “I have not raised my voice since I was eleven. I do not propose to discuss it. I am telling you it is spent.”" },
     { t: 'p', text: "It was her ordinary voice. There was nothing held down under it. He had listened for that for ten days, as a man listens to an engine after a noise, and it was not there." },
     { t: 'p', text: "“Okay,” he said." },

@@ -21,7 +21,7 @@ PART('brothers_girlfriend', {
     { t: 'p', text: "“That’s my guy,” he said. “Brother’s girlfriend.”" },
     { t: 'p', text: "His voice did a thing on the second half that Wes had not heard it do before. Reid heard it too. He looked away, over Wes’s head, at the stadium, at the long gray side of it going gold in the last of the sun, and he gave that a second, two seconds, with his jaw working. Then he looked back. His eyes were wet at the corners and he did not seem to mind who saw it." },
     { t: 'p', text: "“Raskin’s a sophomore,” he said. “I’ll handle Raskin.”" },
-    { t: 'choice', id: 's6e05c3_shoulder', style: 'dialogue', prompt: "Reid’s whole hand on your shoulder. He means every word of it.", options: [
+    { t: 'choice', id: 's6e05c3_shoulder', style: 'dialogue', prompt: "Reid’s whole hand on your shoulder.", options: [
       { tag: 'Easy', text: "“Anytime.”",
         fx: { flag: { s6BrothersGirl: 'anytime' }, log: "Sat Sep 25, the tailgate. Reid found me and thanked me for standing up for his girlfriend. I told him anytime." },
         blocks: [
@@ -50,22 +50,22 @@ PART('brothers_girlfriend', {
     { t: 'p', text: "The tent laughed again. It was a different laugh from the first one. This one had Reid in it, and so it was warm all the way through, and Wes stood in the middle of it with Reid’s hand on him and took it." },
     { t: 'p', text: "Caroline was four feet away." },
     { t: 'p', text: "She was holding a cup with both hands, low, in front of her, the way she held a cup when she was not going to drink from it. She had turned when Reid began. She looked at Reid the whole time he was telling it. She did not look at Wes at all." },
-    { t: 'p', text: "“Did he,” she said, when Reid got to the end." },
-    { t: 'p', text: "That was all. It was not a question; there was no question mark anywhere in it. Reid took it as applause. He let go of Wes at last and put the same arm around her, and she stood inside it as she stood inside it on Fridays, upright and correct and a half step of air away from him at the hip. When the arm settled she turned, with no hurry, to say something to Bernie about the ice, and the half step stayed where it was. Reid did not notice. He was telling it again, to Dez Fuller, who had come in late." },
+    { t: 'p', text: "When Reid got to the end she said nothing at all, and let him take the silence as applause." },
+    { t: 'p', text: "Reid took it that way. He let go of Wes at last and put the same arm around her, and she stood inside it as she stood inside it on Fridays, upright and correct and a half step of air away from him at the hip. When the arm settled she turned, with no hurry, to say something to Bernie about the ice, and the half step stayed where it was. Reid did not notice. He was telling it again, to Dez Fuller, who had come in late." },
     { t: 'p', text: "“Best dog on the row,” Wes heard him say, from the other side of the cooler. “I’m serious. Best dog on the row.”" },
-    { t: 'p', text: "There was no suspicion in it anywhere, and no test. Reid had found a man who had gone across a parking lot for him, and he had put that man in the place where he kept the people he did not have to think about. He looked lighter than Wes had ever seen him, lighter than at noon, as if he had been carrying something all day that he had not known was in his pocket and had just taken it out and found it was nothing." },
-    { t: 'p', text: "Kasia was on the far side of the cooler with a can of pop and the camera at her wrist, cap on. She looked at Wes across the lid of it. She did it for exactly as long as it took Bernie to finish a sentence about whether ice counted as a food, which was a long sentence. Her face did nothing. It was not warm. It was a look that had been told one thing at a side door on Thursday and had just seen another thing in a parking lot, and was putting the two side by side. Then Bernie got to the end of the sentence and Kasia said, “It doesn’t,” and looked away." },
+    { t: 'p', text: "There was no suspicion in it anywhere, and no test. He looked lighter than Wes had ever seen him, lighter than at noon, as if he had been carrying something all day that he had not known was in his pocket and had just taken it out and found it was nothing." },
+    { t: 'p', text: "Kasia was on the far side of the cooler with a can of pop and the camera at her wrist, cap on. She looked at Wes across the lid of it. She did it for exactly as long as it took Bernie to finish a sentence about whether ice counted as a food, which was a long sentence. Her face did nothing. It was not warm. Then Bernie got to the end of the sentence and Kasia said, “It doesn’t,” and looked away." },
     { t: 'if', cond: "(s['kasia.guard'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'kasia.guard': 1 } } } ] },
     { t: 'p', text: "Reid caught Hayes going past with a fresh cup and took him by the back of the collar." },
     { t: 'p', text: "“Tomorrow night,” Reid said. “Eight o’clock. The flip chart. Everybody.”" },
     { t: 'p', text: "“The flip chart,” Hayes said, as a man says *the dentist*." },
     { t: 'p', text: "“And wear a shirt, Albright. With buttons. It’s a vote.”" },
     { t: 'p', text: "Hayes said that a vote was exactly when a man ought to be free, and went on with his cup. He nodded to Wes as he passed, a friendly nod, the nod of a man who had given the afternoon a name and was content with the name. Wes nodded back, because it was the cheapest thing to do with his head." },
-    { t: 'p', text: "Caroline did not look at him for the rest of the hour. She talked to Bernie. She talked to a Kappa Rho junior about a professor. She let Reid feed her a chip. When the drums started somewhere over toward the stadium, she turned her head to listen to the drums. When the canvas began to empty toward the gates, she went with Reid and with the canvas, and she did not look back, and Wes, who knew where she was the way a man knows where the sun is, did not have to watch her go to know that she had not." },
+    { t: 'p', text: "Caroline did not look at him for the rest of the hour. She talked to Bernie. She talked to a Kappa Rho junior about a professor. She let Reid feed her a chip. When the drums started somewhere over toward the stadium, she turned her head to listen to the drums. When the canvas began to empty toward the gates, she went with Reid and with the canvas, and she did not look back, and Wes did not have to watch her go to know that she had not." },
     { t: 'card', kind: 'time', text: "6:50 PM" },
     { t: 'p', text: "The Lambdas went in by the north gate in a clump, Sully limping in the middle of it like a man being escorted to his own coronation." },
     { t: 'p', text: "Hannah was at the gate." },
-    { t: 'p', text: "She was in the navy polo with the star of life on the sleeve and black trousers and the black boots he had last seen standing at the foot of a twin bed, and her hair was up, and she had a jump bag at her feet and a radio clipped at her hip. She was beside a gray-haired paramedic with a mustache who was explaining something to her with his hands. She was nodding at him and watching the crowd come through the gate, both at once, the way she did everything." },
+    { t: 'p', text: "She was in the navy polo with the star of life on the sleeve and black pants and the black boots he had last seen standing at the foot of a twin bed, and her hair was up, and she had a jump bag at her feet and a radio clipped at her hip. She was beside a gray-haired paramedic with a mustache who was explaining something to her with his hands. She was nodding at him and watching the crowd come through the gate, both at once, the way she did everything." },
     { t: 'p', text: "She saw him. She lifted one hand, once, the way you wave at a neighbor across a street when you are both carrying groceries." },
     { t: 'choice', id: 's6e05m2_wave', style: 'action', prompt: "Hannah at the north gate, one hand up. She is working.", options: [
       { tag: 'Wave', text: "Wave back.",
@@ -85,16 +85,16 @@ PART('brothers_girlfriend', {
     ] },
     { t: 'card', kind: 'time', text: "7:00 PM" },
     { t: 'p', text: "The game took a page." },
-    { t: 'p', text: "Chappell threw a touchdown pass in the first quarter and another in the first quarter, and the student section, which had come in loud, got louder. He threw a third before Akron had worked out what was happening to it, and a fourth before the half, and every one of them was before the half. At the break it was twenty-eight to thirteen and the band came out onto the field under the lights as if somebody had given it a raise. Sully tried to count the offense’s plays and lost count in the second quarter and started again and lost it again in the same place. When Akron had the ball on third down the whole section held up its keys and shook them, a sound like a thousand drawers of silverware, and Wes held up his and shook them too." },
+    { t: 'p', text: "Chappell threw four touchdown passes before the half, and the student section, which had come in loud, got louder. At the break it was twenty-eight to thirteen and the band came out onto the field under the lights as if somebody had given it a raise. Sully tried to count the offense’s plays and lost count in the second quarter. When Akron had the ball on third down the whole section held up its keys and shook them, a sound like a thousand drawers of silverware, and Wes held up his and shook them too." },
     { t: 'p', text: "The second half was slower. Nobody minded. Indiana scored once more in the third quarter and Akron once in the fourth, and the lights went on burning white over all of it, and the crowd thinned in the fourth quarter the way crowds at Memorial Stadium thin, a few rows at a time, as if the stands were draining. Thirty-five to twenty. Three and oh." },
     { t: 'p', text: "At ten o’clock, by his own wrist, with the fourth quarter half gone, he put his left hand in his lap and wound the Hamilton. Twenty turns. He did it with his eyes on the field." },
     { t: 'p', text: "Sully saw. Sully had been seeing it since the second of the month, on porches and in kitchens and once on a staircase, and he had never said a word about it, and he did not say one now. He shifted his bad knee into the aisle and went on counting plays he had lost count of." },
     { t: 'card', kind: 'time', text: "10:15 PM" },
-    { t: 'p', text: "The phone went in his pocket on the walk out, in the long crowd going north and west toward Jordan under the streetlights." },
+    { t: 'p', text: "The phone went in his pocket on the walk out, in the long crowd going south and west toward Jordan under the streetlights." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Tack', items: [
       { from: 'Tack', text: "saw the score. 35. good D, catcher.", time: 'Sat 10:14 PM' }
     ] },
-    { t: 'p', text: "Akron had scored twenty. That was the joke, and it was a good one, and it was all of Tack in seven words. Wes read it twice going up Fee Lane and put the phone away. He would answer it tomorrow. He was not sure yet what else he would say, and Tack would ask." }
+    { t: 'p', text: "Akron had scored twenty. That was the joke, and it was a good one, and it was all of Tack in seven words. Wes read it twice going down Fee Lane and put the phone away. He would answer it tomorrow. He was not sure yet what else he would say, and Tack would ask." }
   ],
   next: 'open_door'
 });

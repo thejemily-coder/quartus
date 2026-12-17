@@ -18,7 +18,7 @@ PART('the_hall', {
     { t: 'p', text: "She walked him to the stairwell door at seven in a Rushville Lions T-shirt that came to the middle of her thighs, with her hair flat on one side and a pen behind her ear that she had apparently slept with. She held the door with her hip." },
     { t: 'p', text: "“Still a good one,” Lacey said. She had said it once already, last night, and she said it now as she might have confirmed a grade on a paper that had surprised her. “I’m keeping it.”" },
     { t: 'p', text: "Then she let the door go, and it shut on its closer with a long sigh, and he went down five flights of cinderblock and out into the morning." },
-    { t: 'p', text: "It was bright and cool, a morning that made the whole town smell of somebody else’s coffee. On Tenth Street a girl in pajama pants carried a box of doughnuts across the road with both hands, like a ring bearer. Wes walked east with his hands in his pockets, and with the rest of it, and got the phone out at the corner of Jordan." },
+    { t: 'p', text: "It was a morning that made the whole town smell of somebody else’s coffee. On Tenth Street a girl in pajama pants carried a box of doughnuts across the road with both hands, like a ring bearer. Wes walked east with his hands in his pockets, and with the rest of it, and got the phone out at the corner of Jordan." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'wes', text: "saturday, after the game. she knew what she wanted. i didn't say one true thing.", time: 'Sun 7:40 AM' }
     ] },
@@ -33,7 +33,7 @@ PART('the_hall', {
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Colin Ambrose', items: [
       { from: 'Colin Ambrose', text: "Colin Ambrose · incoming call", time: 'Sun 11:24 AM' }
     ] },
-    { t: 'p', text: "“Kincaid.” Colin, from Madison, where it was an hour earlier and already, by his account, colder. “I am calling the risk manager after the first home win of the season. It is a courtesy to the office. Numbers.”" },
+    { t: 'p', text: "“Kincaid.” Colin, from Madison, where it was an hour earlier and already, by his account, colder. “I am calling the risk manager after the first home night game of the season. It is a courtesy to the office. Numbers.”" },
     { t: 'p', text: "“Two hundred and twelve on the door. Zero incidents.”" },
     { t: 'p', text: "“Zero.” Colin let the number sit on the line. He had written every page of that binder and had distrusted every zero anybody ever entered in it. “On premises.”" },
     { t: 'p', text: "Wes looked at the page." },

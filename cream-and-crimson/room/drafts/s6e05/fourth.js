@@ -17,7 +17,7 @@ PART('fourth', {
     { t: 'p', text: "That was what he noticed first. Piper Stroud called everything. She had called a walk to a gas pump. She had called a line for lemon shake-ups. Tonight she went down Eighth Street in the red jacket with DOUG across the back, under the trees, past a porch where four people were still arguing about a movie, and there was no booth in it at all. There was only a girl on a curb, keeping her balance." },
     { t: 'p', text: "“I liked the rowing,” she said, after a block." },
     { t: 'p', text: "“The rowing was good.”" },
-    { t: 'p', text: "“It was the only part where anybody lost by a length and just said so.” She stepped down off the curb for a driveway and back up. “Everybody else in that movie lost and hired a guy.”" },
+    { t: 'p', text: "“It was the only part where anybody lost and just said so.” She stepped down off the curb for a driveway and back up. “Everybody else in that movie lost and hired a guy.”" },
     { t: 'p', text: "Her car was under the streetlight in the middle of the second block, by itself, with a parking ticket from some other month still folded under the wiper. “Decoy,” she said, when he looked at it. “Keeps the next one off.” She walked around to the driver’s side. She did not unlock it. She turned around and leaned back against the door with her hands behind her, and looked at him across the roof." },
     { t: 'if', cond: "f.s6HuhOkay === 'walk'", then: [
       { t: 'p', text: "He had told her on the porch that he would walk her to her car, and she had said she thought he would. Here was the car." }
@@ -72,7 +72,7 @@ PART('fourth', {
     { t: 'p', text: "She looked up at the streetlight instead. She looked at it for a long time, with her chin lifted and the light on the scar through her eyebrow. There were moths in it. She seemed to be counting them. He did not ask her for anything. He did not say *take your time*, or *you don’t have to answer*, or any of the other things a person says to get let off. He stood on the sidewalk and let her look at a light." },
     { t: 'p', text: "“Okay,” Piper said finally. Her voice came out level. “That’s a lot of information for a parking spot.”" },
     { t: 'p', text: "“Yeah.”" },
-    { t: 'p', text: "She brought her eyes down from the light and put them on him. She was not crying, and she was not angry. She looked like a girl in a truck in a parking lot with a wall of screens, deciding which one to put up." },
+    { t: 'p', text: "She brought her eyes down from the light and put them on him. She was not crying, and she was not angry. She looked like a girl in a booth with eight monitors, deciding which one to put up." },
     { t: 'p', text: "“You practiced that,” she said." },
     { t: 'p', text: "“Since about August.”" },
     { t: 'p', text: "“It showed.” She nodded, once, the way she scored things. “Good practice.”" },

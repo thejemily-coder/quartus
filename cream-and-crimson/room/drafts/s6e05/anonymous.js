@@ -30,7 +30,7 @@ PART('anonymous', {
       { tag: 'Twice', text: "Read it twice. Then delete it.",
         fx: { flag: { s6e5Formspring: 'twice' }, log: "Mon Sep 27. Somebody asked on my Formspring whether I was Whitlock's dog. I read it twice, then deleted it." },
         blocks: [
-          { t: 'p', text: "He read it twice, standing still in the middle of the steps with people going around him. He read the *lol* the second time. It was doing a lot of work, the *lol*. It was there so that whoever had typed it could say later that it had been a joke, and it was not a joke. It was a question somebody wanted answered." },
+          { t: 'p', text: "He read it twice, standing still in the middle of the steps with people going around him. He read the *lol* the second time. It was doing a lot of work, the *lol*. It was not a joke. It was a question somebody wanted answered." },
           { t: 'p', text: "Then he pressed the button. The page asked him whether he was sure. He told it yes. It had been on the internet for under two minutes with his name over it, and he had read it twice, and both of those were going to stay true." }
         ] }
     ] },
@@ -50,7 +50,7 @@ PART('anonymous', {
     { t: 'p', text: "Lincoln was on the Ballantine steps eating an apple, in a collared shirt on a Monday, for no reason he would give. He ate apples the way he did everything, by a method, around the equator and then the poles. He watched Wes come up the steps." },
     { t: 'p', text: "“Counsel.”" },
     { t: 'p', text: "“Linc.”" },
-    { t: 'p', text: "“I have heard the term that is being used,” Lincoln said. “On the row, about you. I want to say only this.” He turned the apple a quarter turn and considered it. “Technically a dog is not livestock. Under most state codes it is property. I checked. I thought you would want the correct category.”" },
+    { t: 'p', text: "“Quentin Dunphy brought me the term that is being used,” Lincoln said. “He had it from a boy on his floor, who had it from a Zeta. About you. I want to say only this.” He turned the apple a quarter turn and considered it. “Technically a dog is not livestock. Under most state codes it is property. I checked. I thought you would want the correct category.”" },
     { t: 'p', text: "Wes sat down on the step below him. He found that he was laughing, a little, with no sound." },
     { t: 'p', text: "“Thanks, Linc.”" },
     { t: 'p', text: "“It is a distinction with consequences. Livestock may be taxed. Property may only be stolen.” Lincoln took another bite. He did not mention what night it was, or what would go out on a porch at half past six, and neither did Wes. They sat on the steps and watched the quad until Lincoln’s two-thirty, and the apple came down to its core by stages, on schedule." },

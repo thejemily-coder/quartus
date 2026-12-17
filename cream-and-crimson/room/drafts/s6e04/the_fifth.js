@@ -16,7 +16,7 @@ PART('the_fifth', {
   blocks: [
     { t: 'p', text: "She turned off the engine, and the lights went with it." },
     { t: 'p', text: "For a moment there was nothing at all. Then the field came up out of the dark, a little at a time. It was beans, cut, in rows that ran away from the fence. There was a line of trees at the far side of it. A long way off, perhaps a mile, somebody’s barn had one light on a pole. The sky was clear and had a great deal in it. The engine ticked." },
-    { t: 'p', text: "She had let go of his hand to set the brake, and she did not take it again. She did not turn to him. She sat with both hands in her lap, one laid over the other, and looked through the windscreen at the light on the barn." },
+    { t: 'p', text: "She had let go of his hand to set the brake, and she did not take it again. She did not turn to him. She sat with both hands in her lap, one laid over the other, and looked through the windshield at the light on the barn." },
     { t: 'p', text: "He knew her hands by now. When they were on the wheel at ten and two, she was holding something down. When they were in his shirt, she was done with talking. He had seen them in her lap perhaps three times in a year. It meant that there was room. She would not offer anything, and she would not refuse a thing that was asked." },
     { t: 'p', text: "He had carried one question for eighteen days. On a Sunday morning, the fifth, he had come down Jordan and seen a girl in a navy cardigan mail a card at the blue box on the corner. She had pulled the flap twice to be sure of it. Then she had turned and seen him and waited, and put her arm through his for twenty yards, and he had not asked." },
     { t: 'choice', id: 's6e04c11_fifth', style: 'dialogue', prompt: "Her hands are in her lap. There is room for one question, and you have had it since the fifth.", options: [
@@ -42,7 +42,7 @@ PART('the_fifth', {
           { t: 'p', text: "“Who do you write to?”" }
         ] }
     ] },
-    { t: 'p', text: "She did not look away from the windscreen. She did not take long. He had the sense that the answer had been ready a good while, squared, in a drawer, and that nobody had come for it." },
+    { t: 'p', text: "She did not look away from the windshield. She did not take long. He had the sense that the answer had been ready a good while, squared, in a drawer, and that nobody had come for it." },
     { t: 'p', text: "“My sister,” she said. “On the fifth, every month. She does not write back. I should rather you knew that than wondered.”" },
     { t: 'p', text: "That was all of it. She did not give a name, or a town. She did not say how many months there had been. She set down four sentences on the dash in front of him, in order, and took her hand away." },
     { t: 'p', text: "He had three more questions, each a fair one, and he left them where they were. She had counted out what she was able to give." },
@@ -71,7 +71,7 @@ PART('the_fifth', {
     { t: 'p', text: "It did not ask him for anything. It was not the start of a sentence. She said it as she might have said the name of a town on arriving in it. Then she kissed him again, and that was the rest of what she had meant." },
     { t: 'if', cond: "(s['caroline.tension'] || 0) < 45", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
     { t: 'if', cond: "(s['wes.want'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'wes.want': 1 } } } ] },
-    { t: 'p', text: "It was the gear lever that ended it. She shifted her knee and came down on it, and drew a breath in through her teeth. She held still, and looked at the dash, where the small green clock was the only thing in the car that could be read." },
+    { t: 'p', text: "It was the gearshift that ended it. She shifted her knee and came down on it, and drew a breath in through her teeth. She held still, and looked at the dash, where the small green clock was the only thing in the car that could be read." },
     { t: 'p', text: "“It is twenty to twelve,” she said. She was out of breath. “And this is a motor car. There is a lever in my knee and a wheel in my back, and I have a nine o’clock.”" },
     { t: 'p', text: "“I noticed the car.”" },
     { t: 'p', text: "“I am not complaining of you. I am complaining of Sweden.”" },
@@ -82,7 +82,7 @@ PART('the_fifth', {
     { t: 'p', text: "“Good column.”" },
     { t: 'p', text: "“It was the roofer.”" },
     { t: 'p', text: "He put his hand on the back of her head. She let it stay. They sat like that in a fogged car beside somebody’s beans, and the engine had long since stopped ticking. He thought of a blue box on a corner, and a card going into it on the fifth of every month, and nothing coming back. He did not say anything about it. He had been told so that he would not have to." },
-    { t: 'p', text: "She drove him home with all four windows down to clear the glass. The air was cold at fifty miles an hour and smelled of cut fields. Her hair went everywhere, and she let it. She drove with one hand. The other was on the gear lever with his under it, the way they had come." },
+    { t: 'p', text: "She drove him home with all four windows down to clear the glass. The air was cold at fifty miles an hour and smelled of cut fields. Her hair went everywhere, and she let it. She drove with one hand. The other was on the gearshift with his under it, the way they had come." },
     { t: 'p', text: "Town came back, a light at a time. She went up Jordan past his porch, which was empty, and turned in at the alley, and stopped at the mouth of it, forty yards short of the door. It was where she had stopped on Sunday. He was beginning to think of it as an address." },
     { t: 'p', text: "He had his hand on the door." },
     { t: 'p', text: "“Tomorrow there is a party in your house,” she said." },
