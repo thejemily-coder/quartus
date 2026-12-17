@@ -406,7 +406,7 @@ Rule: DECISIONS > the page > digests > bibles. A **text erratum** is a page slip
 - **SOPHOMORE DARK STRETCH (S6):** begins the night "backup boyfriend" resurfaces and he hooks up; never predatory; the CHEATING RULE holds.
 - **RUMOR CADENCE:** "Whitlock's dog" coined S6; junior year the worst-kept secret; senior year together.
 - No lengthy deliberate silences between Wes and Caroline, ever; short fights end in fierce make-ups from sophomore year on.
-- **"I love you" ledger:** Dani (Dec 13, 2009); Kelsey (she first; last Mon Apr 19); Caroline (May 8, 2010). **Never again to anyone but Caroline.**
+- **"I love you" ledger:** Dani (Wes, Dec 13, 2009; she loved him too and held it back on purpose); Kelsey (she first; last Mon Apr 19). **Caroline: May 8, 2010 dawn = "I'm in love with you" (both, she first); the three words "I love you" have NOT been said by either (user, S6E06).** **Never again to anyone but Caroline.**
 - Everyone after Dani is "medicinal" only once Wes believes Caroline won't leave Reid; before that, flings are warm or fun.
 - **DEVICE UPGRADES OVER TIME:** phones, laptops, social media and culture move with the calendar and each family's means (Wes iPhone 3GS; Dani prepaid Razr; Ruth Ann Tracfone; Caroline BlackBerry Bold); log every change in KNOWLEDGE_LEDGER C24; never off-period.
 - Content: explicit and literary-raw; romantic scene every episode; no consent check-ins by default; violence visceral; no duration phrasing reaching before 18; minors (Nora, Teddy) never near sexual framing. Caroline/Reid scenes short and costly.
