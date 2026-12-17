@@ -29,3 +29,4 @@ Text-based, choice-driven prestige-TV college drama (IU, 2009-10; leads Wes Kinc
 - No silent drops: standing threads (Wells study group with Lincoln, the Fifth Paper, Caroline's IDS work, political banter) stay on the page; each beat sheet has a THREAD MAINTENANCE line and SERIES_CANON keeps a DORMANT THREADS table.
 - American English throughout (curb, Band-Aid, flashlight, color, toward, "around" not "round"); every writer prompt carries this rule.
 - Episode length: may exceed the bible's §10 target by up to ~15% to fit threads (ceiling ~36k words on the canon path); fold threads into existing scenes rather than adding scenes.
+- Variety in Wes's other women (DECISIONS, after S6E05): no more "curious freshman who wants one night" template; each new woman differs on at least two of class year/life stage, why him, what she wants, how it ends; never two in a row on the same template; each beat sheet names the differences.
