@@ -379,8 +379,8 @@ CC.registerEpisode({
   "anonymous": {
    "name": "Anonymous"
   },
-  "formspring.me/weskincaid": {
-   "name": "formspring.me/weskincaid"
+  "(812) 555-0147": {
+   "name": "(812) 555-0147"
   },
   "caroline": {
    "name": "Caroline Whitlock",
@@ -2886,9 +2886,9 @@ CC.registerEpisode({
     },
     {
      "t": "phone",
-     "app": "news",
+     "app": "sms",
      "owner": "wes",
-     "thread": "formspring.me/weskincaid",
+     "thread": "(812) 555-0147",
      "items": [
       {
        "from": "anonymous",
@@ -2899,13 +2899,13 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "Kelsey had made him the page in March, on a Wednesday, laughing. He had answered a question on it once, in April, and had learned what answering did. He had not looked at it since spring. Somebody had."
+     "text": "He did not have the number. It was an 812, so it was somebody here, which narrowed it to about forty thousand people. In May he had deleted the Formspring page Kelsey made him, the answers with it, so that nobody could ask him anything without putting a name on it. It turned out nobody needed a page. They needed ten digits, and his were on every list a Lambda's were on."
     },
     {
      "t": "choice",
      "id": "s6e05m6_formspring",
      "style": "action",
-     "prompt": "*is it true ur whitlocks dog lol* · anonymous, 12:21 PM. There is a button for this.",
+     "prompt": "*is it true ur whitlocks dog lol* · a number he does not have, 12:21 PM. There is a button for this.",
      "options": [
       {
        "tag": "Delete",
@@ -2914,16 +2914,16 @@ CC.registerEpisode({
         "flag": {
          "s6e5Formspring": "now"
         },
-        "log": "Mon Sep 27. Somebody asked on my Formspring whether I was Whitlock's dog. I deleted it without reading it twice."
+        "log": "Mon Sep 27. A text from a number I didn't have asked whether I was Whitlock's dog. I deleted it without reading it twice."
        },
        "blocks": [
         {
          "t": "p",
-         "text": "He knew where the button was. He pressed it. The page asked him whether he was sure, as if anybody ever was, and he told it yes, and the question went wherever deleted questions went."
+         "text": "He knew where the button was. He pressed it. The phone asked him whether he was sure, as if anybody ever was, and he told it yes, and the question went wherever deleted texts went. He did not answer it first. He did not save the number either."
         },
         {
          "t": "p",
-         "text": "It had been on the internet for under a minute with his name over it. That was not nothing. It was out there in whoever had typed it, and in whoever they had told they were going to."
+         "text": "It was gone from his phone. It was not gone. It was in whoever had typed it, and in whoever they had told they were going to, and in the forty faces at the tent who had his number from somewhere."
         }
        ]
       },
@@ -2934,7 +2934,7 @@ CC.registerEpisode({
         "flag": {
          "s6e5Formspring": "twice"
         },
-        "log": "Mon Sep 27. Somebody asked on my Formspring whether I was Whitlock's dog. I read it twice, then deleted it."
+        "log": "Mon Sep 27. A text from a number I didn't have asked whether I was Whitlock's dog. I read it twice, then deleted it."
        },
        "blocks": [
         {
@@ -2943,7 +2943,7 @@ CC.registerEpisode({
         },
         {
          "t": "p",
-         "text": "Then he pressed the button. The page asked him whether he was sure. He told it yes. It had been on the internet for under two minutes with his name over it, and he had read it twice, and both of those were going to stay true."
+         "text": "Then he pressed the button. The phone asked him whether he was sure. He told it yes. He did not answer it and he did not save the number. It had been on his phone for under two minutes, and he had read it twice, and both of those were going to stay true."
         }
        ]
       }
@@ -7615,7 +7615,7 @@ CC.registerEpisode({
     },
     {
      "t": "end",
-     "summary": "A parking lot before a night game, and a sentence that was all about her until it was about somebody else. A name from a Zeta that the row would say all week. A freshman’s night that was hers, and a dorm named for a man who lost. A Formspring question that existed for under a minute. Six cards on a porch rail, and a man who counted the names on the back of his. A girl at the rail who was right. Wells on a Tuesday, a motion that failed two to one, and a gravel pull-off above a lake after dark. Three sentences, and he kept all three. A back stair, and a silver case. A letter edited on somebody’s back. A post office on the first of the month. A movie about the website everybody was on. Ninety seconds on a porch, and a girl who said “Huh. Okay.” Two blocks to a parked car, and a rule kept: you hear it from me first. An hour with the engine off. A BlackBerry under a pillow. Season Six is five weeks old."
+     "summary": "A parking lot before a night game, and a sentence that was all about her until it was about somebody else. A name from a Zeta that the row would say all week. A freshman’s night that was hers, and a dorm named for a man who lost. A text from a number he did not have, deleted unanswered. Six cards on a porch rail, and a man who counted the names on the back of his. A girl at the rail who was right. Wells on a Tuesday, a motion that failed two to one, and a gravel pull-off above a lake after dark. Three sentences, and he kept all three. A back stair, and a silver case. A letter edited on somebody’s back. A post office on the first of the month. A movie about the website everybody was on. Ninety seconds on a porch, and a girl who said “Huh. Okay.” Two blocks to a parked car, and a rule kept: you hear it from me first. An hour with the engine off. A BlackBerry under a pillow. Season Six is five weeks old."
     }
    ]
   }

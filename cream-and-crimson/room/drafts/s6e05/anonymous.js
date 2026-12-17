@@ -1,11 +1,11 @@
 // S6E05 anonymous — "Anonymous" — Group D. sc 6, target ~800 + CUTAWAY: LACEY (~200).
 // Mon Sep 27, 2010, daytime. A201 lecture (canon: Mon/Wed 11:15, three hundred seats; Meera IYER three rows up: the sheet's "Kulkarni" is an error).
-// m6 s6e05m6_formspring (now | twice) -> s6e5Formspring; deleted in both. s6FormspringDog true. wes.exposure +1 (< 40).
+// m6 s6e05m6_formspring (now | twice) -> s6e5Formspring; deleted in both. POST-PUBLISH FIX: Wes has NO Formspring (deleted S5E02); the question arrives as an anonymous text from an unsaved 812 number. s6FormspringDog true. wes.exposure +1 (< 40).
 // Reid (texts moved after the lecture): *BEST DOG ON THE ROW...*; Dani: *heard a thing about a dog. u ok* / *its a zeta joke about a true thing. those are the ones that last.* / *then dont feed it.*
 // Lincoln on the Ballantine steps with an apple: the property line. Bid night is tonight; nobody's face says anything.
 // CUTAWAY: LACEY (Mon 12:40 PM, the Willkie dining hall; her POV): the story with the name Whitlock and the word dog; who Whitlock is with; *This was a good one!* -> no "!" -> deleted.
 //   Per her approved profile she saw nothing Saturday; she puts it together now ("that afternoon").
-// NEVER: Lacey crying or contacting him; the Formspring author identified; Wes answering it.
+// NEVER: Lacey crying or contacting him; the texter identified; Wes answering it.
 PART('anonymous', {
   title: "Anonymous",
   location: "Bloomington · the Kelley School; Ballantine Hall; Willkie",
@@ -16,22 +16,22 @@ PART('anonymous', {
     { t: 'p', text: "A201 met at a quarter past eleven in the hall that held three hundred. The professor with the reading glasses on a cord was depreciating a delivery truck, straight-line, and the truck was losing value at a steady and dignified rate that Wes envied. Three rows down Meera Iyer had her two pencils out, sharpened and parallel, and her braid over one shoulder, and her hand up exactly as high as her shoulder. She was right. He was a chapter behind, and he knew which chapter, and he copied the truck into his notes as if that would bring him level." },
     { t: 'p', text: "He did not think about tonight. Bids went out tonight, and nobody in the house had a face until they did; Rhett had said so on Sunday, and the house had kept to it at breakfast like a monastery. He thought about the truck." },
     { t: 'p', text: "At twenty past twelve, on the steps outside with the crowd going both ways around him, he looked at his phone." },
-    { t: 'phone', app: 'news', owner: 'wes', thread: 'formspring.me/weskincaid', items: [
+    { t: 'phone', app: 'sms', owner: 'wes', thread: '(812) 555-0147', items: [
       { from: 'anonymous', text: "is it true ur whitlocks dog lol", time: 'Mon 12:21 PM' }
     ] },
-    { t: 'p', text: "Kelsey had made him the page in March, on a Wednesday, laughing. He had answered a question on it once, in April, and had learned what answering did. He had not looked at it since spring. Somebody had." },
-    { t: 'choice', id: 's6e05m6_formspring', style: 'action', prompt: "*is it true ur whitlocks dog lol* · anonymous, 12:21 PM. There is a button for this.", options: [
+    { t: 'p', text: "He did not have the number. It was an 812, so it was somebody here, which narrowed it to about forty thousand people. In May he had deleted the Formspring page Kelsey made him, the answers with it, so that nobody could ask him anything without putting a name on it. It turned out nobody needed a page. They needed ten digits, and his were on every list a Lambda's were on." },
+    { t: 'choice', id: 's6e05m6_formspring', style: 'action', prompt: "*is it true ur whitlocks dog lol* · a number he does not have, 12:21 PM. There is a button for this.", options: [
       { tag: 'Delete', text: "Delete it. Now.",
-        fx: { flag: { s6e5Formspring: 'now' }, log: "Mon Sep 27. Somebody asked on my Formspring whether I was Whitlock's dog. I deleted it without reading it twice." },
+        fx: { flag: { s6e5Formspring: 'now' }, log: "Mon Sep 27. A text from a number I didn't have asked whether I was Whitlock's dog. I deleted it without reading it twice." },
         blocks: [
-          { t: 'p', text: "He knew where the button was. He pressed it. The page asked him whether he was sure, as if anybody ever was, and he told it yes, and the question went wherever deleted questions went." },
-          { t: 'p', text: "It had been on the internet for under a minute with his name over it. That was not nothing. It was out there in whoever had typed it, and in whoever they had told they were going to." }
+          { t: 'p', text: "He knew where the button was. He pressed it. The phone asked him whether he was sure, as if anybody ever was, and he told it yes, and the question went wherever deleted texts went. He did not answer it first. He did not save the number either." },
+          { t: 'p', text: "It was gone from his phone. It was not gone. It was in whoever had typed it, and in whoever they had told they were going to, and in the forty faces at the tent who had his number from somewhere." }
         ] },
       { tag: 'Twice', text: "Read it twice. Then delete it.",
-        fx: { flag: { s6e5Formspring: 'twice' }, log: "Mon Sep 27. Somebody asked on my Formspring whether I was Whitlock's dog. I read it twice, then deleted it." },
+        fx: { flag: { s6e5Formspring: 'twice' }, log: "Mon Sep 27. A text from a number I didn't have asked whether I was Whitlock's dog. I read it twice, then deleted it." },
         blocks: [
           { t: 'p', text: "He read it twice, standing still in the middle of the steps with people going around him. He read the *lol* the second time. It was doing a lot of work, the *lol*. It was not a joke. It was a question somebody wanted answered." },
-          { t: 'p', text: "Then he pressed the button. The page asked him whether he was sure. He told it yes. It had been on the internet for under two minutes with his name over it, and he had read it twice, and both of those were going to stay true." }
+          { t: 'p', text: "Then he pressed the button. The phone asked him whether he was sure. He told it yes. He did not answer it and he did not save the number. It had been on his phone for under two minutes, and he had read it twice, and both of those were going to stay true." }
         ] }
     ] },
     { t: 'if', cond: "(s['wes.exposure'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'wes.exposure': 1 } } } ] },
