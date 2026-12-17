@@ -2556,3 +2556,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E05-9 Reid on the ice-queen moment:** touched first: he finds Wes, grips his shoulder ("That's my guy. Brother's girlfriend."), genuinely moved that Wes went to bat for him; then he starts calling it "Whitlock's dog" himself, fondly, everywhere. reid.radar does not rise.
 - **S6E05-10 Wes and Caroline this week:** Griffy plus THREE OR MORE moments (e.g., the dry "Whitlock's dog" line once alone, the library, a Lambda Nu night with the house, a late call) before Friday's porch. Fold into existing scenes where possible (length rule).
 - **S6E05-11 Lacey's dorm:** WILLKIE, as profiled (atypical but not unheard of for a freshman in 2010; she can note it).
+- **S6E05-12 Piper's count:** Friday is plainly the SECOND time she has asked out loud (the first was at the State Fair). No "fourth", no finger count; Wes's "This is five." (rule count) stays only if it still parses.
