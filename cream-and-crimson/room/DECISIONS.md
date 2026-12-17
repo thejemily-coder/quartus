@@ -2561,3 +2561,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E05-14 Griffy order (user):** CAROLINE STARTS IT: she reaches for his button first (unbuttons his jeans, fingers just under his waistband); he follows (her jeans unbuttoned, his fingers just beneath the band); then she stops his hand and says the line.
 - **S6E05-15 The house night:** Thursday, the new pledges' first dinner; Reid away at a birthday; Caroline edits Lincoln's letter using Wes's back as a desk, Lolla register in front of the house.
 - **S6E05-16 Heat for Lacey, Margo, Whitney:** ALL THREE FULL and explicit, each in its own register (Lacey tender/awkward/kind; Margo deliberate and funny; Whitney hers). Trim elsewhere to stay under the ceiling.
+- **S6E05-17 Friday porch:** no exchange between Caroline and Piper; Caroline leaves with Reid before Wes walks Piper out.
