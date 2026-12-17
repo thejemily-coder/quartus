@@ -700,3 +700,14 @@ Never two partners on one night: holds. Hannah: none this week; her next is Nov 
 | D: the week around them | open_door, anonymous, other_kirkwood, opening_night, stinger | no (opening_night's lobby is checked as T1 by audit) | — |
 
 Hand-offs: A writes the porch through 11:10 and ends on "Walk me, Lambda. I'm on Eighth."; B opens sc 15 on the sidewalk. C ends sc 7 at 11:15 on Caroline's text; D opens sc 8 at 11:20. D's opening_night ends on the walk out; A opens the porch at ten. B's sc 11 opens with call #149, and A must not reference it except by number in sc 12 (#150).
+
+---
+## REVISION NOTES (user answers to the sheet's questions; these OVERRIDE the sheet above)
+- REV-1 (S6E05-11): Lacey lives in WILLKIE as profiled, not Teter (atypical but not unheard of for a freshman; she may say so). Affects open_door, anonymous.
+- REV-2 (S6E05-12): Friday is plainly Piper's SECOND out-loud ask (first at the Fair). No "fourth", no finger count, no "with my face". Affects fourth (and any recap/log saying "fourth").
+- REV-3 (S6E05-13): consulted: the WARMER version: the dry line ("I am told I have a dog. I should like it noted that I was not consulted." or equivalent), then she takes his hand without being asked. Wes remembers the idea has been said before (Reid's retelling of Caroline walking him out of the Zeta house after Garrett; Kelsey's "pine after her like a dog" in their last conversation); quote only verified wording; if he mentions it, she answers.
+- REV-4 (S6E05-14): griffy: CAROLINE STARTS IT (her hand to his button first; then his; then she stops his hand and says the line).
+- REV-5 (S6E05-15): as assumed (Thursday, Reid away, the letter on his back).
+- REV-6 (S6E05-16): Lacey, Margo and Whitney ALL FULL and explicit (not medium/short). Trim elsewhere; the margin is ~1.3k words.
+- REV-7 (S6E05-17): as assumed.
+- REV-8 (S6E05-18): an_hour is a TRADE: she gives him one true thing about herself in return (new, consistent with her ledger).
