@@ -2582,3 +2582,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E06-12** Kasia (beat-sheet Q, user): BOTH NIGHTS: Wed after the basement (a face that has been crying or near it) and Thu after the Saab (the hour; small physical tells). Two late nights in a row; she says nothing, and her silence begins to cost her something (exterior).
 - **S6E06-13** River bench (beat-sheet Q, user): WES AND CAROLINE: Sunday late walk #10 ends on the Dunn Meadow bench by the Jordan River; quiet, short, a kiss.
 - **S6E06-14** Saab opener (beat-sheet Q, user): "I did not come out here to be consoled, Kincaid."
+- **REID'S RADAR, S6E06 ON (user)** Reid's suspicion CLIMBS A LITTLE over the next few episodes (small steps, fond and oblivious on the surface; within the S6 cap of 15) and is then ALLEVIATED when Wes and Piper publicly date (girlfriend Sun Oct 17 per the bible): the radar drops back once the relationship is public.
