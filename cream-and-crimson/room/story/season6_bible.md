@@ -2698,3 +2698,25 @@ Episode-level changes made by the S6E03 beat sheet (`s6e03_beats.md`), all user-
 14. **Counts out of E5:** kisses K20-K23; calls 149-150; steps 4; late walks 9; Piper nights 12; Hamilton wound every night; Sully 228 (Sep 28); Teddy 271 (Sep 26).
 15. **Stat envelope out of E5 (max):** caroline bond 41, trust 39, tension 40, jealous 34; wes.want 30, exposure 32, rep 9, temper 6, cover 2; reid.radar 8; piper.spark 23, closer 14; whitney.interest 17; kasia.guard 7; natalie.spark 3; lincoln 34; owen.trust 19; cole.thaw 11; lambda.standing 11; sully 33; tack 32; isaiah 25; ruthann 28; dani.bond 21; tanner 9; colin 20; teo 19.
 16. **Unverified and kept off the page:** Willkie as freshman housing; the theater's chain name and showtimes; weather figures; Akron's kickoff-return yardage; the Auditorium's usher program in detail. "Zebra" not re-verified this session. Hosts not reachable: weather.gov, chicagoist.com.
+
+### 13.7 S6.E6 notes
+
+Episode-level changes made by the S6E06 beat sheet (`s6e06_beats.md`), under DECISIONS S6E06-1 to -7.
+
+1. **Title check PASS** ("Second Place": §7.6, public shape row 6, S6E05 end card). End cards `END OF EPISODE SIX.` / `Next: “Floor.”`
+2. **§7.6 Sat Oct 2 "[X] Piper night 10" and Sun Oct 3 "the warning" are VOID.** The warning was given Fri Oct 1 (E5; `s6Warning` plain). Sat Oct 2: Piper comes to Lambda Nu by the front door, watches with the house, goes up, talks, sleeps. No sex. **Piper night 13 = "slept"** (`s6PiperThirteen`). Sun AM: "Huh. We just slept." She has not answered.
+3. **The Dunn Meadow bench stays, re-cast:** Wes and Caroline, late walk #10, Sun Oct 3, 11 PM, K24. The public shape row is unchanged and true.
+4. **§7.6 Wed Oct 6 is rewritten.** "That's four girls, Wes.", the jealousy fight, her exit and the angry making out are VOID; §4.4 stages 4-5 as written are void. Reid fondly retells Bailey's night with Caroline beside him ("And then she tells our whole house, Care."). She is hurt, not angry. She had the story already, off page, from the Kappa Rho table (Sep 23-27), and knows it was not his doing. `s6CoverFight` is retired unused.
+5. **New row between C5 and C6: Wed Oct 6, 11:45 PM, the IDS basement** (tender; K25-K27; he holds her; no rung). Q-4 is asked there (wantQ 4), pending the user's answer to the sheet's Q1.
+6. **C6 = Thu Oct 7, the Saab on the IDS lot:** at the Griffy mark exactly, shirts off, the line held with a look and no words. `caroline.steps` stays 4. "This doesn't fix anything." is void; new exchange in the sheet.
+7. **§7.7 C7 "hands under clothes (first)" is stale** (climbed at Griffy, Sep 28). E7 plans the dance drive back as rung 5, the next real step.
+8. **Piper renumbering (supersedes §2.1):** Oct 1 = night 12; Oct 2 = 13 (slept); Oct 13 = 14 ("I'm still thinking. This isn't thinking."); Oct 17 = 15 (her answer); Oct 20 = 16; Oct 23 = 17; Oct 29 = 18; Nov 3 = 19; Nov 5 = 20. An assumed Friday lunch (Oct 8) is not a night.
+9. **Piper's knowledge:** who, by sight; not that it is physical (DECISIONS over the ledger's forward-rule line, which the continuity editor corrects).
+10. **Tack (Sun Oct 3):** Wes tells him he told a girl the truth up front; no names. "Told her the truth? Good. Now you got to live with it, Catcher." Isaiah's "night before the recheck" minor lands here (moved from E5).
+11. **Dani** does not learn the warning in E6.
+12. **Kept from §7.6:** Michigan cold open (Michigan 42, Indiana 35, in Bloomington); Isaiah cleared with restrictions unchanged (5:15 AM program, 9:00 AM clinic); the Oct 5 postcard [S] unremarked; Facebook Groups and `s6Groups`; Instagram ("Then I shall not.", replacing the British form); the third *Letter*; the graduate student's email [S] (1 of 2 sealed slots used); Reid to Chicago and "Keep an eye on her, she'll work all weekend."; Kasia sees Caroline come in at 1:10 AM Thursday; the stinger.
+13. **Counts out of E6:** kisses K24-K29; calls #151-#152; late walks 10; steps 4; wantQ 4; Piper nights 13; Sully 235; Teddy 264; no "where I am" text sent (he was out no night).
+14. **Stat envelope out of E6 (max):** caroline bond 42, trust 39 (held for E7's +2), tension 41, jealous 35; wes.want 31, exposure 32; reid.radar 9; piper.spark 23, closer 16; tack 33; isaiah 25; dani.bond 22; teo 20; hannah 30.
+15. **Added, verified:** SNL Oct 2 (Cranston; Kanye West "Power", "Runaway"); "Runaway" single Oct 4; *Glee* "Grilled Cheesus" Oct 5; Kansas Oct 3 (Biffle, Johnson second); Oregon over Stanford Oct 2. Needle-drops: "Runaway", "Just the Way You Are"; "Helicopter" optional.
+16. **New women in E6: none.** No Formspring for Wes.
+17. **Open for E7's sheet:** Nora's IU visit date (Nov 5 vs "a Saturday in October"); the SERIES_CANON line reading "5:15 PM" for the recheck (it is the 5:15 AM program).
