@@ -2562,3 +2562,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E05-15 The house night:** Thursday, the new pledges' first dinner; Reid away at a birthday; Caroline edits Lincoln's letter using Wes's back as a desk, Lolla register in front of the house.
 - **S6E05-16 Heat for Lacey, Margo, Whitney:** ALL THREE FULL and explicit, each in its own register (Lacey tender/awkward/kind; Margo deliberate and funny; Whitney hers). Trim elsewhere to stay under the ceiling.
 - **S6E05-17 Friday porch:** no exchange between Caroline and Piper; Caroline leaves with Reid before Wes walks Piper out.
+- **S6E05-18 The hour in Piper's car:** a trade: she asks about the two exes (no names) and about him, and gives him one true thing about herself in exchange (writers' call, consistent with her ledger; not Renee again unless it adds something new); then she takes him home; night 12 is quieter than usual.
