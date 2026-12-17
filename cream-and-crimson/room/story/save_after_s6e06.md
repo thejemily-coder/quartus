@@ -32,7 +32,7 @@ Completed: s1e01, s1e02, s1e03, s1e04, s1e05, s1e06, s1e07, s1e08, s1e09, s1e10,
 - `s6e06c13_eye` (eye_on_her) option 1 [Joke]: “She doesn’t need an eye. She needs an intern.”  — log: Fri Oct 8, the curb. Reid was leaving for Chicago and asked me to keep an eye on her. I said she needed an intern, not an eye.
 - (event) {"ep": "s6e06", "ended": true, "summary": "A shootout in the student section, and a word for second place. A girl at the front door for the first time, under caution. A late game, a guest host, and a night when nobody undressed. “Huh.” A Sunday call, and a truth that has to be lived with. A bench by the river. A clinic at nine, and a cleared heart. A postcard into a mailbox on the fifth. A mug in 1977. A story told at the Union, fondly, by the wrong man. A basement after deadline, and a question asked into her hair. A hostile witness, and a group nobody asked to join. A letter on page eleven, and an email read once. A Saab on an empty lot, and a look instead of a word. A pie case at noon. Keep an eye on her. A dome, a line at a time. Season Six is six weeks old."}
 
-## Stats (end of S6E06; S3 caps: romance 30, others 20, wes.want -12..+12)
+## Stats (end of S6E06; S6 caps: caroline bond/trust/tension 45, jealous 40, exposure 40, piper.spark 30, piper.closer 20, hannah/fatherSon/nora/tack/sully/lincoln 35, others 30, wes.want -35..+35, wes.belief -10..+10, reid.radar 15)
 - backWay: 4
 - brandi.read: 2
 - brick.interest: 8
