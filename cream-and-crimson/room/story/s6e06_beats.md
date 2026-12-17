@@ -679,3 +679,13 @@ The bible's ◆ "That's four girls" is void. The second sealed slot is unused th
 | D: the week around them | added, witness, stinger | no (sc 11's cutaway is checked as T1 by audit) | — |
 
 **Hand-offs:** C ends sc 1 on Piper's *8:30. the front.* text; B opens sc 2 at the front door. B ends sc 4 at 10:40 PM with the alarm or the cards; A opens sc 5 with Caroline's 10:41 text (same minute; A does not mention the cards). C writes Piper's Monday cutaway inside sc 6 from B's voice notes: C reads B's sc 2-3 draft first, or B supplies the 300 words. C ends sc 7 on "Bring a face."; D's sc 8 ends on "Noon is the Union."; A opens sc 9 seated. A writes the Kasia cutaway. D writes the Caroline cutaway (exterior only; A reviews it). A's sc 12 ends on the windshield; B's sc 13 opens on Piper's 11:02 text; A's sc 14 must not refer to the lunch. D's stinger carries the end cards.
+
+---
+## REVISION NOTES (user answers to the beat-sheet questions; OVERRIDE the sheet above)
+- REV-1 (S6E06-8) after_deadline: YES, the stop exchange, quietly, while he holds her against his chest: "Do you want me to stop?" / "I want you to not need to."; neither says more.
+- REV-2 (S6E06-9) under_caution: front door, on her own; she sets the terms up front in her idiom ("Tonight runs under caution."); the late game, then SNL, with the house. (As assumed.)
+- REV-3 (S6E06-10) daylight: Friday lunch in daylight, just the two of them; still no answer. (As assumed.)
+- REV-4 (S6E06-11) eye_on_her: Reid's radar up one, fondly (blames the paper; one fond remark at the curb). (As assumed.) STANDING (user): his suspicion climbs a little over the next few episodes and is alleviated once Wes and Piper publicly date.
+- REV-5 (S6E06-12) CHANGED: Kasia sees Caroline come home late BOTH NIGHTS: Wed after the basement (a face that has been crying or near it) and Thu after the Saab (the hour; small physical tells). She says nothing both times; the second time her silence starts to cost her something. Two short exterior Kasia beats (Group A: the Wed one in after_deadline as planned; add the Thu one at the end of the_lot or as a short cutaway inside it).
+- REV-6 (S6E06-13) river_bench: Wes and Caroline, Sunday late walk #10 on the Dunn Meadow bench; quiet, short, a kiss. (As assumed.)
+- REV-7 (S6E06-14) the_lot: opener "I did not come out here to be consoled, Kincaid." (As assumed.)
