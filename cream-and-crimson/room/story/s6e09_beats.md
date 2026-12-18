@@ -734,3 +734,7 @@ Keep the user's capitalization and punctuation exactly. This is his answer to Ca
 - **§10:** Wes "leaving" adds that he has texted Nicole and has had no reply. Nicole "leaving" adds the text.
 - **§17 item 5:** replace "Wes has not texted Nicole, and Caroline has told him what it would cost to" with "Wes texted Nicole an apology and an offer to talk (Fri Oct 22); she has not answered; whether and when she does is the room's to plan (ask the user)."
 - **Flag:** `s6NicoleText` (new; check collisions). Word budget: about +80, inside union_cup's 950.
+
+**REV-9 (user, DECISIONS "NORA AND CAROLINE: WHERE THEY STAND").** Nora already knows and likes Caroline. They met at the Kentucky game concourse, Oct 16, 2009: frame 19, sent to Caroline in the taped envelope Wes was not allowed to open (s2e07). Nora saw her again at the Kincaids' Fourth of July 2010. They are not close yet; that begins with the Nov 5-6 visit weekend.
+- In `two_fifty` (Nora's where-do-I-sleep text) and `sunday_calls` beat 3 ("Caroline offered."), Nora reacts as someone who likes Caroline and is pleased: a sister with a theory, warm toward Caroline. She is not a stranger to her, and she is not yet told the truth.
+- No needling about the cover. Frame 19 is not mentioned unless the ledger supports the exact facts; it is better left unsaid this week.
