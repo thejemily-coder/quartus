@@ -2711,3 +2711,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E10-B1 (what Piper sees):** The cup. At Saturday's party Caroline holds her cup out without looking; Wes drinks and hands it back; neither looks. That is the one thing Piper sees.
 - **S6E10-B2 (Friday's true thing):** Piper tells Wes he is the first thing she has wanted that she cannot narrate; what he gives back is a player choice among three true answers.
 - **S6E10-B3 (public pushback):** Player chooses the form (a comment, his own status, or only out loud); the sentences are the same and all true. Either way he says it to a loudmouth's face at the Sig Theta party.
+- **S6E10-B4 (Caroline's tag):** Caroline leaves the #ADTRASH tag, writes nothing, and makes one dry remark to Wes on the phone.
