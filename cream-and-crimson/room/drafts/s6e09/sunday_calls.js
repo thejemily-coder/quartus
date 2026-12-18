@@ -74,7 +74,7 @@ PART('sunday_calls', {
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“Uh-huh.” Then, warmer, plainly pleased, as for a person she already liked: “Okay. Good. That’s good. Tell her thank you. Tell her I’ll be a very good guest. I’ll bring my own pillow.”" },
     { t: 'p', text: "“It’s a sorority house,” Ellen said, from downstairs. “Is there a house mother?”" },
-    { t: 'p', text: "“Yes. Bernadette.”" },
+    { t: 'p', text: "“Yes. Mrs. Pemberton.”" },
     { t: 'p', text: "“Then that’s fine,” his mother said. It had taken her about four seconds. “Your father wants the phone.”" },
     { t: 'set', fx: { flag: { s6NoraTold: true } } },
     { t: 'p', text: "Jim took it as he took a level off a hook. He did not say hello. He had never said hello on a telephone in his life." },

@@ -7519,7 +7519,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Yes. Bernadette.”"
+     "text": "“Yes. Mrs. Pemberton.”"
     },
     {
      "t": "p",
