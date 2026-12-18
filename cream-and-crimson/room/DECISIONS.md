@@ -2738,3 +2738,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E11-B3 (the poster):** The #RhoHo poster is the loud Theta Mu Xi 'referee' from Friday's Sig Theta party; he deletes it and never apologizes.
 - **S6E11-B4 (Piper connection beat):** At Wednesday's exhibition Piper puts the second headset on Wes for one possession; he calls it badly; she keeps the tape.
 - **S6E11-B5 (election night's true thing):** In the basement before the slow kiss, Caroline is the one who talks: something true about what this night has been for her (the sheet's option: what the evening's call does to her, kept within the sheet's sealed limits); Wes only listens, and receives it.
+- **S6E11-B6 (telling Reid):** Wes tells Reid the double dinner is off IN PERSON, over a hamburger (Thursday), in his own words after Caroline's advice.
