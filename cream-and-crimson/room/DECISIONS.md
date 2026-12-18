@@ -2715,3 +2715,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E10-B5 (how Piper hears of the dinner):** From Reid himself at Saturday's party, cheerful, with no date attached. Her request not to go comes in E11.
 - **S6E10-B6 (telling Caroline about the text):** Yes. Tuesday in the IDS basement during the windstorm, Wes tells Caroline his apology text to Nicole started the rumor, and reads it to her.
 - **S6E10-B7 (who brings the rumor first):** Ruth Ann, plainly, after the Wells study group; Wes walks straight to Piper and tells her the truth first.
+- **S6E10-B8 (the pie plate):** Wes drives the pie plate back up to Piper's grandmother himself before the weekend.
