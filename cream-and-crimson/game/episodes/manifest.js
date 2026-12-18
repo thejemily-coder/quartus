@@ -58,5 +58,6 @@ CC.manifest([
   { id: 's6e05', season: 6, number: 5, title: 'Unanimous', airDate: '2010-09-25', file: 's6e05.js' },
   { id: 's6e06', season: 6, number: 6, title: 'Second Place', airDate: '2010-10-02', file: 's6e06.js' },
   { id: 's6e07', season: 6, number: 7, title: 'Floor', airDate: '2010-10-09', file: 's6e07.js' },
-  { id: 's6e08', season: 6, number: 8, title: 'Homecoming', airDate: '2010-10-15', file: 's6e08.js' }
+  { id: 's6e08', season: 6, number: 8, title: 'Homecoming', airDate: '2010-10-15', file: 's6e08.js' },
+  { id: 's6e09', season: 6, number: 9, title: 'The Garage', airDate: '2010-10-18', file: 's6e09.js' }
 ]);
