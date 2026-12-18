@@ -54,7 +54,7 @@ PART('for_the_record', {
       { from: 'hannah', text: "also i want it noted that i said by halloween and its october 18. i was conservative.", time: 'Mon 1:05 PM' }
     ] },
     { t: 'p', text: "He laughed, once, out loud, on the fourth floor of the library. The boy on the atlas lifted his head and looked at him with real reproach and put it down again." },
-    { t: 'p', text: "Glad, and the flannel, and the date. That was her: the true thing first, then the thing that cost her something, said as if it were a filing matter, and then a joke to shut the drawer on it. She had been doing it since they were sixteen. He did not think she knew how plainly it showed. He had never told her, because he had never wanted her to stop." },
+    { t: 'p', text: "Glad, and the flannel, and the date. She had been doing it in that order since they were sixteen. He had never told her, because he had never wanted her to stop." },
     { t: 'p', text: "He was typing something about the flannel when the next one came. It did not have a joke in it." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "for the record, and im only saying it once.", time: 'Mon 1:07 PM' },
@@ -73,7 +73,6 @@ PART('for_the_record', {
         fx: { flag: { s6HannahText: 'know', s6HannahEnded: true }, log: "Mon Oct 18. I told Hannah about Friday and about Piper, in order. Our nights are over for now. I told her I know she means it." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'wes', text: "i know you do.", time: 'Mon 1:12 PM' },
             { from: 'hannah', text: "good. thats the whole chart. go eat something with a vegetable in it. im back on the floor.", time: 'Mon 1:13 PM' },
             { from: 'hannah', text: "carmel.", time: 'Mon 1:13 PM' }
           ] }
@@ -82,7 +81,6 @@ PART('for_the_record', {
         fx: { flag: { s6HannahText: 'thanks', s6HannahEnded: true }, log: "Mon Oct 18. I told Hannah about Friday and about Piper, in order. Our nights are over for now. I thanked her, by her last name." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'wes', text: "thank you, reyes.", time: 'Mon 1:12 PM' },
             { from: 'hannah', text: "reyes. look at you. formal for the occasion.", time: 'Mon 1:13 PM' },
             { from: 'hannah', text: "youre welcome. im back on the floor. carmel.", time: 'Mon 1:13 PM' }
           ] }
@@ -91,7 +89,6 @@ PART('for_the_record', {
         fx: { flag: { s6HannahText: 'okay', s6HannahEnded: true }, log: "Mon Oct 18. I told Hannah about Friday and about Piper, in order. Our nights are over for now. I asked if we were okay." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
-            { from: 'wes', text: "are we okay.", time: 'Mon 1:12 PM' },
             { from: 'hannah', text: "were fine. were always fine, its the worst thing about us. carmel.", time: 'Mon 1:14 PM' }
           ] }
         ] }
@@ -99,7 +96,7 @@ PART('for_the_record', {
     { t: 'if', cond: "(s['hannah.bond'] || 0) < 35", then: [
       { t: 'set', fx: { stat: { 'hannah.bond': 1 } } }
     ] },
-    { t: 'p', text: "He sat with the phone a while longer and the bus loop below him filling and emptying. She was back on a floor, in a blue top, doing something exactly right to a stranger, and she had not asked him for one thing. Of all the people he would tell this week, she was the only one who had been told the truth in the right order, the whole of it that was his to tell. And she was the one he was going to see less of." },
+    { t: 'p', text: "He sat with the phone a while longer and the bus loop below him filling and emptying. She was back on a floor, in a blue top, doing something exactly right to a stranger, and she had not asked him for one thing." },
     { t: 'p', text: "He picked up the phone, and put it in his pocket, and went down four flights to his one-thirty without a book." }
   ],
   next: 'second_hand'

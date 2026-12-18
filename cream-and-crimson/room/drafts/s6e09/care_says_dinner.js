@@ -1,7 +1,7 @@
 // S6E09 care_says_dinner — "Care Says Dinner" — TIER-1 (Group A). sc 2, target ~1,000.
 // MON Oct 18, 2010, 9:05-9:50 AM. Third Street; Ballantine, a back row.
 // Piper's text after her 8 AM (keyed to s6FbOfficial: comment | like | nothing; her 'comment' line does not quote his four words, which are group C's).
-// REID, 9:12 (verbatim): *BROTHER K!!! you DOG. piper stroud!! when were you gonna tell me* / *this is GREAT. i mean it man.*
+// REID, 9:12 (verbatim): *BROTHER K!!! you DOG. the FOUNTAIN GIRL. piper stroud!! when were you gonna tell me* / *this is GREAT. i mean it man.*
 // WES (verbatim, S6E08-9 / REV-5): *piper's a good one. she's funny. you'll have to meet her soon.* The PR line is NOT used.
 // S6E09-4, 9:31: *care says dinner!!* + her sentence pasted whole: "How lovely for him. We must have them to dinner." It lands hard; he does not make it her fault.
 // c2 s6e09c2_forward (love | ha | late) -> s6DinnerForward. Effects: s6ReidOffMarket, s6CarolineDinner; reid.radar -2 (guard > 1).
@@ -36,25 +36,25 @@ PART('care_says_dinner', {
     { t: 'p', text: "She was out of her production class early, then, and walking somewhere with her thumbs going. He could see it. He stopped under a maple that had dropped most of what it had and answered her with something small and true." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
       { from: 'wes', text: "you asked for a day. i wasn't going to make you wait on a button.", time: 'Mon 9:08 AM' },
-      { from: 'Doug', text: "copy. go to class, lambda.", time: 'Mon 9:08 AM' }
+      { from: 'Doug', text: "good. go to class, lambda.", time: 'Mon 9:08 AM' }
     ] },
     { t: 'p', text: "He went to class. He was on the Ballantine steps, with the whole building breathing out its nine o’clocks past him, when the phone went again. It was not the car this time." },
     { t: 'if', cond: "f.s6FbOfficial === 'comment'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'Reid', items: [
-        { from: 'Reid', text: "BROTHER K!!! you DOG. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
+        { from: 'Reid', text: "BROTHER K!!! you DOG. the FOUNTAIN GIRL. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
         { from: 'Reid', text: "you COMMENTED on it. you. the man who has never typed a word on that website", time: 'Mon 9:12 AM' },
         { from: 'Reid', text: "this is GREAT. i mean it man.", time: 'Mon 9:13 AM' }
       ] }
     ], else: [
       { t: 'if', cond: "f.s6FbOfficial === 'like'", then: [
         { t: 'phone', app: 'sms', owner: 'wes', thread: 'Reid', items: [
-          { from: 'Reid', text: "BROTHER K!!! you DOG. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
+          { from: 'Reid', text: "BROTHER K!!! you DOG. the FOUNTAIN GIRL. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
           { from: 'Reid', text: "you LIKED your own relationship. one like. thats the most kincaid thing ive ever seen", time: 'Mon 9:12 AM' },
           { from: 'Reid', text: "this is GREAT. i mean it man.", time: 'Mon 9:13 AM' }
         ] }
       ], else: [
         { t: 'phone', app: 'sms', owner: 'wes', thread: 'Reid', items: [
-          { from: 'Reid', text: "BROTHER K!!! you DOG. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
+          { from: 'Reid', text: "BROTHER K!!! you DOG. the FOUNTAIN GIRL. piper stroud!! when were you gonna tell me", time: 'Mon 9:12 AM' },
           { from: 'Reid', text: "and not one word from you under it. not a like. you MONK", time: 'Mon 9:12 AM' },
           { from: 'Reid', text: "this is GREAT. i mean it man.", time: 'Mon 9:13 AM' }
         ] }
@@ -75,12 +75,12 @@ PART('care_says_dinner', {
       { from: 'Reid', text: "\"How lovely for him. We must have them to dinner.\"", time: 'Mon 9:31 AM' }
     ] },
     { t: 'set', fx: { flag: { s6CarolineDinner: true } } },
-    { t: 'p', text: "Reid had pasted it whole. He had kept her capitals and her two periods, and he had put it in quotation marks, the way a man shows off a thing that he is proud to own." },
+    { t: 'p', text: "Reid had pasted it whole. He had kept her capitals and her two periods, and he had put it in quotation marks." },
     { t: 'p', text: "Wes read it three times. The first time he heard it in Reid’s voice, which was wrong. The second time he heard it in hers, which was worse. The third time he only looked at the words." },
     { t: 'p', text: "It was perfect. That was the first thing about it. It had a *lovely* in it, and a *must*, and a *them*. It was exactly what a girl writes about her boyfriend’s friend when she is glad for him and has a free Saturday. There was not a word in it that leaned." },
     { t: 'p', text: "She had written it this morning. Nine hours before that she had sat on her own front steps in a gray cardigan, under a porch light, and told him that she did not care for the sound of the two names with an *and* between them. Then she had asked him his own question back, and he had said not an inch." },
-    { t: 'p', text: "He knew why she had written it. He knew who it was for. He had known for thirteen months what that voice was built to do, and he had watched her do it across a hundred tables. None of that helped at all. It landed the way it would have landed on anyone. For about one second, in a back row of Ballantine, he believed it." },
-    { t: 'p', text: "Then the second was over, and he was a sophomore with a telephone in his lap and a sentence on it that was not addressed to him. It had only been sent to him. He turned that over. He did not find anything in it to hold against her. She had answered her boyfriend. It was Reid who had hit forward, out of plain delight, and Reid did not know what he was forwarding." },
+    { t: 'p', text: "It landed the way it would have landed on anyone. For about one second, in a back row of Ballantine, he believed it." },
+    { t: 'p', text: "Then the second was over, and he was a sophomore with a telephone in his lap and a sentence on it that was not addressed to him. It had only been sent to him. She had answered her boyfriend. It was Reid who had hit forward, out of plain delight, and Reid did not know what he was forwarding." },
     { t: 'p', text: "The cursor sat in the box under her sentence and waited for him to be glad too." },
     { t: 'choice', id: 's6e09c2_forward', style: 'phone', app: 'sms', thread: 'Reid', time: 'Mon 9:34 AM', prompt: "Reid has sent you her sentence, in quotation marks. He is waiting to hear that it is great.", options: [
       { tag: 'Play it', text: "*tell her we'd love to.*", sms: "tell her we'd love to.",

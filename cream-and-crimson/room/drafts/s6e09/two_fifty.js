@@ -17,7 +17,7 @@ PART('two_fifty', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Sully did not text it. For two hundred and forty-nine mornings he had sent the number at a quarter past five, and somebody had sent it back. Today he stood at the top of the porch steps at half past four in shorts, in the cold, and said it to the whole house at once, because Drew had told him to." },
+    { t: 'p', text: "Sully did not text it. For two hundred and forty-nine days he had sent the number, most of them at a quarter past five, and somebody had sent it back. Today he stood at the top of the porch steps at half past four in shorts, in the cold, and said it to the whole house at once, because Drew had told him to." },
     { t: 'p', text: "“Two fifty,” he said." },
     { t: 'p', text: "The porch said it back. It said it in about twenty voices and not together, from the steps and the rail and the two chairs and a pledge on the lawn, and Sully stood there and took it as he took a hit, with his chin down a little." },
     { t: 'p', text: "Then Teo came out of the front door with a sheet cake from Kroger. It was white, with a crimson border that the bakery had done with real feeling. Teo had called in the order and given the bakery a number and nothing else, and the bakery, left to itself, had piped on top in cursive: ***CONGRATS 250***. Nobody corrected it. Dell said it looked like a bowling score. Juice, who had come over for the cake, said it looked like a sales award. Lincoln cut it into squares with a ruler." },
@@ -65,7 +65,6 @@ PART('two_fifty', {
         blocks: [
           { t: 'p', text: "He had one. He had taken it on Sunday on the fire escape, at noon, after she said yes the second time: Piper in the red jacket with the name on the back, squinting into the sun, saying something to the person holding the camera, which was him. You could not hear what. You could see that it was funny." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Kincaids', items: [
-            { from: 'wes', text: "[photo]", time: 'Wed 5:02 PM' },
             { from: 'wes', text: "piper. sunday.", time: 'Wed 5:02 PM' },
             { from: 'Nora', text: "good light though. she knows where the sun is. noted.", time: 'Wed 5:04 PM' },
             { from: 'Maggie', text: "On call. Approved pending review.", time: 'Wed 5:06 PM' }
@@ -75,9 +74,7 @@ PART('two_fifty', {
         fx: { flag: { s6e9Kincaids: 'facts' }, log: "Wed Oct 20. The family thread found out about Piper. I gave them the file: her name, Speedway, the radio." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Kincaids', items: [
-            { from: 'wes', text: "her name is piper. she's from speedway. she's on the radio. that's the file.", time: 'Wed 5:02 PM' },
             { from: 'Nora', text: "teddy is going to have a different opinion about what a file is.", time: 'Wed 5:03 PM' },
-            { from: 'Connor', text: "speedway?", time: 'Wed 5:04 PM' },
             { from: 'Maggie', text: "On call. Approved pending review.", time: 'Wed 5:06 PM' }
           ] }
         ] }
@@ -92,7 +89,6 @@ PART('two_fifty', {
         fx: { flag: { s6e9Nora: 'working', s6NoraAsked: true }, log: "Wed Oct 20. Nora asked where she's sleeping on November 5. Not a couch, not a fraternity. I told her I'm working on it." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-            { from: 'wes', text: "working on it.", time: 'Wed 5:14 PM' },
             { from: 'nora', text: "you have 16 days. teddy says that's a lot of days. teddy has never planned anything that wasn't a countdown.", time: 'Wed 5:15 PM' }
           ] }
         ] },
@@ -100,13 +96,12 @@ PART('two_fifty', {
         fx: { flag: { s6e9Nora: 'floor', s6NoraAsked: true }, log: "Wed Oct 20. Nora asked where she's sleeping on November 5. I offered her my bed and the floor for me. Mom says that's a fraternity." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-            { from: 'wes', text: "you could have my bed and i'll take the floor.", time: 'Wed 5:14 PM' },
             { from: 'nora', text: "mom says that's a fraternity.", time: 'Wed 5:16 PM' },
             { from: 'nora', text: "she didn't even look up. she was grading.", time: 'Wed 5:16 PM' }
           ] }
         ] }
     ] },
-    { t: 'p', text: "He did not have an answer yet. He stood at the rail with the phone and knew exactly where one was. There was a made bed on the second floor back of Sig Theta Rho, whose owner slept at her boyfriend’s four nights in five, and a girl across the room from it who would offer it before he had finished asking, and mean it, and be good to his sister all weekend. He knew that. He did not let himself finish the thought. He put the phone away." },
+    { t: 'p', text: "He did not have an answer yet. He stood at the rail with the phone and knew exactly where one was. There was one other spare bed in Bloomington that a sister could be offered, by a girl who would have offered it before he finished asking. He did not let himself finish the thought. He put the phone away." },
     { t: 'p', text: "At twenty to six, as he came down the steps, Sully stopped him with a napkin. He had cut the other corner piece and wrapped it, carefully, the way his mother would have wrapped it for a car. “For the radio,” he said. Wes had told the porch where he was going tonight. Sully had been listening, which was a thing he did that people forgot." },
     { t: 'p', text: "“It’s a corner,” Sully said. “Tell her it’s a corner. People respect a corner.”" }
   ],

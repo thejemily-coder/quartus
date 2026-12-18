@@ -21,7 +21,7 @@ PART('sixteen', {
     { t: 'p', text: "“Not my booth,” she said, and went on up." },
     { t: 'p', text: "His door had *KINCAID* on it on a strip of label tape. She had been through it before. She had always come at an hour when the house was asleep or pretending, and had gone out the same way. Tonight she had walked past Juice in the kitchen and said “Hey, Juice,” and Juice had said “Hey, Piper,” with a mouthful of cereal, and that had been all. He watched her notice the difference in the doorway. She stood a second with her hand flat on the label." },
     { t: 'p', text: "Then she was in, and had the door shut, and was reading the back of it." },
-    { t: 'p', text: "It was taped at eye level, which was his eye level, so that she had to tip her head. It was half a paper plate, with a grease ring on one edge and four words in carpenter’s pencil." },
+    { t: 'p', text: "It was taped at eye level, which was his eye level, so that she had to tip her head. It was half a paper plate, with a grease ring on one edge and five words in carpenter’s pencil." },
     { t: 'p', text: "“*Good D,*” Piper read. “Who’s D?”" },
     { t: 'p', text: "“Decision. I think. He didn’t say.”" },
     { t: 'p', text: "“*Ask her twice.*” She turned around and looked at him with her back against the plate. “You did.”" },

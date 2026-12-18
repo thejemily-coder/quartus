@@ -15,10 +15,10 @@ PART('union_cup', {
   heat: 0,
   blocks: [
     { t: 'p', text: "The Starbucks line in the Union on a Friday morning ran out the door and along the wall, and it moved at the speed of a girl counting out change for a drink with four words in it." },
-    { t: 'p', text: "Caroline had a cup already, and stood in the line because he was in it. She wore the camel coat and the pearls, and her arm was through his. It had been through his in this line since the fall of last year, and nobody standing in it looked twice. By six tonight she would be on someone else’s arm for the weekend. It was half past ten." },
+    { t: 'p', text: "Caroline had a cup already, and stood in the line because he was in it. She wore the camel coat and the pearls, and her arm was through his. It had been through his in this line since the fall of last year, and nobody standing in it looked twice." },
     { t: 'p', text: "He took the cup out of her hand without asking and drank from it. It was the dark roast, with nothing in it. He handed it back turned, so that the hole in the lid faced her. She took it without looking and drank from the same place." },
     { t: 'p', text: "He had no idea, afterward, what made him look around." },
-    { t: 'p', text: "Six people back there was a girl by herself in a tan coat, with brown hair past her shoulders and a fat white binder held against her chest in both arms. He had last seen her in a doorway in Collins at three in the morning, a week ago tonight. She had asked him to text her so that she would know he had not been hit by a bus." },
+    { t: 'p', text: "Six people back there was a girl by herself in a tan coat, with brown hair past her shoulders and a fat white binder held against her chest in both arms. He had last seen her in a doorway in Collins at half past three in the morning, a week ago last night. She had asked him to text her so that she would know he had not been hit by a bus." },
     { t: 'p', text: "Nicole was not looking at him. She had been, a second before. Now she was looking at the cup, and then at the arm through his arm, and then, for somewhat longer, at the pearls." },
     { t: 'p', text: "He could see her face, and that was all of her that he could see. It was doing a small sum. It took her about as long as it takes to add a tip. She got an answer, and he watched it arrive, and it was not the answer to anything that he had ever told her." },
     { t: 'p', text: "Then she looked at him. She had been raised right. She did not look away." },

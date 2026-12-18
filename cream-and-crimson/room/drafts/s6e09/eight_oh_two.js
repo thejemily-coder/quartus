@@ -17,7 +17,7 @@ PART('eight_oh_two', {
   blocks: [
     { t: 'p', text: "The clock on the stove said 8:02. It was the only clock in the house that everybody trusted, because Teo had set it, and Teo was standing in front of it with a spatula he did not use and a fork he did." },
     { t: 'p', text: "Wes had slept four hours. He had come in at a quarter to one from a set of front steps across the avenue. Now there was a plate in front of him, put down without a word. Teo did not ask who wanted eggs. He decided who looked like it." },
-    { t: 'p', text: "Sully came in from the back stairs in shorts and Tack’s blue cap, and before he sat he slid his phone across the table, face up, the way a man slides a check. The little silver Razr. On the screen, in three presses a digit: ***248.***" },
+    { t: 'p', text: "Sully came in from the back stairs in shorts and Tack’s blue cap, and before he sat he slid his phone across the table, face up, the way a man slides a check. The little silver Razr. On the screen, in the clumsy way of a man who typed numbers the long way: ***248.***" },
     { t: 'p', text: "“Two forty-eight,” Wes said." },
     { t: 'p', text: "“Two forty-eight, Carmel.” Sully took the phone back and sat down across from him, and took a piece of his toast, because it was there." },
     { t: 'p', text: "The 3GS buzzed against the table. It was an email. The subject line was from Facebook, and it said, in its flat blue way: ***Piper Stroud said that you two are in a relationship.*** Under it were two buttons." },
@@ -27,11 +27,11 @@ PART('eight_oh_two', {
     { t: 'p', text: "At 8:04 he read the News Feed to the kitchen. A girl in Pi Theta had lost a cardigan and wanted it back, no questions asked. Somebody’s cousin was in Cancún. Then he stopped. He read the next one to himself. Then he read it again, aloud, all of it, in exactly the same voice:" },
     { t: 'p', text: "“*Piper Stroud is in a relationship with Wes Kincaid.*”" },
     { t: 'p', text: "Somebody’s fork went down on a plate. Then everybody’s did. Teo turned around from the stove with the fork in his hand. In the doorway to the hall Dell stopped with one arm in his jacket." },
-    { t: 'p', text: "“That one’s new,” Gabe said. “That’s since four minutes ago.” He looked over the screen at Wes. “It says you confirmed it. So it isn’t a description anymore. It’s a performative.”" },
+    { t: 'p', text: "“That one’s new,” Gabe said. “That’s since a minute ago.” He looked over the screen at Wes. “It doesn’t post till you confirm it. So it isn’t a description anymore. It’s a performative.”" },
     { t: 'p', text: "Wes looked at his eggs. “I have a girlfriend,” he said, to the eggs." },
     { t: 'p', text: "Juice was at the end of the table. He was a Zeta whose house had been dark since August, and Teo fed him on the grounds that they had once been roommates. He put his glasses on. “Say it to my face.”" },
     { t: 'p', text: "Wes lifted his head and said it to the room. “I have a girlfriend.”" },
-    { t: 'p', text: "It went around the kitchen like a draft." },
+    { t: 'p', text: "Nobody reached for a fork." },
     { t: 'p', text: "Juice stood up. He put his hand on his heart. “Gentlemen. We are gathered here.” He took his glasses off again, as a man removes his hat. “To mourn an era. It was a very busy era. Several houses on this street are going to have to find something to talk about at dinner.”" },
     { t: 'p', text: "“I want it on the board,” Dell said, from the doorway, getting the other arm in." },
     { t: 'p', text: "“No,” said three people, Teo and Sully and someone on the stairs." },
@@ -69,7 +69,7 @@ PART('eight_oh_two', {
     { t: 'p', text: "“The arm stays the arm,” Teo said, to the whole table, and turned back to the stove. That was the end of the arm." },
     { t: 'p', text: "It was not quite the end of anything else. Juice had sat back down. He had a piece of toast in one hand and he put the other hand up, and crooked two fingers of it, very slowly, in the air beside his face." },
     { t: 'p', text: "“Quick question,” he said. “And it’s really more of a congratulations. Does your *friend* know?” The fingers went up and down. “Your good friend. Your close personal friend. Your friend who has been assigned a piece of furniture.” He bit the toast. “I just think it’s important that she hears it from you. As a friend.”" },
-    { t: 'p', text: "The table went up the way it had not gone up all fall: sophomores, pledges, Dell in the doorway, Rhett into his mug. It had been a running thing last spring, the fork and the plate and the arm and the word, said sideways with the fingers. Sometime in September the house had stopped saying it. It had stopped working, the way a joke does when everybody knows the punch line and nobody can prove it. Now there was a girlfriend with a name and a timestamp, and the joke had something to stand on again. Wes felt the room find it. He denied nothing. He ate a forkful of cold egg and let them have it." },
+    { t: 'p', text: "The table went up the way it had not gone up all fall: sophomores, pledges, Dell in the doorway, Rhett into his mug. It had been a running thing last spring, the fork and the plate and the arm and the word, said sideways with the fingers. Wes felt the room find it. He denied nothing. He ate a forkful of cold egg and let them have it." },
     { t: 'p', text: "Teo let it run for exactly as long as it took to scrape the pan. Then he turned off the burner and turned around and wiped the fork on the towel over his shoulder." },
     { t: 'p', text: "“Okay. Listen.” He did not raise his voice. He did not have to. Teo fed thirty men twice a day and had never once raised his voice. “That’s fine. In here, that’s fine. But here’s the rule, and it’s a rule, it’s not a suggestion. Never in front of her. Not Piper. She’s a nice girl and she’s going to eat at this table, and nobody is going to make her the punch line to a joke she’s not in on. And never in front of Halloran.” He looked down the table at Juice, specifically, for a while. “*Never* in front of Halloran. Not on this porch, not on yours, not on the phone, not in a text you think is funny at two in the morning.”" },
     { t: 'p', text: "“I don’t have a porch,” Juice said." },
@@ -77,12 +77,17 @@ PART('eight_oh_two', {
     { t: 'p', text: "There was a murmur of general assent, and a pledge who said “Yes, sir,” to Teo and was not corrected, because Teo liked it. Juice held up both hands, fingers uncrooked, like a man showing a cop he is not holding anything." },
     { t: 'p', text: "Drew had heard all of it from the doorway. He unfolded his arms and pushed himself off the frame." },
     { t: 'p', text: "“Friday, then,” he said, and went out." },
-    { t: 'p', text: "The house had just passed something. Teo’s law was only the first clause of it." },
     { t: 'p', text: "Gabe turned the laptop around on the counter. “People have commented,” he said. “You’re in the record now.”" },
     { t: 'p', text: "Wes leaned across. There it was, under Piper’s little photograph of herself in a headset, the line in Facebook’s blue: *Piper Stroud is in a relationship with Wes Kincaid.* There were already nine likes. Under it there were two comments. The first one was two minutes old, and it was from Reid." },
     { t: 'p', text: "***BROTHER K!!!***" },
     { t: 'p', text: "The second was Dani’s, posted from the front desk at Briscoe, where the computer was for official use only." },
     { t: 'p', text: "***lol***" },
+    { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
+      { kind: 'relationship', from: 'piper', to: 'wes', status: 'in a relationship', time: 'Mon 8:03 AM', comments: [
+        { from: 'reid', text: "BROTHER K!!!", time: 'Mon 8:05 AM' },
+        { from: 'dani', text: "lol", time: 'Mon 8:06 AM' }
+      ] }
+    ] },
     { t: 'p', text: "There was nothing from Rhett. Rhett had stopped posting the house in September, after Drew had a word with him, and he had not commented on anything since. Nobody remarked on it. Rhett drank his coffee and waited, with everybody else, to see what Wes was going to put under it." },
     { t: 'choice', id: 's6e09c1_official', style: 'dialogue', prompt: "The story is up. Reid has commented. Dani has commented. The kitchen is waiting to see what you put under it.", options: [
       { tag: 'Comment', text: "Write four plain words of your own.",

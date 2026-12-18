@@ -15,7 +15,7 @@ PART('stinger', {
   blocks: [
     { t: 'p', text: "Sunday was a production night. The basement of Ernie Pyle had every tube in the ceiling lit. Across the room Gretchen Pohl stood with her back turned, reading a page proof on the wall." },
     { t: 'p', text: "Caroline Whitlock had a proof of her own flat on the desk, with one comma on it circled in someone else’s ink. The BlackBerry lay beside it, face up. She had been reading the proof. Now she was reading the telephone." },
-    { t: 'p', text: "It was the News Feed, and the line at the top of it was short enough to be read from behind her shoulder. *Reid Halloran likes Piper Stroud’s photo.*" },
+    { t: 'p', text: "It was the News Feed, and near the top of it, still riding on a dozen comments, was a line short enough to be read from behind her shoulder. *Reid Halloran likes Piper Stroud’s photo.*" },
     { t: 'p', text: "She touched it. The photograph opened and filled the glass. It was a shop with two bays, a stock car, a boombox on a shelf gone soft at the edges, and a boy standing half turned away with his sleeves shoved up. Under it were two words. *rookie orientation.*" },
     { t: 'p', text: "She put two fingers on the screen and drew them apart. She did it slowly. The caption went off the bottom. The shelf went. The picture grew past the boy’s shoulder and past the side of his face, and she did not stop it there. She kept on until there was nothing on the glass except two hands laid flat on a fender." },
     { t: 'p', text: "The right one was nearer. Its last knuckle sat lower than the other four. On Thursday, in a parked car, she had turned that hand over on her knee." },

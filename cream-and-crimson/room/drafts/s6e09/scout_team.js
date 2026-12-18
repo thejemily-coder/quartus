@@ -15,8 +15,8 @@ PART('scout_team', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Teo had set a place. It was at the end of the long table nearest the stove, with a fork on a folded paper towel, which in Teo’s kitchen was a tablecloth." },
-    { t: 'p', text: "Piper came down the front stairs at ten past eight in Wes’s gray sweatshirt with the sleeves pushed up, and walked into a kitchen of eleven men who had been told on Monday exactly what they were not going to say in front of her." },
+    { t: 'p', text: "Teo had laid a place. It was at the end of the long table nearest the stove, with a fork on a folded paper towel, which in Teo’s kitchen was a tablecloth." },
+    { t: 'p', text: "Piper came down the front stairs at ten past eight in Wes’s gray Briscoe sweatshirt with the sleeves pushed up, and walked into a kitchen of eleven men who had been told on Monday exactly what they were not going to say in front of her." },
     { t: 'p', text: "Nobody said it. Nobody said anything. The kitchen observed the law with such force that it had a sound, a sort of hum, like a refrigerator. Juice opened his mouth and closed it again on a piece of toast. Gabe looked at her as though he had a question about the nature of promises and had decided to keep it for a seminar. Sully passed her the hot sauce with both hands, the way you would pass somebody a flag." },
     { t: 'p', text: "Teo put eggs in front of her. He did not ask how she took them." },
     { t: 'p', text: "“Thank you,” Piper said. She looked down the table at all of them, one at a time, like a starter checking a grid. “You guys are being so normal. It’s incredible. It’s like being at a wake for someone who owed you money.”" },
@@ -68,8 +68,7 @@ PART('scout_team', {
     { t: 'p', text: "Isaiah stood up to go at five past one and put his coat on while Simone held it. At the back door he turned around and looked at Wes, only at Wes, across the whole length of the kitchen." },
     { t: 'p', text: "“You good?”" },
     { t: 'p', text: "“Yeah.”" },
-    { t: 'p', text: "“You sure look it,” Isaiah said, and went." },
-    { t: 'p', text: "It was a compliment. He had meant it as one. Wes sat at the table with the plate and heard the other thing in it, the thing Isaiah had not put there, all by himself." }
+    { t: 'p', text: "“You sure look it,” Isaiah said, and went." }
   ],
   next: 'the_saab'
 });

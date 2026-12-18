@@ -1,9 +1,9 @@
 // S6E09 sunday_calls — "Sunday Calls" (sc 17; Group C; ~1,950 per REV-6/REV-7). Sun Oct 24, 2010, 10:20 AM – 8:30 PM.
 // Beat 1 the car out of Speedway (pie on the floor, flat, on Nana Lou's mother's plate; c13 s6PiePlate washed|full|when read in one sentence each).
 //   Geography kept honest: Speedway -> 465 -> Bloomington is south; Carmel is twenty minutes the other way. Piper proposes the stop ("Ten minutes.
-//   I'm not coming in for a meal."). The Witness exchange in the car (Teddy's code: the Witness = Dani; Counsel never said to Piper).
+//   I'm not coming in for a meal."). The Witness exchange in the car (Teddy's code: the Witness = Caroline, per the ledger; Wes says only "a friend of mine he met on the Fourth of July", true and unnamed; Counsel never said to Piper).
 // Beat 1b the driveway, ten minutes: Ellen comes down the steps; Teddy with a folder; ONE question ("Where did you meet him."); the plate noticed;
-//   Ellen offers, Piper declines. Nora out with the Pentax; Jim at the hospital for the morning (the Noblesville clinic closed out Fri). No meal, nobody goes inside.
+//   Ellen offers, Piper declines. Nora out with the Pentax; Jim at a job site for the morning (a different job; the Noblesville clinic closed out Fri). No meal, nobody goes inside.
 // Beat 2 the curb: "Seven. With room." Beat 3 the 2:10 call: Teddy 243 + the file entry; Ellen's verdict in person; Thanksgiving chairs by the tenth;
 //   Nora on the extension, annoyed, warm toward Caroline ("With Caroline. At Kappa Rho. She offered." / "Caroline offered." / "Yes." / "Uh-huh.").
 // Beat 4 Jim ~90 seconds: "the race car girl"; Mick; Noblesville closed out; "the kid who could read a level"; fatherSon +1 (< 35). Teach unsaid.
@@ -27,15 +27,15 @@ PART('sunday_calls', {
     { t: 'if', cond: "f.s6PiePlate === 'when'", then: [
       { t: 'p', text: "Before the first of December, she had said. She would know if it was the second. He believed her." }
     ] },
-    { t: 'p', text: "Piper drove with one hand and did the radio with the other. She had been extremely quiet for a mile, which for her was a speech. On the ramp to 465 she said, “Carmel’s up there, right? Twenty minutes the wrong way.”" },
+    { t: 'p', text: "Piper drove with one hand and did the radio with the other. She had been extremely quiet for a mile, which was how he knew she was thinking. On the ramp to 465 she said, “Carmel’s up there, right? Twenty minutes the wrong way.”" },
     { t: 'p', text: "“About that.”" },
     { t: 'p', text: "“Your brother has a file on me.” She checked her mirror. “I want to see it. Ten minutes. I’m not coming in for a meal. I’m not meeting anybody’s furniture. I’m standing in a driveway and then I’m leaving, like a census.”" },
     { t: 'p', text: "He looked at her. She was not joking, or she was, all the way through, which with her came to the same thing. He called his mother from the ramp. Ellen said, “Ten minutes?” and then, “Well, I’m in my gardening pants,” and then, “Fine,” and hung up to go and do something about it." },
     { t: 'p', text: "“He thinks you might be the Witness,” Wes said, on the north side of the city. “He asked Friday. I said no.”" },
     { t: 'p', text: "“Who’s the Witness?”" },
-    { t: 'p', text: "“Dani.”" },
-    { t: 'p', text: "Piper thought about it and nodded at the windshield. “I like Dani.”" },
-    { t: 'p', text: "“He does too.”" },
+    { t: 'p', text: "“A friend of mine he met on the Fourth of July. He’s called her that ever since.”" },
+    { t: 'p', text: "Piper nodded at the windshield. “Your brother gave your friend a code name. That’s a promotion.” She did not ask which friend." },
+    { t: 'p', text: "“He keeps files on everybody he approves of.”" },
     { t: 'set', fx: { flag: { s6CarmelStop: true } } },
     { t: 'card', kind: 'time', text: "10:52 AM · the driveway, Carmel" },
     { t: 'p', text: "His mother came down the front steps. She did not wait at the top of them, as she would have for a salesman. She had changed her pants, and she had forgotten the green felt-tip behind her ear, and Wes decided not to tell her. Teddy came behind her in a sweatshirt, carrying a manila folder with a label on the tab in block capitals: ***STROUD***." },
@@ -50,8 +50,9 @@ PART('sunday_calls', {
     { t: 'p', text: "Ellen had gone around the car. She looked in through the back window at the floor, at the foil and the old glass under it. “That’s somebody’s mother’s plate,” she said." },
     { t: 'p', text: "“My great-grandmother’s,” Piper said. “My grandma sent it out with him. It comes back.”" },
     { t: 'p', text: "“Yes,” Ellen said, “it does,” and looked at her son over the roof of the car. It was a long look for his mother, and it was not about the plate." },
+    { t: 'p', text: "“She looks at you when she talks,” she said to him, low, while Piper was spelling *Stroud* for Teddy." },
     { t: 'p', text: "She offered coffee, and a sandwich for the road, and the bathroom. Piper said no to all of it, nicely, as a person turns down a ride when her own car is running. “We’ve got a pie on the floor I’m responsible for. And I said ten.”" },
-    { t: 'p', text: "Nora was out with her Pentax and a friend from photography, and would hear about it. His father was at the hospital for the morning. It was nine minutes on the dashboard when Piper started the car, and ten when she backed it out. Teddy stood at the end of the driveway with the folder under his arm until they turned the corner." },
+    { t: 'p', text: "Nora was out with her Pentax and a friend from photography, and would hear about it. His father was out at a job site for the morning. It was nine minutes on the dashboard when Piper started the car, and ten when she backed it out. Teddy stood at the end of the driveway with the folder under his arm until they turned the corner." },
     { t: 'set', fx: { flag: { s6KincaidsKnow: 'met' } } },
     { t: 'card', kind: 'time', text: "12:30 PM · the curb, East Third" },
     { t: 'p', text: "She stopped at the Lambda curb with the engine running and handed the pie up to him out of the footwell with both hands, level, as her grandmother had." },
@@ -61,7 +62,7 @@ PART('sunday_calls', {
     { t: 'p', text: "“Two forty-three,” Teddy said. “Also, I updated the file. *Fountain, two a.m., April. Firm handshake. Declined coffee.* I didn’t put the pants.”" },
     { t: 'p', text: "“That’s generous.”" },
     { t: 'p', text: "“It’s not relevant.” He handed the phone off without saying goodbye, which was how he said it." },
-    { t: 'p', text: "His mother came on. “I liked her,” she said. She said it at once, so that he would not have to wait for it. “She looks at you when she talks. She didn’t come in. That’s manners, Wes, that’s somebody’s grandmother.” A pause, with the kitchen in it. “Thanksgiving. Bring her or don’t, either one is fine. But tell me by the tenth so I know about chairs.”" },
+    { t: 'p', text: "His mother came on. “I liked her,” she said. She said it at once, so that he would not have to wait for it. “She didn’t come in. That’s manners, Wes, that’s somebody’s grandmother.” A pause, with the kitchen in it. “Thanksgiving. Bring her or don’t, either one is fine. But tell me by the tenth so I know about chairs.”" },
     { t: 'p', text: "“By the tenth,” he said. He did not say which way." },
     { t: 'p', text: "There was a click, and the extension in the upstairs hall came on with a breath that was plainly Nora’s." },
     { t: 'p', text: "“I was gone for *ten minutes*,” Nora said. “I was at the reservoir. I was shooting a *heron*. The one time.”" },
@@ -113,16 +114,17 @@ PART('sunday_calls', {
     { t: 'p', text: "Another while." },
     { t: 'p', text: "“You tell her the truth?”" },
     { t: 'p', text: "“Yes.”" },
-    { t: 'p', text: "He said it as he had once said *On, sir* to a man with a whistle. It was one word, and he put a full stop after it, and the voice had a capital on it." },
-    { t: 'p', text: "The line was quiet. It was not the quiet of a man looking for his next question. Wes knew Tack’s silences as well as he knew his catches, and this one was a man deciding not to ask. It went on long enough that Wes could hear the porch boards." },
-    { t: 'p', text: "“Then okay, Catcher.”" },
-    { t: 'p', text: "Kaylee needed a ride to a birthday at seven, with a present that was still in the bag from the Dollar General, and the bag was the wrapping. Tack said so. He said, “Sunday, Catcher,” and the line closed the way it always closed, with no goodbye in it, because there had never been one." },
-    { t: 'p', text: "Wes sat on the back steps with the phone on his knee." },
-    { t: 'p', text: "*Yes.* It was true. On the first of October he had told Piper that he was in love with someone he could not be with, and she had heard it, and she had said yes anyway, on Sunday, the second time. That was the truth Tack meant. Tack had stood at a tailgate eight days ago and seen one look go across it, and he knew there were two women. He had not asked which one had said yes. He had asked whether the one who had said yes knew about the other one. Wes had told him she did. Tack had let him have that, and had said okay, and had gone to find a bag for a birthday present." },
+    { t: 'p', text: "He said it the way he had once said *On, sir* to a man with a whistle." },
+    { t: 'p', text: "“Mm.”" },
+    { t: 'p', text: "Tack let it sit. Wes could hear the porch boards, and a long way off a lawnmower." },
+    { t: 'p', text: "“Then okay, Catcher.” The porch creaked. “Kaylee’s got a birthday at seven. Present’s still in the Dollar General bag. Bag’s the wrapping.”" },
+    { t: 'p', text: "“Sunday, Catcher.”" },
+    { t: 'p', text: "The line closed with no goodbye in it. There had never been one." },
+    { t: 'p', text: "Wes sat on the back steps with the phone on his knee until the screen went dark on its own, and did not touch it." },
     { t: 'p', text: "The screen door banged. Sully came out with two cans of root beer and gave him one without asking, and sat down a step above him, and held up his phone so that Wes could read it." },
     { t: 'p', text: "***254.***" },
     { t: 'p', text: "“I’m not going to do every day now,” Sully said. “I’m going to do the ones that end in something.”" },
-    { t: 'p', text: "Wes touched his can to Sully’s. It was a quarter past six and getting dark, and they sat there and drank root beer until it was dark." }
+    { t: 'p', text: "Wes touched his can to Sully’s. It was a quarter past six and the light had gone long and yellow across the yard, and they sat there and drank root beer until it was dark." }
   ],
   next: 'stinger'
 });

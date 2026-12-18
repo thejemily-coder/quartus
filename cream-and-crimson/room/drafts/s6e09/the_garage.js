@@ -19,8 +19,8 @@ PART('the_garage', {
   heat: 0,
   blocks: [
     { t: 'p', text: "She was at the curb at five past seven with the engine running and a gas-station coffee for him in the cup holder. The silver hatchback smelled of fries. The clock on the dash was green and four minutes fast, and she drove by it anyway." },
-    { t: 'p', text: "They went north on 37 with the sun coming in low on his side. The fields were cut. She had made a disc for the drive and wrote the month on it, as she did, and she did not let him touch the volume. Past Martinsville she stopped talking for eleven miles, and he let her. She was running something in her head, and she ran it with her lips moving." },
-    { t: 'p', text: "“I’m not nervous,” she said, at the Morgan County line, though he had not asked. “I’ve brought people to the shop. I brought a girl from my hall once and she touched the sprint car and he didn’t speak till Tuesday. I’ve never brought one where I cared what the reading was.” She looked at the green clock. “He won’t tell me, either. He’ll tell a carburetor, in about a year, and I’ll have to hear it from the carburetor.”" },
+    { t: 'p', text: "They went north on 37 in the gray before sunrise, and somewhere short of Indianapolis the sun came up on his side. The fields were cut. She had made a disc for the drive and wrote the month on it, as she did, and she did not let him touch the volume. Past Martinsville she stopped talking for eleven miles, and he let her. She was running something in her head, and she ran it with her lips moving." },
+    { t: 'p', text: "“I’m not nervous,” she said, at the Marion County line, though he had not asked. “I’ve brought people to the shop. I brought a girl from my hall once and she touched the sprint car and he didn’t speak till Tuesday. I’ve never brought one where I cared what the reading was.” She looked at the green clock. “He won’t tell me, either. He’ll tell a carburetor, in about a year, and I’ll have to hear it from the carburetor.”" },
     { t: 'p', text: "At twenty past eight, where 37 came up to the 465 ramp, he took out his phone." },
     { t: 'choice', id: 's6e09m12_luck', style: 'phone', app: 'sms', thread: 'Dani (5)', time: 'Sat 8:22 AM', prompt: "Dani goes on the stand at nine. You are sixty miles north of the second row.", options: [
       { tag: 'Joke', text: "*break a leg. or whatever witnesses break.*", sms: "break a leg. or whatever witnesses break.",
@@ -66,10 +66,10 @@ PART('the_garage', {
     { t: 'p', text: "“A guy’s face. I was seventeen.”" },
     { t: 'p', text: "Mick held the ratchet. He did not ask whether the guy had deserved it, or who had set the hand, or whether Wes was proud of it. He looked at the knuckle once more, as he might have looked at a weld somebody else had done." },
     { t: 'p', text: "“Mm-hm,” Mick said." },
-    { t: 'p', text: "It had two syllables, and the second went up. It was not a yes. It was not a question either. Wes knew a man in Kentucky who could put a whole verdict into one closed syllable. This was a different instrument. It meant that the reading had been taken and written down, and that the column was not added yet. The creeper rolled back under the car." },
+    { t: 'p', text: "It had two syllables, and the second went up. It was not a yes, and it was not a question. The creeper rolled back under the car." },
     { t: 'p', text: "From the sprint car Piper had watched all of it. She met his eye and gave him nothing. Then she turned back to her tire. She was reading it. She had her face eight inches from the tread and ran her thumb across it and then along it, and said something under her breath to Ricky about the inside edge, and Ricky wrote it on his forearm in marker. Ricky put a gun on the left rear. She called his stop for him in the murmur, hardly moving her lips: *off, off, off, on, two, three, go.* She did not know that she was doing it." },
     { t: 'p', text: "“Early,” said the voice from under the stock car." },
-    { t: 'p', text: "“I *know* I’m early,” Piper said, without turning around. She had told Wes on a glider in June who had first said that to her, and how old she had been. She did the next stop a half second later, and nobody remarked on it." },
+    { t: 'p', text: "“I *know* I’m early,” Piper said, without turning around. She had been hearing that word from under cars since before she could reach a creeper. She did the next stop a half second later, and nobody remarked on it." },
     { t: 'p', text: "She had grease to the elbow and the white hair pushed back with her wrist. He had seen her run a booth. This was older than the booth. This was the house the voice had been built in, and she walked around in it without looking where she put her feet." },
     { t: 'if', cond: "(s['piper.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
     { t: 'card', kind: 'time', text: "12:00 PM" },
@@ -88,17 +88,20 @@ PART('the_garage', {
       { tag: 'Truth', text: "“About where I stand.”",
         fx: { flag: { s6Mick: 'stand' }, log: "Sat Oct 23, Speedway. Piper's father asked what I'm honest with her about. I said: about where I stand." },
         blocks: [
-          { t: 'p', text: "“About where I stand,” Wes said." }
+          { t: 'p', text: "“About where I stand,” Wes said." },
+          { t: 'p', text: "Mick’s eyes went down, for no reason Wes could see, to where his boots were planted on the concrete, and stayed there a second." }
         ] },
       { tag: 'Truth', text: "“About what she’s getting.”",
         fx: { flag: { s6Mick: 'getting' }, log: "Sat Oct 23, Speedway. Piper's father asked what I'm honest with her about. I said: about what she's getting." },
         blocks: [
-          { t: 'p', text: "“About what she’s getting,” Wes said." }
+          { t: 'p', text: "“About what she’s getting,” Wes said." },
+          { t: 'p', text: "In the bay door the old woman shifted the plate an inch in her hands, as if it had got heavier." }
         ] },
       { tag: 'Truth', text: "“About anything she asks me.”",
         fx: { flag: { s6Mick: 'asks' }, log: "Sat Oct 23, Speedway. Piper's father asked what I'm honest with her about. I said: about anything she asks me." },
         blocks: [
-          { t: 'p', text: "“About anything she asks me,” Wes said." }
+          { t: 'p', text: "“About anything she asks me,” Wes said." },
+          { t: 'p', text: "Across the shop Piper’s head came up out of the sprint car, and went back down." }
         ] }
     ] },
     { t: 'p', text: "It was true, and it left out the Saab, and Mick looked at him one second longer than a man looks at a tire." },

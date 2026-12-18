@@ -18,7 +18,7 @@ PART('session_eight', {
   blocks: [
     { t: 'p', text: "Lincoln was late, which meant that it was twenty-two minutes past three and Lincoln was not yet early. Wes waited by the turnstiles with his bag between his feet and the 3GS in his hand, scrolling the way a person scrolls in a lobby, with no intention of finding anything." },
     { t: 'p', text: "Piper’s status was still near the top, with Dani’s ***lol*** under it and Reid’s ***BROTHER K!!!***, which had been shouting since eight o’clock yesterday morning. He went past it." },
-    { t: 'p', text: "Further down, a little gray pin." },
+    { t: 'p', text: "Above it, newer than anything of Piper’s, a little gray pin." },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
       { from: 'Facebook', text: "Rhett Strand was at Monroe County Justice Building.", time: 'Tue 10:14 AM' }
     ] },
@@ -99,7 +99,7 @@ PART('session_eight', {
     { t: 'p', text: "“Except May.”" },
     { t: 'p', text: "He had enjoyed that. He noticed it go by, the small clean pleasure of a thing understood across a table because he had found the right way in. He did not say anything about it. He let Lincoln turn the second card." },
     { t: 'card', kind: 'time', text: "4:29 PM" },
-    { t: 'p', text: "At twenty-nine minutes past four Wes said that the Timex was about to say seventeen on, and he moved they break for coffee." },
+    { t: 'p', text: "At twenty-nine minutes past four Wes moved that they break for coffee." },
     { t: 'p', text: "“Seconded, for the purpose of debate,” said Lincoln. “Those in favor.”" },
     { t: 'p', text: "Wes raised his hand. Lincoln, who had seconded only for the purpose of debate, did not." },
     { t: 'p', text: "“Opposed,” said Ruth Ann Yoder, and raised hers, and kept it up for exactly as long as it took Lincoln to see it. “I have just been given a vote. I am not going to spend it on a biscuit.”" },

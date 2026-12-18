@@ -183,7 +183,7 @@ Canon note on c12: DECISIONS S6E09-8 gives "About where I stand." as the planned
 | m10 | 13 | Nicole across the Union | `s6e9Nicole` (*nod* / *cup*) |
 | m11 | 14 | Coats and Ellsworth in the kitchen | `s6e9Senate` (*numbers* / *debate*) |
 | m12 | 15 | Saturday, 8:55 AM: a text to Dani | `s6e9Luck` (*leg* / *nine*) |
-| m13 | 16 | Reid's text about the photo | `s6e9Reid` (*fender* / *thanks*) |
+| m13 | 16 | Reid's text about the photo | `s6e9Reid` (*fender* / *dad*) |
 | m14 | 17 | Telling Tack | `s6e9Tack` (*plain* / *twice*) |
 
 ---

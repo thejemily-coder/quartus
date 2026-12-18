@@ -1,7 +1,7 @@
 // S6E09 a_leaf — "A Leaf" (Group D). sc 14, target ~1,350 (REV-6: -150).
 // FRI Oct 22, 2010, 6:20-9:10 PM. Lambda Nu: the kitchen and the long table; the TV room; the porch.
 // The actual leaf (basement; a different color of wood). Piper at 6:30, front door, a store-bought apple pie (Nana Lou's sugar cream is Saturday's).
-// TEO'S LAW enforced ONCE: Dell, "So when Whitlock--", the pot. Piper registers that a sentence was killed, not which; one flick (NOT the mid step; REV-5: she notices nothing about W&C).
+// TEO'S LAW enforced ONCE: Dell, "So when she--" (name never said in Piper's hearing), the pot. Piper registers that a sentence was killed, not which; one flick (NOT the mid step; REV-5: she notices nothing about W&C).
 // Piper at the table: a race call of Sully's second helping; a real question to Lincoln (the new fast train at home; no figures); she and Teo agree Rhett is wrong (chess pie). teo.bond +1 (< 30).
 // POLITICS: the second Coats-Ellsworth debate, Fort Wayne, on the kitchen radio; Coats up "double digits" (no figure, no debate quote). m11 s6e09m11_senate (numbers | debate) -> s6e9Senate.
 //   Lincoln (consistent with his ledger "weather" line, not repeating it): he cannot vote, so the argument is what he is given. Piper's arm-wrestling line; Drew: "Tuesdays."
@@ -19,14 +19,14 @@ PART('a_leaf', {
     { t: 'p', text: "Teo had found it in the basement, behind the Christmas boxes, back by the furnace, wrapped in a moving blanket and a 1997 *Indianapolis Star*. It was an actual leaf. It had been made for the table a long time ago, and the table had been left out in the light ever since and the leaf had not, so that it was a full shade darker than the rest of the wood, a long brown stripe down the middle like a part in somebody’s hair." },
     { t: 'p', text: "He and Sully pulled the table apart at twenty past six and dropped it in. It fit. Teo ran his palm down the seam both ways and said nothing, which from Teo was a speech." },
     { t: 'p', text: "Piper came in the front door at six-thirty with a pie in a plastic dome." },
-    { t: 'p', text: "“Kroger,” she announced, before anybody could be polite about it. “Apple. My grandmother says you don’t walk into somebody’s house with nothing, and you don’t walk in with a lie in a pie tin.” She handed it to Teo. “So this is the truth. It cost six ninety-nine.”" },
+    { t: 'p', text: "“Kroger,” she announced, before anybody could be polite about it. “Apple. My grandmother says you don’t walk into somebody’s house with nothing.” She handed it to Teo. “I said it wouldn’t be homemade. It cost six ninety-nine.”" },
     { t: 'p', text: "The house rose to her. That was the only way to describe it. Fourteen men found chairs and pledges found more chairs, and Lincoln took her jacket before she had decided to take it off, and she was put in the middle of the long side with her elbows on the dark stripe of the leaf." },
     { t: 'p', text: "The law held. It held through the potatoes and the first pass of the chicken, with the whole table minding its own mouth. Then Dell, reaching for the rolls, got comfortable." },
-    { t: 'p', text: "“So when Whitlock—”" },
+    { t: 'p', text: "“So when she—”" },
     { t: 'p', text: "Teo set the cast-iron pot down in front of him. He did it hard enough that the plates jumped." },
     { t: 'p', text: "“—sees this pot,” Dell went on, without a seam, looking at the pot, “she’s going to want to know where we got it. Because it’s a great pot. Is it new? It looks new.”" },
     { t: 'p', text: "“It’s older than you,” said Teo." },
-    { t: 'p', text: "Piper’s eyes went from Dell to Teo and back, once, quick, the way they went to a scoring tower. She could tell a sentence had been killed. She could not tell which one, or what had been in it. Then she was looking at the pot too, and she said it was a very good pot, and asked whether it had a name, and Dell said it was called Darlene, and the table moved on." },
+    { t: 'p', text: "Piper’s eyes went from Dell to Teo and back, once, quick, the way they went to a scoring tower. She could tell Teo had cut something off. She could not tell what, or who it had been about. Then she was looking at the pot too, and she said it was a very good pot, and asked whether it had a name, and Dell said it was called Darlene, and the table moved on." },
     { t: 'p', text: "She was good at a table. She was good at it in her own way, which was fast and loud and on the side of whoever was losing. When Sully stood up for a second helping she called it, under her breath at first and then not: “And Sullivan’s out of the pits, he’s on the cold tires, he’s got the line on the inside, he’s going for the drumstick—he’s gone *low*—oh, he takes the *thigh*, he takes the thigh, folks, nobody saw that coming—”" },
     { t: 'p', text: "Sully sat down with the thigh to applause, red to the ears and pleased." },
     { t: 'p', text: "She asked Lincoln what the fastest thing he had ever been in was, and meant it. He told her: a new train at home, which had opened after he left, and which his mother had ridden once and called him from to say she could not feel it moving. Piper listened to all of it with her chin on her hand. “Could you feel the corners?” she asked, and he said that he had never been on it, and she said, “Then that’s your first trip home,” and he looked at her as if she had given him a ruling." },
@@ -71,7 +71,7 @@ PART('a_leaf', {
     { t: 'p', text: "She looked delighted. “What’s in it?”" },
     { t: 'p', text: "“A question. You passed.”" },
     { t: 'card', kind: 'time', text: "8:20 PM · the TV room" },
-    { t: 'p', text: "After dinner Sully and Juice had the ball game on: Texas at New York, Game Six, the Rangers one win from the first pennant they had ever had. “Texas,” said Sully, with feeling. “In a World Series.” Juice said it was the second inning and Sully should calm down." },
+    { t: 'p', text: "After dinner Sully and Juice had the ball game on: New York at Texas, Game Six, the Rangers one win from the first pennant they had ever had. “Texas,” said Sully, with feeling. “In a World Series.” Juice said it was the first inning and Sully should calm down." },
     { t: 'p', text: "Piper came in with a slice of her own pie on a paper plate and sat on the couch. She sat in the middle of it, between Sully and the cushion with the broken spring, and put her feet up on the coffee table. Nobody had told her about the arm. She simply did not sit there." },
     { t: 'p', text: "Naveen saw that. He looked at the arm of the couch, and then at nobody, and then at the television." },
     { t: 'card', kind: 'time', text: "9:10 PM · the porch" },
@@ -79,9 +79,9 @@ PART('a_leaf', {
     { t: 'p', text: "“Your house is nice to me,” she said, “in a way that’s had a meeting.”" },
     { t: 'p', text: "“It had a meeting.”" },
     { t: 'p', text: "“About what?”" },
-    { t: 'p', text: "He did not lie to her. He had promised her that on a fire escape, and it was the one thing he had promised." },
+    { t: 'p', text: "He did not lie to her. He had promised her that in the dark on Sunday, and it was the one thing he had promised." },
     { t: 'p', text: "“About not making jokes about me in front of you,” he said." },
-    { t: 'p', text: "It was true. It was not all of it. That was the whole question, this fall, and he stood on the porch inside it." },
+    { t: 'p', text: "It was true. It was not all of it." },
     { t: 'p', text: "Piper took it as the whole of it, and laughed. “Rookie hazing,” she said. “In reverse. They’re hazing *themselves.*” She went up on her toes. “That’s very sweet. Tell them I said it was sweet. No, don’t, they’ll get worse.”" },
     { t: 'p', text: "She kissed him on the top step, under the porch light, in front of God and Dell, who was in the front window with the clicker and made no effort to look away. It was allowed. It was a thing the house could see. She went down the walk with the empty pie dome under her arm and the keys going, and he stood on the step and watched her to the curb." },
     { t: 'set', fx: { flag: { s6LeafDinner: true } } }

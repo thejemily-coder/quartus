@@ -4,9 +4,9 @@
 // garage photo (both hands on the fender; "Veto?"); Reid's like and text (m13; radar -1); supper at 5:30 and the seven ("He's got room.");
 // the spare room; NIGHT 17, silent, slow, full, adults; "It's not supposed to be this nice." / "Less."; "I'm glad I'm here."; CUTAWAY the porch
 // at midnight ("I'm happy, Nana." / "Mm-hm." / "Means I heard you.").
-// m13 s6e09m13_reid (fender | thanks) -> s6e9Reid. Fixed: s6DaniTooGood; s6GaragePhoto; s6PiperSeventeen; piper.nights SET 17;
+// m13 s6e09m13_reid (fender | dad) -> s6e9Reid. Fixed: s6DaniTooGood; s6GaragePhoto; s6PiperSeventeen; piper.nights SET 17;
 // piper.closer +1 (< 20); reid.radar -1 (> 0).
-// KNOWLEDGE / CLOCK FIXES vs the sheet: (1) opens 3:30 (the game ended 3:10; see the_garage); the invitational cutaway is stamped 3:40;
+// KNOWLEDGE / CLOCK FIXES vs the sheet: (1) opens 3:30 (the game ended 3:10; see the_garage); the invitational cutaway is stamped 3:40 and named as the third round, after lunch (her first round was at nine, per m12);
 //   (2) the chenille spread and the die-cast cars are in PIPER'S room (Jun 19); the spare room gets a quilt and an iron frame; (3) she HAS gone
 //   silent in this house before (Jun 19: announced, lamp on, the house empty): tonight is told against that, not as a first; (4) Nana Lou scored
 //   "lunch to a boy on a job site" a seven in July, so Piper says he is tied with a sandwich; (5) Dani is the nurse who saw nothing (her own text).
@@ -24,7 +24,7 @@ PART('seventeen', {
     { t: 'p', text: "“Both links,” Nana Lou said, through the screen door. He had not known that she was there. When he turned his head there was only the screen, and behind it a kitchen the color of butter." },
     { t: 'card', kind: 'time', text: "CUTAWAY · 3:40 PM · Bloomington, a classroom got up as a courtroom" },
     { t: 'p', text: "The desks had been pushed against the windows. A table at the front had a state flag behind it on a stand that did not belong to the room. A chair beside it faced the other chairs, and Dani Castellano sat in that one with her knees together and her hands in her lap." },
-    { t: 'p', text: "She wore a cardigan that was not hers. A girl on the fourth floor had lent it, because the nurse would own a cardigan. She wore a hospital badge that she had made at the front desk on Thursday, with the laminator. She had been on the stand for eleven minutes, and for eleven minutes she had not been from Merrillville. The voice was softer than her own, and slower, and came from somewhere south of Kokomo. It said *I couldn’t tell you* where Dani would have said *I got no idea.*" },
+    { t: 'p', text: "She wore a cardigan that was not hers. A girl on the fourth floor had lent it, because the nurse would own a cardigan. She wore a hospital badge that she had made at the front desk on Thursday, with the laminator. It was the third round, after lunch; she had taken the stand at nine that morning as well, and again at noon. She had been on the stand for eleven minutes, and for eleven minutes she had not been from Merrillville. The voice was softer than her own, and slower, and came from somewhere south of Kokomo. It said *I couldn’t tell you* where Dani would have said *I got no idea.*" },
     { t: 'p', text: "The boy cross-examining her was a junior from a school with a better tie. He had been at it for six minutes. He asked her whether it was her testimony that in a twelve-hour shift she had not once looked down the hall." },
     { t: 'p', text: "The nurse looked at him. She paused, and it was a liar’s pause, exactly. It was a half second too long. In it a person decides what to say, and decides to be sorry about it. She looked at him as if she wished very much that she could help." },
     { t: 'p', text: "“I was charting,” the nurse said. “I’m real sorry. I wish I’d looked.”" },
@@ -59,7 +59,7 @@ PART('seventeen', {
           ] }
         ] },
       { tag: 'Plain', text: "*her dad did. once.*", sms: "her dad did. once.",
-        fx: { flag: { s6e9Reid: 'thanks' }, log: "Sat Oct 23, Speedway. Reid liked Piper's garage photo and texted. I told him her dad let me near the car, once." },
+        fx: { flag: { s6e9Reid: 'dad' }, log: "Sat Oct 23, Speedway. Reid liked Piper's garage photo and texted. I told him her dad let me near the car, once." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Reid', items: [
             { from: 'Reid', text: "you met the DAD. brother k!! dinner. care's picking a date. i'm serious", time: 'Sat 4:56 PM' }
@@ -69,7 +69,7 @@ PART('seventeen', {
     { t: 'if', cond: "(s['reid.radar'] || 0) > 0", then: [ { t: 'set', fx: { stat: { 'reid.radar': -1 } } } ] },
     { t: 'p', text: "“Halloran,” Piper said, reading her own screen. “Seven minutes. He’s my fastest like. He beat Jo.” She drank some Coke. “He’s a happy guy, huh.”" },
     { t: 'p', text: "“He’s the happiest guy I know.”" },
-    { t: 'p', text: "He put the phone in his pocket. Reid’s like was how a photograph of his hands would get to a BlackBerry on Jordan Avenue, and Wes, who was not her friend on Facebook, did not think of it." },
+    { t: 'p', text: "He put the phone in his pocket." },
     { t: 'card', kind: 'time', text: "5:30 PM" },
     { t: 'p', text: "Nana Lou ate at five-thirty. The table was set at twenty past, and Mick’s truck was in the drive at twenty-eight past. He came in the back door washed, in a clean shirt. It was the same shirt in a later edition, gray, with the sleeves buttoned." },
     { t: 'p', text: "She said grace herself, and it was short, and it mentioned the pot roast by name. Then she passed things to the left. There was the roast, and carrots cooked with it, and green beans with bacon, and rolls under a dish towel. Mick ate as he worked. He did not hurry and he did not look up. Wes ate everything that came by him, and said it was good, once, and meant it. She watched him say it." },
@@ -114,9 +114,8 @@ PART('seventeen', {
     { t: 'p', text: "Neither of them mentioned the board outside the bathroom. It had not talked, and both of them knew why. The glider swung out and back." },
     { t: 'p', text: "“I’m happy, Nana,” Piper said." },
     { t: 'p', text: "“Mm-hm,” Nana Lou said." },
-    { t: 'p', text: "It had two syllables, and the second went up. It was her son’s, exactly, or his was hers. Piper had heard it over engines all her life, and she turned her head." },
-    { t: 'p', text: "“What’s that mean?”" },
-    { t: 'p', text: "“Means I heard you.”" },
+    { t: 'p', text: "Piper had heard it from under engines all her life, and never once from the glider. She turned her head. “Dad says that to carburetors. I never knew where he got it.”" },
+    { t: 'p', text: "“From me. Means I heard you.”" },
     { t: 'p', text: "Nana Lou drank some of her Coke and looked at the red light. Piper waited for the rest. It did not come. After a while she put her head down on the shoulder of the housecoat. The old woman kept the glider going with one foot, and the chain did not make a sound." }
   ],
   next: 'sunday_calls'
