@@ -1,0 +1,232 @@
+// S6E09 the_saab — "The Saab" — TIER-1; THE EPISODE'S CENTER (Group A). sc 12, target ~4,300 (REV-3: +300). [H: rung 5 revisited; steps stay 5]
+// THU Oct 21, 2010, 8:50-11:50 PM. The Saab (top up); the chained quarry gate off Rockport Road, where the first kiss was (REV-2 / S6E09-B2).
+// DECISIONS S6E09-2, -3, -7, -B2, -B3. Both are 19. Caroline EXTERIOR ONLY, no contractions; she does not say Piper's name tonight and is never unkind about her.
+// The fourth "A Letter from Downstate" (E. Reade; page eleven printed on the IDS laser); Pohl's near-miss (bible, verbatim). Sprawl II once, no lyric.
+// 10:00 the Hamilton. K39 (hers). THE CHEATING SENTENCE, once, plain. Q-6: "Are you happy? Today." / "Today, for eleven minutes." c9 s6e09c9_happy (which | take | hand) -> s6HappyToday; wantQ -> 6.
+// SHE STOPS IT: "I will not be the reason you are good at lying to her." HIS ANSWER (S6E09-2, every clause): "You won't be. That was the one thing I promised her
+//   about you, that I wouldn't lie to her. I won't. And I'm still choosing this because it's you. I'm not going to lie to myself either."
+// c10 s6e09c10_answer (kiss | stop | name) -> s6SaabAnswer. K40 (his). THEY KEEP GOING: rung 5 again, hands for both, to completion; NO new rung; no marks.
+// AFTER (received): "I thought that I would be sorry..." / "It came for me. It's here. I'm still not sorry about you." / "Then we are each carrying the correct thing." / "I liked your answer. I should not have. I did."
+// REV-3 / S6E09-B3: he tells her Piper heard "teach" first (he does NOT repeat what Piper told him); Off the Record (Aug 26, 2009, the Zeta fire stairs: one question
+//   each a night, answer true or forfeit, the forfeit a signed correction) and the "Item. ... No reply requested." texts; "I should like both" (her register, once). Received.
+//   Her one true thing in return (writer's choice, small, factual, exterior): she listened to Wednesday's show, all three hours (pays it_passed "Then I shall listen.").
+// Speedway told in advance; THE TURNED HAND (the stinger's photograph begins here). NORA (S6E09-7): "Where is Nora sleeping?" / "She will stay with me." No reason.
+//   c11 s6e09c11_nora (thanks | why | okay) -> s6NoraHost. Curb 11:50: no kiss; one sentence of guilt; not the ending.
+// Effects: s6ReadeFour, s6SaabStop, s6SaabRung5Again, s6ToldTeachFirst (new, REV-3), s6NoraWithCaroline; trust +1 (<43), tension +1 (<43), wes.want +1 (<35). bond frozen; steps unchanged.
+// DEVIATIONS: "I began counting at the chain" -> "when you buckled the watch" (they have been at the gate since before ten); "nineteen hours ago" -> "that morning".
+PART('the_saab', {
+  title: "The Saab",
+  location: "Rockport Road · the chained quarry gate",
+  time: 'Thu Oct 21, 2010 · 8:50 PM',
+  pov: 'wes',
+  heat: 4,
+  blocks: [
+    { t: 'p', text: "She was at the curb on Jordan a block south of the house, with the parking lights on and the top up. He got in. The car smelled as it always did, of old leather and pencil shavings and the cold that came through the driver’s window, which had not closed all the way since before he knew her." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Whitlock.”" },
+    { t: 'p', text: "The *Daily Student* was on the dash, folded in three, and it was thicker than a *Daily Student* had a right to be. He knew what was inside it. She saw him look." },
+    { t: 'p', text: "“Parked,” she said. “It is to be read parked. I have standards, and one of them concerns the dome light.”" },
+    { t: 'p', text: "She drove south. She did not take the campus turn. There was a disc in the player in place of the old tape, and when they were past the last stoplight she turned it up. It was the Arcade Fire record that had been in every room on campus since August. The song was the one near the end that the girl sings, the one that sounds like a person dancing by herself in a parking lot at the edge of town. Caroline let it play through once, all of it, without a word. When it ended she turned the player off. The tires on Rockport Road filled in." },
+    { t: 'p', text: "He knew where they were going a mile before the haul road. She slowed for it without signaling, since there was no one to signal to, and the headlamps went over scrub and gravel and came to rest on the gate." },
+    { t: 'p', text: "It was the same chain. The same white board sign hung from it with the lettering gone. Behind it the limestone ledge showed pale against the dark, like a thing giving off a little light of its own. On the third of September the top had been down, and there had been cicadas. Tonight the top was up and the cicadas were finished for the year. She cut the engine and the lamps and reached up and put on the dome light." },
+    { t: 'p', text: "Neither of them said anything about where they were. She had driven them here on purpose, and he took it as said." },
+    { t: 'p', text: "She unfolded the *Daily Student* and drew the page out of it. *The Lakefront Weekly*, page eleven, printed that afternoon on the laser in the basement of Ernie Pyle. *A LETTER FROM DOWNSTATE*, by E. Reade. She held it up between them in both hands, toward the light, and he leaned in and read it over her arm, as he had read the other three." },
+    { t: 'p', text: "It was the calendar. It was Tuesday’s vote, which she had written up on Tuesday night for the *Daily Student*, in fourteen clean inches under her own name. This was the same vote, written by someone else. E. Reade had not been in the room, officially. E. Reade found the whole thing very funny and a little sad, and thought that Chicago should know." },
+    { t: 'p', text: "*Down here a week off is handled like a road project: it is approved in October, announced in the paper with a photograph of the men who approved it, and enjoyed by the next people to come through.*" },
+    { t: 'p', text: "He laughed out loud. She did not look at him. The corner of her mouth went, and she held it." },
+    { t: 'p', text: "“You couldn’t have run that under your name,” he said." },
+    { t: 'p', text: "“I could not have run one word of it. Whitlock was at the press table with a notebook and a duty to the facts. Reade was eight feet behind her, and Reade has no duties at all.” She let the page down an inch. “Pohl read it this afternoon. Somebody in the basement had it up on a screen, since it is about us. She read it standing, and then she said to the room that this Reade *sounds like somebody who sits in on BFC*.”" },
+    { t: 'p', text: "He stopped laughing." },
+    { t: 'p', text: "“What’d you say?”" },
+    { t: 'p', text: "“I said, ‘Everyone sounds like that who sits in on BFC.’” Her voice was dry, and it was perfectly level. Her left hand lay flat on the page and pressed it against her knee. It stayed there a second longer than a hand needs to hold down a piece of paper in a closed car. “She laughed. She went back to her desk. That is all that happened.”" },
+    { t: 'p', text: "“She’s a good editor.”" },
+    { t: 'p', text: "“She is an excellent editor. I have always said that it is the worst thing about her.” She took the hand away." },
+    { t: 'set', fx: { flag: { s6ReadeFour: true } } },
+    { t: 'card', kind: 'time', text: "10:00 PM" },
+    { t: 'p', text: "The green clock in the dash said ten, and it kept good time, because she had set it. He took the Hamilton off his wrist." },
+    { t: 'p', text: "She folded the page along its creases, laid it in her lap with her hands on top of it, and waited. He wound it the twenty turns. In the closed car each one could be heard. She looked out through the windshield at the chain and did not hurry him by so much as a breath. When he had it buckled she picked up the paper and put it on the dash." },
+    { t: 'p', text: "Then she turned in her seat, and her hand came up and closed on his collar. It had started like that since September. She pulled, hardly at all, and he came the rest of the way." },
+    { t: 'p', text: "He had a girlfriend who had been in his bed that morning, and this was cheating on her, and he was doing it." },
+    { t: 'p', text: "He thought it once, in those words, with Caroline’s mouth opening under his. He did not think it again. It did not go anywhere. It stayed where he had put it, like a stone in a shoe, and he kissed her around it." },
+    { t: 'p', text: "She tasted of peppermint and of the cold. She kissed him as she always had, as though she were correcting something and enjoying the work. Her other hand found his jaw. It went on for a while. Somewhere in it he drew back, one inch, so that she would have to open her eyes to answer." },
+    { t: 'p', text: "“Are you happy?” he said. “Today.”" },
+    { t: 'p', text: "It was the sixth question of its kind that he had put to her this fall. She had never once treated one of them as a pleasantry. She did not now. Her eyes went past him to the dash, and she worked it out, honestly, as a sum. It was the tenderest thing she knew how to do with a question." },
+    { t: 'p', text: "“Today,” Caroline said, “for eleven minutes.”" },
+    { t: 'if', cond: "(s.wantQ || 0) < 6", then: [ { t: 'set', fx: { stat: { wantQ: 1 } } } ] },
+    { t: 'choice', id: 's6e09c9_happy', style: 'dialogue', prompt: "She has counted them. Eleven minutes, out of a Thursday.", options: [
+      { tag: 'Ask', text: "“Which eleven?”",
+        fx: { flag: { s6HappyToday: 'which' }, log: "Thu Oct 21, the Saab. I asked if she was happy today. She said for eleven minutes. I asked which eleven." },
+        blocks: [
+          { t: 'p', text: "“Which eleven?”" },
+          { t: 'p', text: "“These.” She glanced at the green clock. “I began counting when you buckled the watch. I should have begun at the chain, but I was holding a newspaper, and I did not trust it.”" },
+          { t: 'p', text: "He did not have anything to say to that which was as good as what she had said. He kissed her again." }
+        ] },
+      { tag: 'Take it', text: "“I’ll take eleven.”",
+        fx: { flag: { s6HappyToday: 'take' }, log: "Thu Oct 21, the Saab. I asked if she was happy today. She said for eleven minutes. I said I'd take eleven." },
+        blocks: [
+          { t: 'p', text: "“I’ll take eleven,” he said." },
+          { t: 'p', text: "“You are easily bought.” She said it against the corner of his mouth, and it was not a complaint. “They are these eleven, since you have not asked. I began counting when you buckled the watch.”" },
+          { t: 'p', text: "He kissed her again." }
+        ] },
+      { tag: 'Say nothing', text: "Say nothing. Take her hand off your collar and hold it.",
+        fx: { flag: { s6HappyToday: 'hand' }, log: "Thu Oct 21, the Saab. I asked if she was happy today. She said for eleven minutes. I didn't say anything. I held her hand." },
+        blocks: [
+          { t: 'p', text: "He did not say anything. He reached up and took her hand off his collar. He held it between them, in the yellow light, with his own closed around it." },
+          { t: 'p', text: "She looked down at the two hands. She did not take hers back, and she did not make a remark. She let them be looked at for as long as he cared to look, which she had not often permitted with the light on." },
+          { t: 'p', text: "“They are these eleven,” she said quietly. “I began counting when you buckled the watch.” Then she leaned in over their hands, and he kissed her again." }
+        ] }
+    ] },
+    { t: 'p', text: "It was different after that, lower and slower, and her breath had changed. He had her by the back of the neck, under the hair. He knew this part. He had known it for seven weeks." },
+    { t: 'p', text: "She stopped it." },
+    { t: 'p', text: "She did it in the middle of the kiss. Her palm came down flat on his breastbone. She did not push. It simply lay there, with the fingers spread, and her mouth left his by the width of a word." },
+    { t: 'p', text: "“I will not be the reason you are good at lying to her,” Caroline said." },
+    { t: 'set', fx: { flag: { s6SaabStop: true } } },
+    { t: 'p', text: "The dome light was still on. He could see all of her face. Her eyes were wide open and very steady, and she was a little out of breath, and she had not moved her hand." },
+    { t: 'p', text: "She had stopped them before. She had stopped them in a closet with a word, and in a lot with a look, and at a lake. Every one of those had been for her own sake, and he had honored every one. This was the first time that she had stopped them for his." },
+    { t: 'p', text: "He did not answer fast. He owed it better than that. He found that he did not have to look for the answer. He had made it on Sunday, in the dark, to someone else, and it had been sitting in him since." },
+    { t: 'p', text: "“You won’t be,” he said. “That was the one thing I promised her about you, that I wouldn’t lie to her. I won’t.” He kept his eyes on hers. “And I’m still choosing this because it’s you. I’m not going to lie to myself either.”" },
+    { t: 'p', text: "The hand on his chest did not move. Under it his heart was going hard, and she could certainly feel it." },
+    { t: 'p', text: "“You promised her that,” Caroline said. “About me.”" },
+    { t: 'p', text: "“About you. I didn’t use your name. She didn’t ask for it.”" },
+    { t: 'p', text: "“No. She would not.” She was quiet. Outside, something small went through the dry weeds along the fence. “Then you came out here tonight with that in your pocket, and you got into the car regardless.”" },
+    { t: 'p', text: "“Yes.”" },
+    { t: 'p', text: "“And you do not intend to tell me that it is anything other than what it is.”" },
+    { t: 'choice', id: 's6e09c10_answer', style: 'dialogue', prompt: "Her hand is still flat on your chest. She has not said no, and she has not taken it away.", options: [
+      { tag: 'Wait', text: "Say nothing more. Give her one second to say no.",
+        fx: { flag: { s6SaabAnswer: 'kiss' }, log: "Thu Oct 21, the Saab. She stopped it so I wouldn't get good at lying. I told her what I'd promised. Then I waited a second, and she didn't say no." },
+        blocks: [
+          { t: 'p', text: "He had said it. He did not add to it. He waited, one full second by the green clock, for her to say no." },
+          { t: 'p', text: "She did not say no. Her fingers closed, slowly, in the front of his shirt." }
+        ] },
+      { tag: 'Offer', text: "“Tell me to stop and I’ll stop.”",
+        fx: { flag: { s6SaabAnswer: 'stop' }, log: "Thu Oct 21, the Saab. She stopped it so I wouldn't get good at lying. I told her what I'd promised, and that I'd stop if she said to." },
+        blocks: [
+          { t: 'p', text: "“Tell me to stop and I’ll stop,” he said." },
+          { t: 'p', text: "“I know that you would. That is not what I said.” Her fingers closed, slowly, in the front of his shirt. “I said that I would not be the reason. You have just told me that I am not. I find that I have nothing left to stop you with.”" }
+        ] },
+      { tag: 'Name it', text: "“I know what this is. I’m not calling it something else.”",
+        fx: { flag: { s6SaabAnswer: 'name' }, log: "Thu Oct 21, the Saab. She stopped it so I wouldn't get good at lying. I told her what I'd promised, and that I knew what this was." },
+        blocks: [
+          { t: 'p', text: "“I know what this is,” he said. “I’m not calling it something else.”" },
+          { t: 'p', text: "“No. You never do.” Her fingers closed, slowly, in the front of his shirt. “It is the most inconvenient thing about you.”" }
+        ] }
+    ] },
+    { t: 'p', text: "He kissed her again. It was his, this one. He did not wait for the collar. He took her face in both hands and kissed her as he had wanted to since a quarter past midnight on Monday, on a lit porch, with a foot of air between them and his hand flat on a stone step." },
+    { t: 'p', text: "She made the low short sound that he had first heard at this gate. Then she reached up without looking and put out the dome light." },
+    { t: 'p', text: "They kept going." },
+    { t: 'p', text: "“Your seat,” she said into his mouth. “The lever. All the way.” He found the lever and the seat ran back on its track and hit the stop. She got her coat off one arm at a time and pushed it down behind his head against the window. “That is for your skull. The glass is cold, and I do not intend to be gentle about where I put you.”" },
+    { t: 'p', text: "She came across the gearshift. She had done it at an overlook twelve days ago in a red dress, and she did it now in a gray wool skirt and dark tights with rather less ceremony, one knee and then the other, until she was astride his thighs with her back to the dash and her hands on his shoulders. She was breathing fast. She looked down at him in what light there was, which came off the limestone." },
+    { t: 'p', text: "“I stopped it,” she said. “I should like that on the record, since I have not kept it stopped.”" },
+    { t: 'p', text: "“It’s on the record.”" },
+    { t: 'p', text: "“Good. Then put your hands on me, and do not be careful. I have had a week of everyone being careful.”" },
+    { t: 'p', text: "He was not careful. He got the cardigan open and her blouse out of the skirt, and put his hands up under it on her bare back, and pulled her down against him hard enough that she gasped. He kissed her throat. She let her head go back for it. Then she caught his jaw and brought his mouth back up to hers. He understood, from the way that she held his chin, that tonight his neck was to be left exactly as she had found it. She was being careful of him in the one place where it would show. He noticed that. He did not thank her for it." },
+    { t: 'p', text: "He pushed the skirt up her thighs. The tights were warm and tight at the waist, and he worked his hand down inside them, palm flat on her stomach, and inside the cotton under them. It had been his to do since the overlook. She had carried his hand there herself that night, with her eyes shut. Tonight her eyes were open." },
+    { t: 'p', text: "She was wet already. He felt her breath stop when his fingers found it. He drew two of them up through her, slowly, and then made the small tight circle where she had taught him to make it, exactly there and nowhere else. Her hips came forward into his hand." },
+    { t: 'p', text: "“You remembered,” she said. Her voice had gone thin." },
+    { t: 'p', text: "“You told me not to improve on it.”" },
+    { t: 'p', text: "“I did. Do not.” Her forehead came down against his temple. “Oh. Do not stop either.”" },
+    { t: 'p', text: "He did not stop. It was the same circle, and it was not the same night. Early that morning these same hands had been on someone who had laughed in his bed, and had fallen asleep on his arm, trusting him. He knew that. He knew it the whole time, the way a man knows which pocket his keys are in. And he slid a finger down and up into Caroline, and felt her close on it, hot, and he wanted this more than he had wanted anything in the last four days. He was not going to tell himself otherwise in a parked car at a quarry." },
+    { t: 'p', text: "She moved on his hand. She had not let herself do that at the overlook, not really. She did it now, short hard pushes of her hips, without grace, chasing it. Her fingers had closed in his shirt at the shoulder and were pulling the cloth tight across his back. The windows had gone white. He could hear the small wet sound of what he was doing to her, and her breath beside his ear breaking each time on the same place." },
+    { t: 'p', text: "“Wes,” she said." },
+    { t: 'p', text: "It was only his name. She said it as if it were the one word left to her that had not been used on anyone else that week." },
+    { t: 'p', text: "“I’m here.”" },
+    { t: 'p', text: "She came with her forehead pressed to his temple and her fist in his shirt. She made almost no sound, only one long breath that shook. He felt it take her in hard slow pulses around his finger, and in her thighs, which locked on his, and in her stomach under the heel of his hand. He kept the circle going, lighter, and lighter still, until she caught his wrist and held it. “Enough,” she whispered. “Enough. That is all of it.” He stopped, and stayed where he was." },
+    { t: 'p', text: "She stayed down on him for a minute with her face against his hair. He could feel her heart through two shirts. When she sat up her cheeks were dark and her mouth was soft, and she looked at him for a long moment with nothing arranged." },
+    { t: 'p', text: "Then she put her hand on his belt." },
+    { t: 'p', text: "She was not slow about the belt, or the button, or the zipper. She knew them now. Where she slowed was after. She took him out into the cold air of the car and closed her hand around his cock, firmly, as tightly as he had once had to tell her to. Then she moved it, up and over the head and back, at about half the speed that he wanted." },
+    { t: 'p', text: "“Caroline—”" },
+    { t: 'p', text: "“No. I am not hurrying. You may look at me, or you may shut your eyes, but I am watching, and I intend to see all of it.”" },
+    { t: 'p', text: "He looked at her. She watched his face the way she had watched it the first time, closely, with her lips a little apart, as though it were a page that she meant to have by heart. Her hand was warm and sure and wet now from him. Her thumb went across the head of him on every stroke, and every time it did he felt it in the backs of his knees. He had his hands on her hips, under the skirt, and he was holding on to her too hard." },
+    { t: 'p', text: "“I have missed this,” she said. She said it quietly and without any armor, and she did not look away to say it. “I had it once. That was twelve days ago. I have missed it on every one of them since, like anyone would. I did not know that I was built to.”" },
+    { t: 'p', text: "It went through him worse than her hand did. He said her name, and it came out broken. She tightened her grip and quickened, at last, exactly as much as he needed. He came with his head back against her coat and his whole body bent up off the seat. It went over her fingers and onto his stomach, in long jolts that he could not have held back for anyone. She kept her hand on him through all of it and eased it as he went. She did not look away once." },
+    { t: 'p', text: "When he could see again she was still astride him, holding her right hand up and a little away, and with her left she was opening the glove compartment." },
+    { t: 'p', text: "There was a box of tissues in it. It was new. It sat on top of the road atlas of Illinois." },
+    { t: 'p', text: "“I bought it the Monday after the state road,” Caroline said. “I should like no remarks.”" },
+    { t: 'p', text: "“I wasn’t going to make one.”" },
+    { t: 'p', text: "“You were going to make several. I could hear them forming.” She cleaned her hand, and then, with great seriousness and no embarrassment at all, she cleaned him. “A second handkerchief would have been asking a great deal of my grandmother.”" },
+    { t: 'set', fx: { flag: { s6SaabRung5Again: true } } },
+    { t: 'if', cond: "(s['caroline.tension'] || 0) < 43", then: [ { t: 'set', fx: { stat: { 'caroline.tension': 1 } } } ] },
+    { t: 'if', cond: "(s['wes.want'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'wes.want': 1 } } } ] },
+    { t: 'p', text: "Neither of them asked for more than that. It did not come up. It was what they had, and tonight it had been enough to break both of them open, and she set her skirt to rights and did not go back to her own seat." },
+    { t: 'p', text: "She turned on his knees instead and lay back against him, with her head on his shoulder and her feet up on the driver’s side. He put both arms around her. The glass was fogged solid. E. Reade’s fourth letter had slid off the dash at some point and lay on the floor mat by the pedals, face down. Nobody picked it up." },
+    { t: 'p', text: "“I thought that I would be sorry,” Caroline said. She said it to the windshield. “I have been waiting for it since the gate. It has not come.”" },
+    { t: 'p', text: "He could have let her have that by herself. It would have been the kind thing. It would not have been the true one." },
+    { t: 'p', text: "“It came for me,” he said. “It’s here.” He felt her go still against his chest, and he finished it. “I’m still not sorry about you.”" },
+    { t: 'p', text: "She did not flinch, and she did not turn around to console him. She did not tell him that he had nothing to be sorry for. She lay where she was and took the whole of it, both halves, in the order that he had given them." },
+    { t: 'p', text: "“Then we are each carrying the correct thing,” she said." },
+    { t: 'p', text: "He let his breath out. He had not known that he was holding it. Her hand found his forearm where it crossed her, and stayed on it." },
+    { t: 'p', text: "A while went by. The driver’s window let in a thin blade of cold, and on the other side of the glass there was nothing in the world at all. When she spoke again it was in the smallest voice she had. He had heard it perhaps three times." },
+    { t: 'p', text: "“I liked your answer,” she said. “I should not have. I did.”" },
+    { t: 'if', cond: "(s['caroline.trust'] || 0) < 43", then: [ { t: 'set', fx: { stat: { 'caroline.trust': 1 } } } ] },
+    { t: 'p', text: "He put his mouth against her hair and kept it there. He thought that if he was ever going to say the other thing, the thing that he had been carrying for twelve days, it had better be now, while they were both still telling the truth without having to work at it." },
+    { t: 'p', text: "“There’s something you don’t know,” he said. “It’s small. I don’t like that you don’t know it.”" },
+    { t: 'p', text: "“Then tell me.”" },
+    { t: 'p', text: "“When I told you I was going to teach. On the road to West Baden.” He felt her nod. “You weren’t the first person I said it to. She was. A week before you.”" },
+    { t: 'p', text: "Caroline did not move." },
+    { t: 'p', text: "“She told me something that night. I’m not going to say what. It’s hers. It was real, and it cost her something to say, and she said it first, without being asked. It didn’t seem right to hand her back anything smaller. That was what I had that was the same size. So she got it.” He swallowed. “And then for a week somebody knew that about me, and you didn’t. I walked around with that. I didn’t like it. I’m not saying I owed it to you first. I’m saying I didn’t like you not knowing me, when somebody else did.”" },
+    { t: 'p', text: "She was quiet for long enough that he could hear the dash clock." },
+    { t: 'p', text: "“A week,” she said at last. “I see.” She turned it over. “And I told you on that road that of course you were, as though I had always known it. I had not been told. I had only watched.”" },
+    { t: 'p', text: "“That’s what I’m getting at,” he said." },
+    { t: 'p', text: "“Freshman year you sat me down on a fire stair behind Zeta and gave me a game. One question each a night. Answer it true, or forfeit, and the forfeit was a signed correction.”" },
+    { t: 'p', text: "“I recall the terms. I drafted them.”" },
+    { t: 'p', text: "“And then the Items. Texts. Half-sheets under the table at Wells. ‘Item.’ And at the bottom, ‘No reply requested.’”" },
+    { t: 'p', text: "“Yes.”" },
+    { t: 'p', text: "“We built all of that so we could say a true thing and have something to stand behind while we said it. And it worked. I’m not knocking it.” He shook his head. “I just don’t think we need the something anymore. I think we can tell each other. Plain. Not everything, all at once. I’d like it if we just kept doing it. Kept sharing true things.”" },
+    { t: 'p', text: "She had turned her head on his shoulder. She was looking at him now." },
+    { t: 'p', text: "“Because here’s what I worked out,” he said. “I know you. In a room, in the moment, I know what you’re about to do before you do it. I know it better than anybody alive does, and you’ve got me the same way. But that’s not quite the same thing as knowing *about* each other. I can tell you how you breathe before you read something out loud. I couldn’t tell you what you were like at ten.” He looked at her. “I should like both.”" },
+    { t: 'p', text: "He heard it as it left him. He had not planned the verb. It was hers, and it had been in his ear for fourteen months, and it had come out of his own mouth in a Hoosier accent." },
+    { t: 'p', text: "Caroline heard it too. Her eyes went over his face, slowly, and something happened at the corners of them. She did not tease him for it. She did not take it and make it into a remark." },
+    { t: 'p', text: "“Yes,” she said. “So should I.”" },
+    { t: 'p', text: "She let that stand by itself for a moment." },
+    { t: 'p', text: "“I shall not promise you everything, Wes. There are rooms that I cannot yet show you, and I will not pretend that there are not. But I can keep my half of that. You may hold me to it.” She drew a breath. “And you have given me one, so I owe you one of the same kind. It is small as well.”" },
+    { t: 'p', text: "“Okay.”" },
+    { t: 'p', text: "“I listened last night. I said on your porch that I would, and you could not tell whether I was joking. I was not. I sat on my bed with the radio from ten until one. I heard all of it.” Her voice was level, and she kept it level with some care. “You were allowed one number. I heard you say it. You sounded happy. I turned it off after that. Then I found that I had turned it on again. I had meant never to tell you.”" },
+    { t: 'p', text: "He did not say that he was sorry. She had not said it in order to be told that. He tightened his arms around her, and she let him, and for a moment she put the whole of her weight against him." },
+    { t: 'p', text: "“Thank you for telling me,” he said." },
+    { t: 'p', text: "“Yes. Well. It appears to be how we are going to do things.” It was almost her ordinary voice. It was not quite. “I find that it is no worse than the other way. Give me a week. I may come to like it.”" },
+    { t: 'set', fx: { flag: { s6ToldTeachFirst: true } } },
+    { t: 'p', text: "He laughed, quietly, into her hair. Then, because they were doing it, he did the next one before he could decide not to." },
+    { t: 'p', text: "“Saturday I’m in Speedway. Her dad’s shop. I’m staying over, at her grandmother’s. I’m telling you so it’s from me.”" },
+    { t: 'p', text: "He felt it land. She did not pretend that it had not." },
+    { t: 'p', text: "“Thank you,” Caroline said. She was silent for a moment. “What does one bring to a race shop?”" },
+    { t: 'p', text: "“Hands, apparently.”" },
+    { t: 'p', text: "She sat up a little. She took his right hand off her waist and laid it on her knee, on the gray wool, and turned it over so that the back of it was up. There was just enough light off the stone to see by. She looked at it. She looked at the four knuckles in their row, and at the fifth one, the one that sat lower than the others, where the bone had been set wrong and left. She put the tip of one finger beside it. She did not touch it." },
+    { t: 'p', text: "She did not say anything. She looked at his hand for a long time, as a person looks at a thing that is about to be lent out, and he let her." },
+    { t: 'card', kind: 'time', text: "11:35 PM · Rockport Road, northbound" },
+    { t: 'p', text: "She ran the blower until the glass cleared, all of it, to the corners. She would not drive up the row on any less. The car started on the second try. She backed away from the chain, and the gate went out of the headlamps, and she turned north." },
+    { t: 'p', text: "He had picked the page up off the mat. He had it folded in three on his knee. At the first stoplight back in town she stopped, though nothing was coming. She kept her eyes on the red." },
+    { t: 'p', text: "“Where is Nora sleeping?”" },
+    { t: 'p', text: "He had mentioned the visit to her once, on the telephone, as a thing that was happening in November. He had not mentioned it since. His sister’s text was a day old in his pocket, and he had not answered it with anything a person could sleep on." },
+    { t: 'p', text: "“I don’t know yet. The fifth. Mom gave her two rules. Not a couch, and not a fraternity. Nora says that covers everything I own.”" },
+    { t: 'p', text: "“She will stay with me,” Caroline said." },
+    { t: 'p', text: "She gave no reason. Her tone did not leave room for him to ask for one. The light turned and she put the car in gear." },
+    { t: 'p', text: "He knew exactly why. There was one other spare bed in Bloomington that a sister could be offered, by a girl who would have offered it gladly and made her pancakes, and Caroline Whitlock had just seen to it that nobody would be asked." },
+    { t: 'set', fx: { flag: { s6NoraWithCaroline: true } } },
+    { t: 'choice', id: 's6e09c11_nora', style: 'dialogue', prompt: "“She will stay with me.” No reason. You know the reason.", options: [
+      { tag: 'Thank her', text: "“Thank you.”",
+        fx: { flag: { s6NoraHost: 'thanks' }, log: "Thu Oct 21, the Saab. Caroline said Nora will stay with her on the fifth. I thanked her." },
+        blocks: [
+          { t: 'p', text: "“Thank you,” he said." },
+          { t: 'p', text: "“It is a bed,” Caroline said, and signaled for a turn with no one behind her." }
+        ] },
+      { tag: 'Let her off', text: "“You don’t have to.”",
+        fx: { flag: { s6NoraHost: 'why' }, log: "Thu Oct 21, the Saab. Caroline said Nora will stay with her on the fifth. I said she didn't have to." },
+        blocks: [
+          { t: 'p', text: "“You don’t have to,” he said." },
+          { t: 'p', text: "“I am aware of what I have to do. I keep a list, and it is a long one.” She signaled for a turn with no one behind her. “This is not on that list.”" }
+        ] },
+      { tag: 'Take it', text: "“Okay.”",
+        fx: { flag: { s6NoraHost: 'okay' }, log: "Thu Oct 21, the Saab. Caroline said Nora will stay with her on the fifth. I said okay." },
+        blocks: [
+          { t: 'p', text: "“Okay,” he said." },
+          { t: 'p', text: "“Good,” Caroline said, and signaled for a turn with no one behind her." }
+        ] }
+    ] },
+    { t: 'p', text: "She let him out at the same curb, a block south, at ten of twelve. There were two people on a porch across Jordan and a bicycle going by. She did not kiss him, and he did not lean. He handed her the page, and her fingers took it by the other end." },
+    { t: 'p', text: "“Goodnight, Kincaid.”" },
+    { t: 'p', text: "“Goodnight, Whitlock.”" },
+    { t: 'p', text: "The Saab went up the street. He walked the block and turned up his own front walk with his hands in his jacket. On the third floor, over the back of his desk chair, there was a gray sweatshirt that smelled like somebody else’s shampoo. He knew that before he was through the door. He went in anyway." },
+    { t: 'p', text: "It was not the walk that he would keep from the night. It was his own right hand, turned over on a gray wool knee, and a girl looking at it and not saying a word." }
+  ],
+  next: 'union_cup'
+});
