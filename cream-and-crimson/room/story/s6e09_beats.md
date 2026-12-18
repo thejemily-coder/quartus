@@ -679,3 +679,49 @@ Each partner is 18 or older (Piper 20, Caroline 19). No new woman; the variety r
 | **D: Wells, the kitchen, the table** | session_eight · scout_team · a_leaf | ≈ 4,300 | staff; session_eight carries the sealed plant (§14.1) |
 
 **Hand-offs.** C's `eight_oh_two` sets Teo's law and the leaf; A (`it_passed`) and D (`scout_team`, `a_leaf`) match its wording. A's `care_says_dinner` text block is quoted exactly in `second_hand`. B's `stats_guy` beat 7 ("Thursday night I'm with Caroline") and A's `it_passed` beat 8 ("Wednesday he is at the radio station") are a pair: same plainness. A's `the_saab` beat 12 (the turned hand) and B's `the_garage` beat 4 and `seventeen` beat 3 (the hands on the fender) and A's `stinger` are ONE image: A writes the hand; B frames the photo; A enlarges it. B writes Mick's "Mm-hm" first; `seventeen`'s cutaway matches its pitch. B's Piper voice is the reference for D's `a_leaf` and C's `sunday_calls` beat 1. C's `two_fifty` beat 5 (Nora's two rules) is quoted in A's `the_saab` beat 13 and C's `sunday_calls` beat 3. D's `session_eight` beat 8 and A's `it_passed` beat 1 agree that she filed after five.
+
+---
+
+## REVISION NOTES (user answers to §18; these OVERRIDE the sheet above wherever they conflict; DECISIONS S6E09-B1 to B7)
+
+**REV-1 (Q1, Nana Lou; = assumed).** First meeting Saturday. She already has an opinion of him from the glider chain and the Cokes. No change.
+
+**REV-2 (Q2, the Saab; = assumed).** The chained quarry gate off Rockport Road, where the first kiss was. No change.
+
+**REV-3 (Q3, "teach"; CHANGED: he tells her, in the Saab, afterward).** Insert in `the_saab` after beat 11 (the received exchange) and before beat 12 (Speedway). Strike "'teach' and who heard it first (still owed; §18 Q3)" from that scene's NEVER list, and drop it from §17 item 5 and from Caroline's "leaving" column in §10, where it becomes known.
+- Wes tells her that Piper heard "teach" before she did, and why. Piper told him something deeply personal, so he told her something true in kind. He found that he did not like Caroline not knowing that about him when someone else did. He does NOT repeat what Piper told him. He says only that it was hers and that it was real, which protects Piper and keeps the scene from running her down.
+- He brings up their freshman-year bits by name: "off the record" (one question each a night, a forfeit for a signed correction) and the "Item." texts. Check KNOWLEDGE_LEDGER for the exact forms and dates and quote them correctly. He says he thinks they can just tell each other plainly now. Not everything all at once. But he would like it if they kept telling each other true things.
+- The distinction is the user's, and the line has to keep it: they *know* each other in the moment better than anyone else does, but that is not quite the same as knowing *about* each other, and he would like both. The user wrote it as "he should like it… he should like both." Let Wes say "I should like" here, in her register, once. Caroline hears her own idiom in his mouth and receives it. This is the episode's second unguarded exchange, and it is not parried.
+- Her answer is exterior, without contractions, and short. She does not promise everything. She may offer one true thing about herself in return, small and factual, NOT interior and NOT anything sealed. Or she may say she will hold him to it. The writer chooses.
+- The THEME line in §16 gains a clause: he tells Caroline the one thing about himself that he had let someone else have first.
+- Word budget: the_saab goes to about 4,300. Take the 300 from it_passed (−150) and union_cup (−150).
+
+**REV-4 (Q4, Nicole; = assumed).** Wes sees her, she leaves, Caroline asks who that was, and he tells her the truth. No change.
+
+**REV-5 (Q5, Piper notices; = assumed).** Not this week. Piper and Caroline are never in the same room in E9. No change.
+
+**REV-6 (Q6, Carmel; CHANGED: a ten-minute stop).** Sunday, driving south on 37, they stop for ten minutes in the Kincaids' driveway in Carmel. Piper meets Ellen and Teddy. **Nora is NOT home** (out; one clause on where, per the ledger). Her Piper beat stays the Nov 5 "didn't bother to learn her name" line. Rewrite `sunday_calls` as follows:
+- **Beat 1.** Cut "I'm not ready for a twelve-year-old with a file." The exit comes up. Who proposes the stop is the writer's call; Piper proposing it fits her and the week ("Ten minutes. I'm not coming in for a meal."). The Witness exchange ("Who's the Witness?" / "Dani." / "I like Dani.") can survive in the car before the stop, or in the driveway with Teddy.
+- **New beat 1b, the driveway (about 450 words).** Ellen comes out, and does or does not come down the steps; the writer chooses from character. Teddy comes out with the file, since Piper has one now (Friday's text). He asks one question for it and gets a real answer from Piper. Piper is easy and quick with both of them. The pie plate in the car is noticed. Ellen offers something and Piper declines it politely. No Jim: he is at a job site (Sunday; per the ledger). This leaves the phone call at 4 as the way he hears it. It is ten minutes on the clock and on the page.
+  - **Stay accurate:** Ellen does not know Caroline's place in this. Teddy's code names hold (the Witness is Dani; Counsel is Caroline, never said aloud to Piper). Teddy is 12 and Nora is 17: family context only.
+- **Beat 3 (the 2:10 call)** is reshaped by the visit:
+  - Teddy still opens with "Two forty-three" and now has a file entry to report.
+  - Ellen has MET her, so cut "Nora showed her; she said 'oh' twice." She gives her verdict on Piper in person (brief, Ellen's voice). The Thanksgiving-chairs line can stay.
+  - Nora, on the extension and annoyed she missed it, keeps the sleeping exchange ("With Caroline. At Kappa Rho. She offered." / "Caroline offered." / "Yes."). Keep her a sister with a theory and no more: she is NOT up to speed and does not needle about the cover (see DECISIONS, NORA'S FACEBOOK TEXTS: TIMING CORRECTED). Cut "Not Piper." / "Piper wasn't asked." if it reads as knowing.
+- **Beat 4 (Jim)** is unchanged except for one line: he heard from Ellen that "the race car girl" was in the driveway.
+- **NEVER list.** Replace "a stop in Carmel" with: a stop longer than ten minutes, going inside for a meal, Nora present, Jim present. Strike "Ellen meeting Piper by phone" as moot.
+- **Flags.** Add `s6CarmelStop` (new; check collisions). `s6KincaidsKnow` now = met (Ellen, Teddy).
+- **§10.** Piper "leaving": has met Ellen and Teddy, and Teddy's file. Kincaids "leaving": Ellen and Teddy have met Piper; Nora has not.
+- **§17.** Carry forward: Nora has not met Piper; Ellen's Thanksgiving question is open (tell her by Nov 10).
+- Word budget: sunday_calls goes to about 1,950. Take the 450 from a_leaf (−150), two_fifty (−150) and stats_guy (−150).
+
+**REV-7 (Q7, Tack; CHANGED: a Sunday phone call, in his voice).** Rewrite `sunday_calls` beat 5 as a call, about 6:05 PM, from the back porch. Tack speaks the way he speaks in the ledger: short, Kentucky, plain. His capitals are for texts only, so there are no capitals here. Re-voice the bible's three lines aloud: "Girlfriend. Huh." / "You tell her the truth?" / "Yes." / "Then okay, catcher." Make the Yes as formal in the voice as the capital Y was on the screen: one word, a full stop. Then the pause on the line.
+- **m14 becomes spoken:**
+  - *plain*: "I have a girlfriend. Her name's Piper. I met her dad yesterday."
+  - *twice*: "I asked her twice, like you said. She said yes. Met her dad yesterday."
+- Tack asks no second question. He hangs up the way he hangs up (ledger). Beat 6 (he sits with "Yes.") stays and becomes about the silence on the line after.
+- "Teach" stays unsaid to Tack (`s6TackKeep`). The narration's tally in beat 4 now reads: heard by two women, Caroline told this week who heard it first; not by the two men.
+- Strike "Tack lowercase" from the NEVER list and §16's "Tack in capitals". Replace them with: Tack in his own voice; no text.
+- §16 THREAD MAINTENANCE: "Tack (text)" becomes "Tack (call)".
+
+**Net word count:** unchanged overall (≈ 30.6k target). Groups: A +0 (Saab +300, it_passed −150, union_cup −150); C +300 (sunday_calls +450, two_fifty −150); B −150 (stats_guy); D −150 (a_leaf).
