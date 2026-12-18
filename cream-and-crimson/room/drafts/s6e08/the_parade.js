@@ -17,7 +17,7 @@ PART('the_parade', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The parade came down Seventh from Rose and turned onto Indiana Avenue, and the house had the curb at the bottom of it, near Third, where Rhett said the floats would be tired and honest. It was a cold, clear evening, the sky going green over the rooftops to the west and the streetlights coming on one block at a time ahead of the band, as if somebody were walking down the street in front of it turning them on." },
+    { t: 'p', text: "The parade came down Seventh from Rose and turned onto Indiana Avenue, and the house had the curb at the bottom of it, near Third, where Rhett said the floats would be tired and honest. It was an October evening, the light going long and gold on the rooftops to the west and the streetlights not yet on ahead of the band, as if somebody were walking down the street in front of it turning them on." },
     { t: 'p', text: "The Marching Hundred came first and was louder than a street can hold. Behind it came the convertibles, with people sitting up on the backs of them waving in a way nobody waves anywhere else, and then the floats: chicken wire and tissue paper on flatbed trailers, built in garages all week by people who had stopped speaking to each other on Wednesday. One was a Hoosier the size of a garage door with a face that had not come out right. One was a football, slowly losing its shape. Children on fathers’ shoulders reached for candy that came off the floats in fistfuls and bounced." },
     { t: 'choice', id: 's6e08m2_parade', style: 'action', prompt: "The house has the curb near Third. Where you stand.", options: [
       { tag: 'Pledges', text: "With the pledges, down the curb.",

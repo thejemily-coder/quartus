@@ -89,7 +89,7 @@ PART('famous_kincaid', {
     { t: 'p', text: "Naveen came through the lot between the tents with his Flip camera up, filming a man in an inflatable costume for no publication in particular. He lowered it when he saw Wes, and held out his phone instead. On the screen, black on white, was a page Wes knew." },
     { t: 'p', text: "*SUSPENDED THROUGH FALL 2010.*" },
     { t: 'p', text: "“Homecoming,” Naveen said. “The biggest news weekend of the year. I checked it at seven and at ten. Still nothing. It’s got the most loyal readership in Bloomington and it won’t even post a weather report.” He put the phone away. “I respect it. I want that on the record. I just don’t have to like it.” He lifted the Flip again and went off after the costume." },
-    { t: 'p', text: "Reid had got hold of Tack. Reid had decided, sometime in the last ten minutes, that Tack was his, and he had brought him in under the shade to the grill and was presenting him to his brother with one hand on Tack’s back, as a man presents a prize animal at a fair." },
+    { t: 'p', text: "Reid had gotten hold of Tack. Reid had decided, sometime in the last ten minutes, that Tack was his, and he had brought him in under the shade to the grill and was presenting him to his brother with one hand on Tack’s back, as a man presents a new truck." },
     { t: 'p', text: "“Seanie. This is the guy. This is the guy who ran Lambda like a firebase. Army. Kentucky. You can ask anybody on the row.”" },
     { t: 'p', text: "Tack shook Sean’s hand. “It was a house,” he said." },
     { t: 'p', text: "“*See?*” Reid said, overjoyed, to the tent. “See? That’s what I’m talking about. That’s exactly what I’m talking about.”" },

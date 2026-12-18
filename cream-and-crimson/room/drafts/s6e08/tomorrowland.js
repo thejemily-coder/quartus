@@ -32,7 +32,7 @@ PART('tomorrowland', {
     { t: 'p', text: "“It was a good day,” he said." },
     { t: 'p', text: "That was all of it. It was true, every word, and there were only five of them, and he had promised a woman on a fire escape at noon that nobody would have any more of it than that until midnight. He took some more of the popcorn." },
     { t: 'p', text: "The room had heard it. The room turned the grin over like a coin it had found in a couch." },
-    { t: 'p', text: "“Speedway on a Sunday,” Dell said, from the floor by the door. “That’s new. That’s a new day for Speedway.”" },
+    { t: 'p', text: "“Home before eleven on a Sunday,” Dell said, from the floor by the door. “That’s a new day for the calendar.”" },
     { t: 'p', text: "“I said thirty on Wednesday,” Gabe said. He said it with real concern, as a man takes back a premise. “I’d like to revise that. I think I was working from an old schedule.”" },
     { t: 'p', text: "“Thirty since *August,*” somebody said from the radiator, a pledge, who had not been there in August and had heard it from someone who also had not." },
     { t: 'p', text: "“Gentlemen,” Rhett said, without turning from the screen. “The man is home before eleven on a Sunday with all his clothes on. That isn’t a scandal. That’s a public service announcement.” He held up one hand. “And it is the *finale.*”" },
@@ -40,7 +40,7 @@ PART('tomorrowland', {
     { t: 'p', text: "He put the cap back on. He came back in and sat down." },
     { t: 'p', text: "“I don’t have a time,” he said, to nobody. “I can’t put it up without a time. That’s the whole system.”" },
     { t: 'p', text: "Nobody had it right, and nobody was going to, and the guesses went up and around the room for a minute and then died the way they always did, because the television was better. Teo had not made one. Teo had his hand in the bowl, and his eyes were not on the set. They were on the back of Wes’s head, and Wes could feel exactly where." },
-    { t: 'p', text: "On the screen a man named Don, in a hotel room in California, with the sun coming in, took a ring out of his pocket and asked his secretary to marry him." },
+    { t: 'p', text: "On the screen a man named Don, in a bedroom full of morning, took a ring out of his pocket and asked his secretary to marry him." },
     { t: 'p', text: "The room objected. It objected all at once, in three registers. Rhett sat bolt upright and said, “*No.* No. He has a *psychologist.* He has a perfectly nice psychologist in New York who has been *extremely* patient,” as though the psychologist were a friend of his. Gabe, on the floor, said, “Does it count as a proposal if he’s doing it so he won’t have to say something else? I think that’s a real question.” And from the kitchen door one of the seniors said, with deep feeling, “That’s the dead lady’s ring. He’s giving her the *dead lady’s ring,*” and was told by three people to keep his voice down." },
     { t: 'choice', id: 's6e08m11_madmen', style: 'dialogue', prompt: "A man on television has just proposed to his secretary. The room has an opinion. Teo is not watching the television.", options: [
       { tag: 'Joke', text: "“He’s known her a week.”",
@@ -56,7 +56,7 @@ PART('tomorrowland', {
         blocks: [
           { t: 'p', text: "He did not say anything. He turned his head and looked up over the end of the couch." },
           { t: 'p', text: "Teo was looking at him. He had been looking at him the whole time, and he did not stop because he had been caught. He looked at Wes as he looked into a pan to see whether it was hot yet. Then he held the bowl down over the side, without a word, so that it was within reach." },
-          { t: 'p', text: "Wes took some. Neither of them said anything. On the screen the secretary was crying and saying yes in French." }
+          { t: 'p', text: "Wes took some. Neither of them said anything. On the screen the secretary was crying and saying yes." }
         ] },
       { tag: 'Wry', text: "“She’s good with his kids.”",
         fx: { flag: { s6e8MadMen: 'kids' }, log: "Sun Oct 17, the TV room. Don Draper proposed to his secretary. I said she was good with his kids." },
@@ -67,7 +67,7 @@ PART('tomorrowland', {
           { t: 'p', text: "Gabe considered this seriously, as he considered everything, and did not answer. Above Wes at the end of the couch Teo said nothing at all. Teo had not looked at the screen since the ring came out." }
         ] }
     ] },
-    { t: 'p', text: "The hour ran out. A woman in an empty apartment listened to a man on the telephone tell her he was getting married, and said she hoped his secretary knew he only liked the beginnings of things, and hung up on him. Rhett said “*Ooh,*” very quietly, with his hand over his mouth. Then the credits, and somebody’s song over them, and that was the season." },
+    { t: 'p', text: "The hour ran out. A woman on the far end of a telephone listened to a man end it, and said she hoped he would be happy, and hung up. Rhett said “*Ooh,*” very quietly, with his hand over his mouth. Then the credits, and that was the season." },
     { t: 'p', text: "The room came apart in the usual order. The pledges went first, because they had a nine o’clock. Gabe went up arguing with Dell about whether a proposal could be a lie if both people meant it at the time. Rhett turned off his television with a gesture that he would have called valedictory and went to bed in the robe. Sully let the recliner down one notch at a time and stood up on the good leg first, and on his way past he put his hand on the top of Wes’s head, briefly, the way you would touch a newel post, and said nothing, and went up." },
     { t: 'p', text: "Teo went last. He picked the bowl up off the cushion and stood holding it, looking down at Wes on the floor. Wes thought for a second that he was going to ask it again, in a different way. Teo did not ask anything. He took the bowl into the kitchen and ran the water in it and came back to the door." },
     { t: 'p', text: "“Night, Kincaid.”" },

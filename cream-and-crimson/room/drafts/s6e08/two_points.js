@@ -35,7 +35,7 @@ PART('two_points', {
       { tag: 'Photo', text: "A photo of Tack and a hot dog.",
         fx: { flag: { s6e8TackReal: 'photo' }, log: "Sat Oct 16, halftime. Nora asked if Tack was real. I sent her a picture of him with a hot dog." },
         blocks: [
-          { t: 'p', text: "Tack turned around from the counter with a hot dog in a paper boat, and Wes took the picture. Tack looked straight into the phone. He did not smile for it and he did not object. He had the face of a man having his picture taken at a county fair beside a prize hog, and he held the hot dog a little forward, as evidence." },
+          { t: 'p', text: "Tack turned around from the counter with a hot dog in a paper boat, and Wes took the picture. Tack looked straight into the phone. He did not smile for it and he did not object. He had the face of a man having his picture taken beside a prize hog, and he held the hot dog a little forward, as evidence." },
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
             { from: 'wes', text: "[photo: Tack in the blue Kentucky cap, unsmiling, holding a hot dog in a paper boat toward the camera]", time: 'Sat 1:43 PM' },
             { from: 'nora', text: "oh he's REAL real. tell him the hot dog is well composed.", time: 'Sat 1:44 PM' }
@@ -56,7 +56,7 @@ PART('two_points', {
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
     { t: 'p', text: "The line moved one person. Wes still had the phone out, and because he had it out, he did the thing he had been not doing since breakfast. He opened the *IDS* site." },
-    { t: 'p', text: "They had put the parade up overnight. The main story was the main story: the crowd, the grand marshal, a quote from a dean. Under it there was a sidebar, ten short paragraphs, with her name at the top of it in small capitals. She had stood on the curb across Indiana Avenue with her pen going, and he now knew what she had been counting. Forty-one entries. One hour and eleven minutes from Seventh and Rose to the Gates. Four convertibles that stalled, three that were restarted, and one that went the last two blocks pushed by its own passengers, in their sashes." },
+    { t: 'p', text: "They had put the parade up overnight. The main story was the main story: the crowd, the grand marshal, a quote from a dean. Under it there was a sidebar, ten short paragraphs, with her name at the top of it in small capitals. She had stood on the curb across Indiana Avenue with her pen going, and he now knew what she had been counting. Forty-one entries. One hour and eleven minutes from Seventh and Rose to Third and Indiana. Four convertibles that stalled, three that were restarted, and one that went the last two blocks pushed by its own passengers, in their sashes." },
     { t: 'p', text: "The sixth paragraph was one sentence. *A float that set out from Seventh Street as a dragon arrived at Third and Indiana as something closer to a theory of a dragon, and was cheered for it all the same.*" },
     { t: 'p', text: "He read it twice. He did not laugh out loud in the hot-dog line. It was close." },
     { t: 'p', text: "Tack had come around with his paper boat and was reading over his arm, without apology, the way he read anything that was put in front of him." },
@@ -108,7 +108,7 @@ PART('two_points', {
     { t: 'p', text: "“The dinner is at eight, across town, and runs to eleven. I am not required at it. Nine o’clock. The side of the house, not the front. There is a hedge. You know the hedge.”" },
     { t: 'p', text: "“I know the hedge.”" },
     { t: 'p', text: "“Nine, Kincaid.”" },
-    { t: 'p', text: "She rang off. The call had lasted a minute and fifty seconds. He sat on the back porch with the coffee going cold in his hand and the fight song coming through the wall for the ninth time, and he looked at the yard, and at the light going out of it, and he did the arithmetic of three hours and twenty minutes, and he did not do any other kind." }
+    { t: 'p', text: "She hung up. The call had lasted a minute and fifty seconds. He sat on the back porch with the coffee going cold in his hand and the fight song coming through the wall for the ninth time, and he looked at the yard, and at the light going out of it, and he did the arithmetic of three hours and twenty minutes, and he did not do any other kind." }
   ],
   next: 'side_yard'
 });

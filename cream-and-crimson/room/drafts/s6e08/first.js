@@ -20,7 +20,7 @@ PART('first', {
   blocks: [
     { t: 'p', text: "He had never opened the padlock in daylight." },
     { t: 'p', text: "It was four, one, one, as it had been since August, but at noon he could see the numbers, and the rust on the chain, and a cat asleep on the lid of the dumpster enclosure with one eye on him. The sky over the alley was a hard clean blue. He hung the chain on its hook and went up in a clean shirt that was not a good one." },
-    { t: 'p', text: "She had sent the order on Saturday, between station IDs. *noon. the fire escape. bring nothing.*" },
+    { t: 'p', text: "She had sent the order on Saturday, between station IDs. *noon. the fire escape. bring nothing. don’t dress up.*" },
     { t: 'p', text: "Piper was on the landing outside her window. She had on the gray station hoodie and a pair of thick white socks, and no makeup, and her hair was pushed behind her ears. There were two mugs on the sill. She was standing with her back against the brick and her arms folded. It was a way of standing that she had picked, and she had been up since about eight picking it." },
     { t: 'p', text: "“Charlotte’s on the DVR,” she said, before he had both feet on the grating. “Last night’s race. Downstairs. I haven’t watched it. I’ve been off the internet since eleven p.m. like it’s got a rash. If you know how it came out, you keep that to yourself, or this is over before it starts.”" },
     { t: 'p', text: "“I don’t know how it came out.”" },

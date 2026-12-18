@@ -22,17 +22,17 @@ PART('not_an_inch', {
   pov: 'wes',
   heat: 1,
   blocks: [
-    { t: 'p', text: "Jordan Avenue at a quarter past midnight on the Sunday of Homecoming looked like a place that had been evacuated in good order. The banners were still up. There was a folding chair in the middle of the Beta lawn with nobody in it. A red cup rolled a few feet along the gutter when the wind moved and stopped again." },
+    { t: 'p', text: "Jordan Avenue at a quarter past midnight, at the end of Homecoming Sunday, looked like a place that had been evacuated in good order. The banners were still up. There was a folding chair in the middle of the Beta lawn with nobody in it. A red cup rolled a few feet along the gutter when the wind moved and stopped again." },
     { t: 'p', text: "He walked up the middle of the sidewalk. He was not going around the side of anything." },
-    { t: 'p', text: "She had picked up on the second ring and given him his answer in one breath. *The front steps. Ten minutes. I shall put the porch light on.* He could see the light from two houses off. It was the only porch light burning on that side of the street." },
+    { t: 'p', text: "She had picked up on the second ring and given him his answer after one pause. *The front steps. Ten minutes. I shall put the porch light on.* He could see the light from two houses off. It was the only porch light burning on that side of the street." },
     { t: 'p', text: "He made himself think it once on the way, in plain words, because he had promised himself that he would not arrive without having thought it. Since noon he had had a girlfriend. Anything that he and Caroline did from tonight on, in a car or a closet or behind a hedge, was cheating on her. He did not have another word for it, and he did not go looking for one." },
     { t: 'if', cond: "f.s6PiperPromise === 'lie'", then: [
-      { t: 'p', text: "He had promised a woman at dusk that he would not lie to her. He had not lied to her. He knew exactly how much room that sentence left, down to the inch, and that he had measured it before he said it." }
+      { t: 'p', text: "He had promised a woman in the dark that he would not lie to her. He had not lied to her. He knew exactly how much room that sentence left, down to the inch, and that he had measured it before he said it." }
     ], else: [
       { t: 'if', cond: "f.s6PiperPromise === 'show'", then: [
-        { t: 'p', text: "He had promised a woman at dusk that he would show up when he said he would. He was showing up now, on time, at another house." }
+        { t: 'p', text: "He had promised a woman in the dark that he would show up when he said he would. He was showing up now, on time, at another house." }
       ], else: [
-        { t: 'p', text: "He had promised a woman at dusk that if anything changed, she would hear it from him first. Tonight someone was going to hear something from him first, and it was not her." }
+        { t: 'p', text: "He had promised a woman in the dark that if anything changed, she would hear it from him first. Tonight someone was going to hear something from him first, and it was not her." }
       ] }
     ] },
     { t: 'p', text: "He turned up the Kappa Rho walk. He had stopped one house short of it on more nights than he could count. He had never once come up it after dark by himself." },
@@ -61,7 +61,7 @@ PART('not_an_inch', {
     { t: 'p', text: "“Since noon.”" },
     { t: 'p', text: "“And you sat in your house for an evening with it, and waited for a clock.”" },
     { t: 'p', text: "“She asked for a day.”" },
-    { t: 'p', text: "“Yes.” She looked at him for a moment longer than the word needed. “I am first because I could not be first. I see that. I find that I should have thought less of you the other way about. Go on.”" },
+    { t: 'p', text: "“Yes.” She looked at him for a moment longer than the word needed. “I am first because I could not be first. I see that. I should have thought less of you the other way about. Go on.”" },
     { t: 'p', text: "“Two. A little over two weeks ago I told her something. Before anything was decided. I told her I was in love with somebody I couldn’t be with. So she’d know what she was getting. She took sixteen days to think about it.”" },
     { t: 'p', text: "Caroline was very still." },
     { t: 'p', text: "“Three,” he said, and this one he said fast. “I didn’t give her your name. I want that clear. I didn’t, and I wouldn’t. But she’s not stupid, and she’s seen us on a porch. I think she’s worked it out.”" },
@@ -72,19 +72,19 @@ PART('not_an_inch', {
     { t: 'set', fx: { flag: { s6ToldCarolinePiper: true } } },
     { t: 'p', text: "That was the fifth. He stopped." },
     { t: 'p', text: "She had not moved. She sat with her knees together and her back straight, as she sat at a press table. She turned the BlackBerry over once in her hand, so that the screen faced up, dark, and then she turned it face down again." },
-    { t: 'p', text: "“Thank you,” she said. “For coming to the front of the house, at this hour, with it. I should have had it from Reid by breakfast, with exclamation marks.”" },
+    { t: 'p', text: "“You came to the front of the house,” she said. “At this hour, with it. I should have had it from Reid by breakfast, with exclamation marks.”" },
     { t: 'p', text: "“That’s why I’m here.”" },
-    { t: 'p', text: "“I know why you are here. I am thanking you for it before I say the rest, so that it is not lost.” She put the telephone down on the step beside her. “I am not going to tell you that I am pleased. I do not think that you came to be told that.”" },
+    { t: 'p', text: "“I know why you are here.” She put the phone down on the step beside her. “I am not going to tell you that I am pleased. I do not think that you came to be told that.”" },
     { t: 'p', text: "“No.”" },
     { t: 'p', text: "“Good. Then I shall be exact instead.” She looked out at the street. A moth had found the porch light and was going around it. “There will be fewer. That I can—” She stopped, and began the sentence again from the other end, which he had heard her do perhaps twice. “I find that I am able to breathe around that.”" },
-    { t: 'p', text: "He did not say anything to it. She had not said that it helped her, and he did not take it as though she had." },
+    { t: 'p', text: "He did not say anything to it." },
     { t: 'p', text: "“And I shall know where you are,” she said. Her voice had dropped. “Every night that you are not on the telephone with me, I shall know the house, and very nearly the room. I had not understood until this minute that not knowing was a kind of mercy. I did not expect to miss it.”" },
     { t: 'p', text: "“I know,” he said. He said it gently. “I do. Every Friday.”" },
-    { t: 'p', text: "It was the only time all night that he set his own side down next to hers. He did not say it to even anything. It was a fact that they both lived in, and he thought that she ought not to be in it by herself." },
+    { t: 'p', text: "It was the only time all night that he set his own side down next to hers." },
     { t: 'p', text: "She turned her head and looked at him. She took it in. She did not defend the Fridays, and she did not apologize for them. She nodded, once, slowly, like one person recognizing another across a room." },
     { t: 'p', text: "“Yes,” she said. “You do. Then you will know exactly what I mean, and I need not describe it.” She looked back at the moth. “And you will be a pair. People will say the two names together, with an ‘and’ between them. I heard it in my head just now. I did not care for it, Wes.”" },
     { t: 'p', text: "“I’d hate it too.”" },
-    { t: 'p', text: "“You have hated it for thirteen months. I am told that one does not get used to it.” The corner of her mouth moved, and was not a smile. “I shall let you know.”" },
+    { t: 'p', text: "“You have hated it for thirteen months, when it was Reid’s name beside mine. I am told that one does not get used to it.” The corner of her mouth moved, and was not a smile. “I shall let you know.”" },
     { t: 'p', text: "The hall behind them was lit and empty. Somewhere upstairs a floorboard spoke and was quiet." },
     { t: 'p', text: "“She knows that there is somebody,” Caroline said." },
     { t: 'p', text: "“Yes.”" },
@@ -94,8 +94,8 @@ PART('not_an_inch', {
     { t: 'p', text: "He could not argue with it, and he did not try." },
     { t: 'p', text: "“You told her the truth before you asked her for anything,” Caroline said. She folded her hands. “I should like to mind that you said it to her. I have looked for the grounds, and I have none. It was yours to say. It was the decent thing to do with it. I only had not pictured it being said aloud to anyone who was not me.”" },
     { t: 'p', text: "“It was the same sentence. I didn’t have a different one for her.”" },
-    { t: 'p', text: "“No. You have only ever had the one.” She said it without any edge at all. “I find that I do not object to its traveling.”" },
-    { t: 'p', text: "He kept quiet. It had been true, and she had taken it for what it was, and anything that he added would have been asking her for something." },
+    { t: 'p', text: "“No. You have only ever had the one.” She said it without any edge at all. “I do not object to its traveling.”" },
+    { t: 'p', text: "He kept quiet." },
     { t: 'p', text: "“As to the fourth,” she said, “I shall take your word. You know her, and I do not. I hope very much that you are right about it.”" },
     { t: 'p', text: "“I think I am.”" },
     { t: 'p', text: "“Then that is one of us.” She let it go at that." },
@@ -105,7 +105,7 @@ PART('not_an_inch', {
         fx: { flag: { s6ToldPiper: 'yes' }, log: "Mon Oct 18, the front steps. She asked whether Piper had been one of the others. I said yes." },
         blocks: [
           { t: 'p', text: "“Yes,” he said." },
-          { t: 'p', text: "“Thank you.” She did not ask for the rest of it. She had asked a question with one word for an answer, and she had been given the word." }
+          { t: 'p', text: "She did not ask for the rest of it." }
         ] },
       { tag: 'All of it', text: "“Yes. I left her out. She wasn’t like the rest and I didn’t know how to say that to you.”",
         fx: { flag: { s6ToldPiper: 'left' }, log: "Mon Oct 18, the front steps. She asked whether Piper had been one of the others. I said yes, and that I'd left her out because she wasn't like the rest." },
@@ -122,10 +122,10 @@ PART('not_an_inch', {
         ] }
     ] },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
-    { t: 'p', text: "She did not punish it. She sat with it. He watched it go in and find its place among the other things that she now knew, and saw that it cost her, and that she had meant to pay." },
+    { t: 'p', text: "She did not punish it." },
     { t: 'p', text: "Then she looked up at the porch light, and behind her at the open door, and down at the foot of air between her knee and his shoulder. She measured it." },
     { t: 'p', text: "“Then I had better ask you yours,” she said. “You asked it of me in September, in my car, and I have it by heart. *Should I be pulling back? In front of people.*”" },
-    { t: 'p', text: "She gave it to him in his own words, at his own speed. She did not pretend that they were hers." },
+    { t: 'p', text: "She gave it to him in his own words, at his own speed." },
     { t: 'p', text: "He smiled. He had not done it since he came up the walk. He felt it arrive, and he let it." },
     { t: 'p', text: "“Not an inch,” he said." },
     { t: 'p', text: "“That is my line, Kincaid.”" },
@@ -158,14 +158,14 @@ PART('not_an_inch', {
     ], else: [
       { t: 'p', text: "His other hand wanted to come across and cover hers. He left it where it was. It lay at his side on the cold stone of the step, in the light, and he kept it there, and it was one of the harder things that he had done that week." }
     ] },
-    { t: 'p', text: "She took her hand back. She picked up the telephone from the step. She stood, and drew the cardigan around herself, and looked down at him." },
+    { t: 'p', text: "She took her hand back. She picked up the phone from the step. She stood, and drew the cardigan around herself, and looked down at him." },
     { t: 'p', text: "“Goodnight, Wes,” she said. “Thank you for the front door.”" },
     { t: 'p', text: "“Goodnight, Whitlock.”" },
     { t: 'p', text: "She went in. She did not close the door at once. He had gotten up and gone down the steps, and he looked back from the walk and saw the lit hall, and her back, and the gray cardigan going away down it toward the foot of the stairs. She stopped there. She put one hand on the newel post. Then she came back, without looking out, and the door closed, and he heard the bolt." },
     { t: 'p', text: "He went down the walk to the sidewalk. He turned south, toward home, and got as far as the streetlight at the corner of the lot, and stopped under it, and looked around once." },
     { t: 'p', text: "The porch light went out." },
     { t: 'p', text: "It went out from inside. There was no one on the porch. One second the front of the Kappa Rho house had a yellow step and a moth, and the next it was a dark house on a dark street like the others, with a single window lit on the second floor at the front." },
-    { t: 'p', text: "He stood under the streetlight with his hands in his jacket. His phone was in his pocket. He did not take it out. There was nobody tonight that he had anything left to tell. In eight hours the row would have it, with exclamation marks. Tonight three people had it, and he had told one of them himself, to her face, in the light, and she had thanked him for the door." },
+    { t: 'p', text: "He stood under the streetlight with his hands in his jacket. His phone was in his pocket. He did not take it out. There was nobody tonight that he had anything left to tell. In eight hours the row would have it, with exclamation marks." },
     { t: 'p', text: "After a while the window on the second floor went dark as well. He walked home." },
     { t: 'card', kind: 'act', text: "END OF EPISODE EIGHT." },
     { t: 'card', kind: 'act', text: "Next: “The Garage.”" },

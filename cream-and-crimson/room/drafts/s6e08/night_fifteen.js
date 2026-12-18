@@ -19,7 +19,7 @@ PART('night_fifteen', {
   pov: 'wes',
   heat: 5,
   blocks: [
-    { t: 'p', text: "He had been in that room fourteen times and had never seen it." },
+    { t: 'p', text: "He had been in that room more nights than he could have listed and had never seen it." },
     { t: 'p', text: "He had seen it by a lamp, and by the light off the alley, and once by the screen of a phone. At one in the afternoon it was a different place. The flag over her bed was older than he had thought, and one corner of it was held up with a pushpin. There was a police scanner on the desk with its antenna bent. Beside it stood a stack of lap charts a foot high, in her handwriting, with a brick on top. There was a photograph in a drugstore frame of a thin man in a headset at a pit wall, squinting, in 1987. He had her chin. The red jacket hung on the closet door with DOUG across the back. The window looked over the alley at a parking lot and the backs of three other houses, and all of it was full of sun." },
     { t: 'p', text: "“The whole house is at a walk for the children’s hospital, up in Indianapolis, till eight,” Piper said. “I told them I had cramps. I have never had cramps in my life. I felt terrible for about a second.”" },
     { t: 'p', text: "She opened the laptop on the desk and started a song. It was the Florence and the Machine one, “Dog Days Are Over,” the one with the harp and the clapping. When it ended she reached over without looking and started it again." },
@@ -127,7 +127,7 @@ PART('night_fifteen', {
     { t: 'p', text: "He put his arm over her, and she moved in under it with her back against his chest and her cold feet on his shins. They lay like that and listened to the hair dryer. She was nineteen years old and had more nerve than he did. She had handed him the plain truth about herself as if it were a wrench he had asked for. He held on to her, and hoped he was holding her right." },
     { t: 'card', kind: 'time', text: "9:40 PM" },
     { t: 'p', text: "She turned on the lamp at twenty to ten and found his shirt on the floor and threw it at him." },
-    { t: 'p', text: "“Go,” Piper said. “You have a watch thing at ten, and I have a show at seven a.m., and if you stay I’ll do neither.”" },
+    { t: 'p', text: "“Go,” Piper said. “You have a watch thing at ten, and I have production at eight a.m., and if you stay I’ll do neither.”" },
     { t: 'p', text: "“I can do the watch thing here.”" },
     { t: 'p', text: "“You can not. Frank’s a house watch. I’m not having him wound on my sill on a Sunday like he’s visiting.” She got up and put on the station hoodie and the thick socks. She picked the Hamilton up off the sill by the strap and held it out to him, with care, as she would have handed over somebody’s baby. “Twenty. Not twenty-one. See, I listen.”" },
     { t: 'p', text: "He put it on. He put on the bad shirt. She stood with her back against the door of her room and her head turned, listening to the hall, where two girls were going by with a laundry basket." },
@@ -136,7 +136,7 @@ PART('night_fifteen', {
     { t: 'p', text: "He went out over the sill and down the iron in the dark. He put the chain back and closed the padlock and spun it off four, one, one. When he looked up she was in the window with the lamp behind her. She lifted two fingers off the sill. Then she lifted the whole hand, and waved. She had never done that before." },
     { t: 'card', kind: 'time', text: "10:00 PM" },
     { t: 'p', text: "He was on Jordan Avenue, a block and a half from home, when the hour came. He stopped under a streetlight. He turned his wrist to the light and wound the Hamilton, twenty turns, on time." },
-    { t: 'p', text: "He was somebody’s boyfriend. He stood under a streetlight on a Sunday and wound his watch, and he had been happy for nine hours. He had not had to work at it. He did not know what that made him. A day ended at midnight, and he had two hours of it left to keep his mouth shut in. After that there was a house up the street with a porch light." },
+    { t: 'p', text: "He was somebody’s boyfriend. He stood under a streetlight on a Sunday and wound his watch, and he had been happy for ten hours. He had not had to work at it. He did not know what that made him. A day ended at midnight, and he had two hours of it left to keep his mouth shut in. After that there was a house up the street with a porch light." },
     { t: 'p', text: "He pulled his cuff down over the watch and walked home." }
   ],
   next: 'tomorrowland'

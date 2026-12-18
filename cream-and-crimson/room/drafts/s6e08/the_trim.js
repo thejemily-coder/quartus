@@ -29,7 +29,7 @@ PART('the_trim', {
     { t: 'set', fx: { flag: { s6TackHere: true } } },
     { t: 'p', text: "Tack went back to the passenger door and opened it. On the bench seat there was a duffel, zipped, and a pair of work boots standing upright on the floor in front of it. Beside the duffel, with the lap belt cinched across it and the shoulder strap run carefully over the top, there was a quart jar." },
     { t: 'p', text: "He unbuckled it shoulder strap first. He held it up so that Wes could read the lid. There was a square of red gingham under the ring, and across the gingham a strip of masking tape, and on the tape in carpenter’s pencil: ***MRS. KINCAID.***" },
-    { t: 'p', text: "“That’s Brandi’s,” Tack said. “For your mama. Thanksgivin’. She wrote it. She used my pencil, she said it made it official.” He turned the jar a quarter turn, as though the other side of it might have something to add. “Don’t ask me what’s in it. I asked. I got told. It don’t get opened before.”" },
+    { t: 'p', text: "“That’s Brandi’s,” Tack said. “Like I told you Sunday. She wrote the lid herself. She used my pencil, she said it made it official.” He turned the jar a quarter turn, as though the other side of it might have something to add. “Don’t ask me what’s in it. I asked. I got told. It don’t get opened before.”" },
     { t: 'p', text: "“Before Thanksgiving.”" },
     { t: 'p', text: "“Before your mama. That’s the rule I was give.”" },
     { t: 'choice', id: 's6e08m1_curb', style: 'action', prompt: "A duffel and a jar on the seat of a washed truck.", options: [
@@ -70,7 +70,7 @@ PART('the_trim', {
       { t: 'p', text: "Tack handed him the jar in the doorway. “That’s yours to keep level now,” he said, and Wes put it on the desk, under Nora’s print, next to the lamp." }
     ] },
     { t: 'card', kind: 'time', text: "5:25 PM · the yard" },
-    { t: 'p', text: "Back out in the yard the light had gone long and yellow down Jordan, and it was getting cold enough for the jacket. The drums over toward Seventh had stopped tuning and started talking to each other." },
+    { t: 'p', text: "Back out in the yard the light had gone long and yellow down Jordan, and it was getting cool enough for the jacket. The drums over toward Seventh had stopped tuning and started talking to each other." },
     { t: 'p', text: "Tack stood on the grass with his hands in his jacket pockets and looked at the street. He had a sunflower seed going. When he was done with it he put the shell in his jacket pocket, because it was not his yard anymore." },
     { t: 'p', text: "“How’s livin’ with it?” he said." },
     { t: 'p', text: "He did not turn his head to say it. He had said on the telephone on Sunday that he would ask in the yard, and he was in the yard, and he had asked. He did not ask who. He had not asked on Sunday or the Sunday before, and he was not going to start on a lawn." },

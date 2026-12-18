@@ -3,7 +3,7 @@
 //   "Ask her twice." was coined by Tack on the roof (the_roof); the note repeats it in his hand. tack.bond +1 here (< 35) except on s6TackKeep 'can'
 //   (the roof already paid that point there), so the episode total is +2 either way.
 // CUTAWAY: TACK (exterior; Kaylee, 5, a VOICE on a speakerphone only, family context, nothing romantic anywhere near it). *DADDY AND THE DOZER*.
-// Family call 10:40 AM, early (he calls; Ellen: "You're early. Somebody's expecting you at noon."). Teddy 250 (257 on Oct 10). Nora's background
+// Family call 10:40 AM, early (he calls; Ellen: "You're early. You have somewhere to be."). Teddy 250 (257 on Oct 10). Nora's background
 //   line keyed to s6e8TackReal (two_points m7: photo | hello). Jim: one clause, absent (fatherSon held). Ellen is told nothing of Piper or Friday.
 // m9 s6e08m9_note (box | door) -> s6TackNote. m10 s6e08m10_jar (now | keep) -> s6e8Jar. Fixed: s6TackKaylee.
 PART('sixty_five', {
@@ -17,7 +17,7 @@ PART('sixty_five', {
     { t: 'p', text: "At ten past he went down. The basement was gray from the window wells. The good couch was empty. The blanket had been folded into a square block and set at the end of the cushions by the lamp, the corners squared, tight enough to bounce something off." },
     { t: 'p', text: "On top of the blanket was half of a paper plate. It had been torn across, cleanly, from the stack left over from the tailgate, and there was a ring of grease on one edge of it from an egg. On the clean part, in capitals, in carpenter’s pencil, pressed hard enough to dent the paper:" },
     { t: 'p', text: "***GOOD D. ASK HER TWICE.***" },
-    { t: 'p', text: "That was all of it. No name at the bottom. Indiana had won by two yesterday and held on through the last forty-seven seconds, and a man had watched every one of them from the student section. Then he had sat on a roof and said a thing once, and here it was again in his own hand, in case it had not taken." },
+    { t: 'p', text: "That was all of it. No name at the bottom." },
     { t: 'choice', id: 's6e08m9_note', style: 'action', prompt: "Half a paper plate, in carpenter’s pencil.", options: [
       { tag: 'The box', text: "It goes in the Hamilton’s box.",
         fx: { flag: { s6TackNote: 'box' }, log: "Sun Oct 17. Tack left at six and left a note on the folded blanket. I put it in the Hamilton's box." },
@@ -45,7 +45,7 @@ PART('sixty_five', {
       { from: 'wes', text: "mom · calling", time: 'Sun 10:40 AM' }
     ] },
     { t: 'p', text: "His mother picked up on the first ring." },
-    { t: 'p', text: "“You’re early,” she said. “Somebody’s expecting you at noon.”" },
+    { t: 'p', text: "“You’re early,” she said. “You have somewhere to be.”" },
     { t: 'p', text: "It was not a question, and he did not make it one. He could hear the pad by the phone and her green pen not writing anything on it. She said his father was at the hospital until one and would be sorry. Then the extension clicked." },
     { t: 'p', text: "“Two fifty,” said Teddy." },
     { t: 'p', text: "“Hello, Teddy.”" },
