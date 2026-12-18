@@ -2639,3 +2639,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E08-B7 HANNAH'S LINE: FOR THE RECORD (user; E9)** In Monday's text exchange (E9 opening), Hannah says for the record that Piper is a yes but she is not who he was talking about in March; he does not answer.
 - **S6E08-B8 SIDE YARD: TWO KISSES (user)** Side yard: two kisses (hers, then his); a car's headlights pass; nothing further. Heat ladder HOLD.
 - **S6E08 BEAT SHEET REVISED** REVISION NOTES REV-1 to -9 appended to s6e08_beats.md (sealed) per B1-B8.
+- **S6E08-B9 12:01 IS A CALL, NOT A TEXT (user; supersedes the 12:01 text in B6/REV-5)** At 12:01 AM Mon Oct 18 Wes CALLS Caroline (it counts in the calls count) and asks if he can see her now, because he has something he owes her face to face. She agrees (front steps, porch light; her voice, no contractions). The text core and choice m12's text tails are replaced by the call; the front steps follow as written.
