@@ -2736,3 +2736,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E11-B1 (Monday spot):** Caroline drives Wes out to Griffy Lake in the Saab on Monday evening; the talk and rung 7 happen there.
 - **S6E11-B2 (the commenter):** Dell types 'Delete this and apologize. Kincaid just stormed out of here.' under the #RhoHo post, sincerely, as a public-safety notice.
 - **S6E11-B3 (the poster):** The #RhoHo poster is the loud Theta Mu Xi 'referee' from Friday's Sig Theta party; he deletes it and never apologizes.
+- **S6E11-B4 (Piper connection beat):** At Wednesday's exhibition Piper puts the second headset on Wes for one possession; he calls it badly; she keeps the tape.
