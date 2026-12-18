@@ -1,0 +1,183 @@
+// S6E08 side_yard — "The Side Yard" — TIER-1, THE EPISODE'S CENTER (DECISIONS S6E08-2, -3, -4, S6E08-B8 / REV-6). Group A. sc 10, target ~3,600.
+// Sat Oct 16, 2010, 9:00-9:42 PM. Kappa Rho, the narrow side yard: a chest-high yew hedge along Jordan, the side porch (three steps, iron rail),
+//   the sidewalk TWENTY FEET away, one streetlight that reaches the hedge and not behind it. The side-hall light is out (Kasia, 8:58; not seen, not said).
+// ORDER: he tells her about IMMY first (a friend from History; Tuesday till three; the house's story; fun, not more; she has turned him away, "not a pharmacy",
+//   quoted as Immy's) -> she receives it -> HER QUESTION ("Was there anyone else this week?") -> he does not lie, NO NAME (exactly what Immy isn't; not fair to her,
+//   not for a minute; knew it, did it anyway; it didn't help; "just better than sitting alone thinking") -> she is HURT and does not pretend otherwise, TAKES HOLD
+//   of his jacket with both hands: "That is my doing." -> c9 RECEIVED (never "it's not your fault") -> tenderness -> K37 (hers), headlights, K38 (his). HOLD.
+// HEAT LADDER: E8 = HOLD. No new rung: mouths; her hands inside his jacket over his shirt; his hands on her back over the sweater. caroline.steps stays 5.
+// Caroline: exterior only; no contractions; "Wes" aloud TWO (budget 3): "I can count, Wes." / "Goodnight, Wes." His "Caroline": ONCE. She never endorses the cover,
+//   never thanks him for the girls. SEALED: nothing of the morning except "You taste like you didn't go to one." / "No. I did not."
+// c8 s6e08c8_immy (story | flat | parade) -> s6ToldImmy. c9 s6e08c9_fault (hold | part | true) -> s6HerFault. m8 s6e08m8_hold (stay | door) -> s6e8Hold.
+// Effects: s6SideYard, s6ToldFridayGirl; caroline.trust +1 (< 42), caroline.jealous +1 (< 40), wes.want +1 (< 35), wes.exposure +1 (< 40). Kisses K37-K38.
+PART('side_yard', {
+  title: "The Side Yard",
+  location: "Kappa Rho · the side yard, behind the hedge",
+  time: 'Sat Oct 16, 2010 · 9:00 PM',
+  pov: 'wes',
+  heat: 2,
+  blocks: [
+    { t: 'p', text: "The row had won a football game by two points and was behaving as if it had been forty. There was music out of four houses, none of it the same song, and somewhere toward Third a bonfire that he could smell and not see. People went up and down Jordan in the street itself, in crimson, shouting scores at one another that both parties already knew." },
+    { t: 'p', text: "He walked up it with his hands in his jacket pockets. Nobody looked at him twice. He was a Lambda on Jordan Avenue on Homecoming night, and there were two hundred of those." },
+    { t: 'p', text: "Kappa Rho was lit across the front, upstairs and down, and the porch light was on, and nobody was on the porch. The side of the house was another matter. Between Kappa Rho and its neighbor there was a strip of yard about fifteen feet wide. A yew hedge ran along the front of it, chest high, squared off every August by a man with a string. Behind the hedge there were three steps up to a side door, an iron rail and a hose reel. The window in the door was dark." },
+    { t: 'p', text: "The streetlight on Jordan came as far as the hedge. It lay along the top of the yew in a flat yellow band, and it stopped there. He went around the end of the hedge and out of it." },
+    { t: 'p', text: "She was there already. She was standing at the foot of the steps with her back to the rail, in a coat over a sweater, with her arms folded. She had no cup. She had no notebook. He had seldom seen her hands with nothing in them, and it made her look younger, and as though she had been waiting longer than she had." },
+    { t: 'p', text: "“Kincaid.”" },
+    { t: 'p', text: "“Whitlock.”" },
+    { t: 'p', text: "“You are on time. You have also slept. I can see that someone made you.”" },
+    { t: 'p', text: "“Tack. After the game. He stood in the door until I lay down.”" },
+    { t: 'p', text: "“Then I am further in his debt.” Her voice was low and even, and entirely her own. She was well. Whatever had taken her off the field that morning had left nothing on her that he could see. She did not mention the morning. He did not ask her about it. He had come to say something, and he had worked out on the walk that if he let her speak first, he would let her speak all night." },
+    { t: 'p', text: "“I need to go first,” he said. “Before anything else.”" },
+    { t: 'p', text: "She unfolded her arms. It was a small thing to see in the dark. “Then go first.”" },
+    { t: 'choice', id: 's6e08c8_immy', style: 'dialogue', prompt: "Your house has a story about Tuesday night. A Kappa Rho sophomore had half of it at the tailgate. Caroline does not have it yet. How you start.", options: [
+      { tag: 'Plain', text: "“There’s a story going around my house. I want you to have it from me.”",
+        fx: { flag: { s6ToldImmy: 'story' }, log: "Sat Oct 16, the side yard. I told Caroline there was a story going around my house, and that I wanted her to have it from me." },
+        blocks: [
+          { t: 'p', text: "“There’s a story going around my house,” he said. “I want you to have it from me.”" },
+          { t: 'p', text: "“Then I shall have it from you,” she said. She waited." },
+          { t: 'p', text: "“Immy. You’ve got the name. She’s a friend of mine from History. She was in my room Tuesday night, until three. My house saw her leave, and they’ve made a thing out of it. It’s got a nickname. One of your sophomores had the nickname at the tailgate this morning, forty feet from your table. I didn’t want it to get to you from her, over breakfast.”" }
+        ] },
+      { tag: 'Flat', text: "“Immy was in my room Tuesday. Till three.”",
+        fx: { flag: { s6ToldImmy: 'flat' }, log: "Sat Oct 16, the side yard. I told Caroline flat out that Immy had been in my room Tuesday until three." },
+        blocks: [
+          { t: 'p', text: "“Immy was in my room Tuesday,” he said. “Till three.”" },
+          { t: 'p', text: "She did not move. “Go on.”" },
+          { t: 'p', text: "“You’ve got the name. She’s a friend of mine from History. My house saw her leave, and they’ve made a thing out of it. It’s got a nickname. One of your sophomores had the nickname at the tailgate this morning, forty feet from your table. I didn’t want it to get to you from her, over breakfast. I wanted you to have it from me.”" }
+        ] },
+      { tag: 'First things', text: "“I’m not parading anybody. I want that said first.”",
+        fx: { flag: { s6ToldImmy: 'parade' }, log: "Sat Oct 16, the side yard. I told Caroline first that I wasn't parading anybody, and then I told her about Immy." },
+        blocks: [
+          { t: 'p', text: "“I’m not parading anybody,” he said. “I want that said first.”" },
+          { t: 'p', text: "“It is said. Now say the second thing.”" },
+          { t: 'p', text: "“Immy. You’ve got the name. She’s a friend of mine from History. She was in my room Tuesday night, until three. I didn’t walk her past anybody. But my house saw her leave, and they’ve made a thing out of it. It’s got a nickname. One of your sophomores had the nickname at the tailgate this morning, forty feet from your table. I didn’t want you to get it from her, over breakfast, and think it was the same as September.”" }
+        ] }
+    ] },
+    { t: 'p', text: "He said it in his ordinary voice. He had decided that on the walk as well. He kept his hands in his pockets, and he went on to the end." },
+    { t: 'p', text: "“It’s fun. That’s what it is. She comes over to argue, and she wins, and she stays. It’s not really anything more than that, and she’d tell you so herself.” He breathed in. “And she’s turned me away. More than once. When I showed up in a bad way about you. She told me to go home. She said she’s not a pharmacy.”" },
+    { t: 'p', text: "He did not explain the word. He watched it reach her, and he saw that it needed no explaining." },
+    { t: 'p', text: "She took the whole of it before she spoke. A car went down Jordan beyond the hedge with its windows open and four people singing the fight song in three keys. She let it go by." },
+    { t: 'p', text: "“Thank you,” she said. “I had not heard it. I should have, by Monday, from someone who enjoyed telling me.”" },
+    { t: 'p', text: "She looked down at her own hands, as if she had just noticed that they were empty, and put them into her coat pockets." },
+    { t: 'p', text: "“I think that I like her,” she said. “I am not certain that I am meant to.”" },
+    { t: 'p', text: "He did not help her with that. It was not his to help with." },
+    { t: 'p', text: "“‘Not a pharmacy,’” she said. “She said that to you.”" },
+    { t: 'p', text: "“In September.”" },
+    { t: 'p', text: "“Then she has known what I was to you since September, and she has declined to be used for it.” Her eyes came up. They were steady, and there was no desk in them. “That is a person with rules.”" },
+    { t: 'p', text: "She had not thanked him for Immy. She had thanked him for the telling, and she had kept the two apart with some care. He noticed it, and was glad of it. He would not have known what to do with the other." },
+    { t: 'p', text: "Up the street somebody set off a bottle rocket. It went up over the roofs with a thin shriek and came to nothing." },
+    { t: 'p', text: "She had not moved from the rail. He could see that she had something further, and that she had decided on it some time ago. Perhaps she had decided before he came around the hedge. She did not hurry it. When it came, it came quietly." },
+    { t: 'p', text: "“Was there anyone else this week?”" },
+    { t: 'p', text: "He had known that she might ask. He had hoped, for most of the afternoon, that she would not, and he had known while he hoped it what kind of hope that was." },
+    { t: 'p', text: "“Yes,” he said. “Last night.”" },
+    { t: 'p', text: "She waited. She had asked him, weeks ago, not to give her names, and he was not going to give her one. He found that there was a good deal left that he could give her without it." },
+    { t: 'p', text: "“It was the thing I told you about at the overlook. Exactly that. It was exactly what Immy isn’t.” He kept his voice where it was. “It wasn’t fair to her. Not for a minute of it. I knew that while I was doing it, and I did it anyway. And it didn’t help. At all. It was just better than sitting alone thinking.”" },
+    { t: 'set', fx: { flag: { s6ToldFridayGirl: true } } },
+    { t: 'p', text: "He did not say where she had been on Friday night. He did not have to. It stood in the yard between them, plain as the hedge." },
+    { t: 'p', text: "Caroline looked at the hedge. She looked at the yellow band of light along the top of it for what felt to him like a long time. Her right hand came up out of her pocket and went to her own collar, and took hold of it, and stayed there. He did not think that she knew she had done it." },
+    { t: 'p', text: "He waited for the desk voice. It was the voice that she used when a thing had hurt her, and it was very good, and he had been listening to it for thirteen months. It did not come. She opened her mouth and shut it again. When she did speak, the voice that came out was smaller than her own, and it was not arranged at all." },
+    { t: 'p', text: "“I see,” she said. And then, “No. I do not. I am going to need a moment with that, and I am going to take it standing nearer to you.”" },
+    { t: 'p', text: "She came off the rail. She crossed the six feet of grass. She took hold of the front of his jacket with both hands, low down, on either side of the zipper, and gripped it like a person steadying a ladder with somebody at the top of it. Her knuckles were against his stomach. She did not look up yet." },
+    { t: 'p', text: "“That is my doing,” she said." },
+    { t: 'p', text: "“It’s—”" },
+    { t: 'p', text: "“No. You will let me finish a sentence.” Her hands tightened. “You were alone on Friday because of where I was on Friday. I know precisely where I was. I can count, Wes.”" },
+    { t: 'p', text: "She raised her face then. There was light enough to see that her eyes were wet. There was light enough to see that she was not going to do anything about it." },
+    { t: 'p', text: "“I asked you a week ago not to spare me. A week has not changed my mind. I should rather have that than the version where you were at home with a book.” She breathed. “It hurts me. I am not going to stand here and tell you that it does not. I had a sentence ready for the case where it did not, and I find that I cannot use it. But I shall not have you carry the whole of Friday out of this yard as though I had been nowhere. I was somewhere. It is mine as well.”" },
+    { t: 'choice', id: 's6e08c9_fault', style: 'dialogue', prompt: "She has hold of your jacket with both hands. “That is my doing.” She is not asking to be argued out of it.", options: [
+      { tag: 'Hold her', text: "Hold her. Say nothing yet.",
+        fx: { flag: { s6HerFault: 'hold' }, log: "Sat Oct 16, the side yard. She said Friday was her doing. I held her and didn't argue with it." },
+        blocks: [
+          { t: 'p', text: "He took his hands out of his pockets and put his arms around her. He did not say anything. He held her against him with her two fists between them, and he felt her go still, as she did when she had expected an argument and it had not come." },
+          { t: 'p', text: "A car passed on Jordan, slowly, on the other side of the yew. He listened to it come and go. He did not tell her that she was wrong. He did not tell her that she was right. He had spent thirteen months finding things to say to her, and he let the whole length of the car go by without one." },
+          { t: 'p', text: "“Okay,” he said." },
+          { t: 'p', text: "“Yes,” she said into his shirt. She had not let go of the jacket. “Thank you. That was the correct amount.”" }
+        ] },
+      { tag: 'Share it', text: "“I did it. You can have a part. You asked for a part.”",
+        fx: { flag: { s6HerFault: 'part' }, log: "Sat Oct 16, the side yard. She said Friday was her doing. I told her I did it, and that she could have a part, because she'd asked for one." },
+        blocks: [
+          { t: 'p', text: "“I did it,” he said. “Me. I walked there on my own legs. You can have a part of it. You asked for a part.”" },
+          { t: 'p', text: "She had asked. She had said it a week ago in a parked car above a valley, that she should rather carry a part of his than be spared it. He watched her hear her own terms come back." },
+          { t: 'p', text: "“I did,” she said. “I shall take it.” Her chin was not quite steady. “You will notice that it is heavier than I had been led to believe. I am not complaining. I am reporting.”" },
+          { t: 'p', text: "He took his hands out of his pockets and put his arms around her. She had not let go of the jacket, and she did not now." }
+        ] },
+      { tag: 'Truth', text: "“Some of it is. I’m not going to tell you it isn’t.”",
+        fx: { flag: { s6HerFault: 'true' }, log: "Sat Oct 16, the side yard. She said Friday was her doing. I told her some of it was, and that I wasn't going to say otherwise." },
+        blocks: [
+          { t: 'p', text: "“Some of it is,” he said. “I’m not going to tell you it isn’t.”" },
+          { t: 'p', text: "She breathed out. It was a long breath, and it shook at the end, and her shoulders came down an inch with it." },
+          { t: 'p', text: "“Thank you,” she said. “That is the first time that anyone has declined to let me off.” She shook the jacket once, hardly at all, by way of emphasis. “The rest of it is yours. I am not offering to take that. I do not think you would give it to me.”" },
+          { t: 'p', text: "“No.”" },
+          { t: 'p', text: "“No.” He took his hands out of his pockets and put his arms around her. She had not let go of the jacket, and she did not now." }
+        ] }
+    ] },
+    { t: 'if', cond: "(s['caroline.trust'] || 0) < 42", then: [ { t: 'set', fx: { stat: { 'caroline.trust': 1 } } } ] },
+    { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
+    { t: 'p', text: "She put her forehead down against his collarbone. Her coat was open. He had one hand flat between her shoulder blades, inside the coat, over the wool of the sweater, and he could feel her breathing through it, and that it was not even. He did not move the hand. He did not rub her back, or pat it, or do any of the things that a person does to make another person stop." },
+    { t: 'p', text: "They stood like that. The row went on shouting on the far side of the hedge. In the house behind her somebody ran water, and a door closed on the second floor, and no light came on in the side hall." },
+    { t: 'p', text: "“I tried to be angry with you,” she said, after a time, to his collar. “On the way across the grass. It would have been a great deal simpler. I had about four steps to do it in, and I could not make it last three.”" },
+    { t: 'p', text: "“You can be angry.”" },
+    { t: 'p', text: "“I know that I can. I am telling you that I looked, and it was not what was there.” Her fists turned a little in the cloth. “What was there was that you had gone to be among strangers rather than be by yourself in your own room, and that it was I who had emptied the room. I do not care for it. I should not care for it in a stranger. In you I can hardly stand it.”" },
+    { t: 'p', text: "He shut his eyes. He had been told that he was a great many things that semester, on a great many porches. Nobody had told him that it was hard to look at." },
+    { t: 'p', text: "“I wound the watch at four this morning,” he said. He had not planned to tell her that. It came out because it was the one piece of Friday that he could say without saying anything else. “On the basement stairs. Tack was asleep ten feet off. He heard it.”" },
+    { t: 'p', text: "“Six hours.” She had done the subtraction at once. She knew what ten o’clock was to him. She had watched him keep it in her own car. “What did Mr. Tackett say?”" },
+    { t: 'p', text: "“‘Mm.’”" },
+    { t: 'p', text: "“Yes,” she said. “I expect that covered it.” She was quiet. Then, lower: “I should like to be able to tell you that I shall be somewhere else next Friday. I cannot tell you that. I am not going to stand here with your jacket in my hands and say a thing to you that I know to be untrue.”" },
+    { t: 'p', text: "“I’m not asking you to.”" },
+    { t: 'p', text: "“No. You never have asked. I have begun to think that it is a part of how we came to be standing here.” She did not say it as a charge. She said it as she might have read a line off a proof to see whether it held. “I do not know what to do about that tonight. I only did not want it left out.”" },
+    { t: 'p', text: "“It’s not left out.”" },
+    { t: 'p', text: "“Good.”" },
+    { t: 'p', text: "“And there is the girl,” Caroline said." },
+    { t: 'p', text: "He waited." },
+    { t: 'p', text: "“I shall never meet her. I do not wish to know one thing about her, and I am holding you to that.” She lifted her head an inch and put it back. “But I hope that someone is kind to her this week. It ought to have been you. That is the part that I mind on her account. You are kind. It is very nearly the first thing that I knew about you, and last night you left it at home.”" },
+    { t: 'p', text: "It went into him where nothing else had all day. Kasia had not gotten there, and neither had the watch. He had spent the morning and the game and the afternoon with the fact of Friday held out at arm’s length, like something that had happened in a newspaper. She had just set it down in front of him, with a girl in it." },
+    { t: 'p', text: "“I know,” he said. His voice had gone rough, and he let it. “I know I did.”" },
+    { t: 'p', text: "She nodded against him. She did not tell him that it was all right. She did not tell him that he had not meant it. She kept hold of his jacket and let him know it, and that was all, and it was a great deal more than he had come into the yard expecting to be given." },
+    { t: 'p', text: "“Caroline,” he said." },
+    { t: 'p', text: "He had nothing to put after it. He had only wanted to say it to her, here, with his whole voice." },
+    { t: 'p', text: "She lifted her head." },
+    { t: 'p', text: "She looked at him for a moment from very close. Then she went up on her toes, and pulled him down by the jacket, and kissed him." },
+    { t: 'p', text: "It was not careful. It had none of the patience of the overlook in it. She kissed him as though she had been made to wait for something through an entire conversation and was now collecting. Her mouth was cold from the air and then it was not. Her hands let go of the front of his jacket at last and went inside it, and took hold again at his ribs, over his shirt, hard. He had both hands on her back over the sweater and he held on." },
+    { t: 'p', text: "There was a yew hedge between them and Jordan Avenue. It came up to his chest. The sidewalk was twenty feet from where they stood, and on it, at that moment, three girls in crimson were walking north and arguing about a pizza. Since September he and Caroline Whitlock had kissed in a closet, and in a parked car, and on a tile floor sixty miles from anyone they knew. They had never once done it where a person on a sidewalk could have turned her head and seen." },
+    { t: 'p', text: "Headlights came up the street. They swung across the front of the house and over the top of the yew, and for one second the whole of the side yard was white: the rail, the hose reel, her hair, his hands. Neither of them moved apart. The light went over them like a page turning, and was gone, and the car went on up Jordan with its radio going." },
+    { t: 'if', cond: "(s['wes.exposure'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'wes.exposure': 1 } } } ] },
+    { t: 'p', text: "She took her mouth away. She was breathing through it. She stayed where she was, on her toes, with her hands inside his jacket and her face an inch from his." },
+    { t: 'p', text: "“Again,” she said. “I was not finished.”" },
+    { t: 'p', text: "He kissed her. This one was his, and he made it slow. He took one hand off her back and laid it along her jaw, with his fingers in the hair behind her ear, and he kissed her as he would have talked to her if he had had the words: plainly, and for a long time, and without asking for anything at the end of it. She made a small sound and came down off her toes, and he followed her down. Her hands opened against his ribs and lay flat. He felt her thumb move, once, over one button of his shirt, and stop, and stay where it was." },
+    { t: 'p', text: "He did not take his hand lower than her shoulder blades. She did not take hers inside the shirt. Neither of them said why. It was not that kind of night, and they both knew what kind it was." },
+    { t: 'set', fx: { flag: { s6SideYard: true } } },
+    { t: 'if', cond: "(s['wes.want'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'wes.want': 1 } } } ] },
+    { t: 'p', text: "When it ended she kept her forehead against his mouth for a while. The streetlight lay along the hedge as before. Nobody had come around the house. Nobody had stopped on the sidewalk." },
+    { t: 'p', text: "“You taste of a tailgate,” she said at last. Her voice had most of itself back. It was the first light thing that either of them had said in half an hour, and she said it carefully, like someone trying a step on a foot that had been asleep." },
+    { t: 'p', text: "“You taste like you didn’t go to one.”" },
+    { t: 'p', text: "He heard it after he had said it. He did not take it back, and he did not put a question behind it. He left it lying there." },
+    { t: 'p', text: "She was quiet for the space of a breath." },
+    { t: 'p', text: "“No,” she said. “I did not.”" },
+    { t: 'p', text: "That was all. She did not go on from it, and he did not ask her to. He had been given a great deal tonight that he had not asked for, and he would not go into her pockets for more." },
+    { t: 'choice', id: 's6e08m8_hold', style: 'action', prompt: "It is past nine-thirty. The dinner across town runs to eleven. The street is twenty feet away.", options: [
+      { tag: 'Stay', text: "Stay where you are a minute longer.",
+        fx: { flag: { s6e8Hold: 'stay' }, log: "Sat Oct 16, the side yard. I stayed a minute longer, with her back against me, looking at the street through the hedge." },
+        blocks: [
+          { t: 'p', text: "He did not let go. She turned around inside his arms instead, and settled her back against his chest, and drew the two sides of his jacket around herself as far as they would go. He put his chin on the top of her head." },
+          { t: 'p', text: "They looked at Jordan Avenue through the top of the yew. People went by in the light, in twos and fours, without the least idea. It was like standing at a window in a dark room. A boy went past carrying another boy on his back, and both of them were singing." },
+          { t: 'p', text: "“We are in a hedge,” Caroline said." },
+          { t: 'p', text: "“Behind one.”" },
+          { t: 'p', text: "“I stand corrected. It is a much stronger position.” She stayed there for a full minute by the Hamilton, which he could see over her shoulder. Then she lifted his arms off herself, one and then the other, and gave them back to him." }
+        ] },
+      { tag: 'Send her in', text: "“Go in. I’ll watch the door.”",
+        fx: { flag: { s6e8Hold: 'door' }, log: "Sat Oct 16, the side yard. I told her to go in, and that I'd watch the door." },
+        blocks: [
+          { t: 'p', text: "“Go in,” he said. “I’ll watch the door.”" },
+          { t: 'p', text: "She drew back far enough to look at him." },
+          { t: 'p', text: "“You will watch a door,” she said. “It has an iron rail and a lock, and it is eleven feet away. Very well. I have never had a door watched. I shall try to deserve it.” She took her hands out of his jacket slowly, and straightened the front of it where she had pulled it out of shape, and smoothed it flat with her palm, twice." }
+        ] }
+    ] },
+    { t: 'p', text: "She buttoned her coat. She did it from the bottom up, and she did not look at the buttons." },
+    { t: 'p', text: "She went up the three steps with her hand on the iron rail. At the top she stopped, with her other hand on the knob, and turned her head. She did not turn all the way around." },
+    { t: 'p', text: "“Mr. Tackett looked at me this morning,” she said, “as if I were a bill that he had already paid. I rather liked him for it.”" },
+    { t: 'p', text: "He could not think of one thing to say to that. She did not seem to want one." },
+    { t: 'p', text: "“Goodnight, Wes.”" },
+    { t: 'p', text: "“Goodnight.”" },
+    { t: 'p', text: "The door opened on a dark hall and closed on it. He heard the chain go across. No light came on." },
+    { t: 'p', text: "He stood in the side yard of a sorority house on Homecoming night with his jacket pulled out of shape at the front and his mouth still warm. He had come to tell her one thing, and had told her two. She had not let him off either of them, and she had not let go of him. He did not know what to call that. He stood behind the hedge for as long as it took to be able to walk, and then he went around the end of it, into the light, and down Jordan toward a roof." }
+  ],
+  next: 'the_roof'
+});

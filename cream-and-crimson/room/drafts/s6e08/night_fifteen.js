@@ -1,0 +1,143 @@
+// S6E08 night_fifteen — "A Whole One" — TIER-1 (sc 14; Group B; target ~3,300). DECISIONS S6E08-5 as amended by B6 / REV-5. [X full].
+// Sun Oct 17, 2010, 1:00 – 10:00 PM. Sigma Theta Rho, the second-floor back; the TV room; Jordan Avenue under a streetlight.
+// PIPER NIGHT 15: the first as his girlfriend, the first in daylight. The episode's romantic scene, and the staged opposite of Friday in
+// every particular the page can show WITHOUT saying so: he looks at her; he asks her things; she talks during; she is funny during; he
+// laughs during; he could not tell you what her ceiling looks like. Twice, with a sleep, a pizza and a race between.
+// c12 s6e08c12_promise (lie | show | first) -> s6PiperPromise. Fixed: s6PiperFifteen true; piper.nights SET 15; piper.spark +1 (< 30).
+// She sends him home at 9:40 ("a watch thing at ten"); the Hamilton is wound at 10:00 on Jordan, on time. The one day stands: he says nothing
+// to anyone; the steps are after midnight, two and a half hours and a call later (sc 16, 17).
+// KNOWLEDGE FIXES vs the sheet: (1) the condoms live in the red coffee can on her sill (nights 12, 14), not a drawer; (2) "Doug" is her red
+//   jacket, not a person: the photograph is her father, Mick; (3) she calls her mother "Renee" (S5E04), so the line is "Renee had it for a
+//   while"; (4) rule one (no questions) is not repealed and no sixth rule is written: she calls Sunday "a track condition"; (5) the one day
+//   keeps him off the front stairs: the kiss is at the door of her room, in socks, and then he goes down the ladder one last time.
+// She does NOT know it is physical with anyone; she is never told about Friday or the side yard; she does not name or ask about "her".
+// NEVER: a comparison to Friday in so many words; Caroline's name in his head during the [X]; "I love you"; a NASCAR result; a sixth rule.
+PART('night_fifteen', {
+  title: "A Whole One",
+  location: "Bloomington · Sigma Theta Rho, the second-floor back",
+  time: 'Sun Oct 17, 2010 · 1:00 PM',
+  pov: 'wes',
+  heat: 5,
+  blocks: [
+    { t: 'p', text: "He had been in that room fourteen times and had never seen it." },
+    { t: 'p', text: "He had seen it by a lamp, and by the light off the alley, and once by the screen of a phone. At one in the afternoon it was a different place. The flag over her bed was older than he had thought, and one corner of it was held up with a pushpin. There was a police scanner on the desk with its antenna bent. Beside it stood a stack of lap charts a foot high, in her handwriting, with a brick on top. There was a photograph in a drugstore frame of a thin man in a headset at a pit wall, squinting, in 1987. He had her chin. The red jacket hung on the closet door with DOUG across the back. The window looked over the alley at a parking lot and the backs of three other houses, and all of it was full of sun." },
+    { t: 'p', text: "“The whole house is at a walk for the children’s hospital, up in Indianapolis, till eight,” Piper said. “I told them I had cramps. I have never had cramps in my life. I felt terrible for about a second.”" },
+    { t: 'p', text: "She opened the laptop on the desk and started a song. It was the Florence and the Machine one, “Dog Days Are Over,” the one with the harp and the clapping. When it ended she reached over without looking and started it again." },
+    { t: 'p', text: "“I’m using it up,” she said. “I do that. I get about four days out of a song and then I never want to hear it again as long as I live. This is day three. You’re getting it at its peak.”" },
+    { t: 'p', text: "He took off the Hamilton and set it face up on the sill, beside the red coffee can. She watched him do it, as she had on Wednesday. Then she went to the window. He thought she was going to pull the blind. She ran it up to the top instead and tied off the cord." },
+    { t: 'p', text: "“I want to see what I signed,” Piper said." },
+    { t: 'p', text: "She came and stood in front of him in her socks. She took hold of the bottom of his shirt and looked at it." },
+    { t: 'p', text: "“You didn’t dress up. I said don’t dress up and you didn’t. That’s a truly bad shirt, Lambda. I’m moved.”" },
+    { t: 'p', text: "“It’s clean.”" },
+    { t: 'p', text: "“It’s *clean,*” she said, delighted, and pulled it off over his head." },
+    { t: 'p', text: "They undressed each other in the sun, and it went badly, and neither of them minded. The hoodie caught on her ear. One of her socks would not come off her heel, and she hopped, and grabbed his shoulder, and said that the pit stop was a disgrace and somebody was going to be fined. He was laughing. He had her around the waist to keep her from going over, and he was laughing into her hair, and he could not think when he had last done both of those at once." },
+    { t: 'p', text: "Then she was standing there with nothing on, in full daylight. She was small and pale and freckled across the shoulders. She let him look. She looked back." },
+    { t: 'p', text: "“Can I ask you something?” Wes said." },
+    { t: 'p', text: "Her eyebrows went up. “Rule one.”" },
+    { t: 'p', text: "“I know.”" },
+    { t: 'p', text: "She weighed it. “Rule one’s for questions where I don’t want the answer. I’m not taking it off the books. I’m saying it’s Sunday, and the track’s dry. It’s a track condition. Ask.”" },
+    { t: 'p', text: "“What do you like? Not what you call. You’ve set the pace every time since April, and I went where you pointed. I never asked you.”" },
+    { t: 'p', text: "She opened her mouth for the fast answer, and he watched her not give it. She touched the chip in her front tooth with her tongue." },
+    { t: 'p', text: "“Okay,” she said. “Slow. Your mouth. Slower than you’re going to think is reasonable, and when I tell you to speed up, don’t, because I’m lying. And your hand flat, here.” She took his hand and put it low on her belly, under her navel, and pressed down on it. “I don’t know why. It’s a thing. Nobody’s ever asked, so nobody knows it. Now one person does.” She kept his hand there. “You. Same question.”" },
+    { t: 'p', text: "“I like it when you talk,” he said. “Not the booth. The real ones. You said three things on Wednesday and I’ve still got all three.”" },
+    { t: 'p', text: "“Which three?”" },
+    { t: 'p', text: "“*There.* And the name of my house. And then you said mine.”" },
+    { t: 'p', text: "The color came up her throat. She did not look away from him." },
+    { t: 'p', text: "“Copy,” Piper said, very quietly, and pulled him down onto the bed." },
+    { t: 'p', text: "He did what she had asked for. He lay between her legs in the square of sun on the blanket, with his hand flat and heavy on her belly where she had put it, and he went down on her slowly. He used the flat of his tongue and took a long time over it. She was warm from the light and already wet, and she tasted clean and a little of salt. He watched her face up the length of her body. He found that he wanted to. She had one arm thrown back over her head and her eyes on the ceiling, and her lips were moving." },
+    { t: 'p', text: "“And he’s taking the long way around, folks,” she said, to the ceiling, in the booth voice, a little cracked. “He is in no hurry at all. The crew chief is on the radio asking what the hell he’s doing, and he’s not answering. He’s just—” Her hips came up. The voice went out from under her. “Oh. Okay. Oh, *fuck.* Go faster.”" },
+    { t: 'p', text: "He did not go faster." },
+    { t: 'p', text: "“I *told* you I’d be lying,” she said, half a laugh and half something else, and got her hand into his hair." },
+    { t: 'p', text: "The song ended on the desk, and nobody reached for it. In the quiet he could hear her breathing, and a car in the lot, and the watch going on the sill. He kept the same slow stroke with his tongue over her clit and slid two fingers into her. Under his palm her belly went hard and began to shake. She said *there.* She said it again. Her thighs closed on his head, and she came against his mouth with her back arched up off the blanket and both heels dug in. She pulled his hair without meaning to, and then let go of it and said sorry, and laughed, and was still coming." },
+    { t: 'p', text: "He came up beside her. She lay there with her arm across her eyes and her chest going." },
+    { t: 'p', text: "“Nobody’s ever asked,” she said again, to the inside of her elbow. “I’d have said, if they’d asked. It’s not a secret. I just figured the guy who wanted to know would ask.” She took the arm away and looked at him, and her eyes were wet at the corners, from the sun or not. “Get the can.”" },
+    { t: 'p', text: "He reached over her to the sill and got the lid off. She looked in." },
+    { t: 'p', text: "“Inventory’s low. I’m going to have to tell my supplier I’ve got a boyfriend. My supplier’s a bowl at the health center. It’s going to be so happy for me.” She tore the packet with her teeth and rolled the condom onto his cock with both hands, looking at what she was doing, and gave him one slow stroke after, for luck, she said." },
+    { t: 'p', text: "He moved over her. She opened her legs for him and took him in her hand and put him where she wanted him, and he pushed into her, all the way, in the sun. She was slick and tight from coming, and she let out a long breath through her teeth." },
+    { t: 'p', text: "“Wait,” she said. “Stay there a second. Don’t do anything.”" },
+    { t: 'p', text: "He stayed. She had both hands on his face. She was looking at him from about six inches, with the light full on her, and he could see the gold in her lashes and the white line through her eyebrow and the place on her lip where she had bitten it." },
+    { t: 'p', text: "“You’re in here,” Piper said. “I mean you’re actually *in* here. With me. I can tell.”" },
+    { t: 'p', text: "“I’m here.”" },
+    { t: 'p', text: "“Okay.” She moved her hips under him. “Go.”" },
+    { t: 'p', text: "He fucked her slowly, with his weight on her, as she had taught him on Wednesday that she wanted it. She got her knees up along his ribs. On about the fourth stroke the bed frame knocked the wall, and on the fifth it did it again, and a pushpin let go, and the corner of the flag came down across his back." },
+    { t: 'p', text: "“*Caution,*” she said, and then she was laughing too hard to finish it, and so was he, still inside her, with his forehead down on her shoulder and a racing flag over the two of them like a tablecloth. He could feel her laughing all the way down. She clenched around him when she laughed. He had not known that you could feel a person laugh from there." },
+    { t: 'p', text: "“Leave it,” she said, when he reached back for the flag. “Leave it. It’s good luck. Come here.”" },
+    { t: 'p', text: "He left it. He kissed her, and she kissed him back with her mouth open, and they went on. She talked. She said *yeah* and *like that* and *don’t you dare stop,* and once, low, against his jaw, she said, “Hi, boyfriend,” to hear how it sounded, and laughed at how it sounded. He kept his eyes on her face. Afterward he could not have told anybody one thing about her ceiling. Her breath began to come short. He felt it building in her a second time, slower than the first, and he held the pace and held her eyes, and she did not look away from him when it took her. She came with her mouth open and no joke in it at all, tight around his cock in long pulls, saying his name. It was not the name of his house. He went over with her, a few strokes behind, deep in her, with her hands still on his face." },
+    { t: 'if', cond: "(s['piper.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
+    { t: 'set', fx: { setStat: { 'piper.nights': 15 }, flag: { s6PiperFifteen: true } } },
+    { t: 'p', text: "They slept. She went out first, as she had on his bed two weeks ago, in the middle of a sentence about why a flag ought to be nailed and not pinned. He lay with her head on his arm and watched the square of sun go across the floor and up the side of Jo’s made bed. Then he was asleep too, in the middle of the day, like a man with nothing on his conscience." },
+    { t: 'card', kind: 'time', text: "4:10 PM" },
+    { t: 'p', text: "She ordered a pizza under the name Doug and met the driver in the alley in her jeans and his shirt. On Wednesday she had put that shirt on and looked down at it and taken it off again. Today she left it on. It came to the middle of her thighs. She did not mention it and neither did he." },
+    { t: 'p', text: "They ate on the floor with their backs against her bed and the box between them. She folded her slices. She told him that her father was going to shake his hand on Saturday and say about four words, and that three of the four would be about what was wrong with her car, and that this was him being friendly." },
+    { t: 'p', text: "At half past four she went down the back stairs by herself, and came back up to say that the TV room was clear, and they watched the race." },
+    { t: 'p', text: "She did not watch it. She called it. The network had three men in a booth doing that already, and she talked over all three of them from the first green flag, with her feet up on the coffee table and the remote held like a microphone. She knew who was loose in turn two before the broadcast showed it. At a caution she turned and explained the wave-around to Wes using a pizza crust and two bottle caps. He did not understand it, and told her so. She explained it again, slower, and liked that better." },
+    { t: 'p', text: "With thirty laps to go she stopped talking. She sat forward with her elbows on her knees, and did not say one word until it was over. Then she said who had won, in an ordinary voice, and what he had done right with his tires. Wes would not have known the name that morning. He kept the part about the tires." },
+    { t: 'p', text: "“You sat through the whole thing,” she said." },
+    { t: 'p', text: "“You were on.”" },
+    { t: 'p', text: "“I was *on,*” Piper said. She got up and pulled him up off the couch by both hands." },
+    { t: 'card', kind: 'time', text: "6:50 PM" },
+    { t: 'p', text: "The light in her room had gone orange, and then it began to go. The laptop had put itself to sleep on the desk. It had a screensaver of colored lines that crossed the dark screen and broke up and started over." },
+    { t: 'p', text: "The second time she did not say what she wanted. She pushed him down on his back, and took the shirt off, and got the can herself. She put the condom on him and settled over him and took him in slowly, an inch at a time, with her hands flat on his chest. When he was all the way in her she sat still. He could feel her heartbeat around his cock." },
+    { t: 'p', text: "She rode him slowly. She did not call anything. She rose and came down in long easy strokes, hardly lifting, rocking her hips forward at the bottom of each one. He held her thighs and watched her. The window was behind her, and the last of the sun was in her hair and along one shoulder, and the rest of her was going blue. He put his hand low on her belly, flat, where she had shown him. She shut her eyes for a second and opened them again." },
+    { t: 'p', text: "“You remembered,” she said." },
+    { t: 'p', text: "“It was five hours ago.”" },
+    { t: 'p', text: "“You’d be surprised.”" },
+    { t: 'p', text: "He sat up under her, so that she was in his lap with her legs around him. He put his arms around her back, and she put hers around his neck. They moved like that, hardly moving, her breasts against his chest and her breath on his mouth. It went on a long time. It did not build so much as fill. The houses across the lot lost their color. When she came she only tightened her arms and pressed her face into the side of his neck and shook, without a sound, and he held her through it. He came a little after, inside her, with his mouth on her shoulder, and he felt her smile against his throat when he did." },
+    { t: 'p', text: "They stayed like that until the room was dark. In all that time she did not make a joke." },
+    { t: 'card', kind: 'time', text: "8:15 PM" },
+    { t: 'p', text: "The house had come home. There were feet on the stairs, and a hair dryer going somewhere, and a girl in the hall asking in a loud voice who had taken her charger. Piper lay on her side under the blanket and listened to her own house as a person listens to weather. She had not turned on the lamp." },
+    { t: 'p', text: "“I get one thing,” she said." },
+    { t: 'p', text: "He turned his head on the pillow." },
+    { t: 'p', text: "“I thought about this part. I’m not asking you for anything about her. I’m not going to, and that’s not me being big about it. It’s that I wouldn’t believe a promise about her, and then I’d have a promise I didn’t believe, and that’s worse than none. So. Not about her. About me. One thing I get. What do I get?”" },
+    { t: 'choice', id: 's6e08c12_promise', style: 'dialogue', prompt: "*“Not about her. About me. One thing I get. What do I get?”*", options: [
+      { tag: 'Promise', text: "“I won’t lie to you.”",
+        fx: { flag: { s6PiperPromise: 'lie' }, log: "Sun Oct 17. Piper asked for one thing she gets, about her. I told her I won't lie to her." },
+        blocks: [
+          { t: 'p', text: "“I won’t lie to you,” Wes said." },
+          { t: 'p', text: "She was quiet. He heard her turn it over." },
+          { t: 'p', text: "“That’s a big one, Lambda. I’m going to hold you to the letter of it. Not the spirit. I don’t trust spirits. The letter.”" },
+          { t: 'p', text: "“The letter.”" },
+          { t: 'p', text: "There was a dark side yard on Jordan Avenue, not a day old. She had not asked him anything that it was the answer to. Rule one saw to that. He knew how thin the line was between not lying to her and what he had just promised. He lay there on it." }
+        ] },
+      { tag: 'Promise', text: "“I’ll show up. When I say I will.”",
+        fx: { flag: { s6PiperPromise: 'show' }, log: "Sun Oct 17. Piper asked for one thing she gets, about her. I told her I'll show up when I say I will." },
+        blocks: [
+          { t: 'p', text: "“I’ll show up,” Wes said. “When I say I will.”" },
+          { t: 'p', text: "“Huh.” She liked it. He could hear that she did. It was a thing a person could check. “Write down the twenty-third.”" },
+          { t: 'p', text: "“It’s written down.”" },
+          { t: 'p', text: "“Then that’s mine. You show up. I’ll know by nine a.m. Saturday if you’re any good at it.”" },
+          { t: 'p', text: "He had promised her his feet. He could deliver those. There was a dark side yard on Jordan Avenue, not a day old, and no promise about where he stood on a Saturday morning went anywhere near it. He knew that. It was part of why he had picked this one." }
+        ] },
+      { tag: 'Promise', text: "“If anything changes, you hear it from me. First.”",
+        fx: { flag: { s6PiperPromise: 'first' }, log: "Sun Oct 17. Piper asked for one thing she gets, about her. I told her that if anything changes she hears it from me, first." },
+        blocks: [
+          { t: 'p', text: "“If anything changes,” Wes said, “you hear it from me. First.”" },
+          { t: 'p', text: "She laughed, once, in the dark." },
+          { t: 'p', text: "“My own line. I gave you that line at noon and you kept it warm all day and handed it back.” She found his hand under the blanket. “Okay. I’ll take my own line. It was yours before it was mine anyway.”" },
+          { t: 'p', text: "There was a dark side yard on Jordan Avenue, not a day old. Nothing had changed in it. It had been like that since before she asked him anything, and so by the letter of what he had just said he owed her no word of it. He heard how that sounded. He did not say it to himself a second time." }
+        ] }
+    ] },
+    { t: 'p', text: "She took it at its word. She did not ask him to say it again." },
+    { t: 'p', text: "After a while she said, “Can I tell you why second’s okay? I don’t want you lying there thinking I’m being a sport.”" },
+    { t: 'p', text: "“Tell me.”" },
+    { t: 'p', text: "“I’d rather have the real two than a fake one.” She said it to the dark over the bed. “I’ve seen the fake one. Renee had it for a while. My dad told her every May she came first, and he wasn’t lying. He thought she did. And there was a car in the garage the whole time, and the car knew better, and so did I, and I was about nine. Nobody was mean. She had a number one that wasn’t one, for twelve years, and it used her up like a tire.” Her thumb moved on his knuckles. “You told me my number before I asked. At my car, in the cold, when you didn’t have to. So I know what I’ve got. It’s a two, and it’s a real one. I can stand on a real one. I don’t need you to fix it.”" },
+    { t: 'p', text: "He did not tell her that she was not second. She would have let go of his hand." },
+    { t: 'p', text: "“I heard that,” he said. “All of it.” He turned on his side to face her, though he could see only the pale of her hair. “I’m not going to tell you it’s a one.”" },
+    { t: 'p', text: "“I know you’re not.” Her voice had gone down about a third. “That’s why it’s a yes, dummy.”" },
+    { t: 'p', text: "He put his arm over her, and she moved in under it with her back against his chest and her cold feet on his shins. They lay like that and listened to the hair dryer. She was nineteen years old and had more nerve than he did. She had handed him the plain truth about herself as if it were a wrench he had asked for. He held on to her, and hoped he was holding her right." },
+    { t: 'card', kind: 'time', text: "9:40 PM" },
+    { t: 'p', text: "She turned on the lamp at twenty to ten and found his shirt on the floor and threw it at him." },
+    { t: 'p', text: "“Go,” Piper said. “You have a watch thing at ten, and I have a show at seven a.m., and if you stay I’ll do neither.”" },
+    { t: 'p', text: "“I can do the watch thing here.”" },
+    { t: 'p', text: "“You can not. Frank’s a house watch. I’m not having him wound on my sill on a Sunday like he’s visiting.” She got up and put on the station hoodie and the thick socks. She picked the Hamilton up off the sill by the strap and held it out to him, with care, as she would have handed over somebody’s baby. “Twenty. Not twenty-one. See, I listen.”" },
+    { t: 'p', text: "He put it on. He put on the bad shirt. She stood with her back against the door of her room and her head turned, listening to the hall, where two girls were going by with a laundry basket." },
+    { t: 'p', text: "When they had gone she kissed him, there, against the door, up on her toes in her socks, with both hands in the front of his shirt. It was not a short one. He felt her smiling before it was over." },
+    { t: 'p', text: "“Not that way,” she said, when he looked at the doorknob. “One more night on the ladder. It’s still today. Tomorrow you come in the front, and you wipe your feet, and I introduce you to forty girls who are going to act surprised.” She pushed him toward the window. “Two hours, Lambda. Don’t tell anybody. I’m not going to either. I’m going to go downstairs and be extremely normal.”" },
+    { t: 'p', text: "He went out over the sill and down the iron in the dark. He put the chain back and closed the padlock and spun it off four, one, one. When he looked up she was in the window with the lamp behind her. She lifted two fingers off the sill. Then she lifted the whole hand, and waved. She had never done that before." },
+    { t: 'card', kind: 'time', text: "10:00 PM" },
+    { t: 'p', text: "He was on Jordan Avenue, a block and a half from home, when the hour came. He stopped under a streetlight. He turned his wrist to the light and wound the Hamilton, twenty turns, on time." },
+    { t: 'p', text: "He was somebody’s boyfriend. He stood under a streetlight on a Sunday and wound his watch, and he had been happy for nine hours. He had not had to work at it. He did not know what that made him. A day ended at midnight, and he had two hours of it left to keep his mouth shut in. After that there was a house up the street with a porch light." },
+    { t: 'p', text: "He pulled his cuff down over the watch and walked home." }
+  ],
+  next: 'tomorrowland'
+});
