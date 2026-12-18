@@ -1,6 +1,6 @@
 // S6E10 thursday_coffee — "Thursday Coffee" — TIER-1 · KELSEY CUTAWAY #4 (sc 8; Group D; target ~1,200). Modeled on cutaway #3 (S6E02 pass_the_bread).
 // THU Oct 28, 2010, 4:15 - 5:00 PM. The coffee cart inside the Education building (no place fixed in the ledger; the sheet's default). Kelsey POV.
-// Wes absent, never texted, never told. Kelsey never says his name ("he"); Dani calls him "Carmel".
+// Wes absent, never texted, never told. Kelsey never says his name ("he"); Dani does not name him.
 // DECISIONS: KELSEY CUTAWAY #4; THE WRONG RUMOR ON THE ROW. Concern for PIPER, not the feud. Kelsey hurt and precise; never a scold, a fool,
 //   jealous or vindicated. "I didn't say he had a girlfriend. I said I was standing in for one." (her April phrase, used by her).
 // What Kelsey has: Wed dinner, her house said she was right, warmly; post 1 (#ADTRASH, Wed night) on the house computer. Piper by her Facebook
@@ -25,7 +25,7 @@ PART('thursday_coffee', {
     { t: 'p', text: "Kelsey cut the cookie in half with a plastic knife, carefully, the way you cut something when you want to have your hands busy." },
     { t: 'p', text: "“My house had a nice dinner last night,” she said. “Chicken. And at dinner, three different girls came and found me, separately, and told me I was right.” She put one half of the cookie on a napkin and pushed it across. “They meant it nicely. They said it to my face, like a present. One of them hugged me. *You were right, Kels, you were right the whole time.*”" },
     { t: 'p', text: "Dani did not say anything. She took the cookie." },
-    { t: 'p', text: "“And then after dinner somebody had a thing up on the computer in the study. On Facebook. Some Zeta. And it has a hashtag on it,, which on Facebook doesn’t even do anything.” Kelsey turned her cup a quarter turn on the table. “The word calls my house trash. I live there. It’s my house they mean. I’m not answering it, and I’m not thanking anybody either.”" },
+    { t: 'p', text: "“And then after dinner somebody had a thing up on the computer in the study. On Facebook. Some Zeta. And it has a hashtag on it, which on Facebook doesn’t even do anything.” Kelsey turned her cup a quarter turn on the table. “The word calls my house trash. I live there. It’s my house they mean. I’m not answering it, and I’m not thanking anybody either.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“I thank *doors*, Dani.”" },
     { t: 'p', text: "“I know you do. I’ve seen it.” Dani drank some coffee. “So what’s bugging you. The trash or the right.”" },
@@ -33,7 +33,11 @@ PART('thursday_coffee', {
     { t: 'p', text: "“The right,” she said. “I was right in April about one thing. One. And they’re using a different thing to say so. A wrong thing. Some girl in Collins and a coffee. I don’t even know what the coffee is.” She heard her own voice go up and brought it down. “I don’t want to be right like that. I didn’t say he had a girlfriend. I said I was standing in for one.”" },
     { t: 'p', text: "“But that’s not why I called you,” Kelsey said." },
     { t: 'p', text: "“I figured.”" },
-    { t: 'p', text: "“He has a girlfriend. An actual one. The Sig Theta who does the radio show. It was on Facebook a week ago Monday, it went around my whole house in about an hour, I heard about it on the stairs.” She looked down at the hot chocolate. “And now the whole row is fighting about whether he cheated on Caroline Whitlock, one side going *yes, see,* and one side going *no, never, how dare you,* and not one person on either side has said that girl’s name. Not one. She’s not even in it.” She looked up. “Her name’s Piper. I’ll say it.”" },
+    { t: 'if', cond: "f.s6PushBack === 'comment'", then: [
+      { t: 'p', text: "“He has a girlfriend. An actual one. The Sig Theta who does the radio show. It was on Facebook a week ago Monday, it went around my whole house in about an hour, I heard about it on the stairs.” She looked down at the hot chocolate. “And now the whole row is fighting about whether he cheated on Caroline Whitlock, one side going *yes, see,* and one side going *no, never, how dare you,* and nobody on either side has said that girl’s name. Except him, once, in a comment everybody read right past. She’s not even in it.” She looked up. “Her name’s Piper. I’ll say it.”" }
+    ], else: [
+      { t: 'p', text: "“He has a girlfriend. An actual one. The Sig Theta who does the radio show. It was on Facebook a week ago Monday, it went around my whole house in about an hour, I heard about it on the stairs.” She looked down at the hot chocolate. “And now the whole row is fighting about whether he cheated on Caroline Whitlock, one side going *yes, see,* and one side going *no, never, how dare you,* and not one person on either side has said that girl’s name. Not one. She’s not even in it.” She looked up. “Her name’s Piper. I’ll say it.”" }
+    ] },
     { t: 'p', text: "Dani set her cup down." },
     { t: 'p', text: "“I’ve been that girl,” Kelsey said. “I was her, and I didn’t know it. I was standing in the middle of the thing everybody else could see, and I was the last one to see it. And then I said it out loud, on those steps right out there, with people stopping on the walk.” Her voice was steady. She had practiced being steady about April and she was good at it now. “Does she know what she’s standing in? That’s all. That’s my whole question.”" },
     { t: 'p', text: "Dani looked at her for a while. It was not the desk look. It was a slower one." },
@@ -48,7 +52,7 @@ PART('thursday_coffee', {
     { t: 'p', text: "She did not say how she knew it, and Kelsey did not ask. It was the kind of thing Dani knew from behind a desk, and Kelsey had long ago stopped asking Dani how she knew things." },
     { t: 'p', text: "“If anybody asks me,” Kelsey said, “I’m in a second-grade room on the west side this semester and we’re doing bats next week. That’s my statement. We have a bat that hangs from the ceiling. Mrs. Dowd made it out of a garbage bag.” She wiped her fingers on the napkin. “I’m not getting back in it, Dani. I’m not. I just didn’t want her to be nobody’s business.”" },
     { t: 'p', text: "Dani considered the bat, and then the rest of it." },
-    { t: 'p', text: "“She’s somebody’s,” she said. “She’s mine, a little. I met her on a porch. She talks fast and she don’t back up. I like her.”" },
+    { t: 'p', text: "“She’s somebody’s,” she said. “She’s mine, a little. I only seen her the once, on a porch, from across a lawn. She didn’t back up. I like her.”" },
     { t: 'p', text: "“Okay.” Kelsey let her shoulders down an inch. “Good. Okay.”" },
     { t: 'p', text: "“You never called me after,” Dani said. “In September. I said call me after, and you said after, and you never did.”" },
     { t: 'p', text: "“I know. I’m sorry. I was doing apples.”" },

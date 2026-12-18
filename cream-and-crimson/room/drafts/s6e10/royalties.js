@@ -22,7 +22,7 @@ PART('royalties', {
     ] },
     { t: 'set', fx: { flag: { s6AdTrash: true } } },
     { t: 'p', text: "Hunter Dawes was a Zeta, a junior, the one who mixed the pink drink in a cooler with a canoe paddle. He was friends on that site with everybody that he had ever handed a cup. He had meant it kindly. He had put their two names side by side in blue, and after them a number sign and seven capitals, like something off Twitter that had wandered into the wrong building." },
-    { t: 'p', text: "Under it was Reid. He had liked it inside of a minute, and then he had laughed at it in writing. Reid thought that it was funny because he thought that it was impossible. That was all there was to it, and it was there in capitals for the whole row to read." },
+    { t: 'p', text: "Under it was Reid. He had liked it inside of a minute, and then he had laughed at it in writing." },
     { t: 'p', text: "Wes sat on the edge of the bed with the laptop open on his knees and looked at his own name with hers next to it. They were not friends on that website. They had never been. A stranger with a canoe paddle had put them in one sentence, and it was the nearest that the two names had ever stood in public." },
     { t: 'choice', id: 's6e10m4_tag', style: 'action', prompt: "Your name is in blue in a Zeta’s post, beside hers. A tag can be removed.", options: [
       { tag: 'Leave it', text: "Leave the tag where it is.",
@@ -44,7 +44,7 @@ PART('royalties', {
         blocks: [
           { t: 'p', text: "He wrote it under the post, below Reid’s capitals. He wrote it with the shift key, as he had written one other thing this month." },
           { t: 'phone', app: 'fb', owner: 'wes', thread: 'Facebook', items: [
-            { from: 'wes', text: "I was single that night, and I was a jerk to somebody, and that part is mine. The Union was a coffee with a friend. My girlfriend is Piper Stroud. Leave her out of it.", time: 'Wed 10:04 PM' }
+            { from: 'wes', text: "I was single that night, and I was a jerk to somebody, and that part is mine. The Union was a coffee with a friend. My girlfriend is Piper Stroud. She has done nothing to anyone.", time: 'Wed 10:04 PM' }
           ] },
           { t: 'p', text: "It sat there under a joke about royalties. Hunter had meant well, and now he had been corrected in front of everyone he knew. Wes was sorry for that, a little. He did not take it down." }
         ] },
@@ -53,7 +53,7 @@ PART('royalties', {
         blocks: [
           { t: 'p', text: "He did not answer under anybody’s joke. He opened the box at the top of his own page, the one that he had typed in perhaps four times in his life, and wrote it there with the shift key, as he had written one other thing this month." },
           { t: 'phone', app: 'fb', owner: 'wes', thread: 'Facebook', items: [
-            { from: 'wes', text: "I was single that night, and I was a jerk to somebody, and that part is mine. The Union was a coffee with a friend. My girlfriend is Piper Stroud. Leave her out of it.", time: 'Wed 10:04 PM' }
+            { from: 'wes', text: "I was single that night, and I was a jerk to somebody, and that part is mine. The Union was a coffee with a friend. My girlfriend is Piper Stroud. She has done nothing to anyone.", time: 'Wed 10:04 PM' }
           ] },
           { t: 'p', text: "There was no number sign on it. It sat at the top of his wall over a photograph of his own two hands on a fender, and it would be in three hundred feeds by midnight." }
         ] },
@@ -64,12 +64,10 @@ PART('royalties', {
           { t: 'p', text: "“I’ll say it to faces,” he said, to a room with nobody in it. A comment could be read in any voice a person liked. He wanted them to have to hear it in his." }
         ] }
     ] },
-    { t: 'p', text: "Every word of it was true, and it did exactly what a lie would have done." },
-    { t: 'p', text: "He knew that as he knew the hour. He was not going to say so to anyone on Jordan Avenue, and his jaw was tight with it for a good while after." },
     { t: 'card', kind: 'time', text: "10:00 PM · WIUX" },
     { t: 'p', text: "The radio had changed hands on the hour. It was her voice now, the race call with the air let out of it, close and level, coming out of a plastic box beside his bed. She did the weather in one line: it had been windy, and now it was less so, and that was the forecast." },
     { t: 'p', text: "“Seventeen listeners tonight,” Piper said. “Hello, new people. Whatever you came for, this is a show about songs.”" },
-    { t: 'p', text: "Then she played one. She did not say another word about anything, for three hours, that was not the name of a band." },
+    { t: 'p', text: "Then she played one. At eleven the man from Ellettsville called in again for his long song, and she told him on the air, kindly, that it was still eleven minutes long and hope was still a format. Past that she said nothing for three hours that was not the name of a band or a song." },
     { t: 'card', kind: 'time', text: "11:40 PM" },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'caroline', text: "CORRECTIONS DESK · incoming call", time: 'Wed 11:40 PM' }
@@ -85,7 +83,7 @@ PART('royalties', {
       { t: 'p', text: "“By Mr. Dawes, in public, with a number sign.”" }
     ] },
     { t: 'if', cond: "f.s6e10Tag === 'remove'", then: [
-      { t: 'p', text: "“You have left the franchise,” she said. “I saw the color change. I shall stay and collect.”" },
+      { t: 'p', text: "“You have left the franchise,” she said. “I was told the color changed. I shall stay and collect.”" },
       { t: 'p', text: "“You’re leaving yours.”" },
       { t: 'p', text: "“I am leaving mine, and I have written nothing, and I do not intend to. To remove it is to answer it. That is my own case only. You had a different one, and you have someone to be careful of.”" }
     ], else: [
@@ -99,7 +97,7 @@ PART('royalties', {
       { t: 'p', text: "She was quiet through all four." }
     ], else: [
       { t: 'if', cond: "f.s6PushBack === 'status'", then: [
-        { t: 'p', text: "“I have read what you wrote,” she said. “It was shown to me. He holds the telephone up a good deal lately. He thought it very decent of you.”" }
+        { t: 'p', text: "“I have read what you wrote,” she said. “It was shown to me. Reid holds the telephone up a good deal lately. He thought it very decent of you.”" }
       ], else: [
         { t: 'p', text: "“I have read what you wrote,” she said. “It is under my name. I could hardly avoid it.”" }
       ] }
@@ -107,7 +105,7 @@ PART('royalties', {
     { t: 'p', text: "“‘A friend,’” Caroline said." },
     { t: 'p', text: "“Yes.”" },
     { t: 'p', text: "“It is accurate.”" },
-    { t: 'p', text: "The line stayed open. He could hear her breathe, and under it, very small, the same song that was playing beside his own bed. She had the show on as well. Neither of them filled the pause. She did not say that the word was a good one, and she did not say that it was not enough of one. She let it stand there as a fact that the two of them had put their names to." },
+    { t: 'p', text: "The line stayed open. He could hear her breathe, and under it, very small, the same song that was playing beside his own bed. She had the show on as well. Neither of them filled the pause." },
     { t: 'p', text: "“Has she seen it?” Caroline said. She did not mean the post." },
     { t: 'p', text: "“She’s been on the air since ten.”" },
     { t: 'p', text: "“Then she will see it at one.” A breath. “I hope that it is what she asked you for.”" },

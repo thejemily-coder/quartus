@@ -50,7 +50,7 @@ PART('gatsby', {
     { t: 'p', text: "“Whitlock.”" },
     { t: 'p', text: "Juice had come up on Wes’s left with his mouth already open. He had his two fingers halfway into the air. Teo, going by with a tray of cups, put an elbow into his ribs, once, without turning his head or slowing down. Juice shut his mouth and looked at his fingers and put them in his pocket." },
     { t: 'p', text: "Then Reid saw the jacket." },
-    { t: 'p', text: "“*The voice,*” he said. He pointed at Piper with his whole arm. “Piper Stroud. I had you on in the *car!* Wednesday. I’m driving back from the Kroger and you’re telling some guy he can’t have his song. I sat in the lot till the break. I had ice cream in the back.” He took her hand in both of his. “Reid. I’m the one who likes your pictures too fast.”" },
+    { t: 'p', text: "“*The voice,*” he said. He pointed at Piper with his whole arm. “Piper Stroud. I had you on in the *car!* Wednesday. I’m driving back from the Kroger and you’re telling some guy from Ellettsville he can’t have his song. I sat in the lot till the break. I had ice cream in the back.” He took her hand in both of his. “Reid. I’m the one who likes your pictures too fast.”" },
     { t: 'p', text: "“Seven minutes,” Piper said. “You’re my record.”" },
     { t: 'p', text: "“I’ll get it down to five. This guy.” He had Wes by the back of the neck now, fondly. “This guy doesn’t tell anybody anything. I found out about you on *Facebook.* I’ve known him over a year. You must be something, because he’s been walking around all week like a guy who won a raffle.”" },
     { t: 'p', text: "“He did,” Piper said easily. “I’m a great prize. I come with a jacket.”" },
@@ -92,10 +92,10 @@ PART('gatsby', {
           { t: 'p', text: "“Don’t tell me how it ends.”" },
           { t: 'p', text: "“I would not dream of it.” She took a sip from the cup he had brought her. Over the rim her eyes rested on Wes for the length of the sip and no longer." }
         ] },
-      { tag: 'Play along', text: "“Old sport. Mrs. Buchanan.”",
-        fx: { flag: { s6DaisyLine: 'host' }, log: "Sat Oct 30. Reid and Caroline came as Gatsby and Daisy. I called them old sport and Mrs. Buchanan." },
+      { tag: 'Play along', text: "“Mr. Gatsby. Mrs. Buchanan.”",
+        fx: { flag: { s6DaisyLine: 'host' }, log: "Sat Oct 30. Reid and Caroline came as Gatsby and Daisy. I called them Mr. Gatsby and Mrs. Buchanan." },
         blocks: [
-          { t: 'p', text: "“Old sport,” Wes said to Reid. Then, to her, “Mrs. Buchanan.”" },
+          { t: 'p', text: "“Mr. Gatsby,” Wes said to Reid. Then, to her, “Mrs. Buchanan.”" },
           { t: 'p', text: "“*See?* He’s read it. Brother K’s read it.” Reid squeezed her shoulder. “Buchanan’s the husband, though. I’m not the husband. I’m the guy with the house.”" },
           { t: 'p', text: "Caroline did not correct either of them. She looked at Wes over the cup Reid had brought her, levelly, for about a second. She had been addressed by her married name and she let it stand. Then she drank." }
         ] },
@@ -108,13 +108,12 @@ PART('gatsby', {
           { t: 'p', text: "“He picked the headband,” Caroline said. She put one hand up and touched it at the temple." }
         ] }
     ] },
-    { t: 'p', text: "Reid had chosen the couple, and he did not know which man he had come as." },
     { t: 'card', kind: 'time', text: "10:00 PM" },
     { t: 'p', text: "The clock in the hall said ten. He did not hear it. He never needed to." },
     { t: 'p', text: "He did it where he was, as he did it anywhere. He had done it on a job site and in a stadium and once in a dentist’s chair. He turned his left wrist up. He needed both hands, and one of them had a red cup in it." },
     { t: 'p', text: "Piper took the cup. She did not say anything and she did not look at him. She was in the middle of telling Owen that his lamp was on backward, and she went on telling him. She just had the cup now. Wes wound the Hamilton twenty turns, with his thumb and finger, and counted them." },
     { t: 'p', text: "“Frank,” Piper said to the watch, when he had finished, and gave him his cup back." },
-    { t: 'p', text: "Across the room Caroline was standing beside Reid with her own cup held in front of her in both hands. She had seen it. She had seen a girl hold his drink, without being asked, while he wound his grandfather’s watch. She put one finger under the beaded band at her temple and straightened it. It had been straight." },
+    { t: 'p', text: "Across the room Caroline was standing beside Reid with her own cup held in front of her in both hands. She put one finger under the beaded band at her temple and straightened it. It had been straight." },
     { t: 'if', cond: "(s['caroline.jealous'] || 0) < 40", then: [ { t: 'set', fx: { stat: { 'caroline.jealous': 1 } } } ] },
     { t: 'p', text: "Reid came by once more before the hour was out, with the boater on the back of his head. He put a hand on Wes’s bare shoulder." },
     { t: 'p', text: "“And ignore the Taus, Brother K,” he said cheerfully. “They’re the Taus.” He did not ask anything. He had heard a joke with his friends’ names in it, and it had not occurred to him that there was anything to ask. He lifted his cup to Piper, and called a sophomore old sport, and went to see about the music." }

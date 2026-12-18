@@ -16,6 +16,7 @@ PART('pit_crew', {
   pov: 'wes',
   heat: 1,
   blocks: [
+    { t: 'card', kind: 'time', text: "Earlier that Thursday · 3:50 PM" },
     { t: 'p', text: "His last class on Thursday let out at ten past two. By half past he was on 37 going north, with the plate on the passenger seat and the seat belt across it. Teo had done the belt himself, through the car window, and had checked it." },
     { t: 'p', text: "He had not told Piper. He had thought about telling her and had seen what it would turn into. It would be a thing he was doing where she could watch. So he had put gas in the car and gone." },
     { t: 'p', text: "It was the white house with the green awnings and the checkered mailbox. Nana Lou was on the porch in the glider, in the green cardigan, with a dish towel over one shoulder. She watched him park. She watched him come up the walk with the plate in both hands, and she did not get up." },
@@ -33,7 +34,7 @@ PART('pit_crew', {
     { t: 'set', fx: { flag: { s6PlateBack: true } } },
     { t: 'card', kind: 'time', text: "Fri Oct 29 · 8:30 PM · Sigma Theta Rho" },
     { t: 'p', text: "She had picked both costumes, and she had not asked him about either." },
-    { t: 'p', text: "Piper was a checkered flag. It was a black-and-white dress, in squares, that she had run up herself on Jo’s machine in two nights, with a hem that was not quite level and that she said was the wind. There was a dowel up the left sleeve to the wrist. When she lifted that arm she was a flag on a stick, and she lifted it at everyone who came through the door." },
+    { t: 'p', text: "Piper was a checkered flag. It was a black-and-white dress, in squares, that she had sewn herself on Jo’s machine in two nights, with a hem that was not quite level and that she said was the wind. There was a dowel up the left sleeve to the wrist. When she lifted that arm she was a flag on a stick, and she lifted it at everyone who came through the door." },
     { t: 'p', text: "Wes was her pit crew. The fire suit was Ricky Voss’s old one. It had come down from the shop on Sunday in the back of her car, under a blanket, and she had not said what it was until Wednesday. It was red, gone pink at the knees. *R. VOSS* was stitched over the pocket in red thread. Ricky was about five foot eight, and the cuffs stopped a hand above Wes’s ankles. The whole suit smelled of brake cleaner." },
     { t: 'choice', id: 's6e10m5_suit', style: 'action', prompt: "The fire suit is five layers thick and it is a warm house. How do you wear it?", options: [
       { tag: 'By the book', text: "Zipped to the neck, with the gloves in the pocket.",
@@ -57,9 +58,9 @@ PART('pit_crew', {
     { t: 'p', text: "“I don’t know where to put that. I’m going to set it down over here and look at it later.” She set nothing down on the newel post, with care." },
     { t: 'if', cond: "(s['piper.closer'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'piper.closer': 1 } } } ] },
     { t: 'p', text: "Then she was light again, and quick, and she had him by the sleeve. “So. The concept. Pit crew doesn’t drive. Pit crew makes it so somebody else finishes. I thought you’d be good at it.”" },
-    { t: 'p', text: "He heard both edges of that. She had meant one of them. She was already waving the dowel at the door." },
-    { t: 'p', text: "The house had got used to him. For two months it had seen him on the fire escape with its own eyes and had been polite enough to pretend otherwise, and then for a week it had made a production of being told. That was done. A senior in a bedsheet toga, who was somebody’s big, saw the suit from across the front room and shouted, “*Pit crew!*” and came over and shook his hand like a man’s. She meant it. Jo was a cat, which she said was the legal minimum. She took one look at the cuffs and said that Ricky Voss had been lied to about his height by someone who loved him." },
-    { t: 'p', text: "In the front room the stereo was playing “What’s My Name?” for the third time in an hour. It had been on the radio four days and every girl in the house already owned it." },
+    { t: 'p', text: "She was already waving the dowel at the door." },
+    { t: 'p', text: "The house had gotten used to him. For two months it had seen him on the fire escape with its own eyes and had been polite enough to pretend otherwise, and then for a week it had made a production of being told. That was done. A senior in a bedsheet toga, who was somebody’s big, saw the suit from across the front room and shouted, “*Pit crew!*” and came over and shook his hand like a man’s. She meant it. Jo was a cat, which she said was the legal minimum. She took one look at the cuffs and said that Ricky Voss had been lied to about his height by someone who loved him." },
+    { t: 'p', text: "In the front room somebody’s radio was playing “What’s My Name?” for the third time in an hour. It had been on the radio four days and every girl in the house already knew every word." },
     { t: 'p', text: "There had been a second post that morning, from a Kappa Rho junior. ***For God’s sake, neither one of them has hurt anybody. Leave them alone. #ADTRASH*** He had read it at breakfast, twice, and Teo had reached over his shoulder and taken the laptop away and set a plate where it had been." },
     { t: 'card', kind: 'time', text: "10:15 PM" },
     { t: 'p', text: "Jo found them at the foot of the stairs. She had her phone held out at arm’s length, screen first." },
@@ -69,7 +70,14 @@ PART('pit_crew', {
     { t: 'p', text: "Piper read it twice. He could tell by her thumb." },
     { t: 'p', text: "“I’m ‘other people,’” she said. Her voice was dry, and it was her real one. “There’s a hashtag out there defending me and it doesn’t know my name.”" },
     { t: 'p', text: "“It doesn’t know Reid’s either.”" },
-    { t: 'p', text: "“Great. We’re a category.” She handed the phone back to Jo. “Capital letters, too. BOTH. OTHER. She’s really out there for us, whoever we are.” She did not look hurt and she did not look amused. She looked like a person checking a scoreboard that had her in the wrong lane. Then she lifted the dowel at a girl dressed as a carton of milk, and it was gone off her face." },
+    { t: 'p', text: "“Great. We’re a category.” She handed the phone back to Jo. “Capital letters, too. BOTH. OTHER. She’s really out there for us, whoever we are.” She did not look hurt and she did not look amused. She looked like a person checking a scoreboard that had her in the wrong lane. Then she lifted the dowel at a girl dressed as a box of crayons, and it was gone off her face." },
+    { t: 'if', cond: "f.s6PushBack === 'comment' || f.s6PushBack === 'status'", then: [
+      { t: 'if', cond: "f.s6PushBack === 'comment'", then: [
+        { t: 'p', text: "“Yours knew it, though.” She did not look at him. “Wednesday. I got off the air at one and read it in the booth, under that thing, twice. My whole name, in a sentence with a period on it.” She lifted the dowel at the door. “That one I’m keeping.”" }
+      ], else: [
+        { t: 'p', text: "“Yours knew it, though.” She did not look at him. “Wednesday. I got off the air at one and read it in the booth, on your own page, twice. My whole name, in a sentence with a period on it.” She lifted the dowel at the door. “That one I’m keeping.”" }
+      ] }
+    ] },
     { t: 'set', fx: { flag: { s6PiperSawPost: true } } },
     { t: 'card', kind: 'time', text: "11:10 PM" },
     { t: 'p', text: "The keg was in the kitchen in a trash can of ice. A Theta Mu Xi was holding the tap for himself. He was big, and loud, and dressed as a referee, in the striped shirt with a whistle on a cord. He had come with three others and he was the one who talked." },
@@ -81,7 +89,7 @@ PART('pit_crew', {
     ], else: [
       { t: 'p', text: "On Wednesday he had typed these sentences where the row could read them. It was different with a face on the other end." }
     ] },
-    { t: 'p', text: "“I will go through it once,” Wes said. It was not loud. “One. On the fifteenth I was single, and I was not good to somebody, and that part is mine and is none of yours. Two. The Union was a coffee with a friend. Three.” He did not point. He turned his head toward the doorway. “That is my girlfriend, in the flag. Her name is Piper Stroud. You have been talking for a week about a girl who is not her. Say it to her, or stop.”" },
+    { t: 'p', text: "“I will go through it once,” Wes said. It was not loud. “One. On the fifteenth I was single, and I was not good to somebody, and that part is mine and is none of yours. Two. The Union was a coffee with a friend. Three.” He did not point. He turned his head toward the doorway. “That is my girlfriend, in the flag. Her name is Piper Stroud. You have been talking for four days about a girl who is not her. Say it to her, or stop.”" },
     { t: 'p', text: "He did not step in. His hands were at his sides, and the left one had opened and closed once, slowly. He left them there." },
     { t: 'p', text: "The referee looked at the flag." },
     { t: 'p', text: "Piper waved, with the dowel. It was a small, civil wave, the kind that brings the field around to the line." },
@@ -101,7 +109,7 @@ PART('pit_crew', {
     { t: 'p', text: "“It’s a fact.”" },
     { t: 'p', text: "“I know it’s a fact. I’m saying you left it in.” She looked at him a moment longer, and bumped her shoulder against his knee. “Okay. That’s all. I’m done being sincere. I get about ninety seconds a night.”" },
     { t: 'if', cond: "(s['piper.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
-    { t: 'p', text: "They went back in. She called a costume contest from the third stair in the booth voice and gave the win to the carton of milk, on appeal. He held her cup for most of it." },
+    { t: 'p', text: "They went back in. She called a costume contest from the third stair in the booth voice and gave the win to the box of crayons, on appeal. He held her cup for most of it." },
     { t: 'p', text: "At twenty to one the front room had thinned to the girls who lived there. Jo had gone to her boyfriend’s at midnight with her ears in her purse. Piper came and stood in front of him." },
     { t: 'if', cond: "f.s6e10Suit === 'tied'", then: [
       { t: 'p', text: "She took hold of the knotted sleeves at his waist, with one hand, and gave them a pull to see what they would do. They did nothing." }

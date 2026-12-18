@@ -19,13 +19,13 @@ PART('eleven_to_one', {
     { t: 'p', text: "Piper had been gone five minutes when the Na’vi arrived." },
     { t: 'p', text: "Isaiah came through the front door blue from the hairline to the collar, with Simone behind him the same blue, a shade more even. She had done his ears. They were good ears, glued on with something from a hardware store, and he held his head very still, like a man carrying a full glass." },
     { t: 'p', text: "“Film ran long,” Isaiah said. He had come straight from watching tape, where walk-ons were not asked their opinion. “I have practice. I’m leaving at one.” He said it with great dignity, as a blue man, and the room believed him." },
-    { t: 'p', text: "He took a cup from Wes and did not drink from it. He looked at Wes for a moment over the rim, the way he had looked at him across a dorm room for two years." },
+    { t: 'p', text: "He took a cup from Wes and did not drink from it. He looked at Wes for a moment over the rim, the way he had looked at him across a dorm room for a year." },
     { t: 'p', text: "“I heard a thing in the weight room,” Isaiah said. “I declined to have heard it.”" },
     { t: 'p', text: "Simone took his elbow. “He declined out loud,” she said. “Twice. To a walk-on from Muncie. He said, *I decline to have heard that, Patrick.* Patrick didn’t know what to do with his hands.”" },
     { t: 'p', text: "“It was a formal declining,” Isaiah said." },
     { t: 'if', cond: "(s['isaiah.bond'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'isaiah.bond': 1 } } } ] },
-    { t: 'p', text: "Dani came in at ten past eleven, dead." },
-    { t: 'p', text: "She wore a pink satin dress torn at the hem, a tiara at a slant, and a sash that said ***MOST LIKELY TO*** and then nothing, because the rest had been cut off with scissors. Behind her were two Briscoe RAs in tuxedo T-shirts and green faces, her court, carrying her purse between them by its handles like a stretcher." },
+    { t: 'p', text: "Dani found him at ten past eleven, still dead, in the bruise-colored satin from the porch." },
+    { t: 'p', text: "Her tiara was at a slant now, and the sash said ***MOST LIKELY TO*** and then nothing, because the rest had been cut off with scissors. Her two Briscoe RAs, in tuxedo T-shirts and green faces, her court, were carrying her purse between them by its handles like a stretcher." },
     { t: 'p', text: "She came straight across the front room to Wes. Reid was in the dining room behind two closed pocket doors, calling a freshman old sport; Dani had checked where he was the way she checked a sign-in sheet." },
     { t: 'if', cond: "f.s6Costume === 'jeans'", then: [
       { t: 'p', text: "She looked him up and down, towel over jeans and all. “You came as a man who got out of the shower halfway.”" }
@@ -44,7 +44,7 @@ PART('eleven_to_one', {
     { t: 'p', text: "“That’s a costume and a half,” Dani said." },
     { t: 'p', text: "Simone did not ask which. Simone looked where Dani had looked, and then at her own blue hands, and said nothing at all, which was its own review." },
     { t: 'p', text: "Dani’s eyes came back to him. They were made up to look dead, and they were not." },
-    { t: 'choice', id: 's6e10m8_dani', style: 'action', prompt: "Dani’s look, across the eight inches between you. She knows who you’re in love with. She has never said the name.", options: [
+    { t: 'choice', id: 's6e10m8_dani', style: 'action', prompt: "Dani’s look, across the eight inches between you. She has never asked who you’re in love with.", options: [
       { tag: 'Meet it', text: "Hold it.",
         fx: { flag: { s6e10Dani: 'meet' }, log: "Sat Oct 30, the party. Dani came as a dead prom queen and said something to Simone. She looked at me after. I held it." },
         blocks: [
@@ -66,12 +66,11 @@ PART('eleven_to_one', {
     { t: 'p', text: "The texts came one after another, as though they had been written in advance and were being released on a schedule." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'hannah', items: [
       { from: 'hannah', text: "also. heard u cheated on a girl ur not dating with a girl u werent dating. efficient.", time: 'Sat 11:31 PM' },
-      { from: 'hannah', text: "i have the timestamps kincaid. friday was friday. u were single till sunday noon.", time: 'Sat 11:32 PM' },
+      { from: 'hannah', text: "i have the timestamps kincaid. friday was friday. u were single till sunday.", time: 'Sat 11:32 PM' },
       { from: 'hannah', text: "ur innocent of the only thing theyre saying.", time: 'Sat 11:33 PM' },
       { from: 'hannah', text: "not of the sure.", time: 'Sat 11:33 PM' }
     ] },
     { t: 'p', text: "Dani had told her the week. He did not have to be told that." },
-    { t: 'p', text: "She had kept her own chart, and her own chart cleared him of the only thing the row was saying. She had not let him off the other thing. She had never once in his life let him off the other thing." },
     { t: 'choice', id: 's6e10m9_hannah', style: 'phone', app: 'sms', thread: 'hannah', time: 'Sat 11:36 PM', prompt: "*not of the sure.* Hannah, in scrubs, across campus, waiting for the reply.", options: [
       { tag: 'Chart', text: "*put it in the chart.*", sms: "put it in the chart.",
         fx: { flag: { s6e10Hannah: 'chart' }, log: "Sat Oct 30. Hannah sent a photo in her scrubs. She'd heard the rumor and had the timestamps. Not innocent of the sure. I told her to put it in the chart." },

@@ -17,7 +17,7 @@ PART('the_vote', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The power on their side of Jordan had been out since Tuesday morning, and the kitchen ran on gas and window. Teo had the back door propped and two burners going. The refrigerator was silent for the first time anyone could remember. It turned out it had been making a sound for years." },
+    { t: 'p', text: "The power on their side of Jordan had been out since Tuesday evening, and the kitchen ran on gas and window. Teo had the back door propped and two burners going. The refrigerator was silent for the first time anyone could remember. It turned out it had been making a sound for years." },
     { t: 'p', text: "Rhett’s laptop was closed on the counter, dead, and the house had no morning paper. So Gabe read it off his phone." },
     { t: 'p', text: "He read it the way he read everything, flat, the weather and the Psalms alike. He read it once. Then he read it again, as though the second reading might be a different document." },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
@@ -30,11 +30,11 @@ PART('the_vote', {
     { t: 'p', text: "Wes had known since a little after five yesterday, when Ruth Ann told him in a library lobby. He had walked straight to a fire escape and said it to Piper, and later, in a basement, by flashlight, to the other one. He had not said it in this kitchen." },
     { t: 'p', text: "“That Friday I was single,” he said, to the eggs. Then he lifted his head and said it to the room. “That Friday I was single. The Union was a coffee. My girlfriend is Piper.”" },
     { t: 'p', text: "Teo turned an egg. Sully reached over and took a piece of Wes’s toast. Gabe locked his phone." },
-    { t: 'p', text: "Nobody asked a follow-up question. There were fourteen men in that kitchen and not one of them said *which coffee* or *are you sure*. They had heard three facts from a brother and filed them under facts, and went back to eating in the gray light. It was the funniest thing Wes had ever seen this house do, and it was the house." },
+    { t: 'p', text: "Nobody asked a follow-up question. There were fourteen men in that kitchen and not one of them said *which coffee* or *are you sure*. They had heard three facts from a brother and filed them under facts, and went back to eating in the gray light. It was the most useful thing Wes had ever seen this house do." },
     { t: 'set', fx: { flag: { s6HouseBacks: true } } },
-    { t: 'p', text: "Naveen had come in the back door on schedule with a Pop-Tart. “Wait,” he said. “Which one is the pearls? Is Nicole the pearls?”" },
+    { t: 'p', text: "Naveen had come in the back door on schedule with a Pop-Tart. “Wait,” he said. “Which one is the pearls? Is the Collins girl the pearls?”" },
     { t: 'p', text: "“Caroline is the pearls,” said Gabe." },
-    { t: 'p', text: "“So Nicole cheated on the pearls.”" },
+    { t: 'p', text: "“So the Collins girl cheated on the pearls.”" },
     { t: 'p', text: "“Nobody cheated on anybody, Naveen,” Drew said, from the doorway." },
     { t: 'p', text: "“So the pearls is the girlfriend.”" },
     { t: 'p', text: "“*Piper* is the girlfriend,” said three people." },

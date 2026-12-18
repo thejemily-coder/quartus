@@ -26,8 +26,8 @@ PART('not_done', {
     { t: 'p', text: "She did not turn her head. Her right hand came out to the side, level, with her cup in it." },
     { t: 'p', text: "He was passing behind her with the bag on his left hip. He took the cup with his free hand. He drank from it, and it was the punch, and it was mostly ice. He put the cup back into her hand. Her fingers closed on it." },
     { t: 'p', text: "“—three o’clock,” Caroline said, “and then everyone went home pleased.”" },
-    { t: 'p', text: "The Zetas laughed. Reid said that was his girl. Wes went on to the cooler and broke the bag against his knee. He had not looked at her and she had not looked at him. It had taken about two seconds. Reid had seen nothing, because nothing had happened that anybody could have pointed to." },
-    { t: 'p', text: "He did not think about it. He never had. He could not have said how many times they had done it since the first one." },
+    { t: 'p', text: "The Zetas laughed. Reid said that was his girl. Wes went on to the cooler and broke the bag against his knee. He had not looked at her and she had not looked at him. It had taken about two seconds." },
+    { t: 'p', text: "He could not have said how many times they had done it since the first one." },
     { t: 'p', text: "He did not see the rest, and nobody told him." },
     { t: 'p', text: "Piper was eight feet away with her elbow on the mantel, beside Sully. She had been watching him carry the ice, because she liked to watch him carry things. She saw the hand come out. She saw him take the cup and drink and give it back. She saw that neither head turned. Her face did not change. She had the look of a person who has been given a lap time and has written it down." },
     { t: 'p', text: "Caroline finished her sentence. A second later her eyes went across the room to the mantel, and found the red jacket, and came back. She answered something Reid had asked. Then she moved the cup from her right hand to her left, and she carried it in the left for the rest of the night." },
@@ -72,11 +72,11 @@ PART('not_done', {
     { t: 'p', text: "“We’re not done.”" },
     { t: 'p', text: "“I didn’t think we were.”" },
     { t: 'p', text: "“Go away now.”" },
-    { t: 'p', text: "He tipped the red cup toward her, an inch, and went. She did not tip anything back. When he looked around from the doorway she was going through the pockets of a black coat for her gloves, and she had already stopped thinking about him, or she was doing a good job of looking as if she had." },
+    { t: 'p', text: "He tipped the red cup toward her, an inch, and went. She did not tip anything back. When he looked around from the doorway she was going through the pockets of a black coat for her gloves, and he could not tell whether she had stopped thinking about him or was only good at looking as if she had." },
     { t: 'if', cond: "(s['kasia.guard'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'kasia.guard': 1 } } } ] },
     { t: 'p', text: "It was the first conversation he had had in that house all week in which nobody defended him. He had liked it better than the others." },
     { t: 'card', kind: 'time', text: "10:50 PM · the porch" },
-    { t: 'p', text: "Piper came out onto the porch ahead of him with her keys in her hand. It had got cold. The wind had dropped on Thursday and left the cold behind it." },
+    { t: 'p', text: "Piper came out onto the porch ahead of him with her keys in her hand. It had gotten cold. The wind had dropped on Thursday and left the cold behind it." },
     { t: 'if', cond: "f.s6Costume === 'jeans'", then: [
       { t: 'p', text: "He stood on the boards in his jeans and a bath towel and no shirt, and felt the whole of October on his back." }
     ], else: [

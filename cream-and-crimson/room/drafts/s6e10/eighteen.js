@@ -47,7 +47,7 @@ PART('eighteen', {
     { t: 'p', text: "He had dealt with the condom and come back. The lamp was still on. The checkered dress hung over the chair by one shoulder, like a flag at half. She lay on her back with her head on his arm and her hands folded on her stomach, looking at the ceiling. He knew that position. She was listening to a playback." },
     { t: 'p', text: "“I’m better in the booth than out of it,” Piper said. “I’ve always known that. It’s not a sad thing, it’s just a measurement. I’m a nine in there. Out here I’m a girl who talks too much at a party.” The radiator ticked under the window. “Everything I ever wanted had a microphone on it. The truck. The show. Even my dad. I wanted him on the headset. He’s good on a headset. He says four words and they’re all for you.”" },
     { t: 'p', text: "He did not say anything. She had not left a space for it yet." },
-    { t: 'p', text: "“I tried to call that. Just now. You heard me try. And there wasn’t anything to say into it, because it wasn’t *for* anybody. It was just happening to me.” She said the next part to the ceiling, plainly, like a time of day. “You’re the first thing I’ve wanted that I can’t call.”" },
+    { t: 'p', text: "“I tried to call that. Just now. You heard me try. And there wasn’t anything to say into it, because it wasn’t *for* anybody. It was just happening to me.” She said the next part to the ceiling, plainly, like a time of day. “I narrate everything. You’re the first thing I’ve wanted that I can’t call. I can’t narrate it.”" },
     { t: 'p', text: "The song downstairs ended, and nobody put on another." },
     { t: 'p', text: "She did not turn her head to see what he did with it. She had said it and left it there. He lay with her hair across the inside of his arm and knew that she was owed a true thing back. It had to be one of his own." },
     { t: 'choice', id: 's6e10c7_eighteen', style: 'dialogue', prompt: "*“You’re the first thing I’ve wanted that I can’t call.”* What do you give her back?", options: [
@@ -65,7 +65,7 @@ PART('eighteen', {
         blocks: [
           { t: 'p', text: "“Your grandmother handed me a plate she expected back,” Wes said." },
           { t: 'p', text: "“And you took it back. With a pudding. We covered it.”" },
-          { t: 'p', text: "“I took it back yesterday. It scared me more than your dad did.” He kept his eyes on the same piece of ceiling she had. “Your dad looked at my hands. I’ve got hands. She handed me her mother’s plate and said it comes back, like there wasn’t a question. Nobody’s handed me anything they expected back in a while. People hand me things they’ve already written off. They’re nice about it.” He heard her breathing, even. “I had it on my desk for four days. I didn’t like how much I wanted to be the guy she thought she’d handed it to. That’s why I didn’t tell you I was going. I didn’t want to do it in front of anybody. I wanted to find out if I’d just do it.”" },
+          { t: 'p', text: "“I took it back Thursday. It scared me more than your dad did.” He kept his eyes on the same piece of ceiling she had. “Your dad looked at my hands. I’ve got hands. She handed me her mother’s plate and said it comes back, like there wasn’t a question. Nobody’s handed me anything they expected back in a while. People hand me things they’ve already written off. They’re nice about it.” He heard her breathing, even. “I had it on my desk for four days. I didn’t like how much I wanted to be the guy she thought she’d handed it to. That’s why I didn’t tell you I was going. I didn’t want to do it in front of anybody. I wanted to find out if I’d just do it.”" },
           { t: 'p', text: "“And you did.”" },
           { t: 'p', text: "“On a Thursday.”" }
         ] },
@@ -88,7 +88,7 @@ PART('eighteen', {
     { t: 'p', text: "Then she turned onto her side and put her cold feet on his shin, because she was who she was. “That’s in the book now.”" },
     { t: 'if', cond: "(s['piper.closer'] || 0) < 20", then: [ { t: 'set', fx: { stat: { 'piper.closer': 1 } } } ] },
     { t: 'p', text: "She reached over him and turned off the lamp. She told him that Milo had the weather tonight and was probably taking it personally. She said she had a promo that finally breathed in the right place, and that it would run all day before her overnight. She began a sentence about the dowel. It was going to be about where a dowel ought to go in a sleeve, and she did not finish it." },
-    { t: 'p', text: "She was asleep on his arm by two, and this was real, and that was exactly what was wrong with it." },
+    { t: 'p', text: "She was asleep on his arm by two." },
     { t: 'p', text: "He did not move the arm. The streetlight was back on in the alley and it came in around the edge of the blind. On the sill the Hamilton lay face up where she had put it, running. The fire suit hung on the back of the door with another man’s name on it. He did not sleep for a while. Under the window the radiator knocked twice and came on." }
   ],
   next: 'sanity'

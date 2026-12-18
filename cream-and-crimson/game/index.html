@@ -1334,7 +1334,10 @@ async function doPhone(b, sc, tok){
   if(state.phone.seen[key] != null) start = state.phone.seen[key];
   else {
     start = th.items.length;
-    th.items.push(...(b.items||[]).map(it => ({ from: it.from || b.thread, text: interp(it.text), time: it.time || clockOf(sceneT) || '', kind: it.kind || null })));
+    const add = (b.items||[]).map(it => ({ from: it.from || b.thread, text: interp(it.text), time: it.time || clockOf(sceneT) || '', kind: it.kind || null }));
+    const lastIt = th.items[th.items.length-1];
+    if(add.length && lastIt && add[0].from === lastIt.from && add[0].text === lastIt.text) add.shift(); // a phone choice already sent this line
+    th.items.push(...add);
     state.phone.seen[key] = start;
     if(b.quiet) state.phone.unread += (b.items||[]).length;
   }
@@ -1345,7 +1348,7 @@ async function doPhone(b, sc, tok){
   const device = deviceFor(owner, b);
   closePhone(true);
   openPhone(device, owner);
-  const n = (b.items||[]).length;
+  const n = Math.max(0, Math.min((b.items||[]).length, th.items.length - start));
   const msgs = chatScreen(th, clockOf(th.items[start+n-1]?.time) || clockOf(sceneT));
   fillThread(msgs, th, start);
   msgs.dataset.lt = th.items[start-1]?.time || '';

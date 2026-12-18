@@ -103,8 +103,8 @@ PART('a_horse', {
         ] }
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
-    { t: 'p', text: "He went up at nine to change his shirt. The desk was the way he had left it: the Sheaffer, the lamp, a library book, and beside the Sheaffer a clean place in the dust the size and shape of a heavy glass plate, where for three days there had been one. It was in Speedway now, on Sixteenth Street, with a woman who would have washed it by hand and put it away in a cupboard where it lived." },
-    { t: 'p', text: "He had driven it up there himself on Thursday, with a pudding on it, and not told anybody first. It had been the first errand he had ever run for Piper’s family. He looked at the clean place longer than a person looks at dust." },
+    { t: 'p', text: "He went up at nine to change his shirt. The desk was the way he had left it: the Sheaffer, the lamp, a library book, and beside the Sheaffer a clean place in the dust the size and shape of a heavy glass plate, where, until Thursday, there had been one. It was in Speedway now, on Sixteenth Street, with a woman who would have washed it by hand and put it away in a cupboard where it lived." },
+    { t: 'p', text: "He had driven it up there himself on Thursday, with a pudding on it, and not told her first. He looked at the clean place longer than a person looks at dust." },
     { t: 'card', kind: 'time', text: "10:00 PM · the TV room" },
     { t: 'p', text: "At ten he wound the Hamilton on the floor of the TV room with his back against the couch, twenty turns, while Rhett’s television showed an empty road." },
     { t: 'p', text: "The house had come down for it. There were men on the couch and men on the floor and men in the doorway, Sully in the good chair with his knee up on a cooler, Juice cross-legged on the rug, Gabe with a bowl of the bad candy from the front steps, Lincoln at the back with a notebook he did not open. Owen sat by the door, in case. Rhett had turned off every light in the room himself, one switch at a time, and announced each one." },
@@ -125,13 +125,13 @@ PART('a_horse', {
           { t: 'p', text: "The room turned around, every head, and looked at him. Sully put a hand on his knee. “That was the knee,” he said. “The knee did that.” Nobody believed the knee." }
         ] }
     ] },
-    { t: 'p', text: "Juice had twisted around on the rug. He looked up at Wes in the dark, at the man the chapter had voted the Old Spice Guy of record not twenty-four hours ago, and said, with real betrayal, “You were *ON* a horse.”" },
+    { t: 'p', text: "Juice had twisted around on the rug. He looked up at Wes in the dark, at the man who had been the chapter’s Old Spice Guy of record only last night, and said, with real betrayal, “You were *ON* a horse.”" },
     { t: 'if', cond: "f.s6Costume === 'horse'", then: [
       { t: 'p', text: "“It was a broom,” Wes said. “It was Teo’s broom.”" },
       { t: 'p', text: "“It *counted,* Kincaid.”" }
     ] },
     { t: 'p', text: "At the commercial Sully got up, with his knee, and went to the kitchen. When he came back he did not say anything, and he did not slide his phone over. He had written it on the board by the kitchen door, under yesterday’s, in the same marker: ***261.*** Wes saw it through the doorway. He lifted his chin at it. Sully lifted his back." },
-    { t: 'p', text: "At two minutes past eleven the show was still going and the horse was still in it. Wes got up off the floor. His jacket was over the arm of the couch, the arm by the window, where he had dropped it that afternoon and where it had stayed, because nobody had sat on that arm all day." },
+    { t: 'p', text: "At two minutes past eleven the show was still going and the horse was still in it. Wes got up off the floor. He took his jacket off the arm of the couch." },
     { t: 'p', text: "He picked it up. Nobody asked where he was going. He went out the front door, past the bowl with three pieces left in it, and down Jordan toward Seventh, to meet a person coming out of a newsroom." }
   ],
   next: 'not_you'

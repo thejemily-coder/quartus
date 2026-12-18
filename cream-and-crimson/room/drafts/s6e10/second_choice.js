@@ -35,7 +35,7 @@ PART('second_choice', {
     { t: 'p', text: "“It’s her,” Piper said. “The one from my car, on the first. I’m not asking you. I’ve got a rule about not asking, and I can count. I counted a porch and a Thursday and a coffee, and last night I counted a cup. I’m just telling you I’m done pretending I haven’t added it up. You don’t have to do anything with your face.”" },
     { t: 'p', text: "He did nothing with his face. She had not asked, and so there was nothing to answer. He did not tell her she was wrong, because she was not, and he had told her he would not lie." },
     { t: 'p', text: "“She’s fine, by the way,” Piper said. “I’m not mad at her. She’s very good at it. She said three sentences to me last night and they were better than anything my house has said to me since August.” She put the coffee down on the step between her feet. “So here’s the rest, and then I’m going to hand out candy. Be friends. Be weirdly close friends. I’m not going to police you. Just remember you were open to more than sex with me, and part of it is this kind of stuff. Someone else, in front of me, is a different thing.”" },
-    { t: 'p', text: "He had heard it, all of it, in the order she had said it. She had been saying *second* about herself since the seventeenth, and cheerfully. She had said it in a booth voice so that nobody else would get to say it first. This was the first time she had said that it could be done to her badly. She had not raised her voice to say it." },
+    { t: 'p', text: "He had heard it, all of it, in the order she had said it." },
     { t: 'choice', id: 's6e10c12_second', style: 'dialogue', prompt: "She has said what she saw, and what she is asking for. She has not asked you a single question.", options: [
       { tag: 'Apologize', text: "“I’m sorry. You shouldn’t have had to stand there for it.”",
         fx: { flag: { s6SecondChoice: 'sorry' }, log: "Sun Oct 31, the front steps. Piper told me plainly what she saw Saturday and what she won't be reminded of. I told her I was sorry she had to stand there for it." },
@@ -50,15 +50,15 @@ PART('second_choice', {
         blocks: [
           { t: 'p', text: "“You’re right,” Wes said. “And I heard the part about what I was open to.”" },
           { t: 'p', text: "She turned her head and looked at him properly for the first time since she had sat down. She was checking whether he had only repeated it." },
-          { t: 'p', text: "“Okay,” Piper said. “You did hear it. Most guys hear the first half and start defending the friend.” She picked the coffee back up. “You asked me twice. On a fire escape. I’m not the one who made this a thing with a front door. I just want it to act like one.”" },
+          { t: 'p', text: "“Okay,” Piper said. “You did hear it. Most guys hear the first half and start defending the friend.” She picked the coffee back up. “You asked me twice, Lambda. I’m not the one who made this a thing with a front door. I just want it to act like one.”" },
           { t: 'p', text: "“It should.”" }
         ] },
-      { tag: 'Ask', text: "“Tell me what you saw. I want it exactly.”",
-        fx: { flag: { s6SecondChoice: 'what' }, log: "Sun Oct 31, the front steps. Piper told me plainly what she saw Saturday and what she won't be reminded of. I asked her to tell me exactly what she saw." },
+      { tag: 'Ask', text: "“What do you want me to do with it?”",
+        fx: { flag: { s6SecondChoice: 'what' }, log: "Sun Oct 31, the front steps. Piper told me plainly what she saw Saturday and what she won't be reminded of. I asked her what she wanted me to do with it. She said: nothing, hear it." },
         blocks: [
-          { t: 'p', text: "“Tell me what you saw,” Wes said. “I want it exactly.”" },
-          { t: 'p', text: "She did not ask why. She gave it to him as she would have given a caution to a booth." },
-          { t: 'p', text: "“Ten-twelve. I looked at your hall clock after. I’m at the mantel with Sullivan, eight feet off, maybe nine. She’s got her back to the room. You come along behind her with the bag on your left hip. Her right hand comes out, about here.” She held her own hand out level, from the step, without looking at it. “Cup in it. You take it with your right. You drink. You put it back in her hand and her fingers close. She finishes her sentence. Two seconds. You never broke stride, and she never turned her head.” She took her hand back. “I’ve seen pit stops with more eye contact.”" },
+          { t: 'p', text: "“What do you want me to do with it?” Wes said." },
+          { t: 'p', text: "“Nothing,” Piper said. “Hear it. That’s the whole ask.”" },
+          { t: 'p', text: "She held her own hand out level, from the step, without looking at it. “Ten-twelve. Eight feet. Two seconds.” She took her hand back. “I’ve seen pit stops with more eye contact.”" },
           { t: 'p', text: "“I didn’t know I did it.”" },
           { t: 'p', text: "“I know you didn’t,” Piper said. “That’s the part. If you’d known, it’d be a different conversation. I heard the rest land too, so you don’t have to say it.”" }
         ] }
@@ -66,19 +66,17 @@ PART('second_choice', {
     { t: 'set', fx: { flag: { s6MidStep: true } } },
     { t: 'p', text: "She was sitting on his front steps, a step below him, being fair to him." },
     { t: 'p', text: "Fourteen hours ago he had been on his knees on a rug in the library. The library was the second window on the floor above her head. If she had tipped her head back against the rail post she could have counted to it. She thought the worst of it was a cup. She had built the whole thing correctly out of a porch and a Thursday and a coffee, and she had stopped one floor short, because she believed what he had told her at her car. She thought *can’t be with* meant not at all." },
-    { t: 'p', text: "He had promised not to lie to her. He had not lied to her. He had not said one false sentence to her since the day he promised, and he could have gone back through every one of them and checked. He understood now, with nothing in the way, what that promise was worth. It was worth exactly as much as what he left out of it. She had said she would hold him to the letter. He had kept the letter, and she was sitting on his steps thanking him for it." },
+    { t: 'p', text: "He had promised not to lie to her. He had not lied to her. He had not said one false sentence to her since the day he promised, and he could have gone back through every one of them and checked. She had said she would hold him to the letter. He had kept the letter, and she was sitting on his steps thanking him for it." },
     { t: 'p', text: "He did not tell her." },
     { t: 'p', text: "The sentence was there. It was a short one. He looked at it, and he knew what it would cost him. He knew that was not the same as what it would cost her, and that he was choosing by the first number. He sat on the step with the bowl against his knee and kept his mouth shut, and nothing about the afternoon made that any better than it was." },
+    { t: 'card', kind: 'time', text: "3:15 PM" },
     { t: 'p', text: "A small ghost had come up onto the bottom step, with a pillowcase. Piper had her elbows on her knees and was asking it what it was supposed to be." },
     { t: 'p', text: "“A *ghost,*” the ghost said." },
     { t: 'p', text: "“I can see the sheet. I mean whose. You’ve got to be somebody’s ghost. That’s the whole job.” She put three pieces in the pillowcase, one at a time. “Think about it. Come back next year with a name.”" },
-    { t: 'card', kind: 'time', text: "3:15 PM" },
     { t: 'p', text: "She stayed the hour. She had not said she would. She moved up onto his step and put the bowl between them, and they worked it together. He handed, and she talked." },
     { t: 'p', text: "She scored the costumes out loud as they came up the walk, as her grandmother would have, without lowering her voice. A firefighter was a six, and the six was for the boots. A princess was a four. “It’s a store one, she didn’t build anything.” Then the princess said thank you without being told, and went to a five on the spot. A box painted like a washing machine, with legs, was a nine. Piper stood up for it. A very small lion fell asleep on a father’s shoulder halfway up the walk and was given a number anyway, and candy for later." },
     { t: 'p', text: "“You do one,” she said, and pointed with her chin. A robot was coming, in a good deal of foil." },
-    { t: 'p', text: "“Seven,” Wes said." },
-    { t: 'p', text: "“You can’t give a seven. It’s taken. You’re sitting on it.”" },
-    { t: 'p', text: "“Eight, then.”" },
+    { t: 'p', text: "“Eight,” Wes said." },
     { t: 'p', text: "“For *foil?* You’re soft.” She gave the robot its three pieces. “They’re going to walk all over you, Lambda. In a classroom. Thirty of them. I want to stand in the back and watch.”" },
     { t: 'p', text: "Sully came out at half past three and sat on the rail, and disputed two of her scores, and lost both. Teo came out to check the level in the bowl. He looked at the two of them on the step, and went back in, and came out with a second bag." },
     { t: 'p', text: "It was easy. It was as easy as it had been on a roof in May. He noticed that, and he noticed what it was sitting on top of, and he handed a Kit Kat to a cat." },
@@ -86,8 +84,8 @@ PART('second_choice', {
     { t: 'p', text: "“For Jo. She’ll say she doesn’t want it.” She looked down at him. The sun was behind her, and he could not see much of her face. “You’re still a seven, Lambda. The room’s just got furniture in it now.”" },
     { t: 'p', text: "“Okay.”" },
     { t: 'p', text: "“Yeah. I heard that.”" },
-    { t: 'p', text: "She did not kiss him. She had kissed him on these steps under a light the night before, in front of a window, and today she did not. She put her hand on the back of his neck instead and squeezed it once, hard, as a person does to a dog or a brother or somebody she intends to keep. Then she went down the walk with her hands in the hoodie pocket. Both of those were information, and he sat there with both." },
-    { t: 'p', text: "Above him the library window had the sun on it. A pirate was coming up the walk. He picked up the bowl." }
+    { t: 'p', text: "She did not kiss him. She had kissed him on these steps under a light the night before, in front of a window, and today she did not. She put her hand on the back of his neck instead and squeezed it once, hard, as a person does to a dog or a brother or somebody she intends to keep. Then she went down the walk with her hands in the hoodie pocket." },
+    { t: 'p', text: "Above him the library window had the sun on it. He picked up the bowl." }
   ],
   next: 'a_horse'
 });
