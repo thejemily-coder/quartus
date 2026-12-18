@@ -725,3 +725,12 @@ Each partner is 18 or older (Piper 20, Caroline 19). No new woman; the variety r
 - §16 THREAD MAINTENANCE: "Tack (text)" becomes "Tack (call)".
 
 **Net word count:** unchanged overall (≈ 30.6k target). Groups: A +0 (Saab +300, it_passed −150, union_cup −150); C +300 (sunday_calls +450, two_fifty −150); B −150 (stats_guy); D −150 (a_leaf).
+
+**REV-8 (user, S6E09-B8: WES TEXTS NICOLE).** In `union_cup`, after beat 5, once he has left the Union and is alone on the walk out, Wes texts Nicole, verbatim, lowercase being his phone habit only where the user's text has none:
+***Hey, I owe you an apology and a conversation if you're ever interested in either.***
+Keep the user's capitalization and punctuation exactly. This is his answer to Caroline's "one honest sentence", but nobody says so. One line of narration at most, and Caroline is not told on the page. In beat 4, strike "(Whether he ever does is NOT E9's: he does not text Nicole this week. DORMANT: 'he never calls'.)" and "He says he knows." can stay.
+- **Cutaway (beat 6) is revised.** The text has arrived; she has it on the couch. "He has a girlfriend. Pearls. It's fine. I knew." stays, along with Jen's lines and "Nobody kisses your forehead who's coming back." Cut "She turns her phone face down, and it is the last time she looks at it for him." Replace it with this: she reads the text again, shows it to Jen or does not, and does NOT answer it tonight. No reply on the page in E9. An apology does not change her conclusion about the pearls: she still knows no names.
+- **NEVER** gains: a reply from Nicole in E9; the text quoted to Caroline, Piper or the house; Wes explaining the text in narration beyond one line.
+- **§10:** Wes "leaving" adds that he has texted Nicole and has had no reply. Nicole "leaving" adds the text.
+- **§17 item 5:** replace "Wes has not texted Nicole, and Caroline has told him what it would cost to" with "Wes texted Nicole an apology and an offer to talk (Fri Oct 22); she has not answered; whether and when she does is the room's to plan (ask the user)."
+- **Flag:** `s6NicoleText` (new; check collisions). Word budget: about +80, inside union_cup's 950.
