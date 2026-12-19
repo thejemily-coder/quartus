@@ -1715,6 +1715,18 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "He kept going, because the rest of it was the evidence. “There’s a history. After Kelsey she left a Post-it on my door that said *DOCK. 7:10. BRING NOTHING.* She was out there with two coffees. Mine had eight Splendas in it, and her roommate’s almond milk, and cinnamon on the lid. On purpose. It was the worst thing I’ve ever put in my mouth, and I spat it off the dock.”"
+    },
+    {
+     "t": "p",
+     "text": "“Eight,” Caroline said, faintly."
+    },
+    {
+     "t": "p",
+     "text": "“Eight. Then she told me that if there was a third go-round, she was dumping the coffee onto me.” He looked at the jeans on the radiator. “That was April. You told me once that she keeps a very good book.”"
+    },
+    {
+     "t": "p",
      "text": "There was a short silence on the line, in which he could hear her arrive at the end of the sentence and find herself standing in it."
     },
     {
