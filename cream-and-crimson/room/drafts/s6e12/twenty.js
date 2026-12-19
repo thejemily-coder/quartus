@@ -77,7 +77,7 @@ PART('twenty', {
       { tag: 'Truth', text: "“She’s seventeen and she’s decided things about me. None of it’s about you.”",
         fx: { flag: { s6NoraVerdict: 'decided' }, log: "Fri Nov 5, night 20. Piper asked if Nora liked her. I told her Nora has decided things about me, and none of it is about her." },
         blocks: [
-          { t: 'p', text: "“She’s seventeen and she’s decided things about me,” Wes said. “None of it’s about you.”" },
+          { t: 'p', text: "“She’s seventeen and she’s decided things about me,” Wes said. “She’s still deciding the rest.”" },
           { t: 'p', text: "“What’s she decided?”" },
           { t: 'p', text: "“That she knows how my life goes better than I do.”" },
           { t: 'p', text: "“Does she?”" },
@@ -86,7 +86,7 @@ PART('twenty', {
         ] }
     ] },
     { t: 'if', cond: "f.s6NoraLine === 'laugh'", then: [
-      { t: 'p', text: "He had laughed too, that afternoon, about ten minutes after she left the table, at a thing his sister said, and he had been sorry one second later." }
+      { t: 'p', text: "He had laughed, that afternoon, about ten minutes after she left the table, at a thing his sister said, and he had been sorry one second later." }
     ], else: [
       { t: 'if', cond: "f.s6NoraLine === 'look'", then: [
         { t: 'p', text: "Ten minutes after she left that table his sister had said a thing, and he had not answered it. He had looked at somebody else." }
@@ -183,7 +183,7 @@ PART('twenty', {
         ] }
     ] },
     { t: 'p', text: "She turned off the lamp. She talked a while longer, into his shoulder, about a hat she was being made to wear tomorrow and what she thought of it. Then the words got farther apart. Then her hand opened on his chest." },
-    { t: 'p', text: "He lay under it. It had been the best one, and he knew why. Nothing in it had been about anybody else. He had not been anywhere but in this room. And he had noticed that, which meant there was a part of him that kept track. He liked this girl this much. He liked her day, and her worst tape, and the way she had asked about his sister and let the answer be short. And tomorrow night he was going to walk into his own house hoping somebody else was standing in it. He knew that as a plain fact, like the time. He did not have an excuse for it and he did not make one up. On the sill the streetlight had found the red can, and the watch beside it, going around." },
+    { t: 'p', text: "He lay under it. It had been the best one, and he knew why. Nothing in it had been about anybody else. He had not been anywhere but in this room. He liked this girl this much. He liked her day, and her worst tape, and the way she had let a short answer be enough. And tomorrow night he was going to walk into his own house hoping somebody else was standing in it. He did not have an excuse for it and he did not make one up. On the sill the streetlight had found the red can, and the watch beside it, going around." },
     { t: 'card', kind: 'time', text: "Sat Nov 6 · 1:05 AM" },
     { t: 'p', text: "He was still there. She stirred, and found him still there, and was pleased about it without waking all the way." },
     { t: 'p', text: "“Tailgate’s going to be a zoo,” Piper said, mostly into the pillow. “Be boring.”" },

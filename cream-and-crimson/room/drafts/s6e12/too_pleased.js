@@ -73,7 +73,7 @@ PART('too_pleased', {
     { t: 'p', text: "Gabe had his phone out. He did not look up from it. He spoke in the flat voice that he used to read the row’s posts aloud." },
     { t: 'p', text: "“‘Kincaid, Whitlock, seen being friendly.’” He scrolled with his thumb. “That’s not on here. I’m just practicing.”" },
     { t: 'p', text: "It was Owen who asked. He had come in late, and he asked it innocently. “Where’s Halloran tonight?”" },
-    { t: 'p', text: "“Indianapolis,” Wes said. He had the cup at his mouth, and it came out of him as easily as the laugh had. “He left me in charge of his friend.”" },
+    { t: 'p', text: "“Indianapolis,” Wes said. He had the cup at his mouth, and it came out of him as easily as breathing. “He left me in charge of his friend.”" },
     { t: 'p', text: "The kitchen roared. Juice had to sit down on the floor. Caroline laughed with her whole head back and her throat bare, and it was the loudest she had been all night." },
     { t: 'p', text: "Teo did not laugh." },
     { t: 'p', text: "He looked across the stove at Wes. He did not raise his voice, and under the noise nobody else heard him." },
@@ -95,11 +95,11 @@ PART('too_pleased', {
             { from: 'wes', text: "put me down for jo.", time: 'Sat 10:06 PM' }
           ] }
         ] },
-      { tag: 'Plain', text: "*nine is a full field. call it clean.*", sms: "nine is a full field. call it clean.",
-        fx: { flag: { s6e12TextOne: 'nine' }, log: "Sat Nov 6, 10:05 PM. Piper texted from her house's race. I told her to call it clean." },
+      { tag: 'Plain', text: "*nine is a full field. don’t let jo cheat.*", sms: "nine is a full field. don’t let jo cheat.",
+        fx: { flag: { s6e12TextOne: 'nine' }, log: "Sat Nov 6, 10:05 PM. Piper texted from her house's race. I told her not to let Jo cheat." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Doug', items: [
-            { from: 'wes', text: "nine is a full field. call it clean.", time: 'Sat 10:06 PM' }
+            { from: 'wes', text: "nine is a full field. don’t let jo cheat.", time: 'Sat 10:06 PM' }
           ] }
         ] }
     ] },
@@ -214,10 +214,10 @@ PART('too_pleased', {
         ] }
     ] },
     { t: 'p', text: "He was not frustrated. He looked for it, to be thorough, and it was not there. No part of him wanted to argue her an inch past where she had put the line." },
-    { t: 'p', text: "What there was instead took him a moment to name. She wanted a first time. She had plainly thought about one, often enough to know what she wanted in it and what she did not. She wanted to remember it. She wanted him to. She had said *our,* drunk, on his bed, as easily as she would have said *Tuesday.* And she was grinning at him as if she had just told the best joke of her life and it had turned out to be true." },
+    { t: 'p', text: "What there was instead took him a moment to name. She had said *our,* drunk, on his bed, as easily as she would have said *Tuesday.* And she was grinning at him as if she had just told the best joke of her life and it had turned out to be true." },
     { t: 'p', text: "“What is inside the line?” he said, when he could." },
     { t: 'p', text: "“A great deal. I have been generous to myself.” She sat back up. “My jeans stay on. Yours may go as far as is useful.”" },
-    { t: 'p', text: "She kept the line, and so did he, and that was its own kind of heat. She went down him slowly. She kissed his throat, and the middle of his chest, and then she got as far as his ribs and stopped there. She put her mouth on his side, low, where the ribs ended, and she stayed. She sucked at the place hard, with her eyes shut, humming a little, and meanwhile both of her hands were dragging his jeans down over his hips. He lifted to help her. She let go of his side with a small wet sound and went on down." },
+    { t: 'p', text: "She kept the line, and so did he. She went down him slowly. She kissed his throat, and the middle of his chest, and then she got as far as his ribs and stopped there. She put her mouth on his side, low, where the ribs ended, and she stayed. She sucked at the place hard, with her eyes shut, humming a little, and meanwhile both of her hands were dragging his jeans down over his hips. He lifted to help her. She let go of his side with a small wet sound and went on down." },
     { t: 'p', text: "Her mouth was as hot as he remembered. At the lake she had been quick and exact. This was slow. She took her time over the head of him with her tongue, and then took him in, and came up, and looked at what she was doing with open interest. She was drunk, and she did it like a person signing her name." },
     { t: 'p', text: "She looked up at him once. She had him in her mouth, and her hair was in her eyes, and she looked up the length of his body to be sure that he was watching." },
     { t: 'p', text: "He was watching." },

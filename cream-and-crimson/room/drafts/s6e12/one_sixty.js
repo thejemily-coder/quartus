@@ -3,7 +3,7 @@
 // DECISIONS S6E12-11 (he CALLS instead of texting; he was careless too; he chose to date Piper; he is done dating other people; "I thought I could do
 //   it without hurting people. I clearly can't." VERBATIM on every option), -11a (he means DATING; nothing here defines it or promises more),
 //   -11b / -B7 (a long silence; she neither argues it nor praises it; "I had not let myself want that."; then "Wear a collar tomorrow.").
-// Caroline EXTERIOR ONLY (a voice on a telephone), NO CONTRACTIONS. No "I love you"; no "Not yet."; no promise from her; she does not say "good"
+// Caroline EXTERIOR ONLY (a voice on a telephone), NO CONTRACTIONS. No "I love you"; no "Not yet."; no promise from her; she does not say "good" ("Good night" is fine)
 //   or anything that endorses or condemns the cover. One word from the Classic is not used anywhere on this call. No reply to Hannah. No second
 //   call; no text after.
 // Hannah's two texts are the bible's, EXACT. c14 s6e12c14_call (list | plain | slow) -> s6CallBlame.
@@ -69,20 +69,19 @@ PART('one_sixty', {
     { t: 'p', text: "“I thought I could do it without hurting people,” Wes said. “I clearly can’t.”" },
     { t: 'p', text: "The line was silent." },
     { t: 'p', text: "“I liked her. You know I did. I liked her and I did it anyway, and this morning she walked out of here carrying something for me that she never signed up to carry. She’s going to carry it right, too. That’s the part I can’t get around.”" },
-    { t: 'p', text: "“I said something to Reid an hour ago that was true and wasn’t. I was good at it.” He pressed the back of his head against the bed frame. “I don’t want to be good at it.”" },
+    { t: 'p', text: "“I said something to Reid forty minutes ago that was true and wasn’t. I was good at it.” He pressed the back of his head against the bed frame. “I don’t want to be good at it.”" },
     { t: 'set', fx: { flag: { s6DoneDating: true, s6BlameTaken: true } } },
     { t: 'if', cond: "(s['wes.cover'] || 0) > -10", then: [ { t: 'set', fx: { stat: { 'wes.cover': -1 } } } ] },
     { t: 'if', cond: "(s['wes.belief'] || 0) < 10", then: [ { t: 'set', fx: { stat: { 'wes.belief': 1 } } } ] },
     { t: 'p', text: "That was all he had. He stopped talking." },
     { t: 'p', text: "She did not say anything." },
-    { t: 'p', text: "He waited for the correction. She always had one. She would tell him that a text was not a contract, or that he was being dramatic at an hour when she had not the patience for it. Or she would tell him that the word in the text had been hers and that she would thank him not to take it from her. He had answers ready for all three." },
+    { t: 'p', text: "He waited for the correction. She always had one. He had answers ready." },
     { t: 'p', text: "None of them came. The silence went on. He heard the radiator under his window knock twice and settle. He heard a car go down Jordan with its windows up and the bass on. He heard nothing from her at all, not a chair, not the BlackBerry shifting against her ear. It went on for so long that he took the phone away from his ear and looked at it, to see whether he had lost her. He had not. The screen said ***CORRECTIONS DESK*** and under that ***4:12***, and then ***4:13***. He put it back against his ear. She was breathing. It was not even now." },
     { t: 'p', text: "When she spoke he did not at first know the voice. It was hers. But the Desk had gone out of it. It was lower than she let it go, and slower, and there was no edge on it anywhere. He had heard it only a few times in fourteen months, and never on a telephone." },
     { t: 'p', text: "“I had not let myself want that,” Caroline said." },
     { t: 'set', fx: { flag: { s6NotLetMyselfWant: true } } },
     { t: 'p', text: "He shut his eyes." },
-    { t: 'p', text: "She had not told him whose doing it was. She had not told him that he was right, or kind, or that it was about time. She had not said one word about what he had decided. She had told him what it had found when it got to her, and she had said it with nothing in front of it." },
-    { t: 'p', text: "He did not ask her what *that* covered. He knew what he had said to her, word for word, and he knew its size. So did she. She had not asked him to make it larger, and she had not held it up to the light. She had only told him that she had been keeping herself from wanting it. For how long, he could not guess." },
+    { t: 'p', text: "She had not said he was right, or kind, or that it was about time. She had said the one thing with nothing in front of it. He did not ask her what *that* covered." },
     { t: 'p', text: "There was silence again. Then she spoke more quietly still." },
     { t: 'p', text: "“Do not say it a second time tonight. I should like to have heard it once and keep it.”" },
     { t: 'p', text: "“Okay,” he said." },

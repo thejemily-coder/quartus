@@ -1,6 +1,6 @@
 // S6E12 darkroom — "The Sink" (Group C). sc 2, target ~2,100.
 // FRI Nov 5, 2010, 9:15 AM-12:10 PM. The admissions office (no street address); the tour; the Fine Arts Building (no named faculty).
-// The info session (Brooke is one clause, June); Ivy walks backward; "Awake My Soul" from a window (narration only; no lyric);
+// The info session (Brooke is one clause, June); Ivy walks forward (not S5E03's gag); "Awake My Soul" from a window (narration only; no lyric);
 //   the first frame (a bike, a crimson scarf); THREAD Wells/Lincoln (session eleven Tuesday; the dissent); the darkroom: Marguerite looks at
 //   the camera first; Nora's question (keeping it or phasing it); Marguerite answers as to a photographer. c1 at the door.
 // On hall: "two years" is NOT explained. Equipment on the page: a long sink, enlargers, red light, a drying rack. Wes explains nothing.
@@ -17,7 +17,7 @@ PART('darkroom', {
     { t: 'p', text: "She sat forward, though. In June she had let a guide named Brooke do all the talking, and he had not been able to tell what she thought of any of it. Today she had her elbows on her knees and her chin up, like someone at a game who has money on it." },
     { t: 'p', text: "A father two rows up asked about parking for freshmen. A mother asked about the meal plan. Nora asked nothing. When the lights came up, she leaned over to Wes and said, “The third slide was wrong. She said ‘less’ and it was ‘fewer,’” and stood up, and that was her review." },
     { t: 'card', kind: 'time', text: "10:05 AM · the tour" },
-    { t: 'p', text: "The guide was a junior named Ivy, who walked backward the whole way and was good at it. She never once looked behind her. She steered eleven people around a bike rack, a puddle and a boy carrying a bass drum, by feel, still talking, and Wes wanted to ask her how, and knew Nora would kill him." },
+    { t: 'p', text: "The guide was a junior named Ivy, who walked forward, which after Brooke he found nearly disorienting. She steered eleven people around a bike rack, a puddle and a boy carrying a bass drum by announcing each of them one step early, still talking, and Wes wanted to ask her how, and knew Nora would kill him." },
     { t: 'p', text: "On the path by the Showalter Fountain, Ivy stopped and turned her clipboard around. “Okay, quick show of hands. Who’s got a brother or sister here already?”" },
     { t: 'choice', id: 's6e12m2_tour', style: 'action', prompt: "Ivy wants a show of hands. Your sister is standing next to you. It’s her visit.", options: [
       { tag: 'Her call', text: "Keep your hands in your pockets. Let Nora decide.",
@@ -41,7 +41,7 @@ PART('darkroom', {
         ] }
     ] },
     { t: 'p', text: "Somewhere along the route a dorm window was open on a high floor, in the cold, and Mumford & Sons was coming out of it, “Awake My Soul,” a banjo and a lot of men, loud enough to cross a quad. Ivy talked over it without noticing. Nora noticed. She looked up at the window, and then she looked down and to the left and stopped walking." },
-    { t: 'p', text: "There was a bicycle locked to a railing by the steps, an old blue Schwinn with a basket, and somebody had tied a crimson scarf to the seat. It hung down to the spokes. It moved a little in the wind." },
+    { t: 'p', text: "There was a bicycle locked to a railing by the steps, an old blue Schwinn with a basket, and somebody had tied a crimson scarf to the seat. It hung down to the spokes. It hung there, perfectly still." },
     { t: 'p', text: "Nora lifted the Pentax, bent her knees an inch, and took it. One frame. She wound on with her thumb." },
     { t: 'p', text: "It was the first frame of the day. It was not the gates, or the clock, or the fountain. Wes knew better than to ask her why it was that one. He was pleased in a way he did not want to show her, so he looked at the bike instead." },
     { t: 'p', text: "They passed Wells Library on the way north, the long concrete cliff of it. Wes pointed up at the floor with the group rooms." },
@@ -64,7 +64,7 @@ PART('darkroom', {
     { t: 'p', text: "“I’m a senior. In high school. I’m visiting.” Nora took a breath. She did not ask whether freshmen could use the room. “Are you keeping it? The wet darkroom. Or are you phasing it.”" },
     { t: 'p', text: "The woman did not answer right away." },
     { t: 'p', text: "“I read that some places are,” Nora said. “Going all digital. Selling the enlargers. I’m not going to pick a school and have it taken apart under me sophomore year.”" },
-    { t: 'p', text: "The woman put the tongs down on a shelf by the door. She wiped her hands on the apron, slowly, both sides. It was a small thing. It was the thing a person does when she stops doing what she is doing." },
+    { t: 'p', text: "The woman put the tongs down on a shelf by the door. She wiped her hands on the apron, slowly, both sides." },
     { t: 'p', text: "“I’m Marguerite,” she said. “I run the open lab. I’m in the MFA, second year.” She leaned her shoulder on the doorframe and folded her arms, and answered the question as though a colleague had asked it." },
     { t: 'p', text: "“Here’s the honest version. Every couple of years somebody in an office looks at the chemistry budget and the ventilation and the square feet and asks what it’s for. And the answer has to be names. A full sign-up sheet. People down here on a Saturday. The faculty who still print fight for it, and they win, so far, because the sheet is full. That’s the fight. It’s bodies.”" },
     { t: 'p', text: "Nora nodded once." },
@@ -102,7 +102,7 @@ PART('darkroom', {
         fx: { flag: { s6Darkroom: 'ask' }, log: "Fri Nov 5, the Fine Arts Building. The TA took Nora into the darkroom. I asked her if she wanted me in there or out in the hall." },
         blocks: [
           { t: 'p', text: "“Nor,” he said. She turned in the doorway. “You want me in there or out here?”" },
-          { t: 'p', text: "She thought about it. That was the gift; she thought about it, instead of saying whatever would cost her least." },
+          { t: 'p', text: "She thought about it." },
           { t: 'p', text: "“Out there,” she said." },
           { t: 'p', text: "The door started to close. A second later it stopped, with her hand on it. “Not far.”" },
           { t: 'p', text: "“I’ll be on the floor.”" },
@@ -116,7 +116,7 @@ PART('darkroom', {
     { t: 'p', text: "“What’s the difference?”" },
     { t: 'p', text: "Nora looked at him as if he had asked what the difference was between a lake and a picture of a lake. “Everything. *God.*”" },
     { t: 'p', text: "She put the flyer inside her jacket, on the left, flat, and zipped the pocket over it." },
-    { t: 'p', text: "Outside, it was still bright and the wind had come up. She shot four more frames between the Fine Arts Building and the street, fast, without discussing any of them, and he walked half a step behind her and let her." },
+    { t: 'p', text: "Outside, it was still bright. She shot four more frames between the Fine Arts Building and the street, fast, without discussing any of them, and he walked half a step behind her and let her." },
     { t: 'p', text: "At noon by the Hamilton she stopped on the sidewalk and put the lens cap on." },
     { t: 'p', text: "“I’m hungry,” she said. “Is your girlfriend going to be weird?”" },
     { t: 'p', text: "“No.”" },

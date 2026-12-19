@@ -63,8 +63,7 @@ PART('union_door', {
         fx: { flag: { s6NoraLine: 'laugh' }, log: "Fri Nov 5, the Union. Nora said she wasn't going to bother learning Piper's name. I laughed before I could stop, and was sorry for it." },
         blocks: [
           { t: 'p', text: "He laughed. It came out of him before he had any say in it, one short breath through the nose and then the rest, and he heard it land on the table between the fries and the cup." },
-          { t: 'p', text: "He was sorry one second later. Piper had sat in this booth for an hour and bought three kinds of fries for a stranger. The laugh was at her expense, and she had not been here to stop it." },
-          { t: 'p', text: "Caroline had not sat down. For exactly as long as he laughed she looked at the table. She did not look at him or at Nora. She studied a ring of water that a cup had left, and when he had stopped she looked up again, and the pink was still in her face." },
+                { t: 'p', text: "Caroline had not sat down. For exactly as long as he laughed she looked at the table. She did not look at him or at Nora. She studied a ring of water that a cup had left, and when he had stopped she looked up again, and the pink was still in her face." },
           { t: 'p', text: "“That’s not funny,” Wes said, to his sister, too late." },
           { t: 'p', text: "“You laughed,” Nora said." }
         ] },
@@ -72,7 +71,7 @@ PART('union_door', {
         fx: { flag: { s6NoraLine: 'look' }, log: "Fri Nov 5, the Union. Nora said she wasn't going to bother learning Piper's name. I said nothing, and looked at Caroline." },
         blocks: [
           { t: 'p', text: "He did not say anything. He looked at Caroline." },
-          { t: 'p', text: "He had not decided to. It was where his eyes went when a true thing had been said in a room, and they had been going there for fourteen months." },
+          { t: 'p', text: "He had not decided to." },
           { t: 'p', text: "She had not sat down. She stood at the end of the booth with her own cup and the proofs, and she met the look. She held it for about a second. It was the look she had in a parked car with the lights off, and she was wearing it at a quarter to two in the Union, in front of his sister." },
           { t: 'p', text: "Then she looked away first, at the cup with the name on it. She did not often look away first." },
           { t: 'p', text: "“Wow,” Nora said quietly, to nobody. She drank some hot chocolate." }

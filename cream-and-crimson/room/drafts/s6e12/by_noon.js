@@ -12,10 +12,10 @@ PART('by_noon', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "Football Saturday had started without anybody’s permission. Two blocks north somebody already had a speaker on a porch rail, and a truck went by with four boys in the bed, singing. The sky was gray and low, and the wind came down Jordan in pieces." },
+    { t: 'p', text: "Football Saturday had started without anybody’s permission. Two blocks north somebody already had a speaker on a porch rail, and a truck went by with four boys in the bed, singing. It was cold on Jordan, and the street was already loud." },
     { t: 'p', text: "Caroline brought her to the curb at a quarter past nine, fed. Item eleven: breakfast was not optional. Nora had the typed list folded in quarters in the chest pocket of the army jacket, and she touched the pocket once on the way down the walk, the way their father touched his keys." },
-    { t: 'p', text: "“I shot the back stairs,” she reported. “And the cook. And a radiator. And one of her hands.” A nod at Caroline. “She doesn’t know which.”" },
-    { t: 'p', text: "“I do not,” Caroline said." },
+    { t: 'p', text: "“I shot the back stairs,” she reported. “And the cook. And a radiator. And her hands.” A nod at Caroline. “Squaring a list.”" },
+    { t: 'p', text: "“I was there,” Caroline said." },
     { t: 'p', text: "Nora crouched on the curb to retie a boot, the left one, which did not need it." },
     { t: 'p', text: "Caroline looked down at the top of her head, and then at Wes. She spoke quietly, plainly, one line, as she would have read a correction into the record." },
     { t: 'p', text: "“She told me there is something. She did not tell me what. I did not ask.”" },
@@ -51,7 +51,7 @@ PART('by_noon', {
       { t: 'p', text: "She still did not say the name. He heard her not say it. He let it go; there would be other weekends to ask." }
     ] },
     { t: 'p', text: "He asked her, then, because somebody had to, and their mother was sixty miles away. He did not use the careful voice. “So?”" },
-    { t: 'p', text: "Nora looked past him at the campus, at the limestone going gray under the gray sky. She shrugged with one shoulder." },
+    { t: 'p', text: "Nora looked past him at the campus, at the limestone going gray in the cold light. She shrugged with one shoulder." },
     { t: 'p', text: "“It’s fine,” she said. “It’s a school.”" },
     { t: 'choice', id: 's6e12c6_sendoff', style: 'dialogue', prompt: "“It’s fine. It’s a school.” Your sister, in the door of your mother’s van.", options: [
       { tag: 'Hers', text: "“ok.”",
@@ -78,20 +78,21 @@ PART('by_noon', {
     { t: 'p', text: "He stood in the empty space until the van turned onto Tenth and was gone. Then he took out the phone." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
       { from: 'wes', text: "on the road. 9:45. she parked it straight.", time: 'Sat 9:46 AM' },
-      { from: 'mom', text: "Noon was the deadline. Who are you.", time: 'Sat 9:47 AM' }
+      { from: 'mom', text: "Noon was the deadline. Who are you.", time: 'Sat 9:47 AM' },
+      { from: 'mom', text: "230. —T.", time: 'Sat 9:48 AM' }
     ] },
     { t: 'if', cond: "f.s6SendOff === 'sink'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
         { from: 'nora', text: "that's MY ok.", time: 'Sat 9:53 AM' }
       ] },
-      { t: 'p', text: "From the first red light. He had not said ok. She had decided to have the last word anyway, on the record." }
+      { t: 'p', text: "From the first red light. *It’s a school* had been the ok, then, and she wanted it on the record as hers." }
     ] },
     { t: 'if', cond: "f.s6SendOff === 'come'", then: [
       { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
         { from: 'nora', text: "that's MY ok.", time: 'Sat 9:53 AM' },
         { from: 'nora', text: "also maybe.", time: 'Sat 9:53 AM' }
       ] },
-      { t: 'p', text: "From the first red light. He read the second one four times standing in the lot, and did not answer it, so that it would stay the last thing in the thread." }
+      { t: 'p', text: "From the first red light. *It’s a school* had been the ok, then, and she wanted it on the record as hers. He read the second one four times standing in the lot, and did not answer it, so that it would stay the last thing in the thread." }
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
     { t: 'set', fx: { flag: { s6NoraHome: true } } },

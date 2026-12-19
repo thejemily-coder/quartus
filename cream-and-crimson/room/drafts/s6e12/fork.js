@@ -13,7 +13,7 @@ PART('fork', {
   blocks: [
     { t: 'p', text: "Sunday dinner at Kappa Rho sat thirty-two at three tables. Mrs. Pemberton said the grace, as she had said it for twenty-seven years, and thirty-two napkins went into laps." },
     { t: 'p', text: "Meghan Doyle was two seats down from the head of the middle table. She had her phone under the cloth. She looked up from it, pleased, and spoke to the table in general." },
-    { t: 'p', text: "“Piper Stroud just told the whole row nobody did anything wrong. In her own words. So that’s that.”" },
+    { t: 'p', text: "“Piper Stroud told the whole row this afternoon nobody did anything wrong. In her own words. So that’s that.”" },
     { t: 'p', text: "Caroline Whitlock set down her fork." },
     { t: 'p', text: "She laid it on the plate with the tines down, and squared it with one finger against the edge of the roast. Three sentences were said at the table after that. One was about the Taus and one was about Panhel and one was about the potatoes. None of them was hers. She did not pick up the fork during any of them." },
     { t: 'set', fx: { flag: { s6Fork: true } } },

@@ -88,7 +88,7 @@ PART('floor', {
     ] },
     { t: 'p', text: "The number was not an answer to anything. It was the number. Teddy sent it the way Sully said his." },
     { t: 'card', kind: 'location', text: "Kappa Rho · the front walk · 5:00 PM" },
-    { t: 'p', text: "Caroline was on the steps, as stated. She was standing on the second one from the top in the camel coat with her hands in its pockets, and the porch light was not on yet because it was not yet dark, and she looked at her watch once as they came up the walk, so that they would see her do it." },
+    { t: 'p', text: "Caroline was on the steps, as promised. She was standing on the second one from the top in the camel coat with her hands in its pockets, and the porch light was not on yet because it was not yet dark, and she looked at her watch once as they came up the walk, so that they would see her do it." },
     { t: 'p', text: "Kasia Kowalczyk stood in the open doorway behind her, with a black portfolio under one arm and the septum ring in. She looked at Wes the way she had looked at him since October, which was the way you look at weather you have already planned around. Then she looked at Nora’s cameras." },
     { t: 'p', text: "Her face changed. It was the first professional interest Wes had ever seen her take in anything belonging to a Kincaid. She looked at the Pentax on its wrist strap and the Nikon in the open bag, and then at the girl, and said to Nora, not to him:" },
     { t: 'p', text: "“Medium format next. Tell your brother it’s expensive.”" },
@@ -109,7 +109,7 @@ PART('floor', {
         ] }
     ] },
     { t: 'p', text: "“Go away,” Nora said. “I’m fine.”" },
-    { t: 'p', text: "Caroline spoke over her head, to Wes, one line, level, as if reading back a correction. “Nine o’clock. I have it in writing.”" },
+    { t: 'p', text: "Caroline spoke over her head, to Wes, one line, level. “Nine o’clock. I have it in writing.”" },
     { t: 'p', text: "He knew whose writing. He nodded. He went." },
     { t: 'p', text: "From the sidewalk, a house and a half down, he looked back once. The two of them were standing on the second step. Nora had unwound the Pentax strap from her own wrist, and she was showing Caroline Whitlock how to wind it twice around hers, slowly, the way you would show someone a knot, and Caroline was holding very still to be shown." }
   ],

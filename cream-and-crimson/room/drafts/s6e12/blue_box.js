@@ -44,7 +44,7 @@ PART('blue_box', {
     ] },
     { t: 'p', text: "She lifted her right wrist an inch, with the Pentax hanging off it, and then the bag an inch. She was reading his text back to him, item by item, as their mother read back a permission slip." },
     { t: 'p', text: "“You said bring two,” she said. She patted the side pocket of the bag, which was square with little boxes. “You said film.”" },
-    { t: 'p', text: "He had said film. What he had not said was that the film was his end of it. There were three rolls of Tri-X in the top drawer of his desk on Jordan in the bag from the store. She would get them tomorrow. She would pretend they were not a present, and he would let her." },
+    { t: 'p', text: "He had said film. What he had not said was that the film was his end of it. There were three rolls of Tri-X in the inside pocket of his jacket, in the paper bag from the store. She would get them tomorrow. She would pretend they were not a present, and he would let her." },
     { t: 'p', text: "“Good,” he said. “Admissions is this way.”" },
     { t: 'p', text: "She locked the van with the key and then checked the handle, twice, which was also their mother. They walked up the block together in the cold, with the sun low and white on the limestone." },
     { t: 'p', text: "Nora carried the Pentax at her hip the whole way and did not lift it once. She did not shoot the trees, or a boy on a skateboard with a tuba case, who was asking for it." },

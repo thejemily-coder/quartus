@@ -1,5 +1,5 @@
 // S6E12 perception — "Perception" (sc 18; Group D; target ~900). DECISIONS S6E12-8; REID ON THE PIPER BREAKUP STORY (verbatim); REID'S RADAR: THE PR LINE IS A SEED.
-// Sun Nov 7, 2010, 9:15 – 9:38 PM. Lambda Nu, third floor front; Reid by phone from his car on State Road 37 (NOT an interstate), south of Martinsville, northbound
+// Sun Nov 7, 2010, 9:15 – 9:38 PM. Lambda Nu, third floor front; Reid by phone from his car on State Road 37 (NOT an interstate), south of Martinsville, southbound
 //   home from the Zeta alumni dinner in Indianapolis. He had the feed read to him at a gas station. Amused and fond, in that order.
 // VERBATIM: Reid "You wanted something more serious than she did, Brother K? *You?*" / Wes forces a grin (for the player; Reid cannot see it) /
 //   Wes "I needed some different PR for once, Halloran. You're the one that taught me perception matters." Callback: Reid, S4E04 (Sun Mar 28, 2010, across
@@ -35,7 +35,7 @@ PART('perception', {
     { t: 'p', text: "“You do. You do, man.” He was still laughing a little, coming down off it. Then, lightly, as lightly as anything he had said all night: “Seriously, though. You. Serious. I’m going to need to see that with my own eyes before I buy it.”" },
     { t: 'p', text: "There was a half second on the line where nobody said anything. Only the road. Wes stood still in the middle of his room and let it go by him, the way a man on a narrow shoulder stands still and lets a truck go by, and does not breathe until it has." },
     { t: 'if', cond: "(s['reid.radar'] || 0) < 15", then: [ { t: 'set', fx: { stat: { 'reid.radar': 1 } } } ] },
-    { t: 'p', text: "“Week ago you were on a horse in a towel,” Reid said, and the half second was gone. “Now you’re Mr. Commitment. I can’t keep up. Next hamburger’s on me. You’re in mourning.”" },
+    { t: 'p', text: "“Now you’re Mr. Commitment,” Reid said, and the half second was gone. “I can’t keep up. Next hamburger’s on me. You’re in mourning.”" },
     { t: 'choice', id: 's6e12m13_burger', style: 'dialogue', prompt: "*Next hamburger’s on me. You’re in mourning.* The road, the turn signal, a man who has never once doubted you.", options: [
       { tag: 'Plain', text: "“Deal.”",
         fx: { flag: { s6e12Burger: 'deal' }, log: "Sun Nov 7. Reid called from the road. He said the next hamburger was on him, since I'm in mourning. I said deal." },
@@ -56,7 +56,7 @@ PART('perception', {
     { t: 'p', text: "“Okay. I’m losing you, there’s a hill. Love you, Brother K. Go to bed.”" },
     { t: 'p', text: "The line went dead. The screen said nine thirty-eight." },
     { t: 'p', text: "He sat on the bed with the phone in his hand and the grin still on his face, where he had forgotten it, and he took it off." },
-    { t: 'p', text: "Every word he had said to Reid was true, and the whole of it was a lie, and he had done it grinning, to the best friend he had on that street, not ten hours after a woman he had never told a single lie to walked out of this room with his secret in her pocket and no intention of ever spending it. He had thought he could date somebody and have it cost nobody, and he had been wrong about that every day for three weeks, and tonight it had cost Reid a laugh he did not know he was paying for. He looked at the thread with one line in it, *That was careless of me.*, and he knew he was not going to answer it there." }
+    { t: 'p', text: "Every word he had said to Reid was true, and the whole of it was a lie, and he had done it grinning, to the best friend he had on that street, not ten hours after a woman he had never told a single lie to walked out of this room with his secret in her pocket and no intention of ever spending it. He looked at the thread with one line in it, *That was careless of me.*, and he knew he was not going to answer it there." }
   ],
   next: 'one_sixty'
 });

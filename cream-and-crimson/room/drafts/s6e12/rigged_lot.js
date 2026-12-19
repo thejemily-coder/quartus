@@ -1,5 +1,5 @@
 // S6E12 rigged_lot — "Switzerland" (sc 9; Group D; target ~2,400). DECISIONS S6E12-9 (THE COMEDY STANDOFF); GREEK ROW TENSION LINGERS; WES AND 'HO'.
-// Sat Nov 6, 2010, 10:00 AM to the walk-up. NO KICKOFF CLOCK, NO NETWORK. The tailgate fields north of Memorial Stadium. Weather by adjective only (gray; a wind).
+// Sat Nov 6, 2010, 10:00 AM to the walk-up. NO KICKOFF CLOCK, NO NETWORK. The tailgate lots. Weather: cold only (sky and wind unverified).
 // The Greek Life office "randomized" the lots (Thursday's one-line notice; described, not quoted beyond the word). Side one (Zeta's legal tent, Kappa Rho's,
 //   Lambda's grill between) is DIRECTLY BESIDE side two (A-D-Tau's tent, Theta Mu Xi and Alpha Nu Psi under it). Eight feet of grass: Switzerland.
 // Posts VERBATIM per §17A: Gabe reads W6-1..W6-3 at the lot; W6-6 and W6-4 as they happen; W6-5 appears only on Gabe's screen (overlay). W6-7 (6:20 PM)
@@ -19,23 +19,24 @@
 // NEVER: Wes on side two's grass; an edge to Brett, Lexi or Derek; Derek speaking to him; the word from Monday; Kelsey present or located; Piper; Nora.
 PART('rigged_lot', {
   title: "Switzerland",
-  location: "The tailgate fields north of Memorial Stadium",
+  location: "The tailgate lots · Memorial Stadium",
   time: 'Sat Nov 6, 2010 · 10:00 AM',
   pov: 'wes',
   heat: 0,
   blocks: [
     { t: 'p', text: "On Thursday the Greek Life office had sent every chapter president one line about the Iowa tailgate. The spaces had been assigned, it said, and the assignment had been *randomized.* Nobody had thought about the word until Saturday morning, when the houses came up the lots with their tents and their coolers and found out what it had done." },
     { t: 'p', text: "Zeta Chi’s tent was white and enormous; the house was suspended through the fall, but the alumni had paid for a tent. Kappa Rho’s stood against it. Lambda Nu’s grill had been wedged in at the end by Teo, who would wedge a grill into a church. And eight feet to the east of all three, across one strip of grass, stood the tent of Alpha Delta Tau, with Theta Mu Xi and Alpha Nu Psi under it." },
-    { t: 'p', text: "Wes had come from the visitor lot, where his sister was already on her way north. It was gray, with a wind across the lots, and the strip of grass lay between the two camps like the aisle between two families at a wedding." },
+    { t: 'p', text: "Wes had come from the visitor lot, where his sister was already on her way north. It was a cold morning, and the strip of grass lay between the two camps like the aisle between two families at a wedding." },
     { t: 'p', text: "“Nobody steps on the grass,” Rhett announced to his own people, in the scarf. “The grass is Switzerland.”" },
     { t: 'p', text: "Gabe was on a cooler with his phone. He had been reading the morning to the grill since half past nine, once each, in the voice he used for it, which was the voice of a man reading a gas meter." },
     { t: 'p', text: "“Brett Kiefer. Last night, nine-forty.” ***Tailgate tomorrow. Bring your own referee, ours got an email. #RiggedRow***" },
-    { t: 'p', text: "“Meghan Doyle. Nine-twelve this morning.” ***To whoever \"randomized\" the lots: very funny. #ADTRASH***" },
-    { t: 'p', text: "“Ashlyn Pace. Nine thirty-one.” Gabe paused. Then he read it exactly as flat as the others. ***we're next to them. we didn't pick it. apparently nobody picks anything on this row. #RiggedRow***" },
+    { t: 'p', text: "“Meghan Doyle. Nine-twelve this morning.” ***To whoever “randomized” the lots: very funny. #ADTRASH***" },
+    { t: 'p', text: "“Ashlyn Pace. Nine thirty-one.” Gabe paused. Then he read it exactly as flat as the others. ***we’re next to them. we didn’t pick it. apparently nobody picks anything on this row. #RiggedRow***" },
     { t: 'p', text: "Reid arrived at a quarter past ten in a Zeta alumni quarter-zip, stopped at the edge of his tent, and looked at the arrangement like a man led blindfolded into his own birthday party." },
     { t: 'p', text: "“They put us *next* to them,” Reid said. “Next to them. Eight feet. Who do I thank. Is there a person? I want to send a basket.” He kissed Caroline, who was under the Kappa Rho canvas with a cider, and came straight on to the Lambda grill and put an arm around Wes’s neck. “Brother K. I owe this man a hamburger, and I’m paying it in brats.”" },
     { t: 'p', text: "“Brats don’t count,” Wes said." },
-    { t: 'p', text: "“Brats don’t count, he says. Fine. Fine! The hamburger stands. Teo, give him two anyway.” “I can’t stay after. I’ve got the alumni thing in Indy, the big one, the steak one, I have to leave straight from my seat. I’m sorry. I’m the worst.”" },
+    { t: 'p', text: "“Brats don’t count, he says. Fine. Fine! The hamburger stands. Teo, give him two anyway.”" },
+    { t: 'p', text: "“I can’t stay after. I’ve got the alumni thing in Indy, the big one, the steak one, I have to leave straight from my seat. I’m sorry. I’m the worst.”" },
     { t: 'set', fx: { flag: { s6RiggedLot: true, s6ReidIndy: true } } },
     { t: 'p', text: "There were two sets of cornhole boards, which was the trouble: one on each side, at regulation distance, eight feet apart and dead parallel, like a pair of bowling lanes with nobody in charge of either." },
     { t: 'p', text: "Side two had brought a referee." },
@@ -58,7 +59,7 @@ PART('rigged_lot', {
         blocks: [
           { t: 'p', text: "Wes took a hot dog off Teo’s grill and put it in a bun and put the bun on a paper plate, and walked to the edge of Lambda Nu’s grass, and held it out across Switzerland toward the referee." },
           { t: 'p', text: "He did not say anything. He held it there. Derek blew the whistle at his own game and did not look at it. Wes went on holding it, at arm’s length, perfectly still, with the patience of a man feeding a deer." },
-          { t: 'p', text: "It went on long enough to become unbearable for everybody but Wes. At last a Nu Psi, a sophomore in a crimson beanie who could not stand it, came to the edge of the A-D-Tau grass and took the plate out of his hand. “Okay,” she said, to nobody. “*Okay.*” She carried it back and set it down on a cooler next to Derek, who did not eat it. Nobody did. It sat there all morning with the wind on it, and both tents kept looking at it." }
+          { t: 'p', text: "It went on long enough to become unbearable for everybody but Wes. At last a Nu Psi, a sophomore in a crimson beanie who could not stand it, came to the edge of the A-D-Tau grass and took the plate out of his hand. “Okay,” she said, to nobody. “*Okay.*” She carried it back and set it down on a cooler next to Derek, who did not eat it. Nobody did. It sat there all morning, and both tents kept looking at it." }
         ] },
       { tag: 'Polite', text: "“Good call.” After every whistle, to no one.",
         fx: { flag: { s6Tailgate: 'call' }, log: "Sat Nov 6, the Iowa tailgate. Derek Lundgren refereed side two in his stripes. I said “Good call.” after every whistle, to no one." },
@@ -112,7 +113,7 @@ PART('rigged_lot', {
     { t: 'p', text: "“The Desk ruled on foot faults in September,” Caroline said. “Kindly inform the gentleman in stripes that he is citing a superseded opinion.”" },
     { t: 'p', text: "Lincoln wrote it down. He did not need to inform anybody; Derek had heard it, and the next whistle was a long time coming." },
     { t: 'p', text: "Reid and Caroline won, twenty-one to seventeen. Reid ran a lap of his own tent with both arms up. Caroline came to the end of the board and held out her hand to Wes, formally, as if at the end of a match at a club, in front of her boyfriend and two tents." },
-    { t: 'p', text: "He shook it. It lasted two seconds. Her hand was cold from the wind and the bags. It was the only time they touched before dark." },
+    { t: 'p', text: "He shook it. It lasted two seconds. Her hand was cold from the bags. It was the only time they touched before dark." },
     { t: 'card', kind: 'time', text: "10:36 AM" },
     { t: 'p', text: "A Nu Psi on the other set threw wild. The bag left her hand at an angle that had nothing to do with her board, sailed over Switzerland, and landed in the grass at Wes’s feet." },
     { t: 'p', text: "Both tents stopped." },
@@ -123,7 +124,7 @@ PART('rigged_lot', {
       { t: 'p', text: "Wes did not answer him. He had said his one thing for the day at ten o’clock, and it had been *Morning, Derek,* and he was not going to spend another on Brett Kiefer. He handed Owen a bun." }
     ] },
     { t: 'if', cond: "f.s6Tailgate === 'dog'", then: [
-      { t: 'p', text: "Wes looked at the paper plate on the cooler next to Derek, where the hot dog still sat with the wind on it, untouched. Then he looked at Brett, mildly, and at the plate again, and went back to the grill. Under the A-D-Tau tent somebody laughed and turned it into a cough." }
+      { t: 'p', text: "Wes looked at the paper plate on the cooler next to Derek, where the hot dog still sat, untouched. Then he looked at Brett, mildly, and at the plate again, and went back to the grill. Under the A-D-Tau tent somebody laughed and turned it into a cough." }
     ] },
     { t: 'if', cond: "f.s6Tailgate === 'call'", then: [
       { t: 'p', text: "“Good call,” Wes said, to no one." },

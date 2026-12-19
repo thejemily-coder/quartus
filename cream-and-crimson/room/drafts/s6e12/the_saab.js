@@ -13,7 +13,7 @@ PART('the_saab', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "It was dark at twenty past five. Yesterday at this hour there had still been light on the stadium. The clocks had taken it back overnight, with everything else." },
+    { t: 'p', text: "The light was already going at twenty past five, and it would be gone before dinner. Yesterday at this hour it had still been afternoon. The clocks had taken it back overnight, with everything else." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "need ten minutes. in person. now if you can.", time: 'Sun 5:12 PM' },
       { from: 'caroline', text: "The car. Five minutes.", time: 'Sun 5:13 PM' }
@@ -74,7 +74,6 @@ PART('the_saab', {
     { t: 'p', text: "He did not know what Piper had said at a door. He had seen it from forty feet and heard none of it. He did not ask. It was hers, and she had just told him what it was worth." },
     { t: 'p', text: "“It’s said,” he said." },
     { t: 'p', text: "“Thank you.” Now she did turn her head. In the dark he could see the line of her cheek and one earring, and her eyes, which were on him and did not move off. Her voice had dropped. It was not the voice that she used at a desk. “I would have Saturday again. Every minute. I would not do it to her again. I do not know how to hold both of those, and I am not going to sit in my own car and pretend to you that I do.”" },
-    { t: 'p', text: "There were a number of things that he could have done with that. He could have told her that it was his to carry, and tried to take it out of her hands. He could have told her that it would be all right. She had not asked him for either, and neither was true enough to say." },
     { t: 'p', text: "“I was happy all night,” he said. “The whole night. I woke up this morning and I still was. And then she was standing in my room with two coffees. I don’t know how to hold it either.”" },
     { t: 'p', text: "She looked at him for a while longer. Then she faced the windshield again. Her right hand came off the wheel. It did not reach for him. It came down on the console between the seats and turned over, and lay there, palm up, with the fingers a little open." },
     { t: 'p', text: "He put his hand on it. Her fingers closed. They were cold, and her grip was hard, harder than he had known her to hold anything." },
@@ -84,12 +83,12 @@ PART('the_saab', {
     { t: 'p', text: "“Yeah. He will.” He looked at his hand. “I don’t know what I’m going to say to him.”" },
     { t: 'p', text: "“I am not going to tell you what to say to him. I have never done that, and I do not propose to begin in a parking lot.” She said it gently. “I can tell you only that he will be kind about it. He is always kind about it. That is the difficulty with him.”" },
     { t: 'p', text: "“And Kasia will know by the bread course. She will not need to be told.” She took the keys off the dash. “I shall not enjoy it.”" },
-    { t: 'p', text: "The clock on the dash said 6:02. She pulled the mirror down and looked in it, briefly and without vanity, as a person checks a page before it goes. She set the headband. She put two fingers to the collar of her own dress and ran them around the inside of it, once, and then seemed to hear what she was doing and took the hand away." },
+    { t: 'p', text: "The clock on the dash said 6:02. She pulled the mirror down and looked in it, briefly and without vanity. She set the headband. She put two fingers to the collar of her own dress and ran them around the inside of it, once, and then seemed to hear what she was doing and took the hand away." },
     { t: 'p', text: "“I am going in to eat dinner with thirty-one women,” Caroline said. “Do not text me for an hour.”" },
     { t: 'p', text: "“I won’t.”" },
     { t: 'p', text: "She opened her door. The dome light came on over both of them. She had one foot on the asphalt, and she stopped there, and looked back at him across the seat in the light." },
     { t: 'p', text: "“Wes. Thank you for coming to tell me before anyone else could.”" },
-    { t: 'p', text: "She got out. She went up the three steps without hurrying and in at the side door, and it closed behind her." },
+    { t: 'p', text: "She laid the keys on the seat she had left, and got out. She went up the three steps without hurrying and in at the side door, and it closed behind her." },
     { t: 'p', text: "The dome light went out. He sat for one more minute in a parked Saab that was not his. The keys were on the driver’s seat, where she had left them for him. The car smelled like her coat." },
     { t: 'p', text: "He got out and locked both doors with the key. He went around to the front of the house, where the dining-room windows were lit and full of heads, and up onto the porch, and he put her keys through the mail slot. He heard them land on the mat. Then he walked home by the sidewalk, since he was allowed to be seen on it." }
   ],

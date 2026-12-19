@@ -13,7 +13,7 @@ PART('out_of_contention', {
   pov: 'piper',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The fire escape outside the second floor back faced the alley and got the last of the sun. Piper Stroud sat on the grating in the red jacket with a blanket over her knees. The window was up behind her. On the sill a laptop was showing Texas with the sound all the way down. The red coffee can stood beside her on the iron, where she had lifted it out of the way." },
+    { t: 'p', text: "The fire escape outside the second floor back faced the alley and got the sun. Piper Stroud sat on the grating in the red jacket with a blanket over her knees. The window was up behind her. On the sill a laptop was showing Texas with the sound all the way down. The red coffee can stood beside her on the iron, where she had lifted it out of the way." },
     { t: 'p', text: "Jo put her head through the window. “You want company?”" },
     { t: 'p', text: "“I want a green flag.”" },
     { t: 'p', text: "Jo took her head back in." },
@@ -31,7 +31,7 @@ PART('out_of_contention', {
     { t: 'p', text: "The sun had gone off the alley. She pulled the laptop onto her knees and typed for a minute. Then she read it aloud, once, in the booth voice, to hear whether it would hold." },
     { t: 'p', text: "***Kincaid and I are done, and it’s friendly. He wanted the long race and I wanted the season, so I called it. Be nice to him. I mean it. And don’t ask.***" },
     { t: 'p', text: "It held. She posted it." },
-    { t: 'p', text: "The feed did the other thing by itself. It put a line up above hers, without being asked: ***Piper Stroud is single.***" },
+    { t: 'p', text: "The feed did the other thing by itself. It put a line up above hers, without being asked: ***Piper Stroud is now single.***" },
     { t: 'p', text: "A red number came up in the corner: the first comment. She shut the laptop on it." },
     { t: 'set', fx: { flag: { s6PiperStatus: true } } },
     { t: 'p', text: "Jo carried the pan in. Piper stood, and set the red can back on the sill. Beside it was a place where a watch had lain, face up, a good many nights." },

@@ -26,19 +26,19 @@ PART('sunday_feed', {
     { t: 'p', text: "He put the phone in his pocket and went down." },
     { t: 'card', kind: 'location', text: "The kitchen" },
     { t: 'p', text: "Gabe was at the house computer by the bread box with half the house behind him. He had told Wes the time of the first post at five o’clock, by text, and nothing else. Now he read the whole wave, from the top, in time order, once each, in the gas-meter voice." },
-    { t: 'p', text: "“The feed, four forty-one. By itself.” ***Piper Stroud is single.*** “Yours did it too, by the way. Same minute. I didn’t touch it. The site does that.”" },
-    { t: 'p', text: "“Piper Stroud. Four forty-one.” ***Kincaid and I are done, and it's friendly. He wanted the long race and I wanted the season, so I called it. Be nice to him. I mean it. And don't ask.*** “Halloran liked that one. Also later the Hayes one.”" },
-    { t: 'p', text: "“Tessa Haverly. Five-twenty.” ***three weeks. \"friendly.\" she found out about the k-rho and she's being classy about it. somebody on this row should try that. #LambdaLies***" },
-    { t: 'p', text: "“Brett Kiefer. Five forty-four.” ***Kincaid \"wanted something more serious.\" He's had something serious since last spring. Ask a Zeta. #LambdaLies***" },
+    { t: 'p', text: "“The feed, four forty-one. By itself.” ***Piper Stroud is now single.*** “Yours did it too, by the way. Same minute. I didn’t touch it. The site does that.”" },
+    { t: 'p', text: "“Piper Stroud. Four forty-one.” ***Kincaid and I are done, and it’s friendly. He wanted the long race and I wanted the season, so I called it. Be nice to him. I mean it. And don’t ask.*** “Halloran liked that one. Also later the Hayes one.”" },
+    { t: 'p', text: "“Tessa Haverly. Five-twenty.” ***three weeks. “friendly.” she found out about the k-rho and she’s being classy about it. somebody on this row should try that. #LambdaLies***" },
+    { t: 'p', text: "“Brett Kiefer. Five forty-four.” ***Kincaid “wanted something more serious.” He’s had something serious since last spring. Ask a Zeta. #LambdaLies***" },
     { t: 'p', text: "“Meghan Doyle. Six twenty-six.” ***His actual girlfriend just told you, in her own words, that nobody did anything to anybody. You have now been corrected by the one person who would know. #ADTRASH***" },
-    { t: 'p', text: "“Hayes Albright. Six-forty.” ***So the dog wanted a commitment and the girl said no thanks. That's your scandal? Go to bed. #ADTRASH***" },
-    { t: 'p', text: "“Lexi Voorhees. Seven-oh-two.” ***Lol okay. So she's lying or she's covering for him. Pick one. #RiggedRow***" },
+    { t: 'p', text: "“Hayes Albright. Six-forty.” ***So the dog wanted a commitment and the girl said no thanks. That’s your scandal? Go to bed. #ADTRASH***" },
+    { t: 'p', text: "“Lexi Voorhees. Seven-oh-two.” ***Lol okay. So she’s lying or she’s covering for him. Pick one. #RiggedRow***" },
     { t: 'p', text: "Gabe refreshed. Nothing. The kitchen waited with him. At half past seven he refreshed again, and there was something, and he read it in exactly the same voice, which was a kind of respect." },
-    { t: 'p', text: "“Piper Stroud. Seven thirty-one.” ***One more and then I'm done. I'm not a hashtag and I'm not anybody's exhibit. Not yours and not theirs. I said what happened. Call your own races.***" },
+    { t: 'p', text: "“Piper Stroud. Seven thirty-one.” ***One more and then I’m done. I’m not a hashtag and I’m not anybody’s exhibit. Not yours and not theirs. I said what happened. Call your own races.***" },
     { t: 'p', text: "Nobody said anything after that one. Even the people who had laughed at Hayes did not laugh." },
-    { t: 'p', text: "It was plain in the kitchen, and it would be plain on every porch on the row by morning, that side two had been made to look small by a girl who would not fight them. They had gone looking for a witness and found a woman who refused to testify, and every post after hers was going to sound petty, and they could feel it. She had done in two posts what Wes’s status on Monday had not done in a paragraph. There was no answer to someone who would not be anybody’s evidence." },
+    { t: 'p', text: "Every post after hers sounded smaller, and the kitchen could hear it." },
     { t: 'set', fx: { flag: { s6RowSpin: true } } },
-    { t: 'p', text: "“Ashlyn Pace. Seven forty-eight.” ***notice she didn't say he was faithful. she said they're friendly. read it again. #LambdaLies***" },
+    { t: 'p', text: "“Ashlyn Pace. Seven forty-eight.” ***notice she didn’t say he was faithful. she said they’re friendly. read it again. #LambdaLies***" },
     { t: 'p', text: "The kitchen groaned at it, the way it had groaned at Tessa. Wes did not groan. It was the only one of the nine that was right, and his stomach knew it before he did, and went down like an elevator with nobody in it." },
     { t: 'p', text: "“Colby Ackley. Eight-oh-one.” ***Piper Stroud for Panhel president. #ADTRASH***" },
     { t: 'p', text: "“I’d vote for that,” said Owen." },
@@ -75,11 +75,11 @@ PART('sunday_feed', {
             { from: 'wes', text: "shallow one.", time: 'Sun 8:13 PM' }
           ] }
         ] },
-      { tag: 'Plain', text: "*thursday. i know the day.*", sms: "thursday. i know the day.",
+      { tag: 'Plain', text: "*thursday. standing.*", sms: "thursday. standing.",
         fx: { flag: { s6e12Tack: 'thursday' }, log: "Sun Nov 7. Tack heard I got cut loose. I told him Thursday, and that I knew the day." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'Tack', items: [
-            { from: 'wes', text: "thursday. i know the day.", time: 'Sun 8:13 PM' }
+            { from: 'wes', text: "thursday. standing.", time: 'Sun 8:13 PM' }
           ] }
         ] }
     ] },
@@ -87,7 +87,7 @@ PART('sunday_feed', {
       { from: 'mom', text: "Nora drove home with the radio OFF. Mom says that is a good sign. I say it is a clue. 229. —T.", time: 'Sun 8:30 PM' },
       { from: 'mom', text: "She talked through all of dinner. I don’t know what that girl did. The chairs are Wednesday.", time: 'Sun 8:31 PM' }
     ] },
-    { t: 'p', text: "He stood on the third-floor landing and read them twice. *That girl* could have been either of two girls, and his mother would not have said which, and he did not need her to." },
+    { t: 'p', text: "He stood on the third-floor landing and read them twice. *That girl.* His mother had settled on what to call Caroline Whitlock on Friday night and had not changed it." },
     { t: 'p', text: "He opened Dani’s thread. It ended where it had ended on Tuesday night, at ***coats. ugh.***, one dime. Nothing came. He had not expected anything to come; he looked anyway." },
     { t: 'p', text: "Somewhere in Speedway, he thought, a man in a shop was going to hear about this tonight from his daughter, in her own words, friendly. Wes had stood in that shop and told him where he stood. He did not know what Mick Stroud would make of where he stood now." },
     { t: 'card', kind: 'location', text: "Third floor front" },
