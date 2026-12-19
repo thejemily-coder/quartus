@@ -798,3 +798,8 @@ The Greek Life office sends nothing this weekend beyond the one-line Thursday no
 - A's `fork` sends the text at 6:52; D's `sunday_feed` opens on it and does not answer it; D's `perception` ends with the decision not to answer it by text; A's `one_sixty` opens with Hannah at 10:02 and the call at 10:20.
 - D's `sunday_feed` is the only scene that reads Wave Seven aloud. B's `out_of_contention` shows W7-1 being posted and nothing after it.
 - Lincoln's pledge-book entries (`rigged_lot`, `post_time`, `too_pleased`, `sunday_feed`) are fixed here; no writer adds one.
+
+## REVISION NOTES (user answers to §18; override the sheet where they differ)
+- **REV-1 (S6E12-B5) THE MARK IN THE SAAB.** Replace "She does not ask to see it; she looks once at his collar" with Caroline SAYING why: she is deliberately not asking to see it, because she will assuredly kiss him wherever it was again and does not particularly care to associate it with this. (Her register, no contractions, exterior only; she does not see it. "Wear a collar tomorrow." on the call still lands as a callback.)
+- **REV-2 (B1-B4, B6-B8) CONFIRMED AS ASSUMED:** Sully keeps the stairs; Nicole waits for E13; the Saab behind Kappa Rho; only *That was careless of me.* is sent; Sig Theta's race-themed date party; "I had not let myself want that."; Meghan's look goes nowhere (written so it could return).
+- **REV-3 LADDER:** the E13-E16 re-plan in §16 stays a PROPOSAL until the user confirms it on the E13 sheet; nothing in E12 forecloses it.
