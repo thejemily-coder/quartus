@@ -2759,3 +2759,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E12-B2 NICOLE WAITS (user)** Nicole's first text since the rumor waits for E13; nothing from her in E12.
 - **S6E12-B3 SUNDAY TELLING: HER CAR (user)** Wes tells Caroline everything in her car, parked behind Kappa Rho, Sunday evening.
 - **S6E12-B4 ONE TEXT ONLY (user)** From the Kappa Rho dinner table Caroline sends only *That was careless of me.* (no *Corrections.*).
+- **S6E12-B5 THE MARK IN THE CAR (user's words)** "She says she's deliberately not asking to see it because she will assuredly kiss him wherever it was again and does not particularly care to associate it with this." (Her voice, no contractions; she does not see it.)
