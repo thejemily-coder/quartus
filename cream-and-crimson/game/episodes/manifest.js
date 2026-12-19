@@ -60,5 +60,6 @@ CC.manifest([
   { id: 's6e07', season: 6, number: 7, title: 'Floor', airDate: '2010-10-09', file: 's6e07.js' },
   { id: 's6e08', season: 6, number: 8, title: 'Homecoming', airDate: '2010-10-15', file: 's6e08.js' },
   { id: 's6e09', season: 6, number: 9, title: 'The Garage', airDate: '2010-10-18', file: 's6e09.js' },
-  { id: 's6e10', season: 6, number: 10, title: 'Costumes', airDate: '2010-10-25', file: 's6e10.js' }
+  { id: 's6e10', season: 6, number: 10, title: 'Costumes', airDate: '2010-10-25', file: 's6e10.js' },
+  { id: 's6e11', season: 6, number: 11, title: 'Too Close to Call', airDate: '2010-11-01', file: 's6e11.js' }
 ]);
