@@ -2762,3 +2762,4 @@ What campus hears about Wes and Caroline, by year (the room tracks it so crossin
 - **S6E12-B5 THE MARK IN THE CAR (user's words)** "She says she's deliberately not asking to see it because she will assuredly kiss him wherever it was again and does not particularly care to associate it with this." (Her voice, no contractions; she does not see it.)
 - **S6E12-B6 PIPER'S SATURDAY: HORSE-RACING DATE PARTY (user)** Sig Theta's race-themed date party; Piper is its voice, calling the Breeders' Cup Classic (verified facts only).
 - **S6E12-B7 HER LINE ON THE CALL (user)** "I had not let myself want that." then the dry close ("Wear a collar tomorrow." per the sheet).
+- **S6E12-B8 THE KAPPA RHO SISTER'S LOOK (user)** A look, nothing after; written so it could come back later, but nothing planned.
