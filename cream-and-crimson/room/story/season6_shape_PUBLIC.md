@@ -131,7 +131,7 @@ The romance is as frank and literary as before. There's a romantic scene every e
 9. **The Garage.** A Facebook morning, a faculty vote, and a race shop in Speedway.
 10. **Costumes.** A storm, costumes that say something, and two Halloween parties on the same weekend.
 11. **Too Close to Call.** Election night in a newsroom, and a race nobody can call.
-12. **Official Visit.** A sister with two cameras, a football Saturday, and a TV room on Sunday.
+12. **Official Visit.** A sister with two cameras, a football Saturday, and a Sunday visitor.
 13. **Iced.** A coffee on Kirkwood, a midnight launch, and a Thursday for veterans.
 14. **Opening Night.** A basketball opener, a football score nobody wants to say out loud, and two texts that arrive late.
 15. **Midnight Showing.** Pancakes, a wand in line, and a ride home.
