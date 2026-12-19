@@ -13,14 +13,14 @@ PART('leash', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "On the first Monday in November the kitchen smelled of onions and burned toast, and the radiator under the window had come on for the season with a sound like somebody dropping a wrench down a well. Teo had two pans going. The back door was shut against the cold for the first time since August. Somebody had written ***GIANTS IN 5*** on the refrigerator in ketchup, and somebody else had written ***NO*** under it, also in ketchup." },
+    { t: 'p', text: "On the first Monday in November the kitchen smelled of onions and burned toast, and the radiator under the window had come on for the season with a sound like somebody dropping a wrench down a well. Teo had two pans going. The back door was shut against the cold this morning. Somebody had written ***GIANTS IN 5*** on the refrigerator in ketchup, and somebody else had written ***NO*** under it, also in ketchup." },
     { t: 'p', text: "Gabe was at the house computer by the bread box. It was logged in as Gabe, because it was always logged in as Gabe. He was friends on that site with half the row, which as a philosophy major he regarded as a field study. Every morning since Wednesday he had read the night’s posts aloud to whoever was eating, in the voice of a man reading a lease, and every post twice, on the principle that a thing said once might have been misheard." },
     { t: 'p', text: "“Overnight,” Gabe said. “Zeta Chi first.”" },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
       { from: 'Colby Ackley', text: "Kincaid's ready to scrap with people who mildly insult his friends lol. You're out of your mind if you think he's cheating on anybody. #ADTRASH", time: 'Sun 11:14 PM' },
       { from: 'Hayes Albright', text: "You liars don't want the dog off his leash. #ADTRASH", time: 'Mon 12:20 AM' }
     ] },
-    { t: 'p', text: "He read them both, and then both again. Colby Ackley was a Zeta sophomore with a voice that carried across a tailgate. Hayes Albright was a Zeta senior who had stood under a tent in September and called Wes Whitlock’s dog, and the tent had laughed, and Wes had told him to come hold the leash, and Hayes had said he had seen the teeth. Hayes had not said one word to him since. Now he had picked the dog back up off the gravel at half past midnight and was using it to defend him." },
+    { t: 'p', text: "He read them both, and then both again. Colby Ackley was a Zeta sophomore with a voice that carried across a tailgate. Hayes Albright was a Zeta senior who had stood under a tent in September and called Wes *Whitlock’s dog,* and the tent had laughed, and Wes had told him to come hold the leash, and Hayes had said he had seen the teeth. Hayes had not said one word to him since. Now he had picked the dog back up off the gravel at half past midnight and was using it to defend him." },
     { t: 'p', text: "“That’s nice of him,” said Dell, from the end of the table, uncertainly." },
     { t: 'p', text: "“It’s a compliment shaped like a muzzle,” Gabe said. “Alpha Delta Tau.”" },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
@@ -74,7 +74,7 @@ PART('leash', {
         fx: { flag: { s6ThisDumb: 'names' }, log: "Mon Nov 1. I answered the 'this dumb' post in my own status. I named Piper, Reid and Caroline, and said what each of them is." },
         blocks: [
           { t: 'phone', app: 'fb', owner: 'wes', thread: 'Facebook', items: [
-            { from: 'wes', text: "Piper Stroud isn't dumb. She heard about that Friday from me before any of you had it. Reid Halloran isn't dumb either. He's the best friend I've got on this street. Say what you want about me. Take that word off Caroline Whitlock's house.", time: 'Mon 11:52 AM' }
+            { from: 'wes', text: "Piper Stroud isn't dumb. She heard every word of that story from me before any of you had it. Reid Halloran isn't dumb either. He's the best friend I've got on this street. Say what you want about me. Take that word off Caroline Whitlock's house.", time: 'Mon 11:52 AM' }
           ] }
         ] },
       { tag: 'Plain', text: "Short. Take the three of them out of it.",
@@ -93,7 +93,7 @@ PART('leash', {
         ] }
     ] },
     { t: 'p', text: "He read it over once before he posted it, the way Lincoln would have, sentence by sentence, for anything that was not so. There was nothing. Every sentence in it was true." },
-    { t: 'p', text: "He had just defended, by name, in front of the whole row, the two people he was lying to every day of the week. He had meant every word of it, and that did not make it better." },
+    { t: 'p', text: "He had just defended, by name, in front of the whole row, the two people he was lying to every day of the week." },
     { t: 'p', text: "Drew had come in for coffee in his president’s quarter-zip. He read it over Wes’s shoulder with the pot in his hand and nodded at it, the way he nodded at a balanced budget." },
     { t: 'p', text: "“That’s a good one,” Drew said. “That should do it.”" },
     { t: 'p', text: "Gabe, at the house computer, said nothing. He had already watched it arrive in his feed, between a Pi Theta’s pumpkin bread and a lost set of keys, and he had read it once to himself and had not read it a second time, which for Gabe was a kind of salute." },

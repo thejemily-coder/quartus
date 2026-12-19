@@ -23,7 +23,7 @@ PART('brother_k', {
     { t: 'p', text: "Four seconds. Wes had watched the clock do it." },
     { t: 'card', kind: 'time', text: "10:18 PM" },
     { t: 'p', text: "The grill was a block off campus, a long low room with a flat-top behind the counter and the smell of it in the coats of everybody who came in. You ordered at the register and they called your name. There were six booths in red vinyl that had been patched with red tape, which did not match. A television in the corner had a ball game on with the sound off." },
-    { t: 'p', text: "Reid came in loud, in the hunter-green quarter-zip, with his hair still wet from something. “Brother *K.* You *texted.* You’ve never once texted me a question. I screenshotted it.”" },
+    { t: 'p', text: "Reid came in loud, in the hunter-green quarter-zip, with his hair still wet from something. “Brother *K.* You *texted.* You’ve never once texted me a question. I saved it.”" },
     { t: 'choice', id: 's6e11m13_decline', style: 'action', prompt: "Reid, at the register, reading the board like it owes him money.", options: [
       { tag: 'Straight', text: "Say it before the food.",
         fx: { flag: { s6e11Decline: 'straight' }, log: "Thu Nov 4, a grill off campus. I told Reid the dinner was off before we'd even ordered." },
@@ -31,7 +31,7 @@ PART('brother_k', {
           { t: 'p', text: "Wes did not let him get to the register. He steered him into the nearest booth by the elbow and said it there, before either of them had anything to hold." }
         ] },
       { tag: 'Burger first', text: "Order first. Then say it.",
-        fx: { flag: { s6e11Decline: 'burger' }, log: "Thu Nov 4, a grill off campus. I let Reid order and sit down before I told him the dinner was off." },
+        fx: { flag: { s6e11Decline: 'burger' }, log: "Thu Nov 4, a grill off campus. I ordered for both of us before I told Reid the dinner was off." },
         blocks: [
           { t: 'p', text: "Wes ordered for both of them, and paid, while Reid was still arguing with the girl about whether the onion rings were really rings. Then he sat down across from him in the patched booth and said it there." }
         ] }
@@ -69,10 +69,10 @@ PART('brother_k', {
     { t: 'p', text: "“I’ll tell Care,” he said. “Don’t you call her, I’ll do it. She’s gonna be disappointed. She picked the date. She sat there with the calendar for like twenty minutes. She never takes twenty minutes on anything.”" },
     { t: 'p', text: "She had picked it because it was the farthest one." },
     { t: 'p', text: "“Tell her thanks,” Wes said. “For picking it.”" },
-    { t: 'p', text: "“I will.” Reid clapped him on the shoulder, hard, the way he did, and went off up the block with his hands in his pockets, a man who had come out for a hamburger and gone home with one. Nothing in him had moved an inch. To Reid it was a couple being a couple, and a friend who had texted a question." },
+    { t: 'p', text: "“I will.” Reid clapped him on the shoulder, hard, the way he did, and went off up the block with his hands in his pockets, a man who had come out for a hamburger and gone home with one." },
     { t: 'card', kind: 'time', text: "10:50 PM" },
     { t: 'p', text: "Wes walked home the long way. The house was quiet under him when he came up the stairs, quieter than a Thursday had any right to be. Somebody had left the hall light on for him. His room was as he had left it: the Sheaffer, the lamp, the library book, and beside them the clean place in the dust where the plate had been." },
-    { t: 'p', text: "He had come away from Assembly Hall last night with a pencil behind his ear, meaning to put it there. It was in a mug on Piper’s desk, where she had dropped it without turning around. He stood and looked at the clean place, and did not put anything on it." }
+    { t: 'p', text: "The pencil from Assembly Hall was in a mug on Piper’s desk, where she had dropped it without turning around. He stood and looked at the clean place, and did not put anything on it." }
   ],
   next: 'stinger'
 });

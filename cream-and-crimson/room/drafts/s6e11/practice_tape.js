@@ -23,7 +23,7 @@ PART('practice_tape', {
     { t: 'p', text: "He took it out from behind his ear and showed it to her." },
     { t: 'p', text: "“Look at him,” Piper said. “He’s got a *job.*”" },
     { t: 'p', text: "“Teo says to tell you we’re undefeated in exhibitions.”" },
-    { t: 'p', text: "“Tell Teo I don’t cover his house. It’s a conflict of interest and the house can’t go to its left.” She put the headset on, and pressed the red light, and held up a finger for him to be quiet. Then she breathed in. He knew the breath." },
+    { t: 'p', text: "“Tell Teo I don’t cover his house. It’s a conflict of interest.” She put the headset on, and pressed the red light, and held up a finger for him to be quiet. Then she breathed in. He knew the breath." },
     { t: 'card', kind: 'time', text: "The first half" },
     { t: 'p', text: "He had heard her do records at three in the morning, and a pit stop, and a state fair. He had not heard her do the thing she was actually for." },
     { t: 'p', text: "It came out a third lower than she talked, and it never stopped, and it never hurried. She had the ball and the man and the place on the floor in the same breath, every time, in that order. She did not say *um.* She did not say a thing twice. She called a game that got out of hand early as if somebody might turn it on at any second and need to know where he was." },
@@ -58,7 +58,7 @@ PART('practice_tape', {
     { t: 'p', text: "She had held it the whole way. Now she put her forehead down on the manila folder and laughed, with her shoulders, without any sound that the foam could get. When she came up her eyes were wet and the scar in her eyebrow had gone white." },
     { t: 'p', text: "“Keep that,” Piper said. She was saying it to the recorder as much as to him. “You said *he passes it to the other one.* That’s the truest thing anybody’s said in this building tonight. That is exactly what happened. I’ve been dressing it up for an hour and a half.”" },
     { t: 'p', text: "She looked at the little clock on the recorder and wrote the time on the corner of her card, small, and drew a box around it. “I’m keeping this one. Friday he gets a copy with that part cut out. This one’s mine.”" },
-    { t: 'p', text: "She took the headset off him as carefully as she had put it on. She had a sentence of his in writing already, off a screen, and she had said she was keeping that. That was a fact, and she liked facts. This was him being bad at something, out loud, for forty seconds, because she had pointed. It was the first thing of his she had kept that was not a fact." },
+    { t: 'p', text: "She took the headset off him as carefully as she had put it on." },
     { t: 'set', fx: { flag: { s6HeadsetOn: true } } },
     { t: 'if', cond: "(s['piper.spark'] || 0) < 30", then: [ { t: 'set', fx: { stat: { 'piper.spark': 1 } } } ] },
     { t: 'p', text: "The horn ended it at eighty-nine to thirty-seven. She did not stop at the horn. She went straight into the wrap with her eyes on the floor, where the two teams were going down a line shaking hands, and she built it in whole sentences with nothing written down." },
@@ -66,22 +66,22 @@ PART('practice_tape', {
     { t: 'p', text: "Her left hand came off the folder. It came out to the side, palm up, open, at the height of the table. She did not turn her head. She was still talking." },
     { t: 'choice', id: 's6e11m10_stat', style: 'action', prompt: "Her hand is open and she is not looking. What do you put in it?", options: [
       { tag: 'Turnovers', text: "The fence. Franklin gave it away twenty-eight times.",
-        fx: { flag: { s6e11Stat: 'turnovers' } },
+        fx: { flag: { s6e11Stat: 'turnovers' }, log: "Wed Nov 3, Assembly Hall. Her hand came out for the wrap. I tore off 28 TO and put it in her palm." },
         blocks: [
           { t: 'p', text: "He had counted the fence a minute before. He wrote ***28 TO*** across the top of the page, tore it off, and laid it in her palm." },
           { t: 'p', text: "Her fingers closed. She brought it around into the corner of her eye and did not look down at it." },
           { t: 'p', text: "“—twenty-eight,” Piper said, with no seam in it. “Twenty-eight Franklin turnovers. You cannot score on a possession you’ve already handed to the other fellow, and Indiana made them hand over twenty-eight. Christian Watford led everybody with twenty-five. Maurice Creek had sixteen in his first night back, and we’ll remember that one. The final again, Indiana eighty-nine, Franklin thirty-seven.”" }
         ] },
       { tag: 'Creek', text: "The knee. Creek, sixteen, first night back.",
-        fx: { flag: { s6e11Stat: 'creek' } },
+        fx: { flag: { s6e11Stat: 'creek' }, log: "Wed Nov 3, Assembly Hall. Her hand came out for the wrap. I tore off CREEK 16 and put it in her palm." },
         blocks: [
           { t: 'p', text: "He had kept one column apart from the others all night. He wrote ***CREEK 16*** across the top of the page, tore it off, and laid it in her palm." },
           { t: 'p', text: "Her fingers closed. She brought it around into the corner of her eye and did not look down at it." },
-          { t: 'p', text: "“—sixteen,” Piper said, with no seam in it. “Sixteen points for Maurice Creek, eleven months after the knee, and I’d trade you every other number on this page for that one. Christian Watford led everybody with twenty-five. Franklin turned it over twenty-eight times, and that’s the game. The final again, Indiana eighty-nine, Franklin thirty-seven.”" }
+          { t: 'p', text: "“—sixteen,” Piper said, with no seam in it. “Sixteen points for Maurice Creek, ten months after the knee, and I’d trade you every other number on this page for that one. Christian Watford led everybody with twenty-five. Franklin turned it over twenty-eight times, and that’s the game. The final again, Indiana eighty-nine, Franklin thirty-seven.”" }
         ] }
     ] },
     { t: 'p', text: "She signed off with her own name and the station’s letters, and counted three in her head, and clicked the red light out." },
-    { t: 'p', text: "He was looking at his own hand. It was still out over the table. He had not thought about it. A hand had come out sideways, from a person who did not look, and he had put the right thing in it at the right second and had it taken without a glance. He knew what that was. He knew where he had learned it, and from whom, and who had watched him do it across a front room on Saturday night." },
+    { t: 'p', text: "He was looking at his own hand. It was still out over the table. He had not thought about it. A hand had come out sideways, from a person who did not look, and he had put the right thing in it at the right second and had it taken without a glance." },
     { t: 'p', text: "Piper was looking at the piece of paper. She smoothed it flat on the folder with one finger. Then she put it inside the folder with the rosters and shut it. She did not say anything about it, and neither did he." },
     { t: 'card', kind: 'time', text: "8:55 PM" },
     { t: 'p', text: "The building emptied upward. The band cased its horns. She wound the cords around her hand, each one separately, and put the recorder in the inside pocket of the red jacket and zipped the pocket." },
@@ -101,10 +101,10 @@ PART('practice_tape', {
     ] },
     { t: 'p', text: "“It was true,” Wes said." },
     { t: 'p', text: "“I know it was. That’s why it’s going on the wall.”" },
-    { t: 'p', text: "She did not say anything about an hour later on the same Monday. She did not say *North Jordan,* or *Teo,* or *lunch.* She had said all she was going to say about that in a few texts during a ball game, and since then she had left it alone so completely that he could feel where it was. She was saving it." },
+    { t: 'p', text: "She did not say anything about an hour later on the same Monday. She did not say *North Jordan,* or *Teo,* or *lunch.* She had said all she was going to say about that in a few texts during a ball game, and since then she had left it alone so completely that he could feel where it was." },
     { t: 'p', text: "He put the pencil back behind his ear." },
     { t: 'card', kind: 'time', text: "9:15 PM" },
-    { t: 'p', text: "They went the long way, around the stadium lot, because she had parked like a person who expected a crowd and there had not been one. It was cold enough for her to zip the jacket. Their shoes were loud on the gravel. The hatchback sat by itself under a light." },
+    { t: 'p', text: "They went the long way, around the stadium lot, because she had parked like a person who expected a crowd and there had not been one. She zipped the jacket. Their shoes were loud on the gravel. The hatchback sat by itself under a light." },
     { t: 'p', text: "She got her keys out and did not unlock it yet. She stood with her hand on the roof." },
     { t: 'p', text: "“Come home with me,” Piper said. “I’ve got a question, and I’m not asking it in a parking lot.”" },
     { t: 'p', text: "“Okay.”" },

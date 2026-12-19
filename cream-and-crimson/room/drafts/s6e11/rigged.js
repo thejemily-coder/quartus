@@ -17,7 +17,7 @@ PART('rigged', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "He had walked back across campus from Sig Theta a little after seven, through a cold that had come down overnight and frosted the windshields along Third Street, and he was at the table in yesterday’s shirt by eight with a plate in front of him. Nobody said anything about the shirt. Thirty men had spent a year learning not to." },
+    { t: 'p', text: "He had walked back across campus from Sig Theta a little after seven, through the early cold, and he was at the table in yesterday’s shirt by eight with a plate in front of him. Nobody said anything about the shirt. Thirty men had spent a year learning not to." },
     { t: 'p', text: "Sully sat down across from him with the coffee and the knee. “Two sixty-five,” he said, and took a piece of toast." },
     { t: 'p', text: "In the hall, Dell had been at the board before anyone was up. ***DAYS SINCE KINCAID LEFT THE HOUSE AT SPEED: 3***. He had drawn a small star beside the three, in green. When Rhett asked him what the star was for, Dell said it was a personal best." },
     { t: 'p', text: "Gabe was at the house computer by the bread box, reading the night to the room, once each. It was the morning after the email, and the row had slept on it." },
@@ -47,7 +47,7 @@ PART('rigged', {
     ] },
     { t: 'p', text: "Ellen Kincaid had twenty-two minutes for lunch, and she used a telephone the way she used a green felt-tip, for corrections. He took it on the back porch, in the cold, with the door shut behind him." },
     { t: 'p', text: "“Friday,” his mother said. She had a list too. He could hear it in her voice; he could practically hear the paper. “She drives. You meet her at the admissions office at nine. You feed her. She sleeps where Caroline says she sleeps, and she is on the road Saturday by noon.” A breath. “And don’t quote your sister’s board at me. Late is not a time.”" },
-    { t: 'p', text: "Nora had written ***LATE IS A TIME.*** in purple on the hall board in Carmel sometime this week, evidently, as a position. He had not seen it. He did not have to." },
+    { t: 'p', text: "Nora had written ***LATE IS A TIME.*** in purple on the hall board in Carmel sometime this week. He had not seen it. He did not have to." },
     { t: 'set', fx: { flag: { s6EllenLate: true } } },
     { t: 'p', text: "“It was kind of that girl to offer,” Ellen said. It was her level voice, the one she used for things she had thought about before she called. “Caroline. I’ve written her a note.”" },
     { t: 'choice', id: 's6e11c13_ellen', style: 'dialogue', prompt: "*Late is not a time.* Your mother, between fifth period and sixth, waiting.", options: [

@@ -16,7 +16,7 @@ PART('north_jordan', {
   heat: 0,
   blocks: [
     { t: 'p', text: "He had come down for the laptop. It was on the kitchen table where he had left it, open, with his status on the screen, forty minutes old." },
-    { t: 'p', text: "Gabe was at the house computer by the bread box. He had been reading the row aloud since eight, each post twice, in the voice of a man reading a lease. He started one now. He got as far as the name." },
+    { t: 'p', text: "Gabe was at the house computer by the bread box. He started one now. He got as far as the name." },
     { t: 'p', text: "“Derek Lundgren,” Gabe said. “Theta Mu Xi.” Then he stopped. He did not read it once, let alone twice. He took his hands off the keyboard and put them in his lap." },
     { t: 'p', text: "Wes went around the table and looked for himself." },
     { t: 'p', text: "The picture beside the name was the size of a stamp. It was a big man in a striped shirt with a whistle on a cord, holding a tap. He had not changed it since Friday." },
@@ -52,11 +52,11 @@ PART('north_jordan', {
     { t: 'set', fx: { flag: { s6KelseyGlimpse: true } } },
     { t: 'card', kind: 'location', text: "North Jordan Avenue" },
     { t: 'p', text: "He walked. He did not run. Running would have been a thing he had decided on, and he had not decided on anything." },
-    { t: 'p', text: "It was the class change, and the row was out in it. The day was cool and bright, and the maples had let go of most of what they had, so that the leaves lay along the curb in drifts and went over under his shoes. There were backpacks on every walk. A Pi Theta was unlocking a bike from a porch rail. Two Sig Thetas were carrying a futon frame between them and arguing about which end was the front. A lawn crew had stopped a mower in front of the Beta Omicron house and the man on it was eating a sandwich." },
+    { t: 'p', text: "It was a quarter to one, lunch letting out, and the row was out in it. The maples had let go of most of what they had, so that the leaves lay along the curb in drifts and went over under his shoes. There were backpacks on every walk. A Pi Theta was unlocking a bike from a porch rail. Two Sig Thetas were carrying a futon frame between them and arguing about which end was the front. A lawn crew had stopped a mower in front of the Beta Omicron house and the man on it was eating a sandwich." },
     { t: 'p', text: "He did not see any of it. He saw the sidewalk, in squares, coming at him one at a time. His hands were cold. He noticed that he had no jacket, the way he might have noticed it about another man." },
     { t: 'p', text: "The row saw him, though. It took him as far as the Kappa Rho hedge to understand why. Phones were out on the porches, and the heads came up off them as he passed, one porch and then the next, like a wave going around a ballpark. Something had told every house on the street which way to look, and had told it before he got there. He did not know yet what it was." },
     { t: 'p', text: "“That’s Kincaid,” a girl said, on a porch he did not look at. She did not say it to him." },
-    { t: 'p', text: "He passed the Zeta house, dark, with its blinds drawn. He passed Alpha Delta Tau, and there were faces in every front window of it, close together, and he did not turn his head. The brick house was two lawns up. There were men on the porch. He could see the stripes on one of them from there. He had worn the shirt again, or he had never taken it off." },
+    { t: 'p', text: "He passed the Zeta house, dark, with its blinds drawn. He passed Alpha Delta Tau, and there were faces in every front window of it, close together, and he did not turn his head. The brick house was two lawns up. There were men on the porch. He could see the stripes on one of them from there. He was wearing the striped shirt again." },
     { t: 'p', text: "Behind him somebody was running badly. He heard it as a kind of drumming with a hitch in it. He heard his name, and then the name of his town." },
     { t: 'p', text: "They caught him at the curb in front of Alpha Nu Psi, one lawn short." },
     { t: 'p', text: "Teo came from behind. He did not tackle him and he did not grab an arm. He got both of his own arms around Wes’s chest, under the shoulders, and locked his hands at the breastbone, and set his feet. He was six inches shorter and he had been lifting stockpots in that kitchen for a year. Wes went forward a step and a half and took Teo with him, and then he did not go forward any more." },
@@ -107,7 +107,7 @@ PART('north_jordan', {
     { t: 'p', text: "On the brick porch the striped shirt turned around and went into the house. The three brothers went in after it. The door shut. It was not slammed. That was all of it. There was no apology in a door." },
     { t: 'p', text: "Teo put his mouth near Wes’s ear. He did not lower his voice much. He had never had a second voice for emergencies." },
     { t: 'p', text: "“I left a pan on,” Teo said. “It’s off, but it’s on the stove, and it’s got onions in it, and they’re sitting there in their own heat getting ideas. I would like to go home to it. So. You walk back with me or I carry you back. Those are both on the menu.”" },
-    { t: 'p', text: "Wes did not answer him. He stood in the arms. The rest of it went out of him slowly, the way water goes out of a tub, from the hands first and then the shoulders and then the back of the neck. It took about a minute. It took it on a public sidewalk, at the class change, in front of two sorority porches, and nobody on either porch looked at anything else." },
+    { t: 'p', text: "Wes did not answer him. He stood in the arms. The rest of it went out of him slowly, the way water goes out of a tub, from the hands first and then the shoulders and then the back of the neck. It took about a minute. It took it on a public sidewalk, at a quarter to one, in front of two sorority porches, and nobody on either porch looked at anything else." },
     { t: 'p', text: "When Teo felt it he unlocked his hands. He left one of them flat between Wes’s shoulder blades and turned him around with it, like a man turning a hand truck." },
     { t: 'if', cond: "f.s6SnapSaid === 'quiet'", then: [
       { t: 'p', text: "Wes put a hand down to Sully, on the curb. Sully looked at the hand, and took it, and came up off the street in two stages." }
@@ -132,13 +132,13 @@ PART('north_jordan', {
     { t: 'p', text: "“For the record,” she said, “I’d have let you get there. That’s why nobody asks me.”" },
     { t: 'choice', id: 's6e11m2_kasia', style: 'dialogue', prompt: "*“That’s why nobody asks me.”*", options: [
       { tag: 'Truth', text: "“That’s fair. All three.”",
-        fx: { flag: { s6e11Kasia: 'fair' } },
+        fx: { flag: { s6e11Kasia: 'fair' }, log: "Mon Nov 1, the Kappa Rho walk. Kasia named three things I handed the row. I said that was fair, all three." },
         blocks: [
           { t: 'p', text: "“That’s fair,” Wes said. “All three.”" },
           { t: 'p', text: "“I know it’s fair. I’ve had since you went by this hedge the other way to make it fair.” She looked at him a second longer. “You counted them, though. That’s something. An hour ago you couldn’t have counted to one.”" }
         ] },
       { tag: 'Truth', text: "“I know what I handed them.”",
-        fx: { flag: { s6e11Kasia: 'street' } },
+        fx: { flag: { s6e11Kasia: 'street' }, log: "Mon Nov 1, the Kappa Rho walk. Kasia named three things I handed the row. I said I know what I handed them." },
         blocks: [
           { t: 'p', text: "“I know what I handed them,” Wes said." },
           { t: 'p', text: "“Do you.” It was not quite a question. She looked up the row, at the porches, without moving her head. “You know it now. You’ll know it better by dinner. There’s a girl up there with a phone who knows it best.”" }

@@ -4,7 +4,8 @@
 //   maxim Madison takes up, "where annual elections end, tyranny begins". The text could not be fetched this session, so the page quotes the
 //   maxim only (as Madison cites it, a current saying) and paraphrases the argument; no other wording is attributed to the paper.
 // Ruth Ann on Monday (new comic beat). Wes votes absentee in Hamilton County (Noblesville): no ballot in the Ninth. Lincoln cannot vote.
-// c6 s6e11c6_bet (under | hill | five) -> s6Election. Lincoln: "Young, over ten." Stakes fixed: the loser enters the result in the pledge book
+// c6 s6e11c6_bet (under | four) -> s6Election. Honors the Sep 1 bet (S6E01 m8 "Young, by four."; Lincoln took the incumbent; county returns,
+//   Caroline holds). Lincoln concedes the winner and opens a SECOND wager on the margin: "Young, over ten." Second stake: the loser enters the result in the pledge book
 //   in his own hand with a footnote conceding; Ruth Ann declines to hold the stakes on religious grounds and holds them anyway (the index card).
 // Caroline excused ("at the paper since Sunday"); Pohl's condition for the back table: a laptop, a legal pad and silence.
 // Isaiah and Simone, stickers on. Hannah; Teddy (234). Reid's date text: TALLENT, Tue Nov 9, 7:30. m6 s6e11m6_date (see | got) -> s6e11Date.
@@ -41,40 +42,32 @@ PART('session_ten', {
     { t: 'p', text: "The polls had been open since six. They would close at six. Lincoln said so, as a fact about the day, and then said, as a second fact, that he would spend all twelve hours of it with an opinion and no ballot." },
     { t: 'p', text: "“A green card is not a vote,” he said. “Neither is the absence of one. I have checked both.” He squared the cards. “I have, instead, a spreadsheet, which is how a man without a vote participates in a democracy. He watches it very closely and is right about it.”" },
     { t: 'p', text: "“Wes cannot vote here either,” Ruth Ann said." },
-    { t: 'p', text: "It was true. He was registered in Hamilton County, and his ballot had gone in the mail in October to the county clerk in Noblesville. The district he had lived in for fourteen months was about to fire its congressman, or not, and he did not get a say." },
-    { t: 'p', text: "“Then I am in good company,” Lincoln said. “The two of us will have to bet.”" },
+    { t: 'p', text: "It was true. He was registered in Hamilton County, and his ballot had gone in the mail in October to the county clerk in Noblesville. The district he had lived in for fourteen months was about to find out what it thought of its congressman, and he did not get a say." },
+    { t: 'p', text: "“Then I am in good company,” Lincoln said. “And you are already on the record.”" },
     { t: 'card', kind: 'time', text: "9:52 AM" },
     { t: 'p', text: "He meant it. He turned the laptop around. The Ninth District was on the screen: Hill, the Democrat, five terms, the man whose signs had been on half the lawns south of Third Street since September; Young, the Republican, a former Marine with a campaign that had knocked on Lincoln’s door twice, which Lincoln considered a clerical error on their part." },
-    { t: 'p', text: "“Young,” said Lincoln. “Over ten.” He said it as a man reads a temperature off a thermometer. “I say it as a statistician. I have the polling. I have the national weather.”" },
-    { t: 'choice', id: 's6e11c6_bet', style: 'dialogue', prompt: "Lincoln: Young, over ten. You take the other side.", options: [
-      { tag: 'Under ten', text: "“Young, under ten. It’s a college town.”",
-        fx: { flag: { s6Election: 'under' }, log: "Tue Nov 2, Wells. I bet Lincoln on the Ninth: Young, but under ten, because it's a college town." },
+    { t: 'p', text: "“The first of September, the Union. *Young, by four.* I took the incumbent, as a matter of form. The loser reads the winner’s county returns aloud, in November, standing, every township. The Ambassador holds those stakes.” He did not look at the cards. “I am revising only the margin. Young, over ten.” He said it as a man reads a temperature off a thermometer. “I say it as a statistician. I have the polling. I have the national weather. The winner is not in dispute between us, Counsel. The number is. I should like a second wager, on the number, and I should like it in the book.”" },
+    { t: 'choice', id: 's6e11c6_bet', style: 'dialogue', prompt: "Lincoln: Young, over ten. You said four in September. Take the other side.", options: [
+      { tag: 'Under ten', text: "“Young, under ten. It’s a college town. I said four, and I’m not moving.”",
+        fx: { flag: { s6Election: 'under' }, log: "Tue Nov 2, Wells. A second bet with Lincoln on the Ninth, on the margin: he said Young over ten; I said under ten, because it's a college town, and I wasn't moving off four." },
         blocks: [
-          { t: 'p', text: "“Young,” Wes said, “but under ten. It’s a college town. Half the people who live here are twenty and mad about something.”" },
+          { t: 'p', text: "“Young,” Wes said, “but under ten. It’s a college town. Half the people who live here are twenty and mad about something. I said four, and I’m not moving.”" },
           { t: 'p', text: "“Half the people who live here are twenty,” Lincoln agreed, “and asleep until noon. The polls close at six. I have accounted for the noon.”" }
         ] },
-      { tag: 'Hill holds', text: "“Hill holds it. Five terms is five terms.”",
-        fx: { flag: { s6Election: 'hill' }, log: "Tue Nov 2, Wells. I bet Lincoln on the Ninth: Hill holds it. Five terms is five terms." },
+      { tag: 'Four', text: "“Four. I said it in September. Write it down.”",
+        fx: { flag: { s6Election: 'four' }, log: "Tue Nov 2, Wells. A second bet with Lincoln on the Ninth, on the margin: he said Young over ten; I said four, same as September, and told him to write it down." },
         blocks: [
-          { t: 'p', text: "“Hill holds it,” Wes said. “Five terms is five terms.”" },
-          { t: 'p', text: "Lincoln looked at him with something close to tenderness. “That is not an argument. That is a man saying the same number twice.”" },
-          { t: 'p', text: "“It’s worked for him four times.”" },
-          { t: 'p', text: "“That is what every man says,” said Ruth Ann, “on the morning they send him home.”" }
-        ] },
-      { tag: 'By five', text: "“Young by five. Write it down.”",
-        fx: { flag: { s6Election: 'five' }, log: "Tue Nov 2, Wells. I bet Lincoln on the Ninth: Young by five. I told him to write it down." },
-        blocks: [
-          { t: 'p', text: "“Young by five,” Wes said. “Write it down.”" },
+          { t: 'p', text: "“Four,” Wes said. “I said it in September. Write it down.”" },
           { t: 'p', text: "“I do not need to write it down. You will.” Lincoln was pleased. “That is in fact the stakes. I was coming to them.”" }
         ] }
     ] },
-    { t: 'p', text: "The stakes were Lincoln’s and he had brought them prepared. Whoever lost would enter the result in the pledge book in his own hand, and under it a footnote, conceding. Lincoln did not say what the footnote had to say. He said only that it had to concede, and that he would know." },
-    { t: 'p', text: "“Ruth Ann holds the stakes,” he said." },
+    { t: 'p', text: "The first stake stood where it was, with the Ambassador. The second was Lincoln’s and he had brought it prepared. Whoever lost would enter the result in the pledge book in his own hand, and under it a footnote, conceding. Lincoln did not say what the footnote had to say. He said only that it had to concede, and that he would know." },
+    { t: 'p', text: "“Ruth Ann holds these,” he said." },
     { t: 'p', text: "“I do not,” said Ruth Ann. “I do not gamble. My father would not have a deck of cards in the house. I am not holding anything for two boys who are betting on Congress before ten in the morning.”" },
     { t: 'p', text: "She held out her hand." },
-    { t: 'p', text: "Lincoln wrote the terms on an index card, both names, both numbers, and the date, and gave it to her. She read it twice, folded it once, and put it inside her book, in Federalist Fifty-Three, at the page about the saying." },
+    { t: 'p', text: "Lincoln wrote the terms of the second wager on an index card, both names, both numbers, and the date, and gave it to her. She read it twice, folded it once, and put it inside her book, in Federalist Fifty-Three, at the page about the saying." },
     { t: 'p', text: "“I am not holding this,” she said, and closed the book on it." },
-    { t: 'p', text: "“Tonight,” Lincoln said. “The Ambassador has asked the editor, and the editor has permitted it. The back table of the newsroom. You and I.” He held up a finger for each item. “A laptop. A legal pad. And silence. Those are Mr. Pohl’s conditions, and he said them in that order, and he said the third one twice.”" },
+    { t: 'p', text: "“Tonight,” Lincoln said. “The Ambassador has asked the editor, and the editor has permitted it. The back table of the newsroom. You and I.” He held up a finger for each item. “A laptop. A legal pad. And silence. Those are Miss Pohl’s conditions, and she said them in that order, and she said the third one twice.”" },
     { t: 'set', fx: { flag: { s6SessionTen: true } } },
     { t: 'p', text: "They adjourned at five past ten by the Timex. Ruth Ann went down first, with the book under her arm, and the card in it." },
     { t: 'card', kind: 'time', text: "10:15 AM · the Union" },

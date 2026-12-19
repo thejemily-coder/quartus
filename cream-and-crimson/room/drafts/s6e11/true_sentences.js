@@ -27,7 +27,7 @@ PART('true_sentences', {
     { t: 'p', text: "Natalie let out a breath. It was nearly a laugh. She shut the refrigerator." },
     { t: 'p', text: "“So it’s just, like, trash.”" },
     { t: 'p', text: "“It is a hashtag.”" },
-    { t: 'p', text: "“That’s what I *said.* I said that to Meghan.” She peeled the foil off the yogurt and licked it, and looked at the foil. “He walked up the *whole street,* though.”" },
+    { t: 'p', text: "“Meghan’s got a whole hashtag about it.” She peeled the foil off the yogurt and licked it, and looked at the foil. “He walked up the *whole street,* though.”" },
     { t: 'p', text: "“It was a stupid thing to do.”" },
     { t: 'p', text: "“Oh, totally. So stupid.”" },
     { t: 'set', fx: { flag: { s6NatalieBelieves: true } } },

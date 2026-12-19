@@ -20,7 +20,7 @@ PART('the_desk', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "The newsroom was louder than he had ever heard it. Every screen was lit. Somebody had put a television on top of a file cabinet and run the cable across the floor under a strip of duct tape, and it was showing a map with most of the country still gray. The scanner was going. There were six pizza boxes on the layout table and a seventh on the floor. Gretchen Pohl sat at the slot with a pencil behind each ear. Tobin had been taken off his camera and put on a telephone, and he was saying “Spell that” into it for the third time." },
+    { t: 'p', text: "The basement newsroom was louder than he had ever heard it. Every screen was lit. Somebody had put a television on top of a file cabinet and run the cable across the floor under a strip of duct tape, and it was showing a map with most of the country still gray. The scanner was going. There were six pizza boxes on the layout table and a seventh on the floor. Gretchen Pohl sat at the slot with a pencil behind each ear. Tobin had been taken off his camera and put on a telephone, and he was saying “Spell that” into it for the third time." },
     { t: 'p', text: "Caroline was on the local desk. She had on a navy sweater with the sleeves pushed up to the elbow and a pencil through her hair, and a sheet of paper taped to her monitor with three county clerks’ numbers on it in her own hand. She was on the telephone to one of them. She did not look up when they came in. Her chair turned about two inches toward the door and turned back." },
     { t: 'p', text: "“Back table,” Pohl said, without looking up either. “A laptop, a legal pad, and silence. That was the arrangement. Whitlock vouched for the silence.”" },
     { t: 'p', text: "“The silence will be observed,” Lincoln said." },
@@ -30,19 +30,19 @@ PART('the_desk', {
     { t: 'p', text: "“Not in my newsroom,” Pohl said. “He’s furniture.”" },
     { t: 'p', text: "The sophomore rolled his chair back in. Wes sat and was furniture. He found that he did not mind it. It was the first room in two days where nobody wanted him to account for himself." },
     { t: 'p', text: "The polls had closed at six. By eight the map had begun to fill in from the right." },
-    { t: 'p', text: "Indiana went early. The Senate seat that Evan Bayh had held went to Dan Coats, and the television said so over a picture of a man at a podium in Indianapolis. Three people at the copy desk groaned and one clapped, alone, and stopped." },
+    { t: 'p', text: "Indiana had gone early, before they were through the door. The Senate seat that Evan Bayh had held was Dan Coats’s, and the television was still running the picture of a man at a podium in Indianapolis. Three people at the copy desk groaned at it again, and one clapped, alone, and stopped." },
     { t: 'choice', id: 's6e11m7_coats', style: 'dialogue', prompt: "Coats over Ellsworth. Lincoln has not looked up from the spreadsheet.", options: [
       { tag: 'History', text: "“Bayh walked away from that seat in February. This is the paperwork.”",
         fx: { flag: { s6e11Coats: 'bayh' }, log: "Tue Nov 2, the IDS. Coats took the Senate seat. I said Bayh walked away from it in February and this was the paperwork." },
         blocks: [
           { t: 'p', text: "“Bayh walked away from that seat in February,” Wes said, low. “This is the paperwork.”" },
-          { t: 'p', text: "“It has been the paperwork since August,” Lincoln said. He entered something in a cell. “I had it then. The television has only now been informed.”" }
+          { t: 'p', text: "“It has been the paperwork since August,” Lincoln said. He entered something in a cell. “I had it then. The television has only lately been informed.”" }
         ] },
       { tag: 'Dry', text: "“That was early.”",
         fx: { flag: { s6e11Coats: 'early' }, log: "Tue Nov 2, the IDS. Coats took the Senate seat. I said it was early. Lincoln said he'd had it since August." },
         blocks: [
           { t: 'p', text: "“That was early,” Wes said, low." },
-          { t: 'p', text: "“It was not early. I have had it since August.” Lincoln entered something in a cell. “The television has only now been informed.”" }
+          { t: 'p', text: "“It was not early. I have had it since August.” Lincoln entered something in a cell. “The television has only lately been informed.”" }
         ] }
     ] },
     { t: 'p', text: "Owen came by with four cups on a pizza-box lid. He set two on the back table and took the others to the copy desk. A copy editor with a green eyeshade, a real one, looked at the cup and then at Owen." },
@@ -110,22 +110,18 @@ PART('the_desk', {
     { t: 'p', text: "“You meant it as a man who wanted to be right,” Caroline said, without turning from her screen." },
     { t: 'p', text: "Lincoln opened his mouth and closed it." },
     { t: 'p', text: "“He was right, however,” she said. “Eleven, on our count. Pay him, Kincaid.”" },
-    { t: 'p', text: "The pledge book came out of Lincoln’s bag. He had brought it. He had also brought a pen for the purpose, and he uncapped it and laid it on the open page with the nib toward Wes. The terms had been set that morning in Wells: the loser entered the result in his own hand, with a footnote conceding." },
+    { t: 'p', text: "The pledge book came out of Lincoln’s bag. He had brought it. He had also brought a pen for the purpose, and he uncapped it and laid it on the open page with the nib toward Wes. The terms of the second wager had been set that morning in Wells: the loser entered the result in his own hand, with a footnote conceding." },
     { t: 'p', text: "Wes wrote: *Tues. Nov. 2, 2010. Ninth District. Young over Hill by eleven, per the IDS. Zhou said over ten. —W. Kincaid.*" },
-    { t: 'if', cond: "f.s6Election === 'hill'", then: [
-      { t: 'p', text: "Under it he put the footnote. *The undersigned said that Hill would hold it, on the ground that five terms is five terms. Five terms was five terms. Conceded.*" }
+    { t: 'if', cond: "f.s6Election === 'four'", then: [
+      { t: 'p', text: "Under it he put the footnote. *The undersigned said four, in September and again this morning, and told Zhou to write it down. He is writing it down himself. Conceded.*" }
     ], else: [
-      { t: 'if', cond: "f.s6Election === 'five'", then: [
-        { t: 'p', text: "Under it he put the footnote. *The undersigned said Young by five and told Zhou to write it down. He is writing it down himself. Conceded.*" }
-      ], else: [
-        { t: 'p', text: "Under it he put the footnote. *The undersigned said under ten, on the ground that it is a college town. It is a college town. Conceded.*" }
-      ] }
+      { t: 'p', text: "Under it he put the footnote. *The undersigned said under ten, on the ground that it is a college town. It is a college town. Conceded.*" }
     ] },
     { t: 'p', text: "Lincoln read it twice and blew on the ink." },
-    { t: 'p', text: "“I will show it to Ruth Ann,” he said. “She is holding the stakes. She has said that she is not.”" },
+    { t: 'p', text: "“I will show it to Ruth Ann, who holds this one,” he said. “The Ambassador holds the other. Young won, Counsel. I owe the county returns, standing, in November. I have not forgotten.”" },
     { t: 'set', fx: { flag: { s6BetPaid: true } } },
     { t: 'card', kind: 'time', text: "10:00 PM" },
-    { t: 'p', text: "He knew the hour by the wrist. He unbuckled the Hamilton under the edge of the back table and gave it the twenty turns, with the scanner going and a man on the television saying the word *wave.*" },
+    { t: 'p', text: "It was ten. He unbuckled the Hamilton under the edge of the back table and gave it the twenty turns, with the scanner going and a man on the television saying the word *wave.*" },
     { t: 'p', text: "Across the room Caroline’s eyes came up from her screen. They stayed up for the twenty turns. When he buckled the strap they went back down, and her hands had never stopped moving on the keys." },
     { t: 'p', text: "His phone went against the table." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'Dani (5)', items: [

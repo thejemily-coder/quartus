@@ -37,18 +37,17 @@ PART('stinger', {
             { from: 'nora', text: "k. dont be late. late is not a time apparently.", time: 'Thu 11:02 PM' }
           ] }
         ] },
-      { tag: 'Add one', text: "*bring two.* / *and film.*", sms: "bring two.",
+      { tag: 'Add one', text: "*bring two. and film.*", sms: "bring two. and film.",
         fx: { flag: { s6e11Nora: 'film', s6NoraCamera: true }, log: "Thu Nov 4. Nora asked if packing a camera for her visit was weird. I told her to bring two, and film." },
         blocks: [
           { t: 'phone', app: 'sms', owner: 'wes', thread: 'nora', items: [
-            { from: 'wes', text: "bring two.", time: 'Thu 11:01 PM' },
-            { from: 'wes', text: "and film.", time: 'Thu 11:01 PM' },
+            { from: 'wes', text: "bring two. and film.", time: 'Thu 11:01 PM' },
             { from: 'nora', text: "k. dont be late. late is not a time apparently.", time: 'Thu 11:02 PM' }
           ] }
         ] }
     ] },
     { t: 'if', cond: "(s['nora.trust'] || 0) < 35", then: [ { t: 'set', fx: { stat: { 'nora.trust': 1 } } } ] },
-    { t: 'p', text: "He set the phone face down on the desk. His mother had said that sentence to him at half past twelve. It had reached his sister by eleven. The admissions office was at nine." },
+    { t: 'p', text: "He set the phone face down on the desk." },
     { t: 'card', kind: 'act', text: "END OF EPISODE ELEVEN." },
     { t: 'card', kind: 'act', text: "Next: “Official Visit.”" },
     { t: 'end', summary: "A second wave of hashtags at breakfast, and one answer in words. A man’s name beside a word, a walk up North Jordan with no jacket, two brothers and a curb, and a whole street watching. “For my girl?” Four true sentences over an apple. A lake road after dark: stupid, and she rather liked it. A title in Texas. Federalist 53 at half past eight, and a bet. Election night at the back table: eleven inches, two words said twice outside the glass, and a bad year. A slow kiss by the bound Octobers, and a race nobody could call. An email in Arial. A second headset, night nineteen, “until two,” and the smallest thing anyone asked for all week. A door left open, six instructions, and a hamburger. A typed list with eleven lines, and a camera packed." }
