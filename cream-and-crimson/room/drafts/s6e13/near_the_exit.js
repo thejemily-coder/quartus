@@ -11,32 +11,32 @@ PART('near_the_exit', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "He had a turkey sandwich and Brutus. He had read Brutus for Tuesday and argued him for an hour, and he was reading him again on Thursday for no credit, because the man had turned out to be right about more than Wes liked. The two-top was by the tall windows on the south side. The light came in cold and clear across the page." },
-    { t: 'p', text: "Somebody stopped at the table. He saw a wool coat first, charcoal, buttoned, and a planner held under one arm with four pens clipped along its cover in a row. Then he looked up." },
-    { t: 'p', text: "It was Kendra Pryor. She had the same blunt dark hair at the jaw and the same gold studs. He had not been this close to her since a kitchen on Tenth Street at six in the morning, the ninth of September." },
+    { t: 'p', text: "He had a turkey sandwich and Brutus. He had read Brutus for Tuesday and argued him for an hour, and he was reading him again on Thursday for no credit, because the man had turned out to be right about more than Wes liked. The two-top was by the tall windows on the south side. The light came in flat and bright across the page." },
+    { t: 'p', text: "Somebody stopped at the table. He saw a charcoal blazer first, buttoned, and a planner held under one arm with four pens clipped along its cover in a row. Then he looked up." },
+    { t: 'p', text: "It was Kendra Pryor. She had the same blunt dark hair at the jaw and the same gold studs. He had not been this close to her since a kitchen on East Tenth a little after six in the morning, the ninth of September." },
     { t: 'p', text: "She did not sit. She did not put the planner down. She looked at him with her head level and her mouth just short of a smile. When she spoke there was nothing hurt in it anywhere. She sounded like a person who has checked a figure three times and is now going to read it to the client." },
     { t: 'p', text: "“I heard the Piper story,” Kendra said. “I was standing near the exit too, wasn’t I.”" },
     { t: 'choice', id: 's6e13c12_exit', style: 'dialogue', prompt: "*“I was standing near the exit too, wasn’t I.”* It is not really a question. She is owed a true answer, and there is only one.", options: [
-      { tag: 'Truth', text: "“Yes.”",
+      { tag: 'Plain', text: "“Yes.”",
         fx: { flag: { s6KendraAnswer: 'yes' }, log: "Thu Nov 11, the Union. Kendra Pryor asked if she'd been standing near the exit too. I said yes." },
         blocks: [
           { t: 'p', text: "“Yes,” Wes said." },
           { t: 'p', text: "He did not put anything after it. He had thought for two months about what he would put after it, and when it came to the point there was nothing that improved it." }
         ] },
-      { tag: 'Truth', text: "“Yes. The front door at Sig’s. On purpose.”",
+      { tag: 'The door', text: "“Yes. The front door at Sig’s. On purpose.”",
         fx: { flag: { s6KendraAnswer: 'door' }, log: "Thu Nov 11, the Union. Kendra Pryor asked if she'd been standing near the exit too. I said yes: the front door at Sig's, on purpose." },
         blocks: [
           { t: 'p', text: "“Yes,” Wes said. “The front door at Sig’s. On purpose.”" },
           { t: 'p', text: "He gave her the door and the intent, because those were the two things she had worked out by herself and had never had confirmed. He watched her check them off." }
         ] },
-      { tag: 'Truth', text: "“Yes. And you knew it on the sidewalk.”",
+      { tag: 'The sidewalk', text: "“Yes. And you knew it on the sidewalk.”",
         fx: { flag: { s6KendraAnswer: 'knew' }, log: "Thu Nov 11, the Union. Kendra Pryor asked if she'd been standing near the exit too. I said yes, and that she knew it on the sidewalk." },
         blocks: [
           { t: 'p', text: "“Yes,” Wes said. “And you knew it on the sidewalk.”" },
           { t: 'p', text: "“I knew it on the top step,” Kendra said. “I confirmed it on the sidewalk. I like to confirm.”" }
         ] }
     ] },
-    { t: 'p', text: "She looked at him for a second with her head tilted. Then she pulled out the other chair and sat down, with her coat on, and laid the planner on the table between his sandwich and his book." },
+    { t: 'p', text: "She looked at him for a second with her head tilted. Then she pulled out the other chair and sat down, with her blazer on, and laid the planner on the table between his sandwich and his book." },
     { t: 'set', fx: { flag: { s6KendraSat: true } } },
     { t: 'p', text: "“Okay,” Kendra said. “I’m sitting, because nobody has ever just said yes to me before. Usually I get a paragraph. I had a rebuttal for the paragraph.”" },
     { t: 'p', text: "“You can still have the paragraph. It’s yours. I owe it to you.”" },
@@ -45,9 +45,9 @@ PART('near_the_exit', {
     { t: 'p', text: "She turned one hand over on the planner. *Go.*" },
     { t: 'p', text: "“In September there were two doors out of that kitchen,” Wes said. “The alley was right there, and it was the way to your place. I walked you the long way instead, down the hall and out the front, past three Zetas on the steps, with my hand on your back. I did it slowly. I wanted the row to have something to say about me that wasn’t something else. That’s all it was for. You were sitting on a porch rail doing your week, and you’d been straight with me inside of a minute, and I used you for a headline.”" },
     { t: 'p', text: "She was listening with her whole face. It was how she had listened in September, to everything." },
-    { t: 'p', text: "“You had a name and I made you a story,” he said. “Somebody told me that in September, in exactly those words. She was right, and I should have brought it to you then. I’m sorry.”" },
+    { t: 'p', text: "“You had a name and I made you a story,” he said. “Somebody told me that in September, nearly word for word. She was right, and I should have brought it to you then. I’m sorry.”" },
     { t: 'p', text: "Kendra let it sit for a moment. She did not ask who the somebody was." },
-    { t: 'p', text: "“That’s a good paragraph,” she said. “It’s got a topic sentence.” She unbuttoned the top button of her coat, which he took to mean that she was staying a little. “I told you that night I wasn’t looking for a boyfriend. I was looking for a good story. So technically I got what I ordered.” She lifted one shoulder. “I just didn’t know I was the B-plot.”" },
+    { t: 'p', text: "“That’s a good paragraph,” she said. “It’s got a topic sentence.” She unbuttoned her blazer, which he took to mean that she was staying a little. “I told you that night I wasn’t looking for a boyfriend. I was looking for a good story. So technically I got what I ordered.” She lifted one shoulder. “I just didn’t know I was the B-plot.”" },
     { t: 'p', text: "“You weren’t a B-plot.”" },
     { t: 'p', text: "“I was *placed,* Kincaid. I’m a marketing major. I know a placement when I’ve been one. I knew it by eight the next morning, when a Zeta from my business law section texted me before breakfast.” She said it with a certain professional respect. “Seven hours. That’s good distribution.”" },
     { t: 'p', text: "He did not have anything to say to that which was not another apology. He kept it to the one." },
@@ -59,7 +59,7 @@ PART('near_the_exit', {
     { t: 'p', text: "“Was it.”" },
     { t: 'p', text: "She grinned. It was her own line from a sidewalk on East Third, come back to her across a lunch table with his answer still attached, and she enjoyed it thoroughly. “It was,” Kendra said. “God. You even said it the same.”" },
     { t: 'p', text: "He found that he was smiling too. He had not expected to get through this conversation at all, and here he was liking her again, the same as he had on a porch rail. She was quick, and she put her cards down first. None of that had changed." },
-    { t: 'p', text: "“And now you ‘wanted something more serious,’” she said. She made the quotation marks with the two fingers. “Kincaid. I’m a marketing major. That’s a rebrand. Two weeks ago you were the guy who goes through girls, and this week you’re the guy who wanted too much commitment from a Sig Theta.” She sat back. “It’s a good one. Whoever wrote it should be paid.”" },
+    { t: 'p', text: "“And now you ‘wanted something more serious,’” she said. She made the quotation marks with the two fingers. “Kincaid. That’s a rebrand. Two weeks ago you were the guy who goes through girls, and this week you’re the guy who wanted too much commitment from a Sig Theta.” She sat back. “It’s a good one. Whoever wrote it should be paid.”" },
     { t: 'p', text: "“She wrote it herself.”" },
     { t: 'p', text: "“Then she should be paid double. That’s an unprompted testimonial from the person leaving.” Kendra looked at him closely for a moment, and then let that go. She plainly had a question about it. She plainly decided it was not hers. “So is the story over, or is there a sequel?”" },
     { t: 'p', text: "“It’s over. There wasn’t supposed to be a you in it.”" },
@@ -73,15 +73,15 @@ PART('near_the_exit', {
     { t: 'p', text: "“You’ve been moved,” she said. “Don’t make it weird.”" },
     { t: 'p', text: "“I won’t.”" },
     { t: 'set', fx: { flag: { s6KendraPaid: true } } },
-    { t: 'p', text: "She stood, and buttoned the top button of the coat, and got the planner under her arm with the pens outward. Neither of them had a phone out. Nobody had asked for a number, and nobody had put a night on the table. It had not been that kind of table. It was better than that, and he thought they both knew it." },
-    { t: 'p', text: "“Eat your sandwich,” Kendra said. “You look weirdly healthy.”" },
+    { t: 'p', text: "She stood, and buttoned the blazer, and got the planner under her arm with the pens outward. Neither of them had a phone out. Nobody had asked for a number, and nobody had put a night on the table." },
+    { t: 'p', text: "“Eat your sandwich,” Kendra said." },
     { t: 'p', text: "She went off through the tables toward the Kelley side of the building, in no hurry, and did not look back. Somebody else said “Pryor” on the way and got the two fingers." },
     { t: 'p', text: "He ate half of the sandwich. Then he got his phone out. There was one person who was owed a report on this, and she had not asked for one." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'CORRECTIONS DESK', items: [
       { from: 'wes', text: "kendra pryor sat down at my table. i told her yes. i told her she had a name and i made her a story. i said it was somebody elses line.", time: 'Thu 12:52 PM' },
       { from: 'caroline', text: "Then it has at last been delivered to the right address. I am glad that she sat. C.", time: 'Thu 12:56 PM' }
     ] },
-    { t: 'p', text: "He read it twice. In September she had told him that he owed a girl an answer, and she had not mentioned it since. She had only waited. He put the phone away and opened Brutus where he had left off, and finished the sandwich." }
+    { t: 'p', text: "He read it twice. He put the phone away and opened Brutus where he had left off, and finished the sandwich." }
   ],
   next: 'a_whole_backstory'
 });

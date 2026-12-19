@@ -81,7 +81,7 @@ PART('furniture', {
     { t: 'p', text: "She went back to the desk. She dropped the cup in the can by the slot as she passed it, without looking." },
     { t: 'p', text: "Lincoln left at half past ten. He screwed the cup back onto the thermos and closed the laptop and stood." },
     { t: 'p', text: "“The pledge has a list,” he said. “The list has a week on it.” He did not say which week. There was one coming that the house did not discuss with its pledges. He nodded to Pohl, who did not see it, and to Caroline, who did. The door with the wire in the glass swung shut behind him." },
-    { t: 'p', text: "Then Wes was one piece of furniture at a table for four. He wrote nothing on the legal pad. He had come with a sentence ready, the one that he had fallen asleep building, and he went over it. *Saturday. Was any of that the drink.* It still sounded like a man asking for a receipt. He had an hour to fix it, and he did not fix it." },
+    { t: 'p', text: "Then Wes was one piece of furniture at a table for four. He wrote nothing on the legal pad. He had come with a sentence ready, the one that he had fallen asleep trying to start, and he went over it. *Saturday. Was any of that the drink.* It still sounded like a man asking for a receipt. He had an hour to fix it, and he did not fix it." },
     { t: 'p', text: "Pohl put the paper to bed at 11:32. She read the follow-up through with a pencil in her hand, standing, and she did not use the pencil." },
     { t: 'p', text: "“Whitlock,” Pohl said. From Pohl that was a long speech." },
     { t: 'set', fx: { flag: { s6BfcFollowUp: true } } },

@@ -117,9 +117,8 @@ PART('say_it_again', {
     { t: 'p', text: "“I’ve been warned.”" },
     { t: 'p', text: "“Good.” She wiped under one eye with the side of her finger, exactly, as she would have taken a stray mark off a proof. When she spoke again the laugh had gone out of her voice. She said it plainly. He knew before she finished that she had never said it to anyone." },
     { t: 'p', text: "“I did not ask you for it. I want that understood between us. I would not have asked.” She looked straight at him. “That is why I can be this glad.”" },
-    { t: 'p', text: "He took that in. It was the same size as what he had given her, and he had one of his own to put beside it." },
     { t: 'p', text: "“I didn’t do it to be thanked,” he said. “I want that understood too. Sunday morning I watched somebody decent pay for my arithmetic. She paid all of it, and she did it right.” He kept his eyes on hers. “I’m finished making other people pay. That’s the reason. There isn’t a nicer one.”" },
-    { t: 'p', text: "She nodded, once, slowly. He had seen her nod like that at a figure that had been read back to her and was right. She did not say the name, and neither did he. She did not tell him that it was a good reason or a bad one. She let it be a reason." },
+    { t: 'p', text: "She nodded, once, slowly. He had seen her nod like that at a figure that had been read back to her and was right. She did not say the name, and neither did he." },
     { t: 'p', text: "Then she crossed the three feet." },
     { t: 'p', text: "Her hands went to his collar first. She took one point of it in each hand and looked at it." },
     { t: 'p', text: "“You wore the collar.”" },
@@ -137,7 +136,7 @@ PART('say_it_again', {
     { t: 'p', text: "She put her mouth to the back of his left shoulder, once, through the oxford cloth. It was not hard. It was closed, and warm through the cotton, and she held it there for about two seconds, exactly over the place. She had never seen the place. He had told her where it was on Sunday, in a parked car, and she had kept her eyes on the windshield." },
     { t: 'p', text: "“There,” Caroline said, against his shirt. “Now that is Tuesday’s.”" },
     { t: 'p', text: "She did not ask to see what was under it. She turned him back around by the same shoulder." },
-    { t: 'p', text: "She came back to his mouth, and this time it was not slow. Her mouth opened under his. Her hips were against him, and she had a fist in his hair. His right hand went down her back without asking him. It found the hem of the cardigan, the ribbed edge of it, at the top of her hip, and it closed there. It had hold of wool. It had not gone under. He was hanging on to a sweater as a man hangs on to a rail." },
+    { t: 'p', text: "She came back to his mouth, and this time it was not slow. Her mouth opened under his. Her hips were against him, and she had a fist in his hair. His right hand went down her back without asking him. It found the ribbed hem of the cardigan at the small of her back, and it closed there. It had hold of wool. It had not gone under. He was hanging on to a sweater as a man hangs on to a rail." },
     { t: 'p', text: "She was the one who stopped." },
     { t: 'p', text: "She did it by degrees. Her mouth slowed, and rested on his, and lifted. She put her forehead against his forehead. She was breathing hard. He felt the smile before he saw it. It was in her cheek, against his nose. Then he opened his eyes, and it was there, four inches away, too close to get all of it in focus." },
     { t: 'p', text: "“Not here,” Caroline said. “Not yet.”" },
@@ -192,7 +191,7 @@ PART('say_it_again', {
     { t: 'p', text: "The bulb hummed. He did not move the shoulder." },
     { t: 'p', text: "She let it stand for the length of one breath. Then she lifted her head an inch and set it down again, a little closer in." },
     { t: 'p', text: "“You may assume that you are in the year,” Caroline said. “I am not furnishing it around a vacancy.”" },
-    { t: 'p', text: "He had three things now. There was a card that went into a blue box on the fifth of every month. There was a sister who did not write back. And there was a kitchen, in the same city as the year, where somebody cooked. He put the third thing next to the other two, as he would have set a jar on a shelf beside two others. He did not push them together to see whether they touched. She had counted out what she was able to give. It was not his to add up." },
+    { t: 'p', text: "He had three things now. There was a card that went into a blue box on the fifth of every month. There was a sister who did not write back. And there was a kitchen, in the same city as the year, where somebody cooked. He put the third thing next to the other two, as he would have set a jar on a shelf beside two others. He did not push them together to see whether they touched." },
     { t: 'choice', id: 's6e13c6_rung', style: 'dialogue', prompt: "*I have never eaten anything she has made.* There are five questions you could ask. You are not going to ask any of them.", options: [
       { tag: 'Okay', text: "“Okay.” And nothing after it.",
         fx: { flag: { s6Rung4: 'okay' }, log: "Wed Nov 10, after midnight, the IDS basement. I asked what she'd do with a year where nobody was watching. She told me, and told me one thing about her sister. I said okay, and asked nothing." },
@@ -219,7 +218,7 @@ PART('say_it_again', {
     { t: 'p', text: "At ten minutes to one she sat up and put her shoes on. She handed him his jacket, folded. He stood and gave her a hand up, and she took it, and kept it for two steps longer than she needed to." },
     { t: 'p', text: "At the foot of the stairs she stopped and turned to him. She put his collar right. She had bent the left point, and she turned it down flat and pressed it with her thumb." },
     { t: 'p', text: "“Go home the long way,” Caroline said. “I am driving, and I do not trust myself to offer.”" },
-    { t: 'p', text: "She went up first. At the turn of the stairs she looked back down. She was still smiling. She had not been able to put it away. She looked like a girl leaving a building with something under her coat." },
+    { t: 'p', text: "She went up first. At the turn of the stairs she looked back down. She was still smiling. She had not been able to put it away. She took the rest of the stairs two at a time, which he had never once seen her do." },
     { t: 'p', text: "He stood under the one bulb and looked at the Hamilton and counted sixty. He lost his place at about forty, because he was grinning at a wall of newspapers, and he had to start again." }
   ],
   next: 'annex'

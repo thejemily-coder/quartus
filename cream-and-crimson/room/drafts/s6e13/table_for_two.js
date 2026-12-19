@@ -17,7 +17,7 @@ PART('table_for_two', {
   blocks: [
     { t: 'p', text: "He was at the desk with a clean shirt on and the window going dark when his mother found him. She had been owed a number since last Thursday." },
     { t: 'phone', app: 'sms', owner: 'wes', thread: 'mom', items: [
-      { from: 'mom', text: "Thanksgiving. I am counting chairs and I need a number by Friday. How many are you?", time: 'Wed 5:21 PM' }
+      { from: 'mom', text: "Thanksgiving. I am counting chairs and I need a number tonight. How many are you?", time: 'Wed 5:21 PM' }
     ] },
     { t: 'p', text: "A week ago he would have had to think about it. It was a short sum now." },
     { t: 'choice', id: 's6e13m10_chairs', style: 'phone', app: 'sms', thread: 'mom', time: 'Wed 5:22 PM', prompt: "Ellen Kincaid is counting chairs. She is not asking who. She is asking how many.", options: [
@@ -53,7 +53,7 @@ PART('table_for_two', {
     { t: 'p', text: "“I know what it means.”" },
     { t: 'p', text: "He did. She had never once made him guess at it, and she had never once described it. He had come to think that those were the same courtesy." },
     { t: 'p', text: "“I am not apologizing for the dinner. I am apologizing for the tray.”" },
-    { t: 'p', text: "He took it. It went in under the good mood and sat there, and it was heavy, and the good mood did not go anywhere. He had found out on Monday night that he was going to have to carry both. He had not expected to be handed the second one so politely." },
+    { t: 'p', text: "He took it. It went in under the good mood and sat there, and it was heavy, and the good mood did not go anywhere. He had not expected to be handed the second one so politely." },
     { t: 'p', text: "“I’m in a good mood this week,” he said. “And tomorrow night I’m going to be in a worse one. Both are true. I’m not asking you to fix the second one.”" },
     { t: 'p', text: "The hair dryer stopped. He heard her breathe." },
     { t: 'p', text: "“No,” Caroline said. “But I am glad to be told. I should rather have your Thursdays reported than managed.”" },
@@ -71,11 +71,10 @@ PART('table_for_two', {
     { t: 'p', text: "“It is a good deal. You used to give me rather less, and a week afterward.” She did not say it unkindly. She said it as a person reads out an improved figure." },
     { t: 'p', text: "Her voice had not changed. She had taken the thing from him and set it down where she could find it again, and she had not turned it over to see what was underneath." },
     { t: 'p', text: "“Now,” she said, and some of the height came back into it. “The crossword. Thirty-one across was OVER. I altered it. The puzzle is now incorrect in ink, and I regret nothing.”" },
-    { t: 'p', text: "At lunch she had turned the puzzle around on the table for him, without a word, for as long as it took to read one answer in ink. Then she had turned it back and carried her tray away." },
     { t: 'p', text: "He laughed. It got out of him before he could decide whether he was allowed to, with tomorrow sitting where it was." },
     { t: 'p', text: "“There,” Caroline said. “That is the sound I wanted to leave with.” She breathed in. “Wind your watch, Kincaid.”" },
     { t: 'p', text: "She hung up first. The screen said nine minutes." },
-    { t: 'p', text: "He looked at the Hamilton. It was a quarter to six, and the watch was not due until ten, and she knew that as well as he did. She had only wanted to give him an instruction that he could keep." }
+    { t: 'p', text: "He looked at the Hamilton. It was a quarter to six, and the watch was not due until ten, and she knew that as well as he did." }
   ],
   next: 'sign_off'
 });

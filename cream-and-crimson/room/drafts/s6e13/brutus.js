@@ -104,7 +104,7 @@ PART('brutus', {
     { t: 'p', text: "“I have the dissent,” Wes said. “Brutus.”" },
     { t: 'p', text: "“Bound to his brief. One each.” Lincoln turned to Owen. “The pledge.”" },
     { t: 'p', text: "Owen did not answer right away. He had the Seventy-Eight card in front of him, and he looked at it for a long time, long enough that Lincoln picked up the shortest pencil and put it down again. He turned the card over, and back." },
-    { t: 'p', text: "“Brutus,” Owen said. “Not because he’s right. Because nobody answered him.”" },
+    { t: 'p', text: "“Brutus,” Owen said. “Not because he’s right. Because nobody answered him well enough.”" },
     { t: 'p', text: "Nobody said anything for a second. Ruth Ann looked at Owen with something in her face that she usually kept for the end of a long shift, when a patient she had worried about sat up and asked for toast." },
     { t: 'p', text: "Lincoln wrote it in the minutes in his small upright hand, and read it back as he wrote. “*Session eleven. The dissent carried, two to one, by a pledge.*” He drew a line under it. “*The chair will be insufferable about it in private.*”" },
     { t: 'p', text: "“You’re always insufferable in private,” Owen said, and then looked as if he could not believe that he had said it, and Lincoln, to everyone’s astonishment, laughed, once, out loud, in Wells." },
@@ -113,7 +113,7 @@ PART('brutus', {
     { t: 'card', kind: 'time', text: "10:05 AM · the north stairs" },
     { t: 'p', text: "They adjourned at five past ten by the Timex. Lincoln and Owen went down the elevator with the thermos and the list headed ***WEEK***. Ruth Ann took the stairs, as she always did, because an elevator was a machine for people who had not been raised on a farm, and Wes went down with her, a step behind, carrying nothing." },
     { t: 'p', text: "On the landing between the third floor and the second she stopped. She did not turn all the way around. She spoke to the window, which looked out at the gray stone of the library’s other wing." },
-    { t: 'p', text: "“I am sorry about the girl with the radio program,” Ruth Ann said. “I liked her from the report. I shall not say more than that.”" },
+    { t: 'p', text: "“I am sorry about the girl with the radio program,” Ruth Ann said. “I read what she wrote about you, and I thought it decent of her. I shall not say more than that.”" },
     { t: 'p', text: "“Thank you,” Wes said." },
     { t: 'p', text: "She nodded once, as though a form had been signed, and went on down. He stood a second on the landing. It had been the plain thing, with no joke in front of it and no question behind it, from the one person at that table who never used either. He went down after her into the morning, and the good mood came with him, and the other thing came along beside it, the way it had all week, and neither one of them crowded the other." }
   ],

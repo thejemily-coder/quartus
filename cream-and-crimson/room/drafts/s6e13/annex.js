@@ -9,7 +9,7 @@ PART('annex', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "He went home the long way, as he had been told. It was cold and clear, and his breath went up white under the streetlights on Seventh, and the campus was empty in the way that it was only empty after one: every window dark but the ones where somebody was losing a fight with a paper. His collar was still flat where she had turned it down. He did not touch it." },
+    { t: 'p', text: "He went home the long way, as he had been told. It was cool, and the campus had gone quiet under the streetlights on Seventh, and the campus was empty in the way that it was only empty after one: every window dark but the ones where somebody was losing a fight with a paper. His collar was still flat where she had turned it down. He did not touch it." },
     { t: 'p', text: "He was, and he could have said so to anybody who asked, as happy as he had been on any night of his life that she was not in the room for. Nobody asked. He walked with his hands in his jacket pockets and the Hamilton ticking at his wrist, and he took corners he did not need to take, to make it longer." },
     { t: 'p', text: "Near Jordan a side door of the Music Annex stood open three inches, propped with a folded concert program. He went in because it was warmer than outside and because it was a way through, and because he was in no hurry to be anywhere with a ceiling." },
     { t: 'p', text: "It was a corridor of practice rooms, a long one, cinder block painted the color of old teeth. Every door had a slot of wired glass at eye level. Every slot was dark but one, halfway down on the left." },

@@ -15,7 +15,7 @@ PART('on', {
   pov: 'wes',
   heat: 0,
   blocks: [
-    { t: 'p', text: "It was cold and clear, and there was a flag at half the houses on Jordan, which there was not on most Thursdays. Somebody at Beta had hung a big one off the second-floor porch and it was too heavy for the wind. Wes was halfway down the block with his hands in his jacket and five hours of sleep in him, all of it good, when the phone went in his pocket." },
+    { t: 'p', text: "It was a mild morning, and there were a few flags out on Jordan, which there were not on most Thursdays. Somebody at Beta had hung a big one off the second-floor porch and it was too heavy for what little wind there was. Wes was halfway down the block with his jacket open and five hours of sleep in him, all of it good, when the phone went in his pocket." },
     { t: 'phone', app: 'call', owner: 'wes', thread: 'Tack', items: [
       { from: 'tack', text: "Tack · incoming call", time: 'Thu 10:40 AM' }
     ] },
@@ -109,7 +109,7 @@ PART('on', {
       { t: 'p', text: "“She says friendly,” Mick Stroud said. “You said where you stand. In my shop.”" }
     ] },
     { t: 'if', cond: "f.s6Mick === 'getting'", then: [
-      { t: 'p', text: "“She says friendly,” Mick Stroud said. “You said what she was getting. In my shop.”" }
+      { t: 'p', text: "“She says friendly,” Mick Stroud said. “You said what she got. In my shop.”" }
     ] },
     { t: 'if', cond: "f.s6Mick === 'asks'", then: [
       { t: 'p', text: "“She says friendly,” Mick Stroud said. “You said anything she asks. In my shop.”" }

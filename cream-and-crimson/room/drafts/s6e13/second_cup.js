@@ -31,7 +31,7 @@ PART('second_cup', {
         fx: { flag: { s6DaniCoffee: 'ask' }, log: "Mon Nov 8, Starbucks. Dani didn't buy the friendly story. I told her to ask me something I can answer." },
         blocks: [
           { t: 'p', text: "“Ask me something I can answer, Dani,” Wes said." },
-          { t: 'p', text: "Her eyebrows went up. “Oh, so there’s a list. There’s ones you can and ones you can’t.” She nodded slowly, as though he had handed her an exhibit and she was deciding where to put the sticker. “That’s more than you meant to give me. I’ll take it, though.”" }
+          { t: 'p', text: "Her eyebrows went up. “Oh, so that’s the rule.” She nodded slowly, as though he had handed her an exhibit and she was deciding where to put the sticker. “Fine. I’ll take that.”" }
         ] }
     ] },
     { t: 'p', text: "She did not press it. That was the first thing that worried him." },
@@ -78,13 +78,12 @@ PART('second_cup', {
     { t: 'p', text: "Then she pulled out the other chair and sat down." },
     { t: 'p', text: "She sat across from him with her hands folded on the table and the empty cup between them. She was not breathing hard. She had not raised her voice once since the door. A cube of ice slid off his thigh and hit the floor, and they both heard it." },
     { t: 'p', text: "“I’m not askin’,” Dani said. “I’m tellin’ you I’m not stupid.”" },
-    { t: 'p', text: "It was the third layer of her, and he knew all three by now. The first was hurt, and she never called it that. The second was a kind of impatience with him that had a name in it that she would not say. The third was whatever she decided to say out loud, and this fall it had gotten shorter and truer every time." },
     { t: 'p', text: "He did not tell her anything. There was nothing he could say that was both true and his to give, and she was not owed a lie. He sat in the cold shirt and let her look at him. She looked for as long as she wanted to." },
     { t: 'set', fx: { flag: { s6DaniSuspects: true } } },
     { t: 'p', text: "A barista had come around the end of the counter with a rag in her hand. Nobody had asked her to. She stopped a yard off, the way people stop at the edge of a spill." },
     { t: 'p', text: "“He’s fine,” Dani said, without turning her head. “It was iced. I’m not a monster.”" },
     { t: 'p', text: "The barista put the rag down on the corner of the table and went away again, quickly." },
-    { t: 'p', text: "Dani looked at the rag. She looked at his cup, the one he had bought, which had a third of an iced coffee floating in it now. She got up. She went to the counter and stood in the line, which was two people, and when she got to the register she opened the pouch on the lanyard and counted out ones. He watched her do it. She did not look back at the table once." },
+    { t: 'p', text: "Dani looked at the rag. She looked at his cup, the one he had bought, which had four cubes of ice in it now, going soft in the hot coffee. She got up. She went to the counter and stood in the line, which was two people, and when she got to the register she opened the pouch on the lanyard and counted out ones. He watched her do it. She did not look back at the table once." },
     { t: 'p', text: "She came back with a hot coffee and a stack of napkins as thick as a paperback. She put the napkins in front of him, and the coffee beside them, with the sleeve already on it." },
     { t: 'p', text: "“That one’s to drink,” Dani said." },
     { t: 'choice', id: 's6e13m2_second', style: 'dialogue', prompt: "The first one is in your lap. The second one is in front of you, hot, with a sleeve on it.", options: [
@@ -102,7 +101,7 @@ PART('second_cup', {
           { t: 'p', text: "Dani looked at the dime. She put one finger on it and slid it to her side of the table, and left it there in plain view. “You’re still out about four of those,” she said. “But I see it. Drink your coffee.”" }
         ] }
     ] },
-    { t: 'p', text: "He drank some. It was hot, and it was the best thing that had happened to him in six minutes. He understood what she had done, and he thought that she had meant him to. The first coffee was the indictment. The second one was the friendship. She wanted him to have both receipts." },
+    { t: 'p', text: "He drank some. It was hot, and it was the best thing that had happened to him in six minutes." },
     { t: 'if', cond: "(s['dani.bond'] || 0) < 30", then: [
       { t: 'set', fx: { stat: { 'dani.bond': 1 } } }
     ] },
@@ -137,7 +136,7 @@ PART('second_cup', {
     ] },
     { t: 'p', text: "He sat in the window a minute longer and finished the second coffee, all of it, while it was hot." },
     { t: 'card', kind: 'time', text: "4:05 PM · Kirkwood Avenue" },
-    { t: 'p', text: "Dani Castellano walked east on Kirkwood toward campus with an empty cup in her hand. It was cold and clear, and she had her jacket zipped to the lanyard. She went past the bookstore and the bank without looking in either window." },
+    { t: 'p', text: "Dani Castellano walked east on Kirkwood toward campus with an empty cup in her hand. It was a mild afternoon, and she had her jacket open over the lanyard. She went past the bookstore and the bank without looking in either window." },
     { t: 'p', text: "“Bought him a second coffee,” she said, out loud, to nobody." },
     { t: 'p', text: "A boy coming the other way with earbuds in glanced at her and kept going. She was smiling. She noticed it about four steps later, and scowled, and that did not get rid of it." },
     { t: 'p', text: "At Indiana Avenue there was a trash can chained to a lamppost. She dropped the cup in it and waited for the light. Behind her, three blocks back, a tall boy in a wet shirt was sitting in a window. She did not look back at the window. She crossed with the light and went in under the gates." }
