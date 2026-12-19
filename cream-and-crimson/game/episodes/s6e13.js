@@ -1703,11 +1703,27 @@ CC.registerEpisode({
     },
     {
      "t": "p",
+     "text": "“I confess I do not follow the grievance,” Caroline said. “Mr. Halloran had it as a lovers’ quarrel. It cannot be that. She ended it, and it was nearly a year ago. What have you done to Miss Castellano?”"
+    },
+    {
+     "t": "p",
+     "text": "He had never laid it out for her. It had not seemed like his to lay out, and then it had not seemed like hers to need. He looked at the jeans on the radiator and gave her the plain version, because it was the only one there was."
+    },
+    {
+     "t": "p",
+     "text": "“Dani’s decided to take it as a personal affront to all women,” he said, “every time I date somebody who isn’t you while remaining in love with you.”"
+    },
+    {
+     "t": "p",
+     "text": "There was a short silence on the line, in which he could hear her arrive at the end of the sentence and find herself standing in it."
+    },
+    {
+     "t": "p",
      "text": "Then a sound came down the line that he had not expected, and knew at once: the honk. It got out of her before she could stop it, and a second one came straight after, and after that she did not try. He sat on the bed with the phone and listened to Caroline Whitlock laugh in a stairwell until she had to put her hand over the BlackBerry."
     },
     {
      "t": "p",
-     "text": "“That,” she said at last, “was not the Desk.” She breathed. “Mr. Halloran told it at dinner, at length, with gestures. I kept my face for the whole of it. I have been waiting since seven.”"
+     "text": "“That,” she said at last, “was not the Desk.” She breathed, and it nearly went again. “I am aware that I am named in the complaint. I am aware that I am, in some part, the complaint. It does not help in the least.” She breathed again. “Mr. Halloran told it at dinner, at length, with gestures. I kept my face for the whole of it. I have been waiting since seven.”"
     },
     {
      "t": "p",
