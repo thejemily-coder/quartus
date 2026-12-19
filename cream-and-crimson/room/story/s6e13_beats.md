@@ -860,4 +860,17 @@ Not re-asked (settled): everything in S6E13-1 to -12, the ladder, Dani's coffee,
 
 ## REVISION NOTES
 
-(none yet)
+User answers to §18 (DECISIONS S6E13-B1 to -B7). These OVERRIDE the sheet wherever they differ.
+
+- **REV-1 (B1) THE TALLENT DINNER MOVES TO THURSDAY NOV 11, 7:00 PM.** Wednesday Caroline is NOT with Reid; Wednesday with Hannah is just Hannah (not consolation for a Reid night). Changes:
+  - `rebound_season` 8: Reid says "Tomorrow night I'm taking this one to Tallent… Seven o'clock. They have a foam." (Thursday.) The rest of the lunch stands.
+  - `table_for_two` (Wed 5:35, call #162): Caroline's apology is for his learning from Reid that she dines at Tallent TOMORROW: "I am dining at Tallent tomorrow at seven. I shall not be reachable afterward…" Wes's one plain true sentence becomes about tomorrow ("I'm in a good mood this week, and tomorrow night I'm going to be in a worse one. Both are true. I'm not asking you to fix the second one."). He still tells her about Nicole's coffee (Thursday 3:30) and "I'm seeing an old friend tonight. Late." / "I am not asking tonight. I am noting that you told me." stand.
+  - `sign_off` (Wed): CUT the dip/CHEATING-RULE sentence about her dinner (she is not at dinner tonight). Keep the radio, the guilt beat (Piper) and Gabe's posts. Wednesday is a good-mood night going to the honest one.
+  - The dip moves to THURSDAY: `cove_side` (5:45) or the walk to Collins before `lights_on` carries it once: it is Thursday, dinner is at seven, she is unreachable after; he is single and she is not. It COLORS his yes to Nicole (S6E13-1: Reid nights are still bad and he seeks company) without making Nicole a consolation prize on the page: he chose the coffee before he knew, and he is good to her.
+- **REV-2 (B2) CAROLINE KNOWS ONLY THE COFFEE.** He does not tell her beforehand that it may become more, and she does not learn in E13 that it became a night (it waits for E14; he tells her when it comes up). No text to her Thursday night about it.
+- **REV-3 (B3) NICOLE'S ENDING AS ASSUMED:** she asks him to stay till morning and he does; her terms for after: "Text me or don't. I'm not waiting." (`lights_on`; the scene now runs to morning: adjust the time slug.)
+- **REV-4 (B4) KELSEY AT THE STATION, AS ASSUMED** (`kelsey_five` stands).
+- **REV-5 (B5) TACK, AS ASSUMED:** Kaylee's kindergarten Veterans Day program; she is on his shoulders in the school parking lot when he calls. No parade.
+- **REV-6 (B6) GABE CLICKS YES.** Natalie's request (Tue) is accepted by GABE on Wes's behalf at Wes's say-so (`brutus`); Wes never touches Facebook. Gabe may rule on it in his own voice. In `rebound_season` 6 Caroline's line becomes "Natalie Weller sent a friend request. Gabe accepted it. That is the whole of the event." (no contraction). The stinger's wall post stands (Wes's wall is live; he does not read it himself).
+- **REV-7 (B7) REID'S POST TAGS WES.** W8-6 is posted at the table WITH @Wes Kincaid tagged (2010 tag mechanics), so it lands on Wes's wall. Gabe reads it to him (in `sign_off` with W8-7 and W8-8, or the next morning; once). Keep the post's text verbatim otherwise; add the tag.
+
