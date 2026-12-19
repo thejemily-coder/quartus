@@ -74,7 +74,8 @@ const DEFAULT_MAJORS = {
   s6e09: 's6e09c1_official,s6e09c2_forward,s6e09c3_hannah,s6e09c4_secondhand,s6e09c5_second,s6e09c6_calendar,s6e09c7_twentythird,s6e09c8_stat,s6e09c9_happy,s6e09c10_answer,s6e09c11_nora,s6e09c12_mick,s6e09c13_plate',
   s6e10: 's6e10c1_speaknow,s6e10c2_telling,s6e10c3_badnight,s6e10c4_storm,s6e10c5_costume,s6e10c6_pushback,s6e10c7_eighteen,s6e10c8_daisy,s6e10c9_pitcrew,s6e10c10_library,s6e10c11_once,s6e10c12_second,s6e10c13_waiting',
   s6e11: 's6e11c1_status,s6e11c2_curb,s6e11c3_girl,s6e11c4_stupid,s6e11c5_after,s6e11c6_bet,s6e11c7_young,s6e11c8_badyear,s6e11c9_basement,s6e11c10_two,s6e11c11_dinner,s6e11c12_dinner,s6e11c13_ellen',
-  s6e12: 's6e12c1_door,s6e12c2_piper,s6e12c3_line,s6e12c4_verdict,s6e12c5_best,s6e12c6_sendoff,s6e12c7_mild,s6e12c8_porch,s6e12c9_joke,s6e12c10_wait,s6e12c11_one,s6e12c12_door,s6e12c13_tell,s6e12c14_call'
+  s6e12: 's6e12c1_door,s6e12c2_piper,s6e12c3_line,s6e12c4_verdict,s6e12c5_best,s6e12c6_sendoff,s6e12c7_mild,s6e12c8_porch,s6e12c9_joke,s6e12c10_wait,s6e12c11_one,s6e12c12_door,s6e12c13_tell,s6e12c14_call',
+  s6e13: 's6e13c1_serious,s6e13c2_wet,s6e13c3_sober,s6e13c4_again,s6e13c5_nothere,s6e13c6_rung,s6e13c7_first,s6e13c8_go,s6e13c9_north,s6e13c10_card,s6e13c11_tack,s6e13c12_exit,s6e13c13_hearing,s6e13c14_drive'
 };
 // Earlier episodes written ahead of the player (no save yet): their first-listed options stand in (see --provisional).
 // A provisional episode's stand-in is the first VISIBLE option of each choice (an option-0 gated off by its cond is skipped, as a player would).
