@@ -1703,7 +1703,15 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Then she is fond of you,” Caroline said. “I have always thought so.”"
+     "text": "Then a sound came down the line that he had not expected, and knew at once: the honk. It got out of her before she could stop it, and a second one came straight after, and after that she did not try. He sat on the bed with the phone and listened to Caroline Whitlock laugh in a stairwell until she had to put her hand over the BlackBerry."
+    },
+    {
+     "t": "p",
+     "text": "“That,” she said at last, “was not the Desk.” She breathed. “Mr. Halloran told it at dinner, at length, with gestures. I kept my face for the whole of it. I have been waiting since seven.”"
+    },
+    {
+     "t": "p",
+     "text": "“Then she is fond of you,” Caroline said, when she could. “I have always thought so.”"
     },
     {
      "t": "p",
@@ -1907,7 +1915,19 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“I was in a hedge. There was nothing else to do in there.” He lifted the phone again. “Hunter Dawes. Zeta. Five after twelve. ***She said friendly. He said nothing. You said everything. Guess which two I believe. #ADTRASH***” He put the phone in his pocket. “That’s the day. It’s slowing down. Sunday they had nine. Today they had three. Something else will happen to them by Thursday.”"
+     "text": "“I was in a hedge. There was nothing else to do in there.” He lifted the phone again. “Trent Mosley. Zeta. Three forty-one. This one has a picture.” He turned the phone around. It was taken from the pickup counter, over somebody’s shoulder, and it was mostly the back of a DESK LEAD lanyard and a man in a wet oxford shirt sitting very still. Juice turned it back and read the caption at the same weight as everything else. “***Live from the Kirkwood Starbucks: Kincaid just took a LARGE iced coffee down the front from a girl with a Briscoe lanyard and said thank you. The ex files are now open. Exhibit A is wet. #LambdaLies***”"
+    },
+    {
+     "t": "p",
+     "text": "Tanner made a sound and turned it into a cough. Wes looked at the cars in the lot. *A Zeta who was in the line,* Caroline would say, at nine-ten, and here was the Zeta."
+    },
+    {
+     "t": "p",
+     "text": "“Ninety-one likes,” Juice said. “It’s the best day they’ve had since Sunday. Under it there’s a fight about whether it counts as evidence, and whose.” He lowered the phone. “For the record, the house position is that you were wearing a collar.”"
+    },
+    {
+     "t": "p",
+     "text": "“Hunter Dawes. Zeta. Five after twelve. ***She said friendly. He said nothing. You said everything. Guess which two I believe. #ADTRASH***” He put the phone in his pocket. “That’s the day. It’s slowing down. Sunday they had nine. Today they had four, and one of them was you in a Starbucks. Something else will happen to them by Thursday.”"
     },
     {
      "t": "p",
@@ -2384,6 +2404,32 @@ CC.registerEpisode({
     {
      "t": "p",
      "text": "Teo was at the stove with the eggs. He turned around once, with the spatula, and looked at Wes for one beat longer than eggs needed. He said nothing. The law said what you could not say in this kitchen, and in front of whom. It had never once said anything about looking. Teo turned back to the eggs."
+    },
+    {
+     "t": "p",
+     "text": "His phone went at twenty to eight, twice, which was twenty cents."
+    },
+    {
+     "t": "phone",
+     "app": "sms",
+     "owner": "wes",
+     "thread": "Dani (5)",
+     "items": [
+      {
+       "from": "dani",
+       "text": "a zeta was IN THE LINE. its on facebook w a picture. i walked it 2 extra blocks so nobody would see me buy it and then i poured it out in a STARBUCKS. on KIRKWOOD. at 3 in the afternoon. i shoulda known. thats on me.",
+       "time": "Tue 7:40 AM"
+      },
+      {
+       "from": "dani",
+       "text": "still mad at u. separate account. -- d",
+       "time": "Tue 7:40 AM"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "He read it twice and did not answer. An answer would cost her a dime to read, and she would count it, and she would be right to. She was mad at herself for the venue. She was mad at him on principle. She had kept the two in separate columns, the way she kept everything, and she had wanted him to know that they were separate."
     },
     {
      "t": "p",
@@ -5341,7 +5387,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“My ex. The first one, from the desk at Briscoe. She didn’t buy the friendly version either. I didn’t tell her anything. She poured a coffee in my lap on Monday. A large.”"
+     "text": "“My ex. The first one, from the desk at Briscoe. She didn’t buy the friendly version either. I didn’t tell her anything. She poured an iced coffee down my front on Monday. In the Starbucks on Kirkwood. A large.”"
     },
     {
      "t": "p",
@@ -5353,7 +5399,11 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "“Then she wanted you conscious.” She went back to the laces. “Iced is a woman who wanted you conscious.”"
+     "text": "Hannah laughed. It came out of her all at once, the real one, and she sat back on the bed with one boot half unlaced and laughed until she had to wipe her eyes with the heel of her hand. “In a *Starbucks,*” she said. “On *Kirkwood.* Oh, I like her.” She got her breath back, and lost it again, and got it back. “Iced. Iced is a woman who wanted you conscious.”"
+    },
+    {
+     "t": "p",
+     "text": "She went back to the laces, still shaking a little."
     },
     {
      "t": "p",
