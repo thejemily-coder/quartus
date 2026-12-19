@@ -6201,6 +6201,23 @@ CC.registerEpisode({
      ]
     },
     {
+     "t": "phone",
+     "app": "sms",
+     "owner": "wes",
+     "thread": "nora",
+     "items": [
+      {
+       "from": "nora",
+       "text": "i told you so.",
+       "time": "Thu 11:02 AM"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Four words, on their own, a minute after the rest. He knew exactly which booth she meant, and which waffle fry she had been holding when she said it, and whose coat she had been looking at. He put the phone in his pocket without answering. There was no answer to it that was not either a lie or a confession, and his sister would have known either one on sight."
+    },
+    {
      "t": "set",
      "fx": {
       "flag": {
