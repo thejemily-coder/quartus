@@ -20,7 +20,7 @@ PART('north_jordan', {
     { t: 'p', text: "“Derek Lundgren,” Gabe said. “Theta Mu Xi.” Then he stopped. He did not read it once, let alone twice. He took his hands off the keyboard and put them in his lap." },
     { t: 'p', text: "Wes went around the table and looked for himself." },
     { t: 'p', text: "The picture beside the name was the size of a stamp. It was a big man in a striped shirt with a whistle on a cord, holding a tap. He had not changed it since Friday." },
-    { t: 'p', text: "***Kincaid told me at Sig Theta to say it to a girl’s face or stop. Wrong girl bro. Caroline Whitlock. #RhoHo***" },
+    { t: 'p', text: "***Kincaid told me at Sig Theta to say it to a girl’s face or stop. Wrong girl bro. Caroline Whitlock. The other girl last spring, the girlfriend this fall. #RhoHo***" },
     { t: 'set', fx: { flag: { s6RhoHo: true } } },
     { t: 'if', cond: "has('s6SigThetaFacts')", then: [
       { t: 'p', text: "He saw it in pieces, and in this order. The name of a man he had told to stop. His own sentence from a kitchen on Friday, turned around to face the other way. Her whole name, both halves of it, spelled right. The word after it." }

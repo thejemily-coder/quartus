@@ -30,9 +30,10 @@ PART('leash', {
     { t: 'card', kind: 'time', text: "8:15 AM" },
     { t: 'p', text: "Gabe refreshed, because he refreshed. He leaned in." },
     { t: 'phone', app: 'fb', owner: 'wes', thread: 'News Feed', items: [
+      { from: 'Ashlyn Pace', text: "Are we supposed to bat an eye when the Lambda did to her what he did to one of ours *with her*? #LambdaLies #RhoHo", time: 'Mon 8:09 AM' },
       { from: 'Lexi Voorhees', text: "Buncha hoes on Greek Row, and you want to blame US? Yeah, right. #LambdaLies #RhoHo", time: 'Mon 8:15 AM' }
     ] },
-    { t: 'p', text: "He read the sentence. He read the first tag. Then he came to the second one, and he said it as letters, one at a time, in the same flat voice. “Hashtag. R. H. O. H. O.” He did not read it a second time. He took his hand off the mouse." },
+    { t: 'p', text: "He read the first one, an A-D-Tau, and then the second, a Nu Psi, and the tags under each. At the second tag he said it as letters, one at a time, in the same flat voice. “Hashtag. R. H. O. H. O.” He did not read it a second time. He took his hand off the mouse." },
     { t: 'p', text: "The kitchen went the way a kitchen at Sig Theta had gone on Friday night, when a man in a striped shirt had said a thing over a tap. The forks stopped. Teo turned the flame down without turning around." },
     { t: 'p', text: "Wes had his coffee in his hand and he set it down. It happened to him the way it always happened: the room went clear, and quiet, and every object in it took up a place in a line. The tag. Her house. The capital letters that made the word into a name. The list was there inside a second, complete and in order, and it was a good list. The trouble with it was at the bottom, where the list always ended in something he could do, and both names on this one belonged to women, and there was nothing on it he could do with his hands." },
     { t: 'p', text: "He picked the coffee back up. It had not spilled." },

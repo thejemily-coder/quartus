@@ -980,6 +980,11 @@ CC.registerEpisode({
      "thread": "News Feed",
      "items": [
       {
+       "from": "Ashlyn Pace",
+       "text": "Are we supposed to bat an eye when the Lambda did to her what he did to one of ours *with her*? #LambdaLies #RhoHo",
+       "time": "Mon 8:09 AM"
+      },
+      {
        "from": "Lexi Voorhees",
        "text": "Buncha hoes on Greek Row, and you want to blame US? Yeah, right. #LambdaLies #RhoHo",
        "time": "Mon 8:15 AM"
@@ -988,7 +993,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "He read the sentence. He read the first tag. Then he came to the second one, and he said it as letters, one at a time, in the same flat voice. “Hashtag. R. H. O. H. O.” He did not read it a second time. He took his hand off the mouse."
+     "text": "He read the first one, an A-D-Tau, and then the second, a Nu Psi, and the tags under each. At the second tag he said it as letters, one at a time, in the same flat voice. “Hashtag. R. H. O. H. O.” He did not read it a second time. He took his hand off the mouse."
     },
     {
      "t": "p",
@@ -1284,7 +1289,7 @@ CC.registerEpisode({
     },
     {
      "t": "p",
-     "text": "***Kincaid told me at Sig Theta to say it to a girl’s face or stop. Wrong girl bro. Caroline Whitlock. #RhoHo***"
+     "text": "***Kincaid told me at Sig Theta to say it to a girl’s face or stop. Wrong girl bro. Caroline Whitlock. The other girl last spring, the girlfriend this fall. #RhoHo***"
     },
     {
      "t": "set",

@@ -220,7 +220,7 @@ Format: id · when/where · target words · tier-1 mark · writer group. **Effec
 
 ### 2. `north_jordan` · Mon Nov 1, 12:31 – 1:05 PM · Lambda Nu, the kitchen; North Jordan Avenue; an inset at Alpha Delta Tau; the Kappa Rho front walk · 2,700 · **TIER 1 (the snap; Kelsey's glimpse; Kasia)** · (B)
 
-1. **12:31 PM.** Gabe's screen, a new one, under a man's name. **Derek Lundgren**, Theta Mu Xi: Friday's referee, with a profile picture in the striped shirt. **Post W2-7, verbatim:** ***Kincaid told me at Sig Theta to say it to a girl's face or stop. Wrong girl bro. Caroline Whitlock. #RhoHo***
+1. **12:31 PM.** Gabe's screen, a new one, under a man's name. **Derek Lundgren**, Theta Mu Xi: Friday's referee, with a profile picture in the striped shirt. **Post W2-7, verbatim:** ***Kincaid told me at Sig Theta to say it to a girl's face or stop. Wrong girl bro. Caroline Whitlock. The other girl last spring, the girlfriend this fall. #RhoHo***
 2. What Wes sees, in order: the name of a man he told to stop; his own Friday sentence turned around; her whole name; the word after it. There is no list this time. That is the difference and the page says so in one line: the list is what his temper does when it is working. He is out the back door without his jacket. The laptop is still open. A chair is on its side.
 3. **12:34. Dell**, alone at the laptop with a legal pad, does the responsible thing as he understands it. **Comment W2-8, verbatim (user):** ***Delete this and apologize. Kincaid just stormed out of here.*** He reads it over once for typos and posts it under his own name. He means it as a courtesy.
 4. **Teo** turns the burner off (he has a pan on; he says so, to nobody) and goes. **Sully** goes after Teo, on the knee.
@@ -685,7 +685,7 @@ Each partner is 18 or older (Piper 20, Caroline 19). No new woman; VARIETY is no
 | W2-4 | Mon 8:15 AM | Lexi Voorhees · Alpha Nu Psi | ***Buncha hoes on Greek Row, and you want to blame US? Yeah, right. #LambdaLies #RhoHo*** | sc 1 |
 | W2-5 | Mon 9:40 AM | Ashlyn Pace · Alpha Delta Tau | ***Lol okay. Are the Zeta and Theta both actually this dumb or do they just like it? #RhoHo*** | sc 1 |
 | W2-6 | Mon 11:52 AM | **Wes Kincaid** · Lambda Nu (his own status; no hashtag) | per c1 (*names* / *short* / *list*; sc 1 beat 5) | sc 1; quoted sc 4, 7, 12 |
-| W2-7 | Mon 12:31 PM (deleted 12:44) | **Derek Lundgren** · Theta Mu Xi | ***Kincaid told me at Sig Theta to say it to a girl's face or stop. Wrong girl bro. Caroline Whitlock. #RhoHo*** | sc 2 |
+| W2-7 | Mon 12:31 PM (deleted 12:44) | **Derek Lundgren** · Theta Mu Xi | ***Kincaid told me at Sig Theta to say it to a girl's face or stop. Wrong girl bro. Caroline Whitlock. The other girl last spring, the girlfriend this fall. #RhoHo*** | sc 2 |
 | W2-8 | Mon 12:34 PM (comment under W2-7; gone with it) | **Dell** · Lambda Nu | ***Delete this and apologize. Kincaid just stormed out of here.*** | sc 2 |
 | W2-9 | Mon 12:36 PM (comment) | Brett Kiefer · Theta Mu Xi | ***lol is that a threat*** | sc 2 (Kelsey's screen) |
 | W2-10 | Mon 12:37 PM (comment) | Meghan Doyle · Kappa Rho | ***It's a weather report. Delete it.*** | sc 2 (Kelsey's screen) |
